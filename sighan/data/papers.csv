@@ -1,0 +1,170 @@
+edition,year,kind,title,people,session,track,programme
+1,2000,paper,Two Statistical Parsing Models Applied to the Chinese Treebank,Daniel M. Bikel; David Chiang,,,sighan2000.txt
+1,2000,paper,Sense-Tagging Chinese Corpus,Hsin-Hsi Chen; Chi-Ching Lin,,,sighan2000.txt
+1,2000,paper,Knowledge Extraction for Identification of Chinese Organization Names,Keh-Jiann Chen; Chao-jan Chert,,,sighan2000.txt
+1,2000,paper,Using Co-occurrence Statistics as an Information Source for Partial Parsing of Chinese,Elliott Franco Drabek; Qjang Zhou,,,sighan2000.txt
+1,2000,paper,"Sinica Treebank: Design Criteria, Annotation Guidelines, and On-line Interface",Chu-Ren Huang; Feng-Yi Chen; Keh-Jiann Chen; Zhao-ming Gao; Kuang-Yu Chen,,,sighan2000.txt
+1,2000,paper,Enhancement of a Chinese Discourse Marker Tagger with C4.5,Benjamin K. T’sou; Tom B.Y Lai; Samuel W.K. Chan; Weijun Gao; Xuegang Zhan,,,sighan2000.txt
+1,2000,paper,Statistically-Enhanced New Word Identification in a Rule-Based Chinese System,Andi Wu; Zixin Jiang,,,sighan2000.txt
+1,2000,paper,"Comparing Lexicalized Treebank Grammars Extracted from Chinese, Korean, and English Corpora",Fei Xia; Chunghye Han; Martha Palmer; Aravind Joshi,,,sighan2000.txt
+1,2000,paper,The Research of Word Sense Disambiguation Method Based on Co-occurrence Frequency of Hownet,Erhong Yang; Guoqing Zhang; Yongkui Zhang,,,sighan2000.txt
+1,2000,paper,A Trainable Method for Extracting Chinese Entity Names and Their Relations,Yimin Zhang; Joe F. Zhou,,,sighan2000.txt
+1,2000,paper,Statistics Based Hybrid Approach to Chinese Base Phrase Identification,Tie-jun Zhao; Mu-yun Yang; Fang Liu; Jian-min Yao; Hao Yu,,,sighan2000.txt
+1,2000,paper,A Block-Based Robust Dependency Parser for Unrestricted Chinese Text,Ming Zhou,,,sighan2000.txt
+1,2000,paper,Annotating Information Structures in Chinese Texts Using HowNet,Kok Wee Gan; Ping Wai Wong,,,sighan2000.txt
+1,2000,paper,Machine Learning Methods for Chinese Web page Categorization,Ji He; Ah-Hwee Tan; Chew-Lim Tan,,,sighan2000.txt
+1,2000,paper,Semantic Annotation of Chinese Phrases Using Recursive Graph,DongHong Ji,,,sighan2000.txt
+1,2000,paper,Text Meaning Representation for Chinese,Wanying Jin,,,sighan2000.txt
+1,2000,paper,"How Should a Large Corpus Be Built?-A Comparative Study of Closure in Annotated Newspaper Corpora from Two Chinese Sources, Towards Building a Larger Representative Corpus Merged from Representative Sublanguage Collections",John J. Kovarik,,,sighan2000.txt
+1,2000,paper,A Clustering Algorithm for Chinese Adjectives and Nouns,Yang Wen; Chunfa Yuan; Chang-Ning Huang,,,sighan2000.txt
+1,2000,paper,Extraction of Chinese Compound Words - An Experimental Study on a Very Large Corpus,Jian Zhang; Jianfeng Gao; Ming Zhou,,,sighan2000.txt
+1,2000,paper,An Algorithm for Situation Classification of Chinese Verbs,Xiaodan Zhu; Chunfa Yuan; Kam-Fai Wong; Wenjie Li,,,sighan2000.txt
+1,2000,paper,Zero Anaphors in Chinese Discourse Processing,Chin-Chuan Cheng,,,sighan2000.txt
+2,2003,paper,Unsupervised Training for Overlapping Ambiguity Resolution in Chinese Word Segmentation,Mu Li; Jianfeng Gao; Chang-Ning Huang; Jianfeng Li,,,sighan2003.txt
+2,2003,paper,Class Based Sense Definition Model for Word Sense Tagging and Disambiguation,Tracy Lin; Jason S. Chang,,,sighan2003.txt
+2,2003,paper,Utterance Segmentation Using Combined Approach Based on Bi-directional N-gram and Maximum Entropy,Ding Liu; Chengqing Zong,,,sighan2003.txt
+2,2003,paper,Two-Character Chinese Word Extraction Based on Hybrid of Internal and Contextual Measures,Shengfen Luo; Maosong Sun,,,sighan2003.txt
+2,2003,paper,A Bottom-up Merging Algorithm for Chinese Unknown Word Extraction,Wei-Yun Ma; Keh-Jiann Chen,,,sighan2003.txt
+2,2003,paper,The Effect of Rhythm on Structural Disambiguation in Chinese,Honglin Sun; Dan Jurafsky,,,sighan2003.txt
+2,2003,paper,Annotating the Propositions in the Penn Chinese Treebank,Nianwen Xue; Martha Palmer,,,sighan2003.txt
+2,2003,paper,CHINERS: A Chinese Named Entity Recognition System for the Sports Domain,Tianfang Yao; Wei Ding; Gregor Erbach,,,sighan2003.txt
+2,2003,paper,Chinese Lexical Analysis Using Hierarchical Hidden Markov Model,Hua-Ping Zhang; Qun Liu; Xue-Qi Cheng; Hao Zhang; Hong-Kui Yu,,,sighan2003.txt
+2,2003,paper,Modeling of Long Distance Context Dependency in Chinese,GuoDong Zhou,,,sighan2003.txt
+2,2003,paper,"A Chinese Efficient Analyser Integrating Word Segmentation, Part-Of-Speech Tagging, Partial Parsing and Full Parsing",GuoDong Zhou; Jian Su,,,sighan2003.txt
+2,2003,paper,Building a Large Chinese Corpus Annotated with Semantic Dependency,Mingqin Li; Juanzi Li; Zhendong Dong; Zuoying Wang; Dajin Lu,,,sighan2003.txt
+2,2003,paper,News-Oriented Automatic Chinese Keyword Indexing,Sujian Li; Houfeng Wang; Shiwen Yu; Chengsheng Xin,,,sighan2003.txt
+2,2003,paper,Semantic Maps for Word Alignment in Bilingual Parallel Corpora,Qing Ma; Yujie Zhang; Masaki Murata; Hitoshi Isahara,,,sighan2003.txt
+2,2003,paper,Abductive Explanation-based Learning Improves Parsing Accuracy and Efficiency,Oliver Streiter,,,sighan2003.txt
+2,2003,paper,The semantic Knowledge-base of Contemporary Chinese and Its Applications in WSD,Hui Wang; Shiwen Yu,,,sighan2003.txt
+2,2003,paper,Learning Verb-Noun Relations to Improve Parsing,Andi Wu,,,sighan2003.txt
+2,2003,paper,Single Character Chinese Named Entity Recognition,Xiaodan Zhu; Mu Li; Jianfeng Gao; Chang-Ning Huang,,,sighan2003.txt
+2,2003,paper,The First International Chinese Word Segmentation Bakeoff,Richard Sproat; Thomas Emerson,,,sighan2003.txt
+2,2003,paper,Combining Segmenter and Chunker for Chinese Word Segmentation,Masayuki Asahara; Chooi Ling Goh; Xiaojie Wang; Yuji Matsumoto,,,sighan2003.txt
+2,2003,paper,Chinese Word Segmentation Using Minimal Linguistic Knowledge,Aitao Chen,,,sighan2003.txt
+2,2003,paper,Chinese Word Segmentation at Peking University,Huiming Duan; Xiaojing Bai; Baobao Chang; Shiwen Yu,,,sighan2003.txt
+2,2003,paper,A Two-stage Statistical Word Segmentation System for Chinese,Guohong Fu; Kang-Kwong Luke,,,sighan2003.txt
+2,2003,paper,Integrating Ngram Model and Case-based Learning for Chinese Word Segmentation,Chunyu Kit; Zhiming Xu; Jonathan J. Webster,,,sighan2003.txt
+2,2003,paper,A Unicode Based Adaptive Segmentor,Q. Lu; S. T. Chan; R. F. Xu; T. S. Chiu; B. L. Li; S. W. Yu,,,sighan2003.txt
+2,2003,paper,Introduction to CKIP Chinese Word Segmentation System for the First International Chinese Word Segmentation Bakeoff,Wei-Yun Ma; Keh-Jiann Chen,,,sighan2003.txt
+2,2003,paper,Chinese Word Segmentation in MSR-NLP,Andi Wu,,,sighan2003.txt
+2,2003,paper,Chinese Word Segmentation as LMR Tagging,Nianwen Xue; Libin Shen,,,sighan2003.txt
+2,2003,paper,SYSTRAN’s Chinese Word Segmentation,Jin Yang; Jean Senellart; Remi Zajac,,,sighan2003.txt
+2,2003,paper,HHMM-based Chinese Lexical Analyzer ICTCLAS,Hua-Ping Zhang; Hong-Kui Yu; De-Yi Xiong; Qun Liu,,,sighan2003.txt
+2,2003,paper,Chunking-based Chinese Word Tokenization,GuoDong Zhou,,,sighan2003.txt
+3,2004,paper,Segmentation of Chinese Long Sentences Using Commas,Meixun Jin; Mi-Young Kim; Dongil Kim; Jong-Hyeok Lee,,,sighan2004.txt
+3,2004,paper,A Preliminary Study on Probabilistic Models for Chinese Abbreviations,Jing-Shin Chang; Yu-Tso Lai,,,sighan2004.txt
+3,2004,paper,Document Re-ranking based on Global and Local Terms,Lingpeng Yang; DongHong Ji; Li Tang,,,sighan2004.txt
+3,2004,paper,Adaptive Compression-based Approach for Chinese Pinyin Input,JinHu Huang; David Powers,,,sighan2004.txt
+3,2004,paper,An Enhanced Model for Chinese Word Segmentation and Part-of-Speech Tagging,Feng Jiang; Hui Liu; Yuquan Chen; Ruzhan Lu,,,sighan2004.txt
+3,2004,paper,Character-Sense Association and Compounding Template Similarity: Automatic Semantic Classification of Chinese Compounds,Chao-Jan Chen,,,sighan2004.txt
+3,2004,paper,Chinese Chunking with Another Type of Spec,Hongqiao Li; Chang-Ning Huang; Jianfeng Gao; Xiaozhong Fan,,,sighan2004.txt
+3,2004,paper,Combining Neural Networks and Statistics for Chinese Word Sense Disambiguation,Zhimao Lu; Ting Liu; Sheng Li,,,sighan2004.txt
+3,2004,paper,Chinese Word Segmentation by Classification of Characters,Chooi Ling Goh; Masayuki Asahara; Yuji Matsumoto,,,sighan2004.txt
+3,2004,paper,Automated Alignment and Extraction of Bilingual Domain Ontology for Medical Domain Web Search,Jui-Feng Yeh; Chung-Hsien Wu; Ming-Jun Chen; Liang-Chih Yu,,,sighan2004.txt
+3,2004,paper,A Statistical Model for Hangeul-Hanja Conversion in Terminology Domain,Jin-Xia Huang; Sun-Mee Bae; Key-sun Choi,,,sighan2004.txt
+3,2004,paper,Chinese Term Extraction from Web Pages Based on Compound Term Productivity,Hiroshi Nakagawa; Hiroyuki Kojima; Akira Maeda,,,sighan2004.txt
+3,2004,paper,Using Synonym Relations in Chinese Collocation Extraction,Wanyin Li; Qin Lu; Ruifeng Xu,,,sighan2004.txt
+3,2004,paper,The Construction of A Chinese Shallow Treebank,Ruifeng Xu; Qin Lu; Yin Li; Wanyin Li,,,sighan2004.txt
+3,2004,paper,Combining Prosodic and Text Features for Segmentation of Mandarin Broadcast News,Gina-Anne Levow,,,sighan2004.txt
+3,2004,paper,Automatic Semantic Role Assignment for a Tree Structure,Jia-Ming You; Keh-Jiann Chen,,,sighan2004.txt
+3,2004,paper,A Large-Scale Semantic Structure for Chinese Sentences,Li Tang; DongHong Ji; Lingpeng Yang,,,sighan2004.txt
+3,2004,paper,Do We Need Chinese Word Segmentation for Statistical Machine Translation?,Jia Xu; Richard Zens; Hermann Ney,,,sighan2004.txt
+3,2004,paper,A Semi-Supervised Approach to Build Annotated Corpus for Chinese Named Entity Recognition,Xiaoshan Fang; Jianfeng Gao; Huanye Sheng,,,sighan2004.txt
+3,2004,paper,A New Chinese Natural Language Understanding Architecture Based on Multilayer Search Mechanism,Wanxiang Che; Ting Liu; Sheng Li,,,sighan2004.txt
+3,2004,paper,Aligning Bilingual Corpora Using Sentences Location Information,Weigang Li; Ting Liu; Zhen Wang; Sheng Li,,,sighan2004.txt
+3,2004,paper,An Integrated Method for Chinese Unknown Word Extraction,Zhiyong Luo; Rou Song,,,sighan2004.txt
+4,2006,paper,Improving Context Vector Models by Feature Clustering for Automatic Thesaurus Construction,Jia-Ming You; Keh-Jiann Chen,,,sighan2006.txt
+4,2006,paper,Regional Variation of Domain-Specific Lexical Items: Toward a Pan-Chinese Lexical Resource,Olivia O.Y. Kwong; Benjamin K. T’sou,,,sighan2006.txt
+4,2006,paper,Mining Atomic Chinese Abbreviation Pairs: A Probabilistic Model for Single Character Word Recovery,Jing-Shin Chang; Wei-Lun Teng,,,sighan2006.txt
+4,2006,paper,"Features, Bagging, and System Combination for the Chinese POS Tagging Task",Fei Xia; Lap Cheung,,,sighan2006.txt
+4,2006,paper,Semantic Analysis of Chinese Garden-Path Sentences,Yaohong Jin,,,sighan2006.txt
+4,2006,paper,A Clustering Approach for Unsupervised Chinese Coreference Resolution,Chi-shing Wang; Grace Ngai,,,sighan2006.txt
+4,2006,paper,Latent Features in Automatic Tense Translation between Chinese and English,Yang Ye; Victoria Li Fossum; Steven Abney,,,sighan2006.txt
+4,2006,paper,Cluster-Based Language Model for Sentence Retrieval in Chinese Question Answering,Youzheng Wu; Jun Zhao; Bo Xu,,,sighan2006.txt
+4,2006,paper,The Role of Lexical Resources in CJK Natural Language Processing,Jack Halpern,,,sighan2006.txt
+4,2006,paper,Hybrid Models for Chinese Named Entity Recognition,Lishuang Li; Tingting Mao; Degen Huang; Yuansheng Yang,,,sighan2006.txt
+4,2006,paper,Realization of the Chinese BA-construction in an English-Chinese Machine Translation System,Xiaohong Wu; Sylviane Cardey; Peter Greenfield,,,sighan2006.txt
+4,2006,paper,A Hybrid Approach to Chinese Base Noun Phrase Chunking,Fang Xu; Chengqing Zong; Jun Zhao,,,sighan2006.txt
+4,2006,paper,A SVM-Based Model for Chinese Functional Chunk Parsing,Yingze Zhao; Qiang Zhou,,,sighan2006.txt
+4,2006,paper,Broadcast Audio and Video Bimodal Corpus Exploitation and Application,Yu Zou; Min Hou; Yudong Chen; Fengguo Hu; Li Fu,,,sighan2006.txt
+4,2006,paper,The Third International Chinese Language Processing Bakeoff: Word Segmentation and Named Entity Recognition,Gina-Anne Levow,,,sighan2006.txt
+4,2006,paper,Chinese Named Entity Recognition with Conditional Random Fields,Wenliang Chen; Yujie Zhang; Hitoshi Isahara,,,sighan2006.txt
+4,2006,paper,France Telecom R&D Beijing Word Segmenter for Sighan Bakeoff 2006,Wu Liu; Heng Li; Yuan Dong; Nan He; Haitao Luo; Haila Wang,,,sighan2006.txt
+4,2006,paper,Voting between Dictionary-Based and Subword Tagging Models for Chinese Word Segmentation,Dong Song; Anoop Sarkar,,,sighan2006.txt
+4,2006,paper,BMM-Based Chinese Word Segmentor with Word Support Model for the SIGHAN Bakeoff 2006,Jia-Lin Tsai,,,sighan2006.txt
+4,2006,paper,On Closed Task of Chinese Word Segmentation: An Improved CRF Model Coupled with Character Clustering and Automatically Generated Template Matching,Richard Tzong-Han Tsai; Hsieh-Chuan Hung; Cheng-Lung Sung; Hong-Jie Dai; Wen-Lian Hsu,,,sighan2006.txt
+4,2006,paper,Chinese Word Segmentation with Maximum Entropy and N-gram Language Model,Xinhao Wang; Xiaojun Lin; Dianhai Yu; Hao Tian; Xihong Wu,,,sighan2006.txt
+4,2006,paper,On Using Ensemble Methods for Chinese Named Entity Recognition,Chia-Wei Wu; Shyh-Yi Jan; Richard Tzong-Han Tsai; Wen-Lian Hsu,,,sighan2006.txt
+4,2006,paper,Chinese Word Segmentation and Named Entity Recognition by Character Tagging,Kun Yu; Sadao Kurohashi; Hao Liu; Toshiaki Nakazawa,,,sighan2006.txt
+4,2006,paper,Boosting for Chinese Named Entity Recognition,Xiaofeng Yu; Marine Carpuat; Dekai Wu,,,sighan2006.txt
+4,2006,paper,Chinese Word Segmentation and Named Entity Recognition Based on a Context-Dependent Mutual Information Independence Model,Min Zhang; GuoDong Zhou; Lingpeng Yang; DongHong Ji,,,sighan2006.txt
+4,2006,paper,Word Segmentation and Named Entity Recognition for SIGHAN Bakeoff3,Suxiang Zhang; Ying Qin; Juan Wen; Xiaojie Wang,,,sighan2006.txt
+4,2006,paper,An Improved Chinese Word Segmentation System with Conditional Random Field,Hai Zhao; Chang-Ning Huang; Mu Li,,,sighan2006.txt
+4,2006,paper,Chinese Word Segmentation Using Various Dictionaries,Guo-Wei Bian,,,sighan2006.txt
+4,2006,paper,Character Language Models for Chinese Word Segmentation and Named Entity Recognition,Bob Carpenter,,,sighan2006.txt
+4,2006,paper,Chinese Named Entity Recognition with Conditional Probabilistic Models,Aitao Chen; Fuchun Peng; Roy Shan; Gordon Sun,,,sighan2006.txt
+4,2006,paper,POC-NLW Template for Chinese Word Segmentation,Bo Chen; Weiran Xu; Tao Peng; Jun Guo,,,sighan2006.txt
+4,2006,paper,Chinese Word Segmentation and Named Entity Recognition Based on Conditional Random Fields Models,Yuanyong Feng; Le Sun; Yuanhua Lv,,,sighan2006.txt
+4,2006,paper,Maximum Entropy Word Segmentation of Chinese Text,Aaron J. Jacobs; Yuk Wah Wong,,,sighan2006.txt
+4,2006,paper,A Pragmatic Chinese Word Segmentation System,Wei Jiang; Yi Guan; Xiao-Long Wang,,,sighan2006.txt
+4,2006,paper,NetEase Automatic Chinese Word Segmentation,Xin Li; Shuaixiang Dai,,,sighan2006.txt
+4,2006,paper,N-gram Based Two-Step Algorithm for Word Segmentation,Dong-Hee Lim; Kyu-Baek Hwang; Seung-Shik Kang,,,sighan2006.txt
+4,2006,paper,Chinese Word Segmentation Based on an Approach of Maximum Entropy Modeling,Yan Song; Jiaqing Guo; Dongfeng Cai,,,sighan2006.txt
+4,2006,paper,Using Part-of-Speech Reranking to Improve Chinese Word Segmentation,Mengqiu Wang; Yanxin Shi,,,sighan2006.txt
+4,2006,paper,Description of the NCU Chinese Word Segmentation and Named Entity Recognition System for SIGHAN Bakeoff 2006,Yu-Chieh Wu; Jie-Chi Yang; Qian-Xiang Lin,,,sighan2006.txt
+4,2006,paper,Chinese Named Entity Recognition with a Multi-Phase Model,Junsheng Zhou; Liang He; Xinyu Dai; Jiajun Chen,,,sighan2006.txt
+4,2006,paper,Designing Special Post-Processing Rules for SVM-Based Chinese Word Segmentation,Muhua Zhu; Yilin Wang; Zhenxing Wang; Huizhen Wang; Jingbo Zhu,,,sighan2006.txt
+4,2006,session,Organizers,,,,sighan2006.txt
+4,2006,talk,Organizing committee,Hwee Tou Ng (organizer); Olivia O.Y. Kwong (organizer),Organizers,,sighan2006.txt
+5,2015,paper,Sequential Annotation and Chunking of Chinese Discourse Structure,Frances Yung; Kevin Duh; Yuji Matsumoto,,,sighan2015.txt
+5,2015,paper,Create a Manual Chinese Word Segmentation Dataset Using Crowdsourcing Method,Shichang Wang; Chu-Ren Huang; Yao Yao; Angel Chan,,,sighan2015.txt
+5,2015,paper,Chinese Named Entity Recognition with Graph-based Semi-supervised Learning Model,Aaron Li-Feng Han; Xiaodong Zeng; Derek F. Wong; Lidia S. Chao,,,sighan2015.txt
+5,2015,paper,Sentence selection for automatic scoring of Mandarin proficiency,Jiahong Yuan; Xiaoying Xu; Wei Lai; Weiping Ye; Xinru Zhao; Mark Liberman,,,sighan2015.txt
+5,2015,paper,ACBiMA: Advanced Chinese Bi-Character Word Morphological Analyzer,Ting-Hao Huang; Yun-Nung Chen; Lingpeng Kong,,,sighan2015.txt
+5,2015,paper,Introduction to SIGHAN 2015 Bake-off for Chinese Spelling Check,Yuen-Hsien Tseng; Lung-Hao Lee; Li-Ping Chang; Hsin-Hsi Chen,,,sighan2015.txt
+5,2015,paper,HANSpeller++: A Unified Framework for Chinese Spelling Correction,Shuiyuan Zhang; Jinhua Xiong; Jianpeng Hou; Qiao Zhang; Xue-Qi Cheng,,,sighan2015.txt
+5,2015,paper,Word Vector/Conditional Random Field-based Chinese Spelling Error Detection for SIGHAN-2015 Evaluation,Yih-Ru Wang; Yuan-Fu Liao,,,sighan2015.txt
+5,2015,paper,Introduction to a Proofreading Tool for Chinese Spelling Check Task of SIGHAN-8,Tao-Hsing Chang; Hsueh-Chih Chen; Cheng-Han Yang,,,sighan2015.txt
+5,2015,paper,Overview of Topic-based Chinese Message Polarity Classification in SIGHAN 2015,Xiangwen Liao; Binyang Li; Liheng Xu,,,sighan2015.txt
+5,2015,paper,A Joint Model for Chinese Microblog Sentiment Analysis,Yuhui Cao; Zhao Chen; Ruifeng Xu; Tao Chen; Lin Gui,,,sighan2015.txt
+5,2015,paper,Learning Salient Samples and Distributed Representations for Topic-Based Chinese Message Polarity Classification,Xin Kang; Yunong Wu; Zhifei Zhang,,,sighan2015.txt
+5,2015,paper,An combined sentiment classification system for SIGHAN-8,Qiuchi Li; Qiyu Zhi; Miao Li,,,sighan2015.txt
+5,2015,paper,Linguistic Knowledge-driven Approach to Chinese Comparative Elements Extraction,MinJun Park; Yulin Yuan,,,sighan2015.txt
+5,2015,paper,A CRF Method of Identifying Prepositional Phrases in Chinese Patent Texts,Hongzheng Li; Yaohong Jin,,,sighan2015.txt
+5,2015,paper,Emotion in Code-switching Texts: Corpus Construction and Analysis,Sophia Lee; Zhongqing Wang,,,sighan2015.txt
+5,2015,paper,"Chinese in the Grammatical Framework: Grammar, Translation, and Other Applications Anonymous",Aarne Ranta; Yan Tian; Haiyan Qiao,,,sighan2015.txt
+5,2015,paper,KWB: An Automated Quick News System for Chinese Readers,Yiqi Bai; Wenjing Yang; Hao Zhang; Jingwen Wang; Ming Jia; Roland Tong; Jie Wang,,,sighan2015.txt
+5,2015,paper,Chinese Semantic Role Labeling using High-quality Syntactic Knowledge,Gongye Jin; Daisuke Kawahara; Sadao Kurohashi,,,sighan2015.txt
+5,2015,paper,Chinese Spelling Check System Based on N-gram Model,Weijian Xie; Peijie Huang; Xinrui Zhang; Kaiduo Hong; Qiang Huang; Bingzhou Chen; Lei Huang,,,sighan2015.txt
+5,2015,paper,NTOU Chinese Spelling Check System in Sighan-8 Bake-off,Wei-Cheng Chu; Chuan-Jie Lin,,,sighan2015.txt
+5,2015,paper,Topic-Based Chinese Message Sentiment Analysis: A Multilayered Analysis System,Hongjie Li; Zhongqian Sun; Wei Yang,,,sighan2015.txt
+5,2015,paper,Rule-Based Weibo Messages Sentiment Polarity Classification towards Given Topics,Hongzhao Zhou; Yonglin Teng; Min Hou; Wei He; Hongtao Zhu; Xiaolin Zhu; Yanfei Mu,,,sighan2015.txt
+5,2015,paper,Topic-Based Chinese Message Polarity Classification System at SIGHAN8-Task2,Chun Liao; Chong Feng; Sen Yang; Heyan Huang,,,sighan2015.txt
+5,2015,paper,CT-SPA: Text sentiment polarity prediction model using semi-automatically expanded sentiment lexicon,Tao-Hsing Chang; Ming-Jhih Lin; Chun-Hsien Chen; Shao-Yu Wang,,,sighan2015.txt
+5,2015,paper,Chinese Microblogs Sentiment Classification using Maximum Entropy,Dashu Ye; Peijie Huang; Kaiduo Hong; Zhuoying Tang; Weijian Xie; Guilong Zhou,,,sighan2015.txt
+5,2015,paper,NDMSCS: A Topic-Based Chinese Microblog Polarity Classification System,Yang Wang; Yaqi Wang; Shi Feng; Daling Wang; Yifei Zhang,,,sighan2015.txt
+5,2015,paper,NEUDM: A System for Topic-Based Message Polarity Classification,Yaqi Wang; Shi Feng; Daling Wang; Yifei Zhang,,,sighan2015.txt
+5,2015,session,Organizers,,,,sighan2015.txt
+5,2015,talk,Organizing committee,Liang-Chih Yu (organizer); Zhifang Sui (organizer); Yue Zhang (organizer); Vincent Ng (organizer),Organizers,,sighan2015.txt
+6,2024,paper,Automatic Quote Attribution in Chinese Literary Works,Xingxing Yang; Yu Wang,,,sighan2024.txt
+6,2024,paper,TeleChat: An Open-source Billingual Large Language Model,Zihan Wang; XinZhang Liu; Shixuan Liu; Yitong Yao; Yunyao Huang; Mengxiang Li; Zhongjiang He; Yongxian Li; Luwen Pu; Huinan Xu; Chao Wang; Shuangyong Song,,,sighan2024.txt
+6,2024,paper,Few-shot Question Generation for Reading Comprehension,Yin Poon; John Sie Yuen Lee; Yu Yan Lam; Wing Lam Suen; Elsie Li Chen Ong; Samuel Kai Wah Chu,,,sighan2024.txt
+6,2024,paper,Adversarial Learning for Multi-Lingual Entity Linking,Bingbing Wang; Bin Liang; Zhixin Bai; Yongzhuo Ma,,,sighan2024.txt
+6,2024,paper,Incremental pre-training from smaller language models,Han Zhang; Hui Wang; Ruifeng Xu,,,sighan2024.txt
+6,2024,paper,"Holistic Exploration on Universal Decompositional Semantic Parsing: Architecture, Data Augmentation, and LLM Paradigm",Hexuan Deng; Xin Zhang; Meishan Zhang; Xuebo Liu; Min Zhang,,,sighan2024.txt
+6,2024,paper,Who Responded to Whom: The Joint Effects of Latent Topics and Discourse in Conversation Structure,Lu Ji; Lei Chen; Jing Li; Zhongyu Wei; Qi Zhang; Xuanjing Huang,,,sighan2024.txt
+6,2024,paper,Cantonese Natural Language Processing in the Transformers Era,Rong Xiang; Ming Liao; Jing Li,,,sighan2024.txt
+6,2024,paper,Auto-ACE: An Automatic Answer Correctness Evaluation Method for Conversational Question Answering,Zhixin Bai; Bingbing Wang; Bin Liang; Ruifeng Xu,,,sighan2024.txt
+6,2024,paper,TMAK-Plus at SIGHAN-2024 dimABSA Task: Multi-Agent Collaboration for Transparent and Rational Sentiment Analysis,Xin Kang; Zhifei Zhang; Jiazheng Zhou; Yunong Wu; Xuefeng Shi; Kazuyuki Matsumoto,,,sighan2024.txt
+6,2024,paper,YNU-HPCC at SIGHAN-2024 dimABSA Task: Using PLMs with a Joint Learning Strategy for Dimensional Intensity Prediction,Zehui Wang; You Zhang; Jin Wang; Dan Xu; Xuejie Zhang,,,sighan2024.txt
+6,2024,paper,CCIIPLab at SIGHAN-2024 dimABSA Task: Contrastive Learning-Enhanced Span-based Framework for Chinese Dimensional Aspect-Based Sentiment Analysis,Zeliang Tong; Wei Wei,,,sighan2024.txt
+6,2024,paper,ZZU-NLP at SIGHAN-2024 dimABSA Task: Aspect-Based Sentiment Analysis with Coarse-to-Fine In-context Learning,Senbin Zhu; Hanjie Zhao; Xingren Wang; Shanhong Liu; Yuxiang Jia; Hongying Zan,,,sighan2024.txt
+6,2024,paper,JN-NLP at SIGHAN-2024 dimABSA Task: Extraction of Sentiment Intensity Quadruples Based on Paraphrase Generation,Yunfan Jiang; Tianci Liu; Hengyang Lu,,,sighan2024.txt
+6,2024,paper,DS-Group at SIGHAN-2024 dimABSA Task: Constructing In-context Learning Structure for Dimensional Aspect-Based Sentiment Analysis,Ling-ang Meng; Tianyu Zhao; Dawei Song,,,sighan2024.txt
+6,2024,paper,Fine-tuning after Prompting: an Explainable Way for Classification,Zezhong Wang; Luyao Ye; Hongru Wang; Boyang Xue; Yiming Du; Bin Liang; Kam-Fai Wong,,,sighan2024.txt
+6,2024,paper,CausalBench: A Comprehensive Benchmark for Evaluating Causal Reasoning Capabilities of Large Language Models,Zeyu Wang,,,sighan2024.txt
+6,2024,paper,"PerLTQA: A Personal Long-Term Memory Dataset for Memory Classification, Retrieval, and Fusion in Question Answering",Yiming Du; Hongru Wang; Zhengyi Zhao; Bin Liang; Baojun Wang; Wanjun Zhong; Zezhong Wang; Kam-Fai Wong,,,sighan2024.txt
+6,2024,paper,Overview of the SIGHAN 2024 shared task for Chinese dimensional aspect-based sentiment analysis,Lung-Hao Lee; Liang-Chih Yu; Suge Wang; Jian Liao,,,sighan2024.txt
+6,2024,paper,HITSZ-HLT at SIGHAN-2024 dimABSA Task: Integrating BERT and LLM for Chinese Dimensional Aspect-Based Sentiment Analysis,Hongling Xu; Delong Zhang; Yice Zhang; Ruifeng Xu,,,sighan2024.txt
+6,2024,session,Organizers,,,,sighan2024.txt
+6,2024,talk,Organizing committee,Kam-Fai Wong (organizer); Min Zhang (organizer); Ruifeng Xu (organizer); Jing Li (organizer); Zhongyu Wei (organizer); Lin Gui (organizer); Bin Liang (organizer); Runcong Zhao (organizer),Organizers,,sighan2024.txt

@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,AllenNLP: A Deep Semantic Natural Language Processing Platform,Matt Gardner; Joel Grus; Mark Neumann; Oyvind Tafjord; Pradeep Dasigi; Nelson F. Liu; Matthew Peters; Michael Schmitz; Luke Zettlemoyer,,,nlposs2018.txt
+1,2018,paper,Stop Word Lists in Free Open-source Software Packages,Joel Nothman; Hanmin Qin; Roman Yurchak,,,nlposs2018.txt
+1,2018,paper,"Texar: A Modularized, Versatile, and Extensible Toolbox for Text Generation",Zhiting Hu; Zichao Yang; Tiancheng Zhao; Haoran Shi; Junxian He; Di Wang; Xuezhe Ma; Zhengzhong Liu; Xiaodan Liang; Lianhui Qin; Devendra Singh Chaplot; Bowen Tan; Xingjiang Yu; Eric Xing,,,nlposs2018.txt
+1,2018,paper,The ACL Anthology: Current State and Future Directions,Daniel Gildea; Min-Yen Kan; Nitin Madnani; Christoph Teichmann; Martín Villalba,,,nlposs2018.txt
+1,2018,paper,The risk of sub-optimal use of Open Source NLP Software: UKB is inadvertently state-of-the-art in knowledge-based WSD,Eneko Agirre; Oier López de Lacalle; Aitor Soroa,,,nlposs2018.txt
+1,2018,paper,"Baseline: A Library for Rapid Modeling, Experimentation and Development of Deep Learning Algorithms targeting NLP",Daniel Pressel; Sagnik Ray Choudhury; Brian Lester; Yanjie Zhao; Matt Barta,,,nlposs2018.txt
+1,2018,paper,OpenSeq2Seq: Extensible Toolkit for Distributed and Mixed Precision Training of Sequence-to-Sequence Models,Oleksii Kuchaiev; Boris Ginsburg; Igor Gitman; Vitaly Lavrukhin; Carl Case; Paulius Micikevicius,,,nlposs2018.txt
+1,2018,paper,Integrating Multiple NLP Technologies into an Open-source Platform for Multilingual Media Monitoring,Ulrich Germann; Renārs Liepins; Didzis Gosko; Guntis Barzdins,,,nlposs2018.txt
+1,2018,paper,The Annotated Transformer,Alexander Rush,,,nlposs2018.txt
+1,2018,session,Organizers,,,,nlposs2018.txt
+1,2018,talk,Organizing committee,Eunjeong L. Park (organizer); Masato Hagiwara (organizer); Dmitrijs Milajevs (organizer); Liling Tan (organizer),Organizers,,nlposs2018.txt

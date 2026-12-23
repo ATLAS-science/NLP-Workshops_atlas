@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,CORD-19: The COVID-19 Open Research Dataset,Lucy Lu Wang; Kyle Lo; Yoganand Chandrasekhar; Russell Reas; Jiangjiang Yang; Doug Burdick; Darrin Eide; Kathryn Funk; Yannis Katsis; Rodney Michael Kinney; Yunyao Li; Ziyang Liu; William Merrill; Paul Mooney; Dewey A. Murdick; Devvret Rishi; Jerry Sheehan; Zhihong Shen; Brandon Stilson; Alex D. Wade; Kuansan Wang; Nancy Xin Ru Wang; Christopher Wilhelm; Boya Xie; Douglas M. Raymond; Daniel S. Weld; Oren Etzioni; Sebastian Kohlmeier,,,nlpcovid2020.txt
+1,2020,paper,Rapidly Deploying a Neural Search Engine for the COVID-19 Open Research Dataset,Edwin Zhang; Nikhil Gupta; Rodrigo Nogueira; Kyunghyun Cho; Jimmy Lin,,,nlpcovid2020.txt
+1,2020,paper,Document Classification for COVID-19 Literature,Bernal Jiménez Gutiérrez; Juncheng Zeng; Dongdong Zhang; Ping Zhang; Yu Su,,,nlpcovid2020.txt
+1,2020,paper,Enabling Low-Resource Transfer Learning across COVID-19 Corpora by Combining Event-Extraction and Co-Training,Alexander Spangher; Nanyun Peng; Jonathan May; Emilio Ferrara,,,nlpcovid2020.txt
+1,2020,paper,Self-supervised context-aware COVID-19 document exploration through atlas grounding,Dusan Grujicic; Gorjan Radevski; Tinne Tuytelaars; Matthew Blaschko,,,nlpcovid2020.txt
+1,2020,paper,"CODA-19: Using a Non-Expert Crowd to Annotate Research Aspects on 10,000+ Abstracts in the COVID-19 Open Research Dataset",Ting-Hao Kenneth Huang; Chieh-Yang Huang; Chien-Kuang Cornelia Ding; Yen-Chia Hsu; C. Lee Giles,,,nlpcovid2020.txt
+1,2020,paper,Information Retrieval and Extraction on COVID-19 Clinical Articles Using Graph Community Detection and Bio-BERT Embeddings,Debasmita Das; Yatin Katyal; Janu Verma; Shashank Dubey; AakashDeep Singh; Kushagra Agarwal; Sourojit Bhaduri; RajeshKumar Ranjan,,,nlpcovid2020.txt
+1,2020,paper,What Are People Asking About COVID-19? A Question Classification Dataset,Jerry Wei; Chengyu Huang; Soroush Vosoughi; Jason Wei,,,nlpcovid2020.txt
+1,2020,paper,Jennifer for COVID-19: An NLP-Powered Chatbot Built for the People and by the People to Combat Misinformation,Yunyao Li; Tyrone Grandison; Patricia Silveyra; Ali Douraghy; Xinyu Guan; Thomas Kieselbach; Chengkai Li; Haiqi Zhang,,,nlpcovid2020.txt
+1,2020,paper,A Natural Language Processing System for National COVID-19 Surveillance in the US Department of Veterans Affairs,Alec Chapman; Kelly Peterson; Augie Turano; Tamára Box; Katherine Wallace; Makoto Jones,,,nlpcovid2020.txt
+1,2020,paper,Measuring Emotions in the COVID-19 Real World Worry Dataset,Bennett Kleinberg; Isabelle van der Vegt; Maximilian Mozes,,,nlpcovid2020.txt
+1,2020,paper,Estimating the effect of COVID-19 on mental health: Linguistic indicators of depression during a global pandemic,JT Wolohan,,,nlpcovid2020.txt
+1,2020,paper,Exploration of Gender Differences in COVID-19 Discourse on Reddit,Jai Aggarwal; Ella Rabinovich; Suzanne Stevenson,,,nlpcovid2020.txt
+1,2020,paper,Cross-language sentiment analysis of European Twitter messages during the COVID-19 pandemic,Anna Kruspe; Matthias Häberle; Iona Kuhn; Xiao Xiang Zhu,,,nlpcovid2020.txt
+1,2020,paper,Cross-lingual Transfer Learning for COVID-19 Outbreak Alignment,Sharon Levy; William Yang Wang,,,nlpcovid2020.txt
+1,2020,paper,COVID-19 and Arabic Twitter: How can Arab World Governments and Public Health Organizations Learn from Social Media?,Lama Alsudias; Paul Rayson,,,nlpcovid2020.txt
+1,2020,paper,NLP-based Feature Extraction for the Detection of COVID-19 Misinformation Videos on YouTube,Juan Carlos Medina Serrano; Orestis Papakyriakopoulos; Simon Hegelich,,,nlpcovid2020.txt
+1,2020,paper,COVID-QA: A Question Answering Dataset for COVID-19,Timo Möller; Anthony Reina; Raghavan Jayakumar; Malte Pietsch,,,nlpcovid2020.txt
+1,2020,session,Organizers,,,,nlpcovid2020.txt
+1,2020,talk,Organizing committee,Karin Verspoor (organizer); Kevin Bretonnel Cohen (organizer); Mark Dredze (organizer); Emilio Ferrara (organizer); Jonathan May (organizer); Robert Munro (organizer); Cecile Paris (organizer); Byron Wallace (organizer),Organizers,,nlpcovid2020.txt

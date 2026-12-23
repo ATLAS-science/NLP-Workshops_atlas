@@ -1,0 +1,29 @@
+# RepL4NLP 2020, held with ACL 2020
+# source: https://aclanthology.org/volumes/2020.repl4nlp-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Zero-Resource Cross-Domain Named Entity Recognition | Zihan Liu {Zihan Liu Dblpegxjcdbyb}; Genta Indra Winata {Genta Indra Winata Dblpcbcxgdbi}; Pascale Fung {Pascale Fung Dblpcjxebih}
+Encodings of Source Syntax: Similarities in NMT Representations Across Target Languages | Tyler A. Chang {Tyler A. Chang Dblpcgfxgbaf}; Anna Rafferty {Anna Rafferty Dblpcgxgjde}
+Learning Probabilistic Sentence Representations from Paraphrases | Mingda Chen {Mingda Chen Dblpccaxcaad}; Kevin Gimpel {Kevin Gimpel Dblpehxbcfc}
+Word Embeddings as Tuples of Feature Probabilities | Siddharth Bhat {Siddharth Bhat Dblpcaixbjae}; Alok Debnath {Alok Debnath Dblpcecxhbci}; Souvik Banerjee {Souvik Banerjee Dblpefxccih}; Manish Shrivastava {Manish Shrivastava Dblpgfxdiib}
+Compositionality and Capacity in Emergent Languages | Abhinav Gupta {Abhinav Gupta Dblpdgxhaceyc}; Cinjon Resnick {Cinjon Resnick Dblpbjjxbjdf}; Jakob Foerster {Jakob Foerster Dblpbhgxfajf}; Andrew Dai {Andrew Dai Dblpfjxjhdg}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}
+Learning Geometric Word Meta-Embeddings | Pratik Jawanpuria {Pratik Jawanpuria Dblpdcxjieb}; Satya Dev N T V {Satya Dev N T V Dblpcgdxdaje}; Anoop Kunchukuttan {Anoop Kunchukuttan Dblpbcgxigdb}; Bamdev Mishra {Bamdev Mishra Dblpbddxicjb}
+Improving Bilingual Lexicon Induction with Unsupervised Post-Processing of Monolingual Word Vector Spaces | Ivan Vulić {Ivan Vulić Dblphhxjhgi}; Anna Korhonen {Anna Korhonen Dblpbexgfdc}; Goran Glavaš {Goran Glavaš Dblpfaxbbafj}
+Adversarial Training for Commonsense Inference | Lis Pereira {Lis Pereira Dblpbdgxihec}; Xiaodong Liu {Xiaodong Liu Dblpgfxgccyd}; Fei Cheng {Fei Cheng Dblpagxffjbyc}; Masayuki Asahara {Masayuki Asahara Dblpccxfcej}; Ichiro Kobayashi {Ichiro Kobayashi Dblpdixcehjyb}
+Evaluating Natural Alpha Embeddings on Intrinsic and Extrinsic Tasks | Riccardo Volpi {Riccardo Volpi Dblpbjexcehi}; Luigi Malagò {Luigi Malagò Dblpdixcbgf}
+Exploring the Limits of Simple Learners in Knowledge Distillation for Document Classification with DocBERT | Ashutosh Adhikari {Ashutosh Adhikari Dblpcdaxdhhc}; Achyudh Ram {Achyudh Ram Dblpccaxiehf}; Raphael Tang {Raphael Tang Dblpcahxhgie}; William L. Hamilton {William L. Hamilton Dblpbdhxddbe}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+Joint Training with Semantic Role Labeling for Better Generalization in Natural Language Inference | Cemil Cengiz {Cemil Cengiz Dblpcegxacjc}; Deniz Yuret {Deniz Yuret Dblpiexebga}
+A Metric Learning Approach to Misogyny Categorization | Juan Manuel Coria {Juan Manuel Coria Dblpcfcxfhhj}; Sahar Ghannay {Sahar Ghannay Dblpbhbxbbaj}; Sophie Rosset {Sophie Rosset Dblpeaxdaai}; Hervé Bredin {Hervé Bredin Dblpfjxebbg}
+On the Choice of Auxiliary Languages for Improved Sequence Tagging | Lukas Lange {Lukas Lange Dblpcbjxfcii}; Heike Adel {Heike Adel Dblpbdcxgjia}; Jannik Strötgen {Jannik Strötgen Dblpcixifba}
+Adversarial Alignment of Multilingual Models for Extracting Temporal Expressions from Text | Lukas Lange {Lukas Lange Dblpcbjxfcii}; Anastasiia Iurshina {Anastasiia Iurshina Dblpcgfxgbia}; Heike Adel {Heike Adel Dblpbdcxgjia}; Jannik Strötgen {Jannik Strötgen Dblpcixifba}
+Contextual and Non-Contextual Word Embeddings: an in-depth Linguistic Investigation | Alessio Miaschi {Alessio Miaschi Dblpcefxjhga}; Felice Dell’Orletta {Felice Dell’Orletta Dblpdexibbe}
+Are All Languages Created Equal in Multilingual BERT? | Shijie Wu {Shijie Wu Dblpccfxhicc}; Mark Dredze {Mark Dredze Dblpdbxfegi}
+Staying True to Your Word: (How) Can Attention Become Explanation? | Martin Tutek {Martin Tutek Dblpbigxhahj}; Jan Snajder {Jan Snajder Dblpdexfeae}
+Compressing BERT: Studying the Effects of Weight Pruning on Transfer Learning | Mitchell Gordon {Mitchell Gordon Dblpcffxffed}; Kevin Duh {Kevin Duh Dblpfixdcbh}; Nicholas Andrews {Nicholas Andrews Dblpafxbbeh}
+On Dimensional Linguistic Properties of the Word Embedding Space | Vikas Raunak {Vikas Raunak Dblpcafxcdii}; Vaibhav Kumar {Vaibhav Kumar Dblpgexhfdf}; Vivek Gupta {Vivek Gupta Dblphbxfddcyb}; Florian Metze {Florian Metze Dblpcgxbgfc}
+A Cross-Task Analysis of Text Span Representations | Shubham Toshniwal {Shubham Toshniwal Dblpbgaxedac}; Haoyue Shi {Haoyue Shi Dblpbjexcfbc}; Bowen Shi {Bowen Shi Dblpbgjxdbgayc}; Lingyu Gao {Lingyu Gao Dblpcghxcafiyb}; Karen Livescu {Karen Livescu Dblpfbxcege}; Kevin Gimpel {Kevin Gimpel Dblpehxbcfc}
+Enhancing Transformer with Sememe Knowledge | Yuhui Zhang {Yuhui Zhang Dblphhxbgda}; Chenghao Yang {Chenghao Yang Dblpccjxebhjyb}; Zhengping Zhou {Zhengping Zhou Dblpbiexcjad}; Zhiyuan Liu {Zhiyuan Liu Dblpfdxdcefyb}
+Evaluating Compositionality of Sentence Representation Models | Hanoz Bhathena {Hanoz Bhathena Dblpcgixeech}; Angelica Willis {Angelica Willis Dblpbiaxbdha}; Nathan Dass {Nathan Dass Dblpccbxbfgf}
+Supertagging with CCG primitives | Aditya Bhargava {Aditya Bhargava Dblpajxibfj}; Gerald Penn {Gerald Penn Dblpdhxbfdb}
+What’s in a Name? Are BERT Named Entity Representations just as Good for any other Name? | Sriram Balasubramanian {Sriram Balasubramanian Dblpddxggg}; Naman Jain {Naman Jain Dblpbebxfhbj}; Gaurav Jindal {Gaurav Jindal Dblpccxebjd}; Abhijeet Awasthi {Abhijeet Awasthi Dblpcddxibge}; Sunita Sarawagi {Sunita Sarawagi Dblpsxsunitasarawagi}
+@session Organizers |
+@talk Organizing committee | Spandana Gella {Spandana Gella Dblpbegxdjgi} [organizer]; Johannes Welbl {Johannes Welbl Dblpbfaxdcje} [organizer]; Marek Rei {Marek Rei Dblpbdgxjcdd} [organizer]; Fabio Petroni {Fabio Petroni Dblpbbixfdej} [organizer]; Patrick Lewis [organizer]; Emma Strubell {Emma Strubell Dblpbfdxccfd} [organizer]; Minjoon Seo {Minjoon Seo Dblpbejxbdgh} [organizer]; Hannaneh Hajishirzi {Hannaneh Hajishirzi Dblpfcxbcjg} [organizer]

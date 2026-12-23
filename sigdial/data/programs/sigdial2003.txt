@@ -1,0 +1,32 @@
+# SIGDIAL 2003, held with ACL 2003
+# source: https://aclanthology.org/volumes/W03-21/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Understanding Information Graphics: A Discourse-Level Problem | Sandra Carberry {Sandra Carberry Dblpiexbbga}; Stephanie Elzer {Stephanie Elzer Dblpjhxcdee}; Nancy Green {Nancy Green Dblpfbxfdec}; Kathleen McCoy {Kathleen McCoy Dblpbebxdjcg}; Daniel Chester {Daniel Chester Dblpigxcdgd}
+Annotating Opinions in the World Press | Theresa Wilson {Theresa Wilson Dblpihxggdi}; Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}
+Answering Clarification Questions | Matthew Purver {Matthew Purver Dblpagxdbia}; Patrick G.T. Healey {Pat Healey Dblpdfxfcch}; James King {James King Dblpbfxecfyc}; Jonathan Ginzburg {Jonathan Ginzburg Dblpehxciec}; Greg J. Mills {Greg J. Mills Dblpbiixijei}
+An Information-theoretic Approach for Argument Interpretation | Sarah George {Sarah George Dblpgxsarahgeorge}; Ingrid Zukerman {Ingrid Zukerman Dblpzxingridzukerman}
+Conversational inferences: the hard way and the easy way | Yukiko Kawaguchi {Yukiko Kawaguchi Dblpbiixijgb}
+The interpretation of non-sentential utterances in dialogue | David Schlangen {David Schlangen Dblpbbxbbij}; Alex Lascarides {Alex Lascarides Dblpbexbgdf}
+Flexible Spoken Dialogue System based on User Models and Dynamic Generation of VoiceXML Scripts | Kazunori Komatani {Kazunori Komatani Dblpcbxgegi}; Fumihiro Adachi {Fumihiro Adachi Dblpiexeigc}; Shinichi Ueno {Shinichi Ueno Dblpdixjjj}; Tatsuya Kawahara {Tatsuya Kawahara Dblpjcxgdf}; Hiroshi G. Okuno {Hiroshi G. Okuno Dblpajxcccc}
+Building a New Internet Chat System for Sharing Timing Information | Kanayo Ogura {Kanayo Ogura Dblpggxegeg}; Takeshi Masuda {Takeshi Masuda Dblpjgxcbbd}; Masato Ishizaki {Masato Ishizaki Dblpfjxgdff}
+Interpreter for Highly Portable Spoken Dialogue System | Masamitsu Umeda {Masamitsu Umeda Dblpbiixijga}; Satoru Kogure {Satoru Kogure Dblpadxjbj}; Seiichi Nakagawa {Seiichi Nakagawa Dblpbhxbcbj}
+Spoken Dialogue for Virtual Advisers in a semi-immersive Command and Control environment | Dominique Estival {Dominique Estival Dblpdixgcai}; Michael Broughton {Michael Broughton Dblpffxbda}; Andrew Zschorn {Andrew Zschorn Dblpbiixijhb}; Elizabeth Pronger {Elizabeth Pronger Dblpbiixijib}
+Using Wizard-of-Oz simulations to bootstrap Reinforcement - Learning based dialog management systems | Jason D. Williams {Jason D. Williams Dblpcixfbch}; Steve Young {Steve Young Dblpbbxjdbb}
+Example-based Spoken Dialogue System using WOZ System Log | Hiroya Murao {Hiroya Murao Dblpiaxgda}; Nobuo Kawaguchi {Nobuo Kawaguchi Dblpifxfghh}; Shigeki Matsubara {Shigeki Matsubara Dblpeexeddb}; Yukiko Yamaguchi {Yukiko Yamaguchi Dblpajxddid}; Yasuyoshi Inagaki {Yasuyoshi Inagaki Dblpcdxejaa}
+Some empirical findings on dialogue management and domain ontologies in dialogue systems - Implications from an evaluation of BirdQuest | Annika Flycht-Eriksson {Annika Flycht-Eriksson Dblpbfxieha}; Arne Jönsson {Arne Jönsson Dblpijxddfh}
+Managing Dialogue Interaction: A Multi-Layered Approach | Oliver Lemon {Oliver Lemon Dblpdgxgdfc}; Lawrence Cavedon {Lawrence Cavedon Dblpcxlacavedon}; Barbara Kelly {Barbara Kelly Dblpbbixdeid}
+Ontology-based Contextual Coherence Scoring | Robert Porzel {Robert Porzel Dblppxrobertporzel}; Iryna Gurevych {Iryna Gurevych Dblpifxgcab}; Christof E. Müller {Christof E. Müller Dblpibxeahc}
+An Annotation Tool for Multimodal Dialogue Corpora using Global Document Annotation | Kazunari Ito {Kazunari Ito Dblpdixbjjc}; Hiroaki Saito {Hiroaki Saito Dblpsxhiroakisaito}
+Multi-Level Annotation in MMAX | Christoph Müller {Christoph Müller Dblpdbxdiaayc}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Domain Specific Speech Acts for Spoken Language Translation | Lori Levin {Lori Levin Dblpchxcigd}; Chad Langley {Chad Langley Dblpbiixijja}; Alon Lavie {Alon Lavie Dblpgexcdgj}; Donna Gates {Donna Gates Dblpdjxhji}; Dorcas Wallace {Dorcas Wallace Dblpiaxbecg}; Kay Peterson {Kay Peterson Dblpgaxbfeg}
+Turn-taking in Graphical Communication: an exploratory study | Atsue Takeoka {Atsue Takeoka Dblpfixichb}; Atsushi Shimojima {Atsushi Shimojima Dblpjhxgiii}; Yasuhiro Katagiri {Yasuhiro Katagiri Dblpdgxbefa}
+PALinkA: A highly customisable tool for discourse annotation | Constantin Orăsan {Constantin Orăsan Dblpidxdbg}
+Speaker-independent context update rules for dialogue management | Samson de Jager {Samson de Jager Dblpbiixijif}; Nick Wright {Nick Wright Dblpccxgicf}; Alistair Knott {Alistair Knott Dblpfjxdjbf}
+A Method for Forming Mutual Beliefs for Communication through Human-robot Multi-modal Interaction | Naoto Iwahashi {Naoto Iwahashi Dblpccxcbfg}
+DIPPER: Description and Formalisation of an Information-State Update Dialogue System Architecture | Johan Bos {Johan Bos Dblpfgxheg}; Ewan Klein {Ewan Klein Dblpjexfhjg}; Oliver Lemon {Oliver Lemon Dblpdgxgdfc}; Tetsushi Oka {Tetsushi Oka Dblpaixcjcb}
+Learning to Speak to a Spoken Language System: Vocabulary Convergence in Novice Users | Gina-Anne Levow {Gina-Anne Levow Dblphexbbij}
+A procedure assistant for astronauts in a functional programming architecture, with step previewing and spoken correction of dialogue moves | Gregory Aist {Gregory Aist Dblpchxefha}; Manny Rayner {Manny Rayner Dblpaaxbghf}; John Dowding {John Dowding Dblpbixdjdj}; Beth Ann Hockey {Beth Ann Hockey Dblpffxcgbc}; Susana Early {Susana Early Dblpfaxbjed}; Jim Hieronymus {Jim Hieronymus Dblpahxdiaf}
+Dialog Input Ranking in a Multi-Domain Environment Using Transferable Belief Model | Hong-I Ng {Hong-I Ng Dblpbiixijhc}; Kim-Teng Lua {Kim-Teng Lua Dblpbbxffca}
+Annotating emotion in dialogue | Richard Craggs {Richard Craggs Dblpaexjja}; Mary McGee Wood {Mary McGee Wood Dblpigxdfdd}
+Developing a Typology of Dialogue Acts: Some Boundary Problems | Tiit Hennoste {Tiit Hennoste Dblpccxfjfi}; Mare Koit {Mare Koit Dblpdbxbhhc}; Andriela Rääbis {Andriela Rääbis Dblpiexcbgg}; Krista Strandson {Krista Strandson Dblpbjxcehb}; Maret Valdisoo {Maret Valdisoo Dblpjhxedb}; Evely Vutt {Evely Vutt Dblpdgxcdgf}

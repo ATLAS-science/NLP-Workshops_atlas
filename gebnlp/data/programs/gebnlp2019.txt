@@ -1,0 +1,29 @@
+# GeBNLP 2019, held with ACL 2019
+# source: https://aclanthology.org/volumes/W19-38/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Gendered Ambiguous Pronoun (GAP) Shared Task at the Gender Bias in NLP Workshop 2019 | Kellie Webster {Kellie Webster Dblpbfbxieef}; Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}; Christian Hardmeier {Christian Hardmeier Dblpbjxbbeda}; Will Radford {Will Radford Dblpacxiifc}
+Proposed Taxonomy for Gender Bias in Text; A Filtering Methodology for the Gender Generalization Subtype | Yasmeen Hitti {Yasmeen Hitti Dblpcgixibaa}; Eunbee Jang {Eunbee Jang Dblpdaexiaid}; Ines Moreno {Ines Moreno Dblpeadxfiad}; Carolyne Pelletier {Carolyne Pelletier Dblpdgbxabgj}
+Relating Word Embedding Gender Biases to Gender Gaps: A Cross-Cultural Analysis | Scott Friedman; Sonja Schmer-Galunder {Sonja Schmer-Galunder Dblpafxiihi}; Anthony Chen; Jeffrey Rye {Jeffrey Rye Dblpajxiihi}
+Measuring Gender Bias in Word Embeddings across Domains and Discovering New Gender Bias Word Categories | Kaytlin Chaloner; Alfredo Maldonado {Alfredo Maldonado Dblpbiexifej}
+Evaluating the Underlying Gender Bias in Contextualized Word Embeddings | Christine Basta {Christine Basta Dblpcdjxfhdi}; Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}; Noe Casas {Noe Casas Dblpbgexfggg}
+Conceptor Debiasing of Word Representations Evaluated on WEAT | Saket Karve {Saket Karve Dblpcedxdcge}; Lyle Ungar {Lyle Ungar Dblpuxlylehungar}; João Sedoc {João Sedoc Dblpbhfxbbhc}
+Filling Gender & Number Gaps in Neural Machine Translation with Black-box Context Injection | Amit Moryossef {Amit Moryossef Dblpcdgxfide}; Roee Aharoni {Roee Aharoni Dblpbeixjfag}; Yoav Goldberg {Yoav Goldberg Dblpgixfcjg}
+The Role of Protected Class Word Lists in Bias Identification of Contextualized Word Representations | João Sedoc {João Sedoc Dblpbhfxbbhc}; Lyle Ungar {Lyle Ungar Dblpuxlylehungar}
+Good Secretaries, Bad Truck Drivers? Occupational Gender Stereotypes in Sentiment Analysis | Jayadev Bhaskaran {Jayadev Bhaskaran Dblpcdexejjh}; Isha Bhallamudi {Isha Bhallamudi Dblpcedxfhif}
+Debiasing Embeddings for Reduced Gender Bias in Text Classification | Flavien Prost {Flavien Prost Dblpcegxeief}; Nithum Thain {Nithum Thain Dblpjjxhgbb}; Tolga Bolukbasi {Tolga Bolukbasi Dblpbfaxecda}
+BERT Masked Language Modeling for Co-reference Resolution | Felipe Alfaro; Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}; José A. R. Fonollosa {José A. R. Fonollosa Dblpgixbdcg}
+Transfer Learning from Pre-trained BERT for Pronoun Resolution | Xingce Bao {Xingce Bao Dblpdcgxejce}; Qianqian Qiao {Qianqian Qiao Dblpbgixcbhj}
+MSnet: A BERT-based Network for Gendered Pronoun Resolution | Zili Wang {Zili Wang Dblpbcexdceb}
+Look Again at the Syntax: Relational Graph Convolutional Network for Gendered Ambiguous Pronoun Resolution | Yinchuan Xu {Yinchuan Xu Dblpcebxhaaf}; Junlin Yang {Junlin Yang Dblpccgxfgde}
+Fill the GAP: Exploiting BERT for Pronoun Resolution | Kai-Chou Yang {Kai-Chou Yang Dblpcefxcifh}; Timothy Niven {Timothy Niven Dblpcbixgfea}; Tzu Hsuan Chou {Tzu Hsuan Chou Dblpbgixdaig}; Hung-Yu Kao {Hung-Yu Kao Dblpgexfidd}
+On GAP Coreference Resolution Shared Task: Insights from the 3rd Place Solution | Artem Abzaliev {Artem Abzaliev Dblpddbxaiif}
+Resolving Gendered Ambiguous Pronouns with BERT | Matei Ionita {Matei Ionita Dblpcecxibbb}; Yury Kashnitsky {Yury Kashnitsky Dblpbgcxaaai}; Ken Krige {Ken Krige Dblpcecxhhbf}; Vladimir Larin {Vladimir Larin Dblpcecxhiba}; Atanas Atanasov {Atanas Atanasov Dblpbexjgdh}; Dennis Logvinenko
+Anonymized BERT: An Augmentation Approach to the Gendered Pronoun Resolution Challenge | Bo Liu {Bo Liu Dblpfixcgha}
+Gendered Pronoun Resolution using BERT and an Extractive Question Answering Formulation | Rakesh Chada {Rakesh Chada Dblpcecxjcce}
+Gendered Ambiguous Pronouns Shared Task: Boosting Model Confidence by Evidence Pooling | Sandeep Attree {Sandeep Attree Dblpcafxcdei}
+Equalizing Gender Bias in Neural Machine Translation with Word Embeddings Techniques | Joel Escudé Font {Joel Escudé Font Dblpcdexhjja}; Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}
+Automatic Gender Identification and Reinflection in Arabic | Nizar Habash {Nizar Habash Dblpdexbjji}; Houda Bouamor {Houda Bouamor Dblpdixhbdf}; Christine Chung
+Measuring Bias in Contextualized Word Representations | Keita Kurita {Keita Kurita Dblpcedxdbgf}; Nidhi Vyas {Nidhi Vyas Dblpcbjxfcji}; Ayush Pareek {Ayush Pareek Dblpcacxbjcj}; Alan W Black {Alan W Black Dblpbxalanwblack}; Yulia Tsvetkov {Yulia Tsvetkov Dblphfxibfh}
+On Measuring Gender Bias in Translation of Gender-neutral Pronouns | Won Ik Cho {Won Ik Cho Dblpcagxhhbg}; Ji Won Kim {Ji Won Kim Dblpbdxbagje}; Seok Min Kim {Seok Min Kim Dblpfdxhbhi}; Nam Soo Kim {Nam Soo Kim Dblpccxhjc}
+@session Organizers |
+@talk Organizing committee | Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid} [organizer]; Christian Hardmeier {Christian Hardmeier Dblpbjxbbeda} [organizer]; Will Radford {Will Radford Dblpacxiifc} [organizer]; Kellie Webster {Kellie Webster Dblpbfbxieef} [organizer]

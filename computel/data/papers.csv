@@ -1,0 +1,63 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Aikuma: A Mobile App for Collaborative Language Documentation,Steven Bird; Florian R. Hanke; Oliver Adams; Haejoong Lee,,,computel2014.txt
+1,2014,paper,Documenting Endangered Languages with the WordsEye Linguistics Tool,Morgan Ulinski; Anusha Balakrishnan; Daniel Bauer; Bob Coyne; Julia Hirschberg; Owen Rambow,,,computel2014.txt
+1,2014,paper,"Small Languages, Big Data: Multilingual Computational Tools and Techniques for the Lexicography of Endangered Languages",Martin Benjamin; Paula Radetzky,,,computel2014.txt
+1,2014,paper,"LingSync & the Online Linguistic Database: New Models for the Collection and Management of Data for Language Communities, Linguists and Language Learners",Joel Dunham; Gina Cook; Joshua Horner,,,computel2014.txt
+1,2014,paper,Modeling the Noun Morphology of Plains Cree,Conor Snoek; Dorothy Thunder; Kaidi Lõo; Antti Arppe; Jordan Lachler; Sjur Moshagen; Trond Trosterud,,,computel2014.txt
+1,2014,paper,Learning Grammar Specifications from IGT: A Case Study of Chintang,Emily M. Bender; Joshua Crowgey; Michael Wayne Goodman; Fei Xia,,,computel2014.txt
+1,2014,paper,Creating Lexical Resources for Endangered Languages,Khang Nhut Lam; Feras Al Tarouti; Jugal Kalita,,,computel2014.txt
+1,2014,paper,Estimating Native Vocabulary Size in an Endangered Language,Timofey Arkhangelskiy,,,computel2014.txt
+1,2014,paper,InterlinguaPlus Machine Translation Approach for Local Languages: Ekegusii & Swahili,Edward Ombui; Peter Wagacha; Wanjiku Ng’ang’a,,,computel2014.txt
+1,2014,paper,Building and Evaluating Somali Language Corpora,Abdillahi Nimaan,,,computel2014.txt
+1,2014,paper,SeedLing: Building and Using a Seed corpus for the Human Language Project,Guy Emerson; Liling Tan; Susanne Fertmann; Alexis Palmer; Michaela Regneri,,,computel2014.txt
+1,2014,paper,"Short-Term Projects, Long-Term Benefits: Four Student NLP Projects for Low-Resource Languages",Alexis Palmer; Michaela Regneri,,,computel2014.txt
+1,2014,paper,"Data Warehouse, Bronze, Gold, STEC, Software",Doug Cooper,,,computel2014.txt
+1,2014,paper,Time to Change the “D” in “DEL”,Stephen Beale,,,computel2014.txt
+1,2014,session,Organizers,,,,computel2014.txt
+1,2014,talk,Organizing committee,Jeff Good (organizer); Julia Hirschberg (organizer); Owen Rambow (organizer),Organizers,,computel2014.txt
+2,2022,paper,Development of the Siberian Ingrian Finnish Speech Corpus,Ivan Ubaleht; Taisto-Kalevi Raudalainen,,,computel2022.txt
+2,2022,paper,New syntactic insights for automated Wolof Universal Dependency parsing,Bill Dyer,,,computel2022.txt
+2,2022,paper,"Corpus Development of Kiswahili Speech Recognition Test and Evaluation sets, Preemptively Mitigating Demographic Bias Through Collaboration with Linguists",Kathleen Siminyu; Kibibi Mohamed Amran; Abdulrahman Ndegwa Karatu; Mnata Resani; Mwimbi Makobo Junior; Rebecca Ryakitimbo; Britone Mwasaru,,,computel2022.txt
+2,2022,paper,CLD² Language Documentation Meets Natural Language Processing for Revitalising Endangered Languages,Roberto Zariquiey; Arturo Oncevay; Javier Vera,,,computel2022.txt
+2,2022,paper,"One Wug, Two Wug+s Transformer Inflection Models Hallucinate Affixes",Farhan Samir; Miikka Silfverberg,,,computel2022.txt
+2,2022,paper,Automated speech tools for helping communities process restricted-access corpora for language revival efforts,Nay San; Martijn Bartelds; Tolúlọpẹ́ Ògúnrẹ̀mí; Alison Mount; Ruben Thompson; Michael Higgins; Roy Barker; Jane Simpson; Dan Jurafsky,,,computel2022.txt
+2,2022,paper,"G_i2P_i Rule-based, index-preserving grapheme-to-phoneme transformations",Aidan Pine; Patrick William Littell; Eric Joanis; David Huggins-Daines; Christopher Cox; Fineen Davis; Eddie Antonio Santos; Shankhalika Srikanth; Delasie Torkornoo; Sabrina Yu,,,computel2022.txt
+2,2022,paper,Shallow Parsing for Nepal Bhasa Complement Clauses,Borui Zhang; Abe Kazemzadeh; Brian Reese,,,computel2022.txt
+2,2022,paper,Using LARA to create image-based and phonetically annotated multimodal texts for endangered languages,Branislav Bédi; Hakeem Beedar; Belinda Chiera; Nedelina Ivanova; Christèle Maizonniaux; Neasa Ní Chiaráin; Manny Rayner; John Sloan; Ghil’ad Zuckermann,,,computel2022.txt
+2,2022,paper,Recovering Text from Endangered Languages Corrupted PDF documents,Nicolas Stefanovitch,,,computel2022.txt
+2,2022,paper,Learning Through Transcription,Mat Bettinson; Steven Bird,,,computel2022.txt
+2,2022,paper,Developing a Part-Of-Speech tagger for te reo Māori,Aoife Finn; Peter-Lucas Jones; Keoni Mahelona; Suzanne Duncan; Gianna Leoni,,,computel2022.txt
+2,2022,paper,Challenges and Perspectives for Innu-Aimun within Indigenous Language Technologies,Antoine Cadotte; Tan Le Ngoc; Mathieu Boivin; Fatiha Sadat,,,computel2022.txt
+2,2022,paper,"Using Speech and NLP Resources to build an iCALL platform for a minority language, the story of An Scéalaí, the Irish experience to date",Neasa Ní Chiaráin; Oisín Nolan; Madeleine Comtois; Neimhin Robinson Gunning; Harald Berthelsen; Ailbhe Ni Chasaide,,,computel2022.txt
+2,2022,paper,Closing the NLP Gap: Documentary Linguistics and NLP Need a Shared Software Infrastructure,Luke Gessler,,,computel2022.txt
+2,2022,paper,Can We Use Word Embeddings for Enhancing Guarani-Spanish Machine Translation?,Santiago Góngora; Nicolás Giossa; Luis Chiruzzo,,,computel2022.txt
+2,2022,paper,Faoi Gheasa an adaptive game for Irish language learning,Liang Xu; Elaine Uí Dhonnchadha; Monica Ward,,,computel2022.txt
+2,2022,paper,Using Graph-Based Methods to Augment Online Dictionaries of Endangered Languages,Khalid Alnajjar; Mika Hämäläinen; Niko Tapio Partanen; Jack Rueter,,,computel2022.txt
+2,2022,paper,Reusing a Multi-lingual Setup to Bootstrap a Grammar Checker for a Very Low Resource Language without Data,Inga Lill Sigga Mikkelsen; Linda Wiechetek; Flammie A Pirinen,,,computel2022.txt
+2,2022,paper,A Word-and-Paradigm Workflow for Fieldwork Annotation,Maria Copot; Sara Court; Noah Diewald; Stephanie Antetomaso; Micha Elsner,,,computel2022.txt
+2,2022,paper,"Fine-tuning pre-trained models for Automatic Speech Recognition, experiments on a fieldwork corpus of Japhug (Trans-Himalayan family)",Séverine Guillaume; Guillaume Wisniewski; Cécile Macaire; Guillaume Jacques; Alexis Michaud; Benjamin Galliot; Maximin Coavoux; Solange Rossato; Minh-Châu Nguyên; Maxime Fily,,,computel2022.txt
+2,2022,paper,Morphologically annotated corpora of Pomak,Ritván Jusúf Karahóǧa; Panagiotis G. Krimpas; Vivian Stamou; Vasileios Arampatzakis; Dimitrios Karamatskos; Vasileios Sevetlidis; Nikolaos Constantinides; Nikolaos Kokkas; George Pavlidis; Stella Markantonatou,,,computel2022.txt
+2,2022,paper,Enhancing Documentation of Hupa with Automatic Speech Recognition,Zoey Liu; Justin Spence; Emily Prud’hommeaux,,,computel2022.txt
+2,2022,session,Organizers,,,,computel2022.txt
+2,2022,talk,Organizing committee,Sarah Moeller (organizer); Antonios Anastasopoulos (organizer); Antti Arppe (organizer); Aditi Chaudhary (organizer); Atticus Harrigan (organizer); Josh Holden (organizer); Jordan Lachler (organizer); Alexis Palmer (organizer); Shruti Rijhwani (organizer); Lane Woodrose Schwartz (organizer),Organizers,,computel2022.txt
+3,2026,paper,Morphological Parsing for Media Lengua: When Accessibility Matters More Than State-of-the-Art,Jesse Stewart; Olga Kriukova,,,computel2026.txt
+3,2026,paper,Speech Recognition and Synthesis Technologies Applied to Preservation and Revitalization of the Ainu Language,Tatsuya Kawahara; Kohei Matsuura,,,computel2026.txt
+3,2026,paper,Choosing an ASR model for Dënë Sųłıné: Navigating polysynthesis and unstandardized orthography,Olga Kriukova; Antti Arppe; Olga Lovick,,,computel2026.txt
+3,2026,paper,An Interactive System for Generating Revisable Grammar Lessons for Extremely Low-Resource Languages Without Expert Annotation,Sebastien Christian,,,computel2026.txt
+3,2026,paper,Voices from the Margins: Modeling Linguistic Diversity in Spontaneous Speech for Low-Resource Languages,Vitthal Bhandari; Tiya Kumar; Katharine Mulhern,,,computel2026.txt
+3,2026,paper,Digital posters: Publishing Gurindji plant and animal poster content as websites using an open-source template-based RO-Crate preview tool,Ben Foley; Abigail Davis; Felicity Meakins,,,computel2026.txt
+3,2026,paper,"AvarLab: An Integrated Digital Ecosystem for Avar, a Morphologically Rich Low-Resource Language",Kebed Zagidov; Thomas Brochhagen,,,computel2026.txt
+3,2026,paper,Revitalising Endangered Languages and Cultural Heritage through Language Technology: A Pilot Study for Dzardzongke,Hannah Claus; Songbo Hu; Emre Isik; Anna Korhonen; Kitty Liu; Marieke Meelen,,,computel2026.txt
+3,2026,paper,"Annotation Tools for Language Documentation: A Survey of Capabilities, Gaps, and Morphological Support",Changbing Yang; Pt Anderson; Godfred Agyapong; Sarah Moeller,,,computel2026.txt
+3,2026,paper,Addressing Domain Mismatch in ASR for Akuzipik Language Documentation,Summer Chambers; Sylvia Woodrose Schwartz; Matthew Kelley; Lane Woodrose Schwartz,,,computel2026.txt
+3,2026,paper,Low-Resource Methods for Hawaiian Machine Translation,Nolan Brophy; Winston Wu,,,computel2026.txt
+3,2026,paper,Child Support: Leveraging Lexifiers Resources to Support Creoles ASR,Éric Le Ferrand; Fabiola Henri,,,computel2026.txt
+3,2026,paper,Indigenous Writing Systems Matter: Rethinking NLP beyond Alphabetic Bias through Script-Aware Modeling,Ngoc Tan Le; Mamady Traore; Cristian Eduardo Ahumada Oliva; Fatiha Sadat,,,computel2026.txt
+3,2026,paper,CoRSAL-OCR: Evaluating Zero-Shot OCR for Language Archive Materials,Luke Gessler; Andrew Haynes,,,computel2026.txt
+3,2026,paper,"The Missing Middle: Language Documentation Needs Better Infrastructure, Not Better Models",Luke Gessler; Antonios Anastasopoulos; Sandra Auderset; Timotheus Bodt; Shobhana Chelliah; Sebastien Christian; Maxime Fily; Santiago Herrera; Eva Huber; Sharid Loaiciga; Marieke Meelen; Robert Östling; Alexis Palmer; Eline Visser,,,computel2026.txt
+3,2026,paper,Aspects of Selecting the Right ASR Training Languages for Under-Resourced Languages,J. Elizabeth Liebl; Summer Chambers; Matthew Kelley; Géraldine Walther,,,computel2026.txt
+3,2026,paper,Bottlenecks of In-Context Learning for Fieldwork ASR: A Case-study of Panãra,Siyu Liang; Myriam Lapierre; Gina-Anne Levow,,,computel2026.txt
+3,2026,paper,Developing A Hawaiian Corpus Toolkit for Data-Driven Language Learning,Joseph Winkie; Michol Miller; Winston Wu,,,computel2026.txt
+3,2026,paper,Voice Activation Detection for Transcription of Indigenous Languages,Rolando Coto-Solano; Mikaela Browning; Thomas Corrado; Sally Akevai Nicholas,,,computel2026.txt
+3,2026,session,Organizers,,,,computel2026.txt
+3,2026,talk,Organizing committee,Godfred Agyapong (organizer); Sarah Moeller (organizer); Antti Arppe (organizer); Ali Marashian (organizer); Daisy Rosenblum (organizer),Organizers,,computel2026.txt

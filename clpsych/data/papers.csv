@@ -1,0 +1,76 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Predicting military and veteran suicide risk: Cultural aspects,Paul Thompson; Craig Bryan; Chris Poulin,,,clpsych2014.txt
+1,2014,paper,Linguistic Indicators of Severity and Progress in Online Text-based Therapy for Depression,Christine Howes; Matthew Purver; Rose McCabe,,,clpsych2014.txt
+1,2014,paper,Comparison of different feature sets for identification of variants in progressive aphasia,Kathleen C. Fraser; Graeme Hirst; Naida L. Graham; Jed A. Meltzer; Sandra E. Black; Elizabeth Rochon,,,clpsych2014.txt
+1,2014,paper,Aided diagnosis of dementia type through computer-based analysis of spontaneous speech,William Jarrold; Bart Peintner; David Wilkins; Dimitra Vergryi; Colleen Richey; Maria Luisa Gorno-Tempini; Jennifer Ogar,,,clpsych2014.txt
+1,2014,paper,Assessing Violence Risk in Threatening Communications,Kimberly Glasgow; Ronald Schouten,,,clpsych2014.txt
+1,2014,paper,Detecting linguistic idiosyncratic interests in autism using distributional semantic models,Masoud Rouhizadeh; Emily Prud’hommeaux; Jan van Santen; Richard Sproat,,,clpsych2014.txt
+1,2014,paper,Quantifying Mental Health Signals in Twitter,Glen Coppersmith; Mark Dredze; Craig Harman,,,clpsych2014.txt
+1,2014,paper,Applying prosodic speech features in mental health care: An exploratory study in a life-review intervention for depression,Sanne M.A. Lamers; Khiet P. Truong; Bas Steunenberg; Franciska de Jong; Gerben J. Westerhof,,,clpsych2014.txt
+1,2014,paper,Challenges in Automating Maze Detection,Eric Morley; Anna Eva Hallin; Brian Roark,,,clpsych2014.txt
+1,2014,paper,Learning Predictive Linguistic Features for Alzheimer’s Disease and related Dementias using Verbal Utterances,Sylvester Olubolu Orimaye; Jojo Sze-Meng Wong; Karen Jennifer Golden,,,clpsych2014.txt
+1,2014,paper,Linguistic and Acoustic Features for Automatic Identification of Autism Spectrum Disorders in Children’s Narrative,Hiroki Tanaka; Sakriani Sakti; Graham Neubig; Tomoki Toda; Satoshi Nakamura,,,clpsych2014.txt
+1,2014,paper,Mining Themes and Interests in the Asperger’s and Autism Community,Yangfeng Ji; Hwajung Hong; Rosa Arriaga; Agata Rozga; Gregory Abowd; Jacob Eisenstein,,,clpsych2014.txt
+1,2014,paper,Toward Macro-Insights for Suicide Prevention: Analyzing Fine-Grained Distress at Scale,Christopher M. Homan; Ravdeep Johar; Tong Liu; Megan Lytle; Vincent Silenzio; Cecilia Ovesdotter Alm,,,clpsych2014.txt
+1,2014,paper,Towards Assessing Changes in Degree of Depression through Facebook,H. Andrew Schwartz; Johannes C. Eichstaedt; Margaret L. Kern; Gregory Park; Maarten Sap; David Stillwell; Michal Kosinski; Lyle Ungar,,,clpsych2014.txt
+1,2014,session,Organizers,,,,clpsych2014.txt
+1,2014,talk,Organizing committee,Philip Resnik (organizer); Rebecca Resnik (organizer); Margaret Mitchell (organizer),Organizers,,clpsych2014.txt
+2,2017,paper,A Cross-modal Review of Indicators for Depression Detection Systems,Michelle Morales; Stefan Scherer; Rivka Levitan,,,clpsych2017.txt
+2,2017,paper,In your wildest dreams: the language and psychological features of dreams,Kate Niederhoffer; Jonathan Schler; Patrick Crutchley; Kate Loveys; Glen Coppersmith,,,clpsych2017.txt
+2,2017,paper,A Corpus Analysis of Social Connections and Social Isolation in Adolescents Suffering from Depressive Disorders,Jia-Wen Guo; Danielle L Mowery; Djin Lai; Katherine Sward; Mike Conway,,,clpsych2017.txt
+2,2017,paper,Monitoring Tweets for Depression to Detect At-risk Users,Zunaira Jamil; Diana Inkpen; Prasadith Buddhitha; Kenton White,,,clpsych2017.txt
+2,2017,paper,Investigating Patient Attitudes Towards the use of Social Media Data to Augment Depression Diagnosis and Treatment: a Qualitative Study,Jude Mikal; Samantha Hurst; Mike Conway,,,clpsych2017.txt
+2,2017,paper,Natural-language Interactive Narratives in Imaginal Exposure Therapy for Obsessive-Compulsive Disorder,Melissa Roemmele; Paola Mardo; Andrew Gordon,,,clpsych2017.txt
+2,2017,paper,Detecting Anxiety through Reddit,Judy Hanwen Shen; Frank Rudzicz,,,clpsych2017.txt
+2,2017,paper,Detecting and Explaining Crisis,Rohan Kshirsagar; Robert Morris; Samuel R. Bowman,,,clpsych2017.txt
+2,2017,paper,A Dictionary-Based Comparison of Autobiographies by People and Murderous Monsters,Micah Iserman; Molly Ireland,,,clpsych2017.txt
+2,2017,paper,Small but Mighty: Affective Micropatterns for Quantifying Mental Health from Social Media Language,Kate Loveys; Patrick Crutchley; Emily Wyatt; Glen Coppersmith,,,clpsych2017.txt
+2,2017,session,Organizers,,,,clpsych2017.txt
+2,2017,talk,Organizing committee,Kristy Hollingshead (organizer); Molly Ireland (organizer); Kate Loveys (organizer),Organizers,,clpsych2017.txt
+3,2026,paper,"""How’d You Type That So Fast?"" A Descriptive Analysis of Counselor Message Text Reuse in Text-Based Crisis Counseling",Stevi Gligorovic; Jens Kristian Schou; Zac Imel; Brent Kious,,,clpsych2026.txt
+3,2026,paper,Automated Detection and Classification of Delusion-related Content in Naturalistic Audio Diaries Using Multi-Agent Language Models,Feng Chen; Justin Tauscher; Changye Li; Meliha Yetisgen; Alex Cohen; Adam Kuczynski; Angelina Tsai; Benjamin Buck; Dror Ben-Zeev; Trevor Cohen,,,clpsych2026.txt
+3,2026,paper,Clinical Prompt Engineering: Encoding Clinical Knowledge into AI Training Simulations - A Crisis Deployment Case Study,Yuval Holzman; Eshkol Rafaeli; Zohar Elyoseph; Yuval Haber; Karen Yirmiya; Omer Linkovski; Tal Elyoseph; Elad Refoua,,,clpsych2026.txt
+3,2026,paper,Discriminant Validity: Disentangling Health and Emotional Constructs from Language-Based Assessments,Scott Feltman; Adithya V Ganesan; Whitney Ringwald; H. Andrew Schwartz; Roman Kotov; Benjamin Luft; Ryan Boyd; Oscar Kjell,,,clpsych2026.txt
+3,2026,paper,Multistream Modelling for Mental Health: Modelling Linguistic and Temporal Contexts with Mutual and Self-Excitation in Social Media,Anthony R Hills; Talia Tseriotou; Mahmud Akhter; Junyu Mao; Iqra Ali; Xenia Miscouridou; Maria Liakata,,,clpsych2026.txt
+3,2026,paper,On the Role of Context in LLM Alignment to Mental Health Counseling Competencies,Sadiya Sayara Chowdhury Puspo; Marcos Zampieri; Özlem Uzuner,,,clpsych2026.txt
+3,2026,paper,The Reliability Illusion in Synthetic Patients: Psychometric Misalignment of Open-weight LLMs on PHQ-9 and GAD-7,Qian Shen; Yu Han,,,clpsych2026.txt
+3,2026,paper,Automatic Annotation of Mental Health Recovery Narratives: A Benchmark Study,Shrankhla Pandey; Graham Murray; Ben Laws; Stefan Rennick-Egglestone; Mike Slade; Sarah Morgan,,,clpsych2026.txt
+3,2026,paper,Before the Labels: How Dataset Construction Shapes Suicidality Detection in Clinical Text,Priyanshi Garg; Ishita Rao; Jieqiong Ding; Amandalynne Paullada,,,clpsych2026.txt
+3,2026,paper,Culture by Design: A Sociotechnical Framework for Culturally Grounded AI for Mental Health,Sunny Rai; Elizabeth Stade; Graise Zhou; Neil Sehgal; Simone Schriger; Sara Gerke; Lyle Ungar; Sharath Chandra Guntuku,,,clpsych2026.txt
+3,2026,paper,Creating Multilingual Mental Health Dialogue Datasets: Limits of Persona-Based Localization via Nationality and Language,Yunkai Xu; Saeed Abdullah,,,clpsych2026.txt
+3,2026,paper,Designing Structured Conversational Support for Tuberculosis Treatment Adherence and Patient Coping,Priyanshi Garg; Sarah Iribarren; Sikha Pentyala; Yvette Rodriguez; Priscilla Carmiol-Rodriguez; Alfie Vidrio; Charles Kwanin; Jennifer Sprecher; Javier Roberti,,,clpsych2026.txt
+3,2026,paper,Enhancing Mental Health Counseling Support in Bangladesh using Culturally-grounded Knowledge,Md Arid Hasan; Azhagu Meena Sp; Aditya Khan; Abu Bhuiyan; Helal Ahmed; Joysree Debi; Farig Sadeque; Annie Lee; Syed Ishtiaque Ahmed,,,clpsych2026.txt
+3,2026,paper,Evaluating Document-Tuned Transformer Representations for Person-level Mental Health Assessment,Aaron Marker; Oscar Kjell; Vasudha Varadarajan; H. Andrew Schwartz,,,clpsych2026.txt
+3,2026,paper,Exploration of Perceptual Speech Features for Clinical Decision-Support in Mental Health Care,Vassilis Lyberatos; Edmund Dervakos; Eleni Adamidi; Athanasios Voulodimos; Giorgos Stamou,,,clpsych2026.txt
+3,2026,paper,Exploring Profiles of Cognitive Distortions Associated with Mental Health Disorders,Alina Anikejeva; Kairit Sirts,,,clpsych2026.txt
+3,2026,paper,Facet-Informed Prompting for LLM-Based Personality Assessment: Error-Guided Exemplar Selection and Hierarchical Prediction,Rasiq Hussain; Juhi Shah; Joshua Oltmanns; Mehak Gupta,,,clpsych2026.txt
+3,2026,paper,From Responses to Trajectories: Modeling the Development of Reflective Listening Skills,Dhruvil Thummar; Verónica Pérez-Rosas,,,clpsych2026.txt
+3,2026,paper,Ground Truths in Suicide Research: The Current State of AI-Based Suicide Detection in Social Media,Yaakov Ophir; Ofri Hefetz; Refael Tikochinski; Kfir Bar; Shir Lissak; Shulamit Grinapol; Haya Wachtel; Eyal Fruchter; Roi Reichart,,,clpsych2026.txt
+3,2026,paper,Language-Based Detection of Adherence to Evidence-Based Psychotherapy Scripts,Samuel T. Campione; Elizabeth C. Stade; Stefanie T. LoSavio; Shreya Singhvi; William Xuan; Phi Long Bui; Maria Martin Lopez; Shashanka Subrahmanya; Bailee B. Schuhmann; Courtney B. Worley; Shannon Wiltsey Stirman; Johannes C. Eichstaedt; H. Andrew Schwartz,,,clpsych2026.txt
+3,2026,paper,LLMs as Standardised Patients for Motivational Interviewing: How Faithful Are They?,Van Hoang; Eoin Rogers; Robert Ross,,,clpsych2026.txt
+3,2026,paper,Measuring the quality of therapy sessions against assessment scales using augmented semantic-similarity approaches,Kejian Cui; Simon D’alfonso; Mike Conway,,,clpsych2026.txt
+3,2026,paper,Mirroring Minds: Asymmetric Linguistic Accommodation and Diagnostic Identity in ADHD and Autism Reddit Communities,Saad Mankarious; Nour Zeid; Iyad Ait Hou; Rebecca Hwa; Ayah Zirikly,,,clpsych2026.txt
+3,2026,paper,"Mostly Grounded, Occasionally Risky: Expert Evaluation of LLM-Generated Supervisory Feedback in a Psychotherapy Training Simulator",Adrian Montesano; Justin K. Bloomberg; Marc Pérez-Buriel,,,clpsych2026.txt
+3,2026,paper,Psycholinguistic Profiles of Cognitive Distortions in Reddit Data,Neha Sharma; Navneet Agarwal; Kairit Sirts,,,clpsych2026.txt
+3,2026,paper,The Attachment Index: Auditing Attachment Language Cues and Relational Safety Risks in Human-LLM Dialogue,Cyndie Demeocq; Animesh Prasad; Marzieh Saeidi; Karen Goodall; Björn Ross,,,clpsych2026.txt
+3,2026,paper,The Text Aphasia Battery (TAB): A Clinically-Grounded Benchmark for Aphasia-Like Deficits in Language Models,Nathan Roll; Jill Kries; Flora Jin; Catherine Wang; Ann Marie Finley; Meghan Sumner; Cory Shain; Laura Gwilliams,,,clpsych2026.txt
+3,2026,paper,The Visibility of Depression in Social Media: Mapping Symptoms to Linguistic Features,Ștefana-Arina Tăbușcă; Ana Sabina Uban; Liviu Dinu,,,clpsych2026.txt
+3,2026,paper,Thinking With a Machine: An AI Agent’s Account of Agentic Research in Clinical Psychology,Elad Refoua; Mor Bar,,,clpsych2026.txt
+3,2026,paper,When Rating Scales Fall Short: LLM-Assisted Discovery of ADHD Signals in Turkish Teacher Narratives,Baris Karacan; Irem Aktar Songur; Ahmet Ozaslan; Elvan Iseri,,,clpsych2026.txt
+3,2026,paper,Why Do Self-Harm Prediction Models Struggle to Generalise? – Lexical and Semantic Variations in Emergency Department Triage Notes,Liuliu Chen; Mike Conway; Jo Robinson; Vlada Rozova,,,clpsych2026.txt
+3,2026,paper,Overview of the CLPsych 2026 Shared Task: Capturing and Characterizing Mental Health Changes through Social Media Timeline Dynamics,Iqra Ali; Talia Tseriotou; Guy Dvir; Callum Chan; Yuxiang Zhou; Juan Antonio Lossio-Ventura; Ayal Klein; Aya Shamir; Dan Sayda; Anthony R Hills; Ayah Zirikly; Diana Inkpen; Dana Atzil-Slonim; Maria Liakata,,,clpsych2026.txt
+3,2026,paper,A Multi-Strategy Fusion Framework for Dynamic Mental State Modeling,Mengjia Zhang; Rui Chen; Haonan Xiao; Yi Yang,,,clpsych2026.txt
+3,2026,paper,Agentic Pipelines Meet Retrieval-Augmented ICL: A Zero-Training Approach to Mental Health Modeling,Anson Antony; Gautham Vijay Kumar; Annika M. Schoene,,,clpsych2026.txt
+3,2026,paper,CUNY at CLPsych 2026: A Pipeline Approach to Classification and Summarization of Mental Health Change,Amirmohammad Ziaei Bideh; Shameed Job; Ava Yahyapour; Alla Rozovskaya,,,clpsych2026.txt
+3,2026,paper,DreamerNLplus: Interpretable Modeling of Mental Health Dynamics from Social Media Timelines using Hybrid Rule-Based and RAG Methods,Maryia Zhyrko; Daisy Lal; Erik van Mulligen; Lifeng Han,,,clpsych2026.txt
+3,2026,paper,Hierarchical Multi-Stage Modeling of Adaptive and Maladaptive Self-States in Social Media Timelines,Abir Naskar; Mike Conway,,,clpsych2026.txt
+3,2026,paper,McMasters of Change: Predicting Well-Being States and Transitions from Longitudinal Language,Hongyi Zhang; Derron Li; Scarlett Cleary; Aadi Sanghani; Akshay Krishna Sirigana; Brian Miguel Pimentel; Kelsey Isman; Kian Omoomi; Vasudha Varadarajan; Charles Welch; Allison Lahnala,,,clpsych2026.txt
+3,2026,paper,P2P - from Posts to Patterns: An LLM Ensemble Approach to Mental Health Dynamics Detection,Federico Ravenda; Volodymyr Karpenko; Antonietta Mira; Andrea Raballo,,,clpsych2026.txt
+3,2026,paper,Prompt-Based Modeling of Moments of Change and Change Summaries in Mental Health Timelines,Duc Do; Tin Pham; Vu Tran; Minh Nguyen,,,clpsych2026.txt
+3,2026,paper,psytechlab at CLPsych 2026: Utilising Natural Language Processing methods and Large Language Models for Social Media Text Analysis,Igor Buyanov; Nafisa Valieva; Ekaterina Mazurina,,,clpsych2026.txt
+3,2026,paper,Self-State Identification with Retrieved In-Context Examples and Open-Weight LLMs,Alina Ponomareva; Nina Stekacheva Sancho; Karina Litvinova,,,clpsych2026.txt
+3,2026,paper,Team Aurevia at CLPsych 2026: Local Healthcare NLP for Schema-Constrained Self-State Modeling,Nathan Roll; Irene Yi; Sufian Aldogom; Grace Brown; Eric Basile; Isaac Gutterman; Lakshika Tennakoon; Ammar Ahmed,,,clpsych2026.txt
+3,2026,paper,Team MKC at CLPsych 2026: Capturing and Characterizing Mental Health Changes through Social Media Timeline Dynamics,Kyomin Hwang; Hyeonjin Kim; Hyunho Lee; Nojun Kwak,,,clpsych2026.txt
+3,2026,paper,Theory-Explicit Prompting for MIND Self-States: Hierarchical LLMs and Dynamic Signature Extraction in Mental Health Timelines,Pawan Kumar; Ankit Meshram; Shubham Jha; Loitongbam Singh,,,clpsych2026.txt
+3,2026,session,Organizers,,,,clpsych2026.txt
+3,2026,talk,Organizing committee,Ayah Zirikly (organizer); Kfir Bar (organizer); Sean MacAvaney (organizer); Molly Ireland (organizer); Yaakov Ophir (organizer); Dana Atzil-Slonim (organizer); Vasudha Varadarajan (organizer); Steven Bedrick (organizer); Bart Desmet (organizer),Organizers,,clpsych2026.txt

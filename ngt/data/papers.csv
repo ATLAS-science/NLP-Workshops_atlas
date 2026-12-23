@@ -1,0 +1,60 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,An Empirical Study of Adequate Vision Span for Attention-Based Neural Machine Translation,Raphael Shu; Hideki Nakayama,,,ngt2017.txt
+1,2017,paper,Analyzing Neural MT Search and Model Performance,Jan Niehues; Eunah Cho; Thanh-Le Ha; Alexander Waibel,,,ngt2017.txt
+1,2017,paper,Stronger Baselines for Trustable Results in Neural Machine Translation,Michael Denkowski; Graham Neubig,,,ngt2017.txt
+1,2017,paper,Six Challenges for Neural Machine Translation,Philipp Koehn; Rebecca Knowles,,,ngt2017.txt
+1,2017,paper,Cost Weighting for Neural Machine Translation Domain Adaptation,Boxing Chen; Colin Cherry; George Foster; Samuel Larkin,,,ngt2017.txt
+1,2017,paper,Detecting Untranslated Content for Neural Machine Translation,Isao Goto; Hideki Tanaka,,,ngt2017.txt
+1,2017,paper,Beam Search Strategies for Neural Machine Translation,Markus Freitag; Yaser Al-Onaizan,,,ngt2017.txt
+1,2017,paper,An Empirical Study of Mini-Batch Creation Strategies for Neural Machine Translation,Makoto Morishita; Yusuke Oda; Graham Neubig; Koichiro Yoshino; Katsuhito Sudoh; Satoshi Nakamura,,,ngt2017.txt
+1,2017,paper,Detecting Cross-Lingual Semantic Divergence for Neural Machine Translation,Marine Carpuat; Yogarshi Vyas; Xing Niu,,,ngt2017.txt
+1,2017,session,Organizers,,,,ngt2017.txt
+1,2017,talk,Organizing committee,Thang Luong (organizer); Alexandra Birch (organizer); Graham Neubig (organizer); Andrew Finch (organizer),Organizers,,ngt2017.txt
+2,2018,paper,Findings of the Second Workshop on Neural Machine Translation and Generation,Alexandra Birch; Andrew Finch; Minh-Thang Luong; Graham Neubig; Yusuke Oda,,,ngt2018.txt
+2,2018,paper,A Shared Attention Mechanism for Interpretation of Neural Automatic Post-Editing Systems,Inigo Jauregi Unanue; Ehsan Zare Borzeshi; Massimo Piccardi,,,ngt2018.txt
+2,2018,paper,Iterative Back-Translation for Neural Machine Translation,Vu Cong Duy Hoang; Philipp Koehn; Gholamreza Haffari; Trevor Cohn,,,ngt2018.txt
+2,2018,paper,Inducing Grammars with and for Neural Machine Translation,Yonatan Bisk; Ke Tran,,,ngt2018.txt
+2,2018,paper,Regularized Training Objective for Continued Training for Domain Adaptation in Neural Machine Translation,Huda Khayrallah; Brian Thompson; Kevin Duh; Philipp Koehn,,,ngt2018.txt
+2,2018,paper,Controllable Abstractive Summarization,Angela Fan; David Grangier; Michael Auli,,,ngt2018.txt
+2,2018,paper,Enhancement of Encoder and Attention Using Target Monolingual Corpora in Neural Machine Translation,Kenji Imamura; Atsushi Fujita; Eiichiro Sumita,,,ngt2018.txt
+2,2018,paper,Document-Level Adaptation for Neural Machine Translation,Sachith Sri Ram Kothur; Rebecca Knowles; Philipp Koehn,,,ngt2018.txt
+2,2018,paper,On the Impact of Various Types of Noise on Neural Machine Translation,Huda Khayrallah; Philipp Koehn,,,ngt2018.txt
+2,2018,paper,Bi-Directional Neural Machine Translation with Synthetic Parallel Data,Xing Niu; Michael Denkowski; Marine Carpuat,,,ngt2018.txt
+2,2018,paper,Multi-Source Neural Machine Translation with Missing Data,Yuta Nishimura; Katsuhito Sudoh; Graham Neubig; Satoshi Nakamura,,,ngt2018.txt
+2,2018,paper,Towards one-shot learning for rare-word translation with external experts,Ngoc-Quan Pham; Jan Niehues; Alexander Waibel,,,ngt2018.txt
+2,2018,paper,NICT Self-Training Approach to Neural Machine Translation at NMT-2018,Kenji Imamura; Eiichiro Sumita,,,ngt2018.txt
+2,2018,paper,Fast Neural Machine Translation Implementation,Hieu Hoang; Tomasz Dwojak; Rihards Krislauks; Daniel Torregrosa; Kenneth Heafield,,,ngt2018.txt
+2,2018,paper,OpenNMT System Description for WNMT 2018: 800 words/sec on a single-core CPU,Jean Senellart; Dakun Zhang; Bo Wang; Guillaume Klein; Jean-Pierre Ramatchandirin; Josep Crego; Alexander Rush,,,ngt2018.txt
+2,2018,paper,Marian: Cost-effective High-Quality Neural Machine Translation in C++,Marcin Junczys-Dowmunt; Kenneth Heafield; Hieu Hoang; Roman Grundkiewicz; Anthony Aue,,,ngt2018.txt
+2,2018,session,Organizers,,,,ngt2018.txt
+2,2018,talk,Organizing committee,Alexandra Birch (organizer); Andrew Finch (organizer); Minh-Thang Luong (organizer); Graham Neubig (organizer); Yusuke Oda (organizer),Organizers,,ngt2018.txt
+3,2020,paper,Findings of the Fourth Workshop on Neural Generation and Translation,Kenneth Heafield; Hiroaki Hayashi; Yusuke Oda; Ioannis Konstas; Andrew Finch; Graham Neubig; Xian Li; Alexandra Birch,,,ngt2020.txt
+3,2020,paper,Learning to Generate Multiple Style Transfer Outputs for an Input Sentence,Kevin Lin; Ming-Yu Liu; Ming-Ting Sun; Jan Kautz,,,ngt2020.txt
+3,2020,paper,Balancing Cost and Benefit with Tied-Multi Transformers,Raj Dabre; Raphael Rubino; Atsushi Fujita,,,ngt2020.txt
+3,2020,paper,Compressing Neural Machine Translation Models with 4-bit Precision,Alham Fikri Aji; Kenneth Heafield,,,ngt2020.txt
+3,2020,paper,Meta-Learning for Few-Shot NMT Adaptation,Amr Sharaf; Hany Hassan; Hal Daumé III,,,ngt2020.txt
+3,2020,paper,Automatically Ranked Russian Paraphrase Corpus for Text Generation,Vadim Gudkov; Olga Mitrofanova; Elizaveta Filippskikh,,,ngt2020.txt
+3,2020,paper,A Deep Reinforced Model for Zero-Shot Cross-Lingual Summarization with Bilingual Semantic Similarity Rewards,Zi-Yi Dou; Sachin Kumar; Yulia Tsvetkov,,,ngt2020.txt
+3,2020,paper,A Question Type Driven and Copy Loss Enhanced Frameworkfor Answer-Agnostic Neural Question Generation,Xiuyu Wu; Nan Jiang; Yunfang Wu,,,ngt2020.txt
+3,2020,paper,A Generative Approach to Titling and Clustering Wikipedia Sections,Anjalie Field; Sascha Rothe; Simon Baumgartner; Cong Yu; Abe Ittycheriah,,,ngt2020.txt
+3,2020,paper,The Unreasonable Volatility of Neural Machine Translation Models,Marzieh Fadaee; Christof Monz,,,ngt2020.txt
+3,2020,paper,Leveraging Sentence Similarity in Natural Language Generation: Improving Beam Search using Range Voting,Sebastian Borgeaud; Guy Emerson,,,ngt2020.txt
+3,2020,paper,"Distill, Adapt, Distill: Training Small, In-Domain Models for Neural Machine Translation",Mitchell Gordon; Kevin Duh,,,ngt2020.txt
+3,2020,paper,Training and Inference Methods for High-Coverage Neural Machine Translation,Michael Yang; Yixin Liu; Rahul Mayuranath,,,ngt2020.txt
+3,2020,paper,Meeting the 2020 Duolingo Challenge on a Shoestring,Tadashi Nomoto,,,ngt2020.txt
+3,2020,paper,English-to-Japanese Diverse Translation by Combining Forward and Backward Outputs,Masahiro Kaneko; Aizhan Imankulova; Tosho Hirasawa; Mamoru Komachi,,,ngt2020.txt
+3,2020,paper,POSTECH Submission on Duolingo Shared Task,Junsu Park; Hongseok Kwon; Jong-Hyeok Lee,,,ngt2020.txt
+3,2020,paper,The ADAPT System Description for the STAPLE 2020 English-to-Portuguese Translation Task,Rejwanul Haque; Yasmin Moslem; Andy Way,,,ngt2020.txt
+3,2020,paper,Expand and Filter: CUNI and LMU Systems for the WNGT 2020 Duolingo Shared Task,Jindřich Libovický; Zdeněk Kasner; Jindřich Helcl; Ondřej Dušek,,,ngt2020.txt
+3,2020,paper,Exploring Model Consensus to Generate Translation Paraphrases,Zhenhao Li; Marina Fomicheva; Lucia Specia,,,ngt2020.txt
+3,2020,paper,Growing Together: Modeling Human Language Learning With n-Best Multi-Checkpoint Machine Translation,El Moatez Billah Nagoudi; Muhammad Abdul-Mageed; Hasan Cavusoglu,,,ngt2020.txt
+3,2020,paper,Generating Diverse Translations via Weighted Fine-tuning and Hypotheses Filtering for the Duolingo STAPLE Task,Sweta Agrawal; Marine Carpuat,,,ngt2020.txt
+3,2020,paper,The JHU Submission to the 2020 Duolingo Shared Task on Simultaneous Translation and Paraphrase for Language Education,Huda Khayrallah; Jacob Bremerman; Arya D. McCarthy; Kenton Murray; Winston Wu; Matt Post,,,ngt2020.txt
+3,2020,paper,Simultaneous paraphrasing and translation by fine-tuning Transformer models,Rakesh Chada,,,ngt2020.txt
+3,2020,paper,The NiuTrans System for WNGT 2020 Efficiency Task,Chi Hu; Bei Li; Yinqiao Li; Ye Lin; Yanyang Li; Chenglong Wang; Tong Xiao; Jingbo Zhu,,,ngt2020.txt
+3,2020,paper,Efficient and High-Quality Neural Machine Translation with OpenNMT,Guillaume Klein; Dakun Zhang; Clément Chouteau; Josep Crego; Jean Senellart,,,ngt2020.txt
+3,2020,paper,Edinburgh’s Submissions to the 2020 Machine Translation Efficiency Task,Nikolay Bogoychev; Roman Grundkiewicz; Alham Fikri Aji; Maximiliana Behnke; Kenneth Heafield; Sidharth Kashyap; Emmanouil-Ioannis Farsarakis; Mateusz Chudyk,,,ngt2020.txt
+3,2020,paper,Improving Document-Level Neural Machine Translation with Domain Adaptation,Sami Ul Haq; Sadaf Abdul Rauf; Arslan Shoukat; Noor-e-Hira,,,ngt2020.txt
+3,2020,paper,Simultaneous Translation and Paraphrase for Language Education,Stephen Mayhew; Klinton Bicknell; Chris Brust; Bill McDowell; Will Monroe; Burr Settles,,,ngt2020.txt
+3,2020,session,Organizers,,,,ngt2020.txt
+3,2020,talk,Organizing committee,Alexandra Birch (organizer); Andrew Finch (organizer); Hiroaki Hayashi (organizer); Kenneth Heafield (organizer); Marcin Junczys-Dowmunt (organizer); Ioannis Konstas (organizer); Xian Li (organizer); Graham Neubig (organizer); Yusuke Oda (organizer),Organizers,,ngt2020.txt

@@ -1,0 +1,241 @@
+edition,year,kind,title,people,session,track,programme
+1,1994,paper,Automated Tone Transcription,Steven Bird,,,sigmorphon1994.txt
+1,1994,paper,Constraint-based Morpho-phonology,Michael Mastroianni; Bob Carpenter,,,sigmorphon1994.txt
+1,1994,paper,"Constraints, Exceptions and Representations",T. Mark Ellison,,,sigmorphon1994.txt
+1,1994,paper,Default Finite State Machines and Finite State Phonology,Gerald Penn; Richmond Thomason,,,sigmorphon1994.txt
+1,1994,paper,Lexical Phonology and Speech Style: Using a Model to Test a Theory,Sheila M. Williams,,,sigmorphon1994.txt
+1,1994,paper,Parsing Using Linearly Ordered Phonological Rules,Michael Maxwell,,,sigmorphon1994.txt
+1,1994,paper,Qualitative and Quantitative Dynamics of Vowels,Thomas C. Bourgeois; Richard T. Oehrle,,,sigmorphon1994.txt
+1,1994,paper,Segmenting Speech Without a Lexicon: The Roles of Phonotactics and Speech Source,Timothy A. Cartwright; Michael R. Brent,,,sigmorphon1994.txt
+2,1997,paper,A Complexity Measure for Diachronic Chinese Phonology,Anand Raman; John Newman; Jon Patrick,,,sigmorphon1997.txt
+2,1997,paper,Measuring Dialect Distance Phonetically,John Nerbonne; Wilbert Heeringa,,,sigmorphon1997.txt
+2,1997,paper,Self Organisation in Vowel Systems through Imitation,Bart de Boer,,,sigmorphon1997.txt
+2,1997,paper,Prediction of Vowel and Consonant Place of Articulation,Rene Carre; Maria Mody,,,sigmorphon1997.txt
+2,1997,paper,A Lexical Database Tool for Quantitative Phonological Research,Steven Bird,,,sigmorphon1997.txt
+2,1997,paper,A Czech Morphological Lexicon,Hana Skoumalova,,,sigmorphon1997.txt
+2,1997,paper,Stochastic phonological grammars and acceptability,John Coleman; Janet B. Pierrehumbert,,,sigmorphon1997.txt
+2,1997,paper,Linearization of Nonlinear Lexical Representations,George Anton Kiraz,,,sigmorphon1997.txt
+2,1997,session,Organizers,,,,sigmorphon1997.txt
+2,1997,talk,Organizing committee,John Coleman (organizer),Organizers,,sigmorphon1997.txt
+3,1998,paper,Generating Interlanguage Syllabification in Optimality Theory,Hyouk-Keun Kim,,,sigmorphon1998.txt
+3,1998,paper,Computing Declarative Prosodic Morphology,Markus Walther,,,sigmorphon1998.txt
+3,1998,paper,Three Formal Extensions to Primitive Optimality Theory,Daniel M. Albro,,,sigmorphon1998.txt
+3,1998,paper,Optimal Morphology,Jochen Trommer,,,sigmorphon1998.txt
+3,1998,paper,An Approach to the Automatic Acquisition of Phonotactic Constraints,Anja Belz,,,sigmorphon1998.txt
+3,1998,paper,Loanword formation: a neural network approach,Alan D. Blair; John Ingram,,,sigmorphon1998.txt
+3,1998,session,Organizers,,,,sigmorphon1998.txt
+3,1998,talk,Organizing committee,T. Mark Ellison (organizer),Organizers,,sigmorphon1998.txt
+4,2002,paper,Unsupervised Learning of Morphology for Building Lexicon for a Highly Inflectional Language,Utpal Sharma; Jugal Kalita; Rajib Das,,,sigmorphon2002.txt
+4,2002,paper,Unsupervised Learning of Morphology Using a Novel Directed Search Algorithm: Taking the First Step,Matthew G. Snover; Gaja E. Jarosz; Michael R. Brent,,,sigmorphon2002.txt
+4,2002,paper,Unsupervised Discovery of Morphemes,Mathias Creutz; Krista Lagus,,,sigmorphon2002.txt
+4,2002,paper,Unsupervised Learning of Morphology Without Morphemes,Sylvain Neuvel; Sean A. Fulop,,,sigmorphon2002.txt
+4,2002,paper,Using eigenvectors of the bigram graph to infer morpheme identity,Mikhail Belkin; John Goldsmith,,,sigmorphon2002.txt
+4,2002,paper,Unsupervised discovery of morphologically related words based on orthographic and semantic similarity,Marco Baroni; Johannes Matiasek; Harald Trost,,,sigmorphon2002.txt
+4,2002,paper,Modeling English Past Tense Intuitions with Minimal Generalization,Adam Albright; Bruce Hayes,,,sigmorphon2002.txt
+4,2002,paper,Probabilistic Context-Free Grammars for Phonology,Karin Müller,,,sigmorphon2002.txt
+5,2004,paper,Category competition drives contrast maintenance within an exemplar-based production/perception loop,Andrew Wedel,,,sigmorphon2004.txt
+5,2004,paper,Non-locality all the way through: Emergent Global Constraints in the Italian Morphological Lexicon,Vito Pirrelli; Basilio Calderone; Ivan Herreros; Michele Virgilio,,,sigmorphon2004.txt
+5,2004,paper,A Diachronic Approach for Schwa Deletion in Indo Aryan Languages,Monojit Choudhury; Anupam Basu; Sudeshna Sarkar,,,sigmorphon2004.txt
+5,2004,paper,Automatic Acquisition of Feature-Based Phonotactic Resources,Julie Carson-Berndsen; Robert Kelly; Moritz Neugebauer,,,sigmorphon2004.txt
+5,2004,paper,Priors in Bayesian Learning of Phonological Rules,Sharon Goldwater; Mark Johnson,,,sigmorphon2004.txt
+5,2004,paper,Induction of a Simple Morphology for Highly-Inflecting Languages,Mathias Creutz; Krista Lagus,,,sigmorphon2004.txt
+5,2004,paper,Unsupervised Induction of Natural Language Morphology Inflection Classes,Christian Monson; Alon Lavie; Jaime Carbonell; Lori Levin,,,sigmorphon2004.txt
+5,2004,paper,A Comparison of Two Different Approaches to Morphological Analysis of Dutch,Guy De Pauw; Tom Laureys; Walter Daelemans; Hugo Van hamme,,,sigmorphon2004.txt
+5,2004,paper,Multilingual Noise-Robust Supervised Morphological Analysis using the WordFrame Model,Richard Wicentowski,,,sigmorphon2004.txt
+5,2004,paper,Segment Predictability as a Cue in Word Segmentation: Application to Modern Greek,C. Anton Rytting,,,sigmorphon2004.txt
+5,2004,paper,Vi-xfst: A Visual Regular Expression Development Environment for Xerox Finite State Tool,Kemal Oflazer; Yasin Yılmaz,,,sigmorphon2004.txt
+6,2007,paper,Computing and Historical Phonology,John Nerbonne; T. Mark Ellison; Grzegorz Kondrak,,,sigmorphon2007.txt
+6,2007,paper,Word Similarity Metrics and Multilateral Comparison,Brett Kessler,,,sigmorphon2007.txt
+6,2007,paper,Bayesian Identification of Cognates and Correspondences,T. Mark Ellison,,,sigmorphon2007.txt
+6,2007,paper,"Testing Cladistics on Dialect Networks and Phyla (Gallo-Romance Vowels, Southern Italo-Romance Diasystems and Mayan Languages)",Antonella Gaillard-Corvaglia; Jean-Léo Léonard; Pierre Darlu,,,sigmorphon2007.txt
+6,2007,paper,The Relative Divergence of Dutch Dialect Pronunciations from their Common Source: An Exploratory Study,Wilbert Heeringa; Brian Joseph,,,sigmorphon2007.txt
+6,2007,paper,Can Corpus Based Measures be Used for Comparative Study of Languages?,Anil Kumar Singh; Harshit Surana,,,sigmorphon2007.txt
+6,2007,paper,Inducing Sound Segment Differences Using Pair Hidden Markov Models,Martijn Wieling; Therese Leinonen; John Nerbonne,,,sigmorphon2007.txt
+6,2007,paper,Phonological Reconstruction of a Dead Language Using the Gradual Learning Algorithm,Eric Smith,,,sigmorphon2007.txt
+6,2007,paper,"Evolution, Optimization, and Language Change: The Case of Bengali Verb Inflections",Monojit Choudhury; Vaibhav Jalan; Sudeshna Sarkar; Anupam Basu,,,sigmorphon2007.txt
+6,2007,paper,On the Geolinguistic Change in Northern France between 1300 and 1900: A Dialectometrical Inquiry,Hans Goebl,,,sigmorphon2007.txt
+6,2007,paper,Visualizing the Evaluation of Distance Measures,Thomas Pilz; Axel Philipsenburg; Wolfram Luther,,,sigmorphon2007.txt
+6,2007,paper,Data Nonlinearity in Exploratory Multivariate Analysis of Language Corpora,Hermann Moisl,,,sigmorphon2007.txt
+6,2007,paper,Emergence of Community Structures in Vowel Inventories: An Analysis Based on Complex Networks,Animesh Mukherjee; Monojit Choudhury; Anupam Basu; Niloy Ganguly,,,sigmorphon2007.txt
+6,2007,paper,Cognate Identification and Alignment Using Practical Orthographies,Michael Cysouw; Hagen Jung,,,sigmorphon2007.txt
+6,2007,paper,ParaMor: Minimally Supervised Induction of Paradigm Structure and Morphological Analysis,Christian Monson; Jaime Carbonell; Alon Lavie; Lori Levin,,,sigmorphon2007.txt
+6,2007,paper,Dynamic Correspondences: An Object-Oriented Approach to Tracking Sound Reconstructions,Tyler Peterson; Gessiane Picanço,,,sigmorphon2007.txt
+6,2007,paper,Creating a Comparative Dictionary of Totonac-Tepehua,Grzegorz Kondrak; David Beck; Philip Dilts,,,sigmorphon2007.txt
+6,2007,session,Organizers,,,,sigmorphon2007.txt
+6,2007,talk,Organizing committee,John Nerbonne (organizer); T. Mark Ellison (organizer); Grzegorz Kondrak (organizer),Organizers,,sigmorphon2007.txt
+7,2008,paper,Bayesian Learning over Conflicting Data: Predictions for Language Change,Rebecca Morley,,,sigmorphon2008.txt
+7,2008,paper,A Bayesian Model of Natural Language Phonology: Generating Alternations from Underlying Forms,David Ellis,,,sigmorphon2008.txt
+7,2008,paper,Unsupervised Word Segmentation for Sesotho Using Adaptor Grammars,Mark Johnson,,,sigmorphon2008.txt
+7,2008,paper,Three Correlates of the Typological Frequency of Quantity-Insensitive Stress Systems,Max Bane; Jason Riggle,,,sigmorphon2008.txt
+7,2008,paper,Phonotactic Probability and the Maori Passive: A Computational Approach,‘Ōiwi Parker Jones,,,sigmorphon2008.txt
+7,2008,paper,Evaluating an Agglutinative Segmentation Model for ParaMor,Christian Monson; Alon Lavie; Jaime Carbonell; Lori Levin,,,sigmorphon2008.txt
+7,2008,session,Talks and panels,,,,sigmorphon2008.txt
+7,2008,invited,Invited talk: Phonological Models in Automatic Speech Recognition,Karen Livescu,Talks and panels,,sigmorphon2008.txt
+7,2008,invited,Invited talk: Counting Rankings,Jason Riggle,Talks and panels,,sigmorphon2008.txt
+7,2008,session,Organizers,,,,sigmorphon2008.txt
+7,2008,talk,Organizing committee,Jason Eisner (organizer); Jeffrey Heinz (organizer),Organizers,,sigmorphon2008.txt
+8,2010,paper,Instance-Based Acquisition of Vowel Harmony,Frédéric Mailhot,,,sigmorphon2010.txt
+8,2010,paper,Verifying Vowel Harmony Typologies,Sara Finley,,,sigmorphon2010.txt
+8,2010,paper,Complexity of the Acquisition of Phonotactics in Optimality Theory,Giorgio Magri,,,sigmorphon2010.txt
+8,2010,paper,Maximum Likelihood Estimation of Feature-Based Distributions,Jeffrey Heinz; Cesar Koirala,,,sigmorphon2010.txt
+8,2010,paper,A Method for Compiling Two-Level Rules with Multiple Contexts,Kimmo Koskenniemi; Miikka Silfverberg,,,sigmorphon2010.txt
+8,2010,paper,Exploring Dialect Phonetic Variation Using PARAFAC,Jelena Prokić; Tim Van de Cruys,,,sigmorphon2010.txt
+8,2010,paper,Quantitative Evaluation of Competing Syllable Parses,Jason A. Shaw; Adamantios I. Gafos,,,sigmorphon2010.txt
+8,2010,paper,"Toward a Totally Unsupervised, Language-Independent Method for the Syllabification of Written Texts",Thomas Mayer,,,sigmorphon2010.txt
+8,2010,paper,Comparing Canonicalizations of Historical German Text,Bryan Jurish,,,sigmorphon2010.txt
+8,2010,paper,Semi-Supervised Learning of Concatenative Morphology,Oskar Kohonen; Sami Virpioja; Krista Lagus,,,sigmorphon2010.txt
+8,2010,paper,Morpho Challenge 2005-2010: Evaluations and Results,Mikko Kurimo; Sami Virpioja; Ville Turunen; Krista Lagus,,,sigmorphon2010.txt
+8,2010,session,Organizers,,,,sigmorphon2010.txt
+8,2010,talk,Organizing committee,Jeffrey Heinz (organizer); Lynne Cahill (organizer); Richard Wicentowski (organizer),Organizers,,sigmorphon2010.txt
+9,2014,paper,Revisiting Word Neighborhoods for Speech Recognition,Preethi Jyothi; Karen Livescu,,,sigmorphon2014.txt
+9,2014,paper,The Error-driven Ranking Model of the Acquisition of Phonotactics: How to Keep the Faithfulness Constraints at Bay,Giorgio Magri,,,sigmorphon2014.txt
+9,2014,paper,Comparing Models of Phonotactics for Word Segmentation,Natalie Schrimpf; Gaja E. Jarosz,,,sigmorphon2014.txt
+9,2014,paper,Generalizing Inflection Tables into Paradigms with Finite State Operations,Mans Hulden,,,sigmorphon2014.txt
+9,2014,paper,Automatic Conversion of Dialectal Tamil Text to Standard Written Tamil Text using FSTs,Marimuthu K; Sobha Lalitha Devi,,,sigmorphon2014.txt
+9,2014,paper,Rule Based Morphological Analyzer of Kazakh Language,Gulshat Kessikbayeva; Ilyas Cicekli,,,sigmorphon2014.txt
+9,2014,paper,"Rules, Analogy, and Social Factors Codetermine Past-tense Formation Patterns in English",Péter Rácz; Clayton Beckner; Jennifer B. Hay; Janet B. Pierrehumbert,,,sigmorphon2014.txt
+9,2014,paper,10 Open Questions in Computational Morphonology,Grzegorz Kondrak,,,sigmorphon2014.txt
+9,2014,session,Organizers,,,,sigmorphon2014.txt
+9,2014,talk,Organizing committee,Özlem Çetinoğlu (organizer); Jeffrey Heinz (organizer); Andreas Maletti (organizer); Jason Riggle (organizer),Organizers,,sigmorphon2014.txt
+10,2016,paper,Mining linguistic tone patterns with symbolic representation,Shuo Zhang,,,sigmorphon2016.txt
+10,2016,paper,The SIGMORPHON 2016 Shared Task—Morphological Reinflection,Ryan Cotterell; Christo Kirov; John Sylak-Glassman; David Yarowsky; Jason Eisner; Mans Hulden,,,sigmorphon2016.txt
+10,2016,paper,Morphological reinflection with convolutional neural networks,Robert Östling,,,sigmorphon2016.txt
+10,2016,paper,EHU at the SIGMORPHON 2016 Shared Task. A Simple Proposal: Grapheme-to-Phoneme for Inflection,Iñaki Alegria; Izaskun Etxeberria,,,sigmorphon2016.txt
+10,2016,paper,Morphological Reinflection via Discriminative String Transduction,Garrett Nicolai; Bradley Hauer; Adam St Arnaud; Grzegorz Kondrak,,,sigmorphon2016.txt
+10,2016,paper,Morphological reinflection with conditional random fields and unsupervised features,Ling Liu; Lingshuang Jack Mao,,,sigmorphon2016.txt
+10,2016,paper,Improving Sequence to Sequence Learning for Morphological Inflection Generation: The BIU-MIT Systems for the SIGMORPHON 2016 Shared Task for Morphological Reinflection,Roee Aharoni; Yoav Goldberg; Yonatan Belinkov,,,sigmorphon2016.txt
+10,2016,paper,Evaluating Sequence Alignment for Learning Inflectional Morphology,David King,,,sigmorphon2016.txt
+10,2016,paper,Using longest common subsequence and character models to predict word forms,Alexey Sorokin,,,sigmorphon2016.txt
+10,2016,paper,MED: The LMU System for the SIGMORPHON 2016 Shared Task on Morphological Reinflection,Katharina Kann; Hinrich Schütze,,,sigmorphon2016.txt
+10,2016,paper,The Columbia University - New York University Abu Dhabi SIGMORPHON 2016 Morphological Reinflection Shared Task Submission,Dima Taji; Ramy Eskander; Nizar Habash; Owen Rambow,,,sigmorphon2016.txt
+10,2016,paper,Letter Sequence Labeling for Compound Splitting,Jianqiang Ma; Verena Henrich; Erhard Hinrichs,,,sigmorphon2016.txt
+10,2016,paper,Automatic Detection of Intra-Word Code-Switching,Dong Nguyen; Leonie Cornips,,,sigmorphon2016.txt
+10,2016,paper,Read my points: Effect of animation type when speech-reading from EMA data,Kristy James; Martijn Wieling,,,sigmorphon2016.txt
+10,2016,paper,Predicting the Direction of Derivation in English Conversion,Max Kisselew; Laura Rimell; Alexis Palmer; Sebastian Padó,,,sigmorphon2016.txt
+10,2016,paper,Morphological Segmentation Can Improve Syllabification,Garrett Nicolai; Lei Yao; Grzegorz Kondrak,,,sigmorphon2016.txt
+10,2016,paper,Towards a Formal Representation of Components of German Compounds,Thierry Declerck; Piroska Lendvai,,,sigmorphon2016.txt
+10,2016,paper,Towards robust cross-linguistic comparisons of phonological networks,Philippa Shoemark; Sharon Goldwater; James Kirby; Rik Sarkar,,,sigmorphon2016.txt
+10,2016,paper,Morphotactics as Tier-Based Strictly Local Dependencies,Alëna Aksënova; Thomas Graf; Sedigheh Moradi,,,sigmorphon2016.txt
+10,2016,paper,A Multilinear Approach to the Unsupervised Learning of Morphology,Anthony Meyer; Markus Dickinson,,,sigmorphon2016.txt
+10,2016,paper,Inferring Morphotactics from Interlinear Glossed Text: Combining Clustering and Precision Grammars,Olga Zamaraeva,,,sigmorphon2016.txt
+10,2016,session,Organizers,,,,sigmorphon2016.txt
+10,2016,talk,Organizing committee,Micha Elsner (organizer); Sandra Kuebler (organizer),Organizers,,sigmorphon2016.txt
+11,2019,paper,AX Semantics’ Submission to the SIGMORPHON 2019 Shared Task,Andreas Madsack; Robert Weißgraeber,,,sigmorphon2019.txt
+11,2019,paper,Cognate Projection for Low-Resource Inflection Generation,Bradley Hauer; Amir Ahmad Habibi; Yixing Luan; Rashed Rubby Riyadh; Grzegorz Kondrak,,,sigmorphon2019.txt
+11,2019,paper,Cross-Lingual Lemmatization and Morphology Tagging with Two-Stage Multilingual BERT Fine-Tuning,Dan Kondratyuk,,,sigmorphon2019.txt
+11,2019,paper,CBNU System for SIGMORPHON 2019 Shared Task 2: a Pipeline Model,Uygun Shadikhodjaev; Jae Sung Lee,,,sigmorphon2019.txt
+11,2019,paper,Morpheus: A Neural Network for Jointly Learning Contextual Lemmatization and Morphological Tagging,Eray Yildiz; A. Cüneyd Tantuğ,,,sigmorphon2019.txt
+11,2019,paper,"Multi-Team: A Multi-attention, Multi-decoder Approach to Morphological Analysis",Ahmet Üstün; Rob van der Goot; Gosse Bouma; Gertjan van Noord,,,sigmorphon2019.txt
+11,2019,paper,IT–IST at the SIGMORPHON 2019 Shared Task: Sparse Two-headed Models for Inflection,Ben Peters; André F. T. Martins,,,sigmorphon2019.txt
+11,2019,paper,CMU-01 at the SIGMORPHON 2019 Shared Task on Crosslinguality and Context in Morphology,Aditi Chaudhary; Elizabeth Salesky; Gayatri Bhat; David R. Mortensen; Jaime Carbonell; Yulia Tsvetkov,,,sigmorphon2019.txt
+11,2019,paper,Cross-lingual morphological inflection with explicit alignment,Çağrı Çöltekin,,,sigmorphon2019.txt
+11,2019,paper,THOMAS: The Hegemonic OSU Morphological Analyzer using Seq2seq,Byung-Doh Oh; Pranav Maneriker; Nanjiang Jiang,,,sigmorphon2019.txt
+11,2019,paper,"Sigmorphon 2019 Task 2 system description paper: Morphological analysis in context for many languages, with supervision from only a few",Brad Aiken; Jared Kelly; Alexis Palmer; Suleyman Olcay Polat; Taraka Rama; Rodney Nielsen,,,sigmorphon2019.txt
+11,2019,paper,"UDPipe at SIGMORPHON 2019: Contextualized Embeddings, Regularization with Morphological Categories, Corpora Merging",Milan Straka; Jana Straková; Jan Hajic,,,sigmorphon2019.txt
+11,2019,paper,CUNI–Malta system at SIGMORPHON 2019 Shared Task on Morphological Analysis and Lemmatization in context: Operation-based word formation,Ronald Cardenas; Claudia Borg; Daniel Zeman,,,sigmorphon2019.txt
+11,2019,paper,A Little Linguistics Goes a Long Way: Unsupervised Segmentation with Limited Language Specific Guidance,Alexander Erdmann; Salam Khalifa; Mai Oudah; Nizar Habash; Houda Bouamor,,,sigmorphon2019.txt
+11,2019,paper,Equiprobable mappings in weighted constraint grammars,Arto Anttila; Scott Borgeson; Giorgio Magri,,,sigmorphon2019.txt
+11,2019,paper,Unbounded Stress in Subregular Phonology,Yiding Hao; Samuel Andersson,,,sigmorphon2019.txt
+11,2019,paper,Data mining Mandarin tone contour shapes,Shuo Zhang,,,sigmorphon2019.txt
+11,2019,paper,Convolutional neural networks for low-resource morpheme segmentation: baseline or state-of-the-art?,Alexey Sorokin,,,sigmorphon2019.txt
+11,2019,paper,What do phone embeddings learn about Phonology?,Sudheer Kolachina; Lilla Magyar,,,sigmorphon2019.txt
+11,2019,paper,Inverting and Modeling Morphological Inflection,Yohei Oseki; Yasutada Sudo; Hiromu Sakai; Alec Marantz,,,sigmorphon2019.txt
+11,2019,paper,Augmenting a German Morphological Database by Data-Intense Methods,Petra Steiner,,,sigmorphon2019.txt
+11,2019,paper,Unsupervised Morphological Segmentation for Low-Resource Polysynthetic Languages,Ramy Eskander; Judith Klavans; Smaranda Muresan,,,sigmorphon2019.txt
+11,2019,paper,Weakly deterministic transformations are subregular,Andrew Lamont; Charlie O’Hara; Caitlin Smith,,,sigmorphon2019.txt
+11,2019,paper,Encoder-decoder models for latent phonological representations of words,Cassandra L. Jacobs; Frédéric Mailhot,,,sigmorphon2019.txt
+11,2019,paper,Action-Sensitive Phonological Dependencies,Yiding Hao; Dustin Bowers,,,sigmorphon2019.txt
+11,2019,paper,The SIGMORPHON 2019 Shared Task: Morphological Analysis in Context and Cross-Lingual Transfer for Inflection,Arya D. McCarthy; Ekaterina Vylomova; Shijie Wu; Chaitanya Malaviya; Lawrence Wolf-Sonkin; Garrett Nicolai; Christo Kirov; Miikka Silfverberg; Sabrina J. Mielke; Jeffrey Heinz; Ryan Cotterell; Mans Hulden,,,sigmorphon2019.txt
+11,2019,session,Organizers,,,,sigmorphon2019.txt
+11,2019,talk,Organizing committee,Garrett Nicolai (organizer); Ryan Cotterell (organizer),Organizers,,sigmorphon2019.txt
+12,2020,paper,SIGMORPHON 2020 Shared Task 0: Typologically Diverse Morphological Inflection,Ekaterina Vylomova; Jennifer White; Elizabeth Salesky; Sabrina J. Mielke; Shijie Wu; Edoardo Maria Ponti; Rowan Hall Maudslay; Ran Zmigrod; Josef Valvoda; Svetlana Toldova; Francis M. Tyers; Elena Klyachko; Ilya Yegorov; Natalia Krizhanovsky; Paula Czarnowska; Irene Nikkarinen; Andrew Krizhanovsky; Tiago Pimentel; Lucas Torroba Hennigen; Christo Kirov; Garrett Nicolai; Adina Williams; Antonios Anastasopoulos; Hilaria Cruz; Eleanor Chodroff; Ryan Cotterell; Miikka Silfverberg; Mans Hulden,,,sigmorphon2020.txt
+12,2020,paper,The SIGMORPHON 2020 Shared Task on Multilingual Grapheme-to-Phoneme Conversion,Kyle Gorman; Lucas F.E. Ashby; Aaron Goyzueta; Arya D. McCarthy; Shijie Wu; Daniel You,,,sigmorphon2020.txt
+12,2020,paper,The SIGMORPHON 2020 Shared Task on Unsupervised Morphological Paradigm Completion,Katharina Kann; Arya D. McCarthy; Garrett Nicolai; Mans Hulden,,,sigmorphon2020.txt
+12,2020,paper,One-Size-Fits-All Multilingual Models,Ben Peters; André F. T. Martins,,,sigmorphon2020.txt
+12,2020,paper,Ensemble Self-Training for Low-Resource Languages: Grapheme-to-Phoneme Conversion and Morphological Inflection,Xiang Yu; Ngoc Thang Vu; Jonas Kuhn,,,sigmorphon2020.txt
+12,2020,paper,The CMU-LTI submission to the SIGMORPHON 2020 Shared Task 0: Language-Specific Cross-Lingual Transfer,Nikitha Murikinati; Antonios Anastasopoulos,,,sigmorphon2020.txt
+12,2020,paper,Grapheme-to-Phoneme Conversion with a Multilingual Transformer Model,Omnia ElSaadany; Benjamin Suter,,,sigmorphon2020.txt
+12,2020,paper,The NYU-CUBoulder Systems for SIGMORPHON 2020 Task 0 and Task 2,Assaf Singer; Katharina Kann,,,sigmorphon2020.txt
+12,2020,paper,The IMS–CUBoulder System for the SIGMORPHON 2020 Shared Task on Unsupervised Morphological Paradigm Completion,Manuel Mager; Katharina Kann,,,sigmorphon2020.txt
+12,2020,paper,SIGMORPHON 2020 Task 0 System Description: ETH Zürich Team,Martina Forster; Clara Meister,,,sigmorphon2020.txt
+12,2020,paper,KU-CST at the SIGMORPHON 2020 Task 2 on Unsupervised Morphological Paradigm Completion,Manex Agirrezabal; Jürgen Wedekind,,,sigmorphon2020.txt
+12,2020,paper,Low-Resource G2P and P2G Conversion with Synthetic Training Data,Bradley Hauer; Amir Ahmad Habibi; Yixing Luan; Arnob Mallik; Grzegorz Kondrak,,,sigmorphon2020.txt
+12,2020,paper,Frustratingly Easy Multilingual Grapheme-to-Phoneme Conversion,Nikhil Prabhu; Katharina Kann,,,sigmorphon2020.txt
+12,2020,paper,Exploring Neural Architectures And Techniques For Typologically Diverse Morphological Inflection,Pratik Jayarao; Siddhanth Pillay; Pranav Thombre; Aditi Chaudhary,,,sigmorphon2020.txt
+12,2020,paper,University of Illinois Submission to the SIGMORPHON 2020 Shared Task 0: Typologically Diverse Morphological Inflection,Marc E. Canby; Aidana Karipbayeva; Bryan J. Lunt; Sahand Mozaffari; Charlotte R. Yoder; Julia Hockenmaier,,,sigmorphon2020.txt
+12,2020,paper,One Model to Pronounce Them All: Multilingual Grapheme-to-Phoneme Conversion With a Transformer Ensemble,Kaili Vesik; Muhammad Abdul-Mageed; Miikka Silfverberg,,,sigmorphon2020.txt
+12,2020,paper,Leveraging Principal Parts for Morphological Inflection,Ling Liu; Mans Hulden,,,sigmorphon2020.txt
+12,2020,paper,Linguist vs. Machine: Rapid Development of Finite-State Morphological Grammars,Sarah Beemer; Zak Boston; April Bukoski; Daniel Chen; Princess Dickens; Andrew Gerlach; Torin Hopkins; Parth Anand Jawale; Chris Koski; Akanksha Malhotra; Piyush Mishra; Saliha Muradoglu; Lan Sang; Tyler Short; Sagarika Shreevastava; Elizabeth Spaulding; Testumichi Umada; Beilei Xiang; Changbing Yang; Mans Hulden,,,sigmorphon2020.txt
+12,2020,paper,CLUZH at SIGMORPHON 2020 Shared Task on Multilingual Grapheme-to-Phoneme Conversion,Peter Makarov; Simon Clematide,,,sigmorphon2020.txt
+12,2020,paper,The UniMelb Submission to the SIGMORPHON 2020 Shared Task 0: Typologically Diverse Morphological Inflection,Andreas Scherbakov,,,sigmorphon2020.txt
+12,2020,paper,Data Augmentation for Transformer-based G2P,Zach Ryan; Mans Hulden,,,sigmorphon2020.txt
+12,2020,paper,Transliteration for Cross-Lingual Morphological Inflection,Nikitha Murikinati; Antonios Anastasopoulos; Graham Neubig,,,sigmorphon2020.txt
+12,2020,paper,Evaluating Neural Morphological Taggers for Sanskrit,Ashim Gupta; Amrith Krishna; Pawan Goyal; Oliver Hellwig,,,sigmorphon2020.txt
+12,2020,paper,Getting the ##life out of living: How Adequate Are Word-Pieces for Modelling Complex Morphology?,Stav Klein; Reut Tsarfaty,,,sigmorphon2020.txt
+12,2020,paper,Induced Inflection-Set Keyword Search in Speech,Oliver Adams; Matthew Wiesner; Jan Trmal; Garrett Nicolai; David Yarowsky,,,sigmorphon2020.txt
+12,2020,paper,Representation Learning for Discovering Phonemic Tone Contours,Bai Li; Jing Yi Xie; Frank Rudzicz,,,sigmorphon2020.txt
+12,2020,paper,Joint learning of constraint weights and gradient inputs in Gradient Symbolic Computation with constrained optimization,Max Nelson,,,sigmorphon2020.txt
+12,2020,paper,In search of isoglosses: continuous and discrete language embeddings in Slavic historical phonology,Chundra Cathcart; Florian Wandl,,,sigmorphon2020.txt
+12,2020,paper,Multi-Tiered Strictly Local Functions,Phillip Burness; Kevin McMullin,,,sigmorphon2020.txt
+12,2020,session,Organizers,,,,sigmorphon2020.txt
+12,2020,talk,Organizing committee,Garrett Nicolai (organizer); Kyle Gorman (organizer); Ryan Cotterell (organizer),Organizers,,sigmorphon2020.txt
+13,2021,paper,Towards Detection and Remediation of Phonemic Confusion,Francois Roewer-Despres; Arnold Yeung; Ilan Kogan,,,sigmorphon2021.txt
+13,2021,paper,Recursive prosody is not finite-state,Hossep Dolatian; Aniello De Santo; Thomas Graf,,,sigmorphon2021.txt
+13,2021,paper,The Match-Extend serialization algorithm in Multiprecedence,Maxime Papillon,,,sigmorphon2021.txt
+13,2021,paper,Incorporating tone in the calculation of phonotactic probability,James Kirby,,,sigmorphon2021.txt
+13,2021,paper,MorphyNet: a Large Multilingual Database of Derivational and Inflectional Morphology,Khuyagbaatar Batsuren; Gábor Bella; Fausto Giunchiglia,,,sigmorphon2021.txt
+13,2021,paper,A Study of Morphological Robustness of Neural Machine Translation,Sai Muralidhar Jayanthi; Adithya Pratapa,,,sigmorphon2021.txt
+13,2021,paper,Sample-efficient Linguistic Generalizations through Program Synthesis: Experiments with Phonology Problems,Saujas Vaduguru; Aalok Sathe; Monojit Choudhury; Dipti Sharma,,,sigmorphon2021.txt
+13,2021,paper,Findings of the SIGMORPHON 2021 Shared Task on Unsupervised Morphological Paradigm Clustering,Adam Wiemerslage; Arya D. McCarthy; Alexander Erdmann; Garrett Nicolai; Manex Agirrezabal; Miikka Silfverberg; Mans Hulden; Katharina Kann,,,sigmorphon2021.txt
+13,2021,paper,Adaptor Grammars for Unsupervised Paradigm Clustering,Kate McCurdy; Sharon Goldwater; Adam Lopez,,,sigmorphon2021.txt
+13,2021,paper,Orthographic vs. Semantic Representations for Unsupervised Morphological Paradigm Clustering,E. Margaret Perkoff; Josh Daniels; Alexis Palmer,,,sigmorphon2021.txt
+13,2021,paper,Unsupervised Paradigm Clustering Using Transformation Rules,Changbing Yang; Garrett Nicolai; Miikka Silfverberg,,,sigmorphon2021.txt
+13,2021,paper,Paradigm Clustering with Weighted Edit Distance,Andrew Gerlach; Adam Wiemerslage; Katharina Kann,,,sigmorphon2021.txt
+13,2021,paper,Results of the Second SIGMORPHON Shared Task on Multilingual Grapheme-to-Phoneme Conversion,Lucas F.E. Ashby; Travis M. Bartley; Simon Clematide; Luca Del Signore; Cameron Gibson; Kyle Gorman; Yeonju Lee-Sikka; Peter Makarov; Aidan Malanoski; Sean Miller; Omar Ortiz; Reuben Raff; Arundhati Sengupta; Bora Seo; Yulia Spektor; Winnie Yan,,,sigmorphon2021.txt
+13,2021,paper,Data augmentation for low-resource grapheme-to-phoneme mapping,Michael Hammond,,,sigmorphon2021.txt
+13,2021,paper,Linguistic Knowledge in Multilingual Grapheme-to-Phoneme Conversion,Roger Yu-Hsiang Lo; Garrett Nicolai,,,sigmorphon2021.txt
+13,2021,paper,"Avengers, Ensemble! Benefits of ensembling in grapheme-to-phoneme prediction",Vagrant Gautam; Wang Yau Li; Zafarullah Mahmood; Frédéric Mailhot; Shreekantha Nadig; Riqiang Wang; Nathan Zhang,,,sigmorphon2021.txt
+13,2021,paper,CLUZH at SIGMORPHON 2021 Shared Task on Multilingual Grapheme-to-Phoneme Conversion: Variations on a Baseline,Simon Clematide; Peter Makarov,,,sigmorphon2021.txt
+13,2021,paper,What transfers in morphological inflection? Experiments with analogical models,Micha Elsner,,,sigmorphon2021.txt
+13,2021,paper,Simple induction of (deterministic) probabilistic finite-state automata for phonotactics by stochastic gradient descent,Huteng Dai; Richard Futrell,,,sigmorphon2021.txt
+13,2021,paper,Recognizing Reduplicated Forms: Finite-State Buffered Machines,Yang Wang,,,sigmorphon2021.txt
+13,2021,paper,An FST morphological analyzer for the Gitksan language,Clarissa Forbes; Garrett Nicolai; Miikka Silfverberg,,,sigmorphon2021.txt
+13,2021,paper,Comparative Error Analysis in Neural and Finite-state Models for Unsupervised Character-level Transduction,Maria Ryskina; Eduard Hovy; Taylor Berg-Kirkpatrick; Matthew R. Gormley,,,sigmorphon2021.txt
+13,2021,paper,Finite-state Model of Shupamem Reduplication,Magdalena Markowska; Jeffrey Heinz; Owen Rambow,,,sigmorphon2021.txt
+13,2021,paper,Improved pronunciation prediction accuracy using morphology,Dravyansh Sharma; Saumya Sahai; Neha Chaudhari; Antoine Bruguier,,,sigmorphon2021.txt
+13,2021,paper,SIGMORPHON 2021 Shared Task on Morphological Reinflection: Generalization Across Languages,Tiago Pimentel; Maria Ryskina; Sabrina J. Mielke; Shijie Wu; Eleanor Chodroff; Brian Leonard; Garrett Nicolai; Yustinus Ghanggo Ate; Salam Khalifa; Nizar Habash; Charbel El-Khaissi; Omer Goldman; Michael Gasser; William Lane; Matt Coler; Arturo Oncevay; Jaime Rafael Montoya Samame; Gema Celeste Silva Villegas; Adam Ek; Jean-Philippe Bernardy; Andrey Shcherbakov; Aziyana Bayyr-ool; Karina Sheifer; Sofya Ganieva; Matvey Plugaryov; Elena Klyachko; Ali Salehi; Andrew Krizhanovsky; Natalia Krizhanovsky; Clara Vania; Sardana Ivanova; Aelita Salchak; Christopher Straughn; Zoey Liu; Jonathan North Washington; Duygu Ataman; Witold Kieraś; Marcin Woliński; Totok Suhardijanto; Niklas Stoehr; Zahroh Nuriah; Shyam Ratan; Francis M. Tyers; Edoardo Maria Ponti; Grant Aiton; Richard J. Hatcher; Emily Prud’hommeaux; Ritesh Kumar; Mans Hulden; Botond Barta; Dorina Lakatos; Gábor Szolnok; Judit Ács; Mohit Raj; David Yarowsky; Ryan Cotterell; Ben Ambridge; Ekaterina Vylomova,,,sigmorphon2021.txt
+13,2021,paper,Training Strategies for Neural Multilingual Morphological Inflection,Adam Ek; Jean-Philippe Bernardy,,,sigmorphon2021.txt
+13,2021,paper,BME Submission for SIGMORPHON 2021 Shared Task 0. A Three Step Training Approach with Data Augmentation for Morphological Inflection,Gábor Szolnok; Botond Barta; Dorina Lakatos; Judit Ács,,,sigmorphon2021.txt
+13,2021,paper,Not Quite There Yet: Combining Analogical Patterns and Encoder-Decoder Networks for Cognitively Plausible Inflection,Basilio Calderone; Nabil Hathout; Olivier Bonami,,,sigmorphon2021.txt
+13,2021,paper,Were We There Already? Applying Minimal Generalization to the SIGMORPHON-UniMorph Shared Task on Cognitively Plausible Morphological Inflection,Colin Wilson; Jane S.Y. Li,,,sigmorphon2021.txt
+13,2021,session,Organizers,,,,sigmorphon2021.txt
+13,2021,talk,Organizing committee,Garrett Nicolai (organizer); Kyle Gorman (organizer); Ryan Cotterell (organizer),Organizers,,sigmorphon2021.txt
+14,2023,paper,Translating a low-resource language using GPT-3 and a human-readable dictionary,Micha Elsner; Jordan Needle,,,sigmorphon2023.txt
+14,2023,paper,Evaluating Cross Lingual Transfer for Morphological Analysis: a Case Study of Indian Languages,Siddhesh Pawar; Partha Talukdar; Pushpak Bhattacharyya,,,sigmorphon2023.txt
+14,2023,paper,Joint Learning Model for Low-Resource Agglutinative Language Morphological Tagging,Gulinigeer Abudouwaili; Kahaerjiang Abiderexiti; Nian Yi; Aishan Wumaier,,,sigmorphon2023.txt
+14,2023,paper,Revisiting and Amending Central Kurdish Data on UniMorph 4.0,Sina Ahmadi; Aso Mahmudi,,,sigmorphon2023.txt
+14,2023,paper,Investigating Phoneme Similarity with Artificially Accented Speech,Margot Masson; Julie Carson-Berndsen,,,sigmorphon2023.txt
+14,2023,paper,"Generalized Glossing Guidelines: An Explicit, Human- and Machine-Readable, Item-and-Process Convention for Morphological Annotation",David R. Mortensen; Ela Gulsen; Taiqi He; Nathaniel Robinson; Jonathan Amith; Lindia Tjuatja; Lori Levin,,,sigmorphon2023.txt
+14,2023,paper,Jambu: A historical linguistic database for South Asian languages,Aryaman Arora; Adam Farris; Samopriya Basu; Suresh Kolichala,,,sigmorphon2023.txt
+14,2023,paper,Lightweight morpheme labeling in context: Using structured linguistic representations to support linguistic analysis for the language documentation context,Bhargav Shandilya; Alexis Palmer,,,sigmorphon2023.txt
+14,2023,paper,Improving Automated Prediction of English Lexical Blends Through the Use of Observable Linguistic Features,Jarem Saunders,,,sigmorphon2023.txt
+14,2023,paper,"Colexifications for Bootstrapping Cross-lingual Datasets: The Case of Phonology, Concreteness, and Affectiveness",Yiyi Chen; Johannes Bjerva,,,sigmorphon2023.txt
+14,2023,paper,Character alignment methods for dialect-to-standard normalization,Yves Scherrer,,,sigmorphon2023.txt
+14,2023,paper,SIGMORPHON–UniMorph 2023 Shared Task 0: Typologically Diverse Morphological Inflection,Omer Goldman; Khuyagbaatar Batsuren; Salam Khalifa; Aryaman Arora; Garrett Nicolai; Reut Tsarfaty; Ekaterina Vylomova,,,sigmorphon2023.txt
+14,2023,paper,"SIGMORPHON–UniMorph 2023 Shared Task 0, Part 2: Cognitively Plausible Morphophonological Generalization in Korean",Canaan Breiss; Jinyoung Jo,,,sigmorphon2023.txt
+14,2023,paper,Morphological reinflection with weighted finite-state transducers,Alice Kwak; Michael Hammond; Cheyenne Wing,,,sigmorphon2023.txt
+14,2023,paper,Linear Discriminative Learning: a competitive non-neural baseline for morphological inflection,Cheonkam Jeong; Dominic Schmitz; Akhilesh Kakolu Ramarao; Anna Stein; Kevin Tang,,,sigmorphon2023.txt
+14,2023,paper,Tü-CL at SIGMORPHON 2023: Straight-Through Gradient Estimation for Hard Attention,Leander Girrbach,,,sigmorphon2023.txt
+14,2023,paper,The BGU-MeLeL System for the SIGMORPHON 2023 Shared Task on Morphological Inflection,Gal Astrach; Yuval Pinter,,,sigmorphon2023.txt
+14,2023,paper,Findings of the SIGMORPHON 2023 Shared Task on Interlinear Glossing,Michael Ginn; Sarah Moeller; Alexis Palmer; Anna Stacey; Garrett Nicolai; Mans Hulden; Miikka Silfverberg,,,sigmorphon2023.txt
+14,2023,paper,LISN @ SIGMORPHON 2023 Shared Task on Interlinear Glossing,Shu Okabe; François Yvon,,,sigmorphon2023.txt
+14,2023,paper,SigMoreFun Submission to the SIGMORPHON Shared Task on Interlinear Glossing,Taiqi He; Lindia Tjuatja; Nathaniel Robinson; Shinji Watanabe; David R. Mortensen; Graham Neubig; Lori Levin,,,sigmorphon2023.txt
+14,2023,paper,An Ensembled Encoder-Decoder System for Interlinear Glossed Text,Edith Coates,,,sigmorphon2023.txt
+14,2023,paper,Glossy Bytes: Neural Glossing using Subword Encoding,Ziggy Cross; Michelle Yun; Ananya Apparaju; Jata MacCabe; Garrett Nicolai; Miikka Silfverberg,,,sigmorphon2023.txt
+14,2023,paper,The SIGMORPHON 2022 Shared Task on Cross-lingual and Low-Resource Grapheme-to-Phoneme Conversion,Arya D. McCarthy; Jackson L. Lee; Alexandra DeLucia; Travis Bartley; Milind Agarwal; Lucas F.E. Ashby; Luca Del Signore; Cameron Gibson; Reuben Raff; Winston Wu,,,sigmorphon2023.txt
+14,2023,paper,SIGMORPHON 2022 Shared Task on Grapheme-to-Phoneme Conversion Submission Description: Sequence Labelling for G2P,Leander Girrbach,,,sigmorphon2023.txt
+14,2023,paper,Low-resource grapheme-to-phoneme mapping with phonetically-conditioned transfer,Michael Hammond,,,sigmorphon2023.txt
+14,2023,paper,A future for universal grapheme-phoneme transduction modeling with neuralized finite-state transducers,Chu-Cheng Lin,,,sigmorphon2023.txt
+14,2023,paper,Fine-tuning mSLAM for the SIGMORPHON 2022 Shared Task on Grapheme-to-Phoneme Conversion,Dan Garrette,,,sigmorphon2023.txt
+14,2023,session,Organizers,,,,sigmorphon2023.txt
+14,2023,talk,Organizing committee,Garrett Nicolai (organizer); Eleanor Chodroff (organizer); Frédéric Mailhot (organizer); Çağrı Çöltekin (organizer),Organizers,,sigmorphon2023.txt

@@ -1,0 +1,24 @@
+# Settings of the BioNLP atlas. It has no repository of its own: it lives in
+# the folder bionlp/ of the atlas of natural language processing workshops, and its page is docs/bionlp/
+# (build: ATLAS_SUB=bionlp). Made by tools/import_workshops.py.
+id: bionlp
+short: "BioNLP"
+name: "Workshop on Biomedical Natural Language Processing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NLP-Workshops_atlas
+site: https://atlas-science.github.io/NLP-Workshops_atlas/bionlp/
+intro: >-
+  Every circle is a person who took part in BioNLP (Workshop on Biomedical Natural Language Processing).
+  It is about reading medical records and papers of biology with a computer.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2002-2003, 2007-2008, 2010-2011, 2013-2020, 2022-2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 2003 (the ACL Anthology does not name them), and the workshops held with other conferences than ACL.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

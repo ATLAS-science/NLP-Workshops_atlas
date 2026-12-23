@@ -1,0 +1,38 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Language-independent Gender Prediction on Twitter,Nikola Ljubešić; Darja Fišer; Tomaž Erjavec,,,nlpcss2017.txt
+1,2017,paper,When does a compliment become sexist? Analysis and classification of ambivalent sexism using twitter data,Akshita Jha; Radhika Mamidi,,,nlpcss2017.txt
+1,2017,paper,Personality Driven Differences in Paraphrase Preference,Daniel Preoţiuc-Pietro; Jordan Carpenter; Lyle Ungar,,,nlpcss2017.txt
+1,2017,paper,community2vec: Vector representations of online communities encode semantic relationships,Trevor Martin,,,nlpcss2017.txt
+1,2017,paper,Telling Apart Tweets Associated with Controversial versus Non-Controversial Topics,Aseel Addawood; Rezvaneh Rezapour; Omid Abdar; Jana Diesner,,,nlpcss2017.txt
+1,2017,paper,Cross-Lingual Classification of Topics in Political Texts,Goran Glavaš; Federico Nanni; Simone Paolo Ponzetto,,,nlpcss2017.txt
+1,2017,paper,Mining Social Science Publications for Survey Variables,Andrea Zielinski; Peter Mutschke,,,nlpcss2017.txt
+1,2017,paper,Linguistic Markers of Influence in Informal Interactions,Shrimai Prabhumoye; Samridhi Choudhary; Evangelia Spiliopoulou; Christopher Bogart; Carolyn Rose; Alan W Black,,,nlpcss2017.txt
+1,2017,paper,Non-lexical Features Encode Political Affiliation on Twitter,Rachael Tatman; Leo Stewart; Amandalynne Paullada; Emma Spiro,,,nlpcss2017.txt
+1,2017,paper,Modelling Participation in Small Group Social Sequences with Markov Rewards Analysis,Gabriel Murray,,,nlpcss2017.txt
+1,2017,paper,Code-Switching as a Social Act: The Case of Arabic Wikipedia Talk Pages,Michael Yoder; Shruti Rijhwani; Carolyn Rose; Lori Levin,,,nlpcss2017.txt
+1,2017,paper,How Does Twitter User Behavior Vary Across Demographic Groups?,Zach Wood-Doughty; Michael Smith; David Broniatowski; Mark Dredze,,,nlpcss2017.txt
+1,2017,paper,Ideological Phrase Indicators for Classification of Political Discourse Framing on Twitter,Kristen Johnson; I-Ta Lee; Dan Goldwasser,,,nlpcss2017.txt
+1,2017,session,Organizers,,,,nlpcss2017.txt
+1,2017,talk,Organizing committee,Dirk Hovy (organizer); Svitlana Volkova (organizer); David Bamman (organizer); David Jurgens (organizer); Brendan O’Connor (organizer); Oren Tsur (organizer); A. Seza Doğruöz (organizer),Organizers,,nlpcss2017.txt
+2,2026,paper,Prompt Perturbations Reveal Human-Like Biases in Large Language Model Survey Responses,Jens Rupprecht; Georg Ahnert; Markus Strohmaier,,,nlpcss2026.txt
+2,2026,paper,"Borrowed Words, Borrowed Minds: Probing LLM Choice of English-Derived Loanwords in Japanese",Joseph James,,,nlpcss2026.txt
+2,2026,paper,Does Local News Stay Local?: Online Content Shifts in Sinclair-Acquired Stations,Miriam Wanner; Sophia Hager; Anjalie Field,,,nlpcss2026.txt
+2,2026,paper,Learning Moral Diversity: Modelling Individual Perspectives in Moral Classification of Texts,Yi Ren; Lewis Mitchell; Matthew Roughan,,,nlpcss2026.txt
+2,2026,paper,Launch and Aftermath: Contrasting Social Media Responses to Chatbot Releases. The Cases of Meta’s Galactica and OpenAI’s ChatGPT,Maximilian Weber; Johannes B. Gruber,,,nlpcss2026.txt
+2,2026,paper,When Do LLMs Need Human Experts? Evidence for Social Science from Jurisprudential Classification,Caroline Cheng; Edward Stiglitz; David Mimno; Matthew Wilkens,,,nlpcss2026.txt
+2,2026,paper,An NLP Framework for Analyzing Corporate Strategic Behavior in the Opioid Industry Documents Archive,Duy Dang Phu; Thìn Đặng Văn,,,nlpcss2026.txt
+2,2026,paper,Beyond Acoustics: Isolating Dialectal and Sociolinguistic Bias in Spanish ASR,Johnatan E. Bonilla,,,nlpcss2026.txt
+2,2026,paper,Who Speaks for Whom? LLM-Generated Survey Data as a Proxy for Public Opinion,Radhakrishnan Venkatakrishnan; Travis Brodbeck; Michael D. Young,,,nlpcss2026.txt
+2,2026,paper,Documenting Corporate Harm: A Semantic Action Trajectories Approach to the Opioid Industry Document Archive Shared Task,Ben Miller,,,nlpcss2026.txt
+2,2026,paper,Toward Unsupervised Conceptual Metaphor Discovery: A Case Study in Online Immigration Discourse,Alexandria Leto; Maria Leonor Pacheco,,,nlpcss2026.txt
+2,2026,paper,"Simulating Social Attitudes with LLMs: Accuracy, Demographic Effects, and Refusal Behavior in the Sensitive Domain of Suicide Prevention",Cristina J. Perez; Michael P. Vasquez Jr; Philippe Giabbanelli; Patrick Y. Wu,,,nlpcss2026.txt
+2,2026,paper,Gender Disparities in LLM-Based Intimate Partner Violence Detection,Tabia Tanzin Prama; Mikaela Irene Fudolig; Abigail M. Crocker; Christopher M. Danforth; Peter Dodds,,,nlpcss2026.txt
+2,2026,paper,Datasets and Methods for Improving the Cultural Capabilities of NLP Systems: A Survey,Tania Chakraborty; Eylon Caplan; Zhaoqing Wu; Kevin Cushing; Bruce Qin; Shreya Havaldar; Dan Goldwasser,,,nlpcss2026.txt
+2,2026,paper,Towards More Transparent Online Campaigning: Detecting Political Campaign Content in Election-related Social Media Posts,Abdullah Alabdullah; Conor Gaughan; Thomas Flavel; Shubhanjay Varma; Rachel Gibson; Marta Cantijoch; Alexandru Cernat; Riza Batista-Navarro,,,nlpcss2026.txt
+2,2026,paper,Mapping the Landscape of Unregulated eXplicit Contents on Reddit,Msvpj Sathvik; Manan Roy Choudhury; Rishita Agarwal; Sathwik Narkedimilli; Thao Ha; Liesel Sharabi; Vivek Gupta,,,nlpcss2026.txt
+2,2026,paper,From Adoption to Adaptation: Tracing the Diffusion of New Emojis on Twitter,Yuhang Zhou; Xuan Lu; Wei Ai,,,nlpcss2026.txt
+2,2026,paper,Social Construction of Urban Space: Using LLMs to Identify Neighborhood Boundaries From Craigslist Ads,Adam Visokay; Ruth Bagley; Chris Hess; Ian Kennedy; Kyle Crowder; Rob Voigt; Denis Peskoff,,,nlpcss2026.txt
+2,2026,paper,The Hidden Language of Harm: Examining the Role of Emojis in Harmful Online Communication and Content Moderation,Yuhang Zhou; Yimin Xiao; Wei Ai; Ge Gao,,,nlpcss2026.txt
+2,2026,paper,Belief Is All You Need: Signed Belief Graph Neural Networks for Topic Modeling in Conspiratorial Discourse,Soorya Ram Shimgekar; Abhay Goyal; Roy Ka-Wei Lee; Koustuv Saha; Pi Zonooz; Edson C Tandoc Jr; Navin Kumar,,,nlpcss2026.txt
+2,2026,session,Organizers,,,,nlpcss2026.txt
+2,2026,talk,Organizing committee,Dallas Card (organizer); Anjalie Field (organizer); Katherine Keith (organizer); Julia Mendelsohn (organizer),Organizers,,nlpcss2026.txt

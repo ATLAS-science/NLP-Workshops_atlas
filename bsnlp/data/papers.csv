@@ -1,0 +1,84 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,Slavic Information Extraction and Partial Parsing,Adam Przepiórkowski,,,bsnlp2007.txt
+1,2007,paper,Implementation of Croatian NERC System,Božo Bekavac; Marko Tadić,,,bsnlp2007.txt
+1,2007,paper,A Language Independent Approach for Name Categorization and Discrimination,Zornitsa Kozareva; Sonia Vázquez; Andrés Montoyo,,,bsnlp2007.txt
+1,2007,paper,Lemmatization of Polish Person Names,Jakub Piskorski; Marcin Sydow; Anna Kupść,,,bsnlp2007.txt
+1,2007,paper,Automatic Processing of Diabetic Patients’ Hospital Documentation,Małgorzata Marciniak; Agnieszka Mykowiecka,,,bsnlp2007.txt
+1,2007,paper,Towards the Automatic Extraction of Definitions in Slavic,Adam Przepiórkowski; Łukasz Degórski; Miroslav Spousta; Kiril Simov; Petya Osenova; Lothar Lemnitzer; Vladislav Kuboň; Beata Wójtowicz,,,bsnlp2007.txt
+1,2007,paper,Unsupervised Methods of Topical Text Segmentation for Polish,Dominik Flejter; Karol Wieloch; Witold Abramowicz,,,bsnlp2007.txt
+1,2007,paper,Multi-word Term Extraction for Bulgarian,Svetla Koeva,,,bsnlp2007.txt
+1,2007,paper,The Best of Two Worlds: Cooperation of Statistical and Rule-Based Taggers for Czech,Drahomíra “johanka” Spoustová; Jan Hajič; Jan Votrubec; Pavel Krbec; Pavel Květoň,,,bsnlp2007.txt
+1,2007,paper,Derivational Relations in Czech WordNet,Karel Pala; Dana Hlaváčková,,,bsnlp2007.txt
+1,2007,paper,Multilingual Word Sense Discrimination: A Comparative Cross-Linguistic Study,Alla Rozovskaya; Richard Sproat,,,bsnlp2007.txt
+1,2007,paper,Named Entity Recognition for Ukrainian: A Resource-Light Approach,Sophia Katrenko; Pieter Adriaans,,,bsnlp2007.txt
+1,2007,paper,Morphological Annotation of the Lithuanian Corpus,Erika Rimkutė; Vidas Daudaravičius; Andrius Utka,,,bsnlp2007.txt
+1,2007,session,Organizers,,,,bsnlp2007.txt
+1,2007,talk,Organizing committee,Jakub Piskorski (organizer); Hristo Tanev (organizer),Organizers,,bsnlp2007.txt
+2,2013,paper,A Comparison of Approaches for Sentiment Classification on Lithuanian Internet Comments,Jurgita Kapočiūtė-Dzikienė; Algis Krupavičius; Tomas Krilavičius,,,bsnlp2013.txt
+2,2013,paper,Evaluating Sentiment Analysis Systems in Russian,Ilia Chetviorkin; Natalia Loukachevitch,,,bsnlp2013.txt
+2,2013,paper,Aspect-Oriented Opinion Mining from User Reviews in Croatian,Goran Glavaš; Damir Korenčić; Jan Šnajder,,,bsnlp2013.txt
+2,2013,paper,Frequently Asked Questions Retrieval for Croatian Based on Semantic Textual Similarity,Vanja Mladen Karan; Lovro Žmak; Jan Šnajder,,,bsnlp2013.txt
+2,2013,paper,Parsing Russian: a hybrid approach,Dan Skatov; Sergey Liverko; Vladimir Okatiev; Dmitry Strebkov,,,bsnlp2013.txt
+2,2013,paper,GPKEX: Genetically Programmed Keyphrase Extraction from Croatian Texts,Marko Bekavac; Jan Šnajder,,,bsnlp2013.txt
+2,2013,paper,Lemmatization and Morphosyntactic Tagging of Croatian and Serbian,Željko Agić; Nikola Ljubešić; Danijela Merkler,,,bsnlp2013.txt
+2,2013,paper,Modernizing historical Slovene words with character-based SMT,Yves Scherrer; Tomaž Erjavec,,,bsnlp2013.txt
+2,2013,paper,Improving English-Russian sentence alignment through POS tagging and Damerau-Levenshtein distance,Andrey Kutuzov,,,bsnlp2013.txt
+2,2013,paper,Identifying false friends between closely related languages,Nikola Ljubešić; Darja Fišer,,,bsnlp2013.txt
+2,2013,paper,Named Entity Recognition in Estonian,Alexander Tkachenko; Timo Petmanson; Sven Laur,,,bsnlp2013.txt
+2,2013,paper,On Named Entity Recognition in Targeted Twitter Streams in Polish,Jakub Piskorski; Maud Ehrmann,,,bsnlp2013.txt
+2,2013,paper,Recognition of Named Entities Boundaries in Polish Texts,Michał Marcińczuk; Jan Kocoń,,,bsnlp2013.txt
+2,2013,paper,Adapting the PULS event extraction framework to analyze Russian text,Lidia Pivovarova; Mian Du; Roman Yangarber,,,bsnlp2013.txt
+2,2013,paper,Semi-automatic Acquisition of Lexical Resources and Grammars for Event Extraction in Bulgarian and Czech,Hristo Tanev; Josef Steinberger,,,bsnlp2013.txt
+2,2013,paper,Wordnet-Based Cross-Language Identification of Semantic Relations,Ivelina Stoyanova; Svetla Koeva; Svetlozara Leseva,,,bsnlp2013.txt
+2,2013,session,Talks and panels,,,,bsnlp2013.txt
+2,2013,invited,Invited Talk: Ontologies and Linked Open Data for Acquisition and Exploitation of Language Resources,Kiril Simov,Talks and panels,,bsnlp2013.txt
+2,2013,session,Organizers,,,,bsnlp2013.txt
+2,2013,talk,Organizing committee,Jakub Piskorski (organizer); Lidia Pivovarova (organizer); Hristo Tanev (organizer); Roman Yangarber (organizer),Organizers,,bsnlp2013.txt
+3,2019,paper,Unsupervised Induction of Ukrainian Morphological Paradigms for the New Lexicon: Extending Coverage for Named Entities and Neologisms using Inflection Tables and Unannotated Corpora,Bogdan Babych,,,bsnlp2019.txt
+3,2019,paper,Multiple Admissibility: Judging Grammaticality using Unlabeled Data in Language Learning,Anisia Katinskaia; Sardana Ivanova,,,bsnlp2019.txt
+3,2019,paper,Numbers Normalisation in the Inflected Languages: a Case Study of Polish,Rafał Poświata; Michał Perełkiewicz,,,bsnlp2019.txt
+3,2019,paper,"What does Neural Bring? Analysing Improvements in Morphosyntactic Annotation and Lemmatisation of Slovenian, Croatian and Serbian",Nikola Ljubešić; Kaja Dobrovoljc,,,bsnlp2019.txt
+3,2019,paper,AGRR 2019: Corpus for Gapping Resolution in Russian,Maria Ponomareva; Kira Droganova; Ivan Smurov; Tatiana Shavrina,,,bsnlp2019.txt
+3,2019,paper,Creating a Corpus for Russian Data-to-Text Generation Using Neural Machine Translation and Post-Editing,Anastasia Shimorina; Elena Khasanova; Claire Gardent,,,bsnlp2019.txt
+3,2019,paper,Data Set for Stance and Sentiment Analysis from User Comments on Croatian News,Mihaela Bošnjak; Vanja Mladen Karan,,,bsnlp2019.txt
+3,2019,paper,A Dataset for Noun Compositionality Detection for a Slavic Language,Dmitry Puzyrev; Artem Shelmanov; Alexander Panchenko; Ekaterina Artemova,,,bsnlp2019.txt
+3,2019,paper,"The Second Cross-Lingual Challenge on Recognition, Normalization, Classification, and Linking of Named Entities across Slavic Languages",Jakub Piskorski; Laska Laskova; Michał Marcińczuk; Lidia Pivovarova; Pavel Přibáň; Josef Steinberger; Roman Yangarber,,,bsnlp2019.txt
+3,2019,paper,BSNLP2019 Shared Task Submission: Multisource Neural NER Transfer,Tatiana Tsygankova; Stephen Mayhew; Dan Roth,,,bsnlp2019.txt
+3,2019,paper,TLR at BSNLP2019: A Multilingual Named Entity Recognition System,Jose G. Moreno; Elvys Linhares Pontes; Mickael Coustaty; Antoine Doucet,,,bsnlp2019.txt
+3,2019,paper,Tuning Multilingual Transformers for Language-Specific Named Entity Recognition,Mikhail Arkhipov; Maria Trofimova; Yuri Kuratov; Alexey Sorokin,,,bsnlp2019.txt
+3,2019,paper,"Multilingual Named Entity Recognition Using Pretrained Embeddings, Attention Mechanism and NCRF",Anton Emelyanov; Ekaterina Artemova,,,bsnlp2019.txt
+3,2019,paper,JRC TMA-CC: Slavic Named Entity Recognition and Linking. Participation in the BSNLP-2019 shared task,Guillaume Jacquet; Jakub Piskorski; Hristo Tanev; Ralf Steinberger,,,bsnlp2019.txt
+3,2019,paper,Building English-to-Serbian Machine Translation System for IMDb Movie Reviews,Pintu Lohar; Maja Popović; Andy Way,,,bsnlp2019.txt
+3,2019,paper,Improving Sentiment Classification in Slovak Language,Samuel Pecar; Marian Simko; Maria Bielikova,,,bsnlp2019.txt
+3,2019,paper,Sentiment Analysis for Multilingual Corpora,Svitlana Galeshchuk; Ju Qiu; Julien Jourdan,,,bsnlp2019.txt
+3,2019,session,Organizers,,,,bsnlp2019.txt
+3,2019,talk,Organizing committee,Tomaž Erjavec (organizer); Michał Marcińczuk (organizer); Preslav Nakov (organizer); Jakub Piskorski (organizer); Lidia Pivovarova (organizer); Jan Šnajder (organizer); Josef Steinberger (organizer); Roman Yangarber (organizer),Organizers,,bsnlp2019.txt
+4,2025,paper,Identifying Filled Pauses in Speech Across South and West Slavic Languages,Nikola Ljubešić; Ivan Porupski; Peter Rupnik,,,bsnlp2025.txt
+4,2025,paper,"Few-Shot Prompting, Full-Scale Confusion: Evaluating Large Language Models for Humor Detection in Croatian Tweets",Petra Bago; Nikola Bakarić,,,bsnlp2025.txt
+4,2025,paper,GigaEmbeddings — Efficient Russian Language Embedding Model,Egor Kolodin; Anastasia Ianina,,,bsnlp2025.txt
+4,2025,paper,PL-Guard: Benchmarking Language Model Safety for Polish,Aleksandra Krasnodebska; Karolina Seweryn; Szymon Łukasik; Wojciech Kusa,,,bsnlp2025.txt
+4,2025,paper,"Dialects, Topic Models, and Border Effects: The Rusyn Case",Achim Rabus; Yves Scherrer,,,bsnlp2025.txt
+4,2025,paper,Towards Open Foundation Language Model and Corpus for Macedonian: A Low-Resource Language,Stefan Krsteski; Borjan Sazdov; Matea Tashkovska; Branislav Gerazov; Hristijan Gjoreski,,,bsnlp2025.txt
+4,2025,paper,Towards compact and efficient Slovak summarization models,Sebastian Petrik; Giang Nguyen,,,bsnlp2025.txt
+4,2025,paper,Adapting Definition Modeling for New Languages: A Case Study on Belarusian,Daniela Kazakouskaya; Timothee Mickus; Janine Siewert,,,bsnlp2025.txt
+4,2025,paper,Bridging the Gap with RedSQL: A Russian Text-to-SQL Benchmark for Domain-Specific Applications,Irina Brodskaya; Elena Tutubalina; Oleg Somov,,,bsnlp2025.txt
+4,2025,paper,Can information theory unravel the subtext in a Chekhovian short story?,J. Nathanael Philipp; Olav Mueller-Reichau; Matthias Irmer; Michael Richter; Max Kölbl,,,bsnlp2025.txt
+4,2025,paper,When the Dictionary Strikes Back: A Case Study on Slovak Migration Location Term Extraction and NER via Rule-Based vs. LLM Methods,Miroslav Blšták; Jaroslav Kopčan; Marek Šuppa; Samuel Harvan; Andrej Findor; Martin Takáč; Marian Simko,,,bsnlp2025.txt
+4,2025,paper,DIACU: A dataset for the DIAchronic analysis of Church Slavonic,Maria Cassese; Giovanni Puccetti; Marianna Napolitano; Andrea Esuli,,,bsnlp2025.txt
+4,2025,paper,Characterizing Linguistic Shifts in Croatian News via Diachronic Word Embeddings,David Dukić; Ana Barić; Marko Čuljak; Josip Jukić; Martin Tutek,,,bsnlp2025.txt
+4,2025,paper,What Makes You CLIC: Detection of Croatian Clickbait Headlines,Marija Anđelić; Dominik Šipek; Laura Majer; Jan Šnajder,,,bsnlp2025.txt
+4,2025,paper,Gender Representation Bias Analysis in LLM-Generated Czech and Slovenian Texts,Erik Derner; Kristina Batistič,,,bsnlp2025.txt
+4,2025,paper,REPA: Russian Error Types Annotation for Evaluating Text Generation and Judgment Capabilities,Alexander Pugachev; Alena Fenogenova; Vladislav Mikhailov; Ekaterina Artemova,,,bsnlp2025.txt
+4,2025,paper,Fine‐Tuned Transformers for Detection and Classification of Persuasion Techniques in Slavic Languages,Ekaterina Loginova,,,bsnlp2025.txt
+4,2025,paper,Rubic2: Ensemble Model for Russian Lemmatization,Ilia Afanasev; Anna Glazkova; Olga Lyashevskaya; Dmitry Morozov; Ivan Smal; Natalia Vlasova,,,bsnlp2025.txt
+4,2025,paper,Gradient Flush at Slavic NLP 2025 Task: Leveraging Slavic BERT and Translation for Persuasion Techniques Classification,Sergey Senichev; Aleksandr Boriskin; Nikita Krayko; Daria Galimzianova,,,bsnlp2025.txt
+4,2025,paper,Empowering Persuasion Detection in Slavic Texts through Two-Stage Generative Reasoning,Xin Zou; Chuhan Wang; Dailin Li; Yanan Wang; Jian Wang; Hongfei Lin,,,bsnlp2025.txt
+4,2025,paper,Hierarchical Classification of Propaganda Techniques in Slavic Texts in Hyperbolic Space,Christopher Brückner; Pavel Pecina,,,bsnlp2025.txt
+4,2025,paper,Team INSAntive at SlavicNLP-2025 Shared Task: Data Augmentation and Enhancement via Explanations for Persuasion Technique Classification,Yutong Wang; Diana Nurbakova; Sylvie Calabretto,,,bsnlp2025.txt
+4,2025,paper,LLMs for Detection and Classification of Persuasion Techniques in Slavic Parliamentary Debates and Social Media Texts,Julia Jose; Rachel Greenstadt,,,bsnlp2025.txt
+4,2025,paper,Fine-Tuned Transformer-Based Weighted Soft Voting Ensemble for Persuasion Technique Classification in Slavic Languages,Mahshar Yahan; Sakib Sarker; Mohammad Islam,,,bsnlp2025.txt
+4,2025,paper,Robust Detection of Persuasion Techniques in Slavic Languages via Multitask Debiasing and Walking Embeddings,Ewelina Ksiezniak; Krzysztof Wecel; Marcin Sawinski,,,bsnlp2025.txt
+4,2025,paper,Multilabel Classification of Persuasion Techniques with self-improving LLM agent: SlavicNLP 2025 Shared Task,Marcin Sawinski; Krzysztof Wecel; Ewelina Ksiezniak,,,bsnlp2025.txt
+4,2025,paper,SlavicNLP 2025 Shared Task: Detection and Classification of Persuasion Techniques in Parliamentary Debates and Social Media,Jakub Piskorski; Dimitar Dimitrov; Filip Dobranić; Marina Ernst; Jacek Haneczok; Ivan Koychev; Nikola Ljubešić; Michał Marcińczuk; Arkadiusz Modzelewski; Ivo Moravski; Roman Yangarber,,,bsnlp2025.txt
+4,2025,session,Organizers,,,,bsnlp2025.txt
+4,2025,talk,Organizing committee,Jakub Piskorski (organizer); Pavel Přibáň (organizer); Preslav Nakov (organizer); Roman Yangarber (organizer); Michał Marcińczuk (organizer),Organizers,,bsnlp2025.txt

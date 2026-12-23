@@ -1,0 +1,31 @@
+# CoNLL 2001, held with ACL 2001
+# source: https://aclanthology.org/volumes/W01-7/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Multidimensional transformation-based learning | Radu Florian {Radu Florian Dblpjbxggd}; Grace Ngai {Grace Ngai Dblpaaxbiid}
+Combining a self-organising map with memory-based learning | James Hammerton {James Hammerton Dblpjexeigb}; Erik F. Tjong Kim Sang {Erik F. Tjong Kim Sang Dblpahxcdjj}
+Learning class-to-class selectional preferences | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; David Martinez {David Martinez Dblpacxfhhdyb}
+Semantic pattern learning through maximum entropy-based WSD technique | Maximiliano Saiz-Noeda {Maximiliano Saiz-Noeda Dblpiixjji}; Armando Suárez {Armando Suárez Dblpcixbbfb}; Manuel Palomar {Manuel Palomar Dblppxmanuelpalomar}
+Automatic verb classification using multilingual resources | Vivian Tsang {Vivian Tsang Dblpibxbhdf}; Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}
+Exploring evidence for shallow parsing | Xin Li {Xin Li Dblpajxbdgfybi}; Dan Roth {Dan Roth Dblprxdanroth}
+Probabilistic models for PP-attachment resolution and NP analysis | Eric Gaussier {Eric Gaussier Dblphgxdaj}; Nicola Cancedda {Nicola Cancedda Dblpbjxcgba}
+Introduction to the CoNLL-2001 shared task: clause identification | Erik F. Tjong Kim Sang {Erik F. Tjong Kim Sang Dblpahxcdjj}; Hervé Déjean {Hervé Déjean Dblpjdxbjhi}
+A mixture-of-experts framework for text classification | Andrew Estabrooks {Andrew Estabrooks Dblpjixegcc}; Nathalie Japkowicz {Nathalie Japkowicz Dblpjxnjapkowicz}
+On minimizing training corpus for parser acquisition | Rebecca Hwa {Rebecca Hwa Dblpcjxdcah}
+Morpholog: Constrained and Supervised Learning of Morphology | Rémi Zajac {Rémi Zajac Dblpeexefbc}
+Learning Computational Grammars | John Nerbonne {John Nerbonne Dblpnxjohnnerbonne}; Anja Belz {Anja Belz Dblpcbcxgaie}; Nicola Cancedda {Nicola Cancedda Dblpbjxcgba}; Hervé Déjean {Hervé Déjean Dblpjdxbjhi}; James Hammerton {James Hammerton Dblpjexeigb}; Rob Koeling {Rob Koeling Dblpaixfdge}; Stasinos Konstantopoulos {Stasinos Konstantopoulos Dblpecxeahb}; Miles Osborne {Miles Osborne Dblpjaxcfje}; Franck Thollard {Franck Thollard Dblptxfranckthollard}; Erik F. Tjong Kim Sang {Erik F. Tjong Kim Sang Dblpahxcdjj}
+Unsupervised induction of stochastic context-free grammars using distributional clustering | Alexander Clark {Alexander Clark Dblpcbxbgf}
+Distributional phrase structure induction | Dan Klein {Dan Klein Dblpjdxgaifyb}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+Automatic distinction of arguments and modifiers: the case of prepositional phrases | Paola Merlo {Paola Merlo Dblpjexcjah}; Matthias Leybold {Matthias Leybold Dblpbfhxdbjc}
+Learning to identify animate references | Constantin Orasan {Constantin Orasan Dblpidxdbg}; Richard Evans {Richard Evans Dblpbixgddcyc}
+Coreference resolution with syntactico-semantic rules and corpus statistics | Sven Hartrumpf {Sven Hartrumpf Dblpccxdgh}
+Inducing probabilistic invertible translation grammars from aligned texts | Michael Carl {Michael Carl Dblphexghji}
+Combining linguistic and machine learning techniques for email summarization | Smaranda Muresan {Smaranda Muresan Dblpeexha}; Evelyne Tzoukermann {Evelyne Tzoukermann Dblpfaxdebc}; Judith L. Klavans {Judith L. Klavans Dblpkxjudithklavans}
+A psychologically plausible and computationally effective approach to learning syntax | Stephen Watkinson {Stephen Watkinson Dblpejxbhgh}; Suresh Manandhar {Suresh Manandhar Dblpigxdgif}
+Boosted decision graphs for NLP learning tasks | Jon D. Patrick {Jon D. Patrick Dblpbfxfjgf}; Ishaan Goyal {Ishaan Goyal Dblpbfhxdcdc}
+Clause identification with long short-term memory | James Hammerton {James Hammerton Dblpjexeigb}
+Using ALLiS for clausing | Hervé Déjean {Hervé Déjean Dblpjdxbjhi}
+Memory-based clause identification | Erik F. Tjong Kim Sang {Erik F. Tjong Kim Sang Dblpahxcdjj}
+Clause detection using HMM | Antonio Molina {Antonio Molina Dblpfaxca}; Ferran Pla {Ferran Pla Dblphjxbdb}
+Boosting trees for clause splitting | Xavier Carreras {Xavier Carreras Dblpegxebdb}; Lluís Màrquez {Lluís Màrquez Dblpgcxd}
+@session Organizers |
+@talk Organizing committee | Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans} [organizer]; Rémi Zajac {Rémi Zajac Dblpeexefbc} [organizer]

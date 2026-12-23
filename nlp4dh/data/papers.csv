@@ -1,0 +1,39 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,From OCR to Analysis: Tracking Correction Provenance in Digital Humanities Pipelines,Haoze Guo; Ziqi Wei,,,nlp4dh2026.txt
+1,2026,paper,Frequency Accelerates Semantic Change: Evidence from 500 Years of Korean,Cheonkam Jeong; Yeeun Choi,,,nlp4dh2026.txt
+1,2026,paper,Narrative Landscape: Mapping Narrative Dispositions Across LLMs,Donghoon Jung; Jiwoo Choi; Songeun Chae; Seohyon Jung,,,nlp4dh2026.txt
+1,2026,paper,"100,000+ Movie Reviews from Kazakhstan: Russian, Kazakh, and Code-Switched Texts",Rustem Yeshpanov,,,nlp4dh2026.txt
+1,2026,paper,Quantifying Text Reuse Across Three Kṛṣṇa Yajurveda Recensions: Using Multi-Algorithm Computational Collation,So Miyagawa; Kyoko Amano; Yuzuki Tsukagoshi; Yuki Kyogoku,,,nlp4dh2026.txt
+1,2026,paper,Data Contamination in Neural Hieroglyphic Translation: A Reproducibility Study,Ammar Toutou; Abdelrahman Harb; Christine Basta,,,nlp4dh2026.txt
+1,2026,paper,Beyond Prompt-Sensitive Emotion Words: Stable Embeddings for Tang Poetry Analysis,Linyue Zhang; Feiyue Li,,,nlp4dh2026.txt
+1,2026,paper,Measuring Embedding Sensitivity to Authorial Style in French: Comparing Literary Texts with Language Model Rewritings,Benjamin Icard; Lila Sainero; Alice Breton; Evangelia Zve; Jean-Gabriel Ganascia,,,nlp4dh2026.txt
+1,2026,paper,Prompting the Past: Linguistic Transformations and Cultural Accuracy in AI-Generated Image Reconstructions for Multivocal Cultural Heritage,Ravini Wimalasuriya; Lea Krause; Gert-Jan Burgers,,,nlp4dh2026.txt
+1,2026,paper,Temporal Text Classification with Large Language Models,Nishat Raihan; Marcos Zampieri,,,nlp4dh2026.txt
+1,2026,paper,Evaluating Latin and Ancient Greek Sentence Alignment through Parallel Sentence Mining,Sebastian Reichbauer; Shu Okabe; Alexander Fraser,,,nlp4dh2026.txt
+1,2026,paper,"Modeling the ""Dalet"" Clitic in Historical Hebrew Texts: A New Prefix-Segmented BERT Model and Stylistic Analysis",Rachel Tal; Cheyn Shmuel Shmidman; Avi Shmidman,,,nlp4dh2026.txt
+1,2026,paper,Beyond Genre Categories: How Narrative Pattern Coherence and Spanning Distance Shape Film Success,Zhichao Wang; Zeyu Lyu,,,nlp4dh2026.txt
+1,2026,paper,Register Mixing Is the Norm on the Web,Erik Henriksson; Alireza Razzaghi; Tuomas Lundberg; Antti Kanner; Veronika Laippala,,,nlp4dh2026.txt
+1,2026,paper,Scaling Sentence Similarity for Classical Tibetan with Automatic Annotations,Shay Cohen; Jingyi Yang; Gal Rabinovitz; Sonam Choden; Ofir Shtrosberg; Nicola Bajetta; Goody Ben Horin; Rebecca Sundén; Omri Drori; Sonam Jamtsho; Dorji Wangchuk; Kfir Bar; Orna Almogi; Shai Fine,,,nlp4dh2026.txt
+1,2026,paper,PHMartialLawNER: A Tagalog Named Entity Recognition Corpus for the Philippine Martial Law Era,Abdiel Clarence Tabuzo; Vladimir Gray Velazco; Cassandra Cabral; Moneah Shaila Lacsam; Charmaine Salvador Ponay,,,nlp4dh2026.txt
+1,2026,paper,Fluency and Faithfulness in Human and Machine Literary Translation,Sarah Griebel; Ted Underwood,,,nlp4dh2026.txt
+1,2026,paper,Directional Alignment and Narrative Agency in Human–LLM Co-Writing,Halfdan Nordahl Fundal; Yuri Bizzoni,,,nlp4dh2026.txt
+1,2026,paper,"Bias Mitigation in Hiring-Related NLP: Interactions Between Masking, Rewriting, and Adversarial Debiasing",Alexandre Puttick; Rami El-Wazzi,,,nlp4dh2026.txt
+1,2026,paper,Matching Meaning at Scale: Evaluating Semantic Search for 18th-Century Intellectual History through the Case of Locke,Yu Wu; Ananth Mahadevan; Filip Ginter; Michael Mathioudakis; Mikko Tolonen,,,nlp4dh2026.txt
+1,2026,paper,"Tracing Thematic Change in Early English-Language Science Fiction, 1818-1930",Jonathan Gordon,,,nlp4dh2026.txt
+1,2026,paper,Twenty’s Plenty: Semantic Scaffolding and Span Architecture for 19-Label NER in Medieval Latin Charters,Tamás Kovács; Giuseppe Consolo; Georg Vogeler,,,nlp4dh2026.txt
+1,2026,paper,Artistic Interventions for NLP Annotation Challenges: The Stress Test of Machinic Glossolalia,Tyler Grimes; Marshall Washington,,,nlp4dh2026.txt
+1,2026,paper,In Search of Lost Adventure Novels: Supervised Genre Retrieval and Corpus Refinement in Gallica,Jean Barré,,,nlp4dh2026.txt
+1,2026,paper,Computational Modeling of Educational Theory in Low-Socioeconomic Contexts,Jadon Swearingen; Mustafa Ocal; Md Tarique Hasan Khan; Labiba Jahan,,,nlp4dh2026.txt
+1,2026,paper,Lost in Translation? Exploring the Shift in Grammatical Gender from Latin to Occitan,Ahan Chatterjee; Matthias Schöffel; Matthias Aßenmacher; Marinus Wiedner; Esteban Garces Arias,,,nlp4dh2026.txt
+1,2026,paper,From Traditional Taggers to LLMs: A Comparative Study of POS Tagging for Medieval Romance Languages,Matthias Schöffel; Esteban Garces Arias,,,nlp4dh2026.txt
+1,2026,paper,Statistical Structure in Indus Sign Sequences,Tanishk Tiwari,,,nlp4dh2026.txt
+1,2026,paper,Exploring Topological Invariance in Semantic Embeddings,Fangzhou Gao; Justin Brody,,,nlp4dh2026.txt
+1,2026,paper,MADRAG: Multi-Agent Debate with Retrieval-Augmented Generation for Training-Free Analytic Essay Scoring,Ali Keramati; Shiyuan Zhou; Sharad Mehrotra; Mark Warschauer,,,nlp4dh2026.txt
+1,2026,paper,Never Care For What They Say ? Platform vs Genre Rules in Online Horror Narratives (2007–2024),Alexandre Lionnet-Rollin; Florian Cafiero,,,nlp4dh2026.txt
+1,2026,paper,StoicLLM: Preference Optimization for Philosophical Alignment in Small Language Models,Ishmam Khan; Sindhuja Thogarrati; Shuo Zhang,,,nlp4dh2026.txt
+1,2026,paper,Between Whispers and Screams: Loudness Standard Deviation as a Proxy for Explicit Content Detection in US Romance Novels,Svenja Guhr,,,nlp4dh2026.txt
+1,2026,paper,"Computational Authorship Attribution in the Children’s Tales of Oscar and Constance Wilde: The Case of ""The Selfish Giant""",Liviu P Dinu; Alina Iacob; Cosmin Ciotlos,,,nlp4dh2026.txt
+1,2026,paper,"Evaluating Open-Source LLMs for Text Summarization and Named Entity Recognition in Long, Unstructured Text",Pauline Kister; Miriam Schirmer,,,nlp4dh2026.txt
+1,2026,paper,Perspectives – Interactive Document Clustering for Qualitative Data Analysis,Tim Fischer; Chris Biemann,,,nlp4dh2026.txt
+1,2026,session,Organizers,,,,nlp4dh2026.txt
+1,2026,talk,Organizing committee,Sil Hamilton (organizer); Emily Öhman (organizer); Rebecca M. M. Hicke (organizer); Yuri Bizzoni (organizer); Axel Bax (organizer); Jacob A. Matthews (organizer); Mika Hämäläinen (organizer),Organizers,,nlp4dh2026.txt

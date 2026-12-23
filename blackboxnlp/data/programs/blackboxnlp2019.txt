@@ -1,0 +1,33 @@
+# BlackboxNLP 2019, held with ACL 2019
+# source: https://aclanthology.org/volumes/W19-48/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Transcoding Compositionally: Using Attention to Find More Generalizable Solutions | Kris Korrel {Kris Korrel Dblpccaxdheg}; Dieuwke Hupkes {Dieuwke Hupkes Dblpbiexiidi}; Verna Dankers {Verna Dankers Dblpcecxhhbb}; Elia Bruni {Elia Bruni Dblpbixbbaae}
+Sentiment Analysis Is Not Solved! Assessing and Probing Sentiment Classification | Jeremy Barnes {Jeremy Barnes Dblphaxgddbyb}; Lilja Øvrelid {Lilja Øvrelid Dblpadxghjh}; Erik Velldal {Erik Velldal Dblpaexicbi}
+Second-order Co-occurrence Sensitivity of Skip-Gram with Negative Sampling | Dominik Schlechtweg {Dominik Schlechtweg Dblpbiexijhb}; Cennet Oguz {Cennet Oguz Dblpcecxicha}; Sabine Schulte im Walde {Sabine Schulte im Walde Dblpbbxfia}
+Can Neural Networks Understand Monotonicity Reasoning? | Hitomi Yanaka {Hitomi Yanaka Dblpbihxfjje}; Koji Mineshima {Koji Mineshima Dblpihxdcdd}; Daisuke Bekki {Daisuke Bekki Dblpfcxeg}; Kentaro Inui {Kentaro Inui Dblpjaxddbf}; Satoshi Sekine {Satoshi Sekine Dblpbaxbgd}; Lasha Abzianidze {Lasha Abzianidze Dblpbghxbhjh}; Johan Bos {Johan Bos Dblpfgxheg}
+Multi-Granular Text Encoding for Self-Explaining Categorization | Zhiguo Wang {Zhiguo Wang Dblpiaxhajyg}; Yue Zhang {Yue Zhang Dblpehxhccye}; Mo Yu {Mo Yu Dblpdcxheef}; Wei Zhang {Wei Zhang Dblpbaxeggb}; Lin Pan {Lin Pan Dblpccxhgheyd}; Linfeng Song {Linfeng Song Dblpbdgxdgba}; Kun Xu {Kun Xu Dblpcjxgjeiyf}; Yousef El-Kurdi {Yousef El-Kurdi Dblpgfxcdf}
+The Meaning of “Most” for Visual Question Answering Models | Alexander Kuhnle {Alexander Kuhnle Dblpbiexjabe}; Ann Copestake {Ann Copestake Dblphdxfiab}
+Do Human Rationales Improve Machine Explanations? | Julia Strout {Julia Strout Dblpcabxhaai}; Ye Zhang {Ye Zhang Dblpbehxaejh}; Raymond Mooney {Raymond Mooney Dblpmxraymondjmooney}
+Analyzing the Structure of Attention in a Transformer Language Model | Jesse Vig {Jesse Vig Dblpcexciia}; Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf}
+Detecting Political Bias in News Articles Using Headline Attention | Rama Rohit Reddy Gangula {Rama Rohit Reddy Gangula Dblpcbjxffhb}; Suma Reddy Duggenpudi {Suma Reddy Duggenpudi Dblpcgbxbfec}; Radhika Mamidi {Radhika Mamidi Dblpbdexghhj}
+Testing the Generalization Power of Neural Network Models across NLI Benchmarks | Aarne Talman {Aarne Talman Dblpccfxgegc}; Stergios Chatzikyriakidis {Stergios Chatzikyriakidis Dblpbddxcefc}
+Character Eyes: Seeing Language through Character-Level Taggers | Yuval Pinter {Yuval Pinter Dblpbfdxfdie}; Marc Marone {Marc Marone Dblpcdhxjiig}; Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf}
+Faithful Multimodal Explanation for Visual Question Answering | Jialin Wu {Jialin Wu Dblpbejxfiij}; Raymond Mooney {Raymond Mooney Dblpmxraymondjmooney}
+Evaluating Recurrent Neural Network Explanations | Leila Arras {Leila Arras Dblpbicxcabb}; Ahmed Osman {Ahmed Osman Dblpbgexegdiyd}; Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller}; Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+On the Realization of Compositionality in Neural Networks | Joris Baan {Joris Baan Dblpcecxieei}; Jana Leible {Jana Leible Dblpcecxibbg}; Mitja Nikolaus {Mitja Nikolaus Dblpcecxidgh}; David Rau {David Rau Dblpcebxfbjh}; Dennis Ulmer {Dennis Ulmer Dblpcecxibei}; Tim Baumgärtner {Tim Baumgärtner Dblpccaxdidf}; Dieuwke Hupkes {Dieuwke Hupkes Dblpbiexiidi}; Elia Bruni {Elia Bruni Dblpbixbbaae}
+Learning the Dyck Language with Attention-based Seq2Seq Models | Xiang Yu {Xiang Yu Dblpbjxcefd}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}; Jonas Kuhn {Jonas Kuhn Dblpdcxechb}
+Modeling Paths for Explainable Knowledge Base Completion | Josua Stadelmaier {Josua Stadelmaier Dblpcjfxdjdc}; Sebastian Padó {Sebastian Padó Dblppxsebastianpado}
+Probing Word and Sentence Embeddings for Long-distance Dependencies Effects in French and English | Paola Merlo {Paola Merlo Dblpjexcjah}
+Derivational Morphological Relations in Word Embeddings | Tomáš Musil {Tomáš Musil Dblpcafxjabj}; Jonáš Vidra {Jonáš Vidra Dblpbghxfbjb}; David Mareček {David Mareček Dblpcdxhcei}
+Hierarchical Representation in Neural Language Models: Suppression and Recovery of Expectations | Ethan Wilcox {Ethan Wilcox Dblpcchxdfaf}; Roger Levy {Roger Levy Dblpcdxja}; Richard Futrell {Richard Futrell Dblpbgjxdbhc}
+Blackbox Meets Blackbox: Representational Similarity & Stability Analysis of Neural Language Models and Brains | Samira Abnar {Samira Abnar Dblpbfaxfeaf}; Lisa Beinborn {Lisa Beinborn Dblpbfexicbg}; Rochelle Choenni {Rochelle Choenni Dblpcdixafjh}; Willem Zuidema {Willem Zuidema Dblpghxbabg}
+An LSTM Adaptation Study of (Un)grammaticality | Shammur Absar Chowdhury {Shammur Absar Chowdhury Dblpbeaxchbi}; Roberto Zamparelli {Roberto Zamparelli Dblpacxfceh}
+An Analysis of Source-Side Grammatical Errors in NMT | Antonios Anastasopoulos {Antonios Anastasopoulos Dblpbeixjehj}
+Finding Hierarchical Structure in Neural Stacks Using Unsupervised Parsing | William Merrill {William Merrill Dblpbjxdfbc}; Lenny Khazan {Lenny Khazan Dblpcecxhhhh}; Noah Amsel {Noah Amsel Dblpcchxcdbh}; Yiding Hao {Yiding Hao Dblpcafxjace}; Simon Mendelsohn {Simon Mendelsohn Dblpcchxdech}; Robert Frank {Robert Frank Dblpdcxecgyb}
+Adversarial Attack on Sentiment Classification | Yi-Ting Tsai {Yi-Ting Tsai Dblpghxdheh}; Min-Chu Yang {Min-Chu Yang Dblpcghxihcf}; Han-Yu Chen {Han-Yu Chen Dblpdjxdecb}
+Open Sesame: Getting inside BERT’s Linguistic Knowledge | Yongjie Lin {Yongjie Lin Dblpcgxjefi}; Yi Chern Tan {Yi Chern Tan Dblpcecxiaed}; Robert Frank {Robert Frank Dblpdcxecgyb}
+GEval: Tool for Debugging NLP Datasets and Models | Filip Graliński {Filip Graliński Dblpahxdcee}; Anna Wróblewska {Anna Wróblewska Dblpbccxbhig}; Tomasz Stanisławek {Tomasz Stanisławek Dblpbhexdgfc}; Kamil Grabowski {Kamil Grabowski Dblpgcxjfi}; Tomasz Górecki {Tomasz Górecki Dblpggxicch}
+From Balustrades to Pierre Vinken: Looking for Syntax in Transformer Self-Attentions | David Mareček {David Mareček Dblpcdxhcei}; Rudolf Rosa {Rudolf Rosa Dblpbbhxcifb}
+What Does BERT Look at? An Analysis of BERT’s Attention | Kevin Clark {Kevin Clark Dblphixgggb}; Urvashi Khandelwal {Urvashi Khandelwal Dblpbdfxggjj}; Omer Levy {Omer Levy Dblpbbhxeigg}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+@session Organizers |
+@talk Organizing committee | Tal Linzen {Tal Linzen Dblpbgjxdedi} [organizer]; Grzegorz Chrupała {Grzegorz Chrupała Dblpbjxbdhj} [organizer]; Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf} [organizer]; Dieuwke Hupkes {Dieuwke Hupkes Dblpbiexiidi} [organizer]

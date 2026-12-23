@@ -1,0 +1,37 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Prompt-based Personality Profiling: Reinforcement Learning for Relevance Filtering,Jan Hofmann; Cornelia Sindermann; Roman Klinger,,,realmagents2025.txt
+1,2025,paper,DFLOW: Diverse Dialogue Flow Simulation with Large Language Models,Wanyu Du; Song Feng; James Gung; Lijia Sun; Yi Zhang; Saab Mansour; Yanjun Qi,,,realmagents2025.txt
+1,2025,paper,CAMPHOR: Collaborative Agents for Multi-input Planning and High-Order Reasoning On Device,Yicheng Fu; Raviteja Anantha; Jianpeng Cheng,,,realmagents2025.txt
+1,2025,paper,A Multi-AI Agent System for Autonomous Optimization of Agentic AI Solutions via Iterative Refinement and LLM-Driven Feedback Loops,Kamer Ali Yuksel; Thiago Castro Ferreira; Mohamed Al-Badrashiny; Hassan Sawaf,,,realmagents2025.txt
+1,2025,paper,The Art of Tool Interface Design,Yunnan Wu; Qile P. Chen; Deshank Baranwal; Jinlong Zhou; Jian Yuan,,,realmagents2025.txt
+1,2025,paper,AID-Agent: An LLM-Agent for Advanced Extraction and Integration of Documents,Bin Li; Jannis Conen; Felix Aller,,,realmagents2025.txt
+1,2025,paper,Hidden Forms: A Dataset to Fill Masked Interfaces from Language Commands,Anirudh Sundar; Christopher Richardson; William Gay; Benjamin Reichman; Larry Heck,,,realmagents2025.txt
+1,2025,paper,Do Large Language Models Learn Human-Like Strategic Preferences?,Jesse Roberts; Kyle Moore; Douglas Fisher,,,realmagents2025.txt
+1,2025,paper,Inherent and emergent liability issues in LLM-based agentic systems: a principal-agent perspective,Garry A. Gabison; R. Patrick Xian,,,realmagents2025.txt
+1,2025,paper,Positive Experience Reflection for Agents in Interactive Text Environments,Philip Lippmann; Matthijs T. J. Spaan; Jie Yang,,,realmagents2025.txt
+1,2025,paper,PAARS: Persona Aligned Agentic Retail Shoppers,Saab Mansour; Leonardo Perelli; Lorenzo Mainetti; George Davidson; Stefano D’Amato,,,realmagents2025.txt
+1,2025,paper,Leveraging LLM-based sentiment analysis for portfolio optimization with proximal policy optimization,Kemal Kirtac; Guido Germano,,,realmagents2025.txt
+1,2025,paper,"Safe in Isolation, Dangerous Together: Agent-Driven Multi-Turn Decomposition Jailbreaks on LLMs",Devansh Srivastav; Xiao Zhang,,,realmagents2025.txt
+1,2025,paper,ToolReflection: Improving Large Language Models for Real-World API Calls with Self-Generated Data,Gregory Polyakov; Ilseyar Alimova; Dmitry Abulkhanov; Ivan Sedykh; Andrey Bout; Sergey Nikolenko; Irina Piontkovskaya,,,realmagents2025.txt
+1,2025,paper,Conditional Multi-Stage Failure Recovery for Embodied Agents,Youmna Farag; Svetlana Stoyanchev; Mohan Li; Simon Keizer; Rama Doddipatla,,,realmagents2025.txt
+1,2025,paper,Snap Out of It: A Dual-Process Approach to Mitigating Overthinking in Language Model Reasoning,Ashish Pandian; Nelson Lojo; Wei Xun Lai; Jackson Lukas,,,realmagents2025.txt
+1,2025,paper,A Conversational Agent Framework for Multimodal Knowledge Retrieval: A Case Study in FHWA InfoHighway Web Portal Queries,Sai Surya Gadiraju; Duoduo Liao; Zijie He,,,realmagents2025.txt
+1,2025,paper,A Study on Leveraging Search and Self-Feedback for Agent Reasoning,Karthikeyan K; Michelle Yuan; Elman Mansimov; Katerina Margatina; Anurag Pratik; Daniele Bonadiman; Monica Sunkara; Yi Zhang; Yassine Benajiba,,,realmagents2025.txt
+1,2025,paper,GitGoodBench: A Novel Benchmark For Evaluating Agentic Performance On Git,Tobias Lindenbauer; Egor Bogomolov; Yaroslav Zharov,,,realmagents2025.txt
+1,2025,paper,TCQA2: A Tiered Conversational Q&A Agent in Gaming,Ze Chen; Chengcheng Wei; Jiewen Zheng; Jiarong He,,,realmagents2025.txt
+1,2025,paper,Oversight Structures for Agentic AI in Public-Sector Organizations,Chris Schmitz; Jonathan Rystrøm; Jan Batzner,,,realmagents2025.txt
+1,2025,paper,Are You Sure You’re Positive? Consolidating Chain-of-Thought Agents with Uncertainty Quantification for Aspect-Category Sentiment Analysis,Filippos Ventirozos; Peter A. Appleby; Matthew Shardlow,,,realmagents2025.txt
+1,2025,paper,Bridging the Digital Divide: Empowering Elderly Smartphone Users with Intelligent and Human-Centered Design in Agemate,Liangliang Chen; Yongzhen Mu,,,realmagents2025.txt
+1,2025,paper,Decentralized Low-Rank Fine-Tuning of Large Language Models,Sajjad Ghiasvand; Mahnoosh Alizadeh; Ramtin Pedarsani,,,realmagents2025.txt
+1,2025,paper,Measuring temporal effects of agent knowledge by date-controlled tool use,R. Patrick Xian; Qiming Cui; Stefan Bauer; Reza Abbasi-Asl,,,realmagents2025.txt
+1,2025,paper,VisTRA: Visual Tool-use Reasoning Analyzer for Small Object Visual Question Answering,Hiroaki Sugiyama; Ko Koga; Toshifumi Nishijima,,,realmagents2025.txt
+1,2025,paper,StateAct: Enhancing LLM Base Agents via Self-prompting and State-tracking,Nikolai Rozanov; Marek Rei,,,realmagents2025.txt
+1,2025,paper,DIAMOND: An LLM-Driven Agent for Context-Aware Baseball Highlight Summarization,Jeonghun Kang; Soonmok Kwon; Joonseok Lee; Byung-Hak Kim,,,realmagents2025.txt
+1,2025,paper,RL + Transformer = A General-Purpose Problem Solver,Micah Rentschler; Jesse Roberts,,,realmagents2025.txt
+1,2025,paper,From Knowledge to Noise: CTIM-Rover and the Pitfalls of Episodic Memory in Software Engineering Agents,Tobias Lindenbauer; Georg Groh; Hinrich Schuetze,,,realmagents2025.txt
+1,2025,paper,FrontierScience Bench: Evaluating AI Research Capabilities in LLMs,Matthew Li; Santiago Torres-Garcia; Shayan Halder; Phani Kuppa; Sean O’Brien; Vasu Sharma; Kevin Zhu; Sunishchal Dev,,,realmagents2025.txt
+1,2025,paper,The Power of Simplicity in LLM-Based Event Forecasting,Meiru Zhang; Auss Abbood; Zaiqiao Meng; Nigel Collier,,,realmagents2025.txt
+1,2025,paper,Weight-of-Thought Reasoning: Exploring Neural Network Weights for Enhanced LLM Reasoning,Saif Punjwani; Larry Heck,,,realmagents2025.txt
+1,2025,paper,Preventing Rogue Agents Improves Multi-Agent Collaboration,Ohav Barbi; Ori Yoran; Mor Geva,,,realmagents2025.txt
+1,2025,session,Organizers,,,,realmagents2025.txt
+1,2025,talk,Organizing committee,Ehsan Kamalloo (organizer); Nicolas Gontier (organizer); Xing Han Lu (organizer); Nouha Dziri (organizer); Shikhar Murty (organizer); Alexandre Lacoste (organizer),Organizers,,realmagents2025.txt

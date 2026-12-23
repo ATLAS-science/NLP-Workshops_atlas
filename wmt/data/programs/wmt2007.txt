@@ -1,0 +1,43 @@
+# WMT 2007, held with ACL 2007
+# source: https://aclanthology.org/volumes/W07-7/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Using Dependency Order Templates to Improve Generality in Translation | Arul Menezes {Arul Menezes Dblpijxcigj}; Chris Quirk {Chris Quirk Dblpgdxhbid}
+CCG Supertags in Factored Statistical Machine Translation | Alexandra Birch {Alexandra Birch Dblpcexghea}; Miles Osborne {Miles Osborne Dblpjaxcfje}; Philipp Koehn {Philipp Koehn Dblpiexefdi}
+Integration of an Arabic Transliteration Module into a Statistical Machine Translation System | Mehdi M. Kashani {Mehdi M. Kashani Dblpbbxbdcg}; Eric Joanis {Eric Joanis Dblpbdxbjai}; Roland Kuhn {Roland Kuhn Dblpcdxgihj}; George Foster {George Foster Dblpacxbhbc}; Fred Popowich {Fred Popowich Dblppxfpopowich}
+Exploring Different Representational Units in English-to-Turkish Statistical Machine Translation | Kemal Oflazer {Kemal Oflazer Dblpjfxbdee}; İlknur Durgar El-Kahlout {İlknur Durgar El-Kahlout Dblpafxegfj}
+Can We Translate Letters? | David Vilar {David Vilar Dblpagxgiid}; Jan-Thorsten Peter {Jan-Thorsten Peter Dblpgjxgjdi}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+A Dependency Treelet String Correspondence Model for Statistical Machine Translation | Deyi Xiong {Deyi Xiong Dblpffxgfei}; Qun Liu {Qun Liu Dblphfxeeacyb}; Shouxun Lin {Shouxun Lin Dblphdxdghg}
+Word Error Rates: Decomposition over POS classes and Applications for Error Analysis | Maja Popović {Maja Popović Dblpdbxhfc}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Speech-Input Multi-Target Machine Translation | Alicia Pérez {Alicia Pérez Dblpgixhag}; M. Teresa González {M. Teresa González Dblpigxffdf}; M. Inés Torres {M. Inés Torres Dblptxminestorres}; Francisco Casacuberta {Francisco Casacuberta Dblpcxfcasacuberta}
+Meta-Structure Transformation Model for Statistical Machine Translation | Jiadong Sun {Jiadong Sun Dblpbjbxajje}; Tiejun Zhao {Tiejun Zhao Dblpdfxbhih}; Huashen Liang {Huashen Liang Dblpcagxcbgf}
+Training Non-Parametric Features for Statistical Machine Translation | Patrick Nguyen {Patrick Nguyen Dblpibxgfh}; Milind Mahajan {Milind Mahajan Dblpaexffii}; Xiaodong He {Xiaodong He Dblpadxdjcdyb}
+Using Word-Dependent Transition Models in HMM-Based Word Alignment for Statistical Machine Translation | Xiaodong He {Xiaodong He Dblpadxdjcdyb}
+Efficient Handling of N-gram Language Models for Statistical Machine Translation | Marcello Federico {Marcello Federico Dblpfxmarcellofederico}; Mauro Cettolo {Mauro Cettolo Dblpghxfahf}
+Human Evaluation of Machine Translation Through Binary System Comparisons | David Vilar {David Vilar Dblpagxgiid}; Gregor Leusch {Gregor Leusch Dblpbbxbdhc}; Hermann Ney {Hermann Ney Dblpnxhermannney}; Rafael E. Banchs {Rafael E. Banchs Dblpdaxcfaa}
+Labelled Dependencies in Machine Translation Evaluation | Karolina Owczarzak {Karolina Owczarzak Dblphaxcech}; Josef van Genabith {Josef van Genabith Dblpicxdeeh}; Andy Way {Andy Way Dblpgjxfeda}
+An Iteratively-Trained Segmentation-Free Phrase Translation Model for Statistical Machine Translation | Robert Moore {Robert Moore Dblpdbxjhj}; Chris Quirk {Chris Quirk Dblpgdxhbid}
+Using Paraphrases for Parameter Tuning in Statistical Machine Translation | Nitin Madnani {Nitin Madnani Dblphcxfige}; Necip Fazil Ayan {Necip Fazil Ayan Dblpbaxjjf}; Philip Resnik {Philip Resnik Dblppxphilipresnik}; Bonnie Dorr {Bonnie Dorr Dblpdxbonniejdorr}
+Mixture-Model Adaptation for SMT | George Foster {George Foster Dblpacxbhbc}; Roland Kuhn {Roland Kuhn Dblpcdxgihj}
+(Meta-) Evaluation of Machine Translation | Chris Callison-Burch {Chris Callison-Burch Dblphixbeai}; Cameron Fordyce {Cameron Fordyce Dblpdcxjdda}; Philipp Koehn {Philipp Koehn Dblpiexefdi}; Christof Monz {Christof Monz Dblpmxchristofmonz}; Josh Schroeder {Josh Schroeder Dblpjjxedjc}
+Context-aware Discriminative Phrase Selection for Statistical Machine Translation | Jesús Giménez {Jesús Giménez Dblpcbxbche}; Lluís Màrquez {Lluís Màrquez Dblpgcxd}
+Ngram-Based Statistical Machine Translation Enhanced with Multiple Weighted Reordering Hypotheses | Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}; Josep M. Crego {Josep M. Crego Dblpjexdgb}; Patrik Lambert {Patrik Lambert Dblpejxbgbb}; Maxim Khalilov {Maxim Khalilov Dblpfexhde}; José A. R. Fonollosa {José A. R. Fonollosa Dblpgixbdcg}; José B. Mariño {José B. Mariño Dblpbbxdcae}; Rafael E. Banchs {Rafael E. Banchs Dblpdaxcfaa}
+Analysis of Statistical and Morphological Classes to Generate Weigthed Reordering Hypotheses on a Statistical Machine Translation System | Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}; José A. R. Fonollosa {José A. R. Fonollosa Dblpgixbdcg}
+Domain Adaptation in Statistical Machine Translation with Mixture Modelling | Jorge Civera {Jorge Civera Dblpcexeiea}; Alfons Juan {Alfons Juan Dblpjxalfonsjuan}
+Getting to Know Moses: Initial Experiments on German-English Factored Translation | Maria Holmqvist {Maria Holmqvist Dblphixibfi}; Sara Stymne {Sara Stymne Dblpaexfajg}; Lars Ahrenberg {Lars Ahrenberg Dblpgixdfii}
+NRC‘s PORTAGE System for WMT 2007 | Nicola Ueffing {Nicola Ueffing Dblpiixdjdi}; Michel Simard {Michel Simard Dblpdfxefda}; Samuel Larkin {Samuel Larkin Dblpdixdhbb}; Howard Johnson {Howard Johnson Dblpfcxcici}
+Building a Statistical Machine Translation System for French Using the Europarl Corpus | Holger Schwenk {Holger Schwenk Dblpjcxgdcc}
+Multi-Engine Machine Translation with an Open-Source SMT Decoder | Yu Chen {Yu Chen Dblpihxbcfeybc}; Andreas Eisele {Andreas Eisele Dblpbexcdeeyb}; Christian Federmann {Christian Federmann Dblpecxdhjf}; Eva Hasler {Eva Hasler Dblpjexbbece}; Michael Jellinghaus {Michael Jellinghaus Dblpcaexeidg}; Silke Theison {Silke Theison Dblpcaexfaae}
+The ISL Phrase-Based MT System for the 2007 ACL Workshop on Statistical Machine Translation | Matthias Paulik {Matthias Paulik Dblpcfxhicf}; Kay Rottmann {Kay Rottmann Dblpcjxibga}; Jan Niehues {Jan Niehues Dblpbcaxadgf}; Silja Hildebrand {Silja Hildebrand Dblpffxibga}; Stephan Vogel {Stephan Vogel Dblpbbxeaib}
+Rule-Based Translation with Statistical Phrase-Based Post-Editing | Michel Simard {Michel Simard Dblpdfxefda}; Nicola Ueffing {Nicola Ueffing Dblpiixdjdi}; Pierre Isabelle {Pierre Isabelle Dblphdxeach}; Roland Kuhn {Roland Kuhn Dblpcdxgihj}
+The “Noisier Channel”: Translation from Morphologically Complex Languages | Christopher J. Dyer {Christopher J. Dyer Dblpcagxcbbd}
+UCB System Description for the WMT 2007 Shared Task | Preslav Nakov {Preslav Nakov Dblpbjxbjeh}; Marti Hearst {Marti Hearst Dblphxmartiahearst}
+The Syntax Augmented MT (SAMT) System at the Shared Task for the 2007 ACL Workshop on Statistical Machine Translation | Andreas Zollmann {Andreas Zollmann Dblpfexfdfd}; Ashish Venugopal {Ashish Venugopal Dblpbgxdcfj}; Matthias Paulik {Matthias Paulik Dblpcfxhicf}; Stephan Vogel {Stephan Vogel Dblpbbxeaib}
+Statistical Post-Editing on SYSTRAN‘s Rule-Based Translation System | Loïc Dugast {Loïc Dugast Dblphdxibfj}; Jean Senellart {Jean Senellart Dblpcfxcejh}; Philipp Koehn {Philipp Koehn Dblpiexefdi}
+Experiments in Domain Adaptation for Statistical Machine Translation | Philipp Koehn {Philipp Koehn Dblpiexefdi}; Josh Schroeder {Josh Schroeder Dblpjjxedjc}
+METEOR: An Automatic Metric for MT Evaluation with High Levels of Correlation with Human Judgments | Alon Lavie {Alon Lavie Dblpgexcdgj}; Abhaya Agarwal {Abhaya Agarwal Dblpcaexeiea}
+English-to-Czech Factored Machine Translation | Ondřej Bojar {Ondřej Bojar Dblphdxdajh}
+Sentence Level Machine Translation Evaluation as a Ranking | Yang Ye {Yang Ye Dblpebhxbfgi}; Ming Zhou {Ming Zhou Dblpbgxbbgb}; Chin-Yew Lin {Chin-Yew Lin Dblpgexgied}
+Localization of Difficult-to-Translate Phrases | Behrang Mohit {Behrang Mohit Dblpcjxdjhf}; Rebecca Hwa {Rebecca Hwa Dblpcjxdcah}
+Linguistic Features for Automatic Evaluation of Heterogenous MT Systems | Jesús Giménez {Jesús Giménez Dblpcbxbche}; Lluís Màrquez {Lluís Màrquez Dblpgcxd}
+@session Organizers |
+@talk Organizing committee | Chris Callison-Burch {Chris Callison-Burch Dblphixbeai} [organizer]; Philipp Koehn {Philipp Koehn Dblpiexefdi} [organizer]; Cameron Shaw Fordyce {Cameron Fordyce Dblpdcxjdda} [organizer]; Christof Monz {Christof Monz Dblpmxchristofmonz} [organizer]

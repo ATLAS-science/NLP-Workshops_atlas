@@ -1,0 +1,18 @@
+# All NEWS workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2009, dates: "August 2-7, 2009", place: "Singapore", web: "https://aclanthology.org/volumes/W09-35/", program: "newsnamed2009.txt", checked: true, host: acl}
+- {n: 2, year: 2010, dates: "July 11-16, 2010", place: "Uppsala, Sweden", web: "https://aclanthology.org/volumes/W10-24/", program: "newsnamed2010.txt", checked: true, host: acl}
+- {n: 3, year: 2012, dates: "July 8-14, 2012", place: "Jeju, South Korea", web: "https://aclanthology.org/volumes/W12-44/", program: "newsnamed2012.txt", checked: true, host: acl}
+- {n: 4, year: 2015, dates: "July 26-31, 2015", place: "Beijing, China", web: "https://aclanthology.org/volumes/W15-39/", program: "newsnamed2015.txt", checked: true, host: acl}
+- {n: 5, year: 2016, dates: "August 7-12, 2016", place: "Berlin, Germany", web: "https://aclanthology.org/volumes/W16-27/", program: "newsnamed2016.txt", checked: true, host: acl}
+- {n: 6, year: 2018, dates: "July 15-20, 2018", place: "Melbourne, Australia", web: "https://aclanthology.org/volumes/W18-24/", program: "newsnamed2018.txt", checked: true, host: acl}

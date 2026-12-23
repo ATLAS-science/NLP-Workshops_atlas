@@ -1,0 +1,15 @@
+# All ArabicNLP workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2015, dates: "July 26-31, 2015", place: "Beijing, China", web: "https://aclanthology.org/volumes/W15-32/", program: "arabicnlp2015.txt", checked: true, host: acl}
+- {n: 2, year: 2019, dates: "July 28 - August 2, 2019", place: "Florence, Italy", web: "https://aclanthology.org/volumes/W19-46/", program: "arabicnlp2019.txt", checked: true, host: acl}
+- {n: 3, year: 2024, dates: "August 11-16, 2024", place: "Bangkok, Thailand", web: "https://aclanthology.org/volumes/2024.arabicnlp-1/", program: "arabicnlp2024.txt", checked: true, host: acl}

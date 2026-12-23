@@ -1,0 +1,35 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Workshop on Hybrid Approaches to Translation: Overview and Developments,Marta R. Costa-jussà; Rafael E. Banchs; Reinhard Rapp; Patrik Lambert; Kurt Eberle; Bogdan Babych,,,hytra2013.txt
+1,2013,paper,Statistical MT Systems Revisited: How much Hybridity do they have?,Hermann Ney,,,hytra2013.txt
+1,2013,paper,Hybrid Selection of Language Model Training Data Using Linguistic Information and Perplexity,Antonio Toral,,,hytra2013.txt
+1,2013,paper,Machine Learning Disambiguation of Quechua Verb Morphology,Annette Rios Gonzales; Anne Göhring,,,hytra2013.txt
+1,2013,paper,Improvements to Syntax-based Machine Translation using Ensemble Dependency Parsers,Nathan Green; Zdeněk Žabokrtský,,,hytra2013.txt
+1,2013,paper,Using unlabeled dependency parsing for pre-reordering for Chinese-to-Japanese statistical machine translation,Dan Han; Pascual Martínez-Gómez; Yusuke Miyao; Katsuhito Sudoh; Masaaki Nagata,,,hytra2013.txt
+1,2013,paper,Reordering rules for English-Hindi SMT,Raj Nath Patel; Rohit Gupta; Prakash B. Pimpale; Sasikumar M,,,hytra2013.txt
+1,2013,paper,English to Hungarian Morpheme-based Statistical Machine Translation System with Reordering Rules,László Laki; Attila Novák; Borbála Siklósi,,,hytra2013.txt
+1,2013,paper,Controlled Ascent: Imbuing Statistical MT with Linguistic Knowledge,William Lewis; Chris Quirk,,,hytra2013.txt
+1,2013,paper,Unsupervised Transduction Grammar Induction via Minimum Description Length,Markus Saers; Karteek Addanki; Dekai Wu,,,hytra2013.txt
+1,2013,paper,Integrating morpho-syntactic features in English-Arabic statistical machine translation,Ines Turki Khemakhem; Salma Jamoussi; Abdelmajid Ben Hamadou,,,hytra2013.txt
+1,2013,paper,Experiments with POS-based restructuring and alignment-based reordering for statistical machine translation,Shuo Li; Derek F. Wong; Lidia S. Chao,,,hytra2013.txt
+1,2013,paper,Building bilingual lexicon to create Dialect Tunisian corpora and adapt language model,Rahma Boujelbane; Mariem Ellouze khemekhem; Siwar BenAyed; Lamia Hadrich Belguith,,,hytra2013.txt
+1,2013,paper,A Hybrid Word Alignment Model for Phrase-Based Statistical Machine Translation,Santanu Pal; Sudip Naskar; Sivaji Bandyopadhyay,,,hytra2013.txt
+1,2013,paper,Lexical Selection for Hybrid MT with Sequence Labeling,Alex Rudnick; Michael Gasser,,,hytra2013.txt
+1,2013,paper,Two Approaches to Correcting Homophone Confusions in a Hybrid Machine Translation System,Pierrette Bouillon; Johanna Gerlach; Ulrich Germann; Barry Haddow; Manny Rayner,,,hytra2013.txt
+1,2013,paper,Uses of Monolingual In-Domain Corpora for Cross-Domain Adaptation with Hybrid MT Approaches,An-Chang Hsieh; Hen-Hsen Huang; Hsin-Hsi Chen,,,hytra2013.txt
+1,2013,paper,Language-independent hybrid MT with PRESEMT,George Tambouratzis; Sokratis Sofianopoulos; Marina Vassiliou,,,hytra2013.txt
+1,2013,session,Organizers,,,,hytra2013.txt
+1,2013,talk,Organizing committee,Marta R. Costa-jussà (organizer); Reinhard Rapp (organizer); Patrik Lambert (organizer); Kurt Eberle (organizer); Rafael E. Banchs (organizer); Bogdan Babych (organizer),Organizers,,hytra2013.txt
+2,2015,paper,Bootstrapping a hybrid deep MT system,João Silva; João Rodrigues; Luís Gomes; António Branco,,,hytra2015.txt
+2,2015,paper,Multi-system machine translation using online APIs for English-Latvian,Matīss Rikters,,,hytra2015.txt
+2,2015,paper,What a Transfer-Based System Brings to the Combination with PBMT,Aleš Tamchyna; Ondřej Bojar,,,hytra2015.txt
+2,2015,paper,Establishing sentential structure via realignments from small parallel corpora,George Tambouratzis; Vassiliki Pouli,,,hytra2015.txt
+2,2015,paper,Passive and Pervasive Use of Bilingual Dictionary in Statistical Machine Translation,Liling Tan; Josef van Genabith; Francis Bond,,,hytra2015.txt
+2,2015,paper,Automated Simultaneous Interpretation: Hints of a Cognitive Framework for Machine Translation,Rafael E. Banchs,,,hytra2015.txt
+2,2015,paper,A fuzzier approach to machine translation evaluation: A pilot study on post-editing productivity and automated metrics in commercial settings,Carla Parra Escartín; Manuel Arcedillo,,,hytra2015.txt
+2,2015,paper,A Methodology for Bilingual Lexicon Extraction from Comparable Corpora,Reinhard Rapp,,,hytra2015.txt
+2,2015,paper,Ongoing Study for Enhancing Chinese-Spanish Translation with Morphology Strategies,Marta R. Costa-jussà,,,hytra2015.txt
+2,2015,paper,Baidu Translate: Research and Products,Zhongjun He,,,hytra2015.txt
+2,2015,paper,On Improving the Human Translation Process by Using MT Technologies under a Cognitive Framework,Xinhui Geng,,,hytra2015.txt
+2,2015,paper,Towards a shared task for shallow semantics-based translation (in an industrial setting),Kurt Eberle,,,hytra2015.txt
+2,2015,session,Organizers,,,,hytra2015.txt
+2,2015,talk,Organizing committee,Bogdan Babych (organizer); Kurt Eberle (organizer); Patrik Lambert (organizer); Reinhard Rapp (organizer); Rafael E. Banchs (organizer); Marta R. Costa-jussà (organizer),Organizers,,hytra2015.txt

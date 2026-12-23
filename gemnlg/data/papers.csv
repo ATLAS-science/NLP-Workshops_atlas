@@ -1,0 +1,166 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Flesch-Kincaid is Not a Text Simplification Evaluation Metric,Teerapaun Tanprasert; David Kauchak,,,gemnlg2021.txt
+1,2021,paper,Human Perception in Natural Language Generation,Lorenzo De Mattei; Huiyuan Lai; Felice Dell’Orletta; Malvina Nissim,,,gemnlg2021.txt
+1,2021,paper,Semantic Similarity Based Evaluation for Abstractive News Summarization,Figen Beken Fikri; Kemal Oflazer; Berrin Yanikoglu,,,gemnlg2021.txt
+1,2021,paper,"Shades of BLEU, Flavours of Success: The Case of MultiWOZ",Tomáš Nekvinda; Ondřej Dušek,,,gemnlg2021.txt
+1,2021,paper,Personalized Response Generation with Tensor Factorization,Zhenghui Wang; Lingxiao Luo; Diyi Yang,,,gemnlg2021.txt
+1,2021,paper,A Review of Human Evaluation for Style Transfer,Eleftheria Briakou; Sweta Agrawal; Ke Zhang; Joel Tetreault; Marine Carpuat,,,gemnlg2021.txt
+1,2021,paper,GOT: Testing for Originality in Natural Language Generation,Jennifer Brooks; Abdou Youssef,,,gemnlg2021.txt
+1,2021,paper,Evaluating Text Generation from Discourse Representation Structures,Chunliu Wang; Rik van Noord; Arianna Bisazza; Johan Bos,,,gemnlg2021.txt
+1,2021,paper,Human Evaluation of Creative NLG Systems: An Interdisciplinary Survey on Recent Papers,Mika Hämäläinen; Khalid Alnajjar,,,gemnlg2021.txt
+1,2021,paper,"The GEM Benchmark: Natural Language Generation, its Evaluation and Metrics",Sebastian Gehrmann; Tosin Adewumi; Karmanya Aggarwal; Pawan Sasanka Ammanamanchi; Anuoluwapo Aremu; Antoine Bosselut; Khyathi Raghavi Chandu; Miruna-Adriana Clinciu; Dipanjan Das; Kaustubh Dhole; Wanyu Du; Esin Durmus; Ondřej Dušek; Chris Chinenye Emezue; Varun Prashant Gangal; Cristina Garbacea; Tatsunori Hashimoto; Yufang Hou; Yacine Jernite; Harsh Jhamtani; Yangfeng Ji; Shailza Jolly; Mihir Kale; Dhruv Kumar; Faisal Ladhak; Aman Madaan; Mounica Maddela; Khyati Mahajan; Saad Mahamood; Bodhisattwa Prasad Majumder; Pedro Henrique Martins; Angelina McMillan-Major; Simon Mille; Emiel Van Miltenburg; Moin Nadeem; Shashi Narayan; Vitaly Nikolaev; Andre Niyongabo Rubungo; Salomey Osei; Ankur Parikh; Laura Perez-Beltrachini; Niranjan Ramesh Rao; Vikas Raunak; Juan Diego Rodriguez; Sashank Santhanam; João Sedoc; Thibault Sellam; Samira Shaikh; Anastasia Shimorina; Marco Antonio Sobrevilla Cabezudo; Hendrik Strobelt; Nishant Subramani; Wei Xu; Diyi Yang; Akhila Yerukola; Jiawei Zhou,,,gemnlg2021.txt
+1,2021,paper,Reusable Templates and Guides For Documenting Datasets and Models for Natural Language Processing and Generation: A Case Study of the HuggingFace and GEM Data and Model Cards,Angelina McMillan-Major; Salomey Osei; Juan Diego Rodriguez; Pawan Sasanka Ammanamanchi; Sebastian Gehrmann; Yacine Jernite,,,gemnlg2021.txt
+1,2021,paper,"Structure-to-Text Generation with Self-Training, Acceptability Classifiers and Context-Conditioning for the GEM Shared Task",Shreyan Bakshi; Soumya Batra; Peyman Heidari; Ankit Arun; Shashank Jain; Michael White,,,gemnlg2021.txt
+1,2021,paper,NUIG-DSI’s submission to The GEM Benchmark 2021,Nivranshu Pasricha; Mihael Arcan; Paul Buitelaar,,,gemnlg2021.txt
+1,2021,paper,SimpleNER Sentence Simplification System for GEM 2021,K V Aditya Srivatsa; Monil Gokani; Manish Shrivastava,,,gemnlg2021.txt
+1,2021,paper,System Description for the CommonGen task with the POINTER model,Anna Shvets,,,gemnlg2021.txt
+1,2021,paper,Decoding Methods for Neural Narrative Generation,Alexandra DeLucia; Aaron Mueller; Xiang Lisa Li; João Sedoc,,,gemnlg2021.txt
+1,2021,session,Organizers,,,,gemnlg2021.txt
+1,2021,talk,Organizing committee,Antoine Bosselut (organizer); Esin Durmus (organizer); Varun Prashant Gangal (organizer); Sebastian Gehrmann (organizer); Yacine Jernite (organizer); Laura Perez-Beltrachini (organizer); Samira Shaikh (organizer); Wei Xu (organizer),Organizers,,gemnlg2021.txt
+2,2025,paper,"Towards Comprehensive Evaluation of Open-Source Language Models: A Multi-Dimensional, User-Driven Approach",Qingchen Yu,,,gemnlg2025.txt
+2,2025,paper,Psycholinguistic Word Features: a New Approach for the Evaluation of LLMs Alignment with Humans,Javier Conde; Miguel González Saiz; María Grandury; Pedro Reviriego; Gonzalo Martínez; Marc Brysbaert,,,gemnlg2025.txt
+2,2025,paper,Spatial Representation of Large Language Models in 2D Scene,Wenya Wu; Weihong Deng,,,gemnlg2025.txt
+2,2025,paper,The Fellowship of the LLMs: Multi-Model Workflows for Synthetic Preference Optimization Dataset Generation,Samee Arif; Sualeha Farid; Abdul Hameed Azeemi; Awais Athar; Agha Ali Raza,,,gemnlg2025.txt
+2,2025,paper,Does Biomedical Training Lead to Better Medical Performance?,Amin Dada; Osman Alperen Koraş; Marie Bauer; Jean-Philippe Corbeil; Amanda Butler Contreras; Constantin Marc Seibold; Kaleb E Smith; Julian Friedrich; Jens Kleesiek,,,gemnlg2025.txt
+2,2025,paper,HEDS 3.0: The Human Evaluation Data Sheet Version 3.0,Anya Belz; Craig Thomson,,,gemnlg2025.txt
+2,2025,paper,ARGENT: Automatic Reference-free Evaluation for Open-Ended Text Generation without Source Inputs,Xinyue Zhang; Agathe Zecevic; Sebastian Zeki; Angus Roberts,,,gemnlg2025.txt
+2,2025,paper,Are LLMs (Really) Ideological? An IRT-based Analysis and Alignment Tool for Perceived Socio-Economic Bias in LLMs,Jasmin Wachter; Michael Radloff; Maja Smolej; Katharina Kinder-Kurlanda,,,gemnlg2025.txt
+2,2025,paper,Knockout LLM Assessment: Using Large Language Models for Evaluations through Iterative Pairwise Comparisons,Isik Baran Sandan; Tu Anh Dinh; Jan Niehues,,,gemnlg2025.txt
+2,2025,paper,Free-text Rationale Generation under Readability Level Control,Yi-Sheng Hsu; Nils Feldhus; Sherzod Hakimov,,,gemnlg2025.txt
+2,2025,paper,Selective Shot Learning for Code Explanation,Paheli Bhattacharya; Rishabh Gupta,,,gemnlg2025.txt
+2,2025,paper,Can LLMs Detect Intrinsic Hallucinations in Paraphrasing and Machine Translation?,Evangelia Gogoulou; Shorouq Zahra; Liane Guillou; Luise Dürlich; Joakim Nivre,,,gemnlg2025.txt
+2,2025,paper,Evaluating LLMs with Multiple Problems at once,Zhengxiang Wang; Jordan Kodner; Owen Rambow,,,gemnlg2025.txt
+2,2025,paper,Learning and Evaluating Factual Clarification Question Generation Without Examples,Matthew Toles; Yukun Huang; Zhou Yu,,,gemnlg2025.txt
+2,2025,paper,SECQUE: A Benchmark for Evaluating Real-World Financial Analysis Capabilities,Noga BenYoash; Menachem Brief; Oded Ovadia; Gil Shenderovitz; Moshik Mishaeli; Rachel Lemberg; Eitam Sheetrit,,,gemnlg2025.txt
+2,2025,paper,Measure only what is measurable: towards conversation requirements for evaluating task-oriented dialogue systems,Emiel Van Miltenburg; Anouck Braggaar; Emmelyn Croes; Florian Kunneman; Christine Liebrecht; Gabriella Martijn,,,gemnlg2025.txt
+2,2025,paper,Can Perplexity Predict Finetuning Performance? An Investigation of Tokenization Effects on Sequential Language Models for Nepali,Nishant Luitel; Nirajan Bekoju; Anand Kumar Sah; Subarna Shakya,,,gemnlg2025.txt
+2,2025,paper,Are Bias Evaluation Methods Biased ?,Lina Berrayana; Sean Rooney; Luis Garcés-Erice; Ioana Giurgiu,,,gemnlg2025.txt
+2,2025,paper,IRSum: One Model to Rule Summarization and Retrieval,Sotaro Takeshita; Simone Paolo Ponzetto; Kai Eckert,,,gemnlg2025.txt
+2,2025,paper,Modeling the One-to-Many Property in Open-Domain Dialogue with LLMs,Jing Yang Lee; Kong Aik Lee; Woon-Seng Gan,,,gemnlg2025.txt
+2,2025,paper,Cleanse: Uncertainty Estimation Approach Using Clustering-based Semantic Consistency in LLMs,Minsuh Joo; Hyunsoo Cho,,,gemnlg2025.txt
+2,2025,paper,Metric assessment protocol in the context of answer fluctuation on MCQ tasks,Ekaterina Goliakova; Xavier Renard; Marie-Jeanne Lesot; Thibault Laugel; Christophe Marsala; Marcin Detyniecki,,,gemnlg2025.txt
+2,2025,paper,(Towards) Scalable Reliable Automated Evaluation with Large Language Models,Bertil Braun; Martin Forell,,,gemnlg2025.txt
+2,2025,paper,Clustering Zero-Shot Uncertainty Estimations to Assess LLM Response Accuracy for Yes/No Q&A,Christopher T. Franck; Amy Vennos; W. Graham Mueller; Daniel Dakota,,,gemnlg2025.txt
+2,2025,paper,Using LLM Judgements for Sanity Checking Results and Reproducibility of Human Evaluations in NLP,Rudali Huidrom; Anya Belz,,,gemnlg2025.txt
+2,2025,paper,CoKe: Customizable Fine-Grained Story Evaluation via Chain-of-Keyword Rationalization,Brihi Joshi; Sriram Venkatapathy; Mohit Bansal; Nanyun Peng; Haw-Shiuan Chang,,,gemnlg2025.txt
+2,2025,paper,HuGME: A benchmark system for evaluating Hungarian generative LLMs,Noémi Ligeti-Nagy; Gabor Madarasz; Flora Foldesi; Mariann Lengyel; Matyas Osvath; Bence Sarossy; Kristof Varga; Győző Zijian Yang; Enikő Héja; Tamás Váradi; Gábor Prószéky,,,gemnlg2025.txt
+2,2025,paper,Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges,Aman Singh Thakur; Kartik Choudhary; Venkat Srinik Ramayapally; Sankaran Vaidyanathan; Dieuwke Hupkes,,,gemnlg2025.txt
+2,2025,paper,Analyzing the Sensitivity of Vision Language Models in Visual Question Answering,Monika Shah; Sudarshan Balaji; Somdeb Sarkhel; Sanorita Dey; Deepak Venugopal,,,gemnlg2025.txt
+2,2025,paper,Investigating the Robustness of Retrieval-Augmented Generation at the Query Level,Sezen Perçin; Xin Su; Qutub Sha Syed; Phillip Howard; Aleksei Kuvshinov; Leo Schwinn; Kay-Ulrich Scholl,,,gemnlg2025.txt
+2,2025,paper,ELAB: Extensive LLM Alignment Benchmark in Persian Language,Zahra Pourbahman; Fatemeh Rajabi; Mohammadhossein Sadeghi; Omid Ghahroodi; Somayeh Bakhshaei; Arash Amini; Reza Kazemi; Mahdieh Soleymani Baghshah,,,gemnlg2025.txt
+2,2025,paper,Evaluating the Quality of Benchmark Datasets for Low-Resource Languages: A Case Study on Turkish,Elif Ecem Umutlu; Ayse Aysu Cengiz; Ahmet Kaan Sever; Seyma Erdem; Burak Aytan; Busra Tufan; Abdullah Topraksoy; Esra Darıcı; Cagri Toraman,,,gemnlg2025.txt
+2,2025,paper,Big Escape Benchmark: Evaluating Human-Like Reasoning in Language Models via Real-World Escape Room Challenges,Zinan Tang; QiYao Sun,,,gemnlg2025.txt
+2,2025,paper,Event-based evaluation of abstractive news summarization,Huiling You; Samia Touileb; Lilja Øvrelid; Erik Velldal,,,gemnlg2025.txt
+2,2025,paper,Fine-Tune on the Format: First Improving Multiple-Choice Evaluation for Intermediate LLM Checkpoints,Alec Bunn; Sarah Wiegreffe; Ben Bogin,,,gemnlg2025.txt
+2,2025,paper,PapersPlease: A Benchmark for Evaluating Motivational Values of Large Language Models Based on ERG Theory,Junho Myung; Yeon Su Park; Sunwoo Kim; Shin Yoo; Alice Oh,,,gemnlg2025.txt
+2,2025,paper,Shallow Preference Signals: Large Language Model Aligns Even Better with Truncated Data?,Xuan Qi; Jiahao Qiu; Xinzhe Juan; Yue Wu; Mengdi Wang,,,gemnlg2025.txt
+2,2025,paper,Improving Large Language Model Confidence Estimates using Extractive Rationales for Classification,Jane Arleth dela Cruz; Iris Hendrickx; Martha Larson,,,gemnlg2025.txt
+2,2025,paper,ReproHum #0729-04: Human Evaluation Reproduction Report for “MemSum: Extractive Summarization of Long Documents Using Multi-Step Episodic Markov Decision Processes”,Simeon Junker,,,gemnlg2025.txt
+2,2025,paper,ReproHum #0744-02: A Reproduction of the Human Evaluation of Meaning Preservation in “Factorising Meaning and Form for Intent-Preserving Paraphrasing”,Julius Steen; Katja Markert,,,gemnlg2025.txt
+2,2025,paper,ReproHum #0031-01: Reproducing the Human Evaluation of Readability from “It is AI’s Turn to Ask Humans a Question”,Daniel Braun,,,gemnlg2025.txt
+2,2025,paper,ReproHum #0033-05: Human Evaluation of Factuality from A Multidisciplinary Perspective,Andra-Maria Florescu; Marius Micluța-Câmpeanu; Stefana Arina Tabusca; Liviu P Dinu,,,gemnlg2025.txt
+2,2025,paper,ReproHum: #0744-02: Investigating the Reproducibility of Semantic Preservation Human Evaluations,Mohammad Arvan; Natalie Parde,,,gemnlg2025.txt
+2,2025,paper,ReproHum #0669-08: Reproducing Sentiment Transfer Evaluation,Kristýna Onderková; Mateusz Lango; Patrícia Schmidtová; Ondřej Dušek,,,gemnlg2025.txt
+2,2025,paper,ReproHum #0067-01: A Reproduction of the Evaluation of Cross-Lingual Summarization,Supryadi; Chuang Liu; Deyi Xiong,,,gemnlg2025.txt
+2,2025,paper,ReproHum #0729-04: Partial reproduction of the human evaluation of the MemSum and NeuSum summarisation systems,Simon Mille; Michela Lorandi,,,gemnlg2025.txt
+2,2025,paper,Curse of bilinguality: Evaluating monolingual and bilingual language models on Chinese linguistic benchmarks,Yuwen Zhou; Yevgen Matusevych,,,gemnlg2025.txt
+2,2025,paper,Towards Better Open-Ended Text Generation: A Multicriteria Evaluation Framework,Esteban Garces Arias; Hannah Blocher; Julian Rodemann; Meimingwei Li; Christian Heumann; Matthias Aßenmacher,,,gemnlg2025.txt
+2,2025,paper,"Bridging the LLM Accessibility Divide? Performance, Fairness, and Cost of Closed versus Open LLMs for Automated Essay Scoring",Kezia Oketch; John P. Lalor; Yi Yang; Ahmed Abbasi,,,gemnlg2025.txt
+2,2025,paper,"Prompt, Translate, Fine-Tune, Re-Initialize, or Instruction-Tune? Adapting LLMs for In-Context Learning in Low-Resource Languages",Christopher Toukmaji; Jeffrey Flanigan,,,gemnlg2025.txt
+2,2025,paper,Winning Big with Small Models: Knowledge Distillation vs. Self-Training for Reducing Hallucination in QA Agents,Ashley Lewis; Michael White; Jing Liu; Toshiaki Koike-Akino; Kieran Parsons; Ye Wang,,,gemnlg2025.txt
+2,2025,paper,Ad-hoc Concept Forming in the Game Codenames as a Means for Evaluating Large Language Models,Sherzod Hakimov; Lara Pfennigschmidt; David Schlangen,,,gemnlg2025.txt
+2,2025,paper,Evaluating Intermediate Reasoning of Code-Assisted Large Language Models for Mathematics,Zena Al-Khalili; Nick Howell; Dietrich Klakow,,,gemnlg2025.txt
+2,2025,paper,From Calculation to Adjudication: Examining LLM Judges on Mathematical Reasoning Tasks,Andreas Stephan; Dawei Zhu; Matthias Aßenmacher; Xiaoyu Shen; Benjamin Roth,,,gemnlg2025.txt
+2,2025,paper,PersonaTwin: A Multi-Tier Prompt Conditioning Framework for Generating and Evaluating Personalized Digital Twins,Sihan Chen; John P. Lalor; Yi Yang; Ahmed Abbasi,,,gemnlg2025.txt
+2,2025,paper,Coreference as an indicator of context scope in multimodal narrative,Nikolai Ilinykh; Shalom Lappin; Asad B. Sayeed; Sharid Loáiciga,,,gemnlg2025.txt
+2,2025,paper,PATCH! Psychometrics-AssisTed BenCHmarking of Large Language Models against Human Populations: A Case Study of Proficiency in 8th Grade Mathematics,Qixiang Fang; Daniel Oberski; Dong Nguyen,,,gemnlg2025.txt
+2,2025,paper,MCQFormatBench: Robustness Tests for Multiple-Choice Questions,Hiroo Takizawa; Saku Sugawara; Akiko Aizawa,,,gemnlg2025.txt
+2,2025,paper,(Dis)improved?! How Simplified Language Affects Large Language Model Performance across Languages,Miriam Anschütz; Anastasiya Damaratskaya; Chaeeun Joy Lee; Arthur Schmalz; Edoardo Mosca; Georg Groh,,,gemnlg2025.txt
+2,2025,paper,Fine-Grained Constraint Generation-Verification for Improved Instruction-Following,Zhixiang Liang; Zhenyu Hou; Xiao Wang,,,gemnlg2025.txt
+2,2025,paper,Finance Language Model Evaluation (FLaME),Glenn Matlin; Mika Okamoto; Huzaifa Pardawala; Yang Yang; Sudheer Chava,,,gemnlg2025.txt
+2,2025,paper,sPhinX: Sample Efficient Multilingual Instruction Fine-Tuning Through N-shot Guided Prompting,Sanchit Ahuja; Kumar Tanmay; Hardik Hansrajbhai Chauhan; Barun Patra; Kriti Aggarwal; Luciano Del Corro; Arindam Mitra; Tejas Indulal Dhamecha; Ahmed Hassan Awadallah; Monojit Choudhury; Vishrav Chaudhary; Sunayana Sitaram,,,gemnlg2025.txt
+2,2025,paper,Single- vs. Dual-Prompt Dialogue Generation with LLMs for Job Interviews in Human Resources,Joachim De Baer; A. Seza Doğruöz; Thomas Demeester; Chris Develder,,,gemnlg2025.txt
+2,2025,paper,Natural Language Counterfactual Explanations in Financial Text Classification: A Comparison of Generators and Evaluation Metrics,Karol Dobiczek; Patrick Altmeyer; Cynthia C. S. Liem,,,gemnlg2025.txt
+2,2025,paper,"An Analysis of Datasets, Metrics and Models in Keyphrase Generation",Florian Boudin; Akiko Aizawa,,,gemnlg2025.txt
+2,2025,paper,U-MATH: A University-Level Benchmark for Evaluating Mathematical Skills in Large Language Models,Konstantin Chernyshev; Vitaliy Polshkov; Vlad Stepanov; Alex Myasnikov; Ekaterina Artemova; Alexei Miasnikov; Sergei Tilga,,,gemnlg2025.txt
+2,2025,paper,The 2025 ReproNLP Shared Task on Reproducibility of Evaluations in NLP: Overview and Results,Anya Belz; Craig Thomson; Javier González Corbelle; Malo Ruelle,,,gemnlg2025.txt
+2,2025,session,Organizers,,,,gemnlg2025.txt
+2,2025,talk,Organizing committee,Ofir Arviv (organizer); Miruna-Adriana Clinciu (organizer); Kaustubh Dhole (organizer); Rotem Dror (organizer); Sebastian Gehrmann (organizer); Eliya Habba (organizer); Itay Itzhak (organizer); Simon Mille (organizer); Yotam Perlitz (organizer); Enrico Santus (organizer); João Sedoc (organizer); Michal Shmueli Scheuer (organizer); Gabriel Stanovsky (organizer); Oyvind Tafjord (organizer),Organizers,,gemnlg2025.txt
+3,2026,paper,CoSy: Conversational Synthesis for Grounded Question Answering,Patrick Huber; Arash Einolghozati; Rylan Conway; Kanika Narang; Matt Smith; Waqar Nayyar; Adithya Sagar; Ahmed A Aly; Akshat Shrivastava,,,gemnlg2026.txt
+3,2026,paper,VAIDYA: Validated Agents for Intelligent Diagnosis and Yielded Analysis,Kalash Shah; Gautam Bhutani; Rohitaswa Sarbhangia; J Snehan,,,gemnlg2026.txt
+3,2026,paper,Self-Anchoring Calibration Drift in Large Language Models: How Multi-Turn Conversations Reshape Model Confidence,Harshavardhan,,,gemnlg2026.txt
+3,2026,paper,Temporal Tokenization Strategies for Event Sequence Modeling with Large Language Models,Zefang Liu; Nam H Nguyen; Yinzhu Quan; Shi-Xiong Zhang,,,gemnlg2026.txt
+3,2026,paper,“Be My Cheese?”: Cultural Nuance Benchmarking for Machine Translation in Multilingual LLMs,Madison Van Doren; Casey Ford; Jennifer Barajas; Riley VanMeter; Cory Holland,,,gemnlg2026.txt
+3,2026,paper,Component Transfer Can Exceed Full Model Performance: Investigating Post-Trained Mixture-of-Experts,Rabin Tiwari,,,gemnlg2026.txt
+3,2026,paper,Reassessing Extractive QA Datasets at Scale: LLM-as-a-Judge and In-Depth Analyses,Xanh Ho; Jiahao Huang; Florian Boudin; Akiko Aizawa,,,gemnlg2026.txt
+3,2026,paper,IndicMMLU-Pro: Benchmarking Indic Large Language Models on Multi-Task Language Understanding,Sankalp Jajee; Ashutosh Kumar; Nikunj Kotecha; Vinija Jain; Aman Chadha; Sreyoshi Bhaduri,,,gemnlg2026.txt
+3,2026,paper,Identifying Where Large Language Models Struggle in Answering Complex Questions,Xanh Ho; Florian Boudin; Saku Sugawara; Khoa Duong; Akiko Aizawa,,,gemnlg2026.txt
+3,2026,paper,More Yap Less Meaning: Uncovering Self-Improvement Behavior in SLMs,Marina Igitkhanian; Erik Arakelyan,,,gemnlg2026.txt
+3,2026,paper,Reinforced Agent: Inference-Time Feedback for Tool-Calling Agents,Anh Ta; Junjie Zhu; Shahin Shayandeh,,,gemnlg2026.txt
+3,2026,paper,RE-AD: Real-Time Requirement Adherence for Data Labeling,Siddarth Malreddy; Ishan Nigam; Akshay Arora; Nikhil Mittal; Subrat Sahu,,,gemnlg2026.txt
+3,2026,paper,Lost in Space: Finding the Right Tokens for Structured Output,Sil Hamilton; David Mimno,,,gemnlg2026.txt
+3,2026,paper,An Empirical Study of LLM-as-a-Judge: How Design Choices Impact Evaluation Reliability,Yusuke Yamauchi; Taro Yano; Masafumi Oyamada,,,gemnlg2026.txt
+3,2026,paper,Capturing Epistemic Uncertainty in LLM-Based Soft Labeling,Yanru Jiang; Siyu Liang,,,gemnlg2026.txt
+3,2026,paper,Mind the Gap... or Not? How Translation Errors and Evaluation Details Skew Multilingual Results,Jan-Thorsten Peter; David Vilar; Tobias Domhan; Dan Malkin; Markus Freitag,,,gemnlg2026.txt
+3,2026,paper,MCJudgeBench: A Benchmark for Constraint-Level Judge Evaluation in Multi-Constraint Instruction Following,Jaeyun Lee; Junyoung Koh; Zeynel Tok; Hunar Batra; Ronald Clark,,,gemnlg2026.txt
+3,2026,paper,MedAct: Removing the Human Bottleneck in Benchmarking Clinical LLM Safety,Arjun Krishna; Brian Pridgen; Max Silverstein,,,gemnlg2026.txt
+3,2026,paper,Response Content Units: Evaluating Completeness and Proactiveness in Medical Open-Response Question Answering,Yongsin Park; Wen-wai Yim; Emma McKibbin; Asma Ben Abacha; Fei Xia,,,gemnlg2026.txt
+3,2026,paper,NanoFlux: Adversarial Dual-LLM Evaluation and Distillation for Multi-Domain Reasoning,Raviteja Anantha; Soheil Hor; Teodor Nicola Antoniu; Layne C Price,,,gemnlg2026.txt
+3,2026,paper,Evaluating the Reliability of LLMs in Faithfully Updating Text: An Empirical Study,Ayan Datta; Paheli Bhattacharya; Rishabh Gupta,,,gemnlg2026.txt
+3,2026,paper,Not All Tokens Are Equal: Per-Dimension Top-K Pooling for Adversarially Robust BERT Classification,Manoranjan Dash; Shivam Anand Aralikatti; Shanay Sheth; Pranav Shinde,,,gemnlg2026.txt
+3,2026,paper,Near-Miss: Latent Policy Failure Detection in Agentic Workflows,Ella Rabinovich; David Boaz; Naama Zwerdling; Ateret Anaby Tavor,,,gemnlg2026.txt
+3,2026,paper,Evaluating Counterfactual Strategic Reasoning in Large Language Models,Dimitrios Georgousis; Maria Lymperaiou; Angeliki Dimitriou; Giorgos Filandrianos; Giorgos Stamou,,,gemnlg2026.txt
+3,2026,paper,Speculative Refinement: A Hybrid Autoregressive Diffusion Decoding Strategy and Its Behavior Across Benchmarks,Aditi Gupta; Neel Mishra; Kushagra Trivedi; Pawan Kumar,,,gemnlg2026.txt
+3,2026,paper,SAUCE: Summary Analysis Using Conversation Entailment,Man-Ling Sung; Hemanth Kandula; Jeff Ma; William Hartmann; Matthew Snover,,,gemnlg2026.txt
+3,2026,paper,Evaluating ASR Quality at Scale on TV Entertainment Platforms,Adeep Hande; Kishorekumar Sundararajan; Yidnekachew Endale; Akshatha Bapu KrishnaSwamy; Sachin Dabral; Dawn Reed; Michael Pereira,,,gemnlg2026.txt
+3,2026,paper,Fine-Tuning vs. RAG for Multi-Hop Question Answering with Novel Knowledge,Zhuoyi Yang; Yurun Song; Kyler G. Harris; Iftekhar Ahmed; Ian Harris,,,gemnlg2026.txt
+3,2026,paper,MHGraphBench: Knowledge Graph-Grounded Benchmarking of Mental Health Knowledge in Large Language Models,Weixin Liu; Congning Ni; Shelagh A. Mulvaney; Susannah L. Rose; Murat Kantarcioglu; Bradley A. Malin; Zhijun Yin,,,gemnlg2026.txt
+3,2026,paper,A Progressive Evaluation Framework for Multicultural Analysis of Story Visualization,Janak Kapuriya; Ali Hatami; Paul Buitelaar,,,gemnlg2026.txt
+3,2026,paper,Is GraphRAG Needed? From Basic RAG to Graph-/Agentic Solutions with Context Optimization,Long Chen; Ryan Razkenari; Yuxuan Zhou; Yuan Tian; Rahul Ghosh; Venkatesh Pappakrishnan; Disha Ahuja; Vidya Sagar Ravipati,,,gemnlg2026.txt
+3,2026,paper,Cross-Domain Semantic Fidelity Evaluation for Meaning-to-Text Generation,Davan Harrison; Marilyn Walker,,,gemnlg2026.txt
+3,2026,paper,E-star 12B: Reliable Rubric-Following and Domain-Adaptive SLM Evaluator for Korean Industrial Settings,Yonghoon Kwon; Heondeuk Lee; Barom Kang,,,gemnlg2026.txt
+3,2026,paper,"Pressure-Testing Deception Probes in LLMs: Scaling, Robustness, and the Geometry of Deceptive Representations",Sachin Kumar,,,gemnlg2026.txt
+3,2026,paper,Sycophancy Negatively Affects LLM-as-a-Judge in Conflict Evaluation,Naghmeh Farzi; Laura Dietz; Samuel Carton,,,gemnlg2026.txt
+3,2026,paper,Concord: An Agreement-Aware Multi-Adjudication Pipeline for LLM Evaluation,Tyler Bliss; Mahit Verma; Aila Iyer-Singh; Subrata Biswas; Sheikh Asif Imran; Bashima Islam,,,gemnlg2026.txt
+3,2026,paper,The Silent Vote: Improving Zero-Shot LLM Reliability by Aggregating Semantic Neighborhoods,Sanket Badhe; Priyanka Tiwari; Deep Shah,,,gemnlg2026.txt
+3,2026,paper,Are LLM Benchmarks Already Contaminated? A Systematic Review of Contamination Detection Methods,Erfan Nourbakhsh; Mohammad Sadegh Sirjani; Amir Mousavi; Khoa Nguyen; John Quarles; Mimi Xie; Rocky Slavin,,,gemnlg2026.txt
+3,2026,paper,RBCorr: Response Bias Correction in Language Models,Om Bhatt; Anna A Ivanova,,,gemnlg2026.txt
+3,2026,paper,Exploring Coherence of LLMs in Multilingual Question Answering,Stefano Campese; Ivano Lauriola,,,gemnlg2026.txt
+3,2026,paper,Token Cost Inequality: Measuring Tokenization Disparities Across Scripts in Roman Urdu and Urdu,Waleed Jamil; Saima Rafi; Yanchao Yu,,,gemnlg2026.txt
+3,2026,paper,Semantic vs. Structural Signals: Log-Probability and LLM-as-a-Judge for Reference-Free Code Evaluation,Dmitriy Fedrushkov; Yulong He; Ivan Smirnov; Artem Aliev; Sergey Kovalchuk,,,gemnlg2026.txt
+3,2026,paper,Stability vs. Manipulability: Evaluating Robustness Under Post-Decision Interaction in LLM Judges,Srimonti Dutta; Akshata Kishore Moharir,,,gemnlg2026.txt
+3,2026,paper,Permutation-Consensus Listwise Judging for Robust Factuality Evaluation,Tianyi Huang; Nathan Huang; Justin Tang; Wenqian Chen; Elsa Fan,,,gemnlg2026.txt
+3,2026,paper,MedFact: Benchmarking the Fact-Checking Capabilities of Large Language Models on Chinese Medical Texts,Jiayi He; Yangmin Huang; Qianyun Du; Xiangying Zhou; Zhiyang He; Jiaxue Hu; Xiaodong Tao; Lixian Lai,,,gemnlg2026.txt
+3,2026,paper,Early-Token Confidence Predicts Reasoning Quality in Multi-Agent LLM Debate,Ali Keramati; Justin Cheok; Jacob Horne; Mark Warschauer,,,gemnlg2026.txt
+3,2026,paper,Complex-IF and Beyond: Expert Rubrics for RLVR,Sushant Mehta; Liudas Panavas; Eleanor Fleming; Paul Mains; Edwin Chen,,,gemnlg2026.txt
+3,2026,paper,C2-Faith: Benchmarking LLM Judges for Causal and Coverage Faithfulness in Chain-of-Thought Reasoning,Avni Mittal; Rauno Arike,,,gemnlg2026.txt
+3,2026,paper,Evaluating Multilingual Sentiment Classifiers Using an LLM-Annotated Wikipedia Benchmark,Milena Stróżyna; Włodzimierz Lewoniewski; Izabela Czumałowska,,,gemnlg2026.txt
+3,2026,paper,Process Standardisation for Human Evaluation of NLP System Outputs,Craig Thomson; Javier González Corbelle; Anya Belz,,,gemnlg2026.txt
+3,2026,paper,"Language Modeling for the Future of Finance: A Survey into Metrics, Tasks, and Data Opportunities",Nikita Tatarinov; Siddhant Sukhani; Agam Shah; Sudheer Chava,,,gemnlg2026.txt
+3,2026,paper,WildIFEval: Instruction Following in the Wild,Gili Lior; Asaf Yehudai; Ariel Gera; Liat Ein-Dor,,,gemnlg2026.txt
+3,2026,paper,EconWebArena: Benchmarking Autonomous Agents on Economic Tasks in Realistic Web Environments,Zefang Liu; Yinzhu Quan,,,gemnlg2026.txt
+3,2026,paper,ISO-Bench: Benchmarking Multimodal Causal Reasoning in Visual–Language Models through Procedural Plans,Ananya Sadana; Yash Kumar Lal; Jiawei Zhou,,,gemnlg2026.txt
+3,2026,paper,Text Analytics Evaluation Framework: A Case Study on LLMs and Social Media,Yuefeng Shi; Nedjma Ousidhoum; Jose Camacho-Collados,,,gemnlg2026.txt
+3,2026,paper,Teaching Values to Machines: Simulating Human-Like Behavior in LLMs,Asaf Yehudai; Naama Rozen; Ariel Gera,,,gemnlg2026.txt
+3,2026,paper,MetaGraph: A Large-Scale Meta-Analysis of GenAI in Financial NLP (2022–2025),Paolo Pedinotti; Peter Baumann; Nathan Jessurun; Leslie Barrett; Enrico Santus,,,gemnlg2026.txt
+3,2026,paper,When Users Are Happy but Agents Are Wrong: Multi-Dimensional Evaluation of Tool-Augmented Dialogue,Tanya Shourya; Yingfan Wang; Zhaoyi Joey Hou; Shamik Roy; Vinayshekhar Bannihatti Kumar; Rashmi Gangadharaiah,,,gemnlg2026.txt
+3,2026,paper,Tool-Aware Planning for Contact-Center Analytics: Evaluating LLMs through Lineage-Guided Query Decomposition,Varun Nathan; Shreyas Guha; Ayush Kumar,,,gemnlg2026.txt
+3,2026,paper,TSAQA: Time Series Analysis Question And Answering Benchmark,Baoyu Jing; Sanhorn Chen; Lecheng Zheng; Boyu Liu; Zihao Li; Jiaru Zou; Tianxin Wei; Zhining Liu; Zhichen Zeng; Ruizhong Qiu; Xiao Lin; Yuchen Yan; Dongqi Fu; Jingchao Ni; Jingrui He; Hanghang Tong,,,gemnlg2026.txt
+3,2026,paper,Who Endorsed It? Measuring Authority Bias Across Expertise Levels in Language Models,Priyanka Mary Mammen; Emil Joswin; Shankar Venkitachalam,,,gemnlg2026.txt
+3,2026,paper,Reference Games as a Testbed for the Alignment of Model Uncertainty and Clarification Requests,Manar Ali; Judith Sieker; Sina Zarrieß; Hendrik Buschmeier,,,gemnlg2026.txt
+3,2026,paper,Mapping Out the NLP Evaluation Landscape with a Standard Taxonomy of Quality Criteria,Anya Belz; Simon Mille; Craig Thomson,,,gemnlg2026.txt
+3,2026,paper,Position: Toward a Metric Typology for Language Model Evaluation,Jasper Kyle Catapang,,,gemnlg2026.txt
+3,2026,paper,Position: What Are We Measuring? Rethinking Evaluation in Natural Language Generation,Wajdi Zaghouani,,,gemnlg2026.txt
+3,2026,paper,Position: Evaluation Scores Are Perishable Knowledge Claims,Sankalp Gilda; Shlok Gilda,,,gemnlg2026.txt
+3,2026,paper,Position: A Semiotic-Hermeneutic Approach to Evaluating Meaning in LLM Summaries via the Inductive Conceptual Rating Metric,Natalie Perez; Sreyoshi Bhaduri; Aman Chadha,,,gemnlg2026.txt
+3,2026,paper,Position: Scores Without Context? Rethinking the Role of Evaluation in the Era of LLMs,Jiawei Zhou,,,gemnlg2026.txt
+3,2026,paper,The Shared Task on Reproducibility of Evaluations in NLP (ReproNLP) 2026: Overview and Results,Anya Belz; Craig Thomson; Javier González Corbelle,,,gemnlg2026.txt
+3,2026,paper,Do Nugget-Based Evaluation Patterns Generalize to List-QA?,MohammadJavad Ardestani; Ehsan Kamalloo; Davood Rafiei,,,gemnlg2026.txt
+3,2026,paper,ReproNLP 2026: A Third Replication of the Human Evaluation of a QAG System for Children’s Storybooks,Marcel Mroczek; Chiara Albarello; Paul-Emmanuel Floch; Maciej Gawinecki,,,gemnlg2026.txt
+3,2026,paper,ReproHum #0124-03: Reproducing Human Scores on Neural REG Models,Maurice Langner,,,gemnlg2026.txt
+3,2026,paper,ReproHum #0866-04: Variability in Human Judgments of Sociopolitical Acceptability Across Studies,Rui Fan; Guanyi Chen,,,gemnlg2026.txt
+3,2026,paper,ReproHum 0031–01: Reproducing a Human Readability Evaluation for Question–Answer Generation Systems,Manuela Hürlimann; Mark Cieliebak,,,gemnlg2026.txt
+3,2026,paper,"ReproHum #0033-05: Human Evaluation Report on ""Generating Scientific Definitions with Controllable Complexity""",Ines Arous; Jackie Chi Kit Cheung,,,gemnlg2026.txt
+3,2026,paper,ReproHum #0669-08: Reproducing a Recipe for Arbitrary Text Style Transfer with LLMs,Saad Mahamood,,,gemnlg2026.txt
+3,2026,session,Organizers,,,,gemnlg2026.txt
+3,2026,talk,Organizing committee,Simon Mille (organizer); Sebastian Gehrmann (organizer); Patrícia Schmidtová (organizer); Ondřej Dušek (organizer); Marzieh Fadaee (organizer); Kyle Lo (organizer); Enrico Santus (organizer); Gabriel Stanovsky (organizer),Organizers,,gemnlg2026.txt

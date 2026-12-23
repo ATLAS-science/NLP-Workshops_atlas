@@ -1,0 +1,124 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Report of NEWS 2009 Machine Transliteration Shared Task,Haizhou Li; A Kumaran; Vladimir Pervouchine; Min Zhang,,,newsnamed2009.txt
+1,2009,paper,Whitepaper of NEWS 2009 Machine Transliteration Shared Task,Haizhou Li; A Kumaran; Min Zhang; Vladimir Pervouchine,,,newsnamed2009.txt
+1,2009,paper,Automata for Transliteration and Machine Translation,Kevin Knight,,,newsnamed2009.txt
+1,2009,paper,DirecTL: a Language Independent Approach to Transliteration,Sittichai Jiampojamarn; Aditya Bhargava; Qing Dou; Kenneth Dwyer; Grzegorz Kondrak,,,newsnamed2009.txt
+1,2009,paper,Named Entity Transcription with Pair n-Gram Models,Martin Jansche; Richard Sproat,,,newsnamed2009.txt
+1,2009,paper,Machine Transliteration using Target-Language Grapheme and Phoneme: Multi-engine Transliteration Approach,Jong-Hoon Oh; Kiyotaka Uchimoto; Kentaro Torisawa,,,newsnamed2009.txt
+1,2009,paper,A Language-Independent Transliteration Schema Using Character Aligned Models at NEWS 2009,Praneeth Shishtla; Surya Ganesh V; Sethuramalingam Subramaniam; Vasudeva Varma,,,newsnamed2009.txt
+1,2009,paper,"Experiences with English-Hindi, English-Tamil and English-Kannada Transliteration Tasks at NEWS 2009",Manoj Kumar Chinnakotla; Om P. Damani,,,newsnamed2009.txt
+1,2009,paper,Testing and Performance Evaluation of Machine Transliteration System for Tamil Language,Kommaluri Vijayanand,,,newsnamed2009.txt
+1,2009,paper,Transliteration by Bidirectional Statistical Machine Translation,Andrew Finch; Eiichiro Sumita,,,newsnamed2009.txt
+1,2009,paper,Transliteration of Name Entity via Improved Statistical Translation on Character Sequences,Yan Song; Chunyu Kit; Xiao Chen,,,newsnamed2009.txt
+1,2009,paper,Learning Multi Character Alignment Rules and Classification of Training Data for Transliteration,Dipankar Bose; Sudeshna Sarkar,,,newsnamed2009.txt
+1,2009,paper,Fast Decoding and Easy Implementation: Transliteration as Sequential Labeling,Eiji Aramaki; Takeshi Abekawa,,,newsnamed2009.txt
+1,2009,paper,NEWS 2009 Machine Transliteration Shared Task System Description: Transliteration with Letter-to-Phoneme Technology,Colin Cherry; Hisami Suzuki,,,newsnamed2009.txt
+1,2009,paper,Combining a Two-step Conditional Random Field Model and a Joint Source Channel Model for Machine Transliteration,Dong Yang; Paul Dixon; Yi-Cheng Pan; Tasuku Oonishi; Masanobu Nakamura; Sadaoki Furui,,,newsnamed2009.txt
+1,2009,paper,Phonological Context Approximation and Homophone Treatment for NEWS 2009 English-Chinese Transliteration Shared Task,Oi Yee Kwong,,,newsnamed2009.txt
+1,2009,paper,English to Hindi Machine Transliteration System at NEWS 2009,Amitava Das; Asif Ekbal; Tapabrata Mondal; Sivaji Bandyopadhyay,,,newsnamed2009.txt
+1,2009,paper,Improving Transliteration Accuracy Using Word-Origin Detection and Lexicon Lookup,Mitesh M. Khapra; Pushpak Bhattacharyya,,,newsnamed2009.txt
+1,2009,paper,A Noisy Channel Model for Grapheme-based Machine Transliteration,Yuxiang Jia; Danqing Zhu; Shiwen Yu,,,newsnamed2009.txt
+1,2009,paper,Substring-based Transliteration with Conditional Random Fields,Sravana Reddy; Sonjia Waxmonsky,,,newsnamed2009.txt
+1,2009,paper,A Syllable-based Name Transliteration System,Xue Jiang; Le Sun; Dakun Zhang,,,newsnamed2009.txt
+1,2009,paper,Transliteration System Using Pair HMM with Weighted FSTs,Peter Nabende,,,newsnamed2009.txt
+1,2009,paper,English-Hindi Transliteration Using Context-Informed PB-SMT: the DCU System for NEWS 2009,Rejwanul Haque; Sandipan Dandapat; Ankit Kumar Srivastava; Sudip Kumar Naskar; Andy Way,,,newsnamed2009.txt
+1,2009,paper,A Hybrid Approach to English-Korean Name Transliteration,Gumwon Hong; Min-Jeong Kim; Do-Gil Lee; Hae-Chang Rim,,,newsnamed2009.txt
+1,2009,paper,Language Independent Transliteration System Using Phrase-based SMT Approach on Substrings,Sara Noeman,,,newsnamed2009.txt
+1,2009,paper,Combining MDL Transliteration Training with Discriminative Modeling,Dmitry Zelenko,,,newsnamed2009.txt
+1,2009,paper,ε-extension Hidden Markov Models and Weighted Transducers for Machine Transliteration,Balakrishnan Varadarajan; Delip Rao,,,newsnamed2009.txt
+1,2009,paper,Modeling Machine Transliteration as a Phrase Based Statistical Machine Translation Problem,Taraka Rama; Karthik Gali,,,newsnamed2009.txt
+1,2009,paper,Maximum n-Gram HMM-based Name Transliteration: Experiment in NEWS 2009 on English-Chinese Corpus,Yilu Zhou,,,newsnamed2009.txt
+1,2009,paper,Name Transliteration with Bidirectional Perceptron Edit Models,Dayne Freitag; Zhiqiang Wang,,,newsnamed2009.txt
+1,2009,paper,Bridging Languages by SuperSense Entity Tagging,Davide Picca; Alfio Massimiliano Gliozzo; Simone Campora,,,newsnamed2009.txt
+1,2009,paper,Chinese-English Organization Name Translation Based on Correlative Expansion,Feiliang Ren; Muhua Zhu; Huizhen Wang; Jingbo Zhu,,,newsnamed2009.txt
+1,2009,paper,Name Matching between Roman and Chinese Scripts: Machine Complements Human,Ken Samuel; Alan Rubenstein; Sherri Condon; Alex Yeh,,,newsnamed2009.txt
+1,2009,paper,Analysis and Robust Extraction of Changing Named Entities,Masatoshi Tsuchiya; Shoko Endo; Seiichi Nakagawa,,,newsnamed2009.txt
+1,2009,paper,Tag Confidence Measure for Semi-Automatically Updating Named Entity Recognition,Kuniko Saito; Kenji Imamura,,,newsnamed2009.txt
+1,2009,paper,A Hybrid Model for Urdu Hindi Transliteration,Abbas Malik; Laurent Besacier; Christian Boitet; Pushpak Bhattacharyya,,,newsnamed2009.txt
+1,2009,paper,Graphemic Approximation of Phonological Context for English-Chinese Transliteration,Oi Yee Kwong,,,newsnamed2009.txt
+1,2009,paper,Czech Named Entity Corpus and SVM-based Recognizer,Jana Kravalová; Zdeněk Žabokrtský,,,newsnamed2009.txt
+1,2009,paper,Voted NER System using Appropriate Unlabeled Data,Asif Ekbal; Sivaji Bandyopadhyay,,,newsnamed2009.txt
+1,2009,session,Organizers,,,,newsnamed2009.txt
+1,2009,talk,Organizing committee,Haizhou Li (organizer); A Kumaran (organizer),Organizers,,newsnamed2009.txt
+2,2010,paper,Report of NEWS 2010 Transliteration Generation Shared Task,Haizhou Li; A Kumaran; Min Zhang; Vladimir Pervouchine,,,newsnamed2010.txt
+2,2010,paper,Whitepaper of NEWS 2010 Shared Task on Transliteration Generation,Haizhou Li; A Kumaran; Min Zhang; Vladimir Pervouchine,,,newsnamed2010.txt
+2,2010,paper,Report of NEWS 2010 Transliteration Mining Shared Task,A Kumaran; Mitesh M. Khapra; Haizhou Li,,,newsnamed2010.txt
+2,2010,paper,Whitepaper of NEWS 2010 Shared Task on Transliteration Mining,A Kumaran; Mitesh M. Khapra; Haizhou Li,,,newsnamed2010.txt
+2,2010,paper,Transliteration Generation and Mining with Limited Training Resources,Sittichai Jiampojamarn; Kenneth Dwyer; Shane Bergsma; Aditya Bhargava; Qing Dou; Mi-Young Kim; Grzegorz Kondrak,,,newsnamed2010.txt
+2,2010,paper,Transliteration Using a Phrase-Based Statistical Machine Translation System to Re-Score the Output of a Joint Multigram Model,Andrew Finch; Eiichiro Sumita,,,newsnamed2010.txt
+2,2010,paper,Transliteration Mining with Phonetic Conflation and Iterative Training,Kareem Darwish,,,newsnamed2010.txt
+2,2010,paper,Language Independent Transliteration Mining System Using Finite State Automata Framework,Sara Noeman; Amgad Madkour,,,newsnamed2010.txt
+2,2010,paper,Reranking with Multiple Features for Better Transliteration,Yan Song; Chunyu Kit; Hai Zhao,,,newsnamed2010.txt
+2,2010,paper,Syllable-Based Thai-English Machine Transliteration,Chai Wutiwiwatchai; Ausdang Thangthai,,,newsnamed2010.txt
+2,2010,paper,English to Indian Languages Machine Transliteration System at NEWS 2010,Amitava Das; Tanik Saikh; Tapabrata Mondal; Asif Ekbal; Sivaji Bandyopadhyay,,,newsnamed2010.txt
+2,2010,paper,Mining Transliterations from Wikipedia Using Pair HMMs,Peter Nabende,,,newsnamed2010.txt
+2,2010,paper,Phrase-Based Transliteration with Simple Heuristics,Avinesh PVS; Ankur Parikh,,,newsnamed2010.txt
+2,2010,paper,Classifying Wikipedia Articles into NE’s Using SVM’s with Threshold Adjustment,Iman Saleh; Kareem Darwish; Aly Fahmy,,,newsnamed2010.txt
+2,2010,paper,Assessing the Challenge of Fine-Grained Named Entity Recognition and Classification,Asif Ekbal; Eva Sourjikova; Anette Frank; Simone Paolo Ponzetto,,,newsnamed2010.txt
+2,2010,paper,Using Deep Belief Nets for Chinese Named Entity Categorization,Yu Chen; You Ouyang; Wenjie Li; Dequan Zheng; Tiejun Zhao,,,newsnamed2010.txt
+2,2010,paper,Simplified Feature Set for Arabic Named Entity Recognition,Ahmed Abdul-Hamid; Kareem Darwish,,,newsnamed2010.txt
+2,2010,paper,"Think Globally, Apply Locally: Using Distributional Characteristics for Hindi Named Entity Identification",Shalini Gupta; Pushpak Bhattacharyya,,,newsnamed2010.txt
+2,2010,paper,Rule-Based Named Entity Recognition in Urdu,Kashif Riaz,,,newsnamed2010.txt
+2,2010,paper,CONE: Metrics for Automatic Evaluation of Named Entity Co-Reference Resolution,Bo Lin; Rushin Shah; Robert Frederking; Anatole Gershman,,,newsnamed2010.txt
+2,2010,session,Organizers,,,,newsnamed2010.txt
+2,2010,talk,Organizing committee,A Kumaran (organizer); Haizhou Li (organizer),Organizers,,newsnamed2010.txt
+3,2012,paper,Whitepaper of NEWS 2012 Shared Task on Machine Transliteration,Min Zhang; Haizhou Li; A Kumaran; Ming Liu,,,newsnamed2012.txt
+3,2012,paper,Report of NEWS 2012 Machine Transliteration Shared Task,Min Zhang; Haizhou Li; A Kumaran; Ming Liu,,,newsnamed2012.txt
+3,2012,paper,Accurate Unsupervised Joint Named-Entity Extraction from Unaligned Parallel Text,Robert Munro; Christopher D. Manning,,,newsnamed2012.txt
+3,2012,paper,Latent Semantic Transliteration using Dirichlet Mixture,Masato Hagiwara; Satoshi Sekine,,,newsnamed2012.txt
+3,2012,paper,Automatically generated NE tagged corpora for English and Hungarian,Eszter Simon; Dávid Márk Nemeskey,,,newsnamed2012.txt
+3,2012,paper,Rescoring a Phrase-based Machine Transliteration System with Recurrent Neural Network Language Models,Andrew Finch; Paul Dixon; Eiichiro Sumita,,,newsnamed2012.txt
+3,2012,paper,Syllable-based Machine Transliteration with Extra Phrase Features,Chunyue Zhang; Tingting Li; Tiejun Zhao,,,newsnamed2012.txt
+3,2012,paper,English-Korean Named Entity Transliteration Using Substring Alignment and Re-ranking Methods,Chun-Kai Wu; Yu-Chun Wang; Richard Tzong-Han Tsai,,,newsnamed2012.txt
+3,2012,paper,Applying mpaligner to Machine Transliteration with Japanese-Specific Heuristics,Yoh Okuno,,,newsnamed2012.txt
+3,2012,paper,Transliteration by Sequence Labeling with Lattice Encodings and Reranking,Waleed Ammar; Chris Dyer; Noah Smith,,,newsnamed2012.txt
+3,2012,paper,Transliteration Experiments on Chinese and Arabic,Grzegorz Kondrak; Xingkai Li; Mohammad Salameh,,,newsnamed2012.txt
+3,2012,paper,Cost-benefit Analysis of Two-Stage Conditional Random Fields based English-to-Chinese Machine Transliteration,Chan-Hung Kuo; Shih-Hung Liu; Mike Tian-Jian Jiang; Cheng-Wei Lee; Wen-Lian Hsu,,,newsnamed2012.txt
+3,2012,session,Organizers,,,,newsnamed2012.txt
+3,2012,talk,Organizing committee,Min Zhang (organizer); Haizhou Li (organizer); A Kumaran (organizer),Organizers,,newsnamed2012.txt
+4,2015,paper,Whitepaper of NEWS 2015 Shared Task on Machine Transliteration,Min Zhang; Haizhou Li; Rafael E. Banchs; A Kumaran,,,newsnamed2015.txt
+4,2015,paper,Report of NEWS 2015 Machine Transliteration Shared Task,Rafael E. Banchs; Min Zhang; Xiangyu Duan; Haizhou Li; A Kumaran,,,newsnamed2015.txt
+4,2015,paper,How do you spell that? A journey through word representations,Greg Kondrak,,,newsnamed2015.txt
+4,2015,paper,Boosting Named Entity Recognition with Neural Character Embeddings,Cícero dos Santos; Victor Guimarães,,,newsnamed2015.txt
+4,2015,paper,Regularity and Flexibility in English-Chinese Name Transliteration,Oi Yee Kwong,,,newsnamed2015.txt
+4,2015,paper,HAREM and Klue: how to put two tagsets for named entities annotation together,Livy Real; Alexandre Rademaker,,,newsnamed2015.txt
+4,2015,paper,Semi-supervised Learning for Vietnamese Named Entity Recognition using Online Conditional Random Fields,Quang Hong Pham; Minh-Le Nguyen; Binh Thanh Nguyen; Nguyen Viet Cuong,,,newsnamed2015.txt
+4,2015,paper,Boosting English-Chinese Machine Transliteration via High Quality Alignment and Multilingual Resources,Yan Shao; Jörg Tiedemann; Joakim Nivre,,,newsnamed2015.txt
+4,2015,paper,Neural Network Transduction Models in Transliteration Generation,Andrew Finch; Lemao Liu; Xiaolin Wang; Eiichiro Sumita,,,newsnamed2015.txt
+4,2015,paper,A Hybrid Transliteration Model for Chinese/English Named Entities —BJTU-NLP Report for the 5th Named Entities Workshop,Dandan Wang; Xiaohui Yang; Jinan Xu; Yufeng Chen; Nan Wang; Bojia Liu; Jian Yang; Yujie Zhang,,,newsnamed2015.txt
+4,2015,paper,Multiple System Combination for Transliteration,Garrett Nicolai; Bradley Hauer; Mohammad Salameh; Adam St Arnaud; Ying Xu; Lei Yao; Grzegorz Kondrak,,,newsnamed2015.txt
+4,2015,paper,Data representation methods and use of mined corpora for Indian language transliteration,Anoop Kunchukuttan; Pushpak Bhattacharyya,,,newsnamed2015.txt
+4,2015,paper,NCU IISR English-Korean and English-Chinese Named Entity Transliteration Using Different Grapheme Segmentation Approaches,Yu-Chun Wang; Chun-Kai Wu; Richard Tzong-Han Tsai,,,newsnamed2015.txt
+4,2015,session,Organizers,,,,newsnamed2015.txt
+4,2015,talk,Organizing committee,Xiangyu Duan (organizer); Rafael E. Banchs (organizer); Min Zhang (organizer); Haizhou Li (organizer); A Kumaran (organizer),Organizers,,newsnamed2015.txt
+5,2016,paper,Leveraging Entity Linking and Related Language Projection to Improve Name Transliteration,Ying Lin; Xiaoman Pan; Aliya Deri; Heng Ji; Kevin Knight,,,newsnamed2016.txt
+5,2016,paper,Multi-source named entity typing for social media,Reuth Vexler; Einat Minkov,,,newsnamed2016.txt
+5,2016,paper,Evaluating and Combining Name Entity Recognition Systems,Ridong Jiang; Rafael E. Banchs; Haizhou Li,,,newsnamed2016.txt
+5,2016,paper,German NER with a Multilingual Rule Based Information Extraction System: Analysis and Issues,Anna Druzhkina; Alexey Leontyev; Maria Stepanova,,,newsnamed2016.txt
+5,2016,paper,Spanish NER with Word Representations and Conditional Random Fields,Jenny Linet Copara Zea; Jose Eduardo Ochoa Luna; Camilo Thorne; Goran Glavaš,,,newsnamed2016.txt
+5,2016,paper,Constructing a Japanese Basic Named Entity Corpus of Various Genres,Tomoya Iwakura; Kanako Komiya; Ryuichi Tachibana,,,newsnamed2016.txt
+5,2016,paper,"Linguistic Issues in the Machine Transliteration of Chinese, Japanese and Arabic Names",Jack Halpern,,,newsnamed2016.txt
+5,2016,paper,Whitepaper of NEWS 2016 Shared Task on Machine Transliteration,Xiangyu Duan; Min Zhang; Haizhou Li; Rafael E. Banchs; A Kumaran,,,newsnamed2016.txt
+5,2016,paper,Report of NEWS 2016 Machine Transliteration Shared Task,Xiangyu Duan; Rafael E. Banchs; Min Zhang; Haizhou Li; A Kumaran,,,newsnamed2016.txt
+5,2016,paper,Applying Neural Networks to English-Chinese Named Entity Transliteration,Yan Shao; Joakim Nivre,,,newsnamed2016.txt
+5,2016,paper,Target-Bidirectional Neural Models for Machine Transliteration,Andrew Finch; Lemao Liu; Xiaolin Wang; Eiichiro Sumita,,,newsnamed2016.txt
+5,2016,paper,Regulating Orthography-Phonology Relationship for English to Thai Transliteration,Binh Minh Nguyen; Hoang Gia Ngo; Nancy Chen,,,newsnamed2016.txt
+5,2016,paper,Moses-based official baseline for NEWS 2016,Marta R. Costa-jussà,,,newsnamed2016.txt
+5,2016,session,Organizers,,,,newsnamed2016.txt
+5,2016,talk,Organizing committee,Xiangyu Duan (organizer); Rafael E. Banchs (organizer); Min Zhang (organizer); Haizhou Li (organizer); A Kumaran (organizer),Organizers,,newsnamed2016.txt
+6,2018,paper,Automatic Extraction of Entities and Relation from Legal Documents,Judith Jeyafreeda Andrew,,,newsnamed2018.txt
+6,2018,paper,Connecting Distant Entities with Induction through Conditional Random Fields for Named Entity Recognition: Precursor-Induced CRF,Wangjin Lee; Jinwook Choi,,,newsnamed2018.txt
+6,2018,paper,A Sequence Learning Method for Domain-Specific Entity Linking,Emrah Inan; Oguz Dikenelli,,,newsnamed2018.txt
+6,2018,paper,Attention-based Semantic Priming for Slot-filling,Jiewen Wu; Rafael E. Banchs; Luis Fernando D’Haro; Pavitra Krishnaswamy; Nancy Chen,,,newsnamed2018.txt
+6,2018,paper,Named Entity Recognition for Hindi-English Code-Mixed Social Media Text,Vinay Singh; Deepanshu Vijay; Syed Sarfaraz Akhtar; Manish Shrivastava,,,newsnamed2018.txt
+6,2018,paper,"Forms of Anaphoric Reference to Organisational Named Entities: Hoping to widen appeal, they diversified",Christian Hardmeier; Luca Bevacqua; Sharid Loáiciga; Hannah Rohde,,,newsnamed2018.txt
+6,2018,paper,Named-Entity Tagging and Domain adaptation for Better Customized Translation,Zhongwei Li; Xuancong Wang; Ai Ti Aw; Eng Siong Chng; Haizhou Li,,,newsnamed2018.txt
+6,2018,paper,NEWS 2018 Whitepaper,Nancy Chen; Xiangyu Duan; Min Zhang; Rafael E. Banchs; Haizhou Li,,,newsnamed2018.txt
+6,2018,paper,Report of NEWS 2018 Named Entity Transliteration Shared Task,Nancy Chen; Rafael E. Banchs; Min Zhang; Xiangyu Duan; Haizhou Li,,,newsnamed2018.txt
+6,2018,paper,Statistical Machine Transliteration Baselines for NEWS 2018,Snigdha Singhania; Minh Nguyen; Hoang Gia Ngo; Nancy Chen,,,newsnamed2018.txt
+6,2018,paper,A Deep Learning Based Approach to Transliteration,Soumyadeep Kundu; Sayantan Paul; Santanu Pal,,,newsnamed2018.txt
+6,2018,paper,Comparison of Assorted Models for Transliteration,Saeed Najafi; Bradley Hauer; Rashed Rubby Riyadh; Leyuan Yu; Grzegorz Kondrak,,,newsnamed2018.txt
+6,2018,paper,Neural Machine Translation Techniques for Named Entity Transliteration,Roman Grundkiewicz; Kenneth Heafield,,,newsnamed2018.txt
+6,2018,paper,Low-Resource Machine Transliteration Using Recurrent Neural Networks of Asian Languages,Ngoc Tan Le; Fatiha Sadat,,,newsnamed2018.txt
+6,2018,session,Organizers,,,,newsnamed2018.txt
+6,2018,talk,Organizing committee,Nancy Chen (organizer); Rafael E. Banchs (organizer); Xiangyu Duan (organizer); Min Zhang (organizer); Haizhou Li (organizer),Organizers,,newsnamed2018.txt

@@ -1,0 +1,38 @@
+# BioNLP 2007, held with ACL 2007
+# source: https://aclanthology.org/volumes/W07-10/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Syntactic complexity measures for detecting Mild Cognitive Impairment | Brian Roark {Brian Roark Dblpajxceg}; Margaret Mitchell {Margaret Mitchell Dblpfgxcifg}; Kristy Hollingshead {Kristy Hollingshead Dblpdjxbicb}
+Determining the Syntactic Structure of Medical Terms in Clinical Notes | Bridget McInnes {Bridget McInnes Dblpegxibga}; Ted Pedersen {Ted Pedersen Dblphbxhja}; Serguei Pakhomov {Serguei V. Pakhomov Dblpffxbhad}
+The Role of Roles in Classifying Annotated Biomedical Text | Son Doan {Son Doan Dblpeexgchj}; Ai Kawazoe {Ai Kawazoe Dblpjdxfjjh}; Nigel Collier {Nigel Collier Dblpjaxcgbj}
+On the unification of syntactic annotations under the Stanford dependency scheme: A case study on BioInfer and GENIA | Sampo Pyysalo {Sampo Pyysalo Dblpbjxcihh}; Filip Ginter {Filip Ginter Dblpacxcgie}; Veronika Laippala {Veronika Laippala Dblpijxiadc}; Katri Haverinen {Katri Haverinen Dblpbegxeeji}; Juho Heimonen {Juho Heimonen Dblpafxhbac}; Tapio Salakoski {Tapio Salakoski Dblpgbxbhig}
+An Unsupervised Method for Extracting Domain-specific Affixes in Biological Literature | Haibin Liu {Haibin Liu Dblpddxcjhc}; Christian Blouin {Christian Blouin Dblpagxgebg}; Vlado Kešelj {Vlado Kešelj Dblpdcxfjjf}
+Combining multiple evidence for gene symbol disambiguation | Hua Xu {Hua Xu Dblpdbxebbeyb}; Jung-Wei Fan {Jung-Wei Fan Dblpcfexbbdbyb}; Carol Friedman {Carol Friedman Dblpgixgagb}
+Mining a Lexicon of Technical Terms and Lay Equivalents | Noemie Elhadad {Noemie Elhadad Dblpjcxgcab}; Komal Sutaria {Komal Sutaria Dblpcbdxaiab}
+Annotation of Chemical Named Entities | Peter Corbett {Peter Corbett Dblpjdxdfjh}; Colin Batchelor {Colin Batchelor Dblphixecid}; Simone Teufel {Simone Teufel Dblpgbxgece}
+Recognising Nested Named Entities in Biomedical Text | Beatrice Alex {Beatrice Alex Dblpbhxcjec}; Barry Haddow {Barry Haddow Dblpbcxfjbf}; Claire Grover {Claire Grover Dblphixghdh}
+Exploring the Efficacy of Caption Search for Bioscience Journal Search Interfaces | Marti Hearst {Marti Hearst Dblphxmartiahearst}; Anna Divoli {Anna Divoli Dblpcjxfdjb}; Ye Jerry {Ye Jerry Dblpdaxebic}; Michael Wooldridge {Michael Wooldridge Dblpfgxdij}
+ConText: An Algorithm for Identifying Contextual Features from Clinical Text | Wendy Chapman {Wendy Chapman Dblphaxcabj}; John Dowling {John Dowling Dblpajxdehc}; David Chu {David Chu Dblpiaxccgd}
+BioNoculars: Extracting Protein-Protein Interactions from Biomedical Text | Amgad Madkour {Amgad Madkour Dblpigxcjij}; Kareem Darwish {Kareem Darwish Dblpbdxfjbd}; Hany Hassan {Hany Hassan Dblpidxge}; Ahmed Hassan {Ahmed Hassan Dblphgxdjh}; Ossama Emam {Ossama Emam Dblpfdxbdgb}
+A shared task involving multi-label classification of clinical free text | John P. Pestian {John Pestian Dblpdhxcfac}; Chris Brew {Chris Brew Dblpidxgghd}; Pawel Matykiewicz {Pawel Matykiewicz Dblpdgxbfbj}; DJ Hovermale {DJ Hovermale Dblpcbdxahgh}; Neil Johnson {Neil Johnson Dblpdgxeeib}; K. Bretonnel Cohen {Kevin Bretonnel Cohen Dblpcxkbretonnelcohen}; Wlodzislaw Duch {Wlodzislaw Duch Dblpdxwlodzislawduch}
+From indexing the biomedical literature to coding clinical text: experience with MTI and machine learning approaches | Alan R. Aronson {Alan Aronson Dblpigxgghe}; Olivier Bodenreider {Olivier Bodenreider Dblpcjxdafb}; Dina Demner-Fushman {Dina Demner-Fushman Dblpfjxcacj}; Kin Wah Fung {Kin Wah Fung Dblphaxhdea}; Vivian K. Lee {Vivian K. Lee Dblpdjxjcga}; James G. Mork {James G. Mork Dblphixdjci}; Aurélie Névéol {Aurélie Névéol Dblpdhxdjai}; Lee Peters {Lee Peters Dblpgexhdie}; Willie J. Rogers {Willie J. Rogers Dblpdixeadc}
+Automatically Restructuring Practice Guidelines using the GEM DTD | Amanda Bouffier {Amanda Bouffier Dblpdbxejbd}; Thierry Poibeau {Thierry Poibeau Dblpajxehae}
+A Study of Structured Clinical Abstracts and the Semantic Classification of Sentences | Grace Chung {Grace Chung Dblpafxdbh}; Enrico Coiera {Enrico Coiera Dblpgcxdhcc}
+Automatic Code Assignment to Medical Text | Koby Crammer {Koby Crammer Dblphexgjgb}; Mark Dredze {Mark Dredze Dblpdbxfegi}; Kuzman Ganchev {Kuzman Ganchev Dblpedxfddj}; Partha Pratim Talukdar {Partha Pratim Talukdar Dblpigxgih}; Steven Carroll {Steven Carroll Dblpdexfh}
+Interpreting comparative constructions in biomedical text | Marcelo Fiszman {Marcelo Fiszman Dblpabxcgja}; Dina Demner-Fushman {Dina Demner-Fushman Dblpfjxcacj}; Francois M. Lang {Francois M. Lang Dblpadxeidc}; Philip Goetz {Philip Goetz Dblpgexdhhg}; Thomas C. Rindflesch {Thomas Rindflesch Dblpidxbgda}
+The Extraction of Enriched Protein-Protein Interactions from Biomedical Text | Barry Haddow {Barry Haddow Dblpbcxfjbf}; Michael Matthews {Michael Matthews Dblpddxcgba}
+What’s in a gene name? Automated refinement of gene name dictionaries | Jörg Hakenberg {Jörg Hakenberg Dblpabxbbga}
+Exploring the Use of NLP in the Disclosure of Electronic Patient Records | David Hardcastle {David Hardcastle Dblpdfxebjg}; Catalina Hallett {Catalina Hallett Dblpdcxgeaf}
+BaseNPs that contain gene names: domain specificity and genericity | Ian Lewin {Ian Lewin Dblpijxbdch}
+Challenges for extracting biomedical knowledge from full text | Tara McIntosh {Tara McIntosh Dblpcaxbidf}; James R. Curran {James R. Curran Dblpjgxdgbh}
+Adaptation of POS Tagging for Multiple BioMedical Domains | John E. Miller {John E. Miller Dblpbfexghjf}; Manabu Torii {Manabu Torii Dblpihxghce}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}
+Information Extraction from Patients’ Free Form Documentation | Agnieszka Mykowiecka {Agnieszka Mykowiecka Dblpgaxdcidyb}; Malgorzata Marciniak {Malgorzata Marciniak Dblpajxbbag}
+Automatic Indexing of Specialized Documents: Using Generic vs. Domain-Specific Document Representations | Aurélie Névéol {Aurélie Névéol Dblpdhxdjai}; James G. Mork {James G. Mork Dblphixdjci}; Alan R. Aronson {Alan Aronson Dblpigxgghe}
+Developing Feature Types for Classifying Clinical Notes | Jon Patrick {Jon Patrick Dblpbfxfjgf}; Yitao Zhang {Yitao Zhang Dblpijxgecg}; Yefeng Wang {Yefeng Wang Dblpiixbdhd}
+Quantitative Data on Referring Expressions in Biomedical Abstracts | Michael Poprat {Michael Poprat Dblpbdxccai}; Udo Hahn {Udo Hahn Dblphxudohahn}
+Discovering contradicting protein-protein interactions in text | Olivia Sanchez {Olivia Sanchez Dblpfdxehg}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+Marking time in developmental biology | Gail Sinclair {Gail Sinclair Dblpiixeabj}; Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+Evaluating and combining and biomedical named entity recognition systems | Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}
+Unsupervised Learning of the Morpho-Semantic Relationship in MEDLINE | W. John Wilbur {W. John Wilbur Dblpjjxchff}
+Reranking for Biomedical Named-Entity Recognition | Kazuhiro Yoshida {Kazuhiro Yoshida Dblphcxbadc}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+@session Organizers |
+@talk Organizing committee | K. Bretonnel Cohen {Kevin Bretonnel Cohen Dblpcxkbretonnelcohen} [organizer]; Dina Demner-Fushman {Dina Demner-Fushman Dblpfjxcacj} [organizer]; Carol Friedman {Carol Friedman Dblpgixgagb} [organizer]; Lynette Hirschman {Lynette Hirschman Dblpgjxfieg} [organizer]; John Pestian {John Pestian Dblpdhxcfac} [organizer]

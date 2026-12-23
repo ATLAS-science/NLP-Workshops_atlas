@@ -1,0 +1,18 @@
+# All WASSA workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2011, dates: "June 19-24, 2011", place: "Portland, OR, USA", web: "https://aclanthology.org/volumes/W11-17/", program: "wassa2011.txt", checked: true, host: acl}
+- {n: 2, year: 2012, dates: "July 8-14, 2012", place: "Jeju, South Korea", web: "https://aclanthology.org/volumes/W12-37/", program: "wassa2012.txt", checked: true, host: acl}
+- {n: 3, year: 2014, dates: "June 22-27, 2014", place: "Baltimore, MD, USA", web: "https://aclanthology.org/volumes/W14-26/", program: "wassa2014.txt", checked: true, host: acl}
+- {n: 4, year: 2022, dates: "May 22-27, 2022", place: "Dublin, Ireland", web: "https://aclanthology.org/volumes/2022.wassa-1/", program: "wassa2022.txt", checked: true, host: acl}
+- {n: 5, year: 2023, dates: "July 9-14, 2023", place: "Toronto, Canada", web: "https://aclanthology.org/volumes/2023.wassa-1/", program: "wassa2023.txt", checked: true, host: acl}
+- {n: 6, year: 2024, dates: "August 11-16, 2024", place: "Bangkok, Thailand", web: "https://aclanthology.org/volumes/2024.wassa-1/", program: "wassa2024.txt", checked: true, host: acl}

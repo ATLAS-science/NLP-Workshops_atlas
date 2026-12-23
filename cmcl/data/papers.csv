@@ -1,0 +1,93 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Using Sentence Type Information for Syntactic Category Acquisition,Stella Frank; Sharon Goldwater; Frank Keller,,,cmcl2010.txt
+1,2010,paper,Did Social Networks Shape Language Evolution? A Multi-Agent Cognitive Simulation,David Reitter; Christian Lebiere,,,cmcl2010.txt
+1,2010,paper,Syntactic Adaptation in Language Comprehension,Alex Fine; Ting Qian; Florian Jaeger; Robert Jacobs,,,cmcl2010.txt
+1,2010,paper,HHMM Parsing with Limited Parallelism,Tim Miller; William Schuler,,,cmcl2010.txt
+1,2010,paper,The Role of Memory in Superiority Violation Gradience,Marisa Ferrara Boston,,,cmcl2010.txt
+1,2010,paper,Close = Relevant? The Role of Context in Efficient Language Production,Ting Qian; Florian Jaeger,,,cmcl2010.txt
+1,2010,paper,Predicting Cognitively Salient Modifiers of the Constitutive Parts of Concepts,Gerhard Kremer; Marco Baroni,,,cmcl2010.txt
+1,2010,paper,Towards a Data-Driven Model of Eye Movement Control in Reading,Mattias Nilsson; Joakim Nivre,,,cmcl2010.txt
+1,2010,paper,Modeling the Noun Phrase versus Sentence Coordination Ambiguity in Dutch: Evidence from Surprisal Theory,Harm Brouwer; Hartmut Fitz; John Hoeks,,,cmcl2010.txt
+1,2010,paper,Uncertainty Reduction as a Measure of Cognitive Processing Effort,Stefan Frank,,,cmcl2010.txt
+1,2010,session,Organizers,,,,cmcl2010.txt
+1,2010,talk,Organizing committee,John T. Hale (organizer),Organizers,,cmcl2010.txt
+2,2011,paper,Testing the Robustness of Online Word Segmentation: Effects of Linguistic Diversity and Phonetic Variation,Luc Boruta; Sharon Peperkamp; Benoît Crabbé; Emmanuel Dupoux,,,cmcl2011.txt
+2,2011,paper,A Bayesian Belief Updating Model of Phonetic Recalibration and Selective Adaptation,Dave Kleinschmidt; Florian Jaeger,,,cmcl2011.txt
+2,2011,paper,Unsupervised Syntactic Chunking with Acoustic Cues: Computational Models for Prosodic Bootstrapping,John Pate; Sharon Goldwater,,,cmcl2011.txt
+2,2011,paper,A Statistical Test for Grammar,Charles Yang,,,cmcl2011.txt
+2,2011,paper,Top-Down Recognizers for MCFGs and MGs,Edward Stabler,,,cmcl2011.txt
+2,2011,paper,Exploring the Relationship Between Learnability and Linguistic Universals,Anna N. Rafferty; Thomas L. Griffiths; Marc Ettlinger,,,cmcl2011.txt
+2,2011,paper,Composing and Updating Verb Argument Expectations: A Distributional Semantic Model,Alessandro Lenci,,,cmcl2011.txt
+2,2011,paper,WM Load Influences the Interpretation of Referring Expressions,Jacolien van Rij; Hedderik van Rijn; Petra Hendriks,,,cmcl2011.txt
+2,2011,paper,Chameleons in Imagined Conversations: A New Approach to Understanding Coordination of Linguistic Style in Dialogs,Cristian Danescu-Niculescu-Mizil; Lillian Lee,,,cmcl2011.txt
+2,2011,paper,Classification of Atypical Language in Autism,Emily T. Prud’hommeaux; Brian Roark; Lois M. Black; Jan van Santen,,,cmcl2011.txt
+2,2011,paper,Colourful Language: Measuring Word-Colour Associations,Saif Mohammad,,,cmcl2011.txt
+2,2011,paper,A Survival Analysis of Fixation Times in Reading,Mattias Nilsson; Joakim Nivre,,,cmcl2011.txt
+2,2011,session,Organizers,,,,cmcl2011.txt
+2,2011,talk,Organizing committee,Frank Keller (organizer); David Reitter (organizer),Organizers,,cmcl2011.txt
+3,2013,paper,Why is English so easy to segment?,Abdellah Fourtassi; Benjamin Börschinger; Mark Johnson; Emmanuel Dupoux,,,cmcl2013.txt
+3,2013,paper,A model of generalization in distributional learning of phonetic categories,Bozena Pajak; Klinton Bicknell; Roger Levy,,,cmcl2013.txt
+3,2013,paper,Learning non-concatenative morphology,Michelle Fullwood; Tim O’Donnell,,,cmcl2013.txt
+3,2013,paper,Statistical Representation of Grammaticality Judgements: the Limits of N-Gram Models,Alexander Clark; Gianluca Giorgolo; Shalom Lappin,,,cmcl2013.txt
+3,2013,paper,An Analysis of Memory-based Processing Costs using Incremental Deep Syntactic Dependency Parsing,Marten van Schijndel; Luan Nguyen; William Schuler,,,cmcl2013.txt
+3,2013,paper,Computational simulations of second language construction learning,Yevgen Matusevych; Afra Alishahi; Ad Backus,,,cmcl2013.txt
+3,2013,paper,The semantic augmentation of a psycholinguistically-motivated syntactic formalism,Asad Sayeed; Vera Demberg,,,cmcl2013.txt
+3,2013,paper,Evaluating Neighbor Rank and Distance Measures as Predictors of Semantic Priming,Gabriella Lapesa; Stefan Evert,,,cmcl2013.txt
+3,2013,paper,Concreteness and Corpora: A Theoretical and Practical Study,Felix Hill; Douwe Kiela; Anna Korhonen,,,cmcl2013.txt
+3,2013,paper,On the Information Conveyed by Discourse Markers,Fatemeh Torabi Asr; Vera Demberg,,,cmcl2013.txt
+3,2013,paper,Incremental Grammar Induction from Child-Directed Dialogue Utterances,Arash Eshghi; Julian Hough; Matthew Purver,,,cmcl2013.txt
+3,2013,session,Organizers,,,,cmcl2013.txt
+3,2013,talk,Organizing committee,Vera Demberg (organizer); Roger Levy (organizer),Organizers,,cmcl2013.txt
+4,2014,paper,Computationally Rational Saccadic Control: An Explanation of Spillover Effects Based on Sampling from Noisy Perception and Memory,Michael Shvartsman; Richard Lewis; Satinder Singh,,,cmcl2014.txt
+4,2014,paper,Investigating the role of entropy in sentence processing,Tal Linzen; Florian Jaeger,,,cmcl2014.txt
+4,2014,paper,Sentence Processing in a Vectorial Model of Working Memory,William Schuler,,,cmcl2014.txt
+4,2014,paper,Evaluating Evaluation Metrics for Minimalist Parsing,Thomas Graf; Bradley Marcinek,,,cmcl2014.txt
+4,2014,paper,Learning Verb Classes in an Incremental Model,Libby Barak; Afsaneh Fazly; Suzanne Stevenson,,,cmcl2014.txt
+4,2014,paper,A Usage-Based Model of Early Grammatical Development,Barend Beekhuizen; Rens Bod; Afsaneh Fazly; Suzanne Stevenson; Arie Verhagen,,,cmcl2014.txt
+4,2014,paper,A Model to Qualify the Linguistic Adaptation Phenomenon in Online Conversation Threads: Analyzing Priming Effect in Online Health Community,Yafei Wang; David Reitter; John Yen,,,cmcl2014.txt
+4,2014,paper,Quantifying the role of discourse topicality in speakers’ choices of referring expressions,Naho Orita; Naomi H. Feldman; Jordan Boyd-Graber; Eliana Vornov,,,cmcl2014.txt
+4,2014,session,Organizers,,,,cmcl2014.txt
+4,2014,talk,Organizing committee,Vera Demberg (organizer); Timothy O’Donnell (organizer),Organizers,,cmcl2014.txt
+5,2022,paper,Seeing the advantage: visually grounding word embeddings to better capture human semantic knowledge,Danny Merkx; Stefan Frank; Mirjam Ernestus,,,cmcl2022.txt
+5,2022,paper,A Neural Model for Compositional Word Embeddings and Sentence Processing,Shalom Lappin; Jean-Philippe Bernardy,,,cmcl2022.txt
+5,2022,paper,Visually Grounded Interpretation of Noun-Noun Compounds in English,Inga Lang; Lonneke Plas; Malvina Nissim; Albert Gatt,,,cmcl2022.txt
+5,2022,paper,Less Descriptive yet Discriminative: Quantifying the Properties of Multimodal Referring Utterances via CLIP,Ece Takmaz; Sandro Pezzelle; Raquel Fernández,,,cmcl2022.txt
+5,2022,paper,Codenames as a Game of Co-occurrence Counting,Réka Cserháti; Istvan Kollath; András Kicsi; Gábor Berend,,,cmcl2022.txt
+5,2022,paper,Estimating word co-occurrence probabilities from pretrained static embeddings using a log-bilinear model,Richard Futrell,,,cmcl2022.txt
+5,2022,paper,Modeling the Relationship between Input Distributions and Learning Trajectories with the Tolerance Principle,Jordan Kodner,,,cmcl2022.txt
+5,2022,paper,Predicting scalar diversity with context-driven uncertainty over alternatives,Jennifer Hu; Roger Levy; Sebastian Schuster,,,cmcl2022.txt
+5,2022,paper,Eye Gaze and Self-attention: How Humans and Transformers Attend Words in Sentences,Joshua Bensemann; Alex Peng; Diana Benavides-Prado; Yang Chen; Neset Tan; Paul Michael Corballis; Patricia Riddle; Michael Witbrock,,,cmcl2022.txt
+5,2022,paper,About Time: Do Transformers Learn Temporal Verbal Aspect?,Eleni Metheniti; Tim Van de Cruys; Nabil Hathout,,,cmcl2022.txt
+5,2022,paper,Poirot at CMCL 2022 Shared Task: Zero Shot Crosslingual Eye-Tracking Data Prediction using Multilingual Transformer Models,Harshvardhan Srivastava,,,cmcl2022.txt
+5,2022,paper,NU HLT at CMCL 2022 Shared Task: Multilingual and Crosslingual Prediction of Human Reading Behavior in Universal Language Space,Joseph Marvin Imperial,,,cmcl2022.txt
+5,2022,paper,HkAmsters at CMCL 2022 Shared Task: Predicting Eye-Tracking Data from a Gradient Boosting Framework with Linguistic Features,Lavinia Salicchi; Rong Xiang; Yu-Yin Hsu,,,cmcl2022.txt
+5,2022,paper,CMCL 2022 Shared Task on Multilingual and Crosslingual Prediction of Human Reading Behavior,Nora Hollenstein; Emmanuele Chersoni; Cassandra Jacobs; Yohei Oseki; Laurent Prévot; Enrico Santus,,,cmcl2022.txt
+5,2022,paper,Team ÚFAL at CMCL 2022 Shared Task: Figuring out the correct recipe for predicting Eye-Tracking features using Pretrained Language Models,Sunit Bhattacharya; Rishu Kumar; Ondrej Bojar,,,cmcl2022.txt
+5,2022,paper,Team DMG at CMCL 2022 Shared Task: Transformer Adapters for the Multi- and Cross-Lingual Prediction of Human Reading Behavior,Ece Takmaz,,,cmcl2022.txt
+5,2022,session,Organizers,,,,cmcl2022.txt
+5,2022,talk,Organizing committee,Emmanuele Chersoni (organizer); Nora Hollenstein (organizer); Cassandra Jacobs (organizer); Yohei Oseki (organizer); Laurent Prévot (organizer); Enrico Santus (organizer),Organizers,,cmcl2022.txt
+6,2024,paper,BAMBINO-LM: (Bilingual-)Human-Inspired Continual Pre-training of BabyLM,Zhewen Shen; Aditya Joshi; Ruey-Cheng Chen,,,cmcl2024.txt
+6,2024,paper,Evaluating Vision-Language Models on Bistable Images,Artemis Panagopoulou; Coby Melkin; Chris Callison-Burch,,,cmcl2024.txt
+6,2024,paper,Locally Biased Transformers Better Align with Human Reading Times,Andrea De Varda; Marco Marelli,,,cmcl2024.txt
+6,2024,paper,Do large language models resemble humans in language use?,Zhenguang Cai; Xufeng Duan; David Haslett; Shuqi Wang; Martin Pickering,,,cmcl2024.txt
+6,2024,paper,The Curious Case of Representational Alignment: Unravelling Visio-Linguistic Tasks in Emergent Communication,Tom Kouwenhoven; Max Peeperkorn; Bram Van Dijk; Tessa Verhoef,,,cmcl2024.txt
+6,2024,paper,Hierarchical syntactic structure in human-like language models,Michael Wolfman; Donald Dunagan; Jonathan Brennan; John T. Hale,,,cmcl2024.txt
+6,2024,paper,Do LLMs Agree with Humans on Emotional Associations to Nonsense Words?,Yui Miyakawa; Chihaya Matsuhira; Hirotaka Kato; Takatsugu Hirayama; Takahiro Komamizu; Ichiro Ide,,,cmcl2024.txt
+6,2024,paper,Large language models fail to derive atypicality inferences in a human-like manner,Charlotte Kurch; Margarita Ryzhova; Vera Demberg,,,cmcl2024.txt
+6,2024,paper,Predict but Also Integrate: an Analysis of Sentence Processing Models for English and Hindi,Nina Delcaro; Luca Onnis; Raquel Alhama,,,cmcl2024.txt
+6,2024,paper,Transformer Attention vs Human Attention in Anaphora Resolution,Anastasia Kozlova; Albina Akhmetgareeva; Aigul Khanova; Semen Kudriavtsev; Alena Fenogenova,,,cmcl2024.txt
+6,2024,paper,Evaluating Lexical Aspect with Large Language Models,Bolei Ma,,,cmcl2024.txt
+6,2024,paper,Daily auditory environments in French-speaking infants: A longitudinal dataset,Estelle Hervé; Clément François; Laurent Prévot,,,cmcl2024.txt
+6,2024,paper,Analysing and Validating Language Complexity Metrics Across South American Indigenous Languages,Felipe Serras; Miguel Carpi; Matheus Branco; Marcelo Finger,,,cmcl2024.txt
+6,2024,paper,How can large language models become more human?,Daphne Wang; Mehrnoosh Sadrzadeh; Miloš Stanojević; Wing-Yee Chow; Richard Breheny,,,cmcl2024.txt
+6,2024,paper,Morphology Matters: Probing the Cross-linguistic Morphological Generalization Abilities of Large Language Models through a Wug Test,Dang Anh; Limor Raviv; Lukas Galke,,,cmcl2024.txt
+6,2024,paper,Evaluating Grammatical Well-Formedness in Large Language Models: A Comparative Study with Human Judgments,Zhuang Qiu; Xufeng Duan; Zhenguang Cai,,,cmcl2024.txt
+6,2024,paper,What does Kiki look like? Cross-modal associations between speech sounds and visual shapes in vision-and-language models,Tessa Verhoef; Kiana Shahrasbi; Tom Kouwenhoven,,,cmcl2024.txt
+6,2024,paper,Evaluating Semantic Relations in Predicting Textual Labels for Images of Abstract and Concrete Concepts,Tarun Tater; Sabine Schulte im Walde; Diego Frassinelli,,,cmcl2024.txt
+6,2024,paper,Diachronic change in verb usage statistics predicts differences in sentence processing across the lifespan,Ellis Cain; Rachel Ryskin,,,cmcl2024.txt
+6,2024,paper,"How Useful is Context, Actually? Comparing LLMs and Humans on Discourse Marker Prediction",Emily Sadlier-Brown; Millie Lou; Miikka Silfverberg; Carla Kam,,,cmcl2024.txt
+6,2024,paper,LLMs’ morphological analyses of complex FST-generated Finnish words,Anssi Moisio; Mathias Creutz; Mikko Kurimo,,,cmcl2024.txt
+6,2024,paper,An Eye Opener Regarding Task-Based Text Gradient Saliency,Guojun Wu; Lena S. Bolliger; David R. Reich; Lena A. Jäger,,,cmcl2024.txt
+6,2024,paper,Improving Language Models for Emotion Analysis: Insights from Cognitive Science,Constant Bonard; Gustave Cortal,,,cmcl2024.txt
+6,2024,session,Organizers,,,,cmcl2024.txt
+6,2024,talk,Organizing committee,Tatsuki Kuribayashi (organizer); Giulia Rambelli (organizer); Ece Takmaz (organizer); Philipp Wicke (organizer); Yohei Oseki (organizer),Organizers,,cmcl2024.txt

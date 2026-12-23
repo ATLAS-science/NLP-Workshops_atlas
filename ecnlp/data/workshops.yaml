@@ -1,0 +1,15 @@
+# All ECNLP workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2020, dates: "July 5-10, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.ecnlp-1/", program: "ecnlp2020.txt", checked: true, host: acl}
+- {n: 2, year: 2021, dates: "August 1-6, 2021", place: "online", web: "https://aclanthology.org/volumes/2021.ecnlp-1/", program: "ecnlp2021.txt", checked: true, host: acl}
+- {n: 3, year: 2022, dates: "May 22-27, 2022", place: "Dublin, Ireland", web: "https://aclanthology.org/volumes/2022.ecnlp-1/", program: "ecnlp2022.txt", checked: true, host: acl}

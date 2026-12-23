@@ -1,0 +1,70 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Bootstrapping Named Entity Recognition in E-Commerce with Positive Unlabeled Learning,Hanchu Zhang; Leonhard Hennig; Christoph Alt; Changjian Hu; Yao Meng; Chao Wang,,,ecnlp2020.txt
+1,2020,paper,How to Grow a (Product) Tree: Personalized Category Suggestions for eCommerce Type-Ahead,Jacopo Tagliabue; Bingqing Yu; Marie Beaulieu,,,ecnlp2020.txt
+1,2020,paper,Deep Learning-based Online Alternative Product Recommendations at Scale,Mingming Guo; Nian Yan; Xiquan Cui; San He Wu; Unaiza Ahsan; Rebecca West; Khalifeh Al Jadda,,,ecnlp2020.txt
+1,2020,paper,A Deep Learning System for Sentiment Analysis of Service Calls,Yanan Jia,,,ecnlp2020.txt
+1,2020,paper,Using Large Pretrained Language Models for Answering User Queries from Product Specifications,Kalyani Roy; Smit Shah; Nithish Pai; Jaidam Ramtej; Prajit Nadkarni; Jyotirmoy Banerjee; Pawan Goyal; Surender Kumar,,,ecnlp2020.txt
+1,2020,paper,Improving Intent Classification in an E-commerce Voice Assistant by Using Inter-Utterance Context,Arpit Sharma,,,ecnlp2020.txt
+1,2020,paper,Semi-Supervised Iterative Approach for Domain-Specific Complaint Detection in Social Media,Akash Gautam; Debanjan Mahata; Rakesh Gosangi; Rajiv Ratn Shah,,,ecnlp2020.txt
+1,2020,paper,Item-based Collaborative Filtering with BERT,Tian Wang; Yuyangzi Fu,,,ecnlp2020.txt
+1,2020,paper,Semi-supervised Category-specific Review Tagging on Indonesian E-Commerce Product Reviews,Meng Sun; Marie Stephen Leo; Eram Munawwar; Paul C. Condylis; Sheng-yi Kong; Seong Per Lee; Albert Hidayat; Muhamad Danang Kerianto,,,ecnlp2020.txt
+1,2020,paper,Deep Hierarchical Classification for Category Prediction in E-commerce System,Dehong Gao,,,ecnlp2020.txt
+1,2020,paper,SimsterQ: A Similarity based Clustering Approach to Opinion Question Answering,Aishwarya Ashok; Ganapathy Natarajan; Ramez Elmasri; Laurel Smith-Stvan,,,ecnlp2020.txt
+1,2020,paper,e-Commerce and Sentiment Analysis: Predicting Outcomes of Class Action Lawsuits,Stacey Taylor; Vlado Keselj,,,ecnlp2020.txt
+1,2020,paper,On Application of Bayesian Parametric and Non-parametric Methods for User Cohorting in Product Search,Shashank Gupta,,,ecnlp2020.txt
+1,2020,session,Organizers,,,,ecnlp2020.txt
+1,2020,talk,Organizing committee,Shervin Malmasi (organizer); Surya Kallumadi (organizer); Nicola Ueffing (organizer); Oleg Rokhlenko (organizer); Eugene Agichtein (organizer); Ido Guy (organizer),Organizers,,ecnlp2020.txt
+2,2021,paper,BERT Goes Shopping: Comparing Distributional Models for Product Representations,Federico Bianchi; Bingqing Yu; Jacopo Tagliabue,,,ecnlp2021.txt
+2,2021,paper,Attribute Value Generation from Product Title using Language Models,Kalyani Roy; Pawan Goyal; Manish Pandey,,,ecnlp2021.txt
+2,2021,paper,ASR Adaptation for E-commerce Chatbots using Cross-Utterance Context and Multi-Task Language Modeling,Ashish Shenoy; Sravan Bodapati; Katrin Kirchhoff,,,ecnlp2021.txt
+2,2021,paper,Turn-Level User Satisfaction Estimation in E-commerce Customer Service,Runze Liang; Ryuichi Takanobu; Feng-Lin Li; Ji Zhang; Haiqing Chen; Minlie Huang,,,ecnlp2021.txt
+2,2021,paper,Keyword Augmentation via Generative Methods,Haoran Shi; Zhibiao Rao; Yongning Wu; Zuohua Zhang; Chu Wang,,,ecnlp2021.txt
+2,2021,paper,Personalized Entity Resolution with Dynamic Heterogeneous KnowledgeGraph Representations,Ying Lin; Han Wang; Jiangning Chen; Tong Wang; Yue Liu; Heng Ji; Yang Liu; Premkumar Natarajan,,,ecnlp2021.txt
+2,2021,paper,A Semi-supervised Multi-task Learning Approach to Classify Customer Contact Intents,Li Dong; Matthew C. Spencer; Amir Biagi,,,ecnlp2021.txt
+2,2021,paper,“Are you calling for the vaporizer you ordered?” Combining Search and Prediction to Identify Orders in Contact Centers,Abinaya K; Shourya Roy,,,ecnlp2021.txt
+2,2021,paper,Identifying Hijacked Reviews,Monika Daryani; James Caverlee,,,ecnlp2021.txt
+2,2021,paper,Learning Cross-Task Attribute - Attribute Similarity for Multi-task Attribute-Value Extraction,Mayank Jain; Sourangshu Bhattacharya; Harshit Jain; Karimulla Shaik; Muthusamy Chelliah,,,ecnlp2021.txt
+2,2021,paper,Unsupervised Class-Specific Abstractive Summarization of Customer Reviews,Thi Nhat Anh Nguyen; Mingwei Shen; Karen Hovsepian,,,ecnlp2021.txt
+2,2021,paper,Scalable Approach for Normalizing E-commerce Text Attributes (SANTA),Ravi Shankar Mishra; Kartik Mehta; Nikhil Rasiwasia,,,ecnlp2021.txt
+2,2021,paper,Multimodal Item Categorization Fully Based on Transformer,Lei Chen; Houwei Chou; Yandi Xia; Hirokazu Miyake,,,ecnlp2021.txt
+2,2021,paper,Textual Representations for Crosslingual Information Retrieval,Hang Zhang; Liling Tan,,,ecnlp2021.txt
+2,2021,paper,Detect Profane Language in Streaming Services to Protect Young Audiences,Jingxiang Chen; Kai Wei; Xiang Hao,,,ecnlp2021.txt
+2,2021,paper,Exploring Inspiration Sets in a Data Programming Pipeline for Product Moderation,Justine Winkler; Simon Brugman; Bas van Berkel; Martha Larson,,,ecnlp2021.txt
+2,2021,paper,Enhancing Aspect Extraction for Hindi,Arghya Bhattacharya; Alok Debnath; Manish Shrivastava,,,ecnlp2021.txt
+2,2021,paper,Combining semantic search and twin product classification for recognition of purchasable items in voice shopping,Dieu-Thu Le; Verena Weber; Melanie Bradford,,,ecnlp2021.txt
+2,2021,paper,Improving Factual Consistency of Abstractive Summarization on Customer Feedback,Yang Liu; Yifei Sun; Vincent Gao,,,ecnlp2021.txt
+2,2021,paper,SupportNet: Neural Networks for Summary Generation and Key Segment Extraction from Technical Support Tickets,Vinayshekhar Bannihatti Kumar; Mohan Yarramsetty; Sharon Sun; Anukul Goel,,,ecnlp2021.txt
+2,2021,paper,Product Review Translation: Parallel Corpus Creation and Robustness towards User-generated Noisy Text,Kamal Kumar Gupta; Soumya Chennabasavaraj; Nikesh Garera; Asif Ekbal,,,ecnlp2021.txt
+2,2021,session,Organizers,,,,ecnlp2021.txt
+2,2021,talk,Organizing committee,Shervin Malmasi (organizer); Surya Kallumadi (organizer); Nicola Ueffing (organizer); Oleg Rokhlenko (organizer); Eugene Agichtein (organizer); Ido Guy (organizer),Organizers,,ecnlp2021.txt
+3,2022,paper,DEFTri: A Few-Shot Label Fused Contextual Representation Learning For Product Defect Triage in e-Commerce,Ipsita Mohanty,,,ecnlp2022.txt
+3,2022,paper,Interactive Latent Knowledge Selection for E-Commerce Product Copywriting Generation,Zeming Wang; Yanyan Zou; Yuejian Fang; Hongshen Chen; Mian Ma; Zhuoye Ding; Bo Long,,,ecnlp2022.txt
+3,2022,paper,Leveraging Seq2seq Language Generation for Multi-level Product Issue Identification,Yang Liu; Varnith Uttam Chordia; Hua Li; Siavash Fazeli; Yifei Sun; Vincent Gao; Na Zhang,,,ecnlp2022.txt
+3,2022,paper,Data Quality Estimation Framework for Faster Tax Code Classification,Ravi Kondadadi; Allen Williams; Nicolas Nicolov,,,ecnlp2022.txt
+3,2022,paper,CML: A Contrastive Meta Learning Method to Estimate Human Label Confidence Scores and Reduce Data Collection Cost,Bo Dong; Yiyi Wang; Hanbo Sun; Yunji Wang; Alireza Hashemi; Zheng Du,,,ecnlp2022.txt
+3,2022,paper,Improving Relevance Quality in Product Search using High-Precision Query-Product Semantic Similarity,Alireza Bagheri Garakani; Fan Yang; Wen-Yu Hua; Yetian Chen; Michinari Momma; Jingyuan Deng; Yan Gao; Yi Sun,,,ecnlp2022.txt
+3,2022,paper,Comparative Snippet Generation,Saurabh Jain; Yisong Miao; Min-Yen Kan,,,ecnlp2022.txt
+3,2022,paper,Textual Content Moderation in C2C Marketplace,Yusuke Shido; Hsien-Chi Liu; Keisuke Umezawa,,,ecnlp2022.txt
+3,2022,paper,Spelling Correction using Phonetics in E-commerce Search,Fan Yang; Alireza Bagheri Garakani; Yifei Teng; Yan Gao; Jia Liu; Jingyuan Deng; Yi Sun,,,ecnlp2022.txt
+3,2022,paper,Logical Reasoning for Task Oriented Dialogue Systems,Sajjad Beygi; Maryam Fazel-Zarandi; Alessandra Cervone; Prakash Krishnan; Siddhartha Jonnalagadda,,,ecnlp2022.txt
+3,2022,paper,CoVA: Context-aware Visual Attention for Webpage Information Extraction,Anurendra Kumar; Keval Morabia; William Wang; Kevin Chang; Alex Schwing,,,ecnlp2022.txt
+3,2022,paper,Product Titles-to-Attributes As a Text-to-Text Task,Gilad Fuchs; Yoni Acriche,,,ecnlp2022.txt
+3,2022,paper,Product Answer Generation from Heterogeneous Sources: A New Benchmark and Best Practices,Xiaoyu Shen; Gianni Barlacchi; Marco Del Tredici; Weiwei Cheng; Bill Byrne; Adrià Gispert,,,ecnlp2022.txt
+3,2022,paper,semiPQA: A Study on Product Question Answering over Semi-structured Data,Xiaoyu Shen; Gianni Barlacchi; Marco Del Tredici; Weiwei Cheng; Adrià Gispert,,,ecnlp2022.txt
+3,2022,paper,Improving Specificity in Review Response Generation with Data-Driven Data Filtering,Tannon Kew; Martin Volk,,,ecnlp2022.txt
+3,2022,paper,Extreme Multi-Label Classification with Label Masking for Product Attribute Value Extraction,Wei-Te Chen; Yandi Xia; Keiji Shinzato,,,ecnlp2022.txt
+3,2022,paper,Enhanced Representation with Contrastive Loss for Long-Tail Query Classification in e-commerce,Lvxing Zhu; Hao Chen; Chao Wei; Weiru Zhang,,,ecnlp2022.txt
+3,2022,paper,Domain-specific knowledge distillation yields smaller and better models for conversational commerce,Kristen Howell; Jian Wang; Akshay Hazare; Joseph Bradley; Chris Brew; Xi Chen; Matthew Dunn; Beth Hockey; Andrew Maurer; Dominic Widdows,,,ecnlp2022.txt
+3,2022,paper,OpenBrand: Open Brand Value Extraction from Product Descriptions,Kassem Sabeh; Mouna Kacimi; Johann Gamper,,,ecnlp2022.txt
+3,2022,paper,Robust Product Classification with Instance-Dependent Noise,Huy Nguyen; Devashish Khatwani,,,ecnlp2022.txt
+3,2022,paper,Structured Extraction of Terms and Conditions from German and English Online Shops,Tobias Schamel; Daniel Braun; Florian Matthes,,,ecnlp2022.txt
+3,2022,paper,“Does it come in black?” CLIP-like models are zero-shot recommenders,Patrick John Chia; Jacopo Tagliabue; Federico Bianchi; Ciro Greco; Diogo Goncalves,,,ecnlp2022.txt
+3,2022,paper,Clause Topic Classification in German and English Standard Form Contracts,Daniel Braun; Florian Matthes,,,ecnlp2022.txt
+3,2022,paper,Investigating the Generative Approach for Question Answering in E-Commerce,Kalyani Roy; Vineeth Balapanuru; Tapas Nayak; Pawan Goyal,,,ecnlp2022.txt
+3,2022,paper,Utilizing Cross-Modal Contrastive Learning to Improve Item Categorization BERT Model,Lei Chen; Hou Wei Chou,,,ecnlp2022.txt
+3,2022,paper,Towards Generalizeable Semantic Product Search by Text Similarity Pre-training on Search Click Logs,Zheng Liu; Wei Zhang; Yan Chen; Weiyi Sun; Tianchuan Du; Benjamin Schroeder,,,ecnlp2022.txt
+3,2022,paper,"Can Pretrained Language Models Generate Persuasive, Faithful, and Informative Ad Text for Product Descriptions?",Fajri Koto; Jey Han Lau; Timothy Baldwin,,,ecnlp2022.txt
+3,2022,paper,A Simple Baseline for Domain Adaptation in End to End ASR Systems Using Synthetic Data,Raviraj Joshi; Anupam Singh,,,ecnlp2022.txt
+3,2022,paper,Lot or Not: Identifying Multi-Quantity Offerings in E-Commerce,Gal Lavee; Ido Guy,,,ecnlp2022.txt
+3,2022,session,Organizers,,,,ecnlp2022.txt
+3,2022,talk,Organizing committee,Shervin Malmasi (organizer); Oleg Rokhlenko (organizer); Nicola Ueffing (organizer); Ido Guy (organizer); Eugene Agichtein (organizer); Surya Kallumadi (organizer),Organizers,,ecnlp2022.txt

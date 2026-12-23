@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Overview of the 8th Workshop on Asian Translation,Toshiaki Nakazawa; Hideki Nakayama; Chenchen Ding; Raj Dabre; Shohei Higashiyama; Hideya Mino; Isao Goto; Win Pa Pa; Anoop Kunchukuttan; Shantipriya Parida; Ondřej Bojar; Chenhui Chu; Akiko Eriguchi; Kaori Abe; Yusuke Oda; Sadao Kurohashi,,,wat2021.txt
+1,2021,paper,NHK’s Lexically-Constrained Neural Machine Translation at WAT 2021,Hideya Mino; Kazutaka Kinugawa; Hitoshi Ito; Isao Goto; Ichiro Yamada; Takenobu Tokunaga,,,wat2021.txt
+1,2021,paper,Input Augmentation Improves Constrained Beam Search for Neural Machine Translation: NTT at WAT 2021,Katsuki Chousa; Makoto Morishita,,,wat2021.txt
+1,2021,paper,NICT’s Neural Machine Translation Systems for the WAT21 Restricted Translation Task,Zuchao Li; Masao Utiyama; Eiichiro Sumita; Hai Zhao,,,wat2021.txt
+1,2021,paper,Machine Translation with Pre-specified Target-side Words Using a Semi-autoregressive Model,Seiichiro Kondo; Aomi Koyama; Tomoshige Kiyuna; Tosho Hirasawa; Mamoru Komachi,,,wat2021.txt
+1,2021,paper,NECTEC’s Participation in WAT-2021,Zar Zar Hlaing; Ye Kyaw Thu; Thazin Myint Oo; Mya Ei San; Sasiporn Usanavasin; Ponrudee Netisopakul; Thepchai Supnithi,,,wat2021.txt
+1,2021,paper,Hybrid Statistical Machine Translation for English-Myanmar: UTYCC Submission to WAT-2021,Ye Kyaw Thu; Thazin Myint Oo; Hlaing Myat Nwe; Khaing Zar Mon; Nang Aeindray Kyaw; Naing Linn Phyo; Nann Hwan Khun; Hnin Aye Thant,,,wat2021.txt
+1,2021,paper,NICT-2 Translation System at WAT-2021: Applying a Pretrained Multilingual Encoder-Decoder Model to Low-resource Language Pairs,Kenji Imamura; Eiichiro Sumita,,,wat2021.txt
+1,2021,paper,Rakuten’s Participation in WAT 2021: Examining the Effectiveness of Pre-trained Models for Multilingual and Multimodal Machine Translation,Raymond Hendy Susanto; Dongzhe Wang; Sunil Yadav; Mausam Jain; Ohnmar Htun,,,wat2021.txt
+1,2021,paper,BTS: Back TranScription for Speech-to-Text Post-Processor using Text-to-Speech-to-Text,Chanjun Park; Jaehyung Seo; Seolhwa Lee; Chanhee Lee; Hyeonseok Moon; Sugyeong Eo; Heuiseok Lim,,,wat2021.txt
+1,2021,paper,Zero-pronoun Data Augmentation for Japanese-to-English Translation,Ryokan Ri; Toshiaki Nakazawa; Yoshimasa Tsuruoka,,,wat2021.txt
+1,2021,paper,Evaluation Scheme of Focal Translation for Japanese Partially Amended Statutes,Takahiro Yamakoshi; Takahiro Komamizu; Yasuhiro Ogawa; Katsuhiko Toyama,,,wat2021.txt
+1,2021,paper,TMU NMT System with Japanese BART for the Patent task of WAT 2021,Hwichan Kim; Mamoru Komachi,,,wat2021.txt
+1,2021,paper,System Description for Transperfect,Wiktor Stribiżew; Fred Bane; José Conceição; Anna Zaretskaya,,,wat2021.txt
+1,2021,paper,Bering Lab’s Submissions on WAT 2021 Shared Task,Heesoo Park; Dongjun Lee,,,wat2021.txt
+1,2021,paper,NLPHut’s Participation at WAT2021,Shantipriya Parida; Subhadarshi Panda; Ketan Kotwal; Amulya Ratna Dash; Satya Ranjan Dash; Yashvardhan Sharma; Petr Motlicek; Ondřej Bojar,,,wat2021.txt
+1,2021,paper,Improved English to Hindi Multimodal Neural Machine Translation,Sahinur Rahman Laskar; Abdullah Faiz Ur Rahman Khilji; Darsh Kaushik; Partha Pakray; Sivaji Bandyopadhyay,,,wat2021.txt
+1,2021,paper,IITP at WAT 2021: System description for English-Hindi Multimodal Translation Task,Baban Gain; Dibyanayan Bandyopadhyay; Asif Ekbal,,,wat2021.txt
+1,2021,paper,ViTA: Visual-Linguistic Translation by Aligning Object Tags,Kshitij Gupta; Devansh Gautam; Radhika Mamidi,,,wat2021.txt
+1,2021,paper,TMEKU System for the WAT2021 Multimodal Translation Task,Yuting Zhao; Mamoru Komachi; Tomoyuki Kajiwara; Chenhui Chu,,,wat2021.txt
+1,2021,paper,Optimal Word Segmentation for Neural Machine Translation into Dravidian Languages,Prajit Dhar; Arianna Bisazza; Gertjan van Noord,,,wat2021.txt
+1,2021,paper,Itihasa: A large-scale corpus for Sanskrit to English translation,Rahul Aralikatte; Miryam de Lhoneux; Anoop Kunchukuttan; Anders Søgaard,,,wat2021.txt
+1,2021,paper,NICT-5’s Submission To WAT 2021: MBART Pre-training And In-Domain Fine Tuning For Indic Languages,Raj Dabre; Abhisek Chakrabarty,,,wat2021.txt
+1,2021,paper,How far can we get with one GPU in 100 hours? CoAStaL at MultiIndicMT Shared Task,Rahul Aralikatte; Héctor Ricardo Murrieta Bello; Miryam de Lhoneux; Daniel Hershcovich; Marcel Bollmann; Anders Søgaard,,,wat2021.txt
+1,2021,paper,IIIT Hyderabad Submission To WAT 2021: Efficient Multilingual NMT systems for Indian languages,Sourav Kumar; Salil Aggarwal; Dipti Sharma,,,wat2021.txt
+1,2021,paper,Language Relatedness and Lexical Closeness can help Improve Multilingual NMT: IITBombay@MultiIndicNMT WAT2021,Jyotsana Khatri; Nikhil Saini; Pushpak Bhattacharyya,,,wat2021.txt
+1,2021,paper,Samsung R&D Institute Poland submission to WAT 2021 Indic Language Multilingual Task,Adam Dobrowolski; Marcin Szymański; Marcin Chochowski; Paweł Przybysz,,,wat2021.txt
+1,2021,paper,Multilingual Machine Translation Systems at WAT 2021: One-to-Many and Many-to-One Transformer based NMT,Shivam Mhaskar; Aditya Jain; Aakash Banerjee; Pushpak Bhattacharyya,,,wat2021.txt
+1,2021,paper,IITP-MT at WAT2021: Indic-English Multilingual Neural Machine Translation using Romanized Vocabulary,Ramakrishna Appicharla; Kamal Kumar Gupta; Asif Ekbal; Pushpak Bhattacharyya,,,wat2021.txt
+1,2021,paper,ANVITA Machine Translation System for WAT 2021 MultiIndicMT Shared Task,Pavanpankaj Vegi; Sivabhavani J; Biswajit Paul; Chitra Viswanathan; Prasanna Kumar K R,,,wat2021.txt
+1,2021,session,Organizers,,,,wat2021.txt
+1,2021,talk,Organizing committee,Toshiaki Nakazawa (organizer); Hideki Nakayama (organizer); Isao Goto (organizer); Hideya Mino (organizer); Chenchen Ding (organizer); Raj Dabre (organizer); Anoop Kunchukuttan (organizer); Shohei Higashiyama (organizer); Hiroshi Manabe (organizer); Win Pa Pa (organizer); Shantipriya Parida (organizer); Ondřej Bojar (organizer); Chenhui Chu (organizer); Akiko Eriguchi (organizer); Kaori Abe (organizer); Yusuke Oda (organizer); Katsuhito Sudoh (organizer); Sadao Kurohashi (organizer); Pushpak Bhattacharyya (organizer),Organizers,,wat2021.txt

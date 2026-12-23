@@ -1,0 +1,53 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Overview of the NLP-TEA 2015 Shared Task for Chinese Grammatical Error Diagnosis,Lung-Hao Lee; Liang-Chih Yu; Li-Ping Chang,,,nlptea2015.txt
+1,2015,paper,Chinese Grammatical Error Diagnosis by Conditional Random Fields,Po-Lin Chen; Shih-Hung Wu; Liang-Pu Chen; Ping-Che Yang; Ren-Dar Yang,,,nlptea2015.txt
+1,2015,paper,NTOU Chinese Grammar Checker for CGED Shared Task,Chuan-Jie Lin; Shao-Heng Chen,,,nlptea2015.txt
+1,2015,paper,Collocation Assistant for Learners of Japanese as a Second Language,Lis Pereira; Yuji Matsumoto,,,nlptea2015.txt
+1,2015,paper,Semi-automatic Generation of Multiple-Choice Tests from Mentions of Semantic Relations,Renlong Ai; Sebastian Krause; Walter Kasper; Feiyu Xu; Hans Uszkoreit,,,nlptea2015.txt
+1,2015,paper,Interactive Second Language Learning from News Websites,Tao Chen; Naijia Zheng; Yue Zhao; Muthu Kumar Chandrasekaran; Min-Yen Kan,,,nlptea2015.txt
+1,2015,paper,Bilingual Keyword Extraction and its Educational Application,Chung-Chi Huang; Mei-Hua Chen; Ping-Che Yang,,,nlptea2015.txt
+1,2015,paper,Annotating Entailment Relations for Shortanswer Questions,Simon Ostermann; Andrea Horbach; Manfred Pinkal,,,nlptea2015.txt
+1,2015,paper,An Automated Scoring Tool for Korean Supply-type Items Based on Semi-Supervised Learning,Minah Cheon; Hyeong-Won Seo; Jae-Hoon Kim; Eun-Hee Noh; Kyung-Hee Sung; EunYong Lim,,,nlptea2015.txt
+1,2015,paper,A System for Generating Multiple Choice Questions: With a Novel Approach for Sentence Selection,Mukta Majumder; Sujan Kumar Saha,,,nlptea2015.txt
+1,2015,paper,The “News Web Easy” news service as a resource for teaching and learning Japanese: An assessment of the comprehension difficulty of Japanese sentence-end expressions,Hideki Tanaka; Tadashi Kumano; Isao Goto,,,nlptea2015.txt
+1,2015,paper,Grammatical Error Correction Considering Multi-word Expressions,Tomoya Mizumoto; Masato Mita; Yuji Matsumoto,,,nlptea2015.txt
+1,2015,paper,Salinlahi III: An Intelligent Tutoring System for Filipino Heritage Language Learners,Ralph Vincent Regalado; Michael Louie Boñon; Nadine Chua; Rene Rose Piñera; Shannen Rose Dela Cruz,,,nlptea2015.txt
+1,2015,paper,Using Finite State Transducers for Helping Foreign Language Learning,Hasan Kaya; Gülşen Eryiğit,,,nlptea2015.txt
+1,2015,paper,Chinese Grammatical Error Diagnosis Using Ensemble Learning,Yang Xiang; Xiaolong Wang; Wenying Han; Qinghua Hong,,,nlptea2015.txt
+1,2015,paper,Condition Random Fields-based Grammatical Error Detection for Chinese as Second Language,Jui-Feng Yeh; Chan-Kun Yeh; Kai-Hsiang Yu; Ya-Ting Li; Wan-Ling Tsai,,,nlptea2015.txt
+1,2015,paper,Improving Chinese Grammatical Error Correction with Corpus Augmentation and Hierarchical Phrase-based Statistical Machine Translation,Yinchen Zhao; Mamoru Komachi; Hiroshi Ishikawa,,,nlptea2015.txt
+1,2015,paper,Chinese Grammatical Error Diagnosis System Based on Hybrid Model,Xiupeng Wu; Peijie Huang; Jundong Wang; Qingwen Guo; Yuhong Xu; Chuping Chen,,,nlptea2015.txt
+1,2015,session,Organizers,,,,nlptea2015.txt
+1,2015,talk,Organizing committee,Hsin-Hsi Chen (organizer); Yuen-Hsien Tseng (organizer); Yuji Matsumoto (organizer); Lung Hsiang Wong (organizer),Organizers,,nlptea2015.txt
+2,2018,paper,Generating Questions for Reading Comprehension using Coherence Relations,Takshak Desai; Parag Dakle; Dan Moldovan,,,nlptea2018.txt
+2,2018,paper,Syntactic and Lexical Approaches to Reading Comprehension,Henry Lin,,,nlptea2018.txt
+2,2018,paper,Feature Optimization for Predicting Readability of Arabic L1 and L2,Hind Saddiki; Nizar Habash; Violetta Cavalli-Sforza; Muhamed Al Khalil,,,nlptea2018.txt
+2,2018,paper,A Tutorial Markov Analysis of Effective Human Tutorial Sessions,Nabin Maharjan; Vasile Rus,,,nlptea2018.txt
+2,2018,paper,Thank “Goodness”! A Way to Measure Style in Student Essays,Sandeep Mathias; Pushpak Bhattacharyya,,,nlptea2018.txt
+2,2018,paper,Overview of NLPTEA-2018 Share Task Chinese Grammatical Error Diagnosis,Gaoqi Rao; Qi Gong; Baolin Zhang; Endong Xun,,,nlptea2018.txt
+2,2018,paper,Chinese Grammatical Error Diagnosis using Statistical and Prior Knowledge driven Features with Probabilistic Ensemble Enhancement,Ruiji Fu; Zhengqi Pei; Jiefu Gong; Wei Song; Dechuan Teng; Wanxiang Che; Shijin Wang; Guoping Hu; Ting Liu,,,nlptea2018.txt
+2,2018,paper,A Hybrid System for Chinese Grammatical Error Diagnosis and Correction,Chen Li; Junpei Zhou; Zuyi Bao; Hengyou Liu; Guangwei Xu; Linlin Li,,,nlptea2018.txt
+2,2018,paper,Ling@CASS Solution to the NLP-TEA CGED Shared Task 2018,Qinan Hu; Yongwei Zhang; Fang Liu; Yueguo Gu,,,nlptea2018.txt
+2,2018,paper,Chinese Grammatical Error Diagnosis Based on Policy Gradient LSTM Model,Changliang Li; Ji Qi,,,nlptea2018.txt
+2,2018,paper,The Importance of Recommender and Feedback Features in a Pronunciation Learning Aid,Dzikri Fudholi; Hanna Suominen,,,nlptea2018.txt
+2,2018,paper,Selecting NLP Techniques to Evaluate Learning Design Objectives in Collaborative Multi-perspective Elaboration Activities,Aneesha Bakharia,,,nlptea2018.txt
+2,2018,paper,Augmenting Textual Qualitative Features in Deep Convolution Recurrent Neural Network for Automatic Essay Scoring,Tirthankar Dasgupta; Abir Naskar; Lipika Dey; Rupsa Saha,,,nlptea2018.txt
+2,2018,paper,Joint learning of frequency and word embeddings for multilingual readability assessment,Dieu-Thu Le; Cam-Tu Nguyen; Xiaoliang Wang,,,nlptea2018.txt
+2,2018,paper,MULLE: A grammar-based Latin language learning tool to supplement the classroom setting,Herbert Lange; Peter Ljunglöf,,,nlptea2018.txt
+2,2018,paper,Textual Features Indicative of Writing Proficiency in Elementary School Spanish Documents,Gemma Bel-Enguix; Diana Dueñas Chávez; Arturo Curiel Díaz,,,nlptea2018.txt
+2,2018,paper,Assessment of an Index for Measuring Pronunciation Difficulty,Katsunori Kotani; Takehiko Yoshimi,,,nlptea2018.txt
+2,2018,paper,A Short Answer Grading System in Chinese by Support Vector Approach,Shih-Hung Wu; Wen-Feng Shih,,,nlptea2018.txt
+2,2018,paper,From Fidelity to Fluency: Natural Language Processing for Translator Training,Oi Yee Kwong,,,nlptea2018.txt
+2,2018,paper,Countering Position Bias in Instructor Interventions in MOOC Discussion Forums,Muthu Kumar Chandrasekaran; Min-Yen Kan,,,nlptea2018.txt
+2,2018,paper,Measuring Beginner Friendliness of Japanese Web Pages explaining Academic Concepts by Integrating Neural Image Feature and Text Features,Hayato Shiokawa; Kota Kawaguchi; Bingcai Han; Takehito Utsuro; Yasuhide Kawada; Masaharu Yoshioka; Noriko Kando,,,nlptea2018.txt
+2,2018,paper,Learning to Automatically Generate Fill-In-The-Blank Quizzes,Edison Marrese-Taylor; Ai Nakajima; Yutaka Matsuo; Ono Yuichi,,,nlptea2018.txt
+2,2018,paper,Multilingual Short Text Responses Clustering for Mobile Educational Activities: a Preliminary Exploration,Yuen-Hsien Tseng; Lung-Hao Lee; Yu-Ta Chien; Chun-Yen Chang; Tsung-Yen Li,,,nlptea2018.txt
+2,2018,paper,Chinese Grammatical Error Diagnosis Based on CRF and LSTM-CRF model,Yujie Zhou; Yinan Shao; Yong Zhou,,,nlptea2018.txt
+2,2018,paper,Contextualized Character Representation for Chinese Grammatical Error Diagnosis,Jianbo Zhao; Si Li; Zhiqing Lin,,,nlptea2018.txt
+2,2018,paper,CMMC-BDRC Solution to the NLP-TEA-2018 Chinese Grammatical Error Diagnosis Task,Yongwei Zhang; Qinan Hu; Fang Liu; Yueguo Gu,,,nlptea2018.txt
+2,2018,paper,Detecting Simultaneously Chinese Grammar Errors Based on a BiLSTM-CRF Model,Yajun Liu; Hongying Zan; Mengjie Zhong; Hongchao Ma,,,nlptea2018.txt
+2,2018,paper,A Hybrid Approach Combining Statistical Knowledge with Conditional Random Fields for Chinese Grammatical Error Detection,Yiyi Wang; Chilin Shih,,,nlptea2018.txt
+2,2018,paper,CYUT-III Team Chinese Grammatical Error Diagnosis System Report in NLPTEA-2018 CGED Shared Task,Shih-Hung Wu; Jun-Wei Wang; Liang-Pu Chen; Ping-Che Yang,,,nlptea2018.txt
+2,2018,paper,Detecting Grammatical Errors in the NTOU CGED System by Identifying Frequent Subsentences,Chuan-Jie Lin; Shao-Heng Chen,,,nlptea2018.txt
+2,2018,session,Organizers,,,,nlptea2018.txt
+2,2018,talk,Organizing committee,Yuen-Hsien Tseng (organizer); Hsin-Hsi Chen (organizer); Vincent Ng (organizer); Mamoru Komachi (organizer),Organizers,,nlptea2018.txt

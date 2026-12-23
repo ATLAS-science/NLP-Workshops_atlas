@@ -1,0 +1,137 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,Complex Structuring of Term Variants for Question Answering,James Dowdall; Fabio Rinaldi; Fidelia Ibekwe-SanJuan; Eric SanJuan,,,mwe2003.txt
+1,2003,paper,Conceptual Structuring through Term Variations,Béatrice Daille,,,mwe2003.txt
+1,2003,paper,Noun-Noun Compound Machine Translation A Feasibility Study on Shallow Processing,Takaaki Tanaka; Timothy Baldwin,,,mwe2003.txt
+1,2003,paper,"Using Masks, Suffix Array-based Data Structures and Multidimensional Arrays to Compute Positional Ngram Statistics from Corpora",Alexandre Gil; Gaël Dias,,,mwe2003.txt
+1,2003,paper,A Language Model Approach to Keyphrase Extraction,Takashi Tomokiyo; Matthew Hurst,,,mwe2003.txt
+1,2003,paper,Multiword Unit Hybrid Extraction,Gaël Dias,,,mwe2003.txt
+1,2003,paper,Extracting Multiword Expressions with A Semantic Tagger,Scott S. L. Piao; Paul Rayson; Dawn Archer; Andrew Wilson; Tony McEnery,,,mwe2003.txt
+1,2003,paper,Verb-Particle Constructions and Lexical Resources,Aline Villavicencio,,,mwe2003.txt
+1,2003,paper,A Statistical Approach to the Semantics of Verb-Particles,Colin Bannard; Timothy Baldwin; Alex Lascarides,,,mwe2003.txt
+1,2003,paper,Detecting a Continuum of Compositionality in Phrasal Verbs,Diana McCarthy; Bill Keller; John Carroll,,,mwe2003.txt
+1,2003,paper,A Disambiguation Method for Japanese Compound Verbs,Kiyoko Uchiyama; Shun Ishizaki,,,mwe2003.txt
+1,2003,paper,An Empirical Model of Multiword Expression Decomposability,Timothy Baldwin; Colin Bannard; Takaaki Tanaka; Dominic Widdows,,,mwe2003.txt
+1,2003,paper,Licensing Complex Prepositions via Lexical Constraints,Beata Trawinski,,,mwe2003.txt
+2,2004,paper,Statistical Measures of the Semi-Productivity of Light Verb Constructions,Suzanne Stevenson; Afsaneh Fazly; Ryan North,,,mwe2004.txt
+2,2004,paper,Paraphrasing of Japanese Light-verb Constructions Based on Lexical Conceptual Structure,Atsushi Fujita; Kentaro Furihata; Kentaro Inui; Yuji Matsumoto; Koichi Takeuchi,,,mwe2004.txt
+2,2004,paper,What is at Stake: a Case Study of Russian Expressions Starting with a Preposition,Serge Sharoff,,,mwe2004.txt
+2,2004,paper,Translation by Machine of Complex Nominals: Getting it Right,Timothy Baldwin; Takaaki Tanaka,,,mwe2004.txt
+2,2004,paper,MWEs as Non-propositional Content Indicators,Kosho Shudo; Toshifumi Tanabe; Masahito Takahashi; Kenji Yoshimura,,,mwe2004.txt
+2,2004,paper,Multiword Expression Filtering for Building Knowledge,Shailaja Venkatsubramanyan; Jose Perez-Carballo,,,mwe2004.txt
+2,2004,paper,Representation and Treatment of Multiword Expressions in Basque,Iñaki Alegria; Olatz Ansa; Xabier Artola; Nerea Ezeiza; Koldo Gojenola; Ruben Urizar,,,mwe2004.txt
+2,2004,paper,Multiword Expressions as Dependency Subgraphs,Ralph Debusmann,,,mwe2004.txt
+2,2004,paper,Integrating Morphology with Multi-word Expression Processing in Turkish,Kemal Oflazer; Özlem Çetinoğlu; Bilge Say,,,mwe2004.txt
+2,2004,paper,Frozen Sentences of Portuguese: Formal Descriptions for NLP,Jorge Baptista; Anabela Correia; Graça Fernandes,,,mwe2004.txt
+2,2004,paper,Lexical Encoding of MWEs,Aline Villavicencio; Ann Copestake; Benjamin Waldron; Fabre Lambeau,,,mwe2004.txt
+2,2004,paper,Non-Contiguous Word Sequences for Information Retrieval,Antoine Doucet; Helana Ahonen-Myka,,,mwe2004.txt
+2,2004,paper,NP-External Arguments: A Study of Argument Sharing in English,Adam Meyers; Ruth Reeves; Catherine Macleod,,,mwe2004.txt
+3,2006,paper,"Compositionality and Multiword Expressions: Six of One, Half a Dozen of the Other?",Timothy Baldwin,,,mwe2006.txt
+3,2006,paper,Measuring MWE Compositionality Using Semantic Annotation,Scott S. L. Piao; Paul Rayson; Olga Mudraya; Andrew Wilson; Roger Garside,,,mwe2006.txt
+3,2006,paper,Automatic Identification of Non-Compositional Multi-Word Expressions using Latent Semantic Analysis,Graham Katz; Eugenie Giesbrecht,,,mwe2006.txt
+3,2006,paper,Using Information about Multi-word Expressions for the Word-Alignment Task,Sriram Venkatapathy; Aravind K. Joshi,,,mwe2006.txt
+3,2006,paper,Detecting Complex Predicates in Hindi using POS Projection across Parallel Corpora,Amitabha Mukerjee; Ankit Soni; Achla M Raina,,,mwe2006.txt
+3,2006,paper,Automated Multiword Expression Prediction for Grammar Engineering,Yi Zhang; Valia Kordoni; Aline Villavicencio; Marco Idiart,,,mwe2006.txt
+3,2006,paper,Classifying Particle Semantics in English Verb-Particle Constructions,Paul Cook; Suzanne Stevenson,,,mwe2006.txt
+3,2006,paper,Interpretation of Compound Nominalisations using Corpus and Web Statistics,Jeremy Nicholson; Timothy Baldwin,,,mwe2006.txt
+3,2006,session,Organizers,,,,mwe2006.txt
+3,2006,talk,Organizing committee,Begoña Villada Moirón (organizer); Aline Villavicencio (organizer); Diana McCarthy (organizer); Stefan Evert (organizer); Suzanne Stevenson (organizer),Organizers,,mwe2006.txt
+4,2007,paper,A Measure of Syntactic Flexibility for Automatically Identifying Multiword Expressions in Corpora,Colin Bannard,,,mwe2007.txt
+4,2007,paper,Distinguishing Subtypes of Multiword Expressions Using Linguistically-Motivated Statistical Measures,Afsaneh Fazly; Suzanne Stevenson,,,mwe2007.txt
+4,2007,paper,Design and Implementation of a Lexicon of Dutch Multiword Expressions,Nicole Gregoire,,,mwe2007.txt
+4,2007,paper,Semantics-based Multiword Expression Extraction,Tim Van de Cruys; Begoña Villada Moirón,,,mwe2007.txt
+4,2007,paper,Spanish Adverbial Frozen Expressions,Dolors Català; Jorge Baptista,,,mwe2007.txt
+4,2007,paper,Pulling their Weight: Exploiting Syntactic Forms for the Automatic Identification of Idiomatic Expressions in Context,Paul Cook; Afsaneh Fazly; Suzanne Stevenson,,,mwe2007.txt
+4,2007,paper,Pauses as an Indicator of Psycholinguistically Valid Multi-Word Expressions (MWEs)?,Irina Dahlmann; Svenja Adolphs,,,mwe2007.txt
+4,2007,paper,Co-occurrence Contexts for Noun Compound Interpretation,Diarmuid Ó Séaghdha; Ann Copestake,,,mwe2007.txt
+4,2007,paper,Learning Dependency Relations of Japanese Compound Functional Expressions,Takehito Utsuro; Takao Shime; Masatoshi Tsuchiya; Suguru Matsuyoshi; Satoshi Sato,,,mwe2007.txt
+4,2007,paper,Semantic Labeling of Compound Nominalization in Chinese,Jinglei Zhao; Hui Liu; Ruzhan Lu,,,mwe2007.txt
+4,2007,session,Organizers,,,,mwe2007.txt
+4,2007,talk,Organizing committee,Nicole Gregoire (organizer); Stefan Evert (organizer); Su Nam Kim (organizer),Organizers,,mwe2007.txt
+5,2009,paper,Statistically-Driven Alignment-Based Multiword Expression Identification for Technical Domains,Helena Caseli; Aline Villavicencio; André Machado; Maria José Finatto,,,mwe2009.txt
+5,2009,paper,Re-examining Automatic Keyphrase Extraction Approaches in Scientific Articles,Su Nam Kim; Min-Yen Kan,,,mwe2009.txt
+5,2009,paper,Verb Noun Construction MWE Token Classification,Mona Diab; Pravin Bhutada,,,mwe2009.txt
+5,2009,paper,Exploiting Translational Correspondences for Pattern-Independent MWE Identification,Sina Zarrieß; Jonas Kuhn,,,mwe2009.txt
+5,2009,paper,A re-examination of lexical association measures,Hung Huu Hoang; Su Nam Kim; Min-Yen Kan,,,mwe2009.txt
+5,2009,paper,Mining Complex Predicates In Hindi Using A Parallel Hindi-English Corpus,R. Mahesh K. Sinha,,,mwe2009.txt
+5,2009,paper,Improving Statistical Machine Translation Using Domain Bilingual Multiword Expressions,Zhixiang Ren; Yajuan Lü; Jie Cao; Qun Liu; Yun Huang,,,mwe2009.txt
+5,2009,paper,Bottom-up Named Entity Recognition using Two-stage Machine Learning Method,Hirotaka Funayama; Tomohide Shibata; Sadao Kurohashi,,,mwe2009.txt
+5,2009,paper,Abbreviation Generation for Japanese Multi-Word Expressions,Hiromi Wakaki; Hiroko Fujii; Masaru Suzuki; Mika Fukui; Kazuo Sumita,,,mwe2009.txt
+5,2009,session,Organizers,,,,mwe2009.txt
+5,2009,talk,Organizing committee,Dimitra Anastasiou (organizer); Chikara Hashimoto (organizer); Preslav Nakov (organizer); Su Nam Kim (organizer),Organizers,,mwe2009.txt
+6,2011,paper,MWEs and Topic Modelling: Enhancing Machine Learning with Linguistics,Timothy Baldwin,,,mwe2011.txt
+6,2011,paper,Automatic Extraction of NV Expressions in Basque: Basic Issues on Cooccurrence Techniques,Antton Gurrutxaga; Iñaki Alegria,,,mwe2011.txt
+6,2011,paper,Semantic Clustering: an Attempt to Identify Multiword Expressions in Bengali,Tanmoy Chakraborty; Dipankar Das; Sivaji Bandyopadhyay,,,mwe2011.txt
+6,2011,paper,Decreasing Lexical Data Sparsity in Statistical Syntactic Parsing - Experiments with Named Entities,Deirdre Hogan; Jennifer Foster; Josef van Genabith,,,mwe2011.txt
+6,2011,paper,Detecting Multi-Word Expressions Improves Word Sense Disambiguation,Mark Finlayson; Nidhi Kulkarni,,,mwe2011.txt
+6,2011,paper,Tree-Rewriting Models of Multi-Word Expressions,William Schuler; Aravind K. Joshi,,,mwe2011.txt
+6,2011,paper,Learning English Light Verb Constructions: Contextual or Statistical,Yuancheng Tu; Dan Roth,,,mwe2011.txt
+6,2011,paper,Two Types of Korean Light Verb Constructions in a Typed Feature Structure Grammar,Juwon Lee,,,mwe2011.txt
+6,2011,paper,MWU-Aware Part-of-Speech Tagging with a CRF Model and Lexical Resources,Matthieu Constant; Anthony Sigogne,,,mwe2011.txt
+6,2011,paper,"The Web is not a PERSON, Berners-Lee is not an ORGANIZATION, and African-Americans are not LOCATIONS: An Analysis of the Performance of Named-Entity Recognition",Robert Krovetz; Paul Deane; Nitin Madnani,,,mwe2011.txt
+6,2011,paper,A Machine Learning Approach to Relational Noun Mining in German,Berthold Crysmann,,,mwe2011.txt
+6,2011,paper,Identifying and Analyzing Brazilian Portuguese Complex Predicates,Magali Sanches Duran; Carlos Ramisch; Sandra Maria Aluísio; Aline Villavicencio,,,mwe2011.txt
+6,2011,paper,An N-gram Frequency Database Reference to Handle MWE Extraction in NLP Applications,Patrick Watrin; Thomas François,,,mwe2011.txt
+6,2011,paper,Extracting Transfer Rules for Multiword Expressions from Parallel Corpora,Petter Haugereid; Francis Bond,,,mwe2011.txt
+6,2011,paper,Identification and Treatment of Multiword Expressions Applied to Information Retrieval,Otavio Costa Acosta; Aline Villavicencio; Viviane P. Moreira,,,mwe2011.txt
+6,2011,paper,Stepwise Mining of Multi-Word Expressions in Hindi,Rai Mahesh Sinha,,,mwe2011.txt
+6,2011,paper,Detecting Noun Compounds and Light Verb Constructions: a Contrastive Study,Veronika Vincze; István Nagy T.; Gábor Berend,,,mwe2011.txt
+6,2011,paper,jMWE: A Java Toolkit for Detecting Multi-Word Expressions,Nidhi Kulkarni; Mark Finlayson,,,mwe2011.txt
+6,2011,paper,FipsCoView: On-line Visualisation of Collocations Extracted from Multilingual Parallel Corpora,Violeta Seretan; Eric Wehrli,,,mwe2011.txt
+6,2011,paper,The StringNet Lexico-Grammatical Knowledgebase and its Applications,David Wible; Nai-Lung Tsao,,,mwe2011.txt
+6,2011,paper,"The Ngram Statistics Package (Text::NSP) : A Flexible Tool for Identifying Ngrams, Collocations, and Word Associations",Ted Pedersen; Satanjeev Banerjee; Bridget T. McInnes; Saiyam Kohli; Mahesh Joshi; Ying Liu,,,mwe2011.txt
+6,2011,paper,Fast and Flexible MWE Candidate Generation with the mwetoolkit,Vitor De Araujo; Carlos Ramisch; Aline Villavicencio,,,mwe2011.txt
+6,2011,paper,How Many Multiword Expressions do People Know?,Kenneth Church,,,mwe2011.txt
+6,2011,session,Organizers,,,,mwe2011.txt
+6,2011,talk,Organizing committee,Valia Kordoni (organizer); Carlos Ramisch (organizer); Aline Villavicencio (organizer),Organizers,,mwe2011.txt
+7,2016,paper,Learning Paraphrasing for Multiword Expressions,Seid Muhie Yimam; Héctor Martínez Alonso; Martin Riedl; Chris Biemann,,,mwe2016.txt
+7,2016,paper,Exploring Long-Term Temporal Trends in the Use of Multiword Expressions,Tal Daniel; Mark Last,,,mwe2016.txt
+7,2016,paper,Lexical Variability and Compositionality: Investigating Idiomaticity with Distributional Semantic Models,Marco Silvio Giuseppe Senaldi; Gianluca E. Lebani; Alessandro Lenci,,,mwe2016.txt
+7,2016,paper,Filtering and Measuring the Intrinsic Quality of Human Compositionality Judgments,Carlos Ramisch; Silvio Cordeiro; Aline Villavicencio,,,mwe2016.txt
+7,2016,paper,Graph-based Clustering of Synonym Senses for German Particle Verbs,Moritz Wittmann; Marion Weller-Di Marco; Sabine Schulte im Walde,,,mwe2016.txt
+7,2016,paper,Accounting ngrams and multi-word terms can improve topic models,Michael Nokel; Natalia Loukachevitch,,,mwe2016.txt
+7,2016,paper,Top a Splitter: Using Distributional Semantics for Improving Compound Splitting,Patrick Ziering; Stefan Müller; Lonneke van der Plas,,,mwe2016.txt
+7,2016,paper,Using Word Embeddings for Improving Statistical Machine Translation of Phrasal Verbs,Kostadin Cholakov; Valia Kordoni,,,mwe2016.txt
+7,2016,paper,Modeling the Non-Substitutability of Multiword Expressions with Distributional Semantics and a Log-Linear Model,Mehrdad Farahmand; James Henderson,,,mwe2016.txt
+7,2016,paper,Phrase Representations for Multiword Expressions,Joël Legrand; Ronan Collobert,,,mwe2016.txt
+7,2016,paper,Representing Support Verbs in FrameNet,Miriam R. L. Petruck; Michael Ellsworth,,,mwe2016.txt
+7,2016,paper,Inherently Pronominal Verbs in Czech: Description and Conversion Based on Treebank Annotation,Zdeňka Urešová; Eduard Bejček; Jan Hajič,,,mwe2016.txt
+7,2016,paper,Using collocational features to improve automated scoring of EFL texts,Yves Bestgen,,,mwe2016.txt
+7,2016,paper,A study on the production of collocations by European Portuguese learners,Ângela Costa; Luísa Coheur; Teresa Lino,,,mwe2016.txt
+7,2016,paper,Extraction and Recognition of Polish Multiword Expressions using Wikipedia and Finite-State Automata,Paweł Chrząszcz,,,mwe2016.txt
+7,2016,paper,Impact of MWE Resources on Multiword Recognition,Martin Riedl; Chris Biemann,,,mwe2016.txt
+7,2016,paper,A Word Embedding Approach to Identifying Verb-Noun Idiomatic Combinations,Waseem Gharbieh; Virendra Bhavsar; Paul Cook,,,mwe2016.txt
+7,2016,session,Organizers,,,,mwe2016.txt
+7,2016,talk,Organizing committee,Valia Kordoni (organizer); Kostadin Cholakov (organizer); Markus Egg (organizer); Stella Markantonatou (organizer); Preslav Nakov (organizer),Organizers,,mwe2016.txt
+8,2019,paper,When the whole is greater than the sum of its parts: Multiword expressions and idiomaticity,Aline Villavicencio,,,mwe2019.txt
+8,2019,paper,Hear about Verbal Multiword Expressions in the Bulgarian and the Romanian Wordnets Straight from the Horse’s Mouth,Verginica Barbu Mititelu; Ivelina Stoyanova; Svetlozara Leseva; Maria Mitrofan; Tsvetana Dimitrova; Maria Todorova,,,mwe2019.txt
+8,2019,paper,The Romanian Corpus Annotated with Verbal Multiword Expressions,Verginica Barbu Mititelu; Mihaela Cristescu; Mihaela Onofrei,,,mwe2019.txt
+8,2019,paper,Using OntoLex-Lemon for Representing and Interlinking German Multiword Expressions in OdeNet and MMORPH,Thierry Declerck; Melanie Siegel; Stefania Racioppa,,,mwe2019.txt
+8,2019,paper,Learning to Predict Novel Noun-Noun Compounds,Prajit Dhar; Lonneke van der Plas,,,mwe2019.txt
+8,2019,paper,Unsupervised Compositional Translation of Multiword Expressions,Pablo Gamallo; Marcos Garcia,,,mwe2019.txt
+8,2019,paper,A comparison of statistical association measures for identifying dependency-based collocations in various languages,Marcos Garcia; Marcos García Salido; Margarita Alonso-Ramos,,,mwe2019.txt
+8,2019,paper,L2 Processing Advantages of Multiword Sequences: Evidence from Eye-Tracking,Elma Kerz; Arndt Heilmann; Stella Neumann,,,mwe2019.txt
+8,2019,paper,Modeling MWEs in BTB-WN,Laska Laskova; Petya Osenova; Kiril Simov; Ivajlo Radev; Zara Kancheva,,,mwe2019.txt
+8,2019,paper,"Without lexicons, multiword expression identification will never fly: A position statement",Agata Savary; Silvio Cordeiro; Carlos Ramisch,,,mwe2019.txt
+8,2019,paper,A Systematic Comparison of English Noun Compound Representations,Vered Shwartz,,,mwe2019.txt
+8,2019,paper,Semantic Modelling of Adjective-Noun Collocations Using FrameNet,Yana Strakatova; Erhard Hinrichs,,,mwe2019.txt
+8,2019,paper,A Neural Graph-based Approach to Verbal MWE Identification,Jakub Waszczuk; Rafael Ehren; Regina Stodden; Laura Kallmeyer,,,mwe2019.txt
+8,2019,paper,Confirming the Non-compositionality of Idioms for Sentiment Analysis,Alyssa Hwang; Christopher Hidey,,,mwe2019.txt
+8,2019,paper,IDION: A database for Modern Greek multiword expressions,Stella Markantonatou; Panagiotis Minos; George Zakis; Vassiliki Moutzouri; Maria Chantou,,,mwe2019.txt
+8,2019,paper,Identification of Adjective-Noun Neologisms using Pretrained Language Models,John P. McCrae,,,mwe2019.txt
+8,2019,paper,Neural Lemmatization of Multiword Expressions,Marine Schmitt; Matthieu Constant,,,mwe2019.txt
+8,2019,paper,Evaluating Automatic Term Extraction Methods on Individual Documents,Antonio Šajatović; Maja Buljan; Jan Šnajder; Bojana Dalbelo Bašić,,,mwe2019.txt
+8,2019,paper,Cross-lingual Transfer Learning and Multitask Learning for Capturing Multiword Expressions,Shiva Taslimipoor; Omid Rohanian; Le An Ha,,,mwe2019.txt
+8,2019,paper,Ilfhocail: A Lexicon of Irish MWEs,Abigail Walsh; Teresa Lynn; Jennifer Foster,,,mwe2019.txt
+8,2019,paper,The Impact of Word Representations on Sequential Neural MWE Identification,Nicolas Zampieri; Carlos Ramisch; Geraldine Damnati,,,mwe2019.txt
+8,2019,session,Organizers,,,,mwe2019.txt
+8,2019,talk,Organizing committee,Agata Savary (organizer); Carla Parra Escartín (organizer); Francis Bond (organizer); Jelena Mitrović (organizer); Verginica Barbu Mititelu (organizer),Organizers,,mwe2019.txt
+9,2021,paper,A Long Hard Look at MWEs in the Age of Language Models,Vered Shwartz,,,mwe2021.txt
+9,2021,paper,Where Do Aspectual Variants of Light Verb Constructions Belong?,Aggeliki Fotopoulou; Eric Laporte; Takuya Nakamura,,,mwe2021.txt
+9,2021,paper,Data-driven Identification of Idioms in Song Lyrics,Miriam Amin; Peter Fankhauser; Marc Kupietz; Roman Schneider,,,mwe2021.txt
+9,2021,paper,Contextualized Embeddings Encode Monolingual and Cross-lingual Knowledge of Idiomaticity,Samin Fakharian; Paul Cook,,,mwe2021.txt
+9,2021,paper,PIE: A Parallel Idiomatic Expression Corpus for Idiomatic Sentence Generation and Paraphrasing,Jianing Zhou; Hongyu Gong; Suma Bhat,,,mwe2021.txt
+9,2021,paper,Lexical Semantic Recognition,Nelson F. Liu; Daniel Hershcovich; Michael Kranzlein; Nathan Schneider,,,mwe2021.txt
+9,2021,paper,Finding BERT’s Idiomatic Key,Vasudevan Nedumpozhimana; John Kelleher,,,mwe2021.txt
+9,2021,paper,Light Verb Constructions and Their Families - A Corpus Study on German ‘stehen unter’-LVCs,Jens Fleischhauer,,,mwe2021.txt
+9,2021,session,Organizers,,,,mwe2021.txt
+9,2021,talk,Organizing committee,Paul Cook (organizer); Jelena Mitrović (organizer); Carla Parra Escartín (organizer); Ashwini Vaidya (organizer); Petya Osenova (organizer); Shiva Taslimipoor (organizer); Carlos Ramisch (organizer),Organizers,,mwe2021.txt

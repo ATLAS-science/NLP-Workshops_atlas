@@ -1,0 +1,81 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,A Repository of Conversational Datasets,Matthew Henderson; Paweł Budzianowski; Iñigo Casanueva; Sam Coope; Daniela Gerz; Girish Kumar; Nikola Mrkšić; Georgios Spithourakis; Pei-Hao Su; Ivan Vulić; Tsung-Hsien Wen,,,nlp4convai2019.txt
+1,2019,paper,A Simple but Effective Method to Incorporate Multi-turn Context with BERT for Conversational Machine Comprehension,Yasuhito Ohsugi; Itsumi Saito; Kyosuke Nishida; Hisako Asano; Junji Tomita,,,nlp4convai2019.txt
+1,2019,paper,Augmenting Neural Response Generation with Context-Aware Topical Attention,Nouha Dziri; Ehsan Kamalloo; Kory Mathewson; Osmar Zaiane,,,nlp4convai2019.txt
+1,2019,paper,Building a Production Model for Retrieval-Based Chatbots,Kyle Swanson; Lili Yu; Christopher Fox; Jeremy Wohlwend; Tao Lei,,,nlp4convai2019.txt
+1,2019,paper,Co-Operation as an Asymmetric Form of Human-Computer Creativity. Case: Peace Machine,Mika Hämäläinen; Timo Honkela,,,nlp4convai2019.txt
+1,2019,paper,Conversational Response Re-ranking Based on Event Causality and Role Factored Tensor Event Embedding,Shohei Tanaka; Koichiro Yoshino; Katsuhito Sudoh; Satoshi Nakamura,,,nlp4convai2019.txt
+1,2019,paper,DSTC7 Task 1: Noetic End-to-End Response Selection,Chulaka Gunasekara; Jonathan K. Kummerfeld; Lazaros Polymenakos; Walter Lasecki,,,nlp4convai2019.txt
+1,2019,paper,End-to-End Neural Context Reconstruction in Chinese Dialogue,Wei Yang; Rui Qiao; Haocheng Qin; Amy Sun; Luchen Tan; Kun Xiong; Ming Li,,,nlp4convai2019.txt
+1,2019,paper,Energy-Based Modelling for Dialogue State Tracking,Anh Duong Trinh; Robert Ross; John Kelleher,,,nlp4convai2019.txt
+1,2019,paper,Evaluation and Improvement of Chatbot Text Classification Data Quality Using Plausible Negative Examples,Kit Kuksenok; Andriy Martyniv,,,nlp4convai2019.txt
+1,2019,paper,Improving Long Distance Slot Carryover in Spoken Dialogue Systems,Tongfei Chen; Chetan Naik; Hua He; Pushpendre Rastogi; Lambert Mathias,,,nlp4convai2019.txt
+1,2019,paper,Insights from Building an Open-Ended Conversational Agent,Khyatti Gupta; Meghana Joshi; Ankush Chatterjee; Sonam Damani; Kedhar Nath Narahari; Puneet Agrawal,,,nlp4convai2019.txt
+1,2019,paper,Learning to Explain: Answering Why-Questions via Rephrasing,Allen Nie; Erin Bennett; Noah Goodman,,,nlp4convai2019.txt
+1,2019,paper,Multi-turn Dialogue Response Generation in an Adversarial Learning Framework,Oluwatobi Olabiyi; Alan O Salimov; Anish Khazane; Erik Mueller,,,nlp4convai2019.txt
+1,2019,paper,Relevant and Informative Response Generation using Pointwise Mutual Information,Junya Takayama; Yuki Arase,,,nlp4convai2019.txt
+1,2019,paper,Responsive and Self-Expressive Dialogue Generation,Kozo Chikai; Junya Takayama; Yuki Arase,,,nlp4convai2019.txt
+1,2019,session,Organizers,,,,nlp4convai2019.txt
+1,2019,talk,Organizing committee,Yun-Nung Chen (organizer); Tania Bedrax-Weiss (organizer); Dilek Hakkani-Tur (organizer); Anuj Kumar (organizer); Mike Lewis (organizer); Thang-Minh Luong (organizer); Pei-Hao Su (organizer); Tsung-Hsien Wen (organizer),Organizers,,nlp4convai2019.txt
+2,2020,paper,Using Alternate Representations of Text for Natural Language Understanding,Venkat Varada; Charith Peris; Yangsook Park; Christopher Dipersio,,,nlp4convai2020.txt
+2,2020,paper,On Incorporating Structural Information to improve Dialogue Response Generation,Nikita Moghe; Priyesh Vijayan; Balaraman Ravindran; Mitesh M. Khapra,,,nlp4convai2020.txt
+2,2020,paper,CopyBERT: A Unified Approach to Question Generation with Self-Attention,Stalin Varanasi; Saadullah Amin; Guenter Neumann,,,nlp4convai2020.txt
+2,2020,paper,How to Tame Your Data: Data Augmentation for Dialog State Tracking,Adam Summerville; Jordan Hashemi; James Ryan; William Ferguson,,,nlp4convai2020.txt
+2,2020,paper,Efficient Intent Detection with Dual Sentence Encoders,Iñigo Casanueva; Tadas Temčinas; Daniela Gerz; Matthew Henderson; Ivan Vulić,,,nlp4convai2020.txt
+2,2020,paper,Accelerating Natural Language Understanding in Task-Oriented Dialog,Ojas Ahuja; Shrey Desai,,,nlp4convai2020.txt
+2,2020,paper,DLGNet: A Transformer-based Model for Dialogue Response Generation,Olabiyi Oluwatobi; Erik Mueller,,,nlp4convai2020.txt
+2,2020,paper,Data Augmentation for Training Dialog Models Robust to Speech Recognition Errors,Longshaokan Wang; Maryam Fazel-Zarandi; Aditya Tiwari; Spyros Matsoukas; Lazaros Polymenakos,,,nlp4convai2020.txt
+2,2020,paper,Automating Template Creation for Ranking-Based Dialogue Models,Jingxiang Chen; Heba Elfardy; Simi Wang; Andrea Kahn; Jared Kramer,,,nlp4convai2020.txt
+2,2020,paper,From Machine Reading Comprehension to Dialogue State Tracking: Bridging the Gap,Shuyang Gao; Sanchit Agarwal; Di Jin; Tagyoung Chung; Dilek Hakkani-Tur,,,nlp4convai2020.txt
+2,2020,paper,Improving Slot Filling by Utilizing Contextual Information,Amir Pouran Ben Veyseh; Franck Dernoncourt; Thien Huu Nguyen,,,nlp4convai2020.txt
+2,2020,paper,Learning to Classify Intents and Slot Labels Given a Handful of Examples,Jason Krone; Yi Zhang; Mona Diab,,,nlp4convai2020.txt
+2,2020,paper,MultiWOZ 2.2 : A Dialogue Dataset with Additional Annotation Corrections and State Tracking Baselines,Xiaoxue Zang; Abhinav Rastogi; Srinivas Sunkara; Raghav Gupta; Jianguo Zhang; Jindong Chen,,,nlp4convai2020.txt
+2,2020,paper,Sketch-Fill-A-R: A Persona-Grounded Chit-Chat Generation Framework,Michael Shum; Stephan Zheng; Wojciech Kryscinski; Caiming Xiong; Richard Socher,,,nlp4convai2020.txt
+2,2020,paper,Probing Neural Dialog Models for Conversational Understanding,Abdelrhman Saleh; Tovly Deutsch; Stephen Casper; Yonatan Belinkov; Stuart Shieber,,,nlp4convai2020.txt
+2,2020,session,Organizers,,,,nlp4convai2020.txt
+2,2020,talk,Organizing committee,Tsung-Hsien Wen (organizer); Asli Celikyilmaz (organizer); Zhou Yu (organizer); Alexandros Papangelis (organizer); Mihail Eric (organizer); Anuj Kumar (organizer); Iñigo Casanueva (organizer); Rushin Shah (organizer),Organizers,,nlp4convai2020.txt
+3,2022,paper,A Randomized Link Transformer for Diverse Open-Domain Dialogue Generation,Jing Yang Lee; Kong Aik Lee; Woon Seng Gan,,,nlp4convai2022.txt
+3,2022,paper,Are Pre-trained Transformers Robust in Intent Classification? A Missing Ingredient in Evaluation of Out-of-Scope Intent Detection,Jianguo Zhang; Kazuma Hashimoto; Yao Wan; Zhiwei Liu; Ye Liu; Caiming Xiong; Philip Yu,,,nlp4convai2022.txt
+3,2022,paper,Conversational AI for Positive-sum Retailing under Falsehood Control,Yin-Hsiang Liao; Ruo-Ping Dong; Huan-Cheng Chang; Wilson Ma,,,nlp4convai2022.txt
+3,2022,paper,D-REX: Dialogue Relation Extraction with Explanations,Alon Albalak; Varun Embar; Yi-Lin Tuan; Lise Getoor; William Yang Wang,,,nlp4convai2022.txt
+3,2022,paper,Data Augmentation for Intent Classification with Off-the-shelf Large Language Models,Gaurav Sahu; Pau Rodriguez; Issam Laradji; Parmida Atighehchian; David Vazquez; Dzmitry Bahdanau,,,nlp4convai2022.txt
+3,2022,paper,Extracting and Inferring Personal Attributes from Dialogue,Zhilin Wang; Xuhui Zhou; Rik Koncel-Kedziorski; Alex Marin; Fei Xia,,,nlp4convai2022.txt
+3,2022,paper,From Rewriting to Remembering: Common Ground for Conversational QA Models,Marco Del Tredici; Xiaoyu Shen; Gianni Barlacchi; Bill Byrne; Adrià de Gispert,,,nlp4convai2022.txt
+3,2022,paper,Human Evaluation of Conversations is an Open Problem: comparing the sensitivity of various methods for evaluating dialogue agents,Eric Smith; Orion Hsu; Rebecca Qian; Stephen Roller; Y-Lan Boureau; Jason Weston,,,nlp4convai2022.txt
+3,2022,paper,KG-CRuSE: Recurrent Walks over Knowledge Graph for Explainable Conversation Reasoning using Semantic Embeddings,Rajdeep Sarkar; Mihael Arcan; John P. McCrae,,,nlp4convai2022.txt
+3,2022,paper,Knowledge Distillation Meets Few-Shot Learning: An Approach for Few-Shot Intent Classification Within and Across Domains,Anna Sauer; Shima Asaadi; Fabian Küch,,,nlp4convai2022.txt
+3,2022,paper,MTL-SLT: Multi-Task Learning for Spoken Language Tasks,Zhiqi Huang; Milind Rao; Anirudh Raju; Zhe Zhang; Bach Bui; Chul Lee,,,nlp4convai2022.txt
+3,2022,paper,Multimodal Conversational AI: A Survey of Datasets and Approaches,Anirudh S. Sundar; Larry Heck,,,nlp4convai2022.txt
+3,2022,paper,"Open-domain Dialogue Generation: What We Can Do, Cannot Do, And Should Do Next",Katharina Kann; Abteen Ebrahimi; Joewie Koh; Shiran Dudy; Alessandro Roncone,,,nlp4convai2022.txt
+3,2022,paper,"Relevance in Dialogue: Is Less More? An Empirical Comparison of Existing Metrics, and a Novel Simple Metric",Ian Berlot-Attwell; Frank Rudzicz,,,nlp4convai2022.txt
+3,2022,paper,RetroNLU: Retrieval Augmented Task-Oriented Semantic Parsing,Vivek Gupta; Akshat Shrivastava; Adithya Sagar; Armen Aghajanyan; Denis Savenkov,,,nlp4convai2022.txt
+3,2022,paper,Stylistic Response Generation by Controlling Personality Traits and Intent,Sougata Saha; Souvik Das; Rohini Srihari,,,nlp4convai2022.txt
+3,2022,paper,Toward Knowledge-Enriched Conversational Recommendation Systems,Tong Zhang; Yong Liu; Boyang Li; Peixiang Zhong; Chen Zhang; Hao Wang; Chunyan Miao,,,nlp4convai2022.txt
+3,2022,paper,Understanding and Improving the Exemplar-based Generation for Open-domain Conversation,Seungju Han; Beomsu Kim; Seokjun Seo; Enkhbayar Erdenee; Buru Chang,,,nlp4convai2022.txt
+3,2022,session,Organizers,,,,nlp4convai2022.txt
+3,2022,talk,Organizing committee,Bing Liu (organizer); Alexandros Papangelis (organizer); Stefan Ultes (organizer); Abhinav Rastogi (organizer); Yun-Nung Chen (organizer); Georgios Spithourakis (organizer); Elnaz Nouri (organizer); Weiyan Shi (organizer),Organizers,,nlp4convai2022.txt
+4,2023,paper,Response Generation in Longitudinal Dialogues: Which Knowledge Representation Helps?,Seyed Mahed Mousavi; Simone Caldarella; Giuseppe Riccardi,,,nlp4convai2023.txt
+4,2023,paper,On the Underspecification of Situations in Open-domain Conversational Datasets,Naoki Otani; Jun Araki; HyeongSik Kim; Eduard Hovy,,,nlp4convai2023.txt
+4,2023,paper,Correcting Semantic Parses with Natural Language through Dynamic Schema Encoding,Parker Glenn; Parag Pravin Dakle; Preethi Raghavan,,,nlp4convai2023.txt
+4,2023,paper,Dialogue State Tracking with Sparse Local Slot Attention,Longfei Yang; Jiyi Li; Sheng Li; Takahiro Shinozaki,,,nlp4convai2023.txt
+4,2023,paper,LLM-Eval: Unified Multi-Dimensional Automatic Evaluation for Open-Domain Conversations with Large Language Models,Yen-Ting Lin; Yun-Nung Chen,,,nlp4convai2023.txt
+4,2023,paper,cTBLS: Augmenting Large Language Models with Conversational Tables,Anirudh S. Sundar; Larry Heck,,,nlp4convai2023.txt
+4,2023,paper,IDAS: Intent Discovery with Abstractive Summarization,Maarten De Raedt; Fréderic Godin; Thomas Demeester; Chris Develder,,,nlp4convai2023.txt
+4,2023,paper,User Simulator Assisted Open-ended Conversational Recommendation System,Qiusi Zhan; Xiaojie Guo; Heng Ji; Lingfei Wu,,,nlp4convai2023.txt
+4,2023,paper,Evaluating Inter-Bilingual Semantic Parsing for Indian Languages,Divyanshu Aggarwal; Vivek Gupta; Anoop Kunchukuttan,,,nlp4convai2023.txt
+4,2023,paper,Zero-Shot Dialogue Relation Extraction by Relating Explainable Triggers and Relation Names,Ze-Song Xu; Yun-Nung Chen,,,nlp4convai2023.txt
+4,2023,paper,Generating Video Game Scripts with Style,Gaetan Lopez Latouche; Laurence Marcotte; Ben Swanson,,,nlp4convai2023.txt
+4,2023,paper,A Survey of Challenges and Methods in the Computational Modeling of Multi-Party Dialog,Ananya Ganesh; Martha Palmer; Katharina Kann,,,nlp4convai2023.txt
+4,2023,paper,"Conversational Recommendation as Retrieval: A Simple, Strong Baseline",Raghav Gupta; Renat Aksitov; Samrat Phatale; Simral Chaudhary; Harrison Lee; Abhinav Rastogi,,,nlp4convai2023.txt
+4,2023,session,Organizers,,,,nlp4convai2023.txt
+4,2023,talk,Organizing committee,Yun-Nung Chen (organizer); Abhinav Rastogi (organizer),Organizers,,nlp4convai2023.txt
+5,2024,paper,On the Benchmarking of LLMs for Open-Domain Dialogue Evaluation,John Mendonça; Alon Lavie; Isabel Trancoso,,,nlp4convai2024.txt
+5,2024,paper,Exploring Description-Augmented Dataless Intent Classification,Ruoyu Hu; Foaad Khosmood; Abbas Edalat,,,nlp4convai2024.txt
+5,2024,paper,Revealing User Familiarity Bias in Task-Oriented Dialogue via Interactive Evaluation,Takyoung Kim; Jamin Shin; Young-Ho Kim; Sanghwan Bae; Sungdong Kim,,,nlp4convai2024.txt
+5,2024,paper,Evaluating Robustness of Open Dialogue Summarization Models in the Presence of Naturally Occurring Variations,Ankita Gupta; Chulaka Gunasekara; Hui Wan; Jatin Ganhotra; Sachindra Joshi; Marina Danilevsky,,,nlp4convai2024.txt
+5,2024,paper,"Engineering Conversational Search Systems: A Review of Applications, Architectures, and Functional Components",Phillip Schneider; Wessel Poelman; Michael Rovatsos; Florian Matthes,,,nlp4convai2024.txt
+5,2024,paper,Efficient Dynamic Hard Negative Sampling for Dialogue Selection,Janghoon Han; Dongkyu Lee; Joongbo Shin; Hyunkyung Bae; Jeesoo Bang; Seonghwan Kim; Stanley Jungkyu Choi; Honglak Lee,,,nlp4convai2024.txt
+5,2024,paper,Chamain: Harmonizing Character Persona Integrity with Domain-Adaptive Knowledge in Dialogue Generation,Seung-Moo Yang; Jeehyun Lee; Won Ik Cho,,,nlp4convai2024.txt
+5,2024,paper,Faithful Persona-based Conversational Dataset Generation with Large Language Models,Pegah Jandaghi; Xianghai Sheng; Xinyi Bai; Jay Pujara; Hakim Sidahmed,,,nlp4convai2024.txt
+5,2024,session,Organizers,,,,nlp4convai2024.txt
+5,2024,talk,Organizing committee,Elnaz Nouri (organizer); Abhinav Rastogi (organizer); Georgios Spithourakis (organizer); Bing Liu (organizer); Yun-Nung Chen (organizer); Yu Li (organizer); Alon Albalak (organizer); Hiromi Wakaki (organizer); Alexandros Papangelis (organizer),Organizers,,nlp4convai2024.txt

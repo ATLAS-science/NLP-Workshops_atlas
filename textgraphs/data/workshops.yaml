@@ -1,0 +1,18 @@
+# All TextGraphs workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2009, dates: "August 2-7, 2009", place: "Singapore", web: "https://aclanthology.org/volumes/W09-32/", program: "textgraphs2009.txt", checked: true, host: acl}
+- {n: 2, year: 2010, dates: "July 11-16, 2010", place: "Uppsala, Sweden", web: "https://aclanthology.org/volumes/W10-23/", program: "textgraphs2010.txt", checked: true, host: acl}
+- {n: 3, year: 2011, dates: "June 19-24, 2011", place: "Portland, OR, USA", web: "https://aclanthology.org/volumes/W11-11/", program: "textgraphs2011.txt", checked: true, host: acl}
+- {n: 4, year: 2012, dates: "July 8-14, 2012", place: "Jeju, South Korea", web: "https://aclanthology.org/volumes/W12-41/", program: "textgraphs2012.txt", checked: true, host: acl}
+- {n: 5, year: 2017, dates: "July 30 - August 4, 2017", place: "Vancouver, Canada", web: "https://aclanthology.org/volumes/W17-24/", program: "textgraphs2017.txt", checked: true, host: acl}
+- {n: 6, year: 2024, dates: "August 11-16, 2024", place: "Bangkok, Thailand", web: "https://aclanthology.org/volumes/2024.textgraphs-1/", program: "textgraphs2024.txt", checked: true, host: acl}

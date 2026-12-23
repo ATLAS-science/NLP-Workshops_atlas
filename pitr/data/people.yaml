@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:advaith-siddharthan-dblpjfxdhdh, dblp: "95/3737"}
+  - {id: name:akiko-aizawa-dblpgdxbgaa, dblp: "63/1600"}
+  - {id: name:ani-nenkova-dblpfixijg, dblp: "58/896"}
+  - {id: name:boian-savtchev-dblpccfxfiac, dblp: "225/5802"}
+  - {id: name:chen-chen-dblpgfxeecd, dblp: "65/4423"}
+  - {id: name:dan-feblowitz-dblpccfxgaaj, dblp: "225/6009"}
+  - {id: name:david-kauchak-dblphbxghec, dblp: "71/6742"}
+  - {id: name:david-klaper-dblpbeixedhh, dblp: "148/4377"}
+  - {id: name:detmar-meurers-dblpmxwaltdetmarmeurers, dblp: "m/WaltDetmarMeurers"}
+  - {id: name:elizabeth-salesky-dblpbiexijca, dblp: "184/8920"}
+  - {id: name:galina-maneva-dblpccfxgbjf, dblp: "225/6195"}
+  - {id: name:hitoshi-nishikawa-dblpjhxfcda, dblp: "97/5230"}
+  - {id: name:irina-temnikova-dblpajxegcb, dblp: "09/4621"}
+  - {id: name:ivelina-stoyanova-dblpbcgxigdf, dblp: "126/8635"}
+  - {id: name:jennifer-williams-dblpjjxibhyb, dblp: "99/817-1"}
+  - {id: name:martin-volk-dblpdixgegf, dblp: "38/6465"}
+  - {id: name:matthew-shardlow-dblpbdgxigii, dblp: "136/8688"}
+  - {id: name:sandra-williams-dblpjcxfdii, dblp: "92/5388"}
+  - {id: name:sarah-ebling-dblpbehxdgab, dblp: "147/3601"}
+  - {id: name:slavina-lozanova-dblpccfxgccf, dblp: "225/6225"}
+  - {id: name:sowmya-vajjala-dblpbchxacbc, dblp: "127/0212"}
+  - {id: name:svetla-koeva-dblpfgxbcbg, dblp: "56/1216"}
+  - {id: name:svetlozara-leseva-dblpiaxibgc, dblp: "80/8162"}
+  - {id: name:tadayoshi-hara-dblpegxchhj, dblp: "46/2779"}
+  - {id: name:tamas-marius-dblpccfxfhgd, dblp: "225/5763"}
+  - {id: name:toshiro-makino-dblpiexgeh, dblp: "84/647"}
+  - {id: name:wade-shen-dblphcxdeid, dblp: "72/3483"}
+  - {id: name:yoshihiro-matsuo-dblpjbxccbf, dblp: "91/2215"}
+  - {id: name:yoshinobu-kano-dblpedxfdef, dblp: "43/5345"}

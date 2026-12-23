@@ -1,0 +1,57 @@
+# CoNLL 2010, held with ACL 2010
+# source: https://aclanthology.org/volumes/W10-29/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W10-30/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Improvements in Unsupervised Co-Occurrence Based Parsing | Christian Hänig {Christian Hänig Dblpifxciff}
+Viterbi Training Improves Unsupervised Dependency Parsing | Valentin I. Spitkovsky {Valentin I. Spitkovsky Dblphaxdbae}; Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}; Daniel Jurafsky {Daniel Jurafsky Dblpdbxjif}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+Driving Semantic Parsing from the World’s Response | James Clarke {James Clarke Dblpgjxfdej}; Dan Goldwasser {Dan Goldwasser Dblpdixddic}; Ming-Wei Chang {Ming-Wei Chang Dblpgjxegbi}; Dan Roth {Dan Roth Dblprxdanroth}
+Efficient, Correct, Unsupervised Learning for Context-Sensitive Languages | Alexander Clark {Alexander Clark Dblpcbxbgf}
+Identifying Patterns for Unsupervised Grammar Induction | Jesús Santamaría {Jesús Santamaría Dblpadxifhb}; Lourdes Araujo {Lourdes Araujo Dblpcexggea}
+Learning Better Monolingual Models with Unannotated Bilingual Text | David Burkett {David Burkett Dblpdgxega}; Slav Petrov {Slav Petrov Dblpbixfjag}; John Blitzer {John Blitzer Dblpeixcbgd}; Dan Klein {Dan Klein Dblpjdxgaifyb}
+Improved Unsupervised POS Induction Using Intrinsic Clustering Quality and a Zipfian Constraint | Roi Reichart {Roi Reichart Dblpjgxfecj}; Raanan Fattal {Raanan Fattal Dblphaxedeg}; Ari Rappoport {Ari Rappoport Dblpaexebc}
+Syntactic and Semantic Structure for Opinion Expression Detection | Richard Johansson {Richard Johansson Dblpfgxdhgh}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}
+Type Level Clustering Evaluation: New Measures and a POS Induction Case Study | Roi Reichart {Roi Reichart Dblpjgxfecj}; Omri Abend {Omri Abend Dblpdaxibfj}; Ari Rappoport {Ari Rappoport Dblpaexebc}
+Recession Segmentation: Simpler Online Word Segmentation Using Limited Resources | Constantine Lignos {Constantine Lignos Dblphixedja}; Charles Yang {Charles Yang Dblpejxbfbe}
+Computing Optimal Alignments for the IBM-3 Translation Model | Thomas Schoenemann {Thomas Schoenemann Dblpfbxegeb}
+Semi-Supervised Recognition of Sarcasm in Twitter and Amazon | Dmitry Davidov {Dmitry Davidov Dblpbhxccbi}; Oren Tsur {Oren Tsur Dblpijxbfhg}; Ari Rappoport {Ari Rappoport Dblpaexebc}
+Learning Probabilistic Synchronous CFGs for Phrase-Based Translation | Markos Mylonakis {Markos Mylonakis Dblpfixiaj}; Khalil Sima’an {K. Sima’an Dblpicxbcgc}
+A Semi-Supervised Batch-Mode Active Learning Strategy for Improved Statistical Machine Translation | Sankaranarayanan Ananthakrishnan {Sankaranarayanan Ananthakrishnan Dblpbcxhicf}; Rohit Prasad {Rohit Prasad Dblphbxbdjh}; David Stallard {David Stallard Dblphixebaf}; Prem Natarajan {Prem Natarajan Dblpeaxcdgc}
+Improving Word Alignment by Semi-Supervised Ensemble | Shujian Huang {Shujian Huang Dblpfhxiefb}; Kangxi Li {Kangxi Li Dblpbfhxcibg}; Xinyu Dai {Xinyu Dai Dblpdjxfibf}; Jiajun Chen {Jiajun Chen Dblpecxedbfyb}
+A Comparative Study of Bayesian Models for Unsupervised Sentiment Detection | Chenghua Lin {Chenghua Lin Dblpbbxhfdgyc}; Yulan He {Yulan He Dblphfxfeda}; Richard Everson {Richard Everson Dblpahxgddb}
+A Hybrid Approach to Emotional Sentence Polarity and Intensity Classification | Jorge Carrillo de Albornoz {Jorge Carrillo de Albornoz Dblpgexdgi}; Laura Plaza {Laura Plaza Dblpcixhbe}; Pablo Gervás {Pablo Gervás Dblpgxpablogervas}
+Cross-Caption Coreference Resolution for Automatic Image Understanding | Micah Hodosh {Micah Hodosh Dblpbdfxacbi}; Peter Young {Peter Young Dblpgdxcbcjyb}; Cyrus Rashtchian {Cyrus Rashtchian Dblpgjxigba}; Julia Hockenmaier {Julia Hockenmaier Dblpgexceei}
+Improved Natural Language Learning via Variance-Regularization Support Vector Machines | Shane Bergsma {Shane Bergsma Dblpfhxcfea}; Dekang Lin {Dekang Lin Dblpfgxiai}; Dale Schuurmans {Dale Schuurmans Dblpjgxggga}
+Online Entropy-Based Model of Lexical Category Acquisition | Grzegorz Chrupała {Grzegorz Chrupała Dblpbjxbdhj}; Afra Alishahi {Afra Alishahi Dblpgjxigjj}
+Tagging and Linking Web Forum Posts | Su Nam Kim {Su Nam Kim Dblppxsunamkim}; Li Wang {Li Wang Dblpfixgiba}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}
+Joint Entity and Relation Extraction Using Card-Pyramid Parsing | Rohit J. Kate {Rohit J. Kate Dblpcixbcbf}; Raymond Mooney {Raymond Mooney Dblpmxraymondjmooney}
+Distributed Asynchronous Online Learning for Natural Language Processing | Kevin Gimpel {Kevin Gimpel Dblpehxbcfc}; Dipanjan Das {Dipanjan Das Dblpjaxdbicyb}; Noah A. Smith {Noah A. Smith Dblpjaxfcae}
+On Reverse Feature Engineering of Syntactic Tree Kernels | Daniele Pighin {Daniele Pighin Dblphdxgidj}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}
+Inspecting the Structural Biases of Dependency Parsing Algorithms | Yoav Goldberg {Yoav Goldberg Dblpgixfcjg}; Michael Elhadad {Michael Elhadad Dblpgjxbhee}
+The CoNLL-2010 Shared Task: Learning to Detect Hedges and their Scope in Natural Language Text | Richárd Farkas {Richárd Farkas Dblpdbxbej}; Veronika Vincze {Veronika Vincze Dblpabxgjec}; György Móra {György Móra Dblpfexhbcb}; János Csirik {János Csirik Dblpcxjcsirik}; György Szarvas {György Szarvas Dblpdjxgicc}
+A Cascade Method for Detecting Hedges and their Scope in Natural Language Text | Buzhou Tang {Buzhou Tang Dblpaaxhedh}; Xiaolong Wang {Xiaolong Wang Dblpjbxjfcyb}; Xuan Wang {Xuan Wang Dblpdexehjjyc}; Bo Yuan {Bo Yuan Dblpebxbggc}; Shixi Fan {Shixi Fan Dblpbcxiahe}
+Detecting Speculative Language Using Syntactic Dependencies and Logistic Regression | Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}; Mark Craven {Mark Craven Dblpfexebha}
+A Hedgehop over a Max-Margin Framework Using Hedge Cues | Maria Georgescul {Maria Georgescul Dblpbcxbccb}
+Detecting Hedge Cues and their Scopes with Average Perceptron | Feng Ji {Feng Ji Dblpfaxgdej}; Xipeng Qiu {Xipeng Qiu Dblpgjxbdjf}; Xuanjing Huang {Xuanjing Huang Dblpafxghdfyb}
+Memory-Based Resolution of In-Sentence Scopes of Hedge Cues | Roser Morante {Roser Morante Dblpaaxeifa}; Vincent Van Asch {Vincent Van Asch Dblpbaxbaedc}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+Resolving Speculation: MaxEnt Cue Classification and Dependency-Based Scope Rules | Erik Velldal {Erik Velldal Dblpaexicbi}; Lilja Øvrelid {Lilja Øvrelid Dblpadxghjh}; Stephan Oepen {Stephan Oepen Dblpdgxfehh}
+Combining Manual Rules and Supervised Learning for Hedge Cue and Scope Detection | Marek Rei {Marek Rei Dblpbdgxjcdd}; Ted Briscoe {Ted Briscoe Dblpagxgccc}
+Hedge Detection Using the RelHunter Approach | Eraldo Fernandes {Eraldo Fernandes Dblpcfxhjda}; Carlos Crestana {Carlos Crestana Dblpfhxhjch}; Ruy Milidiú {Ruy Milidiú Dblphixfahj}
+A High-Precision Approach to Detecting Hedges and their Scopes | Halil Kilicoglu {Halil Kilicoglu Dblpjdxecfc}; Sabine Bergler {Sabine Bergler Dblpbxsabinebergler}
+Exploiting Rich Features for Detecting Hedges and their Scope | Xinxin Li {Xinxin Li Dblpbdxcigh}; Jianping Shen {Jianping Shen Dblpjjxbcai}; Xiang Gao {Xiang Gao Dblpbexdiib}; Xuan Wang {Xuan Wang Dblpdexehjjyc}
+Uncertainty Detection as Approximate Max-Margin Sequence Labelling | Oscar Täckström {Oscar Täckström Dblpbhxhjgi}; Sumithra Velupillai {Sumithra Velupillai Dblpicxiadc}; Martin Hassel {Martin Hassel Dblpejxiadc}; Gunnar Eriksson {Gunnar Eriksson Dblpeexeiac}; Hercules Dalianis {Hercules Dalianis Dblpjgxgacc}; Jussi Karlgren {Jussi Karlgren Dblphaxdjab}
+Hedge Detection and Scope Finding by Sequence Labeling with Procedural Feature Selection | Shaodian Zhang {Shaodian Zhang Dblpgexjhgh}; Hai Zhao {Hai Zhao Dblpcfxbbefyb}; Guodong Zhou {Guodong Zhou Dblpecxggcayb}; Bao-Liang Lu {Bao-Liang Lu Dblpajxdbbg}
+Learning to Detect Hedges and their Scope Using CRF | Qi Zhao {Qi Zhao Dblpafxeja}; Chengjie Sun {Chengjie Sun Dblpjcxffij}; Bingquan Liu {Bingquan Liu Dblpddxeiic}; Yong Cheng {Yong Cheng Dblpdexgchg}
+Exploiting Multi-Features to Detect Hedges and their Scope in Biomedical Texts | Huiwei Zhou {Huiwei Zhou Dblpacxhghh}; Xiaoyan Li {Xiaoyan Li Dblpfixgjaa}; Degen Huang {Degen Huang Dblpghxffeh}; Zezhong Li {Zezhong Li Dblpchxbaiie}; Yuansheng Yang {Yuansheng Yang Dblpyxyuanshengyang}
+A Lucene and Maximum Entropy Model Based Hedge Detection System | Lin Chen {Lin Chen Dblpbdxdehjyg}; Barbara Di Eugenio {Barbara Di Eugenio Dblpddxfdie}
+HedgeHunter: A System for Hedge Detection and Uncertainty Classification | David Clausen {David Clausen Dblpbdfxbccj}
+Exploiting CCG Structures with Tree Kernels for Speculation Detection | Liliana Mamani Sánchez {Liliana Mamani Sánchez Dblpbfhxchie}; Baoli Li {Baoli Li Dblplxbaolili}; Carl Vogel {Carl Vogel Dblpfexbjaf}
+Uncertainty Learning Using SVMs and CRFs | Vinodkumar Prabhakaran {Vinodkumar Prabhakaran Dblpgexjcib}
+Features for Detecting Hedge Cues | Nobuyuki Shimizu {Nobuyuki Shimizu Dblpiexcbah}; Hiroshi Nakagawa {Hiroshi Nakagawa Dblphbxcfhb}
+A Simple Ensemble Method for Hedge Identification | Ferenc Szidarovszky {Ferenc Szidarovszky Dblpafxhaec}; Illés Solt {Illés Solt Dblpbexjbje}; Domonkos Tikk {Domonkos Tikk Dblpffxggdc}
+A Baseline Approach for Detecting Sentences Containing Uncertainty | Erik Tjong Kim Sang {Erik F. Tjong Kim Sang Dblpahxcdjj}
+Hedge Classification with Syntactic Dependency Features Based on an Ensemble Classifier | Yi Zheng {Yi Zheng Dblpdjxgbgdyh}; Qifeng Dai {Qifeng Dai Dblpbfhxchgj}; Qiming Luo {Qiming Luo Dblphgxbfca}; Enhong Chen {Enhong Chen Dblpahxcfi}
+@session Talks and panels |
+@invited (Invited Talk) Clueless: Explorations in Unsupervised, Knowledge-Lean Extraction of Lexical-Semantic Information | Lillian Lee {Lillian Lee Dblplxlillianlee}
+@invited (Invited Talk) Bayesian Hidden Markov Models and Extensions | Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}
+@session Organizers |
+@talk Organizing committee | Mirella Lapata {Mirella Lapata Dblpfjxghab} [organizer]; Anoop Sarkar {Anoop Sarkar Dblpsxanoopsarkar} [organizer]; Richárd Farkas {Richárd Farkas Dblpdbxbej} [organizer]; Veronika Vincze {Veronika Vincze Dblpabxgjec} [organizer]; György Szarvas {György Szarvas Dblpdjxgicc} [organizer]; György Móra {György Móra Dblpfexhbcb} [organizer]; János Csirik {János Csirik Dblpcxjcsirik} [organizer]

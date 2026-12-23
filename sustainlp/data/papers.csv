@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,KwikBucks: Correlation Clustering with Cheap-Weak and Expensive-Strong Signals,Sandeep Silwal; Sara Ahmadian; Andrew Nystrom; Andrew Mccallum; Deepak Ramachandran; Mehran Kazemi,,,sustainlp2023.txt
+1,2023,paper,Semantic-Oriented Unlabeled Priming for Large-Scale Language Models,Yanchen Liu; Timo Schick; Hinrich Schütze,,,sustainlp2023.txt
+1,2023,paper,"oBERTa: Improving Sparse Transfer Learning via improved initialization, distillation, and pruning regimes",Daniel Campos; Alexandre Marques; Mark Kurtz; Chengxiang Zhai,,,sustainlp2023.txt
+1,2023,paper,Quick Dense Retrievers Consume KALE: Post Training KullbackLeibler Alignment of Embeddings for Asymmetrical dual encoders,Daniel Campos; Alessandro Magnani; Chengxiang Zhai,,,sustainlp2023.txt
+1,2023,paper,Lessons on Parameter Sharing across Layers in Transformers,Sho Takase; Shun Kiyono,,,sustainlp2023.txt
+1,2023,paper,To Asymmetry and Beyond: Structured Pruning of Sequence to Sequence Models for Improved Inference Efficiency,Daniel Campos; Chengxiang Zhai,,,sustainlp2023.txt
+1,2023,paper,Small is the New Big: Pre-finetuned compact models are better for Asynchronous Active Learning,Dantong Liu; Kaushik Pavani; Sunny Dasgupta,,,sustainlp2023.txt
+1,2023,paper,ADEPT: Adapter-based Efficient Prompt Tuning Approach for Language Models,Aditya Shah; Surendrabikram Thapa; Aneesh Jain; Lifu Huang,,,sustainlp2023.txt
+1,2023,paper,NLU on Data Diets: Dynamic Data Subset Selection for NLP Classification Tasks,Jean-michel Attendu; Jean-philippe Corbeil,,,sustainlp2023.txt
+1,2023,paper,On the Interactions of Structural Constraints and Data Resources for Structured Prediction,Zhisong Zhang; Emma Strubell; Eduard Hovy,,,sustainlp2023.txt
+1,2023,paper,Can we Pretrain a SotA Legal Language Model on a Budget From Scratch?,Joel Niklaus; Daniele Giofre,,,sustainlp2023.txt
+1,2023,paper,Is a Video worth n n Images? A Highly Efficient Approach to Transformer-based Video Question Answering,Chenyang Lyu; Tianbo Ji; Yvette Graham; Jennifer Foster,,,sustainlp2023.txt
+1,2023,paper,How to Unleash the Power of Large Language Models for Few-shot Relation Extraction?,Xin Xu; Yuqi Zhu; Xiaohan Wang; Ningyu Zhang,,,sustainlp2023.txt
+1,2023,paper,Prompting language models improves performance in imbalanced setting,Jay Mohta,,,sustainlp2023.txt
+1,2023,paper,KGQA Without Retraining,Nick Mckenna; Priyanka Sen,,,sustainlp2023.txt
+1,2023,paper,MANER: Mask Augmented Named Entity Recognition for Extreme Low-Resource Languages,Shashank Sonkar; Zichao Wang; Richard Baraniuk,,,sustainlp2023.txt
+1,2023,paper,Efficient and Interpretable Compressive Text Summarisation with Unsupervised Dual-Agent Reinforcement Learning,Peggy Tang; Junbin Gao; Lei Zhang; Zhiyong Wang,,,sustainlp2023.txt
+1,2023,paper,Exploring the Effect of Frequency Resolution in FNet,Gregory Szumel; Ghazal Khalighinejad; Rickard Stureborg; Sam Wiseman,,,sustainlp2023.txt
+1,2023,paper,Towards Adaptable and Interactive Image Captioning with Data Augmentation and Episodic Memory,Aliki Anagnostopoulou; Mareike Hartmann; Daniel Sonntag,,,sustainlp2023.txt
+1,2023,paper,Corpus Complexity Matters in Pretraining Language Models,Ameeta Agrawal; Suresh Singh,,,sustainlp2023.txt
+1,2023,paper,PersonaPKT: Building Personalized Dialogue Agents via Parameter-efficient Knowledge Transfer,Xu Han; Bin Guo; Yoon Jung; Benjamin Yao; Yu Zhang; Xiaohu Liu; Chenlei Guo,,,sustainlp2023.txt
+1,2023,paper,Small Character Models Match Large Word Models for Autocomplete Under Memory Constraints,Ganesh Jawahar; Subhabrata Mukherjee; Debadeepta Dey; Muhammad Abdul-mageed; Laks V.S. Lakshmanan; Caio Mendes; Gustavo De Rosa; Shital Shah,,,sustainlp2023.txt
+1,2023,paper,Query Encoder Distillation via Embedding Alignment is a Strong Baseline Method to Boost Dense Retriever Online Efficiency,Yuxuan Wang; Lyu Hong,,,sustainlp2023.txt
+1,2023,paper,Minimalist Entity Disambiguation for Mid-Resource Languages,Benno Kruit,,,sustainlp2023.txt
+1,2023,session,Organizers,,,,sustainlp2023.txt
+1,2023,talk,Organizing committee,Nafise Sadat Moosavi (organizer); Iryna Gurevych (organizer); Yufang Hou (organizer); Gyuwan Kim (organizer); Young Jin Kim (organizer); Tal Schuster (organizer); Ameeta Agrawal (organizer),Organizers,,sustainlp2023.txt

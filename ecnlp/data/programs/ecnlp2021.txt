@@ -1,0 +1,26 @@
+# ECNLP 2021, held with ACL 2021
+# source: https://aclanthology.org/volumes/2021.ecnlp-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+BERT Goes Shopping: Comparing Distributional Models for Product Representations | Federico Bianchi {Federico Bianchi Dblpbccxiibfyb}; Bingqing Yu {Bingqing Yu Dblpbjcxfjde}; Jacopo Tagliabue {Jacopo Tagliabue Dblphixbbegi}
+Attribute Value Generation from Product Title using Language Models | Kalyani Roy {Kalyani Roy Dblpcefxbidb}; Pawan Goyal {Pawan Goyal Dblphhxcdahyc}; Manish Pandey {Manish Pandey Dblpjcxbdcd}
+ASR Adaptation for E-commerce Chatbots using Cross-Utterance Context and Multi-Task Language Modeling | Ashish Shenoy {Ashish Shenoy Dblpcjxicjj}; Sravan Bodapati {Sravan Bodapati Dblpcddxgddi}; Katrin Kirchhoff {Katrin Kirchhoff Dblpcbxfadb}
+Turn-Level User Satisfaction Estimation in E-commerce Customer Service | Runze Liang {Runze Liang Dblpcdixjadj}; Ryuichi Takanobu {Ryuichi Takanobu Dblpcccxhihf}; Feng-Lin Li {Feng-Lin Li Dblpdbxhgdh}; Ji Zhang {Ji Zhang Dblpigxbjfdybb}; Haiqing Chen {Haiqing Chen Dblpdexgced}; Minlie Huang {Minlie Huang Dblpehxgggi}
+Keyword Augmentation via Generative Methods | Haoran Shi; Zhibiao Rao; Yongning Wu {Yongning Wu Dblpcdjxfjgi}; Zuohua Zhang {Zuohua Zhang Dblpegxgeic}; Chu Wang {Chu Wang Dblpefxbfed}
+Personalized Entity Resolution with Dynamic Heterogeneous KnowledgeGraph Representations | Ying Lin {Ying Lin Dblpcexddjc}; Han Wang {Han Wang Dblpghxbhhb}; Jiangning Chen {Jiangning Chen Dblpccfxhhbj}; Tong Wang {Tong Wang Dblpfbxgifg}; Yue Liu {Yue Liu Dblphexbjdc}; Heng Ji {Heng Ji Dblpgbxceaiyb}; Yang Liu {Yang Liu Dblpfbxdhbaye}; Premkumar Natarajan {Premkumar Natarajan Dblpeaxcdgc}
+A Semi-supervised Multi-task Learning Approach to Classify Customer Contact Intents | Li Dong {Li Dong Dblpifxfaja}; Matthew C. Spencer {Matthew C. Spencer Dblpdexbagfd}; Amir Biagi {Amir Biagi Dblpcjexjfff}
+“Are you calling for the vaporizer you ordered?” Combining Search and Prediction to Identify Orders in Contact Centers | Abinaya K {Abinaya K Dblpdefxhjcd}; Shourya Roy {Shourya Roy Dblpjgxdide}
+Identifying Hijacked Reviews | Monika Daryani {Monika Daryani Dblpcjhxddji}; James Caverlee {James Caverlee Dblpffxdgjh}
+Learning Cross-Task Attribute - Attribute Similarity for Multi-task Attribute-Value Extraction | Mayank Jain {Mayank Jain Dblpidxefe}; Sourangshu Bhattacharya {Sourangshu Bhattacharya Dblpgexgcej}; Harshit Jain {Harshit Jain Dblpgdxjaej}; Karimulla Shaik {Karimulla Shaik Dblpdaaxhhda}; Muthusamy Chelliah {Muthusamy Chelliah Dblphaxddae}
+Unsupervised Class-Specific Abstractive Summarization of Customer Reviews | Thi Nhat Anh Nguyen {Thi Nhat Anh Nguyen Dblpchxheff}; Mingwei Shen; Karen Hovsepian {Karen Hovsepian Dblpicxdjag}
+Scalable Approach for Normalizing E-commerce Text Attributes (SANTA) | Ravi Shankar Mishra {Ravi Shankar Mishra Dblpbjaxebeh}; Kartik Mehta {Kartik Mehta Dblpbbixdidh}; Nikhil Rasiwasia {Nikhil Rasiwasia Dblpicxddf}
+Multimodal Item Categorization Fully Based on Transformer | Lei Chen; Houwei Chou; Yandi Xia {Yandi Xia Dblpbifxfejf}; Hirokazu Miyake {Hirokazu Miyake Dblpcjfxdfae}
+Textual Representations for Crosslingual Information Retrieval | Hang Zhang; Liling Tan {Liling Tan Dblpbbfxfdbh}
+Detect Profane Language in Streaming Services to Protect Young Audiences | Jingxiang Chen {Jingxiang Chen Dblpghxiebe}; Kai Wei {Kai Wei Dblpdgxcgad}; Xiang Hao {Xiang Hao Dblpbjxjhge}
+Exploring Inspiration Sets in a Data Programming Pipeline for Product Moderation | Justine Winkler; Simon Brugman {Simon Brugman Dblpcdcxbfjc}; Bas van Berkel; Martha Larson {Martha Larson Dblphfxbah}
+Enhancing Aspect Extraction for Hindi | Arghya Bhattacharya {Arghya Bhattacharya Dblpcbdxghaa}; Alok Debnath {Alok Debnath Dblpcecxhbci}; Manish Shrivastava {Manish Shrivastava Dblpgfxdiib}
+Combining semantic search and twin product classification for recognition of purchasable items in voice shopping | Dieu-Thu Le {Dieu-Thu Le Dblpcexfdja}; Verena Weber {Verena Weber Dblpdbaxcjic}; Melanie Bradford {Melanie Bradford Dblpchixchhg}
+Improving Factual Consistency of Abstractive Summarization on Customer Feedback | Yang Liu {Yang Liu Dblpfbxdhba}; Yifei Sun {Yifei Sun Dblpchxddij}; Vincent Gao {Vincent Gao Dblpcjgxbjff}
+SupportNet: Neural Networks for Summary Generation and Key Segment Extraction from Technical Support Tickets | Vinayshekhar Bannihatti Kumar {Vinayshekhar Bannihatti Kumar Dblpbjixjijj}; Mohan Yarramsetty; Sharon Sun; Anukul Goel
+Product Review Translation: Parallel Corpus Creation and Robustness towards User-generated Noisy Text | Kamal Kumar Gupta {Kamal Kumar Gupta Dblpcefxifja}; Soumya Chennabasavaraj {Soumya Chennabasavaraj Dblpcjjxgdac}; Nikesh Garera {Nikesh Garera Dblphgxdcc}; Asif Ekbal {Asif Ekbal Dblpbbxdfja}
+@session Organizers |
+@talk Organizing committee | Shervin Malmasi {Shervin Malmasi Dblpbeixefgh} [organizer]; Surya Kallumadi {Surya Kallumadi Dblpajxjhch} [organizer]; Nicola Ueffing {Nicola Ueffing Dblpiixdjdi} [organizer]; Oleg Rokhlenko {Oleg Rokhlenko Dblpdbxfbei} [organizer]; Eugene Agichtein {Eugene Agichtein Dblpcgxbbif} [organizer]; Ido Guy {Ido Guy Dblpegxgfa} [organizer]

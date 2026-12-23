@@ -1,0 +1,32 @@
+# RepL4NLP 2018, held with ACL 2018
+# source: https://aclanthology.org/volumes/W18-30/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Corpus Specificity in LSA and Word2vec: The Role of Out-of-Domain Documents | Edgar Altszyler {Edgar Altszyler Dblpbiixgdbj}; Mariano Sigman {Mariano Sigman Dblphbxjccd}; Diego Fernández Slezak {Diego Fernández Slezak Dblpfcxjfca}
+Hierarchical Convolutional Attention Networks for Text Classification | Shang Gao {Shang Gao Dblpcixedfyi}; Arvind Ramanathan {Arvind Ramanathan Dblpfbxfghf}; Georgia Tourassi {Georgia Tourassi Dblpgjxefab}
+Extrofitting: Enriching Word Representation and its Vector Space with Semantic Lexicons | Hwiyeol Jo {Hwiyeol Jo Dblpbidxgchf}; Stanley Jungkyu Choi {Stanley Jungkyu Choi Dblpcbixggaa}
+Chat Discrimination for Intelligent Conversational Agents with a Hybrid CNN-LMTGRU Network | Dennis Singh Moirangthem {Dennis Singh Moirangthem Dblpbidxgcge}; Minho Lee {Minho Lee Dblpjjxcagjyb}
+Text Completion using Context-Integrated Dependency Parsing | Amr Rekaby Salama {Amr Rekaby Salama Dblpbjcxchdh}; Özge Alaçam {Özge Alaçam Dblpgixhbia}; Wolfgang Menzel {Wolfgang Menzel Dblpmxwolfgangmenzel}
+Quantum-Inspired Complex Word Embedding | Qiuchi Li {Qiuchi Li Dblpbggxdahj}; Sagar Uprety {Sagar Uprety Dblpccaxddjh}; Benyou Wang {Benyou Wang Dblpbgjxbhjd}; Dawei Song {Dawei Song Dblpehxghieyb}
+Natural Language Inference with Definition Embedding Considering Context On the Fly | Kosuke Nishida {Kosuke Nishida Dblpcbixbcgd}; Kyosuke Nishida {Kyosuke Nishida Dblpabxfjgc}; Hisako Asano {Hisako Asano Dblpfdxjcic}; Junji Tomita {Junji Tomita Dblpebxfifh}
+Comparison of Representations of Named Entities for Document Classification | Lidia Pivovarova {Lidia Pivovarova Dblpgexhjci}; Roman Yangarber {Roman Yangarber Dblpfgxefic}
+Speeding up Context-based Sentence Representation Learning with Non-autoregressive Convolutional Decoding | Shuai Tang {Shuai Tang Dblpbcaxbbgg}; Hailin Jin {Hailin Jin Dblphixbac}; Chen Fang {Chen Fang Dblpgaxcfei}; Zhaowen Wang {Zhaowen Wang Dblpeexgahg}; Virginia de Sa {Virginia de Sa Dblpjexegfi}
+Connecting Supervised and Unsupervised Sentence Embeddings | Gil Levi {Gil Levi Dblpbfhxicgc}
+A Hybrid Learning Scheme for Chinese Word Embedding | Wenfan Chen {Wenfan Chen Dblpcdjxcgjh}; Weiguo Sheng {Weiguo Sheng Dblpdgxdegayb}
+Unsupervised Random Walk Sentence Embeddings: A Strong but Simple Baseline | Kawin Ethayarajh {Kawin Ethayarajh Dblpbjixgfea}
+Evaluating Word Embeddings in Multi-label Classification Using Fine-Grained Name Typing | Yadollah Yaghoobzadeh {Yadollah Yaghoobzadeh Dblpbchxabdi}; Katharina Kann {Katharina Kann Dblpbicxbjcd}; Hinrich Schütze {Hinrich Schuetze Dblpsxhinrichschutze}
+Exploiting Common Characters in Chinese and Japanese to Learn Cross-Lingual Word Embeddings via Matrix Factorization | Jilei Wang {Jilei Wang Dblpbigxjhee}; Shiying Luo {Shiying Luo Dblpbiaxgbdh}; Weiyan Shi {Weiyan Shi Dblpcbixfhccyb}; Tao Dai {Tao Dai Dblpfexihfyb}; Shu-Tao Xia {Shu-Tao Xia Dblpdexdbhd}
+WordNet Embeddings | Chakaveh Saedi {Chakaveh Saedi Dblpgdxhhgc}; António Branco {António Branco Dblpfbxbgfe}; João António Rodrigues {João António Rodrigues Dblpbiexiaje}; João Silva {João Silva Dblpfgxdccf}
+Knowledge Graph Embedding with Numeric Attributes of Entities | Yanrong Wu {Yanrong Wu Dblpccdxaaac}; Zhichun Wang {Zhichun Wang Dblpebxecc}
+Injecting Lexical Contrast into Word Vectors by Guiding Vector Space Specialisation | Ivan Vulić {Ivan Vulić Dblphhxjhgi}
+Characters or Morphemes: How to Represent Words? | Ahmet Üstün {Ahmet Üstün Dblpbigxaijg}; Murathan Kurfalı {Murathan Kurfalı Dblpbiexijaf}; Burcu Can {Burcu Can Dblpicxieca}
+Learning Hierarchical Structures On-The-Fly with a Recurrent-Recursive Model for Sequences | Athul Paul Jacob {Athul Paul Jacob Dblpbjcxbccj}; Zhouhan Lin {Zhouhan Lin Dblpbcbxhjbj}; Alessandro Sordoni {Alessandro Sordoni Dblpfhxhgec}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Limitations of Cross-Lingual Learning from Image Search | Mareike Hartmann {Mareike Hartmann Dblpcagxgifj}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Learning Semantic Textual Similarity from Conversations | Yinfei Yang {Yinfei Yang Dblpbbhxeaic}; Steve Yuan {Steve Yuan Dblpcbhxdcdc}; Daniel Cer {Daniel Cer Dblpbgxgegb}; Sheng-yi Kong {Sheng-yi Kong Dblpjfxbcag}; Noah Constant {Noah Constant Dblpcbhxdajb}; Petr Pilar {Petr Pilar Dblpbhixeadc}; Heming Ge {Heming Ge Dblpcbixfheh}; Yun-Hsuan Sung {Yun-Hsuan Sung Dblpjexhicd}; Brian Strope {Brian Strope Dblpbcxhice}; Ray Kurzweil {Ray Kurzweil Dblpghxgjgj}
+Multilingual Seq2seq Training with Similarity Loss for Cross-Lingual Document Classification | Katherine Yu {Katherine Yu Dblpcaixaggd}; Haoran Li {Haoran Li Dblpfaxbaadi}; Barlas Oguz {Barlas Oguz Dblpgjxjijc}
+LSTMs Exploit Linguistic Attributes of Data | Nelson F. Liu {Nelson F. Liu Dblpcadxjbfc}; Omer Levy {Omer Levy Dblpbbhxeigg}; Roy Schwartz {Roy Schwartz Dblpbjxdhgyb}; Chenhao Tan {Chenhao Tan Dblpjfxidbe}; Noah A. Smith {Noah A. Smith Dblpjaxfcae}
+Learning Distributional Token Representations from Visual Features | Samuel Broscheit {Samuel Broscheit Dblpdgxibfd}
+Jointly Embedding Entities and Text with Distant Supervision | Denis Newman-Griffis {Denis Newman-Griffis Dblpcaaxiiaa}; Albert M Lai {Albert M Lai Dblpdjxcccj}; Eric Fosler-Lussier {Eric Fosler-Lussier Dblpiaxgdcg}
+A Sequence-to-Sequence Model for Semantic Role Labeling | Angel Daza {Angel Daza Dblpbifxgiad}; Anette Frank {Anette Frank Dblpicxgfhc}
+Predicting Concreteness and Imageability of Words Within and Across Languages via Word Embeddings | Nikola Ljubešić {Nikola Ljubešić Dblpeaxibfe}; Darja Fišer {Darja Fišer Dblpjfxegbe}; Anita Peti-Stantić {Anita Peti-Stantić Dblpcccxjjcc}
+@session Organizers |
+@talk Organizing committee | Isabelle Augenstein {Isabelle Augenstein Dblpjdxbbece} [organizer]; Kris Cao {Kris Cao Dblpbicxbjjg} [organizer]; He He [organizer]; Felix Hill {Felix Hill Dblpbbgxafaj} [organizer]; Spandana Gella {Spandana Gella Dblpbegxdjgi} [organizer]; Jamie Kiros {Jamie Kiros Dblpcccxjejf} [organizer]; Hongyuan Mei {Hongyuan Mei Dblpbgexffhg} [organizer]; Dipendra Misra {Dipendra Misra Dblpbfgxacec} [organizer]

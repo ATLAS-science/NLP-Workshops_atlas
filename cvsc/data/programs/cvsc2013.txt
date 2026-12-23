@@ -1,0 +1,19 @@
+# CVSC 2013, held with ACL 2013
+# source: https://aclanthology.org/volumes/W13-32/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Vector Space Semantic Parsing: A Framework for Compositional Vector Space Models | Jayant Krishnamurthy {Jayant Krishnamurthy Dblpcjxfhgf}; Tom Mitchell {Tom Mitchell Dblpibxbega}
+Learning from errors: Using vector-based compositional semantics for parse reranking | Phong Le {Phong Le Dblphaxiad}; Willem Zuidema {Willem Zuidema Dblpghxbabg}; Remko Scha {Remko Scha Dblpfaxcfeg}
+A Structured Distributional Semantic Model : Integrating Structure with Semantics | Kartik Goyal {Kartik Goyal Dblpbdgxighg}; Sujay Kumar Jauhar {Sujay Kumar Jauhar Dblpbdgxihdj}; Huiying Li {Huiying Li Dblpcdxedbf}; Mrinmaya Sachan {Mrinmaya Sachan Dblpigxbaeea}; Shashank Srivastava {Shashank Srivastava Dblpbcgxbgbj}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Letter N-Gram-based Input Encoding for Continuous Space Language Models | Henning Sperr {Henning Sperr Dblpccaxdgeh}; Jan Niehues {Jan Niehues Dblpbcaxadgf}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Transducing Sentences to Syntactic Feature Vectors: an Alternative Way to “Parse”? | Fabio Massimo Zanzotto {Fabio Massimo Zanzotto Dblpdcxhjh}; Lorenzo Dell’Arciprete {Lorenzo Dell’Arciprete Dblpcbxibhi}
+General estimation and evaluation of compositional distributional semantic models | Georgiana Dinu {Georgiana Dinu Dblpebxbbji}; Nghia The Pham {Nghia The Pham Dblpbdgxihcd}; Marco Baroni {Marco Baroni Dblpibxdiii}
+Applicative structure in vector space models | Márton Makrai {Márton Makrai Dblpbiexigec}; David Mark Nemeskey {David Mark Nemeskey Dblpihxiecg}; András Kornai {András Kornai Dblpjjxbagg}
+Determining Compositionality of Expresssions Using Various Word Space Models and Methods | Lubomír Krčmář {Lubomír Krčmář Dblpghxbabfe}; Karel Ježek {Karel Ježek Dblpjixgibe}; Pavel Pecina {Pavel Pecina Dblpfjxbafc}
+“Not not bad” is not “bad”: A distributional account of negation | Karl Moritz Hermann {Karl Moritz Hermann Dblpbchxacci}; Edward Grefenstette {Edward Grefenstette Dblpijxjafi}; Phil Blunsom {Phil Blunsom Dblpjgxehaf}
+Towards Dynamic Word Sense Discrimination with Random Indexing | Hans Moen {Hans Moen Dblpfgxifcd}; Erwin Marsi {Erwin Marsi Dblpehxeehc}; Björn Gambäck {Björn Gambäck Dblpffxfadc}
+A Generative Model of Vector Space Semantics | Jacob Andreas {Jacob Andreas Dblpjhxibfe}; Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}
+Aggregating Continuous Word Embeddings for Information Retrieval | Stéphane Clinchant {Stéphane Clinchant Dblpjhxcjba}; Florent Perronnin {Florent Perronnin Dblpfbxbfdh}
+Answer Extraction by Recursive Parse Tree Descent | Christopher Malon {Christopher Malon Dblpchxgbad}; Bing Bai {Bing Bai Dblpfexfcga}
+Recurrent Convolutional Neural Networks for Discourse Compositionality | Nal Kalchbrenner {Nal Kalchbrenner Dblpbdbxghff}; Phil Blunsom {Phil Blunsom Dblpjgxehaf}
+@session Organizers |
+@talk Organizing committee | Alexandre Allauzen {Alexandre Allauzen Dblpfexibgd} [organizer]; Hugo Larochelle {Hugo Larochelle Dblpigxdigc} [organizer]; Christopher Manning {Christopher D. Manning Dblpmxchristopherdmanning} [organizer]; Richard Socher {Richard Socher Dblphjxbci} [organizer]

@@ -1,0 +1,24 @@
+# Settings of the SIGHAN atlas. It has no repository of its own: it lives in
+# the folder sighan/ of the atlas of natural language processing workshops, and its page is docs/sighan/
+# (build: ATLAS_SUB=sighan). Made by tools/import_workshops.py.
+id: sighan
+short: "SIGHAN (Chinese Language Processing)"
+name: "SIGHAN Workshop on Chinese Language Processing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NLP-Workshops_atlas
+site: https://atlas-science.github.io/NLP-Workshops_atlas/sighan/
+intro: >-
+  Every circle is a person who took part in SIGHAN (SIGHAN Workshop on Chinese Language Processing).
+  It is about programs for Chinese, for example cutting a line of characters into words.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2000, 2003-2004, 2006, 2015, 2024), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 2000, 2003-2004 (the ACL Anthology does not name them), and the workshops held with other conferences than ACL.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

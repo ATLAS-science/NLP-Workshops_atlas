@@ -1,0 +1,14 @@
+# All Frontiers in Corpus Annotation workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2005, dates: "June 25-30, 2005", place: "Ann Arbor, MI, USA", web: "https://aclanthology.org/volumes/W05-3/", program: "corpusfront2005.txt", checked: true, host: acl}
+- {n: 2, year: 2006, dates: "July 17-21, 2006", place: "Sydney, Australia", web: "https://aclanthology.org/volumes/W06-6/", program: "corpusfront2006.txt", checked: true, host: acl}

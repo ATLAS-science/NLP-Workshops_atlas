@@ -1,0 +1,23 @@
+# LChange 2024, held with ACL 2024
+# source: https://aclanthology.org/volumes/2024.lchange-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Invited paper: Computer-Assisted Language Comparison with EDICTOR 3 | Johann-Mattis List {Johann-Mattis List Dblpijxihfe}; Kellen van Dam {Kellen van Dam Dblpeabxfjgf}
+Exploring Diachronic and Diatopic Changes in Dialect Continua: Tasks, Datasets and Challenges | Melis Çelikkol {Melis Çelikkol Dblpdicxfbef}; Lydia Körber {Lydia Körber Dblpdicxfdih}; Wei Zhao {Wei Zhao Dblpbibxcifc}
+Similarity-Based Cluster Merging for Semantic Change Modeling | Christopher Brückner {Christopher Brückner Dblpdgjxcjhg}; Leixin Zhang {Leixin Zhang Dblpcjbxjade}; Pavel Pecina {Pavel Pecina Dblpfjxbafc}
+Historical Ink: Semantic Shift Detection for 19th Century Spanish | Tony Montes {Tony Montes Dblpdidxgjgc}; Laura Manrique-Gómez {Laura Manrique-Gómez Dblpdidxhede}; Rubén Manrique {Rubén Manrique Dblpcaexdgfc}
+Presence or Absence: Are Unknown Word Usages in Dictionaries? | Xianghe Ma {Xianghe Ma Dblpdfhxchgd}; Dominik Schlechtweg {Dominik Schlechtweg Dblpbiexijhb}; Wei Zhao {Wei Zhao Dblpbibxcifcydd}
+Towards a GoldenHymns Dataset for Studying Diachronic Trends in 19th Century Danish Religious Hymns | Ea Lindhardt Overgaard {Ea Lindhardt Overgaard Dblpdigxjfai}; Pascale Feldkamp {Pascale Feldkamp Dblpdehxgbai}; Yuri Bizzoni {Yuri Bizzoni Dblpbegxeaei}
+A Feature-Based Approach to Annotate the Syntax of Ancient Chinese | Chenrong Zhao {Chenrong Zhao Dblpedfxgiff}
+AXOLOTL’24 Shared Task on Multilingual Explainable Semantic Change Modeling | Mariia Fedorova {Mariia Fedorova Dblpdffxbbih}; Timothee Mickus {Timothee Mickus Dblpcfexbcdg}; Niko Partanen {Niko Partanen Dblpcbjxfgfb}; Janine Siewert {Janine Siewert Dblpcidxebjh}; Elena Spaziani {Elena Spaziani Dblpdgdxjdib}; Andrey Kutuzov {Andrey Kutuzov Dblpfexedih}
+Improving Word Usage Graphs with Edge Induction | Bill Noble {Bill Noble Dblpbcixdigh}; Francesco Periti {Francesco Periti Dblpdaexjjjd}; Nina Tahmasebi {Nina Tahmasebi Dblpibxhfbd}
+Towards a Complete Solution to Lexical Semantic Change: an Extension to Multiple Time Periods and Diachronic Word Sense Induction | Francesco Periti {Francesco Periti Dblpdaexjjjd}; Nina Tahmasebi {Nina Tahmasebi Dblpibxhfbd}
+TartuNLP @ AXOLOTL-24: Leveraging Classifier Output for New Sense Detection in Lexical Semantics | Aleksei Dorkin {Aleksei Dorkin Dblpdehxgddf}; Kairit Sirts {Kairit Sirts Dblpbbgxaefa}
+EtymoLink: A Structured English Etymology Dataset | Yuan Gao {Yuan Gao Dblphgxcefcyfi}; Weiwei Sun {Weiwei Sun Dblpgdxgfgg}
+Complexity and Indecision: A Proof-of-Concept Exploration of Lexical Complexity and Lexical Semantic Change | David Alfter {David Alfter Dblpbgixaedh}
+Can political dogwhistles be predicted by distributional methods for analysis of lexical semantic change? | Max Boholm {Max Boholm Dblpdacxcfcc}; Björn Rönnerstrand {Björn Rönnerstrand Dblpecixidgh}; Ellen Breitholtz {Ellen Breitholtz Dblpcdexeebh}; Robin Cooper {Robin Cooper Dblpjixcgi}; Elina Lindgren {Elina Lindgren Dblpecixicfb}; Gregor Rettenegger {Gregor Rettenegger Dblpecixibji}; Asad Sayeed {Asad Sayeed Dblpecixifbd}
+Towards an Onomasiological Study of Lexical Semantic Change Through the Induction of Concepts | Bastien Liétard {Bastien Liétard Dblpdacxadji}; Mikaela Keller {Mikaela Keller Dblpbexeheg}; Pascal Denis {Pascal Denis Dblpbixeahi}
+Deep-change at AXOLOTL-24: Orchestrating WSD and WSI Models for Semantic Change Modeling | Denis Kokosinskii {Denis Kokosinskii Dblpdhfxhfji}; Mikhail Kuklin {Mikhail Kuklin Dblpdifxdgdf}; Nikolay Arefyev {Nikolay Arefyev Dblpbjfxbaia}
+Exploring Sound Change Over Time: A Review of Computational and Human Perception | Siqi He {Siqi He Dblpciaxdhei}; Wei Zhao {Wei Zhao Dblpbibxcifc}
+A Few-shot Learning Approach for Lexical Semantic Change Detection Using GPT-4 | Zhengfei Ren {Zhengfei Ren Dblpedfxgdgj}; Annalina Caputo {Annalina Caputo Dblpdaxcbe}; Gareth Jones {Gareth Jones Dblpibxeafa}
+@session Organizers |
+@talk Organizing committee | Nina Tahmasebi {Nina Tahmasebi Dblpibxhfbd} [organizer]; Syrielle Montariol {Syrielle Montariol Dblpcefxcgbi} [organizer]; Andrey Kutuzov {Andrey Kutuzov Dblpfexedih} [organizer]; David Alfter {David Alfter Dblpbgixaedh} [organizer]; Francesco Periti {Francesco Periti Dblpdaexjjjd} [organizer]; Pierluigi Cassotti {Pierluigi Cassotti Dblpcajxcjie} [organizer]; Netta Huebscher {Netta Huebscher Dblpedfxgeea} [organizer]

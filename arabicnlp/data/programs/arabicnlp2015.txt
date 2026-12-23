@@ -1,0 +1,29 @@
+# ArabicNLP 2015, held with ACL 2015
+# source: https://aclanthology.org/volumes/W15-32/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Classifying Arab Names Geographically | Hamdy Mubarak {Hamdy Mubarak Dblpbegxeada}; Kareem Darwish {Kareem Darwish Dblpbdxfjbd}
+Deep Learning Models for Sentiment Analysis in Arabic | Ahmad Al Sallab {Ahmad Al Sallab Dblpccxbbdfc}; Hazem Hajj {Hazem Hajj Dblpiexicdh}; Gilbert Badaro {Gilbert Badaro Dblpbddxejab}; Ramy Baly {Ramy Baly Dblpbihxhdcg}; Wassim El Hajj {Wassim El-Hajj Dblpiexhcdc}; Khaled Bashir Shaban {Khaled Shaban Dblpcaxidf}
+A Light Lexicon-based Mobile Application for Sentiment Mining of Arabic Tweets | Gilbert Badaro {Gilbert Badaro Dblpbddxejab}; Ramy Baly {Ramy Baly Dblpbihxhdcg}; Rana Akel {Rana Akel Dblpcbcxfibc}; Linda Fayad {Linda Fayad Dblpcbcxfhch}; Jeffrey Khairallah {Jeffrey Khairallah Dblpcbcxfijj}; Hazem Hajj {Hazem Hajj Dblpiexicdh}; Khaled Shaban {Khaled Shaban Dblpcaxidf}; Wassim El-Hajj {Wassim El-Hajj Dblpiexhcdc}
+The Second QALB Shared Task on Automatic Text Correction for Arabic | Alla Rozovskaya {Alla Rozovskaya Dblpabxcaea}; Houda Bouamor {Houda Bouamor Dblpdixhbdf}; Nizar Habash {Nizar Habash Dblpdexbjji}; Wajdi Zaghouani {Wajdi Zaghouani Dblpdaxfgei}; Ossama Obeid {Ossama Obeid Dblpbegxdjaj}; Behrang Mohit {Behrang Mohit Dblpcjxdjhf}
+Natural Language Processing for Dialectical Arabic: A Survey | Abdulhadi Shoufan {Abdulhadi Shoufan Dblpccxdgjg}; Sumaya Alameri {Sumaya Alameri Dblpcbcxfjeb}
+DIWAN: A Dialectal Word Annotation Tool for Arabic | Faisal Al-Shargi {Faisal Alshargi Dblpbiexjaac}; Owen Rambow {Owen Rambow Dblpffxbdda}
+POS-tagging of Tunisian Dialect Using Standard Arabic Resources and Tools | Ahmed Hamdi {Ahmed Hamdi Dblpbbfxgdgi}; Alexis Nasr {Alexis Nasr Dblpfexdecb}; Nizar Habash {Nizar Habash Dblpdexbjji}; Núria Gala {Núria Gala Dblpfbxibfh}
+A Conventional Orthography for Algerian Arabic | Houda Saadane {Houda Saadane Dblpbfexicdg}; Nizar Habash {Nizar Habash Dblpdexbjji}
+A Pilot Study on Arabic Multi-Genre Corpus Diacritization | Houda Bouamor {Houda Bouamor Dblpdixhbdf}; Wajdi Zaghouani {Wajdi Zaghouani Dblpdaxfgei}; Mona Diab {Mona Diab Dblpbfxedaf}; Ossama Obeid {Ossama Obeid Dblpbegxdjaj}; Kemal Oflazer {Kemal Oflazer Dblpjfxbdee}; Mahmoud Ghoneim {Mahmoud Ghoneim Dblpbfexiche}; Abdelati Hawwari {Abdelati Hawwari Dblpbegxeeai}
+Annotating Targets of Opinions in Arabic using Crowdsourcing | Noura Farra {Noura Farra Dblpiaxjace}; Kathy McKeown {Kathy McKeown Dblpmxkathleenmckeown}; Nizar Habash {Nizar Habash Dblpdexbjji}
+Best Practices for Crowdsourcing Dialectal Arabic Speech Transcription | Samantha Wray {Samantha Wray Dblpbhdxgfgd}; Hamdy Mubarak {Hamdy Mubarak Dblpbegxeada}; Ahmed Ali {Ahmed Ali Dblpccxbcbhyc}
+Joint Arabic Segmentation and Part-Of-Speech Tagging | Shabib AlGahtani {Shabib AlGahtani Dblpcbcxfjbj}; John McNaught {John McNaught Dblpaexgace}
+Multi-Reference Evaluation for Dialectal Speech Recognition System: A Study for Egyptian ASR | Ahmed Ali {Ahmed Ali Dblpccxbcbhyc}; Walid Magdy {Walid Magdy Dblpfgxbjaj}; Steve Renals {Steve Renals Dblpddxdhjc}
+Arib@QALB-2015 Shared Task: A Hybrid Cascade Model for Arabic Spelling Error Detection and Correction | Nouf AlShenaifi {Nouf AlShenaifi Dblpbiexigee}; Rehab AlNefie {Rehab AlNefie Dblpcbcxfiha}; Maha Al-Yahya {Maha Al-Yahya Dblpddxehaf}; Hend Al-Khalifa {Hend Al-Khalifa Dblpcdxcgbf}
+CUFE@QALB-2015 Shared Task: Arabic Error Correction System | Michael Nawar {Michael Nawar Dblpcbcxfhfb}
+GWU-HASP-2015@QALB-2015 Shared Task: Priming Spelling Candidates with Probability | Mohammed Attia {Mohammed Attia Dblpfjxibfd}; Mohamed Al-Badrashiny {Mohamed Al-Badrashiny Dblpedxgbbe}; Mona Diab {Mona Diab Dblpbfxedaf}
+QCMUQ@QALB-2015 Shared Task: Combining Character level MT and Error-tolerant Finite-State Recognition for Arabic Spelling Correction | Houda Bouamor {Houda Bouamor Dblpdixhbdf}; Hassan Sajjad {Hassan Sajjad Dblphdxfjdi}; Nadir Durrani {Nadir Durrani Dblpfexjabc}; Kemal Oflazer {Kemal Oflazer Dblpjfxbdee}
+QCRI@QALB-2015 Shared Task: Correction of Arabic Text for Native and Non-Native Speakers’ Errors | Hamdy Mubarak {Hamdy Mubarak Dblpbegxeada}; Kareem Darwish {Kareem Darwish Dblpbdxfjbd}; Ahmed Abdelali {Ahmed Abdelali Dblpeixfgdg}
+SAHSOH@QALB-2015 Shared Task: A Rule-Based Correction Method of Common Arabic Native and Non-Native Speakers’ Errors | Wajdi Zaghouani {Wajdi Zaghouani Dblpdaxfgei}; Taha Zerrouki {Taha Zerrouki Dblpcbcxfifi}; Amar Balla {Amar Balla Dblpjjxdefg}
+TECHLIMED@QALB-Shared Task 2015: a hybrid Arabic Error Correction System | Djamel Mostefa {Djamel Mostefa Dblpbaxgchi}; Jaber Abualasal {Jaber Abualasal Dblpcbcxfjfb}; Omar Asbayou {Omar Asbayou Dblpcbcxfjed}; Mahmoud Gzawi {Mahmoud Gzawi Dblpcbcxfjcg}; Ramzi Abbes {Ramzi Abbes Dblpcbcxficb}
+UMMU@QALB-2015 Shared Task: Character and Word level SMT pipeline for Automatic Error Correction of Arabic Text | Fethi Bougares {Fethi Bougares Dblphfxjcdc}; Houda Bouamor {Houda Bouamor Dblpdixhbdf}
+Robust Part-of-speech Tagging of Arabic Text | Hanan Aldarmaki {Hanan Aldarmaki Dblpbigxhbji}; Mona Diab {Mona Diab Dblpbfxedaf}
+Answer Selection in Arabic Community Question Answering: A Feature-Rich Approach | Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf}; Alberto Barrón-Cedeño {Alberto Barrón-Cedeño Dblpeaxddid}; Hamdy Mubarak {Hamdy Mubarak Dblpbegxeada}
+EDRAK: Entity-Centric Data Resource for Arabic Knowledge | Mohamed H. Gad-Elrab {Mohamed H. Gad-Elrab Dblpbhaxcgjd}; Mohamed Amir Yosef {Mohamed Amir Yosef Dblpijxiadf}; Gerhard Weikum {Gerhard Weikum Dblpwxgerhardweikum}
+@session Organizers |
+@talk Organizing committee | Nizar Habash {Nizar Habash Dblpdexbjji} [organizer]; Stephan Vogel {Stephan Vogel Dblpbbxeaib} [organizer]; Kareem Darwish {Kareem Darwish Dblpbdxfjbd} [organizer]

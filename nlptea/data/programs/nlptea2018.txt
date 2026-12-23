@@ -1,0 +1,35 @@
+# NLP-TEA 2018, held with ACL 2018
+# source: https://aclanthology.org/volumes/W18-37/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Generating Questions for Reading Comprehension using Coherence Relations | Takshak Desai {Takshak Desai Dblpccdxccfj}; Parag Dakle {Parag Dakle Dblpccdxccee}; Dan Moldovan {Dan Moldovan Dblpmxdanimoldovan}
+Syntactic and Lexical Approaches to Reading Comprehension | Henry Lin {Henry Lin Dblpbgxcebj}
+Feature Optimization for Predicting Readability of Arabic L1 and L2 | Hind Saddiki {Hind Saddiki Dblpbedxbeid}; Nizar Habash {Nizar Habash Dblpdexbjji}; Violetta Cavalli-Sforza {Violetta Cavalli-Sforza Dblpihxbhbc}; Muhamed Al Khalil {Muhamed Al Khalil Dblpbiexigdg}
+A Tutorial Markov Analysis of Effective Human Tutorial Sessions | Nabin Maharjan {Nabin Maharjan Dblpbgaxjhbb}; Vasile Rus {Vasile Rus Dblphexgehi}
+Thank “Goodness”! A Way to Measure Style in Student Essays | Sandeep Mathias {Sandeep Mathias Dblpcbjxfcei}; Pushpak Bhattacharyya {Pushpak Bhattacharyya Dblppxpushpakbhattacharyya}
+Overview of NLPTEA-2018 Share Task Chinese Grammatical Error Diagnosis | Gaoqi Rao {Gaoqi Rao Dblpbcdxdgcf}; Qi Gong {Qi Gong Dblpfdxdefe}; Baolin Zhang {Baolin Zhang Dblpfdxdihh}; Endong Xun {Endong Xun Dblpfhxcffd}
+Chinese Grammatical Error Diagnosis using Statistical and Prior Knowledge driven Features with Probabilistic Ensemble Enhancement | Ruiji Fu {Ruiji Fu Dblpbchxhfga}; Zhengqi Pei {Zhengqi Pei Dblpccdxccjg}; Jiefu Gong {Jiefu Gong Dblpccdxcehd}; Wei Song {Wei Song Dblpgcxbfdjyba}; Dechuan Teng {Dechuan Teng Dblpcaexbcbi}; Wanxiang Che {Wanxiang Che Dblpjixegea}; Shijin Wang {Shijin Wang Dblphexfhfayb}; Guoping Hu {Guoping Hu Dblpfjxfdae}; Ting Liu {Ting Liu Dblpfcxfbfayb}
+A Hybrid System for Chinese Grammatical Error Diagnosis and Correction | Chen Li {Chen Li Dblpbgexdcje}; Junpei Zhou {Junpei Zhou Dblpcagxgcdi}; Zuyi Bao {Zuyi Bao Dblpcbbxjegg}; Hengyou Liu {Hengyou Liu Dblpccdxccjc}; Guangwei Xu {Guangwei Xu Dblpbbjxdfgj}; Linlin Li {Linlin Li Dblpchxbcigyb}
+Ling@CASS Solution to the NLP-TEA CGED Shared Task 2018 | Qinan Hu {Qinan Hu Dblpidxchbf}; Yongwei Zhang {Yongwei Zhang Dblphixeeaj}; Fang Liu {Fang Liu Dblpghxfiah}; Yueguo Gu {Yueguo Gu Dblpbjgxfhfg}
+Chinese Grammatical Error Diagnosis Based on Policy Gradient LSTM Model | Changliang Li {Changliang Li Dblpbeexgiac}; Ji Qi {Ji Qi Dblpffxcafa}
+The Importance of Recommender and Feedback Features in a Pronunciation Learning Aid | Dzikri Fudholi {Dzikri Fudholi Dblpccdxcchj}; Hanna Suominen {Hanna Suominen Dblpcixdagh}
+Selecting NLP Techniques to Evaluate Learning Design Objectives in Collaborative Multi-perspective Elaboration Activities | Aneesha Bakharia {Aneesha Bakharia Dblpddxhbjb}
+Augmenting Textual Qualitative Features in Deep Convolution Recurrent Neural Network for Automatic Essay Scoring | Tirthankar Dasgupta {Tirthankar Dasgupta Dblphcxdg}; Abir Naskar {Abir Naskar Dblpbigxefac}; Lipika Dey {Lipika Dey Dblpajxdhdh}; Rupsa Saha {Rupsa Saha Dblpbjbxgaja}
+Joint learning of frequency and word embeddings for multilingual readability assessment | Dieu-Thu Le {Dieu-Thu Le Dblpcexfdja}; Cam-Tu Nguyen {Cam-Tu Nguyen Dblpbexfahj}; Xiaoliang Wang {Xiaoliang Wang Dblpacxdefayb}
+MULLE: A grammar-based Latin language learning tool to supplement the classroom setting | Herbert Lange {Herbert Lange Dblpbfgxdbca}; Peter Ljunglöf {Peter Ljunglöf Dblpdgxgab}
+Textual Features Indicative of Writing Proficiency in Elementary School Spanish Documents | Gemma Bel-Enguix {Gemma Bel-Enguix Dblpgfxbddb}; Diana Dueñas Chávez {Diana Dueñas Chávez Dblpccdxcfca}; Arturo Curiel Díaz {Arturo Curiel Díaz Dblpbdgxihab}
+Assessment of an Index for Measuring Pronunciation Difficulty | Katsunori Kotani {Katsunori Kotani Dblphcxdfgh}; Takehiko Yoshimi {Takehiko Yoshimi Dblpcexeahj}
+A Short Answer Grading System in Chinese by Support Vector Approach | Shih-Hung Wu {Shih-Hung Wu Dblpidxefbc}; Wen-Feng Shih {Wen-Feng Shih Dblpbjexfdag}
+From Fidelity to Fluency: Natural Language Processing for Translator Training | Oi Yee Kwong {Oi Yee Kwong Dblpfbxfbj}
+Countering Position Bias in Instructor Interventions in MOOC Discussion Forums | Muthu Kumar Chandrasekaran {Muthu Kumar Chandrasekaran Dblpbdcxfdej}; Min-Yen Kan {Min-Yen Kan Dblpkxminyenkan}
+Measuring Beginner Friendliness of Japanese Web Pages explaining Academic Concepts by Integrating Neural Image Feature and Text Features | Hayato Shiokawa {Hayato Shiokawa Dblpccdxccig}; Kota Kawaguchi {Kota Kawaguchi Dblpccdxceia}; Bingcai Han {Bingcai Han Dblpccdxbdha}; Takehito Utsuro {Takehito Utsuro Dblpfcxeijb}; Yasuhide Kawada {Yasuhide Kawada Dblpcbxceca}; Masaharu Yoshioka {Masaharu Yoshioka Dblpiixfjfb}; Noriko Kando {Noriko Kando Dblpeaxejgi}
+Learning to Automatically Generate Fill-In-The-Blank Quizzes | Edison Marrese-Taylor {Edison Marrese-Taylor Dblpbdhxgijj}; Ai Nakajima {Ai Nakajima Dblpbdbxjegb}; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}; Ono Yuichi {Ono Yuichi Dblpghxigah}
+Multilingual Short Text Responses Clustering for Mobile Educational Activities: a Preliminary Exploration | Yuen-Hsien Tseng {Yuen-Hsien Tseng Dblpiexfbee}; Lung-Hao Lee {Lung-Hao Lee Dblpcixdeff}; Yu-Ta Chien {Yu-Ta Chien Dblpbcdxcacj}; Chun-Yen Chang {Chun-Yen Chang Dblphcxifiyb}; Tsung-Yen Li {Tsung-Yen Li Dblpccdxcfbd}
+Chinese Grammatical Error Diagnosis Based on CRF and LSTM-CRF model | Yujie Zhou {Yujie Zhou Dblpidxeagd}; Yinan Shao {Yinan Shao Dblpcahxeidg}; Yong Zhou {Yong Zhou Dblpjaxfidg}
+Contextualized Character Representation for Chinese Grammatical Error Diagnosis | Jianbo Zhao {Jianbo Zhao Dblpfjxjaicyc}; Si Li {Si Li Dblpfexggadyb}; Zhiqing Lin {Zhiqing Lin Dblpacxhhda}
+CMMC-BDRC Solution to the NLP-TEA-2018 Chinese Grammatical Error Diagnosis Task | Yongwei Zhang {Yongwei Zhang Dblphixeeaj}; Qinan Hu {Qinan Hu Dblpidxchbf}; Fang Liu {Fang Liu Dblpghxfiah}; Yueguo Gu {Yueguo Gu Dblpbjgxfhfg}
+Detecting Simultaneously Chinese Grammar Errors Based on a BiLSTM-CRF Model | Yajun Liu {Yajun Liu Dblpiixcida}; Hongying Zan {Hongying Zan Dblpagxeeb}; Mengjie Zhong {Mengjie Zhong Dblpccdxcdgd}; Hongchao Ma {Hongchao Ma Dblpfaxfifd}
+A Hybrid Approach Combining Statistical Knowledge with Conditional Random Fields for Chinese Grammatical Error Detection | Yiyi Wang {Yiyi Wang Dblpbdcxgiej}; Chilin Shih {Chilin Shih Dblpjfxebji}
+CYUT-III Team Chinese Grammatical Error Diagnosis System Report in NLPTEA-2018 CGED Shared Task | Shih-Hung Wu {Shih-Hung Wu Dblpidxefbc}; Jun-Wei Wang {Jun-Wei Wang Dblpccdxcehc}; Liang-Pu Chen {Liang-Pu Chen Dblpcgxbafai}; Ping-Che Yang {Ping-Che Yang Dblpghxbacjf}
+Detecting Grammatical Errors in the NTOU CGED System by Identifying Frequent Subsentences | Chuan-Jie Lin {Chuan-Jie Lin Dblpfbxciii}; Shao-Heng Chen {Shao-Heng Chen Dblpbjbxjehe}
+@session Organizers |
+@talk Organizing committee | Yuen-Hsien Tseng {Yuen-Hsien Tseng Dblpiexfbee} [organizer]; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda} [organizer]; Vincent Ng {Vincent Ng Dblpghxdbec} [organizer]; Mamoru Komachi {Mamoru Komachi Dblpiixcedd} [organizer]

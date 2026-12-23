@@ -1,0 +1,20 @@
+# SSST 2011, held with ACL 2011
+# source: https://aclanthology.org/volumes/W11-10/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Automatic Projection of Semantic Structures: an Application to Pairwise Translation Ranking | Daniele Pighin {Daniele Pighin Dblphdxgidj}; Lluís Màrquez {Lluís Màrquez Dblpgcxd}
+Structured vs. Flat Semantic Role Representations for Machine Translation Evaluation | Chi-kiu Lo {Chi-kiu Lo Dblpjcxibfh}; Dekai Wu {Dekai Wu Dblpgixdeif}
+Semantic Mapping Using Automatic Word Alignment and Semantic Role Labeling | Shumin Wu {Shumin Wu Dblpaexdfb}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+Incorporating Source-Language Paraphrases into Phrase-Based SMT with Confusion Networks | Jie Jiang {Jie Jiang Dblpdcxhabiyc}; Jinhua Du {Jinhua Du Dblpgbxcbbc}; Andy Way {Andy Way Dblpgjxfeda}
+Multi-Word Unit Dependency Forest-based Translation Rule Extraction | Hwidong Na {Hwidong Na Dblphcxbaejb}; Jong-Hyeok Lee {Jong-Hyeok Lee Dblpefxid}
+An Evaluation and Possible Improvement Path for Current SMT Behavior on Ambiguous Nouns | Els Lefever {Els Lefever Dblphaxeg}; Véronique Hoste {Véronique Hoste Dblphxveroniquehoste}
+Improving Reordering for Statistical Machine Translation with Smoothed Priors and Syntactic Features | Bing Xiang {Bing Xiang Dblpicxfefg}; Niyu Ge {Niyu Ge Dblpdgxfjea}; Abraham Ittycheriah {Abe Ittycheriah Dblphcxdhjc}
+Reestimation of Reified Rules in Semiring Parsing and Biparsing | Markus Saers {Markus Saers Dblpdixibfb}; Dekai Wu {Dekai Wu Dblpgixdeif}
+A Dependency Based Statistical Translation Model | Giuseppe Attardi {Giuseppe Attardi Dblpaxgattardi}; Atanas Chanev {Atanas Chanev Dblpaaxfibe}; Antonio Valerio Miceli Barone {Antonio Valerio Miceli Barone Dblpbggxbhbg}
+Improving MT Word Alignment Using Aligned Multi-Stage Parses | Adam Meyers {Adam Meyers Dblpjexhfba}; Michiko Kosaka {Michiko Kosaka Dblpifxeahb}; Shasha Liao {Shasha Liao Dblpjfxfjcf}; Nianwen Xue {Nianwen Xue Dblpabxcjdd}
+Automatic Category Label Coarsening for Syntax-Based Machine Translation | Greg Hanneman {Greg Hanneman Dblpbdgxjchj}; Alon Lavie {Alon Lavie Dblpgexcdgj}
+Utilizing Target-Side Semantic Role Labels to Assist Hierarchical Phrase-based Machine Translation | Qin Gao {Qin Gao Dblpibxggca}; Stephan Vogel {Stephan Vogel Dblpbbxeaib}
+Combining statistical and semantic approaches to the translation of ontologies and taxonomies | John McCrae {John McCrae Dblpiaxhbai}; Mauricio Espinoza {Mauricio Espinoza Dblpdfxgdjf}; Elena Montiel-Ponsoda {Elena Montiel-Ponsoda Dblpfixgghj}; Guadalupe Aguado-de-Cea {Guadalupe Aguado-de-Cea Dblpjixeccd}; Philipp Cimiano {Philipp Cimiano Dblpbcxbjid}
+A Semantic Feature for Statistical Machine Translation | Rafael E. Banchs {Rafael E. Banchs Dblpdaxcfaa}; Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}
+A General-Purpose Rule Extractor for SCFG-Based Machine Translation | Greg Hanneman {Greg Hanneman Dblpbdgxjchj}; Michelle Burroughs {Michelle Burroughs Dblpehxigic}; Alon Lavie {Alon Lavie Dblpgexcdgj}
+@session Organizers |
+@talk Organizing committee | Dekai Wu {Dekai Wu Dblpgixdeif} [organizer]; Marianna Apidianaki {Marianna Apidianaki Dblpfdxbhbc} [organizer]; Marine Carpuat {Marine Carpuat Dblphbxbich} [organizer]; Lucia Specia {Lucia Specia Dblpcdxcjaa} [organizer]

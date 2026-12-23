@@ -1,0 +1,228 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Cats Rule and Dogs Drool!: Classifying Stance in Online Debate,Pranav Anand; Marilyn Walker; Rob Abbott; Jean E. Fox Tree; Robeson Bowmani; Michael Minor,,,wassa2011.txt
+1,2011,paper,A verb lexicon model for deep sentiment analysis and opinion mining applications,Isa Maks; Piek Vossen,,,wassa2011.txt
+1,2011,paper,Experiments with a Differential Semantics Annotation for WordNet 3.0,Dan Tufiş; Dan Ştefănescu,,,wassa2011.txt
+1,2011,paper,Creating Sentiment Dictionaries via Triangulation,Josef Steinberger; Polina Lenkova; Mohamed Ebrahim; Maud Ehrmann; Ali Hurriyetoglu; Mijail Kabadjov; Ralf Steinberger; Hristo Tanev; Vanni Zavarella; Silvia Vázquez,,,wassa2011.txt
+1,2011,paper,Generating Semantic Orientation Lexicon using Large Data and Thesaurus,Amit Goyal; Hal Daumé,,,wassa2011.txt
+1,2011,paper,Developing Robust Models for Favourability Analysis,Daoud Clarke; Peter Lane; Paul Hender,,,wassa2011.txt
+1,2011,paper,Detecting Implicit Expressions of Sentiment in Text Based on Commonsense Knowledge,Alexandra Balahur; Jesús M. Hermida; Andres Montoyo,,,wassa2011.txt
+1,2011,paper,A Link to the Past: Constructing Historical Social Networks,Matje van de Camp; Antal van den Bosch,,,wassa2011.txt
+1,2011,paper,Tracking Sentiment in Mail: How Genders Differ on Emotional Axes,Saif Mohammad; Tony Yang,,,wassa2011.txt
+1,2011,paper,Developing Japanese WordNet Affect for Analyzing Emotions,Yoshimitsu Torii; Dipankar Das; Sivaji Bandyopadhyay; Manabu Okumura,,,wassa2011.txt
+1,2011,paper,Improving a Method for Quantifying Readers’ Impressions of News Articles with a Regression Equation,Tadahiko Kumamoto; Yukiko Kawai; Katsumi Tanaka,,,wassa2011.txt
+1,2011,paper,Feature Selection for Sentiment Analysis Based on Content and Syntax Models,Adnan Duric; Fei Song,,,wassa2011.txt
+1,2011,paper,Automatic Emotion Classification for Interpersonal Communication,Frederik Vaassen; Walter Daelemans,,,wassa2011.txt
+1,2011,paper,Automatic Sentiment Classification of Product Reviews Using Maximal Phrases Based Analysis,Maria Tchalakova; Dale Gerdemann; Detmar Meurers,,,wassa2011.txt
+1,2011,paper,Mining Subjective Knowledge from Customer Reviews: A Specific Case of Irony Detection,Antonio Reyes; Paolo Rosso,,,wassa2011.txt
+1,2011,paper,Automatic Expansion of Feature-Level Opinion Lexicons,Fermín L. Cruz; José A. Troyano; F. Javier Ortega; Fernando Enríquez,,,wassa2011.txt
+1,2011,paper,Robust Sense-based Sentiment Classification,Balamurali AR; Aditya Joshi; Pushpak Bhattacharyya,,,wassa2011.txt
+1,2011,paper,Sentiment Classification Using Semantic Features Extracted from WordNet-based Resources,Yoan Gutiérrez; Sonia Vázquez; Andres Montoyo,,,wassa2011.txt
+1,2011,paper,On the Difficulty of Clustering Microblog Texts for Online Reputation Management,Fernando Perez-Tellez; David Pinto; John Cardiff; Paolo Rosso,,,wassa2011.txt
+1,2011,paper,EMOCause: An Easy-adaptable Approach to Extract Emotion Cause Contexts,Irene Russo; Tommaso Caselli; Francesco Rubino; Ester Boldrini; Patricio Martinez Barco,,,wassa2011.txt
+1,2011,paper,A Cross-corpus Study of Unsupervised Subjectivity Identification based on Calibrated EM,Dong Wang; Yang Liu,,,wassa2011.txt
+1,2011,paper,Towards a Unified Approach for Opinion Question Answering and Summarization,Elena Lloret; Alexandra Balahur; Manuel Palomar; Andres Montoyo,,,wassa2011.txt
+1,2011,paper,Corporate News Classification and Valence Prediction: A Supervised Approach,Syed Aqueel Haider; Rishabh Mehrotra,,,wassa2011.txt
+1,2011,paper,Instance Level Transfer Learning for Cross Lingual Opinion Analysis,Ruifeng Xu; Jun Xu; Xiaolong Wang,,,wassa2011.txt
+1,2011,paper,Sentimatrix – Multilingual Sentiment Analysis Service,Alexandru-Lucian Gînscă; Emanuela Boroș; Adrian Iftene; Diana Trandabăț; Mihai Toader; Marius Corîci; Cenel-Augusto Perez; Dan Cristea,,,wassa2011.txt
+1,2011,session,Organizers,,,,wassa2011.txt
+1,2011,talk,Organizing committee,Alexandra Balahur (organizer); Ester Boldrini (organizer); Andres Montoyo (organizer); Patricio Martinez Barco (organizer),Organizers,,wassa2011.txt
+2,2012,paper,Multimodal Sentiment Analysis,Rada Mihalcea,,,wassa2012.txt
+2,2012,paper,Subjectivity Word Sense Disambiguation,Janyce Wiebe,,,wassa2012.txt
+2,2012,paper,Random Walk Weighting over SentiWordNet for Sentiment Polarity Detection on Twitter,Arturo Montejo-Ráez; Eugenio Martínez-Cámara; María-Teresa Martín-Valdivia; L. Alfonso Ureña-López,,,wassa2012.txt
+2,2012,paper,Mining Sentiments from Tweets,Akshat Bakliwal; Piyush Arora; Senthil Madhappan; Nikhil Kapre; Mukesh Singh; Vasudeva Varma,,,wassa2012.txt
+2,2012,paper,SAMAR: A System for Subjectivity and Sentiment Analysis of Arabic Social Media,Muhammad Abdul-Mageed; Sandra Kuebler; Mona Diab,,,wassa2012.txt
+2,2012,paper,Opinum: statistical sentiment analysis for opinion classification,Boyan Bonev; Gema Ramírez-Sánchez; Sergio Ortiz Rojas,,,wassa2012.txt
+2,2012,paper,Sentimantics: Conceptual Spaces for Lexical Sentiment Polarity Representation with Contextuality,Amitava Das; Björn Gambäck,,,wassa2012.txt
+2,2012,paper,Analysis of Travel Review Data from Reader’s Point of View,Maya Ando; Shun Ishizaki,,,wassa2012.txt
+2,2012,paper,Multilingual Sentiment Analysis using Machine Translation?,Alexandra Balahur; Marco Turchi,,,wassa2012.txt
+2,2012,paper,Unifying Local and Global Agreement and Disagreement Classification in Online Debates,Jie Yin; Nalin Narang; Paul Thomas; Cecile Paris,,,wassa2012.txt
+2,2012,paper,Prior versus Contextual Emotion of a Word in a Sentence,Diman Ghazi; Diana Inkpen; Stan Szpakowicz,,,wassa2012.txt
+2,2012,paper,Cross-discourse Development of Supervised Sentiment Analysis in the Clinical Domain,Phillip Smith; Mark Lee,,,wassa2012.txt
+2,2012,paper,POLITICAL-ADS: An annotated corpus for modeling event-level evaluativity,Kevin Reschke; Pranav Anand,,,wassa2012.txt
+2,2012,paper,Automatically Annotating A Five-Billion-Word Corpus of Japanese Blogs for Affect and Sentiment Analysis,Michal Ptaszynski; Rafal Rzepka; Kenji Araki; Yoshio Momouchi,,,wassa2012.txt
+2,2012,paper,How to Evaluate Opinionated Keyphrase Extraction?,Gábor Berend; Veronika Vincze,,,wassa2012.txt
+2,2012,paper,Semantic frames as an anchor representation for sentiment analysis,Josef Ruppenhofer; Ines Rehbein,,,wassa2012.txt
+2,2012,paper,On the Impact of Sentiment and Emotion Based Features in Detecting Online Sexual Predators,Dasha Bogdanova; Paolo Rosso; Thamar Solorio,,,wassa2012.txt
+2,2012,session,Organizers,,,,wassa2012.txt
+2,2012,talk,Organizing committee,Alexandra Balahur (organizer); Andres Montoyo (organizer); Patricio Martinez Barco (organizer); Ester Boldrini (organizer),Organizers,,wassa2012.txt
+3,2014,paper,"Words: Evaluative, Emotional, Colourful, Musical!",Saif Mohammad,,,wassa2014.txt
+3,2014,paper,Robust Cross-Domain Sentiment Analysis for Low-Resource Languages,Jakob Elming; Barbara Plank; Dirk Hovy,,,wassa2014.txt
+3,2014,paper,An Investigation for Implicatures in Chinese : Implicatures in Chinese and in English are similar !,Lingjia Deng; Janyce Wiebe,,,wassa2014.txt
+3,2014,paper,Inducing Domain-specific Noun Polarity Guided by Domain-independent Polarity Preferences of Adjectives,Manfred Klenner; Michael Amsler; Nora Hollenstein,,,wassa2014.txt
+3,2014,paper,Aspect-Level Sentiment Analysis in Czech,Josef Steinberger; Tomáš Brychcín; Michal Konkol,,,wassa2014.txt
+3,2014,paper,Linguistic Models of Deceptive Opinion Spam,Myle Ott,,,wassa2014.txt
+3,2014,paper,Semantic Role Labeling of Emotions in Tweets,Saif Mohammad; Xiaodan Zhu; Joel Martin,,,wassa2014.txt
+3,2014,paper,An Impact Analysis of Features in a Classification Approach to Irony Detection in Product Reviews,Konstantin Buschmeier; Philipp Cimiano; Roman Klinger,,,wassa2014.txt
+3,2014,paper,"Modelling Sarcasm in Twitter, a Novel Approach",Francesco Barbieri; Horacio Saggion; Francesco Ronzano,,,wassa2014.txt
+3,2014,paper,Emotive or Non-emotive: That is The Question,Michal Ptaszynski; Fumito Masui; Rafal Rzepka; Kenji Araki,,,wassa2014.txt
+3,2014,paper,Challenges in Creating a Multilingual Sentiment Analysis Application for Social Media Mining,Alexandra Balahur; Hristo Tanev; Erik van der Goot,,,wassa2014.txt
+3,2014,paper,Two-Step Model for Sentiment Lexicon Extraction from Twitter Streams,Ilia Chetviorkin; Natalia Loukachevitch,,,wassa2014.txt
+3,2014,paper,Linguistically Informed Tweet Categorization for Online Reputation Management,Gerard Lynch; Pádraig Cunningham,,,wassa2014.txt
+3,2014,paper,Credibility Adjusted Term Frequency: A Supervised Term Weighting Scheme for Sentiment Analysis and Text Classification,Yoon Kim; Owen Zhang,,,wassa2014.txt
+3,2014,paper,Opinion Mining and Topic Categorization with Novel Term Weighting,Tatiana Gasanova; Roman Sergienko; Shakhnaz Akhmedova; Eugene Semenkin; Wolfgang Minker,,,wassa2014.txt
+3,2014,paper,Sentiment classification of online political discussions: a comparison of a word-based and dependency-based method,Hugo Lewi Hammer; Per Erik Solberg; Lilja Øvrelid,,,wassa2014.txt
+3,2014,paper,Improving Agreement and Disagreement Identification in Online Discussions with A Socially-Tuned Sentiment Lexicon,Lu Wang; Claire Cardie,,,wassa2014.txt
+3,2014,paper,Lexical Acquisition for Opinion Inference: A Sense-Level Lexicon of Benefactive and Malefactive Events,Yoonjung Choi; Lingjia Deng; Janyce Wiebe,,,wassa2014.txt
+3,2014,paper,Dive deeper: Deep Semantics for Sentiment Analysis,Nikhilkumar Jadhav; Pushpak Bhattacharyya,,,wassa2014.txt
+3,2014,paper,Evaluating Sentiment Analysis Evaluation: A Case Study in Securities Trading,Siavash Kazemian; Shunan Zhao; Gerald Penn,,,wassa2014.txt
+3,2014,paper,Sentiment Classification on Polarity Reviews: An Empirical Study Using Rating-based Features,Dai Quoc Nguyen; Dat Quoc Nguyen; Thanh Vu; Son Bao Pham,,,wassa2014.txt
+3,2014,paper,Effect of Using Regression on Class Confidence Scores in Sentiment Analysis of Twitter Data,Itir Onal; Ali Mert Ertugrul; Ruken Cakici,,,wassa2014.txt
+3,2014,paper,A cognitive study of subjectivity extraction in sentiment annotation,Abhijit Mishra; Aditya Joshi; Pushpak Bhattacharyya,,,wassa2014.txt
+3,2014,paper,The Use of Text Similarity and Sentiment Analysis to Examine Rationales in the Large-Scale Online Deliberations,Wanting Mao; Lu Xiao; Robert Mercer,,,wassa2014.txt
+3,2014,paper,A Conceptual Framework for Inferring Implicatures,Janyce Wiebe; Lingjia Deng,,,wassa2014.txt
+3,2014,session,Organizers,,,,wassa2014.txt
+3,2014,talk,Organizing committee,Alexandra Balahur (organizer); Erik van der Goot (organizer); Ralf Steinberger (organizer); Andres Montoyo (organizer),Organizers,,wassa2014.txt
+4,2022,paper,On the Complementarity of Images and Text for the Expression of Emotions in Social Media,Anna Khlyzova; Carina Silberer; Roman Klinger,,,wassa2022.txt
+4,2022,paper,Multiplex Anti-Asian Sentiment before and during the Pandemic: Introducing New Datasets from Twitter Mining,Hao Lin; Pradeep Nalluri; Lantian Li; Yifan Sun; Yongjun Zhang,,,wassa2022.txt
+4,2022,paper,Domain-Aware Contrastive Knowledge Transfer for Multi-domain Imbalanced Data,Zixuan Ke; Mohammad Kachuee; Sungjin Lee,,,wassa2022.txt
+4,2022,paper,“splink” is happy and “phrouth” is scary: Emotion Intensity Analysis for Nonsense Words,Valentino Sabbatino; Enrica Troiano; Antje Schweitzer; Roman Klinger,,,wassa2022.txt
+4,2022,paper,SentEMO: A Multilingual Adaptive Platform for Aspect-based Sentiment and Emotion Analysis,Ellen De Geyndt; Orphée De Clercq; Cynthia Van Hee; Els Lefever; Pranaydeep Singh; Olivier Parent; Veronique Hoste,,,wassa2022.txt
+4,2022,paper,Can Emotion Carriers Explain Automatic Sentiment Prediction? A Study on Personal Narratives,Seyed Mahed Mousavi; Gabriel Roccabruna; Aniruddha Tammewar; Steve Azzolin; Giuseppe Riccardi,,,wassa2022.txt
+4,2022,paper,Infusing Knowledge from Wikipedia to Enhance Stance Detection,Zihao He; Negar Mokhberian; Kristina Lerman,,,wassa2022.txt
+4,2022,paper,Uncertainty Regularized Multi-Task Learning,Kourosh Meshgi; Maryam Sadat Mirzaei; Satoshi Sekine,,,wassa2022.txt
+4,2022,paper,Evaluating Contextual Embeddings and their Extraction Layers for Depression Assessment,Matthew Matero; Albert Hung; H. Andrew Schwartz,,,wassa2022.txt
+4,2022,paper,Emotion Analysis of Writers and Readers of Japanese Tweets on Vaccinations,Patrick John Ramos; Kiki Ferawati; Kongmeng Liew; Eiji Aramaki; Shoko Wakamiya,,,wassa2022.txt
+4,2022,paper,Opinion-based Relational Pivoting for Cross-domain Aspect Term Extraction,Ayal Klein; Oren Pereg; Daniel Korat; Vasudev Lal; Moshe Wasserblat; Ido Dagan,,,wassa2022.txt
+4,2022,paper,English-Malay Word Embeddings Alignment for Cross-lingual Emotion Classification with Hierarchical Attention Network,Ying Hao Lim; Jasy Suet Yan Liew,,,wassa2022.txt
+4,2022,paper,Assessment of Massively Multilingual Sentiment Classifiers,Krzysztof Rajda; Lukasz Augustyniak; Piotr Gramacki; Marcin Gruza; Szymon Woźniak; Tomasz Kajdanowicz,,,wassa2022.txt
+4,2022,paper,Improving Social Meaning Detection with Pragmatic Masking and Surrogate Fine-Tuning,Chiyu Zhang; Muhammad Abdul-Mageed,,,wassa2022.txt
+4,2022,paper,Distinguishing In-Groups and Onlookers by Language Use,Joshua Minot; Milo Trujillo; Samuel Rosenblatt; Guillermo De Anda-Jáuregui; Emily Moog; Allison M. Roth; Briane Paul Samson; Laurent Hébert-Dufresne,,,wassa2022.txt
+4,2022,paper,Irony Detection for Dutch: a Venture into the Implicit,Aaron Maladry; Els Lefever; Cynthia Van Hee; Veronique Hoste,,,wassa2022.txt
+4,2022,paper,Pushing on Personality Detection from Verbal Behavior: A Transformer Meets Text Contours of Psycholinguistic Features,Elma Kerz; Yu Qiao; Sourabh Zanwar; Daniel Wiechmann,,,wassa2022.txt
+4,2022,paper,XLM-EMO: Multilingual Emotion Prediction in Social Media Text,Federico Bianchi; Debora Nozza; Dirk Hovy,,,wassa2022.txt
+4,2022,paper,Evaluating Content Features and Classification Methods for Helpfulness Prediction of Online Reviews: Establishing a Benchmark for Portuguese,Rogério Sousa; Thiago Pardo,,,wassa2022.txt
+4,2022,paper,"WASSA 2022 Shared Task: Predicting Empathy, Emotion and Personality in Reaction to News Stories",Valentin Barriere; Shabnam Tafreshi; João Sedoc; Sawsan Alqahtani,,,wassa2022.txt
+4,2022,paper,IUCL at WASSA 2022 Shared Task: A Text-only Approach to Empathy and Emotion Detection,Yue Chen; Yingnan Ju; Sandra Kuebler,,,wassa2022.txt
+4,2022,paper,Continuing Pre-trained Model with Multiple Training Strategies for Emotional Classification,Bin Li; Yixuan Weng; Qiya Song; Bin Sun; Shutao Li,,,wassa2022.txt
+4,2022,paper,Empathy and Distress Prediction using Transformer Multi-output Regression and Emotion Analysis with an Ensemble of Supervised and Zero-Shot Learning Models,Flor Miriam Del Arco; Jaime Collado-Montañez; L. Alfonso Ureña-López; María-Teresa Martín-Valdivia,,,wassa2022.txt
+4,2022,paper,Leveraging Emotion-Specific features to improve Transformer performance for Emotion Classification,Shaily Desai; Atharva Kshirsagar; Aditi Sidnerlikar; Nikhil Khodake; Manisha Marathe,,,wassa2022.txt
+4,2022,paper,Transformer based ensemble for emotion detection,Aditya Kane; Shantanu Patankar; Sahil Khose; Neeraja Kirtane,,,wassa2022.txt
+4,2022,paper,"Team IITP-AINLPML at WASSA 2022: Empathy Detection, Emotion Classification and Personality Detection",Soumitra Ghosh; Dhirendra Maurya; Asif Ekbal; Pushpak Bhattacharyya,,,wassa2022.txt
+4,2022,paper,Transformer-based Architecture for Empathy Prediction and Emotion Classification,Himil Vasava; Pramegh Uikey; Gaurav Wasnik; Raksha Sharma,,,wassa2022.txt
+4,2022,paper,Prompt-based Pre-trained Model for Personality and Interpersonal Reactivity Prediction,Bin Li; Yixuan Weng; Qiya Song; Fuyan Ma; Bin Sun; Shutao Li,,,wassa2022.txt
+4,2022,paper,"SURREY-CTS-NLP at WASSA2022: An Experiment of Discourse and Sentiment Analysis for the Prediction of Empathy, Distress and Emotion",Shenbin Qian; Constantin Orasan; Diptesh Kanojia; Hadeel Saadany; Félix Do Carmo,,,wassa2022.txt
+4,2022,paper,An Ensemble Approach to Detect Emotions at an Essay Level,Himanshu Maheshwari; Vasudeva Varma,,,wassa2022.txt
+4,2022,paper,CAISA at WASSA 2022: Adapter-Tuning for Empathy Prediction,Allison Lahnala; Charles Welch; Lucie Flek,,,wassa2022.txt
+4,2022,paper,NLPOP: a Dataset for Popularity Prediction of Promoted NLP Research on Twitter,Leo Obadić; Martin Tutek; Jan Snajder,,,wassa2022.txt
+4,2022,paper,Tagging Without Rewriting: A Probabilistic Model for Unpaired Sentiment and Style Transfer,Shuo Yang,,,wassa2022.txt
+4,2022,paper,Polite Task-oriented Dialog Agents: To Generate or to Rewrite?,Diogo Silva; David Semedo; João Magalhães,,,wassa2022.txt
+4,2022,paper,Items from Psychometric Tests as Training Data for Personality Profiling Models of Twitter Users,Anne Kreuter; Kai Sassenberg; Roman Klinger,,,wassa2022.txt
+4,2022,session,Organizers,,,,wassa2022.txt
+4,2022,talk,Organizing committee,Jeremy Barnes (organizer); Orphée De Clercq (organizer); Valentin Barriere (organizer); Shabnam Tafreshi (organizer); Sawsan Alqahtani (organizer); João Sedoc (organizer); Roman Klinger (organizer); Alexandra Balahur (organizer),Organizers,,wassa2022.txt
+5,2023,paper,PESTO: A Post-User Fusion Network for Rumour Detection on Social Media,Erxue Min; Sophia Ananiadou,,,wassa2023.txt
+5,2023,paper,Sentimental Matters - Predicting Literary Quality by Sentiment Analysis and Stylometric Features,Yuri Bizzoni; Pascale Feldkamp; Mads Rosendahl Thomsen; Kristoffer Nielbo,,,wassa2023.txt
+5,2023,paper,Instruction Tuning for Few-Shot Aspect-Based Sentiment Analysis,Siddharth Varia; Shuai Wang; Kishaloy Halder; Robert Vacareanu; Miguel Ballesteros; Yassine Benajiba; Neha Anna John; Rishita Anubhai; Smaranda Muresan; Dan Roth,,,wassa2023.txt
+5,2023,paper,You Are What You Read: Inferring Personality From Consumed Textual Content,Adam Sutton; Almog Simchon; Matthew Edwards; Stephan Lewandowsky,,,wassa2023.txt
+5,2023,paper,UNIDECOR: A Unified Deception Corpus for Cross-Corpus Deception Detection,Aswathy Velutharambath; Roman Klinger,,,wassa2023.txt
+5,2023,paper,Discourse Mode Categorization of Bengali Social Media Health Text,Salim Sazzed,,,wassa2023.txt
+5,2023,paper,Emotion and Sentiment Guided Paraphrasing,Justin Xie; Ameeta Agrawal,,,wassa2023.txt
+5,2023,paper,Emotions in Spoken Language - Do we need acoustics?,Nadine Probol; Margot Mieskes,,,wassa2023.txt
+5,2023,paper,Understanding Emotion Valence is a Joint Deep Learning Task,Gabriel Roccabruna; Seyed Mahed Mousavi; Giuseppe Riccardi,,,wassa2023.txt
+5,2023,paper,Czech-ing the News: Article Trustworthiness Dataset for Czech,Matyas Bohacek; Michal Bravansky; Filip Trhlík; Vaclav Moravec,,,wassa2023.txt
+5,2023,paper,Towards Detecting Harmful Agendas in News Articles,Melanie Subbiah; Amrita Bhattacharjee; Yilun Hua; Tharindu Kumarage; Huan Liu; Kathleen McKeown,,,wassa2023.txt
+5,2023,paper,GSAC: A Gujarati Sentiment Analysis Corpus from Twitter,Monil Gokani; Radhika Mamidi,,,wassa2023.txt
+5,2023,paper,A Dataset for Explainable Sentiment Analysis in the German Automotive Industry,Andrea Zielinski; Calvin Spolwind; Henning Kroll; Anna Grimm,,,wassa2023.txt
+5,2023,paper,Examining Bias in Opinion Summarisation through the Perspective of Opinion Diversity,Nannan Huang; Lin Tian; Haytham Fayek; Xiuzhen Zhang,,,wassa2023.txt
+5,2023,paper,Fluency Matters! Controllable Style Transfer with Syntax Guidance,Ji-Eun Han; Kyung-Ah Sohn,,,wassa2023.txt
+5,2023,paper,"ChatGPT for Suicide Risk Assessment on Social Media: Quantitative Evaluation of Model Performance, Potentials and Limitations",Hamideh Ghanadian; Isar Nejadgholi; Hussein Al Osman,,,wassa2023.txt
+5,2023,paper,Unsupervised Domain Adaptation using Lexical Transformations and Label Injection for Twitter Data,Akshat Gupta; Xiaomo Liu; Sameena Shah,,,wassa2023.txt
+5,2023,paper,Transformer-based cynical expression detection in a corpus of Spanish YouTube reviews,Samuel Gonzalez-Lopez; Steven Bethard,,,wassa2023.txt
+5,2023,paper,Multilingual Language Models are not Multicultural: A Case Study in Emotion,Shreya Havaldar; Sunny Rai; Bhumika Singhal; Langchen Liu; Sharath Chandra Guntuku; Lyle Ungar,,,wassa2023.txt
+5,2023,paper,Painsight: An Extendable Opinion Mining Framework for Detecting Pain Points Based on Online Customer Reviews,Yukyung Lee; Jaehee Kim; Doyoon Kim; Yookyung Kho; Younsun Kim; Pilsung Kang,,,wassa2023.txt
+5,2023,paper,Context-Dependent Embedding Utterance Representations for Emotion Recognition in Conversations,Patrícia Pereira; Helena Moniz; Isabel Dias; Joao Paulo Carvalho,,,wassa2023.txt
+5,2023,paper,Combining Active Learning and Task Adaptation with BERT for Cost-Effective Annotation of Social Media Datasets,Jens Lemmens; Walter Daelemans,,,wassa2023.txt
+5,2023,paper,Improving Dutch Vaccine Hesitancy Monitoring via Multi-Label Data Augmentation with GPT-3.5,Jens Van Nooten; Walter Daelemans,,,wassa2023.txt
+5,2023,paper,Emotion Analysis of Tweets Banning Education in Afghanistan,Mohammad Ali Hussiny; Lilja Øvrelid,,,wassa2023.txt
+5,2023,paper,Identifying Slurs and Lexical Hate Speech via Light-Weight Dimension Projection in Embedding Space,Sanne Hoeken; Sina Zarrieß; Ozge Alacam,,,wassa2023.txt
+5,2023,paper,Sentiment and Emotion Classification in Low-resource Settings,Jeremy Barnes,,,wassa2023.txt
+5,2023,paper,Analyzing Subjectivity Using a Transformer-Based Regressor Trained on Naïve Speakers’ Judgements,Elena Savinova; Fermin Moscoso Del Prado,,,wassa2023.txt
+5,2023,paper,A Fine Line Between Irony and Sincerity: Identifying Bias in Transformer Models for Irony Detection,Aaron Maladry; Els Lefever; Cynthia Van Hee; Veronique Hoste,,,wassa2023.txt
+5,2023,paper,"ChatGPT is fun, but it is not funny! Humor is still challenging Large Language Models",Sophie Jentzsch; Kristian Kersting,,,wassa2023.txt
+5,2023,paper,How to Control Sentiment in Text Generation: A Survey of the State-of-the-Art in Sentiment-Control Techniques,Michela Lorandi; Anya Belz,,,wassa2023.txt
+5,2023,paper,Transformer-based Prediction of Emotional Reactions to Online Social Network Posts,Irene Benedetto; Moreno La Quatra; Luca Cagliero; Luca Vassio; Martino Trevisan,,,wassa2023.txt
+5,2023,paper,Transfer Learning for Code-Mixed Data: Do Pretraining Languages Matter?,Kushal Tatariya; Heather Lent; Miryam de Lhoneux,,,wassa2023.txt
+5,2023,paper,Can ChatGPT Understand Causal Language in Science Claims?,Yuheun Kim; Lu Guo; Bei Yu; Yingya Li,,,wassa2023.txt
+5,2023,paper,Systematic Evaluation of GPT-3 for Zero-Shot Personality Estimation,Adithya V Ganesan; Yash Kumar Lal; August Nilsson; H. Andrew Schwartz,,,wassa2023.txt
+5,2023,paper,Utterance Emotion Dynamics in Children’s Poems: Emotional Changes Across Age,Daniela Teodorescu; Alona Fyshe; Saif Mohammad,,,wassa2023.txt
+5,2023,paper,Annotating and Training for Population Subjective Views,Maria Alexeeva; Caroline Hyland; Keith Alcock; Allegra A. Beal Cohen; Hubert Kanyamahanga; Isaac Kobby Anni; Mihai Surdeanu,,,wassa2023.txt
+5,2023,paper,Exploration of Contrastive Learning Strategies toward more Robust Stance Detection,Udhaya Kumar Rajendran; Amine Trabelsi,,,wassa2023.txt
+5,2023,paper,Adapting Emotion Detection to Analyze Influence Campaigns on Social Media,Ankita Bhaumik; Andy Bernhardt; Gregorios Katsios; Ning Sa; Tomek Strzalkowski,,,wassa2023.txt
+5,2023,paper,Not Just Iconic: Emoji Interpretation is Shaped by Use,Brianna O’Boyle; Gabriel Doyle,,,wassa2023.txt
+5,2023,paper,The Paradox of Multilingual Emotion Detection,Luna De Bruyne,,,wassa2023.txt
+5,2023,paper,Sadness and Anxiety Language in Reddit Messages Before and After Quitting a Job,Molly Ireland; Micah Iserman; Kiki Adams,,,wassa2023.txt
+5,2023,paper,Communicating Climate Change: A Comparison Between Tweets and Speeches by German Members of Parliament,Robin Schaefer; Christoph Abels; Stephan Lewandowsky; Manfred Stede,,,wassa2023.txt
+5,2023,paper,Modelling Political Aggression on Social Media Platforms,Akash Rawat; Nazia Nafis; Dnyaneshwar Bhadane; Diptesh Kanojia; Rudra Murthy,,,wassa2023.txt
+5,2023,paper,"Findings of WASSA 2023 Shared Task on Empathy, Emotion and Personality Detection in Conversation and Reactions to News Articles",Valentin Barriere; João Sedoc; Shabnam Tafreshi; Salvatore Giorgi,,,wassa2023.txt
+5,2023,paper,YNU-HPCC at WASSA-2023 Shared Task 1: Large-scale Language Model with LoRA Fine-Tuning for Empathy Detection and Emotion Classification,Yukun Wang; Jin Wang; Xuejie Zhang,,,wassa2023.txt
+5,2023,paper,"AdityaPatkar at WASSA 2023 Empathy, Emotion, and Personality Shared Task: RoBERTa-Based Emotion Classification of Essays, Improving Performance on Imbalanced Data",Aditya Patkar; Suraj Chandrashekhar; Ram Mohan Rao Kadiyala,,,wassa2023.txt
+5,2023,paper,"Curtin OCAI at WASSA 2023 Empathy, Emotion and Personality Shared Task: Demographic-Aware Prediction Using Multiple Transformers",Md Rakibul Hasan; Md Zakir Hossain; Tom Gedeon; Susannah Soon; Shafin Rahman,,,wassa2023.txt
+5,2023,paper,"Team_Hawk at WASSA 2023 Empathy, Emotion, and Personality Shared Task: Multi-tasking Multi-encoder based transformers for Empathy and Emotion Prediction in Conversations",Addepalli Sai Srinivas; Nabarun Barua; Santanu Pal,,,wassa2023.txt
+5,2023,paper,NCUEE-NLP at WASSA 2023 Shared Task 1: Empathy and Emotion Prediction Using Sentiment-Enhanced RoBERTa Transformers,Tzu-Mi Lin; Jung-Ying Chang; Lung-Hao Lee,,,wassa2023.txt
+5,2023,paper,"Domain Transfer for Empathy, Distress, and Personality Prediction",Fabio Gruschka; Allison Lahnala; Charles Welch; Lucie Flek,,,wassa2023.txt
+5,2023,paper,"Converge at WASSA 2023 Empathy, Emotion and Personality Shared Task: A Transformer-based Approach for Multi-Label Emotion Classification",Aditya Paranjape; Gaurav Kolhatkar; Yash Patwardhan; Omkar Gokhale; Shweta Dharmadhikari,,,wassa2023.txt
+5,2023,paper,"PICT-CLRL at WASSA 2023 Empathy, Emotion and Personality Shared Task: Empathy and Distress Detection using Ensembles of Transformer Models",Tanmay Chavan; Kshitij Deshpande; Sheetal Sonawane,,,wassa2023.txt
+5,2023,paper,"Team Bias Busters at WASSA 2023 Empathy, Emotion and Personality Shared Task: Emotion Detection with Generative Pretrained Transformers",Andrew Nedilko; Yi Chu,,,wassa2023.txt
+5,2023,paper,HIT-SCIR at WASSA 2023: Empathy and Emotion Analysis at the Utterance-Level and the Essay-Level,Xin Lu; Zhuojun Li; Yanpeng Tong; Yanyan Zhao; Bing Qin,,,wassa2023.txt
+5,2023,paper,VISU at WASSA 2023 Shared Task: Detecting Emotions in Reaction to News Stories Using Transformers and Stacked Embeddings,Vivek Kumar; Prayag Tiwari; Sushmita Singh,,,wassa2023.txt
+5,2023,paper,Emotion classification on code-mixed text messages via soft prompt tuning,Jinghui Zhang; Dongming Yang; Siyu Bao; Lina Cao; Shunguo Fan,,,wassa2023.txt
+5,2023,paper,PrecogIIITH@WASSA2023: Emotion Detection for Urdu-English Code-mixed Text,Bhaskara Hanuma Vedula; Prashant Kodali; Manish Shrivastava; Ponnurangam Kumaraguru,,,wassa2023.txt
+5,2023,paper,BpHigh at WASSA 2023: Using Contrastive Learning to build Sentence Transformer models for Multi-Class Emotion Classification in Code-mixed Urdu,Bhavish Pahwa,,,wassa2023.txt
+5,2023,paper,YNU-HPCC at WASSA 2023: Using Text-Mixed Data Augmentation for Emotion Classification on Code-Mixed Text Message,Xuqiao Ran; You Zhang; Jin Wang; Dan Xu; Xuejie Zhang,,,wassa2023.txt
+5,2023,paper,Generative Pretrained Transformers for Emotion Detection in a Code-Switching Setting,Andrew Nedilko,,,wassa2023.txt
+5,2023,session,Organizers,,,,wassa2023.txt
+5,2023,talk,Organizing committee,Jeremy Barnes (organizer); Orphée De Clercq (organizer); Roman Klinger (organizer),Organizers,,wassa2023.txt
+6,2024,paper,Enhanced Financial Sentiment Analysis and Trading Strategy Development Using Large Language Models,Kemal Kirtac; Guido Germano,,,wassa2024.txt
+6,2024,paper,SEC: Context-Aware Metric Learning for Efficient Emotion Recognition in Conversation,Barbara Gendron; Gaël Guibon,,,wassa2024.txt
+6,2024,paper,Modeling Complex Interactions in Long Documents for Aspect-Based Sentiment Analysis,Zehong Yan; Wynne Hsu; Mong-Li Lee; David Bartram-Shaw,,,wassa2024.txt
+6,2024,paper,Hierarchical Adversarial Correction to Mitigate Identity Term Bias in Toxicity Detection,Johannes Schäfer; Ulrich Heid; Roman Klinger,,,wassa2024.txt
+6,2024,paper,A Systematic Analysis on the Temporal Generalization of Language Models in Social Media,Asahi Ushio; Jose Camacho-Collados,,,wassa2024.txt
+6,2024,paper,LLaMA-Based Models for Aspect-Based Sentiment Analysis,Jakub Šmíd; Pavel Priban; Pavel Kral,,,wassa2024.txt
+6,2024,paper,A Multi-Faceted NLP Analysis of Misinformation Spreaders in Twitter,Dimosthenis Antypas; Alun Preece; Jose Camacho-Collados,,,wassa2024.txt
+6,2024,paper,Entity-Level Sentiment: More than the Sum of Its Parts,Egil Rønningstad; Roman Klinger; Lilja Øvrelid; Erik Velldal,,,wassa2024.txt
+6,2024,paper,MBIAS: Mitigating Bias in Large Language Models While Retaining Context,Shaina Raza; Ananya Raval; Veronica Chatrath,,,wassa2024.txt
+6,2024,paper,Polarization of Autonomous Generative AI Agents Under Echo Chambers,Masaya Ohagi,,,wassa2024.txt
+6,2024,paper,Know Thine Enemy: Adaptive Attacks on Misinformation Detection Using Reinforcement Learning,Piotr Przybyła; Euan McGill; Horacio Saggion,,,wassa2024.txt
+6,2024,paper,The Model Arena for Cross-lingual Sentiment Analysis: A Comparative Study in the Era of Large Language Models,Xiliang Zhu; Shayna Gardiner; Tere Roldán; David Rossouw,,,wassa2024.txt
+6,2024,paper,Guiding Sentiment Analysis with Hierarchical Text Clustering: Analyzing the German X/Twitter Discourse on Face Masks in the 2020 COVID-19 Pandemic,Silvan Wehrli; Chisom Ezekannagha; Georges Hattab; Tamara Boender; Bert Arnrich; Christopher Irrgang,,,wassa2024.txt
+6,2024,paper,Emotion Identification for French in Written Texts: Considering Modes of Emotion Expression as a Step Towards Text Complexity Analysis,Aline Étienne; Delphine Battistelli; Gwénolé Lecorvé,,,wassa2024.txt
+6,2024,paper,Comparing Tools for Sentiment Analysis of Danish Literature from Hymns to Fairy Tales: Low-Resource Language and Domain Challenges,Pascale Feldkamp; Jan Kostkan; Ea Lindhardt Overgaard; Mia Jacobsen; Yuri Bizzoni,,,wassa2024.txt
+6,2024,paper,Multi-Target User Stance Discovery on Reddit,Benjamin Steel; Derek Ruths,,,wassa2024.txt
+6,2024,paper,Subjectivity Detection in English News using Large Language Models,Mohammad Shokri; Vivek Sharma; Elena Filatova; Shweta Jain; Sarah Levitan,,,wassa2024.txt
+6,2024,paper,Monitoring Depression Severity and Symptoms in User-Generated Content: An Annotation Scheme and Guidelines,Falwah Alhamed; Rebecca Bendayan; Julia Ive; Lucia Specia,,,wassa2024.txt
+6,2024,paper,"RideKE: Leveraging Low-resource, User-generated Twitter Content for Sentiment and Emotion Detection in Kenyaǹ Code-switched Dataset",Naome A. Etori; Maria L. Gini,,,wassa2024.txt
+6,2024,paper,POLygraph: Polish Fake News Dataset,Daniel Dzienisiewicz; Filip Graliński; Piotr Jabłoński; Marek Kubis; Paweł Skórzewski; Piotr Wierzchon,,,wassa2024.txt
+6,2024,paper,Exploring Language Models to Analyze Market Demand Sentiments from News,Tirthankar Dasgupta; Manjira Sinha,,,wassa2024.txt
+6,2024,paper,Impact of Decoding Methods on Human Alignment of Conversational LLMs,Shaz Furniturewala; Kokil Jaidka; Yashvardhan Sharma,,,wassa2024.txt
+6,2024,paper,Loneliness Episodes: A Japanese Dataset for Loneliness Detection and Analysis,Naoya Fujikawa; Quang Toan Nguyen; Kazuhiro Ito; Shoko Wakamiya; Eiji Aramaki,,,wassa2024.txt
+6,2024,paper,Estimation of Happiness Changes through Longitudinal Analysis of Employees’ Texts,Junko Hayashi; Kazuhiro Ito; Masae Manabe; Yasushi Watanabe; Masataka Nakayama; Yukiko Uchida; Shoko Wakamiya; Eiji Aramaki,,,wassa2024.txt
+6,2024,paper,Subjectivity Theory vs. Speaker Intuitions: Explaining the Results of a Subjectivity Regressor Trained on Native Speaker Judgements,Elena Savinova; Jet Hoek,,,wassa2024.txt
+6,2024,paper,"Comparing Pre-trained Human Language Models: Is it Better with Human Context as Groups, Individual Traits, or Both?",Nikita Soni; Niranjan Balasubramanian; H. Andrew Schwartz; Dirk Hovy,,,wassa2024.txt
+6,2024,paper,LLMs for Targeted Sentiment in News Headlines: Exploring the Descriptive-Prescriptive Dilemma,Jana Juroš; Laura Majer; Jan Snajder,,,wassa2024.txt
+6,2024,paper,Context is Important in Depressive Language: A Study of the Interaction Between the Sentiments and Linguistic Markers in Reddit Discussions,Neha Sharma; Kairit Sirts,,,wassa2024.txt
+6,2024,paper,To Aggregate or Not to Aggregate. That is the Question: A Case Study on Annotation Subjectivity in Span Prediction,Kemal Kurniawan; Meladel Mistica; Timothy Baldwin; Jey Han Lau,,,wassa2024.txt
+6,2024,paper,Findings of WASSA 2024 Shared Task on Empathy and Personality Detection in Interactions,Salvatore Giorgi; João Sedoc; Valentin Barriere; Shabnam Tafreshi,,,wassa2024.txt
+6,2024,paper,RU at WASSA 2024 Shared Task: Task-Aligned Prompt for Predicting Empathy and Distress,Haein Kong; Seonghyeon Moon,,,wassa2024.txt
+6,2024,paper,Chinchunmei at WASSA 2024 Empathy and Personality Shared Task: Boosting LLM’s Prediction with Role-play Augmentation and Contrastive Reasoning Calibration,Tian Li; Nicolay Rusnachenko; Huizhi Liang,,,wassa2024.txt
+6,2024,paper,Empathify at WASSA 2024 Empathy and Personality Shared Task: Contextualizing Empathy with a BERT-Based Context-Aware Approach for Empathy Detection,Arda Numanoğlu; Süleyman Ateş; Nihan Cicekli; Dilek Küçük,,,wassa2024.txt
+6,2024,paper,Zhenmei at WASSA-2024 Empathy and Personality Shared Track 2 Incorporating Pearson Correlation Coefficient as a Regularization Term for Enhanced Empathy and Emotion Prediction in Conversational Turns,Liting Huang; Huizhi Liang,,,wassa2024.txt
+6,2024,paper,Empaths at WASSA 2024 Empathy and Personality Shared Task: Turn-Level Empathy Prediction Using Psychological Indicators,Shaz Furniturewala; Kokil Jaidka,,,wassa2024.txt
+6,2024,paper,NU at WASSA 2024 Empathy and Personality Shared Task: Enhancing Personality Predictions with Knowledge Graphs; A Graphical Neural Network and LightGBM Ensemble Approach,Emmanuel Osei-Brefo; Huizhi Liang,,,wassa2024.txt
+6,2024,paper,Daisy at WASSA 2024 Empathy and Personality Shared Task: A Quick Exploration on Emotional Pattern of Empathy and Distress,Rendi Chevi; Alham Aji,,,wassa2024.txt
+6,2024,paper,WASSA 2024 Shared Task: Enhancing Emotional Intelligence with Prompts,Svetlana Churina; Preetika Verma; Suchismita Tripathy,,,wassa2024.txt
+6,2024,paper,hyy33 at WASSA 2024 Empathy and Personality Shared Task: Using the CombinedLoss and FGM for Enhancing BERT-based Models in Emotion and Empathy Prediction from Conversation Turns,Huiyu Yang; Liting Huang; Tian Li; Nicolay Rusnachenko; Huizhi Liang,,,wassa2024.txt
+6,2024,paper,Fraunhofer SIT at WASSA 2024 Empathy and Personality Shared Task: Use of Sentiment Transformers and Data Augmentation With Fuzzy Labels to Predict Emotional Reactions in Conversations and Essays,Raphael Frick; Martin Steinebach,,,wassa2024.txt
+6,2024,paper,EmpatheticFIG at WASSA 2024 Empathy and Personality Shared Task: Predicting Empathy and Emotion in Conversations with Figurative Language,Gyeongeun Lee; Zhu Wang; Sathya N. Ravi; Natalie Parde,,,wassa2024.txt
+6,2024,paper,ConText at WASSA 2024 Empathy and Personality Shared Task: History-Dependent Embedding Utterance Representations for Empathy and Emotion Prediction in Conversations,Patrícia Pereira; Helena Moniz; Joao Paulo Carvalho,,,wassa2024.txt
+6,2024,paper,Findings of the WASSA 2024 EXALT shared task on Explainability for Cross-Lingual Emotion in Tweets,Aaron Maladry; Pranaydeep Singh; Els Lefever,,,wassa2024.txt
+6,2024,paper,Cross-lingual Emotion Detection through Large Language Models,Ram Mohan Rao Kadiyala,,,wassa2024.txt
+6,2024,paper,Knowledge Distillation from Monolingual to Multilingual Models for Intelligent and Interpretable Multilingual Emotion Detection,Yuqi Wang; Zimu Wang; Nijia Han; Wei Wang; Qi Chen; Haiyang Zhang; Yushan Pan; Anh Nguyen,,,wassa2024.txt
+6,2024,paper,HITSZ-HLT at WASSA-2024 Shared Task 2: Language-agnostic Multi-task Learning for Explainability of Cross-lingual Emotion Detection,Feng Xiong; Jun Wang; Geng Tu; Ruifeng Xu,,,wassa2024.txt
+6,2024,paper,UWB at WASSA-2024 Shared Task 2: Cross-lingual Emotion Detection,Jakub Šmíd; Pavel Priban; Pavel Kral,,,wassa2024.txt
+6,2024,paper,PCICUNAM at WASSA 2024: Cross-lingual Emotion Detection Task with Hierarchical Classification and Weighted Loss Functions,Jesús Vázquez-Osorio; Gerardo Sierra; Helena Gómez-Adorno; Gemma Bel-Enguix,,,wassa2024.txt
+6,2024,paper,"TEII: Think, Explain, Interact and Iterate with Large Language Models to Solve Cross-lingual Emotion Detection",Long Cheng; Qihao Shao; Christine Zhao; Sheng Bi; Gina-Anne Levow,,,wassa2024.txt
+6,2024,paper,NYCU-NLP at EXALT 2024: Assembling Large Language Models for Cross-Lingual Emotion and Trigger Detection,Tzu-Mi Lin; Zhe-Yu Xu; Jian-Yu Zhou; Lung-Hao Lee,,,wassa2024.txt
+6,2024,paper,Effectiveness of Scalable Monolingual Data and Trigger Words Prompting on Cross-Lingual Emotion Detection Task,Yao-Fei Cheng; Jeongyeob Hong; Andrew Wang; Anita Silva; Gina-Anne Levow,,,wassa2024.txt
+6,2024,paper,WU_TLAXE at WASSA 2024 Explainability for Cross-Lingual Emotion in Tweets Shared Task 1: Emotion through Translation using TwHIN-BERT and GPT,Jon Davenport; Keren Ruditsky; Anna Batra; Yulha Lhawa; Gina-Anne Levow,,,wassa2024.txt
+6,2024,paper,Enhancing Cross-Lingual Emotion Detection with Data Augmentation and Token-Label Mapping,Jinghui Zhang; Yuan Zhao; Siqin Zhang; Ruijing Zhao; Siyu Bao,,,wassa2024.txt
+6,2024,session,Organizers,,,,wassa2024.txt
+6,2024,talk,Organizing committee,Orphée De Clercq (organizer); Valentin Barriere (organizer); Jeremy Barnes (organizer); Roman Klinger (organizer); João Sedoc (organizer); Shabnam Tafreshi (organizer),Organizers,,wassa2024.txt

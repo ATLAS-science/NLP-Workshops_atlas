@@ -1,0 +1,25 @@
+# IWPT 2007, held with ACL 2007
+# source: https://aclanthology.org/volumes/W07-22/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Using Self-Trained Bilexical Preferences to Improve Disambiguation Accuracy | Gertjan van Noord {Gertjan van Noord Dblpajxebed}
+Evaluating Impact of Re-training a Lexical Disambiguation Model on Domain Adaptation of an HPSG Parser | Tadayoshi Hara {Tadayoshi Hara Dblpegxchhj}; Yusuke Miyao {Yusuke Miyao Dblpdexegh}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Semi-supervised Training of a Statistical Parser from Unlabeled Partially-bracketed Data | Rebecca Watson {Rebecca Watson Dblpfgxcfag}; Ted Briscoe {Ted Briscoe Dblpagxgccc}; John Carroll {John Carroll Dblpcxjohnacarroll}
+Adapting WSJ-Trained Parsers to the British National Corpus using In-Domain Self-Training | Jennifer Foster {Jennifer Foster Dblpbexdaab}; Joachim Wagner {Joachim Wagner Dblpiaxfjbfyb}; Djamé Seddah {Djamé Seddah Dblpbjxbegh}; Josef van Genabith {Josef van Genabith Dblpicxdeeh}
+The Impact of Deep Linguistic Processing on Parsing Technology | Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Mark Dras {Mark Dras Dblpdxmarkdras}; Julia Hockenmaier {Julia Hockenmaier Dblpgexceei}; Tracy Holloway King {Tracy Holloway King Dblpfjxghic}; Gertjan van Noord {Gertjan van Noord Dblpajxebed}
+Improving the Efficiency of a Wide-Coverage CCG Parser | Bojan Djordjevic {Bojan Djordjevic Dblpacxcabi}; James Curran {James Curran Dblpjgxdgbh}; Stephen Clark {Stephen Clark Dblpbcxddg}
+Efficiency in Unification-Based N-Best Parsing | Yi Zhang {Yi Zhang Dblpgexgfeeyd}; Stephan Oepen {Stephan Oepen Dblpdgxfehh}; John Carroll {John Carroll Dblpcxjohnacarroll}
+A log-linear model with an n-gram reference distribution for accurate HPSG parsing | Takashi Ninomiya {Takashi Ninomiya Dblpghxcjfd}; Takuya Matsuzaki {Takuya Matsuzaki Dblpdgxbgcb}; Yusuke Miyao {Yusuke Miyao Dblpdexegh}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Ambiguity Resolution by Reordering Rules in Text Containing Errors | Sylvana Sofkova Hashemi {Sylvana Sofkova Hashemi Dblpsxsylvanasofkova}
+Nbest Dependency Parsing with linguistically rich models | Xiaodong Shi {Xiaodong Shi Dblphdxfaff}
+Symbolic Preference Using Simple Scoring | Paula Newman {Paula Newman Dblpdjxdaa}
+Synchronous Grammars and Transducers: Good News and Bad News | Stuart Shieber {Stuart Shieber Dblpsxstuartmshieber}
+Are Very Large Context-Free Grammars Tractable? | Pierre Boullier {Pierre Boullier Dblpcbxgjhg}; Benoît Sagot {Benoît Sagot Dblpggxbabg}
+Pomset mcfgs | Michael Pan {Michael Pan Dblpjaxggaj}
+Modular and Efficient Top-Down Parsing for Ambiguous Left-Recursive Grammars | Richard Frost {Richard Frost Dblpfexfhbj}; Rahmatullah Hafiz {Rahmatullah Hafiz Dblpafxcbi}; Paul Callaghan {Paul Callaghan Dblpcaxgfch}
+On the Complexity of Non-Projective Data-Driven Dependency Parsing | Ryan McDonald {Ryan McDonald Dblpmxryantmcdonald}; Giorgio Satta {Giorgio Satta Dblpgjxggee}
+Dependency Parsing with Second-Order Feature Maps and Annotated Semantic Information | Massimiliano Ciaramita {Massimiliano Ciaramita Dblpdbxjbg}; Giuseppe Attardi {Giuseppe Attardi Dblpaxgattardi}
+A Latent Variable Model for Generative Dependency Parsing | Ivan Titov {Ivan Titov Dblpaixfdjbyb}; James Henderson {James Henderson Dblphxjameshenderson}
+Three-Dimensional Parametrization for Parsing Morphologically Rich Languages | Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg}; Khalil Sima’an {Khalil Sima’an Dblpicxbcgc}
+Data-Driven Dependency Parsing across Languages and Domains: Perspectives from the CoNLL-2007 Shared task | Joakim Nivre {Joakim Nivre Dblpnxjoakimnivre}
+@session Organizers |
+@talk Organizing committee | Harry Bunt {Harry Bunt Dblphfxgcfb} [organizer]; Paola Merlo {Paola Merlo Dblpjexcjah} [organizer]

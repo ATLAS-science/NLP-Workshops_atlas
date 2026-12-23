@@ -1,0 +1,18 @@
+# KaLLM 2024, held with ACL 2024
+# source: https://aclanthology.org/volumes/2024.kallm-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Multi-hop Database Reasoning with Virtual Knowledge Graph | Juhee Son {Juhee Son Dblpcjexiicg}; Yeon Seonwoo {Yeon Seonwoo Dblpcchxdcag}; Seunghyun Yoon {Seunghyun Yoon Dblpgixdacayc}; James Thorne {James Thorne Dblpcaexbdia}; Alice Oh {Alice Oh Dblpfaxhfgc}
+Zero- and Few-Shots Knowledge Graph Triplet Extraction with Large Language Models | Andrea Papaluca {Andrea Papaluca Dblpcebxjigi}; Daniel Krefl {Daniel Krefl Dblpcbbxhici}; Sergio Rodríguez Méndez {Sergio Rodríguez Méndez Dblpdgcxifdb}; Artem Lensky {Artem Lensky Dblpicxbafie}; Hanna Suominen {Hanna Suominen Dblpcixdagh}
+Analysis of LLM’s “Spurious” Correct Answers Using Evidence Information of Multi-hop QA Datasets | Ai Ishii {Ai Ishii Dblpbgcxibag}; Naoya Inoue {Naoya Inoue Dblpeixegbi}; Hisami Suzuki {Hisami Suzuki Dblpjdxehia}; Satoshi Sekine {Satoshi Sekine Dblpbaxbgd}
+Application of Generative AI as an Enterprise Wikibase Knowledge Graph Q&A System | Renê Mendes {Renê Mendes Dblpddaxfafa}; Dimas Oliveira; Victor Garcia
+KGAST: From Knowledge Graphs to Annotated Synthetic Texts | Nakanyseth Vuth {Nakanyseth Vuth Dblpdifxjece}; Gilles Sérasset {Gilles Sérasset Dblpgixfeeg}; Didier Schwab {Didier Schwab Dblpacxeaii}
+HRGraph: Leveraging LLMs for HR Data Knowledge Graphs with Information Propagation-based Job Recommendation | Azmine Toushik Wasi {Azmine Toushik Wasi Dblpdegxaeie}
+Adapting Multilingual LLMs to Low-Resource Languages with Knowledge Graphs via Adapters | Daniil Gurgurov {Daniil Gurgurov Dblpdiaxhibe}; Mareike Hartmann {Mareike Hartmann Dblpcagxgifj}; Simon Ostermann {Simon Ostermann Dblpddxhgieyc}
+Ontology-guided Knowledge Graph Construction from Maintenance Short Texts | Zeno van Cauter {Zeno van Cauter Dblpeeixcejj}; Nikolay Yakovets {Nikolay Yakovets Dblpjcxjgig}
+Educational Material to Knowledge Graph Conversion: A Methodology to Enhance Digital Education | Miquel Canal-Esteve {Miquel Canal-Esteve Dblpdiixfgfg}; Yoan Gutiérrez {Yoan Gutiérrez Dblpggxjhgg}
+STAGE: Simplified Text-Attributed Graph Embeddings using Pre-trained LLMs | Aaron Zolnai-Lucas {Aaron Zolnai-Lucas Dblpdidxggic}; Jack Boylan {Jack Boylan Dblpdhgxjdif}; Chris Hokamp {Chris Hokamp Dblpbdexjbcg}; Parsa Ghaffari {Parsa Ghaffari Dblpbiaxhcbb}
+Zero-Shot Fact-Checking with Semantic Triples and Knowledge Graphs | Moy Yuan {Moy Yuan Dblpddbxccfj}; Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}
+Fine-tuning Language Models for Triple Extraction with Data Augmentation | Yujia Zhang {Yujia Zhang Dblpbbgxbfagybc}; Tyler Sadler {Tyler Sadler Dblpeeexdagb}; Mohammad Reza Taesiri {Mohammad Reza Taesiri Dblpdadxaefi}; Wenjie Xu {Wenjie Xu Dblpcfxbica}; Marek Reformat {Marek Reformat Dblpbaxggah}
+Improving LLM-based KGQA for multi-hop Question Answering with implicit reasoning in few-shot examples | Mili Shah {Mili Shah Dblpjdxjifj}; Joyce Cahoon {Joyce Cahoon Dblpcedxjcch}; Mirco Milletari; Jing Tian; Fotis Psallidas {Fotis Psallidas Dblpbdfxfbeb}; Andreas Mueller; Nick Litombe {Nick Litombe Dblpeabxhija}
+@session Organizers |
+@talk Organizing committee | Russa Biswas {Russa Biswas Dblpcccxjfgj} [organizer]; Lucie-Aimée Kaffee {Lucie-Aimée Kaffee Dblpcaexjfdg} [organizer]; Oshin Agarwal {Oshin Agarwal Dblpccixichj} [organizer]; Pasquale Minervini {Pasquale Minervini Dblpfixbabec} [organizer]; Sameer Singh [organizer]; Gerard de Melo {Gerard de Melo Dblpigxbheh} [organizer]

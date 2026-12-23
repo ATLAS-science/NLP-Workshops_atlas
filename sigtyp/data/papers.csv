@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,session,Organizers,,,,sigtyp2019.txt
+1,2019,talk,Organizing committee,Haim Dubossarsky (organizer); Arya D. McCarthy (organizer); Edoardo Maria Ponti (organizer); Ivan Vulić (organizer); Ekaterina Vylomova (organizer); Yevgeni Berzak (organizer); Ryan Cotterell (organizer); Manaal Faruqui (organizer); Anna Korhonen (organizer); Roi Reichart (organizer),Organizers,,sigtyp2019.txt
+2,2025,paper,InstructionCP: A Simple yet Effective Approach for Transferring Large Language Models to Target Languages,Kuang-Ming Chen; Jenq-Neng Hwang; Hung-yi Lee,,,sigtyp2025.txt
+2,2025,paper,Analyzing the Linguistic Priors of Language Models with Synthetic Languages,Alessio Tosolini; Terra Blevins,,,sigtyp2025.txt
+2,2025,paper,Unstable Grounds for Beautiful Trees? Testing the Robustness of Concept Translations in the Compilation of Multilingual Wordlists,David Snee; Luca Ciucci; Arne Rubehn; Kellen Parker van Dam; Johann-Mattis List,,,sigtyp2025.txt
+2,2025,paper,Annotating and Inferring Compositional Structures in Numeral Systems Across Languages,Arne Rubehn; Christoph Rzymski; Luca Ciucci; Katja Bocklage; Alžběta Kučerová; David Snee; Abishek Stephen; Kellen Parker van Dam; Johann-Mattis List,,,sigtyp2025.txt
+2,2025,paper,Beyond the Data: The Impact of Annotation Inconsistencies in UD Treebanks on Typological Universals and Complexity Assessment,Antoni Brosa-Rodríguez; M. Dolores Jiménez-López,,,sigtyp2025.txt
+2,2025,paper,Beyond cognacy,Gerhard Jäger,,,sigtyp2025.txt
+2,2025,paper,SenWiCh: Sense-Annotation of Low-Resource Languages for WiC using Hybrid Methods,Roksana Goworek; Harpal Singh Karlcut; Hamza Shezad; Nijaguna Darshana; Abhishek Mane; Syam Bondada; Raghav Sikka; Ulvi Mammadov; Rauf Allahverdiyev; Sriram Satkirti Purighella; Paridhi Gupta; Muhinyia Ndegwa; Bao Khanh Tran; Haim Dubossarsky,,,sigtyp2025.txt
+2,2025,paper,XCOMPS: A Multilingual Benchmark of Conceptual Minimal Pairs,Linyang He; Ercong Nie; Sukru Samet Dindar; Arsalan Firoozi; Adrian Florea; Van Nguyen; Corentin Puffay; Riki Shimizu; Haotian Ye; Jonathan Brennan; Helmut Schmid; Hinrich Schütze; Nima Mesgarani,,,sigtyp2025.txt
+2,2025,paper,Tone in Perspective: A Computational Typological Analysis of Tone Function in ASR,Siyu Liang; Gina-Anne Levow,,,sigtyp2025.txt
+2,2025,paper,A discovery procedure for synlexification patterns in the world’s languages,Hannah S. Rognan; Barend Beekhuizen,,,sigtyp2025.txt
+2,2025,paper,Construction-Based Reduction of Translationese for Low-Resource Languages: A Pilot Study on Bavarian,Peiqin Lin; Marion Thaler; Daniela Goschala; Amir Hossein Kargaran; Yihong Liu; André F. T. Martins; Hinrich Schütze,,,sigtyp2025.txt
+2,2025,paper,High-Dimensional Interlingual Representations of Large Language Models,Bryan Wilie; Samuel Cahyawijaya; Junxian He; Pascale Fung,,,sigtyp2025.txt
+2,2025,paper,Domain Meets Typology: Predicting Verb-Final Order from Universal Dependencies for Financial and Blockchain NLP,Zichao Li; Zong Ke,,,sigtyp2025.txt
+2,2025,paper,Token-level semantic typology without a massively parallel corpus,Barend Beekhuizen,,,sigtyp2025.txt
+2,2025,paper,Are Translated Texts Useful for Gradient Word Order Extraction?,Amanda Kann,,,sigtyp2025.txt
+2,2025,session,Organizers,,,,sigtyp2025.txt
+2,2025,talk,Organizing committee,Michael Hahn (organizer); Priya Rani (organizer); Ritesh Kumar (organizer); Andreas Shcherbakov (organizer); Alexey Sorokin (organizer); Oleg Serikov (organizer); Ryan Cotterell (organizer); Ekaterina Vylomova (organizer),Organizers,,sigtyp2025.txt

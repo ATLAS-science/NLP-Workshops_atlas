@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:berenike-loos-dblpbdxfah, dblp: "13/507"}
+  - {id: name:bernardo-magnini-dblpajxbice, dblp: "09/1824"}
+  - {id: name:dan-flickinger-dblpbcxchac, dblp: "12/2702"}
+  - {id: name:emanuele-pianta-dblpgixgjbg, dblp: "68/6916"}
+  - {id: name:enrico-motta-dblpmxenricomotta, dblp: "m/EnricoMotta"}
+  - {id: name:enrique-alfonseca-dblpcdxcbci, dblp: "23/2128"}
+  - {id: name:eric-nichols-dblpjixedgf, dblp: "98/4365"}
+  - {id: name:fabian-m-suchanek-dblpbdxbdjg, dblp: "13/1396"}
+  - {id: name:francis-bond-dblpgbxbiai, dblp: "61/1808"}
+  - {id: name:georgiana-ifrim-dblpbbxgbej, dblp: "11/6149"}
+  - {id: name:gerhard-weikum-dblpwxgerhardweikum, dblp: "w/GerhardWeikum"}
+  - {id: name:key-sun-choi-dblpjhxgjgj, dblp: "97/6969"}
+  - {id: name:koen-deschacht-dblpfdxbeee, dblp: "53/1444"}
+  - {id: name:lucia-specia-dblpcdxcjaa, dblp: "23/2900"}
+  - {id: name:manabu-okumura-dblphjxbcf, dblp: "79/125"}
+  - {id: name:manuela-speranza-dblpdaxehcg, dblp: "30/4726"}
+  - {id: name:maria-ruiz-casado-dblpcfxefdg, dblp: "25/4536"}
+  - {id: name:marie-francine-moens-dblpmxmariefrancinemoens, dblp: "m/MarieFrancineMoens"}
+  - {id: name:octavian-popescu-dblpfixdg, dblp: "58/36"}
+  - {id: name:pablo-castells-dblpcxpablocastells, dblp: "c/PabloCastells"}
+  - {id: name:paola-velardi-dblpbcxciah, dblp: "12/2807"}
+  - {id: name:paul-buitelaar-dblpaixdahf, dblp: "08/3075"}
+  - {id: name:philipp-cimiano-dblpbcxbjid, dblp: "12/1983"}
+  - {id: name:pum-mo-ryu-dblpahxcfhd, dblp: "07/2573"}
+  - {id: name:roberto-navigli-dblpnxrobertonavigli, dblp: "n/RobertoNavigli"}
+  - {id: name:sanae-fujita-dblpfbxfbjj, dblp: "51/5199"}
+  - {id: name:takaaki-tanaka-dblpdfxchfc, dblp: "35/2752"}

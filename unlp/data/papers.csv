@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,From English-Centric to Effective Bilingual: LLMs with Custom Tokenizers for Underrepresented Languages,Artur Kiulian; Anton Polishko; Mykola Khandoga; Yevhen Kostiuk; Guillermo Gabrielli; Łukasz Gagała; Fadi Zaraket; Qusai Abu Obaida; Hrishikesh Garud; Wendy Wing Yee Mak; Dmytro Chaplynskyi; Selma Amor; Grigol Peradze,,,unlp2025.txt
+1,2025,paper,Benchmarking Multimodal Models for Ukrainian Language Understanding Across Academic and Cultural Domains,Yurii Paniv; Artur Kiulian; Dmytro Chaplynskyi; Mykola Khandoga; Anton Polishko; Tetiana Bas; Guillermo Gabrielli,,,unlp2025.txt
+1,2025,paper,Improving Named Entity Recognition for Low-Resource Languages Using Large Language Models: A Ukrainian Case Study,Vladyslav Radchenko; Nazarii Drushchak,,,unlp2025.txt
+1,2025,paper,UAlign: LLM Alignment Benchmark for the Ukrainian Language,Andrian Kravchenko; Yurii Paniv; Nazarii Drushchak,,,unlp2025.txt
+1,2025,paper,Comparing Methods for Multi-Label Classification of Manipulation Techniques in Ukrainian Telegram Content,Oleh Melnychuk,,,unlp2025.txt
+1,2025,paper,Framing the Language: Fine-Tuning Gemma 3 for Manipulation Detection,Mykola Khandoga; Yevhen Kostiuk; Anton Polishko; Kostiantyn Kozlov; Yurii Filipchuk; Artur Kiulian,,,unlp2025.txt
+1,2025,paper,Developing a Universal Dependencies Treebank for Ukrainian Parliamentary Speech,Maria Shvedova; Arsenii Lukashevskyi; Andriy Rysin,,,unlp2025.txt
+1,2025,paper,GBEM-UA: Gender Bias Evaluation and Mitigation for Ukrainian Large Language Models,Mykhailo Buleshnyi; Maksym Buleshnyi; Marta Sumyk; Nazarii Drushchak,,,unlp2025.txt
+1,2025,paper,A Framework for Large-Scale Parallel Corpus Evaluation: Ensemble Quality Estimation Models Versus Human Assessment,Dmytro Chaplynskyi; Kyrylo Zakharov,,,unlp2025.txt
+1,2025,paper,Vuyko Mistral: Adapting LLMs for Low-Resource Dialectal Translation,Roman Kyslyi; Yuliia Maksymiuk; Ihor Pysmennyi,,,unlp2025.txt
+1,2025,paper,Context-Aware Lexical Stress Prediction and Phonemization for Ukrainian TTS Systems,Anastasiia Senyk; Mykhailo Lukianchuk; Valentyna Robeiko; Yurii Paniv,,,unlp2025.txt
+1,2025,paper,The UNLP 2025 Shared Task on Detecting Social Media Manipulation,Roman Kyslyi; Nataliia Romanyshyn; Volodymyr Sydorskyi,,,unlp2025.txt
+1,2025,paper,Transforming Causal LLM into MLM Encoder for Detecting Social Media Manipulation in Telegram,Anton Bazdyrev; Ivan Bashtovyi; Ivan Havlytskyi; Oleksandr Kharytonov; Artur Khodakovskyi,,,unlp2025.txt
+1,2025,paper,On the Path to Make Ukrainian a High-Resource Language,Mykola Haltiuk; Aleksander Smywiński-Pohl,,,unlp2025.txt
+1,2025,paper,Precision vs. Perturbation: Robustness Analysis of Synonym Attacks in Ukrainian NLP,Volodymyr Mudryi; Oleksii Ignatenko,,,unlp2025.txt
+1,2025,paper,Gender Swapping as a Data Augmentation Technique: Developing Gender-Balanced Datasets for Ukrainian Language Processing,Olha Nahurna; Mariana Romanyshyn,,,unlp2025.txt
+1,2025,paper,Introducing OmniGEC: A Silver Multilingual Dataset for Grammatical Error Correction,Roman Kovalchuk; Mariana Romanyshyn; Petro Ivaniuk,,,unlp2025.txt
+1,2025,paper,Improving Sentiment Analysis for Ukrainian Social Media Code-Switching Data,Yurii Shynkarov; Veronika Solopova; Vera Schmitt,,,unlp2025.txt
+1,2025,paper,Hidden Persuasion: Detecting Manipulative Narratives on Social Media During the 2022 Russian Invasion of Ukraine,Kateryna Akhynko; Oleksandr Kosovan; Mykola Trokhymovych,,,unlp2025.txt
+1,2025,paper,Detecting Manipulation in Ukrainian Telegram: A Transformer-Based Approach to Technique Classification and Span Identification,Md. Abdur Rahman; Md Ashiqur Rahman,,,unlp2025.txt
+1,2025,session,Organizers,,,,unlp2025.txt
+1,2025,talk,Organizing committee,Mariana Romanyshyn (organizer),Organizers,,unlp2025.txt

@@ -1,0 +1,74 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Towards Faithful Explanations for Text Classification with Robustness Improvement and Explanation Guided Training,Dongfang Li; Baotian Hu; Qingcai Chen; Shan He,,,trustnlp2023.txt
+1,2023,paper,Driving Context into Text-to-Text Privatization,Stefan Arnold; Dilara Yesilbas; Sven Weinzierl,,,trustnlp2023.txt
+1,2023,paper,Automated Ableism: An Exploration of Explicit Disability Biases in Sentiment and Toxicity Analysis Models,Pranav Narayanan Venkit; Mukund Srinath; Shomir Wilson,,,trustnlp2023.txt
+1,2023,paper,Pay Attention to the Robustness of Chinese Minority Language Models! Syllable-level Textual Adversarial Attack on Tibetan Script,Xi Cao; Dolma Dawa; Nuo Qun; Trashi Nyima,,,trustnlp2023.txt
+1,2023,paper,Can we trust the evaluation on ChatGPT?,Rachith Aiyappa; Jisun An; Haewoon Kwak; Yong-yeol Ahn,,,trustnlp2023.txt
+1,2023,paper,Improving Factuality of Abstractive Summarization via Contrastive Reward Learning,I-chun Chern; Zhiruo Wang; Sanjan Das; Bhavuk Sharma; Pengfei Liu; Graham Neubig,,,trustnlp2023.txt
+1,2023,paper,Examining the Causal Impact of First Names on Language Models: The Case of Social Commonsense Reasoning,Sullam Jeoung; Jana Diesner; Halil Kilicoglu,,,trustnlp2023.txt
+1,2023,paper,Reliability Check: An Analysis of GPT-3’s Response to Sensitive Topics and Prompt Wording,Aisha Khatun; Daniel Brown,,,trustnlp2023.txt
+1,2023,paper,Sample Attackability in Natural Language Adversarial Attacks,Vyas Raina; Mark Gales,,,trustnlp2023.txt
+1,2023,paper,A Keyword Based Approach to Understanding the Overpenalization of Marginalized Groups by English Marginal Abuse Models on Twitter,Kyra Yee; Alice Schoenauer Sebag; Olivia Redfield; Matthias Eck; Emily Sheng; Luca Belli,,,trustnlp2023.txt
+1,2023,paper,An Empirical Study of Metrics to Measure Representational Harms in Pre-Trained Language Models,Saghar Hosseini; Hamid Palangi; Ahmed Hassan Awadallah,,,trustnlp2023.txt
+1,2023,paper,Linguistic Properties of Truthful Response,Bruce W. Lee; Benedict Florance Arockiaraj; Helen Jin,,,trustnlp2023.txt
+1,2023,paper,Debunking Biases in Attention,Shijing Chen; Usman Naseem; Imran Razzak,,,trustnlp2023.txt
+1,2023,paper,Guiding Text-to-Text Privatization by Syntax,Stefan Arnold; Dilara Yesilbas; Sven Weinzierl,,,trustnlp2023.txt
+1,2023,paper,Are fairness metric scores enough to assess discrimination biases in machine learning?,Fanny Jourdan; Laurent Risser; Jean-michel Loubes; Nicholas Asher,,,trustnlp2023.txt
+1,2023,paper,DEPTH+: An Enhanced Depth Metric for Wikipedia Corpora Quality,Saied Alshahrani; Norah Alshahrani; Jeanna Matthews,,,trustnlp2023.txt
+1,2023,paper,Distinguishing Fact from Fiction: A Benchmark Dataset for Identifying Machine-Generated Scientific Papers in the LLM Era,Edoardo Mosca; Mohamed Hesham Ibrahim Abdalla; Paolo Basso; Margherita Musumeci; Georg Groh,,,trustnlp2023.txt
+1,2023,paper,Detecting Personal Information in Training Corpora: an Analysis,Nishant Subramani; Sasha Luccioni; Jesse Dodge; Margaret Mitchell,,,trustnlp2023.txt
+1,2023,paper,Enhancing textual counterfactual explanation intelligibility through Counterfactual Feature Importance,Milan Bhan; Jean-noel Vittaut; Nicolas Chesneau; Marie-jeanne Lesot,,,trustnlp2023.txt
+1,2023,paper,Privacy- and Utility-Preserving NLP with Anonymized data: A case study of Pseudonymization,Oleksandr Yermilov; Vipul Raheja; Artem Chernodub,,,trustnlp2023.txt
+1,2023,paper,GPTs Don’t Keep Secrets: Searching for Backdoor Watermark Triggers in Autoregressive Language Models,Evan Lucas; Timothy Havens,,,trustnlp2023.txt
+1,2023,paper,Make Text Unlearnable: Exploiting Effective Patterns to Protect Personal Data,Xinzhe Li; Ming Liu,,,trustnlp2023.txt
+1,2023,paper,Training Data Extraction From Pre-trained Language Models: A Survey,Shotaro Ishihara,,,trustnlp2023.txt
+1,2023,paper,Expanding Scope: Adapting English Adversarial Attacks to Chinese,Hanyu Liu; Chengyuan Cai; Yanjun Qi,,,trustnlp2023.txt
+1,2023,paper,IMBERT: Making BERT Immune to Insertion-based Backdoor Attacks,Xuanli He; Jun Wang; Benjamin Rubinstein; Trevor Cohn,,,trustnlp2023.txt
+1,2023,paper,On The Real-world Performance of Machine Translation: Exploring Social Media Post-authors’ Perspectives,Ananya Gupta; Jae Takeuchi; Bart Knijnenburg,,,trustnlp2023.txt
+1,2023,paper,Enabling Classifiers to Make Judgements Explicitly Aligned with Human Values,Yejin Bang; Tiezheng Yu; Andrea Madotto; Zhaojiang Lin; Mona Diab; Pascale Fung,,,trustnlp2023.txt
+1,2023,paper,Strength in Numbers: Estimating Confidence of Large Language Models by Prompt Agreement,Gwenyth Portillo Wightman; Alexandra Delucia; Mark Dredze,,,trustnlp2023.txt
+1,2023,session,Organizers,,,,trustnlp2023.txt
+1,2023,talk,Organizing committee,Anaelia Ovalle (organizer); Kai-Wei Chang (organizer); Ninareh Mehrabi (organizer); Yada Pruksachatkun (organizer); Aram Galystan (organizer); Jwala Dhamala (organizer); Apurv Verma (organizer); Trista Cao (organizer); Anoop Kumar (organizer); Rahul Gupta (organizer),Organizers,,trustnlp2023.txt
+2,2026,paper,Evaluating Cross-Lingual Behavior and Consistency of Multimodal Large Language Models,Hao Wang; Pinzhi Huang; Daisuke Kawahara,,,trustnlp2026.txt
+2,2026,paper,Through a Compressed Lens: Investigating The Impact of Quantization on Factual Knowledge Recall,Qianli Wang; Mingyang Wang; Nils Feldhus; Simon Ostermann; Yuan Cao; Hinrich Schuetze; Sebastian Möller; Vera Schmitt,,,trustnlp2026.txt
+2,2026,paper,Uncertainty-Aware Proxy Attribute Reasoning for Reliable Media Bias Detection,Chin-Po Chen; Jeng-Lin Li; Ming-Ching Chang,,,trustnlp2026.txt
+2,2026,paper,Quantifying LLM Safety Degradation Under Repeated Attacks Using Survival Analysis,Zvi Topol,,,trustnlp2026.txt
+2,2026,paper,ClaimCLAIRE: A Trust-Aware Multi-Component Fact-Checking Agent for Open-World Claims,Xinman Liu; Mayank Sharma,,,trustnlp2026.txt
+2,2026,paper,ChatbotManip: a Dataset to Facilitate Evaluation and Oversight of Manipulative Chatbot Behaviour,Jack Luigi Henry Contro; Simrat Deol; Martim Brandao; Yulan He,,,trustnlp2026.txt
+2,2026,paper,Controllable Pareto Trade-off between Fairness and Accuracy,Yongkang Du; Jieyu Zhao; Yijun Yang; Tianyi Zhou,,,trustnlp2026.txt
+2,2026,paper,"What are They Thinking? Delineation, Probing, and Tracking of Concepts in LLMs",Mohamed Abdelwahab; Michelle Yu Collins; Sihan Chen; Yi Cheng Zhao; Zafarullah Mahmood; Jiading Zhu; Soliman Ali; Jonathan Rose,,,trustnlp2026.txt
+2,2026,paper,Hair-Trigger Alignment: Black-Box Evaluation Cannot Guarantee Post-Update Alignment,Yavuz Faruk Bakman; Duygu Nur Yaldiz; Salman Avestimehr; Sai Praneeth Karimireddy,,,trustnlp2026.txt
+2,2026,paper,Teaching People LLM’s Errors and Getting it Right,Nathan Stringham; Fateme Hashemi Chaleshtori; Xinyuan Yan; Zhichao Xu; Bei Wang; Ana Marasovic,,,trustnlp2026.txt
+2,2026,paper,"Linear Probes Detect Task Format, Not Reasoning Mode in Language Model Hidden States",Subramanyam Sahoo; Vinija Jain; Aman Chadha; Divya Chaudhary,,,trustnlp2026.txt
+2,2026,paper,KoLegalQA: A Korean Legal QA Dataset for Trustworthy and Explanation-Grounded Legal AI,Yongtae Lee; Surin Lee; Sumin Kim; S M Wahidur Rahman; Heung-No Lee,,,trustnlp2026.txt
+2,2026,paper,Authorization-First Retrieval: Enforcing Least Privilege in Multi-Agent RAG Systems,Rohith Namboothiri,,,trustnlp2026.txt
+2,2026,paper,PII Jailbreaking in LLMs via Activation Steering Reveals Personal Information Leakage,Krishna Kanth Nakka; Xue Jiang; Dmitrii Usynin; Xuebing Zhou,,,trustnlp2026.txt
+2,2026,paper,Coercion Suppression Increases Preference Hallucinations via a Deceptive Bypass in K-Level Negotiation Agents,Jihye Kim,,,trustnlp2026.txt
+2,2026,paper,Purdah and Patriarchy: Evaluating and Mitigating South Asian Biases in Open-Ended Multilingual LLM Generations,Mamnuya Rinki; Chahat Raj; Anjishnu Mukherjee; Ziwei Zhu,,,trustnlp2026.txt
+2,2026,paper,Ghost Context: Measuring Cross-Context Interference in Long-Context Language Models,Rohith Namboothiri,,,trustnlp2026.txt
+2,2026,paper,Understanding the Effects of Safety Unalignment on Reasoning- and Instruction-Tuned Large Language Models,John Timothy Halloran,,,trustnlp2026.txt
+2,2026,paper,ReacTOD: Bounded Neuro-Symbolic Agentic NLU for Zero-Shot Dialogue State Tracking,Yanjun Lin; Zimo Xiao; Kartik Natarajan; Mahesh Sankaranarayanan; Niraj Nawanit; Rakshit Parashar; Austin Zhang; Karthik Konaraddi; Rishita Mote; Wei Niu,,,trustnlp2026.txt
+2,2026,paper,Geometric Deviation as an Unsupervised Pre-Generation Reliability Signal: Probing LLM Representations for Answerability,Yucheng Du,,,trustnlp2026.txt
+2,2026,paper,Multilingual Steering by Design: Multilingual Sparse Autoencoders and Principled Layer Selection,Yusser Al Ghussin; Daniil Gurgurov; Tanja Baeumel; Josef van Genabith; Patrick Schramowski; Simon Ostermann,,,trustnlp2026.txt
+2,2026,paper,Deactivating Refusal Triggers: Understanding and Mitigating Overrefusal in Safety Alignment,Zhiyu Xue; Zimo Qi; Guangliang Liu; Bocheng Chen; Ramtin Pedarsani,,,trustnlp2026.txt
+2,2026,paper,A Systematic Taxonomy of Failure Modes in Retrieval-Augmented Generation Systems,Anupama Garani,,,trustnlp2026.txt
+2,2026,paper,Improving the Faithfulness of LLM-based Abstractive Summarization with Span-level Unlikelihood Training,Sicong Huang; Qianqi Yan; Shengze Wang; Ian Lane,,,trustnlp2026.txt
+2,2026,paper,Context Misleads LLMs: The Role of Context Filtering in Maintaining Safe Alignment of LLMs,Jinhwa Kim; Ian Harris,,,trustnlp2026.txt
+2,2026,paper,Lexical Familiarity Predicts Processing Depth for Nonliteral Language in Large Language Models,Lang-Ching Yeh; Yu-Chieh Wang; Shu-Kai Hsieh,,,trustnlp2026.txt
+2,2026,paper,Did You Forget What I Asked? Prospective Memory Failures in Large Language Models,Avni Mittal,,,trustnlp2026.txt
+2,2026,paper,Don’t Want Your LLM to Recommend Nuclear Strike? Try Asking It in Japanese,Rian Touchent,,,trustnlp2026.txt
+2,2026,paper,Toward Dialect-Aware Safety Evaluation for Arabic Large Language Models,Wajdi Zaghouani,,,trustnlp2026.txt
+2,2026,paper,Single-Layer Activation Edits Easily Corrupt Factual Recall but Rarely Repair It,Zacharie Bugaud,,,trustnlp2026.txt
+2,2026,paper,Truth or Dare: Analyzing LLM Susceptibility to External Evidence of Varying Factuality,Han-Yu Su; Kuan-Yu Chu; Yung-Hui Li; Lun-Wei Ku,,,trustnlp2026.txt
+2,2026,paper,The Halo Effect and Language Takeover: Spatiotemporal Attention Decay Explains Vision-Language Model Failures in Simple Visual Counting,Haochen Zhao; Sujian Li,,,trustnlp2026.txt
+2,2026,paper,"Why is ""Chicago"" Predictive of Deceptive Reviews? Using LLMs to Discover Language Phenomena from Lexical Cues",Jiaming Qu; Mengtian Guo; Yue Wang,,,trustnlp2026.txt
+2,2026,paper,Domain-Dependent Safety Behavior in Open-Weight LLMs: An Empirical Study Across Seven Ethical Domains,Zacharie Bugaud,,,trustnlp2026.txt
+2,2026,paper,A Systematic Comparison between Extractive Self-Explanations and Human Rationales in Text Classification,Stephanie Brandl; Oliver Eberle,,,trustnlp2026.txt
+2,2026,paper,Guiding Giants: Lightweight Controllers for Weighted Activation Steering in LLMs,Amr Hegazy; Mostafa Elhoushi; Amr Alanwar,,,trustnlp2026.txt
+2,2026,paper,SURGELLM: Rethinking Multi-Task Evaluation through Task-Aware Feature Gating with Class-Balanced Normalization,Noor Islam S. Mohammad; Ulug Bayazit,,,trustnlp2026.txt
+2,2026,paper,With a Grain of SALT: Are LLMs Fair Across Social Dimensions?,Samee Arif; Zohaib Khan; Maaidah Kaleem Butt; Muhammad Suhaib Rashid; Agha Ali Raza; Awais Athar,,,trustnlp2026.txt
+2,2026,paper,GateKD: Confidence-Gated Closed-Loop Distillation for Robust Reasoning,Kasidit Sermsri; Teerapong Panboonyuen,,,trustnlp2026.txt
+2,2026,paper,The Geometry of Refusal: Linear Instability in Safety-Aligned LLMs,Shivam Ratnakar; Kartikeya Vats,,,trustnlp2026.txt
+2,2026,paper,The Conservative AI: Diagnosing Hold Bias and Reliability Limits in Persona-Based Monetary Policy Simulation,Giyong Kim; Sojung Kim,,,trustnlp2026.txt
+2,2026,session,Organizers,,,,trustnlp2026.txt
+2,2026,talk,Organizing committee,Kai-Wei Chang (organizer); Ninareh Mehrabi (organizer); Satyapriya Krishna (organizer); Anubrata Das (organizer); Jwala Dhamala (organizer); Yang Trista Cao (organizer); Tharindu Kumarage (organizer); Anil Ramakrishna (organizer); Christos Christodoulopoulos (organizer); Yixin Wan (organizer); Aram Galystan (organizer); Anoop Kumar (organizer); Rahul Gupta (organizer),Organizers,,trustnlp2026.txt

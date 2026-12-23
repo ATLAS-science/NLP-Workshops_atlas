@@ -1,0 +1,23 @@
+# UCNLG 2009, held with ACL 2009
+# source: https://aclanthology.org/volumes/W09-28/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Query-focused Summarization Using Text-to-Text Generation: When Information Comes from Multilingual Sources | Kathy McKeown {Kathy McKeown Dblpmxkathleenmckeown}
+Optimization-based Content Selection for Opinion Summarization | Jackie Chi Kit Cheung {Jackie Chi Kit Cheung Dblpaaxjabc}; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje}; Raymond T. Ng {Raymond T. Ng Dblpnxrtng}
+Unsupervised Induction of Sentence Compression Rules | João Cordeiro {João Cordeiro Dblpjcxffaj}; Gaël Dias {Gaël Dias Dblpfjxbibg}; Pavel Brazdil {Pavel Brazdil Dblpbexcfda}
+Evaluation of Automatic Summaries: Metrics under Varying Data Conditions | Karolina Owczarzak {Karolina Owczarzak Dblphaxcech}; Hoa Trang Dang {Hoa Trang Dang Dblpacxbdfg}
+A Classification Algorithm for Predicting the Structure of Summaries | Horacio Saggion {Horacio Saggion Dblpdgxcgii}
+Syntax-Driven Sentence Revision for Broadcast News Summarization | Hideki Tanaka {Hideki Tanaka Dblpffxdide}; Akinori Kinoshita {Akinori Kinoshita Dblpbefxcdhd}; Takeshi Kobayakawa {Takeshi Kobayakawa Dblpgcxehfi}; Tadashi Kumano {Tadashi Kumano Dblpfdxbcfj}; Naoto Katoh {Naoto Katoh Dblpiexbijd}
+A Parse-and-Trim Approach with Information Significance for Chinese Sentence Compression | Wei Xu {Wei Xu Dblpdcxbcbdye}; Ralph Grishman {Ralph Grishman Dblpdcxdbhf}
+Visual Development Process for Automatic Generation of Digital Games Narrative Content | Maria Fernanda Caropreso {Maria Fernanda Caropreso Dblpdbxchdg}; Diana Inkpen {Diana Inkpen Dblpixdianainkpen}; Shahzad Khan; Fazel Keshtkar {Fazel Keshtkar Dblpgixbiid}
+Reducing Redundancy in Multi-document Summarization Using Lexical Semantic Similarity | Iris Hendrickx {Iris Hendrickx Dblpdfxcdda}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}; Erwin Marsi {Erwin Marsi Dblpehxeehc}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}
+Non-textual Event Summarization by Applying Machine Learning to Template-based Language Generation | Mohit Kumar; Dipanjan Das; Sachin Agarwal; Alexander Rudnicky {Alexander Rudnicky Dblpcjxfeab}
+Creating an Annotated Corpus for Generating Walking Directions | Stephanie Schuldes {Stephanie Schuldes Dblpgaxbabaj}; Michael Roth {Michael Roth Dblpgdxhgfyb}; Anette Frank {Anette Frank Dblpicxgfhc}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+The GREC Main Subject Reference Generation Challenge 2009: Overview and Evaluation Results | Anja Belz {Anja Belz Dblpcbcxgaie}; Eric Kow {Eric Kow Dblpjfxdchj}; Jette Viethen {Jette Viethen Dblpacxibfe}; Albert Gatt {Albert Gatt Dblpdixddja}
+The GREC Named Entity Generation Challenge 2009: Overview and Evaluation Results | Anja Belz {Anja Belz Dblpcbcxgaie}; Eric Kow {Eric Kow Dblpjfxdchj}; Jette Viethen {Jette Viethen Dblpacxibfe}
+ICSI-CRF: The Generation of References to the Main Subject and Named Entities Using Conditional Random Fields | Benoit Favre {Benoit Favre Dblpjbxbeec}; Bernd Bohnet {Bernd Bohnet Dblpfjxedjb}
+UDel: Generating Referring Expressions Guided by Psycholinguistc Findings | Charles Greenbacker {Charles Greenbacker Dblpgdxjabi}; Kathleen McCoy {Kathleen McCoy Dblpbebxdjcg}
+JUNLG-MSR: A Machine Learning Approach of Main Subject Reference Selection with Rule Based Improvement | Samir Gupta {Samir Gupta Dblpcexgegb}; Sivaji Bandopadhyay {Sivaji Bandopadhyay Dblpaexcijh}
+UDel: Extending Reference Generation to Multiple Entities | Charles Greenbacker {Charles Greenbacker Dblpgdxjabi}; Kathleen McCoy {Kathleen McCoy Dblpbebxdjcg}
+WLV: A Confidence-based Machine Learning Method for the GREC-NEG’09 Task | Constantin Orăsan {Constantin Orăsan Dblpidxdbg}; Iustin Dornescu {Iustin Dornescu Dblpibxgffc}
+@session Organizers |
+@talk Organizing committee | Anja Belz {Anja Belz Dblpcbcxgaie} [organizer]; Roger Evans {Roger Evans Dblpahxdgja} [organizer]; Sebastian Varges {Sebastian Varges Dblphdxeeec} [organizer]

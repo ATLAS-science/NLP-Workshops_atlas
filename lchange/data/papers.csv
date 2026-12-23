@@ -1,0 +1,92 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,From Insanely Jealous to Insanely Delicious: Computational Models for the Semantic Bleaching of English Intensifiers,Yiwei Luo; Dan Jurafsky; Beth Levin,,,lchange2019.txt
+1,2019,paper,Computational Analysis of the Historical Changes in Poetry and Prose,Amitha Gopidi; Aniket Alam,,,lchange2019.txt
+1,2019,paper,Studying Semantic Chain Shifts with Word2Vec: FOOD>MEAT>FLESH,Richard Zimmermann,,,lchange2019.txt
+1,2019,paper,Evaluation of Semantic Change of Harm-Related Concepts in Psychology,Ekaterina Vylomova; Sean Murphy; Nicholas Haslam,,,lchange2019.txt
+1,2019,paper,Contextualized Diachronic Word Representations,Ganesh Jawahar; Djamé Seddah,,,lchange2019.txt
+1,2019,paper,Semantic Change and Semantic Stability: Variation is Key,Claire Bowern,,,lchange2019.txt
+1,2019,paper,GASC: Genre-Aware Semantic Change for Ancient Greek,Valerio Perrone; Marco Palma; Simon Hengchen; Alessandro Vatri; Jim Q. Smith; Barbara McGillivray,,,lchange2019.txt
+1,2019,paper,Modeling Markedness with a Split-and-Merger Model of Sound Change,Andrea Ceolin; Ollie Sayeed,,,lchange2019.txt
+1,2019,paper,A Method to Automatically Identify Diachronic Variation in Collocations,Marcos Garcia; Marcos García Salido,,,lchange2019.txt
+1,2019,paper,Written on Leaves or in Stones?: Computational Evidence for the Era of Authorship of Old Thai Prose,Attapol Rutherford; Santhawat Thanyawong,,,lchange2019.txt
+1,2019,paper,Identifying Temporal Trends Based on Perplexity and Clustering: Are We Looking at Language Change?,Sidsel Boldsen; Manex Agirrezabal; Patrizia Paggio,,,lchange2019.txt
+1,2019,paper,"Using Word Embeddings to Examine Gender Bias in Dutch Newspapers, 1950-1990",Melvin Wevers,,,lchange2019.txt
+1,2019,paper,Predicting Historical Phonetic Features using Deep Neural Networks: A Case Study of the Phonetic System of Proto-Indo-European,Frederik Hartmann,,,lchange2019.txt
+1,2019,paper,ParHistVis: Visualization of Parallel Multilingual Historical Data,Aikaterini-Lida Kalouli; Rebecca Kehlbeck; Rita Sevastjanova; Katharina Kaiser; Georg A. Kaiser; Miriam Butt,,,lchange2019.txt
+1,2019,paper,Tracing Antisemitic Language Through Diachronic Embedding Projections: France 1789-1914,Rocco Tripodi; Massimo Warglien; Simon Levis Sullam; Deborah Paci,,,lchange2019.txt
+1,2019,paper,DiaHClust: an Iterative Hierarchical Clustering Approach for Identifying Stages in Language Change,Christin Schätzle; Hannah Booth,,,lchange2019.txt
+1,2019,paper,Treat the Word As a Whole or Look Inside? Subword Embeddings Model Language Change and Typology,Yang Xu; Jiasheng Zhang; David Reitter,,,lchange2019.txt
+1,2019,paper,Times Are Changing: Investigating the Pace of Language Change in Diachronic Word Embeddings,Stephanie Brandl; David Lassner,,,lchange2019.txt
+1,2019,paper,The Rationality of Semantic Change,Omer Korat,,,lchange2019.txt
+1,2019,paper,Studying Laws of Semantic Divergence across Languages using Cognate Sets,Ana Sabina Uban; Alina Maria Cristea; Liviu P. Dinu,,,lchange2019.txt
+1,2019,paper,Detecting Syntactic Change Using a Neural Part-of-Speech Tagger,William Merrill; Gigi Stark; Robert Frank,,,lchange2019.txt
+1,2019,paper,Grammar and Meaning: Analysing the Topology of Diachronic Word Embeddings,Yuri Bizzoni; Stefania Degaetano-Ortlieb; Katrin Menzel; Pauline Krielke; Elke Teich,,,lchange2019.txt
+1,2019,paper,Spatio-Temporal Prediction of Dialectal Variant Usage,Péter Jeszenszky; Panote Siriaraya; Philipp Stoeckle; Adam Jatowt,,,lchange2019.txt
+1,2019,paper,One-to-X Analogical Reasoning on Word Embeddings: a Case for Diachronic Armed Conflict Prediction from News Texts,Andrey Kutuzov; Erik Velldal; Lilja Øvrelid,,,lchange2019.txt
+1,2019,paper,"Measuring Diachronic Evolution of Evaluative Adjectives with Word Embeddings: the Case for English, Norwegian, and Russian",Julia Rodina; Daria Bakshandaeva; Vadim Fomin; Andrey Kutuzov; Samia Touileb; Erik Velldal,,,lchange2019.txt
+1,2019,paper,Semantic Change in the Language of UK Parliamentary Debates,Gavin Abercrombie; Riza Theresa Batista-Navarro,,,lchange2019.txt
+1,2019,paper,Semantic Change and Emerging Tropes In a Large Corpus of New High German Poetry,Thomas Haider; Steffen Eger,,,lchange2019.txt
+1,2019,paper,Conceptual Change and Distributional Semantic Models: an Exploratory Study on Pitfalls and Possibilities,Pia Sommerauer; Antske Fokkens,,,lchange2019.txt
+1,2019,paper,Measuring the Compositionality of Noun-Noun Compounds over Time,Prajit Dhar; Janis Pagel; Lonneke van der Plas,,,lchange2019.txt
+1,2019,paper,Towards Automatic Variant Analysis of Ancient Devotional Texts,Amir Hazem; Béatrice Daille; Dominique Stutzmann; Jacob Currie; Christine Jacquin,,,lchange2019.txt
+1,2019,paper,Understanding the Evolution of Circular Economy through Language Change,Sampriti Mahanty; Frank Boons; Julia Handl; Riza Theresa Batista-Navarro,,,lchange2019.txt
+1,2019,paper,Gaussian Process Models of Sound Change in Indo-Aryan Dialectology,Chundra Cathcart,,,lchange2019.txt
+1,2019,paper,Modeling a Historical Variety of a Low-Resource Language: Language Contact Effects in the Verbal Cluster of Early-Modern Frisian,Jelke Bloem; Arjen Versloot; Fred Weerman,,,lchange2019.txt
+1,2019,paper,Visualizing Linguistic Change as Dimension Interactions,Christin Schätzle; Frederik L. Dennig; Michael Blumenschein; Daniel A. Keim; Miriam Butt,,,lchange2019.txt
+1,2019,session,Organizers,,,,lchange2019.txt
+1,2019,talk,Organizing committee,Nina Tahmasebi (organizer); Lars Borin (organizer); Adam Jatowt (organizer); Yang Xu (organizer),Organizers,,lchange2019.txt
+2,2021,paper,Time-Aware Ancient Chinese Text Translation and Inference,Ernie Chang; Yow-Ting Shiue; Hui-Syuan Yeh; Vera Demberg,,,lchange2021.txt
+2,2021,paper,Three-part diachronic semantic change dataset for Russian,Andrey Kutuzov; Lidia Pivovarova,,,lchange2021.txt
+2,2021,paper,The Corpora They Are a-Changing: a Case Study in Italian Newspapers,Pierpaolo Basile; Annalina Caputo; Tommaso Caselli; Pierluigi Cassotti; Rossella Varvara,,,lchange2021.txt
+2,2021,paper,Linguistic change and historical periodization of Old Literary Finnish,Niko Partanen; Khalid Alnajjar; Mika Hämäläinen; Jack Rueter,,,lchange2021.txt
+2,2021,paper,A diachronic evaluation of gender asymmetry in euphemism,Anna Kapron-King; Yang Xu,,,lchange2021.txt
+2,2021,paper,"The GLAUx corpus: methodological issues in designing a long-term, diverse, multi-layered corpus of Ancient Greek",Alek Keersmaekers,,,lchange2021.txt
+2,2021,paper,Bhāṣācitra: Visualising the dialect geography of South Asia,Aryaman Arora; Adam Farris; Gopalakrishnan R; Samopriya Basu,,,lchange2021.txt
+2,2021,paper,Modeling the Evolution of Word Senses with Force-Directed Layouts of Co-occurrence Networks,Robert Schwanhold; Tim Repke; Ralf Krestel,,,lchange2021.txt
+2,2021,paper,Tracking Semantic Change in Cognate Sets for English and Romance Languages,Ana Sabina Uban; Alina Maria Cristea; Anca Daniela Dinu; Liviu P. Dinu; Simona Georgescu; Laurentiu Zoicas,,,lchange2021.txt
+2,2021,session,Organizers,,,,lchange2021.txt
+2,2021,talk,Organizing committee,Nina Tahmasebi (organizer); Adam Jatowt (organizer); Yang Xu (organizer); Simon Hengchen (organizer); Syrielle Montariol (organizer); Haim Dubossarsky (organizer),Organizers,,lchange2021.txt
+3,2022,paper,A Multilingual Benchmark to Capture Olfactory Situations over Time,Stefano Menini; Teresa Paccosi; Sara Tonelli; Marieke Van Erp; Inger Leemans; Pasquale Lisena; Raphael Troncy; William Tullett; Ali Hürriyetoğlu; Ger Dijkstra; Femke Gordijn; Elias Jürgens; Josephine Koopman; Aron Ouwerkerk; Sanne Steen; Inna Novalija; Janez Brank; Dunja Mladenic; Anja Zidar,,,lchange2022.txt
+3,2022,paper,"Language Acquisition, Neutral Change, and Diachronic Trends in Noun Classifiers",Aniket Kali; Jordan Kodner,,,lchange2022.txt
+3,2022,paper,Deconstructing destruction: A Cognitive Linguistics perspective on a computational analysis of diachronic change,Karlien Franco; Mariana Montes; Kris Heylen,,,lchange2022.txt
+3,2022,paper,What is Done is Done: an Incremental Approach to Semantic Shift Detection,Francesco Periti; Alfio Ferrara; Stefano Montanelli; Martin Ruskov,,,lchange2022.txt
+3,2022,paper,From qualifiers to quantifiers: semantic shift at the paradigm level,Quentin Feltgen,,,lchange2022.txt
+3,2022,paper,Do Not Fire the Linguist: Grammatical Profiles Help Language Models Detect Semantic Change,Mario Giulianelli; Andrey Kutuzov; Lidia Pivovarova,,,lchange2022.txt
+3,2022,paper,Explainable Publication Year Prediction of Eighteenth Century Texts with the BERT Model,Iiro Rastas; Yann Ciarán Ryan; Iiro Tiihonen; Mohammadreza Qaraei; Liina Repo; Rohit Babbar; Eetu Mäkelä; Mikko Tolonen; Filip Ginter,,,lchange2022.txt
+3,2022,paper,Using Cross-Lingual Part of Speech Tagging for Partially Reconstructing the Classic Language Family Tree Model,Anat Samohi; Daniel Weisberg Mitelman; Kfir Bar,,,lchange2022.txt
+3,2022,paper,A New Framework for Fast Automated Phonological Reconstruction Using Trimmed Alignments and Sound Correspondence Patterns,Johann-Mattis List; Robert Forkel; Nathan Hill,,,lchange2022.txt
+3,2022,paper,Caveats of Measuring Semantic Change of Cognates and Borrowings using Multilingual Word Embeddings,Clémentine Fourrier; Syrielle Montariol,,,lchange2022.txt
+3,2022,paper,Lexicon of Changes: Towards the Evaluation of Diachronic Semantic Shift in Chinese,Jing Chen; Emmanuele Chersoni; Chu-ren Huang,,,lchange2022.txt
+3,2022,paper,Low Saxon dialect distances at the orthographic and syntactic level,Janine Siewert; Yves Scherrer; Martijn Wieling,,,lchange2022.txt
+3,2022,paper,"“Vaderland”, “Volk” and “Natie”: Semantic Change Related to Nationalism in Dutch Literature Between 1700 and 1880 Captured with Dynamic Bernoulli Word Embeddings",Marije Timmermans; Eva Vanmassenhove; Dimitar Shterionov,,,lchange2022.txt
+3,2022,paper,Using neural topic models to track context shifts of words: a case study of COVID-related terms before and after the lockdown in April 2020,Olga Kellert; Md Mahmud Uz Zaman,,,lchange2022.txt
+3,2022,paper,Roadblocks in Gender Bias Measurement for Diachronic Corpora,Saied Alshahrani; Esma Wali; Abdullah R Alshamsan; Yan Chen; Jeanna Matthews,,,lchange2022.txt
+3,2022,paper,LSCDiscovery: A shared task on semantic change discovery and detection in Spanish,Frank D. Zamora-Reina; Felipe Bravo-Marquez; Dominik Schlechtweg,,,lchange2022.txt
+3,2022,paper,BOS at LSCDiscovery: Lexical Substitution for Interpretable Lexical Semantic Change Detection,Artem Kudisov; Nikolay Arefyev,,,lchange2022.txt
+3,2022,paper,DeepMistake at LSCDiscovery: Can a Multilingual Word-in-Context Model Replace Human Annotators?,Daniil Homskiy; Nikolay Arefyev,,,lchange2022.txt
+3,2022,paper,UAlberta at LSCDiscovery: Lexical Semantic Change Detection via Word Sense Disambiguation,Daniela Teodorescu; Spencer von der Ohe; Grzegorz Kondrak,,,lchange2022.txt
+3,2022,paper,CoToHiLi at LSCDiscovery: the Role of Linguistic Features in Predicting Semantic Change,Ana Sabina Uban; Alina Maria Cristea; Anca Daniela Dinu; Liviu P. Dinu; Simona Georgescu; Laurentiu Zoicas,,,lchange2022.txt
+3,2022,paper,HSE at LSCDiscovery in Spanish: Clustering and Profiling for Lexical Semantic Change Discovery,Kseniia Kashleva; Alexander Shein; Elizaveta Tukhtina; Svetlana Vydrina,,,lchange2022.txt
+3,2022,paper,GlossReader at LSCDiscovery: Train to Select a Proper Gloss in English – Discover Lexical Semantic Change in Spanish,Maxim Rachinskiy; Nikolay Arefyev,,,lchange2022.txt
+3,2022,session,Organizers,,,,lchange2022.txt
+3,2022,talk,Organizing committee,Nina Tahmasebi (organizer); Syrielle Montariol (organizer); Andrey Kutuzov (organizer); Simon Hengchen (organizer); Haim Dubossarsky (organizer); Lars Borin (organizer),Organizers,,lchange2022.txt
+4,2024,paper,Invited paper: Computer-Assisted Language Comparison with EDICTOR 3,Johann-Mattis List; Kellen van Dam,,,lchange2024.txt
+4,2024,paper,"Exploring Diachronic and Diatopic Changes in Dialect Continua: Tasks, Datasets and Challenges",Melis Çelikkol; Lydia Körber; Wei Zhao,,,lchange2024.txt
+4,2024,paper,Similarity-Based Cluster Merging for Semantic Change Modeling,Christopher Brückner; Leixin Zhang; Pavel Pecina,,,lchange2024.txt
+4,2024,paper,Historical Ink: Semantic Shift Detection for 19th Century Spanish,Tony Montes; Laura Manrique-Gómez; Rubén Manrique,,,lchange2024.txt
+4,2024,paper,Presence or Absence: Are Unknown Word Usages in Dictionaries?,Xianghe Ma; Dominik Schlechtweg; Wei Zhao,,,lchange2024.txt
+4,2024,paper,Towards a GoldenHymns Dataset for Studying Diachronic Trends in 19th Century Danish Religious Hymns,Ea Lindhardt Overgaard; Pascale Feldkamp; Yuri Bizzoni,,,lchange2024.txt
+4,2024,paper,A Feature-Based Approach to Annotate the Syntax of Ancient Chinese,Chenrong Zhao,,,lchange2024.txt
+4,2024,paper,AXOLOTL’24 Shared Task on Multilingual Explainable Semantic Change Modeling,Mariia Fedorova; Timothee Mickus; Niko Partanen; Janine Siewert; Elena Spaziani; Andrey Kutuzov,,,lchange2024.txt
+4,2024,paper,Improving Word Usage Graphs with Edge Induction,Bill Noble; Francesco Periti; Nina Tahmasebi,,,lchange2024.txt
+4,2024,paper,Towards a Complete Solution to Lexical Semantic Change: an Extension to Multiple Time Periods and Diachronic Word Sense Induction,Francesco Periti; Nina Tahmasebi,,,lchange2024.txt
+4,2024,paper,TartuNLP @ AXOLOTL-24: Leveraging Classifier Output for New Sense Detection in Lexical Semantics,Aleksei Dorkin; Kairit Sirts,,,lchange2024.txt
+4,2024,paper,EtymoLink: A Structured English Etymology Dataset,Yuan Gao; Weiwei Sun,,,lchange2024.txt
+4,2024,paper,Complexity and Indecision: A Proof-of-Concept Exploration of Lexical Complexity and Lexical Semantic Change,David Alfter,,,lchange2024.txt
+4,2024,paper,Can political dogwhistles be predicted by distributional methods for analysis of lexical semantic change?,Max Boholm; Björn Rönnerstrand; Ellen Breitholtz; Robin Cooper; Elina Lindgren; Gregor Rettenegger; Asad Sayeed,,,lchange2024.txt
+4,2024,paper,Towards an Onomasiological Study of Lexical Semantic Change Through the Induction of Concepts,Bastien Liétard; Mikaela Keller; Pascal Denis,,,lchange2024.txt
+4,2024,paper,Deep-change at AXOLOTL-24: Orchestrating WSD and WSI Models for Semantic Change Modeling,Denis Kokosinskii; Mikhail Kuklin; Nikolay Arefyev,,,lchange2024.txt
+4,2024,paper,Exploring Sound Change Over Time: A Review of Computational and Human Perception,Siqi He; Wei Zhao,,,lchange2024.txt
+4,2024,paper,A Few-shot Learning Approach for Lexical Semantic Change Detection Using GPT-4,Zhengfei Ren; Annalina Caputo; Gareth Jones,,,lchange2024.txt
+4,2024,session,Organizers,,,,lchange2024.txt
+4,2024,talk,Organizing committee,Nina Tahmasebi (organizer); Syrielle Montariol (organizer); Andrey Kutuzov (organizer); David Alfter (organizer); Francesco Periti (organizer); Pierluigi Cassotti (organizer); Netta Huebscher (organizer),Organizers,,lchange2024.txt

@@ -1,0 +1,61 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Clinical BERTScore: An Improved Measure of Automatic Speech Recognition Performance in Clinical Settings,Joel Shor; Ruyue Agnes Bi; Subhashini Venugopalan; Steven Ibara; Roman Goldenberg; Ehud Rivlin,,,clinicalnlp2023.txt
+1,2023,paper,Medical Visual Textual Entailment for Numerical Understanding of Vision-and-Language Models,Hitomi Yanaka; Yuta Nakamura; Yuki Chida; Tomoya Kurosawa,,,clinicalnlp2023.txt
+1,2023,paper,Privacy-Preserving Knowledge Transfer through Partial Parameter Sharing,Paul Youssef; Jörg Schlötterer; Christin Seifert,,,clinicalnlp2023.txt
+1,2023,paper,Breaking Barriers: Exploring the Diagnostic Potential of Speech Narratives in Hindi for Alzheimer’s Disease,Kritesh Rauniyar; Shuvam Shiwakoti; Sweta Poudel; Surendrabikram Thapa; Usman Naseem; Mehwish Nasim,,,clinicalnlp2023.txt
+1,2023,paper,Investigating Massive Multilingual Pre-Trained Machine Translation Models for Clinical Domain via Transfer Learning,Lifeng Han; Gleb Erofeev; Irina Sorokina; Serge Gladkoff; Goran Nenadic,,,clinicalnlp2023.txt
+1,2023,paper,Tracking the Evolution of Covid-19 Symptoms through Clinical Conversations,Ticiana Coelho Da Silva; José Fernandes De Macêdo; Régis Magalhães,,,clinicalnlp2023.txt
+1,2023,paper,Aligning Factual Consistency for Clinical Studies Summarization through Reinforcement Learning,Xiangru Tang; Arman Cohan; Mark Gerstein,,,clinicalnlp2023.txt
+1,2023,paper,Navigating Data Scarcity: Pretraining for Medical Utterance Classification,Do June Min; Veronica Perez-Rosas; Rada Mihalcea,,,clinicalnlp2023.txt
+1,2023,paper,Hindi Chatbot for Supporting Maternal and Child Health Related Queries in Rural India,Ritwik Mishra; Simranjeet Singh; Jasmeet Kaur; Pushpendra Singh; Rajiv Shah,,,clinicalnlp2023.txt
+1,2023,paper,Multi-Task Training with In-Domain Language Models for Diagnostic Reasoning,Brihat Sharma; Yanjun Gao; Timothy Miller; Matthew Churpek; Majid Afshar; Dmitriy Dligach,,,clinicalnlp2023.txt
+1,2023,paper,Context-aware Medication Event Extraction from Unstructured Text,Noushin Salek Faramarzi; Meet Patel; Sai Harika Bandarupally; Ritwik Banerjee,,,clinicalnlp2023.txt
+1,2023,paper,Improving Automatic KCD Coding: Introducing the KoDAK and an Optimized Tokenization Method for Korean Clinical Documents,Geunyeong Jeong; Juoh Sun; Seokwon Jeong; Hyunjin Shin; Harksoo Kim,,,clinicalnlp2023.txt
+1,2023,paper,Who needs context? Classical techniques for Alzheimer’s disease detection,Behrad Taghibeyglou; Frank Rudzicz,,,clinicalnlp2023.txt
+1,2023,paper,Knowledge Injection for Disease Names in Logical Inference between Japanese Clinical Texts,Natsuki Murakami; Mana Ishida; Yuta Takahashi; Hitomi Yanaka; Daisuke Bekki,,,clinicalnlp2023.txt
+1,2023,paper,Training Models on Oversampled Data and a Novel Multi-class Annotation Scheme for Dementia Detection,Nadine Abdelhalim; Ingy Abdelhalim; Riza Batista-Navarro,,,clinicalnlp2023.txt
+1,2023,paper,Improving the Transferability of Clinical Note Section Classification Models with BERT and Large Language Model Ensembles,Weipeng Zhou; Majid Afshar; Dmitriy Dligach; Yanjun Gao; Timothy Miller,,,clinicalnlp2023.txt
+1,2023,paper,Can Large Language Models Safely Address Patient Questions Following Cataract Surgery?,Mohita Chowdhury; Ernest Lim; Aisling Higham; Rory McKinnon; Nikoletta Ventoura; Yajie He; Nick De Pennington,,,clinicalnlp2023.txt
+1,2023,paper,Large Scale Sequence-to-Sequence Models for Clinical Note Generation from Patient-Doctor Conversations,Gagandeep Singh; Yue Pan; Jesus Andres-Ferrer; Miguel Del-Agua; Frank Diehl; Joel Pinto; Paul Vozila,,,clinicalnlp2023.txt
+1,2023,paper,clulab at MEDIQA-Chat 2023: Summarization and classification of medical dialogues,Kadir Bulut Ozler; Steven Bethard,,,clinicalnlp2023.txt
+1,2023,paper,Leveraging Natural Language Processing and Clinical Notes for Dementia Detection,Ming Liu; Richard Beare; Taya Collyer; Nadine Andrew; Velandai Srikanth,,,clinicalnlp2023.txt
+1,2023,paper,Automated Orthodontic Diagnosis from a Summary of Medical Findings,Takumi Ohtsuka; Tomoyuki Kajiwara; Chihiro Tanikawa; Yuujin Shimizu; Hajime Nagahara; Takashi Ninomiya,,,clinicalnlp2023.txt
+1,2023,paper,Harnessing the Power of BERT in the Turkish Clinical Domain: Pretraining Approaches for Limited Data Scenarios,Hazal Türkmen; Oguz Dikenelli; Cenk Eraslan; Mehmet Calli; Suha Ozbek,,,clinicalnlp2023.txt
+1,2023,paper,A Meta-dataset of German Medical Corpora: Harmonization of Annotations and Cross-corpus NER Evaluation,Ignacio Llorca; Florian Borchert; Matthieu-P. Schapranow,,,clinicalnlp2023.txt
+1,2023,paper,Uncovering the Potential for a Weakly Supervised End-to-End Model in Recognising Speech from Patient with Post-Stroke Aphasia,Giulia Sanguedolce; Patrick A. Naylor; Fatemeh Geranmayeh,,,clinicalnlp2023.txt
+1,2023,paper,Textual Entailment for Temporal Dependency Graph Parsing,Jiarui Yao; Steven Bethard; Kristin Wright-Bettner; Eli Goldner; David Harris; Guergana Savova,,,clinicalnlp2023.txt
+1,2023,paper,Generating medically-accurate summaries of patient-provider dialogue: A multi-stage approach using large language models,Varun Nair; Elliot Schumacher; Anitha Kannan,,,clinicalnlp2023.txt
+1,2023,paper,Factors Affecting the Performance of Automated Speaker Verification in Alzheimer’s Disease Clinical Trials,Malikeh Ehghaghi; Marija Stanojevic; Ali Akram; Jekaterina Novikova,,,clinicalnlp2023.txt
+1,2023,paper,"Team Cadence at MEDIQA-Chat 2023: Generating, augmenting and summarizing clinical dialogue with large language models",Ashwyn Sharma; David Feldman; Aneesh Jain,,,clinicalnlp2023.txt
+1,2023,paper,Method for Designing Semantic Annotation of Sepsis Signs in Clinical Text,Melissa Yan; Lise Gustad; Lise Høvik; Øystein Nytrø,,,clinicalnlp2023.txt
+1,2023,paper,Prompt Discriminative Language Models for Domain Adaptation,Keming Lu; Peter Potash; Xihui Lin; Yuwen Sun; Zihan Qian; Zheng Yuan; Tristan Naumann; Tianxi Cai; Junwei Lu,,,clinicalnlp2023.txt
+1,2023,paper,Cross-domain German Medical Named Entity Recognition using a Pre-Trained Language Model and Unified Medical Semantic Types,Siting Liang; Mareike Hartmann; Daniel Sonntag,,,clinicalnlp2023.txt
+1,2023,paper,Reducing Knowledge Noise for Improved Semantic Analysis in Biomedical Natural Language Processing Applications,Usman Naseem; Surendrabikram Thapa; Qi Zhang; Liang Hu; Anum Masood; Mehwish Nasim,,,clinicalnlp2023.txt
+1,2023,paper,Medical knowledge-enhanced prompt learning for diagnosis classification from clinical text,Yuxing Lu; Xukai Zhao; Jinzhuo Wang,,,clinicalnlp2023.txt
+1,2023,paper,Multilingual Clinical NER: Translation or Cross-lingual Transfer?,Félix Gaschi; Xavier Fontaine; Parisa Rastin; Yannick Toussaint,,,clinicalnlp2023.txt
+1,2023,paper,UMLS-KGI-BERT: Data-Centric Knowledge Integration in Transformers for Biomedical Entity Recognition,Aidan Mannion; Didier Schwab; Lorraine Goeuriot,,,clinicalnlp2023.txt
+1,2023,paper,WangLab at MEDIQA-Chat 2023: Clinical Note Generation from Doctor-Patient Conversations using Large Language Models,John Giorgi; Augustin Toma; Ronald Xie; Sondra Chen; Kevin An; Grace Zheng; Bo Wang,,,clinicalnlp2023.txt
+1,2023,paper,Automatic Coding at Scale: Design and Deployment of a Nationwide System for Normalizing Referrals in the Chilean Public Healthcare System,Fabián Villena; Matías Rojas; Felipe Arias; Jorge Pacheco; Paulina Vera; Jocelyn Dunstan,,,clinicalnlp2023.txt
+1,2023,paper,Building blocks for complex tasks: Robust generative event extraction for radiology reports under domain shifts,Sitong Zhou; Meliha Yetisgen; Mari Ostendorf,,,clinicalnlp2023.txt
+1,2023,paper,Intersectionality and Testimonial Injustice in Medical Records,Kenya Andrews; Bhuvni Shah; Lu Cheng,,,clinicalnlp2023.txt
+1,2023,paper,Interactive Span Recommendation for Biomedical Text,Louis Blankemeier; Theodore Zhao; Robert Tinn; Sid Kiblawi; Yu Gu; Akshay S. Chaudhari; Hoifung Poon; Sheng Zhang; Mu Wei; Joseph S. Preston,,,clinicalnlp2023.txt
+1,2023,paper,Prompt-based Extraction of Social Determinants of Health Using Few-shot Learning,Giridhar Kaushik Ramachandran; Yujuan Fu; Bin Han; Kevin Lybarger; Nicholas J Dobbins; Özlem Uzuner; Meliha Yetisgen,,,clinicalnlp2023.txt
+1,2023,paper,Teddysum at MEDIQA-Chat 2023: an analysis of fine-tuning strategy for long dialog summarization,Yongbin Jeong; Ju-Hyuck Han; Kyung Min Chae; Yousang Cho; Hyunbin Seo; KyungTae Lim; Key-Sun Choi; Younggyun Hahm,,,clinicalnlp2023.txt
+1,2023,paper,Rare Codes Count: Mining Inter-code Relations for Long-tail Clinical Text Classification,Jiamin Chen; Xuhong Li; Junting Xi; Lei Yu; Haoyi Xiong,,,clinicalnlp2023.txt
+1,2023,paper,NewAgeHealthWarriors at MEDIQA-Chat 2023 Task A: Summarizing Short Medical Conversation with Transformers,Prakhar Mishra; Ravi Theja Desetty,,,clinicalnlp2023.txt
+1,2023,paper,Storyline-Centric Detection of Aphasia and Dysarthria in Stroke Patient Transcripts,Peiqi Sui; Kelvin Wong; Xiaohui Yu; John Volpi; Stephen Wong,,,clinicalnlp2023.txt
+1,2023,paper,Pre-trained language models in Spanish for health insurance coverage,Claudio Aracena; Nicolás Rodríguez; Victor Rocco; Jocelyn Dunstan,,,clinicalnlp2023.txt
+1,2023,paper,Utterance Classification with Logical Neural Network: Explainable AI for Mental Disorder Diagnosis,Yeldar Toleubay; Don Joven Agravante; Daiki Kimura; Baihan Lin; Djallel Bouneffouf; Michiaki Tatsubori,,,clinicalnlp2023.txt
+1,2023,paper,A Survey of Evaluation Methods of Generated Medical Textual Reports,Yongxin Zhou; Fabien Ringeval; François Portet,,,clinicalnlp2023.txt
+1,2023,paper,UMASS_BioNLP at MEDIQA-Chat 2023: Can LLMs generate high-quality synthetic note-oriented doctor-patient conversations?,Junda Wang; Zonghai Yao; Avijit Mitra; Samuel Osebe; Zhichao Yang; Hong Yu,,,clinicalnlp2023.txt
+1,2023,paper,HealthMavericks@MEDIQA-Chat 2023: Benchmarking different Transformer based models for Clinical Dialogue Summarization,Kunal Suri; Saumajit Saha; Atul Singh,,,clinicalnlp2023.txt
+1,2023,paper,SummQA at MEDIQA-Chat 2023: In-Context Learning with GPT-4 for Medical Summarization,Yash Mathur; Sanketh Rangreji; Raghav Kapoor; Medha Palavalli; Amanda Bertsch; Matthew Gormley,,,clinicalnlp2023.txt
+1,2023,paper,Overview of the MEDIQA-Chat 2023 Shared Tasks on the Summarization & Generation of Doctor-Patient Conversations,Asma Ben Abacha; Wen-wai Yim; Griffin Adams; Neal Snider; Meliha Yetisgen,,,clinicalnlp2023.txt
+1,2023,paper,Transfer Learning for Low-Resource Clinical Named Entity Recognition,Nevasini Sasikumar; Krishna Sri Ipsit Mantri,,,clinicalnlp2023.txt
+1,2023,paper,IUTEAM1 at MEDIQA-Chat 2023: Is simple fine tuning effective for multi layer summarization of clinical conversations?,Dhananjay Srivastava,,,clinicalnlp2023.txt
+1,2023,paper,Care4Lang at MEDIQA-Chat 2023: Fine-tuning Language Models for Classifying and Summarizing Clinical Dialogues,Amal Alqahtani; Rana Salama; Mona Diab; Abdou Youssef,,,clinicalnlp2023.txt
+1,2023,paper,Calvados at MEDIQA-Chat 2023: Improving Clinical Note Generation with Multi-Task Instruction Finetuning,Kirill Milintsevich; Navneet Agarwal,,,clinicalnlp2023.txt
+1,2023,paper,DS4DH at MEDIQA-Chat 2023: Leveraging SVM and GPT-3 Prompt Engineering for Medical Dialogue Classification and Summarization,Boya Zhang; Rahul Mishra; Douglas Teodoro,,,clinicalnlp2023.txt
+1,2023,paper,GersteinLab at MEDIQA-Chat 2023: Clinical Note Summarization from Doctor-Patient Conversations through Fine-tuning and In-context Learning,Xiangru Tang; Andrew Tran; Jeffrey Tan; Mark Gerstein,,,clinicalnlp2023.txt
+1,2023,session,Organizers,,,,clinicalnlp2023.txt
+1,2023,talk,Organizing committee,Tristan Naumann (organizer); Asma Ben Abacha (organizer); Steven Bethard (organizer); Kirk Roberts (organizer); Anna Rumshisky (organizer),Organizers,,clinicalnlp2023.txt

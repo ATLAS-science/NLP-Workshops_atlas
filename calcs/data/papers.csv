@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Joint Part-of-Speech and Language ID Tagging for Code-Switched Data,Victor Soto; Julia Hirschberg,,,calcs2018.txt
+1,2018,paper,Phone Merging For Code-Switched Speech Recognition,Sunit Sivasankaran; Brij Mohan Lal Srivastava; Sunayana Sitaram; Kalika Bali; Monojit Choudhury,,,calcs2018.txt
+1,2018,paper,Improving Neural Network Performance by Injecting Background Knowledge: Detecting Code-switching and Borrowing in Algerian texts,Wafia Adouane; Jean-Philippe Bernardy; Simon Dobnik,,,calcs2018.txt
+1,2018,paper,Code-Mixed Question Answering Challenge: Crowd-sourcing Data and Techniques,Khyathi Chandu; Ekaterina Loginova; Vishal Gupta; Josef van Genabith; Günter Neumann; Manoj Chinnakotla; Eric Nyberg; Alan W Black,,,calcs2018.txt
+1,2018,paper,Transliteration Better than Translation? Answering Code-mixed Questions over a Knowledge Base,Vishal Gupta; Manoj Chinnakotla; Manish Shrivastava,,,calcs2018.txt
+1,2018,paper,Language Identification and Analysis of Code-Switched Social Media Text,Deepthi Mave; Suraj Maharjan; Thamar Solorio,,,calcs2018.txt
+1,2018,paper,Code-Switching Language Modeling using Syntax-Aware Multi-Task Learning,Genta Indra Winata; Andrea Madotto; Chien-Sheng Wu; Pascale Fung,,,calcs2018.txt
+1,2018,paper,Predicting the presence of a Matrix Language in code-switching,Barbara Bullock; Wally Guzmán; Jacqueline Serigos; Vivek Sharath; Almeida Jacqueline Toribio,,,calcs2018.txt
+1,2018,paper,Automatic Detection of Code-switching Style from Acoustics,SaiKrishna Rallabandi; Sunayana Sitaram; Alan W Black,,,calcs2018.txt
+1,2018,paper,Accommodation of Conversational Code-Choice,Anshul Bawa; Monojit Choudhury; Kalika Bali,,,calcs2018.txt
+1,2018,paper,Language Informed Modeling of Code-Switched Text,Khyathi Chandu; Thomas Manzini; Sumeet Singh; Alan W Black,,,calcs2018.txt
+1,2018,paper,GHHT at CALCS 2018: Named Entity Recognition for Dialectal Arabic Using Neural Networks,Mohammed Attia; Younes Samih; Wolfgang Maier,,,calcs2018.txt
+1,2018,paper,Simple Features for Strong Performance on Named Entity Recognition in Code-Switched Twitter Data,Devanshu Jain; Maria Kustikova; Mayank Darbari; Rishabh Gupta; Stephen Mayhew,,,calcs2018.txt
+1,2018,paper,Bilingual Character Representation for Efficiently Addressing Out-of-Vocabulary Words in Code-Switching Named Entity Recognition,Genta Indra Winata; Chien-Sheng Wu; Andrea Madotto; Pascale Fung,,,calcs2018.txt
+1,2018,paper,Named Entity Recognition on Code-Switched Data Using Conditional Random Fields,Utpal Kumar Sikdar; Biswanath Barik; Björn Gambäck,,,calcs2018.txt
+1,2018,paper,The University of Texas System Submission for the Code-Switching Workshop Shared Task 2018,Florian Janke; Tongrui Li; Eric Rincón; Gualberto Guzmán; Barbara Bullock; Almeida Jacqueline Toribio,,,calcs2018.txt
+1,2018,paper,Tackling Code-Switched NER: Participation of CMU,Parvathy Geetha; Khyathi Chandu; Alan W Black,,,calcs2018.txt
+1,2018,paper,Multilingual Named Entity Recognition on Spanish-English Code-switched Tweets using Support Vector Machines,Daniel Claeser; Samantha Kent; Dennis Felske,,,calcs2018.txt
+1,2018,paper,Named Entity Recognition on Code-Switched Data: Overview of the CALCS 2018 Shared Task,Gustavo Aguilar; Fahad AlGhamdi; Victor Soto; Mona Diab; Julia Hirschberg; Thamar Solorio,,,calcs2018.txt
+1,2018,paper,IIT (BHU) Submission for the ACL Shared Task on Named Entity Recognition on Code-switched Data,Shashwat Trivedi; Harsh Rangwani; Anil Kumar Singh,,,calcs2018.txt
+1,2018,paper,Code-Switched Named Entity Recognition with Embedding Attention,Changhan Wang; Kyunghyun Cho; Douwe Kiela,,,calcs2018.txt
+1,2018,session,Organizers,,,,calcs2018.txt
+1,2018,talk,Organizing committee,Gustavo Aguilar (organizer); Fahad AlGhamdi (organizer); Victor Soto (organizer); Thamar Solorio (organizer); Mona Diab (organizer); Julia Hirschberg (organizer),Organizers,,calcs2018.txt

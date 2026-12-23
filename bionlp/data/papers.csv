@@ -1,0 +1,864 @@
+edition,year,kind,title,people,session,track,programme
+1,2002,paper,Tuning support vector machines for biomedical named entity recognition,Jun’ichi Kazama; Takaki Makino; Yoshihiro Ohta; Jun’ichi Tsujii,,,bionlp2002.txt
+1,2002,paper,Tagging gene and protein names in full text articles,Lorraine Tanabe; W. John Wilbur,,,bionlp2002.txt
+1,2002,paper,Contrast and variability in gene names,Kevin Bretonnel Cohen; Andrew Dolbey; George Acquaah-Mensah; Lawrence Hunter,,,bionlp2002.txt
+1,2002,paper,Accenting unknown words in a specialized language,Pierre Zweigenbaum; Natalia Grabar,,,bionlp2002.txt
+1,2002,paper,MPLUS: a probabilistic medical language understanding system,Lee Christensen; Peter Haug; Marcelo Fiszman,,,bionlp2002.txt
+1,2002,paper,A transformational-based learner for dependency grammars in discharge summaries,David Campbell; Stephen Johnson,,,bionlp2002.txt
+1,2002,paper,Enhanced natural language access to anatomically-indexed data,Gail Sinclair; Bonnie Webber; Duncan Davidson,,,bionlp2002.txt
+1,2002,paper,"Unsupervised,corpus-based method for extending a biomedical terminology",Olivier Bodenreider; Thomas Rindflesch; Anita Burgun,,,bionlp2002.txt
+1,2002,paper,Biomedical text retrieval in languages with a complex morphology,Stefan Schultz; Martin Honeck; Udo Hahn,,,bionlp2002.txt
+1,2002,paper,Analyzing the Semantics of patient data to rank records of literature retrieval,Eneida A. Mendonca; Stephen Johnson; Yoon-ho Seol; James Cimino,,,bionlp2002.txt
+1,2002,paper,Utilizing text mining results: The Pasta Web System,George Demetriou; Robert Gaizauskas,,,bionlp2002.txt
+1,2002,paper,Medstract: creating large-scale information servers from biomedical texts,James Pustejovsky; José Castaño; Roser Saurí; Jason Zhang; Wei Luo,,,bionlp2002.txt
+1,2002,session,Organizers,,,,bionlp2002.txt
+1,2002,talk,Organizing committee,Stephen Johnson (organizer),Organizers,,bionlp2002.txt
+2,2003,paper,Gene Name Extraction Using FlyBase Resources,Alex Morgan; Lynette Hirschman; Alexander Yeh; Marc Colosimo,,,bionlp2003.txt
+2,2003,paper,Unsupervised Monolingual and Bilingual Word-Sense Disambiguation of Medical Documents using UMLS,Dominic Widdows; Stanley Peters; Scott Cederberg; Chiu-Ki Chan; Diana Steffen; Paul Buitelaar,,,bionlp2003.txt
+2,2003,paper,Using Domain-Specific Verbs for Term Classification,Irena Spasic; Goran Nenadic; Sophia Ananiadou,,,bionlp2003.txt
+2,2003,paper,Enhancing Performance of Protein Name Recognizers Using Collocation,Wen-Juan Hou; Hsin-Hsi Chen,,,bionlp2003.txt
+2,2003,paper,Two-Phase Biomedical NE Recognition based on SVMs,Ki-Joong Lee; Young-Sook Hwang; Hae-Chang Rim,,,bionlp2003.txt
+2,2003,paper,Boosting Precision and Recall of Dictionary-Based Protein Name Recognition,Yoshimasa Tsuruoka; Jun’ichi Tsujii,,,bionlp2003.txt
+2,2003,paper,Effective Adaptation of Hidden Markov Model-based Named Entity Recognizer for Biomedical Domain,Dan Shen; Jie Zhang; Guodong Zhou; Jian Su; Chew-Lim Tan,,,bionlp2003.txt
+2,2003,paper,Bio-Medical Entity Extraction using Support Vector Machines,Koichi Takeuchi; Nigel Collier,,,bionlp2003.txt
+2,2003,paper,Protein Name Tagging for Biomedical Annotation in Text,Kaoru Yamamoto; Taku Kudo; Akihiko Konagaya; Yuji Matsumoto,,,bionlp2003.txt
+2,2003,paper,Answering Clinical Questions with Role Identification,Yun Niu; Graeme Hirst; Gregory McArthur; Patricia Rodriguez-Gianolli,,,bionlp2003.txt
+2,2003,paper,Extracting Information on Pneumonia in Infants Using Natural Language Processing of Radiology Reports,Eneida A. Mendonca; Janet Haas; Lyudmila Shagina; Elaine Larson; Carol Friedman,,,bionlp2003.txt
+2,2003,paper,Identification of Patients with Congestive Heart Failure using a Binary Classifier: A Case Study,Serguei V. Pakhomov; James Buntrock; Christopher G. Chute,,,bionlp2003.txt
+2,2003,paper,Encoding Biomedical Resources in TEI: The Case of the GENIA Corpus,Tomaz Erjavec; Jin-Dong Kim; Tomoko Ohta; Yuka Tateisi; Jun’ichi Tsujii,,,bionlp2003.txt
+2,2003,paper,Exploring Adjectival Modification in Biomedical Discourse Across Two Genres,Olivier Bodenreider; Serguei V. Pakhomov,,,bionlp2003.txt
+2,2003,paper,An Investigation of Various Information Sources for Classifying Biological names,Manabu Torii; Sachin Kamboj; K. Vijay-Shanker,,,bionlp2003.txt
+2,2003,paper,Selecting Text Features for Gene Name Classification: from Documents to Terms,Goran Nenadic; Simon Rice; Irena Spasic; Sophia Ananiadou; Benjamin Stapley,,,bionlp2003.txt
+3,2007,paper,Syntactic complexity measures for detecting Mild Cognitive Impairment,Brian Roark; Margaret Mitchell; Kristy Hollingshead,,,bionlp2007.txt
+3,2007,paper,Determining the Syntactic Structure of Medical Terms in Clinical Notes,Bridget McInnes; Ted Pedersen; Serguei V. Pakhomov,,,bionlp2007.txt
+3,2007,paper,The Role of Roles in Classifying Annotated Biomedical Text,Son Doan; Ai Kawazoe; Nigel Collier,,,bionlp2007.txt
+3,2007,paper,On the unification of syntactic annotations under the Stanford dependency scheme: A case study on BioInfer and GENIA,Sampo Pyysalo; Filip Ginter; Veronika Laippala; Katri Haverinen; Juho Heimonen; Tapio Salakoski,,,bionlp2007.txt
+3,2007,paper,An Unsupervised Method for Extracting Domain-specific Affixes in Biological Literature,Haibin Liu; Christian Blouin; Vlado Kešelj,,,bionlp2007.txt
+3,2007,paper,Combining multiple evidence for gene symbol disambiguation,Hua Xu; Jung-Wei Fan; Carol Friedman,,,bionlp2007.txt
+3,2007,paper,Mining a Lexicon of Technical Terms and Lay Equivalents,Noemie Elhadad; Komal Sutaria,,,bionlp2007.txt
+3,2007,paper,Annotation of Chemical Named Entities,Peter Corbett; Colin Batchelor; Simone Teufel,,,bionlp2007.txt
+3,2007,paper,Recognising Nested Named Entities in Biomedical Text,Beatrice Alex; Barry Haddow; Claire Grover,,,bionlp2007.txt
+3,2007,paper,Exploring the Efficacy of Caption Search for Bioscience Journal Search Interfaces,Marti Hearst; Anna Divoli; Ye Jerry; Michael Wooldridge,,,bionlp2007.txt
+3,2007,paper,ConText: An Algorithm for Identifying Contextual Features from Clinical Text,Wendy Chapman; John Dowling; David Chu,,,bionlp2007.txt
+3,2007,paper,BioNoculars: Extracting Protein-Protein Interactions from Biomedical Text,Amgad Madkour; Kareem Darwish; Hany Hassan; Ahmed Hassan; Ossama Emam,,,bionlp2007.txt
+3,2007,paper,A shared task involving multi-label classification of clinical free text,John Pestian; Chris Brew; Pawel Matykiewicz; DJ Hovermale; Neil Johnson; Kevin Bretonnel Cohen; Wlodzislaw Duch,,,bionlp2007.txt
+3,2007,paper,From indexing the biomedical literature to coding clinical text: experience with MTI and machine learning approaches,Alan Aronson; Olivier Bodenreider; Dina Demner-Fushman; Kin Wah Fung; Vivian K. Lee; James G. Mork; Aurélie Névéol; Lee Peters; Willie J. Rogers,,,bionlp2007.txt
+3,2007,paper,Automatically Restructuring Practice Guidelines using the GEM DTD,Amanda Bouffier; Thierry Poibeau,,,bionlp2007.txt
+3,2007,paper,A Study of Structured Clinical Abstracts and the Semantic Classification of Sentences,Grace Chung; Enrico Coiera,,,bionlp2007.txt
+3,2007,paper,Automatic Code Assignment to Medical Text,Koby Crammer; Mark Dredze; Kuzman Ganchev; Partha Pratim Talukdar; Steven Carroll,,,bionlp2007.txt
+3,2007,paper,Interpreting comparative constructions in biomedical text,Marcelo Fiszman; Dina Demner-Fushman; Francois M. Lang; Philip Goetz; Thomas Rindflesch,,,bionlp2007.txt
+3,2007,paper,The Extraction of Enriched Protein-Protein Interactions from Biomedical Text,Barry Haddow; Michael Matthews,,,bionlp2007.txt
+3,2007,paper,What’s in a gene name? Automated refinement of gene name dictionaries,Jörg Hakenberg,,,bionlp2007.txt
+3,2007,paper,Exploring the Use of NLP in the Disclosure of Electronic Patient Records,David Hardcastle; Catalina Hallett,,,bionlp2007.txt
+3,2007,paper,BaseNPs that contain gene names: domain specificity and genericity,Ian Lewin,,,bionlp2007.txt
+3,2007,paper,Challenges for extracting biomedical knowledge from full text,Tara McIntosh; James R. Curran,,,bionlp2007.txt
+3,2007,paper,Adaptation of POS Tagging for Multiple BioMedical Domains,John E. Miller; Manabu Torii; K. Vijay-Shanker,,,bionlp2007.txt
+3,2007,paper,Information Extraction from Patients’ Free Form Documentation,Agnieszka Mykowiecka; Malgorzata Marciniak,,,bionlp2007.txt
+3,2007,paper,Automatic Indexing of Specialized Documents: Using Generic vs. Domain-Specific Document Representations,Aurélie Névéol; James G. Mork; Alan Aronson,,,bionlp2007.txt
+3,2007,paper,Developing Feature Types for Classifying Clinical Notes,Jon Patrick; Yitao Zhang; Yefeng Wang,,,bionlp2007.txt
+3,2007,paper,Quantitative Data on Referring Expressions in Biomedical Abstracts,Michael Poprat; Udo Hahn,,,bionlp2007.txt
+3,2007,paper,Discovering contradicting protein-protein interactions in text,Olivia Sanchez; Massimo Poesio,,,bionlp2007.txt
+3,2007,paper,Marking time in developmental biology,Gail Sinclair; Bonnie Webber,,,bionlp2007.txt
+3,2007,paper,Evaluating and combining and biomedical named entity recognition systems,Andreas Vlachos,,,bionlp2007.txt
+3,2007,paper,Unsupervised Learning of the Morpho-Semantic Relationship in MEDLINE,W. John Wilbur,,,bionlp2007.txt
+3,2007,paper,Reranking for Biomedical Named-Entity Recognition,Kazuhiro Yoshida; Jun’ichi Tsujii,,,bionlp2007.txt
+3,2007,session,Organizers,,,,bionlp2007.txt
+3,2007,talk,Organizing committee,Kevin Bretonnel Cohen (organizer); Dina Demner-Fushman (organizer); Carol Friedman (organizer); Lynette Hirschman (organizer); John Pestian (organizer),Organizers,,bionlp2007.txt
+4,2008,paper,A Graph Kernel for Protein-Protein Interaction Extraction,Antti Airola; Sampo Pyysalo; Jari Björne; Tapio Pahikkala; Filip Ginter; Tapio Salakoski,,,bionlp2008.txt
+4,2008,paper,Extracting Clinical Relationships from Patient Narratives,Angus Roberts; Robert Gaizauskas; Mark Hepple,,,bionlp2008.txt
+4,2008,paper,Using Automated Feature Optimisation to Create an Adaptable Relation Extraction System,Barry Haddow,,,bionlp2008.txt
+4,2008,paper,Mining the Biomedical Literature for Genic Information,Catalina O. Tudor; K. Vijay-Shanker; Carl J. Schmidt,,,bionlp2008.txt
+4,2008,paper,Accelerating the Annotation of Sparse Named Entities by Dynamic Sentence Selection,Yoshimasa Tsuruoka; Jun’ichi Tsujii; Sophia Ananiadou,,,bionlp2008.txt
+4,2008,paper,"The BioScope corpus: annotation for negation, uncertainty and their scope in biomedical texts",György Szarvas; Veronika Vincze; Richárd Farkas; János Csirik,,,bionlp2008.txt
+4,2008,paper,Recognizing Speculative Language in Biomedical Research Articles: A Linguistically Motivated Perspective,Halil Kilicoglu; Sabine Bergler,,,bionlp2008.txt
+4,2008,paper,Cascaded Classifiers for Confidence-Based Chemical Named Entity Recognition,Peter Corbett; Ann Copestake,,,bionlp2008.txt
+4,2008,paper,How to Make the Most of NE Dictionaries in Statistical NER,Yutaka Sasaki; Yoshimasa Tsuruoka; John McNaught; Sophia Ananiadou,,,bionlp2008.txt
+4,2008,paper,Species Disambiguation for Biomedical Term Identification,Xinglong Wang; Michael Matthews,,,bionlp2008.txt
+4,2008,paper,Knowledge Sources for Word Sense Disambiguation of Biomedical Text,Mark Stevenson; Yinkun Guo; Robert Gaizauskas; David Martinez,,,bionlp2008.txt
+4,2008,paper,Automatic inference of indexing rules for MEDLINE,Aurélie Névéol; Sonya Shooshan; Vincent Claveau,,,bionlp2008.txt
+4,2008,paper,Prediction of Protein Sub-cellular Localization using Information from Texts and Sequences,Hong-Woo Chun; Chisato Yamasaki; Naomi Saichi; Masayuki Tanaka; Teruyoshi Hishiki; Tadashi Imanishi; Takashi Gojobori; Jin-Dong Kim; Jun’ichi Tsujii; Toshihisa Takagi,,,bionlp2008.txt
+4,2008,paper,A Pilot Annotation to Investigate Discourse Connectivity in Biomedical Text,Hong Yu; Nadya Frid; Susan McRoy; Rashmi Prasad; Alan Lee; Aravind Joshi,,,bionlp2008.txt
+4,2008,paper,Conditional Random Fields and Support Vector Machines for Disorder Named Entity Recognition in Clinical Texts,Dingcheng Li; Guergana Savova; Karin Kipper-Schuler,,,bionlp2008.txt
+4,2008,paper,Using Natural Language Processing to Classify Suicide Notes,John Pestian; Pawel Matykiewicz; Jacqueline Grupp-Phelan; Sarah Arszman Lavanier; Jennifer Combs; Robert Kowatch,,,bionlp2008.txt
+4,2008,paper,Extracting Protein-Protein Interaction based on Discriminative Training of the Hidden Vector State Model,Deyu Zhou; Yulan He,,,bionlp2008.txt
+4,2008,paper,A preliminary approach to extract drugs by combining UMLS resources and USAN naming conventions,Isabel Segura-Bedmar; Paloma Martínez; Doaa Samy,,,bionlp2008.txt
+4,2008,paper,Mapping Clinical Notes to Medical Terminologies at Point of Care,Yefeng Wang; Jon Patrick,,,bionlp2008.txt
+4,2008,paper,An Approach to Reducing Annotation Costs for BioNLP,Michael Bloodgood; K. Vijay-Shanker,,,bionlp2008.txt
+4,2008,paper,Temporal Annotation of Clinical Text,Danielle Mowery; Henk Harkema; Wendy Chapman,,,bionlp2008.txt
+4,2008,paper,CBR-Tagger: a case-based reasoning approach to the gene/protein mention problem,Mariana Neves; Monica Chagoyen; José María Carazo; Alberto Pascual-Montano,,,bionlp2008.txt
+4,2008,paper,Textual Information for Predicting Functional Properties of the Genes,Oana Frunza; Diana Inkpen,,,bionlp2008.txt
+4,2008,paper,Determining causal and non-causal relationships in biomedical text by classifying verbs using a Naive Bayesian Classifier,Pieter van der Horn; Bart Bakker; Gijs Geleijnse; Jan Korst; Sergei Kurkin,,,bionlp2008.txt
+4,2008,paper,Statistical Term Profiling for Query Pattern Mining,Paul Buitelaar; Pinar Oezden Wennerberg; Sonja Zillner,,,bionlp2008.txt
+4,2008,paper,Using Language Models to Identify Language Impairment in Spanish-English Bilingual Children,Thamar Solorio; Yang Liu,,,bionlp2008.txt
+4,2008,paper,Raising the Compatibility of Heterogeneous Annotations: A Case Study on,Yue Wang; Kazuhiro Yoshida; Jin-Dong Kim; Rune Saetre; Jun’ichi Tsujii,,,bionlp2008.txt
+4,2008,paper,Adaptive Information Extraction for Complex Biomedical Tasks,Donghui Feng; Gully Burns; Eduard Hovy,,,bionlp2008.txt
+4,2008,session,Organizers,,,,bionlp2008.txt
+4,2008,talk,Organizing committee,Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); Kevin Bretonnel Cohen (organizer); John Pestian (organizer); Jun’ichi Tsujii (organizer); Bonnie Webber (organizer),Organizers,,bionlp2008.txt
+5,2010,paper,Two Strong Baselines for the BioNLP 2009 Event Extraction Task,Andreas Vlachos,,,bionlp2010.txt
+5,2010,paper,Recognizing Biomedical Named Entities Using Skip-Chain Conditional Random Fields,Jingchen Liu; Minlie Huang; Xiaoyan Zhu,,,bionlp2010.txt
+5,2010,paper,Event Extraction for Post-Translational Modifications,Tomoko Ohta; Sampo Pyysalo; Makoto Miwa; Jin-Dong Kim; Jun’ichi Tsujii,,,bionlp2010.txt
+5,2010,paper,Scaling up Biomedical Event Extraction to the Entire PubMed,Jari Björne; Filip Ginter; Sampo Pyysalo; Jun’ichi Tsujii; Tapio Salakoski,,,bionlp2010.txt
+5,2010,paper,A Comparative Study of Syntactic Parsers for Event Extraction,Makoto Miwa; Sampo Pyysalo; Tadayoshi Hara; Jun’ichi Tsujii,,,bionlp2010.txt
+5,2010,paper,Arguments of Nominals in Semantic Interpretation of Biomedical Text,Halil Kilicoglu; Marcelo Fiszman; Graciela Rosemblat; Sean Marimpietri; Thomas Rindflesch,,,bionlp2010.txt
+5,2010,paper,Improving Summarization of Biomedical Documents Using Word Sense Disambiguation,Laura Plaza; Mark Stevenson; Alberto Díaz,,,bionlp2010.txt
+5,2010,paper,Cancer Stage Prediction Based on Patient Online Discourse,Mukund Jha; Noemie Elhadad,,,bionlp2010.txt
+5,2010,paper,An Exploration of Mining Gene Expression Mentions and Their Anatomical Locations from Biomedical Text,Martin Gerner; Goran Nenadic; Casey M. Bergman,,,bionlp2010.txt
+5,2010,paper,Exploring Surface-Level Heuristics for Negation and Speculation Discovery in Clinical Texts,Emilia Apostolova; Noriko Tomuro,,,bionlp2010.txt
+5,2010,paper,Disease Mention Recognition with Specific Features,Md. Faisal Mahbub Chowdhury; Alberto Lavelli,,,bionlp2010.txt
+5,2010,paper,Extraction of Disease-Treatment Semantic Relations from Biomedical Sentences,Oana Frunza; Diana Inkpen,,,bionlp2010.txt
+5,2010,paper,Identifying the Information Structure of Scientific Abstracts: An Investigation of Three Different Schemes,Yufan Guo; Anna Korhonen; Maria Liakata; Ilona Silins; Lin Sun; Ulla Stenius,,,bionlp2010.txt
+5,2010,paper,Reconstruction of Semantic Relationships from Their Projections in Biomolecular Domain,Juho Heimonen; Jari Björne; Tapio Salakoski,,,bionlp2010.txt
+5,2010,paper,Towards Internet-Age Pharmacovigilance: Extracting Adverse Drug Reactions from User Posts in Health-Related Social Networks,Robert Leaman; Laura Wojtulewicz; Ryan Sullivan; Annie Skariah; Jian Yang; Graciela Gonzalez,,,bionlp2010.txt
+5,2010,paper,Semantic Role Labeling of Gene Regulation Events: Preliminary Results,Roser Morante,,,bionlp2010.txt
+5,2010,paper,Ontology-Based Extraction and Summarization of Protein Mutation Impact Information,Nona Naderi; René Witte,,,bionlp2010.txt
+5,2010,paper,Extracting Distinctive Features of Swine (H1N1) Flu through Data Mining Clinical Documents,Heekyong Park; Jinwook Choi,,,bionlp2010.txt
+5,2010,paper,Towards Event Extraction from Full Texts on Infectious Diseases,Sampo Pyysalo; Tomoko Ohta; Han-Cheol Cho; Dan Sullivan; Chunhong Mao; Bruno Sobral; Jun’ichi Tsujii; Sophia Ananiadou,,,bionlp2010.txt
+5,2010,paper,Applying the TARSQI Toolkit to Augment Text Mining of EHRs,Amber Stubbs; Benjamin Harshfield,,,bionlp2010.txt
+5,2010,paper,Integration of Static Relations to Enhance Event Extraction from Text,Sofie Van Landeghem; Sampo Pyysalo; Tomoko Ohta; Yves Van de Peer,,,bionlp2010.txt
+5,2010,session,Organizers,,,,bionlp2010.txt
+5,2010,talk,Organizing committee,Kevin Bretonnel Cohen (organizer); Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); John Pestian (organizer); Jun’ichi Tsujii (organizer); Bonnie Webber (organizer),Organizers,,bionlp2010.txt
+6,2011,paper,Overview of BioNLP Shared Task 2011,Jin-Dong Kim; Sampo Pyysalo; Tomoko Ohta; Robert Bossy; Ngan Nguyen; Jun’ichi Tsujii,,,bionlp2011.txt
+6,2011,paper,Overview of Genia Event Task in BioNLP Shared Task 2011,Jin-Dong Kim; Yue Wang; Toshihisa Takagi; Akinori Yonezawa,,,bionlp2011.txt
+6,2011,paper,Overview of the Epigenetics and Post-translational Modifications (EPI) task of BioNLP Shared Task 2011,Tomoko Ohta; Sampo Pyysalo; Jun’ichi Tsujii,,,bionlp2011.txt
+6,2011,paper,Overview of the Infectious Diseases (ID) task of BioNLP Shared Task 2011,Sampo Pyysalo; Tomoko Ohta; Rafal Rak; Dan Sullivan; Chunhong Mao; Chunxia Wang; Bruno Sobral; Jun’ichi Tsujii; Sophia Ananiadou,,,bionlp2011.txt
+6,2011,paper,Biomedical Event Extraction from Abstracts and Full Papers using Search-based Structured Prediction,Andreas Vlachos; Mark Craven,,,bionlp2011.txt
+6,2011,paper,Event Extraction as Dependency Parsing for BioNLP 2011,David McClosky; Mihai Surdeanu; Christopher D. Manning,,,bionlp2011.txt
+6,2011,paper,Robust Biomedical Event Extraction with Dual Decomposition and Minimal Domain Adaptation,Sebastian Riedel; Andrew McCallum,,,bionlp2011.txt
+6,2011,paper,Model Combination for Event Extraction in BioNLP 2011,Sebastian Riedel; David McClosky; Mihai Surdeanu; Andrew McCallum; Christopher D. Manning,,,bionlp2011.txt
+6,2011,paper,BioNLP Shared Task 2011 - Bacteria Biotope,Robert Bossy; Julien Jourde; Philippe Bessières; Maarten van de Guchte; Claire Nédellec,,,bionlp2011.txt
+6,2011,paper,BioNLP Shared Task 2011 – Bacteria Gene Interactions and Renaming,Julien Jourde; Alain-Pierre Manine; Philippe Veber; Karën Fort; Robert Bossy; Erick Alphonse; Philippe Bessières,,,bionlp2011.txt
+6,2011,paper,Overview of BioNLP 2011 Protein Coreference Shared Task,Ngan Nguyen; Jin-Dong Kim; Jun’ichi Tsujii,,,bionlp2011.txt
+6,2011,paper,Overview of the Entity Relations (REL) supporting task of BioNLP Shared Task 2011,Sampo Pyysalo; Tomoko Ohta; Jun’ichi Tsujii,,,bionlp2011.txt
+6,2011,paper,The Taming of Reconcile as a Biomedical Coreference Resolver,Youngjun Kim; Ellen Riloff; Nathan Gilbert,,,bionlp2011.txt
+6,2011,paper,Extracting Bacteria Biotopes with Semi-supervised Named Entity Recognition and Coreference Resolution,Nhung T. H. Nguyen; Yoshimasa Tsuruoka,,,bionlp2011.txt
+6,2011,paper,BioNLP 2011 Task Bacteria Biotope – The Alvis system,Zorana Ratkovic; Wiktoria Golik; Pierre Warnier; Philippe Veber; Claire Nédellec,,,bionlp2011.txt
+6,2011,paper,BioNLP Shared Task 2011: Supporting Resources,Pontus Stenetorp; Goran Topić; Sampo Pyysalo; Tomoko Ohta; Jin-Dong Kim; Jun’ichi Tsujii,,,bionlp2011.txt
+6,2011,paper,Sentence Filtering for BioNLP: Searching for Renaming Acts,Pierre Warnier; Claire Nédellec,,,bionlp2011.txt
+6,2011,paper,Complex Biological Event Extraction from Full Text using Signatures of Linguistic and Semantic Features,Liam R. McGrath; Kelly Domico; Courtney D. Corley; Bobbie-Jo Webb-Robertson,,,bionlp2011.txt
+6,2011,paper,Using Kybots for Extracting Events in Biomedical Texts,Arantza Casillas; Arantza Díaz de Ilarraza; Koldo Gojenola; Maite Oronoz; German Rigau,,,bionlp2011.txt
+6,2011,paper,Extracting Biological Events from Text Using Simple Syntactic Patterns,Quoc-Chinh Bui; Peter M.A. Sloot,,,bionlp2011.txt
+6,2011,paper,Detecting Entity Relations as a Supporting Task for Bio-Molecular Event Extraction,Sofie Van Landeghem; Thomas Abeel; Bernard De Baets; Yves Van de Peer,,,bionlp2011.txt
+6,2011,paper,A Pattern Approach for Biomedical Event Annotation,Quang Le Minh; Son Nguyen Truong; Quoc Ho Bao,,,bionlp2011.txt
+6,2011,paper,An Incremental Model for the Coreference Resolution Task of BioNLP 2011,Don Tuggener; Manfred Klenner; Gerold Schneider; Simon Clematide; Fabio Rinaldi,,,bionlp2011.txt
+6,2011,paper,Double Layered Learning for Biological Event Extraction from Text,Ehsan Emadzadeh; Azadeh Nikfarjam; Graciela Gonzalez,,,bionlp2011.txt
+6,2011,paper,MSR-NLP Entry in BioNLP Shared Task 2011,Chris Quirk; Pallavi Choudhury; Michael Gamon; Lucy Vanderwende,,,bionlp2011.txt
+6,2011,paper,From Graphs to Events: A Subgraph Matching Approach for Information Extraction from Biomedical Text,Haibin Liu; Ravikumar Komandur; Karin Verspoor,,,bionlp2011.txt
+6,2011,paper,Adapting a General Semantic Interpretation Approach to Biological Event Extraction,Halil Kilicoglu; Sabine Bergler,,,bionlp2011.txt
+6,2011,paper,Generalizing Biomedical Event Extraction,Jari Björne; Tapio Salakoski,,,bionlp2011.txt
+6,2011,paper,Not all links are equal: Exploiting Dependency Types for the Extraction of Protein-Protein Interactions from Text,Philippe Thomas; Stefan Pietschmann; Illés Solt; Domonkos Tikk; Ulf Leser,,,bionlp2011.txt
+6,2011,paper,Unsupervised Entailment Detection between Dependency Graph Fragments,Marek Rei; Ted Briscoe,,,bionlp2011.txt
+6,2011,paper,Learning Phenotype Mapping for Integrating Large Genetic Data,Chun-Nan Hsu; Cheng-Ju Kuo; Congxing Cai; Sarah Pendergrass; Marylyn Ritchie; Jose Luis Ambite,,,bionlp2011.txt
+6,2011,paper,EVEX: A PubMed-Scale Resource for Homology-Based Generalization of Text Mining Predictions,Sofie Van Landeghem; Filip Ginter; Yves Van de Peer; Tapio Salakoski,,,bionlp2011.txt
+6,2011,paper,Fast and simple semantic class assignment for biomedical text,Kevin Bretonnel Cohen; Thomas Christiansen; William Baumgartner Jr.; Karin Verspoor; Lawrence Hunter,,,bionlp2011.txt
+6,2011,paper,The Role of Information Extraction in the Design of a Document Triage Application for Biocuration,Sandeep Pokkunuri; Cartic Ramakrishnan; Ellen Riloff; Eduard Hovy; Gully Burns,,,bionlp2011.txt
+6,2011,paper,Medical Entity Recognition: A Comparaison of Semantic and Statistical Methods,Asma Ben Abacha; Pierre Zweigenbaum,,,bionlp2011.txt
+6,2011,paper,Automatic Acquisition of Huge Training Data for Bio-Medical Named Entity Recognition,Yu Usami; Han-Cheol Cho; Naoaki Okazaki; Jun’ichi Tsujii,,,bionlp2011.txt
+6,2011,paper,Building frame-based corpus on the basis of ontological domain knowledge,He Tan; Rajaram Kaliyaperumal; Nirupama Benis,,,bionlp2011.txt
+6,2011,paper,Building a Coreference-Annotated Corpus from the Domain of Biochemistry,Riza Theresa Batista-Navarro; Sophia Ananiadou,,,bionlp2011.txt
+6,2011,paper,Towards Morphologically Annotated Corpus of Hospital Discharge Reports in Polish,Malgorzata Marciniak; Agnieszka Mykowiecka,,,bionlp2011.txt
+6,2011,paper,In Search of Protein Locations,Catherine Blake; Wu Zheng,,,bionlp2011.txt
+6,2011,paper,Automatic extraction of data deposition statements: where do the research results go?,Aurélie Névéol; W. John Wilbur; Zhiyong Lu,,,bionlp2011.txt
+6,2011,paper,From Pathways to Biomolecular Events: Opportunities and Challenges,Tomoko Ohta; Sampo Pyysalo; Jun’ichi Tsujii,,,bionlp2011.txt
+6,2011,paper,Towards Exhaustive Event Extraction for Protein Modifications,Sampo Pyysalo; Tomoko Ohta; Makoto Miwa; Jun’ichi Tsujii,,,bionlp2011.txt
+6,2011,paper,A Study on Dependency Tree Kernels for Automatic Extraction of Protein-Protein Interaction,Faisal Md. Chowdhury; Alberto Lavelli; Alessandro Moschitti,,,bionlp2011.txt
+6,2011,paper,Hypothesis and Evidence Extraction from Full-Text Scientific Journal Articles,Elizabeth White; Kevin Bretonnel Cohen; Lawrence Hunter,,,bionlp2011.txt
+6,2011,paper,SimSem: Fast Approximate String Matching in Relation to Semantic Category Disambiguation,Pontus Stenetorp; Sampo Pyysalo; Jun’ichi Tsujii,,,bionlp2011.txt
+6,2011,paper,Building Timelines from Narrative Clinical Records: Initial Results Based-on Deep Natural Language Understanding,Hyuckchul Jung; James Allen; Nate Blaylock; William de Beaumont; Lucian Galescu; Mary Swift,,,bionlp2011.txt
+6,2011,paper,Text Mining Techniques for Leveraging Positively Labeled Data,Lana Yeganova; Donald Comeau; Won Kim; W. John Wilbur,,,bionlp2011.txt
+6,2011,paper,Parsing Natural Language Queries for Life Science Knowledge,Tadayoshi Hara; Yuka Tateisi; Jin-Dong Kim; Yusuke Miyao,,,bionlp2011.txt
+6,2011,paper,Unlocking Medical Ontologies for Non-Ontology Experts,Shao Fen Liang; Donia Scott; Robert Stevens; Alan Rector,,,bionlp2011.txt
+6,2011,paper,Self-training and co-training in biomedical word sense disambiguation,Antonio Jimeno Yepes; Alan Aronson,,,bionlp2011.txt
+6,2011,paper,Medstract - The Next Generation,Marc Verhagen; James Pustejovsky,,,bionlp2011.txt
+6,2011,paper,ThaiHerbMiner: A Thai Herbal Medicine Mining and Visualizing Tool,Choochart Haruechaiyasak; Jaruwat Pailai; Wasna Viratyosin; Rachada Kongkachandra,,,bionlp2011.txt
+6,2011,session,Organizers,,,,bionlp2011.txt
+6,2011,talk,Organizing committee,Jun’ichi Tsujii (organizer); Jin-Dong Kim (organizer); Sampo Pyysalo (organizer); Kevin Bretonnel Cohen (organizer); Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); John Pestian (organizer); Bonnie Webber (organizer),Organizers,,bionlp2011.txt
+7,2013,paper,Earlier Identification of Epilepsy Surgery Candidates Using Natural Language Processing,Pawel Matykiewicz; Kevin Bretonnel Cohen; Katherine D. Holland; Tracy A. Glauser; Shannon M. Standridge; Karin Verspoor; John Pestian,,,bionlp2013.txt
+7,2013,paper,Identification of Patients with Acute Lung Injury from Free-Text Chest X-Ray Reports,Meliha Yetisgen; Cosmin Bejan; Mark Wurfel,,,bionlp2013.txt
+7,2013,paper,Discovering Temporal Narrative Containers in Clinical Text,Timothy Miller; Steven Bethard; Dmitriy Dligach; Sameer Pradhan; Chen Lin; Guergana Savova,,,bionlp2013.txt
+7,2013,paper,Identifying Pathological Findings in German Radiology Reports Using a Syntacto-semantic Parsing Approach,Claudia Bretschneider; Sonja Zillner; Matthias Hammon,,,bionlp2013.txt
+7,2013,paper,Corpus-Driven Terminology Development: Populating Swedish SNOMED CT with Synonyms Extracted from Electronic Health Records,Aron Henriksson; Maria Skeppstedt; Maria Kvist; Martin Duneld; Mike Conway,,,bionlp2013.txt
+7,2013,paper,Unsupervised Linguistically-Driven Reliable Dependency Parses Detection and Self-Training for Adaptation to the Biomedical Domain,Felice Dell’Orletta; Giulia Venturi; Simonetta Montemagni,,,bionlp2013.txt
+7,2013,paper,Interpreting Consumer Health Questions: The Role of Anaphora and Ellipsis,Halil Kilicoglu; Marcelo Fiszman; Dina Demner-Fushman,,,bionlp2013.txt
+7,2013,paper,Evaluating Large-scale Text Mining Applications Beyond the Traditional Numeric Performance Measures,Sofie Van Landeghem; Suwisa Kaewphan; Filip Ginter; Yves Van de Peer,,,bionlp2013.txt
+7,2013,paper,Recognizing Sublanguages in Scientific Journal Articles through Closure Properties,Irina Temnikova; Kevin Bretonnel Cohen,,,bionlp2013.txt
+7,2013,paper,BEL Networks Derived from Qualitative Translations of BioNLP Shared Task Annotations,Juliane Fluck; Alexander Klenner; Sumit Madan; Sam Ansari; Tamara Bobic; Julia Hoeng; Martin Hofmann--Apitius; Manuel Peitsch,,,bionlp2013.txt
+7,2013,paper,Exploring Word Class N-grams to Measure Language Development in Children,Gabriela Ramírez de la Rosa; Thamar Solorio; Manuel Montes; Yang Liu; Lisa Bedore; Elizabeth Peña; Aquiles Iglesias,,,bionlp2013.txt
+7,2013,paper,Adapting a Parser to Clinical Text by Simple Pre-processing Rules,Maria Skeppstedt,,,bionlp2013.txt
+7,2013,paper,Using the Argumentative Structure of Scientific Literature to Improve Information Access,Antonio Jimeno Yepes; James G. Mork; Alan Aronson,,,bionlp2013.txt
+7,2013,paper,Using Latent Dirichlet Allocation for Child Narrative Analysis,Khairun-nisa Hassanali; Yang Liu; Thamar Solorio,,,bionlp2013.txt
+7,2013,paper,Effect of Out Of Vocabulary Terms on Inferring Eligibility Criteria for a Retrospective Study in Hebrew EHR,Raphael Cohen; Michael Elhadad,,,bionlp2013.txt
+7,2013,paper,Parallels between Linguistics and Biology,Sutanu Chakraborti; Ashish V. Tendulkar,,,bionlp2013.txt
+7,2013,paper,Overview of BioNLP Shared Task 2013,Claire Nédellec; Robert Bossy; Jin-Dong Kim; Jung-jae Kim; Tomoko Ohta; Sampo Pyysalo; Pierre Zweigenbaum,,,bionlp2013.txt
+7,2013,paper,"The Genia Event Extraction Shared Task, 2013 Edition - Overview",Jin-Dong Kim; Yue Wang; Yamamoto Yasunori,,,bionlp2013.txt
+7,2013,paper,TEES 2.1: Automated Annotation Scheme Learning in the BioNLP 2013 Shared Task,Jari Björne; Tapio Salakoski,,,bionlp2013.txt
+7,2013,paper,EVEX in ST’13: Application of a large-scale text mining resource to event extraction and network construction,Kai Hakala; Sofie Van Landeghem; Tapio Salakoski; Yves Van de Peer; Filip Ginter,,,bionlp2013.txt
+7,2013,paper,Extracting Biomedical Events and Modifications Using Subgraph Matching with Noisy Training Data,Andrew MacKinlay; David Martinez; Antonio Jimeno Yepes; Haibin Liu; W. John Wilbur; Karin Verspoor,,,bionlp2013.txt
+7,2013,paper,Biomedical Event Extraction by Multi-class Classification of Pairs of Text Entities,Xiao Liu; Antoine Bordes; Yves Grandvalet,,,bionlp2013.txt
+7,2013,paper,GRO Task: Populating the Gene Regulation Ontology with events and relations,Jung-jae Kim; Xu Han; Vivian Lee; Dietrich Rebholz-Schuhmann,,,bionlp2013.txt
+7,2013,paper,Overview of the Cancer Genetics (CG) task of BioNLP Shared Task 2013,Sampo Pyysalo; Tomoko Ohta; Sophia Ananiadou,,,bionlp2013.txt
+7,2013,paper,Overview of the Pathway Curation (PC) task of BioNLP Shared Task 2013,Tomoko Ohta; Sampo Pyysalo; Rafal Rak; Andrew Rowley; Hong-Woo Chun; Sung-Jae Jung; Sung-Pil Choi; Sophia Ananiadou; Jun’ichi Tsujii,,,bionlp2013.txt
+7,2013,paper,Generalizing an Approximate Subgraph Matching-based System to Extract Events in Molecular Biology and Cancer Genetics,Haibin Liu; Karin Verspoor; Donald Comeau; Andrew MacKinlay; W. John Wilbur,,,bionlp2013.txt
+7,2013,paper,Performance and limitations of the linguistically motivated Cocoa/Peaberry system in a broad biological domain,SV Ramanan; P. Senthil Nathan,,,bionlp2013.txt
+7,2013,paper,NaCTeM EventMine for BioNLP 2013 CG and PC tasks,Makoto Miwa; Sophia Ananiadou,,,bionlp2013.txt
+7,2013,paper,BioNLP Shared Task 2013: Supporting Resources,Pontus Stenetorp; Wiktoria Golik; Thierry Hamon; Donald Comeau; Rezarta Islamaj Doğan; Haibin Liu; W. John Wilbur,,,bionlp2013.txt
+7,2013,paper,A fast rule-based approach for biomedical event extraction,Quoc-Chinh Bui; David Campos; Erik van Mulligen; Jan Kors,,,bionlp2013.txt
+7,2013,paper,Improving Feature-Based Biomedical Event Extraction System by Integrating Argument Information,Lishuang Li; Yiwen Wang; Degen Huang,,,bionlp2013.txt
+7,2013,paper,UZH in BioNLP 2013,Gerold Schneider; Simon Clematide; Tilia Ellendorff; Don Tuggener; Fabio Rinaldi; Gintarė Grigonytė,,,bionlp2013.txt
+7,2013,paper,A Hybrid approach for biomedical event extraction,Xuan Quang Pham; Minh Quang Le; Bao Quoc Ho,,,bionlp2013.txt
+7,2013,paper,Identification of Genia Events using Multiple Classifiers,Roland Roller; Mark Stevenson,,,bionlp2013.txt
+7,2013,paper,Exploring a Probabilistic Earley Parser for Event Composition in Biomedical Texts,Mai-Vu Tran; Nigel Collier; Hoang-Quynh Le; Van-Thuy Phi; Thanh-Binh Pham,,,bionlp2013.txt
+7,2013,paper,Detecting Relations in the Gene Regulation Network,Thomas Provoost; Marie-Francine Moens,,,bionlp2013.txt
+7,2013,paper,Ontology-based semantic annotation: an automatic hybrid rule-based method,Sondes Bannour; Laurent Audibert; Henry Soldano,,,bionlp2013.txt
+7,2013,paper,Building A Contrasting Taxa Extractor for Relation Identification from Assertions: BIOlogical Taxonomy & Ontology Phrase Extraction System,Cyril Grouin,,,bionlp2013.txt
+7,2013,paper,BioNLP Shared Task 2013 – An overview of the Genic Regulation Network Task,Robert Bossy; Philippe Bessières; Claire Nédellec,,,bionlp2013.txt
+7,2013,paper,BioNLP shared Task 2013 – An Overview of the Bacteria Biotope Task,Robert Bossy; Wiktoria Golik; Zorana Ratkovic; Philippe Bessières; Claire Nédellec,,,bionlp2013.txt
+7,2013,paper,"Bacteria Biotope Detection, Ontology-based Normalization, and Relation Extraction using Syntactic Rules",Ilknur Karadeniz; Arzucan Özgür,,,bionlp2013.txt
+7,2013,paper,Extracting Gene Regulation Networks Using Linear-Chain Conditional Random Fields and Rules,Slavko Žitnik; Marinka Žitnik; Blaž Zupan; Marko Bajec,,,bionlp2013.txt
+7,2013,paper,IRISA participation to BioNLP-ST13: lazy-learning and information retrieval for information extraction tasks,Vincent Claveau,,,bionlp2013.txt
+7,2013,session,Organizers,,,,bionlp2013.txt
+7,2013,talk,Organizing committee,Kevin Bretonnel Cohen (organizer); Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); John Pestian (organizer); Jun’ichi Tsujii (organizer); Claire Nédellec (organizer); Robert Bossy (organizer); Jin-Dong Kim (organizer); Jung-jae Kim (organizer); Tomoko Ohta (organizer); Sampo Pyysalo (organizer); Pierre Zweigenbaum (organizer),Organizers,,bionlp2013.txt
+8,2014,paper,Natural Language Processing Methods for Enhancing Geographic Metadata for Phylogeography of Zoonotic Viruses,Tasnia Tahsin; Robert Rivera; Rachel Beard; Rob Lauder; Davy Weissenbacher; Matthew Scotch; Garrick Wallstrom; Graciela Gonzalez,,,bionlp2014.txt
+8,2014,paper,Temporal Expression Recognition for Cell Cycle Phase Concepts in Biomedical Literature,Negacy Hailu; Natalya Panteleyeva; Kevin Bretonnel Cohen,,,bionlp2014.txt
+8,2014,paper,Classifying Negative Findings in Biomedical Publications,Bei Yu; Daniele Fanelli,,,bionlp2014.txt
+8,2014,paper,Automated Disease Normalization with Low Rank Approximations,Robert Leaman; Zhiyong Lu,,,bionlp2014.txt
+8,2014,paper,Decomposing Consumer Health Questions,Kirk Roberts; Halil Kilicoglu; Marcelo Fiszman; Dina Demner-Fushman,,,bionlp2014.txt
+8,2014,paper,Detecting Health Related Discussions in Everyday Telephone Conversations for Studying Medical Events in the Lives of Older Adults,Golnar Sheikhshab; Izhak Shafran; Jeffrey Kaye,,,bionlp2014.txt
+8,2014,paper,Coreference Resolution for Structured Drug Product Labels,Halil Kilicoglu; Dina Demner-Fushman,,,bionlp2014.txt
+8,2014,paper,Generating Patient Problem Lists from the ShARe Corpus using SNOMED CT/SNOMED CT CORE Problem List,Danielle Mowery; Mindy Ross; Sumithra Velupillai; Stephane Meystre; Janyce Wiebe; Wendy Chapman,,,bionlp2014.txt
+8,2014,paper,A System for Predicting ICD-10-PCS Codes from Electronic Health Records,Michael Subotin; Anthony Davis,,,bionlp2014.txt
+8,2014,paper,Structuring Operative Notes using Active Learning,Kirk Roberts; Sanda Harabagiu; Michael Skinner,,,bionlp2014.txt
+8,2014,paper,Chunking Clinical Text Containing Non-Canonical Language,Aleksandar Savkov; John Carroll; Jackie Cassell,,,bionlp2014.txt
+8,2014,paper,Decision Style in a Clinical Reasoning Corpus,Limor Hochberg; Cecilia Ovesdotter Alm; Esa M. Rantanen; Caroline M. DeLong; Anne Haake,,,bionlp2014.txt
+8,2014,paper,Temporal Expressions in Swedish Medical Text – A Pilot Study,Sumithra Velupillai,,,bionlp2014.txt
+8,2014,paper,A repository of semantic types in the MIMIC II database clinical notes,Richard Osborne; Alan Aronson; Kevin Bretonnel Cohen,,,bionlp2014.txt
+8,2014,paper,Extracting drug indications and adverse drug reactions from Spanish health social media,Isabel Segura-Bedmar; Santiago de la Peña González; Paloma Martínez,,,bionlp2014.txt
+8,2014,paper,Symptom extraction issue,Laure Martin; Delphine Battistelli; Thierry Charnois,,,bionlp2014.txt
+8,2014,paper,Seeking Informativeness in Literature Based Discovery,Judita Preiss,,,bionlp2014.txt
+8,2014,paper,Towards Gene Recognition from Rare and Ambiguous Abbreviations using a Filtering Approach,Matthias Hartung; Roman Klinger; Matthias Zwick; Philipp Cimiano,,,bionlp2014.txt
+8,2014,paper,FFTM: A Fuzzy Feature Transformation Method for Medical Documents,Amir Karami; Aryya Gangopadhyay,,,bionlp2014.txt
+8,2014,paper,Using statistical parsing to detect agrammatic aphasia,Kathleen C. Fraser; Graeme Hirst; Jed A. Meltzer; Jennifer E. Mack; Cynthia K. Thompson,,,bionlp2014.txt
+8,2014,session,Organizers,,,,bionlp2014.txt
+8,2014,talk,Organizing committee,Kevin Bretonnel Cohen (organizer); Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); Jun’ichi Tsujii (organizer),Organizers,,bionlp2014.txt
+9,2015,paper,Complex Event Extraction using DRUM,James Allen; William de Beaumont; Lucian Galescu; Choh Man Teng,,,bionlp2015.txt
+9,2015,paper,Making the most of limited training data using distant supervision,Roland Roller; Mark Stevenson,,,bionlp2015.txt
+9,2015,paper,An extended dependency graph for relation extraction in biomedical texts,Yifan Peng; Samir Gupta; Cathy Wu; K. Vijay-Shanker,,,bionlp2015.txt
+9,2015,paper,Event Extraction in pieces:Tackling the partial event identification problem on unseen corpora,Chrysoula Zerva; Sophia Ananiadou,,,bionlp2015.txt
+9,2015,paper,Extracting Biological Pathway Models From NLP Event Representations,Michael Spranger; Sucheendra Palaniappan; Samik Ghosh,,,bionlp2015.txt
+9,2015,paper,Shallow Training is cheap but is it good enough? Experiments with Medical Fact Coding,Ramesh Nallapati; Radu Florian,,,bionlp2015.txt
+9,2015,paper,Stacked Generalization for Medical Concept Extraction from Clinical Notes,Youngjun Kim; Ellen Riloff,,,bionlp2015.txt
+9,2015,paper,Extracting Disease-Symptom Relationships by Learning Syntactic Patterns from Dependency Graphs,Mohsen Hassan; Olfa Makkaoui; Adrien Coulet; Yannick Toussaint,,,bionlp2015.txt
+9,2015,paper,Extracting Time Expressions from Clinical Text,Timothy Miller; Steven Bethard; Dmitriy Dligach; Chen Lin; Guergana Savova,,,bionlp2015.txt
+9,2015,paper,Exploiting Task-Oriented Resources to Learn Word Embeddings for Clinical Abbreviation Expansion,Yue Liu; Tao Ge; Kusum Mathews; Heng Ji; Deborah McGuinness,,,bionlp2015.txt
+9,2015,paper,Semantic Type Classification of Common Words in Biomedical Noun Phrases,Amy Siu; Gerhard Weikum,,,bionlp2015.txt
+9,2015,paper,CoMAGD: Annotation of Gene-Depression Relations,Rize Jin; Jinseon You; Jin-Woo Chung; Hee-Jin Lee; Maria Wolters; Jong Park,,,bionlp2015.txt
+9,2015,paper,Lexical Characteristics Analysis of Chinese Clinical Documents,Meizhi Ju; Haomin Li; Huilong Duan,,,bionlp2015.txt
+9,2015,paper,Using word embedding for bio-event extraction,Chen Li; Runqing Song; Maria Liakata; Andreas Vlachos; Stephanie Seneff; Xiangrong Zhang,,,bionlp2015.txt
+9,2015,paper,Measuring the readability of medical research journal abstracts,Samuel J. Severance; Kevin Bretonnel Cohen,,,bionlp2015.txt
+9,2015,paper,Translating Electronic Health Record Notes from English to Spanish: A Preliminary Study,Weisong Liu; Shu Cai,,,bionlp2015.txt
+9,2015,paper,Automatic Detection of Answers to Research Questions from Medline Abstracts,Abdulaziz Alamri; Mark Stevenson,,,bionlp2015.txt
+9,2015,paper,A preliminary study on automatic identification of patient smoking status in unstructured electronic health records,Jitendra Jonnagaddala; Hong-Jie Dai; Pradeep Ray; Siaw-Teng Liaw,,,bionlp2015.txt
+9,2015,paper,Restoring the intended structure of Hungarian ophthalmology documents,Borbála Siklósi; Attila Novák,,,bionlp2015.txt
+9,2015,paper,Evaluating distributed word representations for capturing semantics of biomedical concepts,Muneeb TH; Sunil Sahu; Ashish Anand,,,bionlp2015.txt
+9,2015,paper,Investigating Public Health Surveillance using Twitter,Antonio Jimeno Yepes; Andrew MacKinlay; Bo Han,,,bionlp2015.txt
+9,2015,paper,Clinical Abbreviation Disambiguation Using Neural Word Embeddings,Yonghui Wu; Jun Xu; Yaoyun Zhang; Hua Xu,,,bionlp2015.txt
+9,2015,paper,Representing Clinical Diagnostic Criteria in Quality Data Model Using Natural Language Processing,Na Hong; Dingcheng Li; Yue Yu; Hongfang Liu; Christopher G. Chute; Guoqian Jiang,,,bionlp2015.txt
+9,2015,session,Organizers,,,,bionlp2015.txt
+9,2015,talk,Organizing committee,Kevin Bretonnel Cohen (organizer); Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); Jun’ichi Tsujii (organizer),Organizers,,bionlp2015.txt
+10,2016,paper,A Machine Learning Approach to Clinical Terms Normalization,José Castaño; María Laura Gambarte; Hee Joon Park; Maria del Pilar Avila Williams; David Pérez; Fernando Campos; Daniel Luna; Sonia Benítez; Hernán Berinsky; Sofía Zanetti,,,bionlp2016.txt
+10,2016,paper,Improved Semantic Representation for Domain-Specific Entities,Mohammad Taher Pilehvar; Nigel Collier,,,bionlp2016.txt
+10,2016,paper,"Identification, characterization, and grounding of gradable terms in clinical text",Chaitanya Shivade; Marie-Catherine de Marneffe; Eric Fosler-Lussier; Albert M. Lai,,,bionlp2016.txt
+10,2016,paper,Graph-based Semi-supervised Gene Mention Tagging,Golnar Sheikhshab; Elizabeth Starks; Aly Karsan; Anoop Sarkar; Inanc Birol,,,bionlp2016.txt
+10,2016,paper,Feature Derivation for Exploitation of Distant Annotation via Pattern Induction against Dependency Parses,Dayne Freitag; John Niekrasz,,,bionlp2016.txt
+10,2016,paper,Inferring Implicit Causal Relationships in Biomedical Literature,Halil Kilicoglu,,,bionlp2016.txt
+10,2016,paper,SnapToGrid: From Statistical to Interpretable Models for Biomedical Information Extraction,Marco A. Valenzuela-Escárcega; Gus Hahn-Powell; Dane Bell; Mihai Surdeanu,,,bionlp2016.txt
+10,2016,paper,Character based String Kernels for Bio-Entity Relation Detection,Ritambhara Singh; Yanjun Qi,,,bionlp2016.txt
+10,2016,paper,Disambiguation of entities in MEDLINE abstracts by combining MeSH terms with knowledge,Amy Siu; Patrick Ernst; Gerhard Weikum,,,bionlp2016.txt
+10,2016,paper,Using Distributed Representations to Disambiguate Biomedical and Clinical Concepts,Stéphan Tulkens; Simon Suster; Walter Daelemans,,,bionlp2016.txt
+10,2016,paper,Unsupervised Document Classification with Informed Topic Models,Timothy Miller; Dmitriy Dligach; Guergana Savova,,,bionlp2016.txt
+10,2016,paper,Vocabulary Development To Support Information Extraction of Substance Abuse from Psychiatry Notes,Sumithra Velupillai; Danielle Mowery; Mike Conway; John Hurdle; Brent Kious,,,bionlp2016.txt
+10,2016,paper,Syntactic analyses and named entity recognition for PubMed and PubMed Central — up-to-the-minute,Kai Hakala; Suwisa Kaewphan; Tapio Salakoski; Filip Ginter,,,bionlp2016.txt
+10,2016,paper,Improving Temporal Relation Extraction with Training Instance Augmentation,Chen Lin; Timothy Miller; Dmitriy Dligach; Steven Bethard; Guergana Savova,,,bionlp2016.txt
+10,2016,paper,Using Centroids of Word Embeddings and Word Mover’s Distance for Biomedical Document Retrieval in Question Answering,Georgios-Ioannis Brokos; Prodromos Malakasiotis; Ion Androutsopoulos,,,bionlp2016.txt
+10,2016,paper,Measuring the State of the Art of Automated Pathway Curation Using Graph Algorithms - A Case Study of the mTOR Pathway,Michael Spranger; Sucheendra Palaniappan; Samik Ghosh,,,bionlp2016.txt
+10,2016,paper,Construction of a Personal Experience Tweet Corpus for Health Surveillance,Keyuan Jiang; Ricardo Calix; Matrika Gupta,,,bionlp2016.txt
+10,2016,paper,Modelling the Combination of Generic and Target Domain Embeddings in a Convolutional Neural Network for Sentence Classification,Nut Limsopatham; Nigel Collier,,,bionlp2016.txt
+10,2016,paper,PubTermVariants: biomedical term variants and their use for PubMed search,Lana Yeganova; Won Kim; Sun Kim; Rezarta Islamaj Doğan; Wanli Liu; Donald Comeau; Zhiyong Lu; W. John Wilbur,,,bionlp2016.txt
+10,2016,paper,This before That: Causal Precedence in the Biomedical Domain,Gus Hahn-Powell; Dane Bell; Marco A. Valenzuela-Escárcega; Mihai Surdeanu,,,bionlp2016.txt
+10,2016,paper,Syntactic methods for negation detection in radiology reports in Spanish,Viviana Cotik; Vanesa Stricker; Jorge Vivaldi; Horacio Rodriguez,,,bionlp2016.txt
+10,2016,paper,How to Train good Word Embeddings for Biomedical NLP,Billy Chiu; Gamal Crichton; Anna Korhonen; Sampo Pyysalo,,,bionlp2016.txt
+10,2016,paper,An Information Foraging Approach to Determining the Number of Relevant Features,Brian Connolly; Benjamin Glass; John Pestian,,,bionlp2016.txt
+10,2016,paper,Assessing the Feasibility of an Automated Suggestion System for Communicating Critical Findings from Chest Radiology Reports to Referring Physicians,Brian E. Chapman; Danielle Mowery; Evan Narasimhan; Neel Patel; Wendy Chapman; Marta Heilbrun,,,bionlp2016.txt
+10,2016,paper,Building a dictionary of lexical variants for phenotype descriptors,Simon Kocbek; Tudor Groza,,,bionlp2016.txt
+10,2016,paper,Applying deep learning on electronic health records in Swedish to predict healthcare-associated infections,Olof Jacobson; Hercules Dalianis,,,bionlp2016.txt
+10,2016,paper,Identifying First Episodes of Psychosis in Psychiatric Patient Records using Machine Learning,Genevieve Gorrell; Sherifat Oduola; Angus Roberts; Tom Craig; Craig Morgan; Robert Stewart,,,bionlp2016.txt
+10,2016,paper,Relation extraction from clinical texts using domain invariant convolutional neural network,Sunil Sahu; Ashish Anand; Krishnadev Oruganty; Mahanandeeshwar Gattu,,,bionlp2016.txt
+10,2016,paper,Overview of the Regulatory Network of Plant Seed Development (SeeDev) Task at the BioNLP Shared Task 2016,Estelle Chaix; Bertrand Dubreucq; Abdelhak Fatihi; Dialekti Valsamou; Robert Bossy; Mouhamadou Ba; Louise Deléger; Pierre Zweigenbaum; Philippe Bessières; Loic Lepiniec; Claire Nédellec,,,bionlp2016.txt
+10,2016,paper,Overview of the Bacteria Biotope Task at BioNLP Shared Task 2016,Louise Deléger; Robert Bossy; Estelle Chaix; Mouhamadou Ba; Arnaud Ferré; Philippe Bessières; Claire Nédellec,,,bionlp2016.txt
+10,2016,paper,Refactoring the Genia Event Extraction Shared Task Toward a General Framework for IE-Driven KB Development,Jin-Dong Kim; Yue Wang; Nicola Colic; Seung Han Beak; Yong Hwan Kim; Min Song,,,bionlp2016.txt
+10,2016,paper,"LitWay, Discriminative Extraction for Different Bio-Events",Chen Li; Zhiqiang Rao; Xiangrong Zhang,,,bionlp2016.txt
+10,2016,paper,VERSE: Event and Relation Extraction in the BioNLP 2016 Shared Task,Jake Lever; Steven JM Jones,,,bionlp2016.txt
+10,2016,paper,A dictionary- and rule-based system for identification of bacteria and habitats in text,Helen V Cook; Evangelos Pafilis; Lars Juhl Jensen,,,bionlp2016.txt
+10,2016,paper,Ontology-Based Categorization of Bacteria and Habitat Entities using Information Retrieval Techniques,Mert Tiftikci; Hakan Şahin; Berfu Büyüköz; Alper Yayıkçı; Arzucan Özgür,,,bionlp2016.txt
+10,2016,paper,Identification of Mentions and Relations between Bacteria and Biotope from PubMed Abstracts,Cyril Grouin,,,bionlp2016.txt
+10,2016,paper,Deep Learning with Minimal Training Data: TurkuNLP Entry in the BioNLP Shared Task 2016,Farrokh Mehryary; Jari Björne; Sampo Pyysalo; Tapio Salakoski; Filip Ginter,,,bionlp2016.txt
+10,2016,paper,SeeDev Binary Event Extraction using SVMs and a Rich Feature Set,Nagesh C. Panyam; Gitansh Khirbat; Karin Verspoor; Trevor Cohn; Kotagiri Ramamohanarao,,,bionlp2016.txt
+10,2016,paper,Extraction of Regulatory Events using Kernel-based Classifiers and Distant Supervision,Andre Lamurias; Miguel J. Rodrigues; Luka A. Clarke; Francisco M Couto,,,bionlp2016.txt
+10,2016,paper,DUTIR in BioNLP-ST 2016: Utilizing Convolutional Network and Distributed Representation to Extract Complicate Relations,Honglei Li; Jianhai Zhang; Jian Wang; Hongfei Lin; Zhihao Yang,,,bionlp2016.txt
+10,2016,paper,Extracting Biomedical Event Using Feature Selection and Word Representation,Xinyu He; Lishuang Li; Jieqiong Zheng; Meiyue Qin,,,bionlp2016.txt
+10,2016,session,Organizers,,,,bionlp2016.txt
+10,2016,talk,Organizing committee,Kevin Bretonnel Cohen (organizer); Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); Jun’ichi Tsujii (organizer); Claire Nédellec (organizer); Robert Bossy (organizer); Jin-Dong Kim (organizer),Organizers,,bionlp2016.txt
+11,2017,paper,Target word prediction and paraphasia classification in spoken discourse,Joel Adams; Steven Bedrick; Gerasimos Fergadiotis; Kyle Gorman; Jan van Santen,,,bionlp2017.txt
+11,2017,paper,Extracting Drug-Drug Interactions with Attention CNNs,Masaki Asada; Makoto Miwa; Yutaka Sasaki,,,bionlp2017.txt
+11,2017,paper,Insights into Analogy Completion from the Biomedical Domain,Denis Newman-Griffis; Albert M. Lai; Eric Fosler-Lussier,,,bionlp2017.txt
+11,2017,paper,Deep learning for extracting protein-protein interactions from biomedical literature,Yifan Peng; Zhiyong Lu,,,bionlp2017.txt
+11,2017,paper,Stacking With Auxiliary Features for Entity Linking in the Medical Domain,Nazneen Fatema Rajani; Mihaela Bornea; Ken Barker,,,bionlp2017.txt
+11,2017,paper,Results of the fifth edition of the BioASQ Challenge,Anastasios Nentidis; Konstantinos Bougiatiotis; Anastasia Krithara; Georgios Paliouras; Ioannis Kakadiaris,,,bionlp2017.txt
+11,2017,paper,Tackling Biomedical Text Summarization: OAQA at BioASQ 5B,Khyathi Chandu; Aakanksha Naik; Aditya Chandrasekar; Zi Yang; Niloy Gupta; Eric Nyberg,,,bionlp2017.txt
+11,2017,paper,Macquarie University at BioASQ 5b – Query-based Summarisation Techniques for Selecting the Ideal Answers,Diego Molla,,,bionlp2017.txt
+11,2017,paper,Neural Question Answering at BioASQ 5B,Georg Wiese; Dirk Weissenborn; Mariana Neves,,,bionlp2017.txt
+11,2017,paper,End-to-End System for Bacteria Habitat Extraction,Farrokh Mehryary; Kai Hakala; Suwisa Kaewphan; Jari Björne; Tapio Salakoski; Filip Ginter,,,bionlp2017.txt
+11,2017,paper,Creation and evaluation of a dictionary-based tagger for virus species and proteins,Helen V Cook; Rūdolfs Bērziņš; Cristina Leal Rodrıguez; Juan Miguel Cejuela; Lars Juhl Jensen,,,bionlp2017.txt
+11,2017,paper,Representation of complex terms in a vector space structured by an ontology for a normalization task,Arnaud Ferré; Pierre Zweigenbaum; Claire Nédellec,,,bionlp2017.txt
+11,2017,paper,Improving Correlation with Human Judgments by Integrating Semantic Similarity with Second–Order Vectors,Bridget McInnes; Ted Pedersen,,,bionlp2017.txt
+11,2017,paper,Proactive Learning for Named Entity Recognition,Maolin Li; Nhung T. H. Nguyen; Sophia Ananiadou,,,bionlp2017.txt
+11,2017,paper,Biomedical Event Extraction using Abstract Meaning Representation,Sudha Rao; Daniel Marcu; Kevin Knight; Hal Daumé III,,,bionlp2017.txt
+11,2017,paper,Detecting Personal Medication Intake in Twitter: An Annotated Corpus and Baseline Classification System,Ari Klein; Abeed Sarker; Masoud Rouhizadeh; Karen O’Connor; Graciela Gonzalez,,,bionlp2017.txt
+11,2017,paper,Unsupervised Context-Sensitive Spelling Correction of Clinical Free-Text with Word and Character N-Gram Embeddings,Pieter Fivez; Simon Suster; Walter Daelemans,,,bionlp2017.txt
+11,2017,paper,Characterization of Divergence in Impaired Speech of ALS Patients,Archna Bhatia; Bonnie Dorr; Kristy Hollingshead; Samuel L. Phillips; Barbara McKenzie,,,bionlp2017.txt
+11,2017,paper,Deep Learning for Punctuation Restoration in Medical Reports,Wael Salloum; Greg Finley; Erik Edwards; Mark Miller; David Suendermann-Oeft,,,bionlp2017.txt
+11,2017,paper,Unsupervised Domain Adaptation for Clinical Negation Detection,Timothy Miller; Steven Bethard; Hadi Amiri; Guergana Savova,,,bionlp2017.txt
+11,2017,paper,BioCreative VI Precision Medicine Track: creating a training corpus for mining protein-protein interactions affected by mutations,Rezarta Islamaj Doğan; Andrew Chatr-aryamontri; Sun Kim; Chih-Hsuan Wei; Yifan Peng; Donald Comeau; Zhiyong Lu,,,bionlp2017.txt
+11,2017,paper,Painless Relation Extraction with Kindred,Jake Lever; Steven JM Jones,,,bionlp2017.txt
+11,2017,paper,Noise Reduction Methods for Distantly Supervised Biomedical Relation Extraction,Gang Li; Cathy Wu; K. Vijay-Shanker,,,bionlp2017.txt
+11,2017,paper,Role-Preserving Redaction of Medical Records to Enable Ontology-Driven Processing,Seth Polsley; Atif Tahir; Muppala Raju; Akintayo Akinleye; Duane Steward,,,bionlp2017.txt
+11,2017,paper,Annotation of pain and anesthesia events for surgery-related processes and outcomes extraction,Wen-wai Yim; Dario Tedesco; Catherine Curtin; Tina Hernandez-Boussard,,,bionlp2017.txt
+11,2017,paper,Identifying Comparative Structures in Biomedical Text,Samir Gupta; A.S.M. Ashique Mahmood; Karen Ross; Cathy Wu; K. Vijay-Shanker,,,bionlp2017.txt
+11,2017,paper,Tagging Funding Agencies and Grants in Scientific Articles using Sequential Learning Models,Subhradeep Kayal; Zubair Afzal; George Tsatsaronis; Sophia Katrenko; Pascal Coupet; Marius Doornenbal; Michelle Gregory,,,bionlp2017.txt
+11,2017,paper,Deep Learning for Biomedical Information Retrieval: Learning Textual Relevance from Click Logs,Sunil Mohan; Nicolas Fiorini; Sun Kim; Zhiyong Lu,,,bionlp2017.txt
+11,2017,paper,Detecting Dementia through Retrospective Analysis of Routine Blog Posts by Bloggers with Dementia,Vaden Masrani; Gabriel Murray; Thalia Field; Giuseppe Carenini,,,bionlp2017.txt
+11,2017,paper,Protein Word Detection using Text Segmentation Techniques,Devi Ganesan; Ashish V. Tendulkar; Sutanu Chakraborti,,,bionlp2017.txt
+11,2017,paper,External Evaluation of Event Extraction Classifiers for Automatic Pathway Curation: An extended study of the mTOR pathway,Wojciech Kusa; Michael Spranger,,,bionlp2017.txt
+11,2017,paper,Toward Automated Early Sepsis Alerting: Identifying Infection Patients from Nursing Notes,Emilia Apostolova; Tom Velez,,,bionlp2017.txt
+11,2017,paper,Enhancing Automatic ICD-9-CM Code Assignment for Medical Texts with PubMed,Danchen Zhang; Daqing He; Sanqiang Zhao; Lei Li,,,bionlp2017.txt
+11,2017,paper,Evaluating Feature Extraction Methods for Knowledge-based Biomedical Word Sense Disambiguation,Sam Henry; Clint Cuffy; Bridget McInnes,,,bionlp2017.txt
+11,2017,paper,Investigating the Documentation of Electronic Cigarette Use in the Veteran Affairs Electronic Health Record: A Pilot Study,Danielle Mowery; Brett South; Olga Patterson; Shu-Hong Zhu; Mike Conway,,,bionlp2017.txt
+11,2017,paper,Automated Preamble Detection in Dictated Medical Reports,Wael Salloum; Greg Finley; Erik Edwards; Mark Miller; David Suendermann-Oeft,,,bionlp2017.txt
+11,2017,paper,A Biomedical Question Answering System in BioASQ 2017,Mourad Sarrouti; Said Ouatik El Alaoui,,,bionlp2017.txt
+11,2017,paper,Adapting Pre-trained Word Embeddings For Use In Medical Coding,Kevin Patel; Divya Patel; Mansi Golakiya; Pushpak Bhattacharyya; Nilesh Birari,,,bionlp2017.txt
+11,2017,paper,Initializing neural networks for hierarchical multi-label text classification,Simon Baker; Anna Korhonen,,,bionlp2017.txt
+11,2017,paper,Biomedical Event Trigger Identification Using Bidirectional Recurrent Neural Network Based Models,Rahul V S S Patchigolla; Sunil Sahu; Ashish Anand,,,bionlp2017.txt
+11,2017,paper,Representations of Time Expressions for Temporal Relation Extraction with Convolutional Neural Networks,Chen Lin; Timothy Miller; Dmitriy Dligach; Steven Bethard; Guergana Savova,,,bionlp2017.txt
+11,2017,paper,Automatic Diagnosis Coding of Radiology Reports: A Comparison of Deep Learning and Conventional Classification Methods,Sarvnaz Karimi; Xiang Dai; Hamed Hassanzadeh; Anthony Nguyen,,,bionlp2017.txt
+11,2017,paper,Automatic classification of doctor-patient questions for a virtual patient record query task,Leonardo Campillos Llanos; Sophie Rosset; Pierre Zweigenbaum,,,bionlp2017.txt
+11,2017,paper,"Assessing the performance of Olelo, a real-time biomedical question answering application",Mariana Neves; Fabian Eckert; Hendrik Folkerts; Matthias Uflacker,,,bionlp2017.txt
+11,2017,paper,Clinical Event Detection with Hybrid Neural Architecture,Adyasha Maharana; Meliha Yetisgen,,,bionlp2017.txt
+11,2017,paper,Extracting Personal Medical Events for User Timeline Construction using Minimal Supervision,Aakanksha Naik; Chris Bogart; Carolyn Rose,,,bionlp2017.txt
+11,2017,paper,Detecting mentions of pain and acute confusion in Finnish clinical text,Hans Moen; Kai Hakala; Farrokh Mehryary; Laura-Maria Peltonen; Tapio Salakoski; Filip Ginter; Sanna Salanterä,,,bionlp2017.txt
+11,2017,paper,A Multi-strategy Query Processing Approach for Biomedical Question Answering: USTB_PRIR at BioASQ 2017 Task 5B,Zan-Xia Jin; Bo-Wen Zhang; Fan Fang; Le-Le Zhang; Xu-Cheng Yin,,,bionlp2017.txt
+11,2017,session,Organizers,,,,bionlp2017.txt
+11,2017,talk,Organizing committee,Kevin Bretonnel Cohen (organizer); Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); Jun’ichi Tsujii (organizer),Organizers,,bionlp2017.txt
+12,2018,paper,Embedding Transfer for Low-Resource Medical Named Entity Recognition: A Case Study on Patient Mobility,Denis Newman-Griffis; Ayah Zirikly,,,bionlp2018.txt
+12,2018,paper,Multi-task learning for interpretable cause of death classification using key phrase prediction,Serena Jeblee; Mireille Gomes; Graeme Hirst,,,bionlp2018.txt
+12,2018,paper,Identifying Risk Factors For Heart Disease in Electronic Medical Records: A Deep Learning Approach,Thanat Chokwijitkul; Anthony Nguyen; Hamed Hassanzadeh; Siegfried Perez,,,bionlp2018.txt
+12,2018,paper,Keyphrases Extraction from User-Generated Contents in Healthcare Domain Using Long Short-Term Memory Networks,Ilham Fathy Saputra; Rahmad Mahendra; Alfan Farizki Wicaksono,,,bionlp2018.txt
+12,2018,paper,Identifying Key Sentences for Precision Oncology Using Semi-Supervised Learning,Jurica Ševa; Martin Wackerbauer; Ulf Leser,,,bionlp2018.txt
+12,2018,paper,Ontology alignment in the biomedical domain using entity definitions and context,Lucy Lu Wang; Chandra Bhagavatula; Mark Neumann; Kyle Lo; Chris Wilhelm; Waleed Ammar,,,bionlp2018.txt
+12,2018,paper,Sub-word information in pre-trained biomedical word representations: evaluation and hyper-parameter optimization,Dieter Galea; Ivan Laponogov; Kirill Veselkov,,,bionlp2018.txt
+12,2018,paper,PICO Element Detection in Medical Text via Long Short-Term Memory Neural Networks,Di Jin; Peter Szolovits,,,bionlp2018.txt
+12,2018,paper,Coding Structures and Actions with the COSTA Scheme in Medical Conversations,Nan Wang; Yan Song; Fei Xia,,,bionlp2018.txt
+12,2018,paper,A Neural Autoencoder Approach for Document Ranking and Query Refinement in Pharmacogenomic Information Retrieval,Jonas Pfeiffer; Samuel Broscheit; Rainer Gemulla; Mathias Göschl,,,bionlp2018.txt
+12,2018,paper,Biomedical Event Extraction Using Convolutional Neural Networks and Dependency Parsing,Jari Björne; Tapio Salakoski,,,bionlp2018.txt
+12,2018,paper,BioAMA: Towards an End to End BioMedical Question Answering System,Vasu Sharma; Nitish Kulkarni; Srividya Pranavi; Gabriel Bayomi; Eric Nyberg; Teruko Mitamura,,,bionlp2018.txt
+12,2018,paper,Phrase2VecGLM: Neural generalized language model–based semantic tagging for complex query reformulation in medical IR,Manirupa Das; Eric Fosler-Lussier; Simon Lin; Soheil Moosavinasab; David Chen; Steve Rust; Yungui Huang; Rajiv Ramnath,,,bionlp2018.txt
+12,2018,paper,Convolutional neural networks for chemical-disease relation extraction are improved with character-based word embeddings,Dat Quoc Nguyen; Karin Verspoor,,,bionlp2018.txt
+12,2018,paper,Domain Adaptation for Disease Phrase Matching with Adversarial Networks,Miaofeng Liu; Jialong Han; Haisong Zhang; Yan Song,,,bionlp2018.txt
+12,2018,paper,Predicting Discharge Disposition Using Patient Complaint Notes in Electronic Medical Records,Mohamad Salimi; Alla Rozovskaya,,,bionlp2018.txt
+12,2018,paper,Bacteria and Biotope Entity Recognition Using A Dictionary-Enhanced Neural Network Model,Qiuyue Wang; Xiaofeng Meng,,,bionlp2018.txt
+12,2018,paper,SingleCite: Towards an improved Single Citation Search in PubMed,Lana Yeganova; Donald Comeau; Won Kim; W. John Wilbur; Zhiyong Lu,,,bionlp2018.txt
+12,2018,paper,A Framework for Developing and Evaluating Word Embeddings of Drug-named Entity,Mengnan Zhao; Aaron J. Masino; Christopher C. Yang,,,bionlp2018.txt
+12,2018,paper,MeSH-based dataset for measuring the relevance of text retrieval,Won Kim; Lana Yeganova; Donald Comeau; W. John Wilbur; Zhiyong Lu,,,bionlp2018.txt
+12,2018,paper,CRF-LSTM Text Mining Method Unveiling the Pharmacological Mechanism of Off-target Side Effect of Anti-Multiple Myeloma Drugs,Kaiyin Zhou; Sheng Zhang; Xiangyu Meng; Qi Luo; Yuxing Wang; Ke Ding; Yukun Feng; Mo Chen; Kevin Bretonnel Cohen; Jingbo Xia,,,bionlp2018.txt
+12,2018,paper,Prediction Models for Risk of Type-2 Diabetes Using Health Claims,Masatoshi Nagata; Kohichi Takai; Keiji Yasuda; Panikos Heracleous; Akio Yoneyama,,,bionlp2018.txt
+12,2018,paper,On Learning Better Embeddings from Chinese Clinical Records: Study on Combining In-Domain and Out-Domain Data,Yaqiang Wang; Yunhui Chen; Hongping Shu; Yongguang Jiang,,,bionlp2018.txt
+12,2018,paper,Investigating Domain-Specific Information for Neural Coreference Resolution on Biomedical Texts,Hai-Long Trieu; Nhung T. H. Nguyen; Makoto Miwa; Sophia Ananiadou,,,bionlp2018.txt
+12,2018,paper,Toward Cross-Domain Engagement Analysis in Medical Notes,Sara Rosenthal; Adam Faulkner,,,bionlp2018.txt
+12,2018,session,Organizers,,,,bionlp2018.txt
+12,2018,talk,Organizing committee,Dina Demner-Fushman (organizer); Kevin Bretonnel Cohen (organizer); Sophia Ananiadou (organizer); Jun’ichi Tsujii (organizer),Organizers,,bionlp2018.txt
+13,2019,paper,Classifying the reported ability in clinical mobility descriptions,Denis Newman-Griffis; Ayah Zirikly; Guy Divita; Bart Desmet,,,bionlp2019.txt
+13,2019,paper,Learning from the Experience of Doctors: Automated Diagnosis of Appendicitis Based on Clinical Notes,Steven Kester Yuwono; Hwee Tou Ng; Kee Yuan Ngiam,,,bionlp2019.txt
+13,2019,paper,A Paraphrase Generation System for EHR Question Answering,Sarvesh Soni; Kirk Roberts,,,bionlp2019.txt
+13,2019,paper,REflex: Flexible Framework for Relation Extraction in Multiple Domains,Geeticka Chauhan; Matthew B.A. McDermott; Peter Szolovits,,,bionlp2019.txt
+13,2019,paper,Analysing Representations of Memory Impairment in a Clinical Notes Classification Model,Mark Ormerod; Jesús Martínez-del-Rincón; Neil Robertson; Bernadette McGuinness; Barry Devereux,,,bionlp2019.txt
+13,2019,paper,Transfer Learning in Biomedical Natural Language Processing: An Evaluation of BERT and ELMo on Ten Benchmarking Datasets,Yifan Peng; Shankai Yan; Zhiyong Lu,,,bionlp2019.txt
+13,2019,paper,Combining Structured and Free-text Electronic Medical Record Data for Real-time Clinical Decision Support,Emilia Apostolova; Tony Wang; Tim Tschampel; Ioannis Koutroulis; Tom Velez,,,bionlp2019.txt
+13,2019,paper,MoNERo: a Biomedical Gold Standard Corpus for the Romanian Language,Maria Mitrofan; Verginica Barbu Mititelu; Grigorina Mitrofan,,,bionlp2019.txt
+13,2019,paper,Domain Adaptation of SRL Systems for Biological Processes,Dheeraj Rajagopal; Nidhi Vyas; Aditya Siddhant; Anirudha Rayasam; Niket Tandon; Eduard Hovy,,,bionlp2019.txt
+13,2019,paper,Deep Contextualized Biomedical Abbreviation Expansion,Qiao Jin; Jinling Liu; Xinghua Lu,,,bionlp2019.txt
+13,2019,paper,RNN Embeddings for Identifying Difficult to Understand Medical Words,Hanna Pylieva; Artem Chernodub; Natalia Grabar; Thierry Hamon,,,bionlp2019.txt
+13,2019,paper,A distantly supervised dataset for automated data extraction from diagnostic studies,Christopher Norman; Mariska Leeflang; René Spijker; Evangelos Kanoulas; Aurélie Névéol,,,bionlp2019.txt
+13,2019,paper,Query selection methods for automated corpora construction with a use case in food-drug interactions,Georgeta Bordea; Tsanta Randriatsitohaina; Fleur Mougin; Natalia Grabar; Thierry Hamon,,,bionlp2019.txt
+13,2019,paper,Enhancing biomedical word embeddings by retrofitting to verb clusters,Billy Chiu; Simon Baker; Martha Palmer; Anna Korhonen,,,bionlp2019.txt
+13,2019,paper,A Comparison of Word-based and Context-based Representations for Classification Problems in Health Informatics,Aditya Joshi; Sarvnaz Karimi; Ross Sparks; Cecile Paris; C Raina MacIntyre,,,bionlp2019.txt
+13,2019,paper,Constructing large scale biomedical knowledge bases from scratch with rapid annotation of interpretable patterns,Julien Fauqueur; Ashok Thillaisundaram; Theodosia Togia,,,bionlp2019.txt
+13,2019,paper,First Steps towards Building a Medical Lexicon for Spanish with Linguistic and Semantic Information,Leonardo Campillos Llanos,,,bionlp2019.txt
+13,2019,paper,Incorporating Figure Captions and Descriptive Text in MeSH Term Indexing,Xindi Wang; Robert E. Mercer,,,bionlp2019.txt
+13,2019,paper,BioRelEx 1.0: Biological Relation Extraction Benchmark,Hrant Khachatrian; Lilit Nersisyan; Karen Hambardzumyan; Tigran Galstyan; Anna Hakobyan; Arsen Arakelyan; Andrey Rzhetsky; Aram Galstyan,,,bionlp2019.txt
+13,2019,paper,Extraction of Lactation Frames from Drug Labels and LactMed,Heath Goodrum; Meghana Gudala; Ankita Misra; Kirk Roberts,,,bionlp2019.txt
+13,2019,paper,Annotating Temporal Information in Clinical Notes for Timeline Reconstruction: Towards the Definition of Calendar Expressions,Natalia Viani; Hegler Tissot; Ariane Bernardino; Sumithra Velupillai,,,bionlp2019.txt
+13,2019,paper,Leveraging Sublanguage Features for the Semantic Categorization of Clinical Terms,Leonie Grön; Ann Bertels; Kris Heylen,,,bionlp2019.txt
+13,2019,paper,Enhancing PIO Element Detection in Medical Text Using Contextualized Embedding,Hichem Mezaoui; Isuru Gunasekara; Aleksandr Gontcharov,,,bionlp2019.txt
+13,2019,paper,Contributions to Clinical Named Entity Recognition in Portuguese,Fábio Lopes; César Teixeira; Hugo Gonçalo Oliveira,,,bionlp2019.txt
+13,2019,paper,Can Character Embeddings Improve Cause-of-Death Classification for Verbal Autopsy Narratives?,Zhaodong Yan; Serena Jeblee; Graeme Hirst,,,bionlp2019.txt
+13,2019,paper,Is artificial data useful for biomedical Natural Language Processing algorithms?,Zixu Wang; Julia Ive; Sumithra Velupillai; Lucia Specia,,,bionlp2019.txt
+13,2019,paper,ChiMed: A Chinese Medical Corpus for Question Answering,Yuanhe Tian; Weicheng Ma; Fei Xia; Yan Song,,,bionlp2019.txt
+13,2019,paper,Clinical Concept Extraction for Document-Level Coding,Sarah Wiegreffe; Edward Choi; Sherry Yan; Jimeng Sun; Jacob Eisenstein,,,bionlp2019.txt
+13,2019,paper,Clinical Case Reports for NLP,Cyril Grouin; Natalia Grabar; Vincent Claveau; Thierry Hamon,,,bionlp2019.txt
+13,2019,paper,Two-stage Federated Phenotyping and Patient Representation Learning,Dianbo Liu; Dmitriy Dligach; Timothy Miller,,,bionlp2019.txt
+13,2019,paper,Transfer Learning for Causal Sentence Detection,Manolis Kyriakakis; Ion Androutsopoulos; Artur Saudabayev; Joan Ginés i Ametllé,,,bionlp2019.txt
+13,2019,paper,Embedding Biomedical Ontologies by Jointly Encoding Network Structure and Textual Node Descriptors,Sotiris Kotitsas; Dimitris Pappas; Ion Androutsopoulos; Ryan McDonald; Marianna Apidianaki,,,bionlp2019.txt
+13,2019,paper,Simplification-induced transformations: typology and some characteristics,Anaïs Koptient; Rémi Cardon; Natalia Grabar,,,bionlp2019.txt
+13,2019,paper,ScispaCy: Fast and Robust Models for Biomedical Natural Language Processing,Mark Neumann; Daniel King; Iz Beltagy; Waleed Ammar,,,bionlp2019.txt
+13,2019,paper,Improving Chemical Named Entity Recognition in Patents with Contextualized Word Embeddings,Zenan Zhai; Dat Quoc Nguyen; Saber Akhondi; Camilo Thorne; Christian Druckenbrodt; Trevor Cohn; Michelle Gregory; Karin Verspoor,,,bionlp2019.txt
+13,2019,paper,Improving classification of Adverse Drug Reactions through Using Sentiment Analysis and Transfer Learning,Hassan Alhuzali; Sophia Ananiadou,,,bionlp2019.txt
+13,2019,paper,Exploring Diachronic Changes of Biomedical Knowledge using Distributed Concept Representations,Gaurav Vashisth; Jan-Niklas Voigt-Antons; Michael Mikhailov; Roland Roller,,,bionlp2019.txt
+13,2019,paper,Extracting relations between outcomes and significance levels in Randomized Controlled Trials (RCTs) publications,Anna Koroleva; Patrick Paroubek,,,bionlp2019.txt
+13,2019,paper,"Overview of the MEDIQA 2019 Shared Task on Textual Inference, Question Entailment and Question Answering",Asma Ben Abacha; Chaitanya Shivade; Dina Demner-Fushman,,,bionlp2019.txt
+13,2019,paper,"PANLP at MEDIQA 2019: Pre-trained Language Models, Transfer Learning and Knowledge Distillation",Wei Zhu; Xiaofeng Zhou; Keqiang Wang; Xun Luo; Xiepeng Li; Yuan Ni; Guotong Xie,,,bionlp2019.txt
+13,2019,paper,Pentagon at MEDIQA 2019: Multi-task Learning for Filtering and Re-ranking Answers using Language Inference and Question Entailment,Hemant Pugaliya; Karan Saxena; Shefali Garg; Sheetal Shalini; Prashant Gupta; Eric Nyberg; Teruko Mitamura,,,bionlp2019.txt
+13,2019,paper,DoubleTransfer at MEDIQA 2019: Multi-Source Transfer Learning for Natural Language Understanding in the Medical Domain,Yichong Xu; Xiaodong Liu; Chunyuan Li; Hoifung Poon; Jianfeng Gao,,,bionlp2019.txt
+13,2019,paper,Surf at MEDIQA 2019: Improving Performance of Natural Language Inference in the Clinical Domain by Adopting Pre-trained Language Model,Jiin Nam; Seunghyun Yoon; Kyomin Jung,,,bionlp2019.txt
+13,2019,paper,WTMED at MEDIQA 2019: A Hybrid Approach to Biomedical Natural Language Inference,Zhaofeng Wu; Yan Song; Sicong Huang; Yuanhe Tian; Fei Xia,,,bionlp2019.txt
+13,2019,paper,KU_ai at MEDIQA 2019: Domain-specific Pre-training and Transfer Learning for Medical NLI,Cemil Cengiz; Ulaş Sert; Deniz Yuret,,,bionlp2019.txt
+13,2019,paper,DUT-NLP at MEDIQA 2019: An Adversarial Multi-Task Network to Jointly Model Recognizing Question Entailment and Question Answering,Huiwei Zhou; Xuefei Li; Weihong Yao; Chengkun Lang; Shixian Ning,,,bionlp2019.txt
+13,2019,paper,DUT-BIM at MEDIQA 2019: Utilizing Transformer Network and Medical Domain-Specific Contextualized Representations for Question Answering,Huiwei Zhou; Bizun Lei; Zhe Liu; Zhuang Liu,,,bionlp2019.txt
+13,2019,paper,Dr.Quad at MEDIQA 2019: Towards Textual Inference and Question Entailment using contextualized representations,Vinayshekhar Bannihatti Kumar; Ashwin Srinivasan; Aditi Chaudhary; James Route; Teruko Mitamura; Eric Nyberg,,,bionlp2019.txt
+13,2019,paper,Sieg at MEDIQA 2019: Multi-task Neural Ensemble for Biomedical Inference and Entailment,Sai Abishek Bhaskar; Rashi Rungta; James Route; Eric Nyberg; Teruko Mitamura,,,bionlp2019.txt
+13,2019,paper,IIT-KGP at MEDIQA 2019: Recognizing Question Entailment using Sci-BERT stacked with a Gradient Boosting Classifier,Prakhar Sharma; Sumegh Roychowdhury,,,bionlp2019.txt
+13,2019,paper,ANU-CSIRO at MEDIQA 2019: Question Answering Using Deep Contextual Knowledge,Vincent Nguyen; Sarvnaz Karimi; Zhenchang Xing,,,bionlp2019.txt
+13,2019,paper,MSIT_SRIB at MEDIQA 2019: Knowledge Directed Multi-task Framework for Natural Language Inference in Clinical Domain,Sahil Chopra; Ankita Gupta; Anupama Kaushik,,,bionlp2019.txt
+13,2019,paper,UU_TAILS at MEDIQA 2019: Learning Textual Entailment in the Medical Domain,Noha Tawfik; Marco Spruit,,,bionlp2019.txt
+13,2019,paper,UW-BHI at MEDIQA 2019: An Analysis of Representation Methods for Medical Natural Language Inference,William Kearns; Wilson Lau; Jason Thomas,,,bionlp2019.txt
+13,2019,paper,Saama Research at MEDIQA 2019: Pre-trained BioBERT with Attention Visualisation for Medical Natural Language Inference,Kamal raj Kanakarajan; Suriyadeepan Ramamoorthy; Vaidheeswaran Archana; Soham Chatterjee; Malaikannan Sankarasubbu,,,bionlp2019.txt
+13,2019,paper,"IITP at MEDIQA 2019: Systems Report for Natural Language Inference, Question Entailment and Question Answering",Dibyanayan Bandyopadhyay; Baban Gain; Tanik Saikh; Asif Ekbal,,,bionlp2019.txt
+13,2019,paper,LasigeBioTM at MEDIQA 2019: Biomedical Question Answering using Bidirectional Transformers and Named Entity Recognition,Andre Lamurias; Francisco M Couto,,,bionlp2019.txt
+13,2019,paper,NCUEE at MEDIQA 2019: Medical Text Inference Using Ensemble BERT-BiLSTM-Attention Model,Lung-Hao Lee; Yi Lu; Po-Han Chen; Po-Lei Lee; Kuo-Kai Shyu,,,bionlp2019.txt
+13,2019,paper,"ARS_NITK at MEDIQA 2019:Analysing Various Methods for Natural Language Inference, Recognising Question Entailment and Medical Question Answering System",Anumeha Agrawal; Rosa Anil George; Selvan Suntiha Ravi; Sowmya Kamath S; Anand Kumar,,,bionlp2019.txt
+13,2019,session,Organizers,,,,bionlp2019.txt
+13,2019,talk,Organizing committee,Dina Demner-Fushman (organizer); Kevin Bretonnel Cohen (organizer); Sophia Ananiadou (organizer); Jun’ichi Tsujii (organizer),Organizers,,bionlp2019.txt
+14,2020,paper,Quantifying 60 Years of Gender Bias in Biomedical Research with Word Embeddings,Anthony Rios; Reenam Joshi; Hejin Shin,,,bionlp2020.txt
+14,2020,paper,Sequence-to-Set Semantic Tagging for Complex Query Reformulation and Automated Text Categorization in Biomedical IR using Self-Attention,Manirupa Das; Juanxi Li; Eric Fosler-Lussier; Simon Lin; Steve Rust; Yungui Huang; Rajiv Ramnath,,,bionlp2020.txt
+14,2020,paper,Interactive Extractive Search over Biomedical Corpora,Hillel Taub Tabib; Micah Shlain; Shoval Sadde; Dan Lahav; Matan Eyal; Yaara Cohen; Yoav Goldberg,,,bionlp2020.txt
+14,2020,paper,Improving Biomedical Analogical Retrieval with Embedding of Structural Dependencies,Amandalynne Paullada; Bethany Percha; Trevor Cohen,,,bionlp2020.txt
+14,2020,paper,DeSpin: a prototype system for detecting spin in biomedical publications,Anna Koroleva; Sanjay Kamath; Patrick Bossuyt; Patrick Paroubek,,,bionlp2020.txt
+14,2020,paper,Towards Visual Dialog for Radiology,Olga Kovaleva; Chaitanya Shivade; Satyananda Kashyap; Karina Kanjaria; Joy Wu; Deddeh Ballah; Adam Coy; Alexandros Karargyris; Yufan Guo; David Beymer Beymer; Anna Rumshisky; Vandana Mukherjee Mukherjee,,,bionlp2020.txt
+14,2020,paper,A BERT-based One-Pass Multi-Task Model for Clinical Temporal Relation Extraction,Chen Lin; Timothy Miller; Dmitriy Dligach; Farig Sadeque; Steven Bethard; Guergana Savova,,,bionlp2020.txt
+14,2020,paper,Experimental Evaluation and Development of a Silver-Standard for the MIMIC-III Clinical Coding Dataset,Thomas Searle; Zina Ibrahim; Richard Dobson,,,bionlp2020.txt
+14,2020,paper,Comparative Analysis of Text Classification Approaches in Electronic Health Records,Aurelie Mascio; Zeljko Kraljevic; Daniel Bean; Richard Dobson; Robert Stewart; Rebecca Bendayan; Angus Roberts,,,bionlp2020.txt
+14,2020,paper,Noise Pollution in Hospital Readmission Prediction: Long Document Classification with Reinforcement Learning,Liyan Xu; Julien Hogan; Rachel E. Patzer; Jinho D. Choi,,,bionlp2020.txt
+14,2020,paper,Evaluating the Utility of Model Configurations and Data Augmentation on Clinical Semantic Textual Similarity,Yuxia Wang; Fei Liu; Karin Verspoor; Timothy Baldwin,,,bionlp2020.txt
+14,2020,paper,Entity-Enriched Neural Models for Clinical Question Answering,Bhanu Pratap Singh Rawat; Wei-Hung Weng; So Yeon Min; Preethi Raghavan; Peter Szolovits,,,bionlp2020.txt
+14,2020,paper,"Evidence Inference 2.0: More Data, Better Models",Jay DeYoung; Eric Lehman; Benjamin Nye; Iain Marshall; Byron C. Wallace,,,bionlp2020.txt
+14,2020,paper,Personalized Early Stage Alzheimer’s Disease Detection: A Case Study of President Reagan’s Speeches,Ning Wang; Fan Luo; Vishal Peddagangireddy; Koduvayur Subbalakshmi; Rajarathnam Chandramouli,,,bionlp2020.txt
+14,2020,paper,BioMRC: A Dataset for Biomedical Machine Reading Comprehension,Dimitris Pappas; Petros Stavropoulos; Ion Androutsopoulos; Ryan McDonald,,,bionlp2020.txt
+14,2020,paper,Neural Transduction of Letter Position Dyslexia using an Anagram Matrix Representation,Avi Bleiweiss,,,bionlp2020.txt
+14,2020,paper,Domain Adaptation and Instance Selection for Disease Syndrome Classification over Veterinary Clinical Notes,Brian Hur; Timothy Baldwin; Karin Verspoor; Laura Hardefeldt; James Gilkerson,,,bionlp2020.txt
+14,2020,paper,Benchmark and Best Practices for Biomedical Knowledge Graph Embeddings,David Chang; Ivana Balažević; Carl Allen; Daniel Chawla; Cynthia Brandt; Andrew Taylor,,,bionlp2020.txt
+14,2020,paper,Extensive Error Analysis and a Learning-Based Evaluation of Medical Entity Recognition Systems to Approximate User Experience,Isar Nejadgholi; Kathleen C. Fraser; Berry de Bruijn,,,bionlp2020.txt
+14,2020,paper,A Data-driven Approach for Noise Reduction in Distantly Supervised Biomedical Relation Extraction,Saadullah Amin; Katherine Ann Dunfield; Anna Vechkaeva; Guenter Neumann,,,bionlp2020.txt
+14,2020,paper,Global Locality in Biomedical Relation and Event Extraction,Elaheh ShafieiBavani; Antonio Jimeno Yepes; Xu Zhong; David Martinez,,,bionlp2020.txt
+14,2020,paper,An Empirical Study of Multi-Task Learning on BERT for Biomedical Text Mining,Yifan Peng; Qingyu Chen; Zhiyong Lu,,,bionlp2020.txt
+14,2020,session,Organizers,,,,bionlp2020.txt
+14,2020,talk,Organizing committee,Dina Demner-Fushman (organizer); Kevin Bretonnel Cohen (organizer); Sophia Ananiadou (organizer); Jun’ichi Tsujii (organizer),Organizers,,bionlp2020.txt
+15,2022,paper,Explainable Assessment of Healthcare Articles with QA,Alodie Boissonnet; Marzieh Saeidi; Vassilis Plachouras; Andreas Vlachos,,,bionlp2022.txt
+15,2022,paper,A sequence-to-sequence approach for document-level relation extraction,John Giorgi; Gary Bader; Bo Wang,,,bionlp2022.txt
+15,2022,paper,Position-based Prompting for Health Outcome Generation,Micheal Abaho; Danushka Bollegala; Paula Williamson; Susanna Dodd,,,bionlp2022.txt
+15,2022,paper,How You Say It Matters: Measuring the Impact of Verbal Disfluency Tags on Automated Dementia Detection,Shahla Farzana; Ashwin Deshpande; Natalie Parde,,,bionlp2022.txt
+15,2022,paper,Zero-Shot Aspect-Based Scientific Document Summarization using Self-Supervised Pre-training,Amir Soleimani; Vassilina Nikoulina; Benoit Favre; Salah Ait Mokhtar,,,bionlp2022.txt
+15,2022,paper,Data Augmentation for Biomedical Factoid Question Answering,Dimitris Pappas; Prodromos Malakasiotis; Ion Androutsopoulos,,,bionlp2022.txt
+15,2022,paper,Slot Filling for Biomedical Information Extraction,Yannis Papanikolaou; Marlene Staib; Justin Joshua Grace; Francine Bennett,,,bionlp2022.txt
+15,2022,paper,Automatic Biomedical Term Clustering by Learning Fine-grained Term Representations,Sihang Zeng; Zheng Yuan; Sheng Yu,,,bionlp2022.txt
+15,2022,paper,BioBART: Pretraining and Evaluation of A Biomedical Generative Language Model,Hongyi Yuan; Zheng Yuan; Ruyi Gan; Jiaxing Zhang; Yutao Xie; Sheng Yu,,,bionlp2022.txt
+15,2022,paper,Incorporating Medical Knowledge to Transformer-based Language Models for Medical Dialogue Generation,Usman Naseem; Ajay Bandi; Shaina Raza; Junaid Rashid; Bharathi Raja Chakravarthi,,,bionlp2022.txt
+15,2022,paper,Memory-aligned Knowledge Graph for Clinically Accurate Radiology Image Report Generation,Sixing Yan,,,bionlp2022.txt
+15,2022,paper,Simple Semantic-based Data Augmentation for Named Entity Recognition in Biomedical Texts,Uyen T.P. Phan; Nhung T.H. Nguyen,,,bionlp2022.txt
+15,2022,paper,Auxiliary Learning for Named Entity Recognition with Multiple Auxiliary Biomedical Training Data,Taiki Watanabe; Tomoya Ichikawa; Akihiro Tamura; Tomoya Iwakura; Chunpeng Ma; Tsuneo Kato,,,bionlp2022.txt
+15,2022,paper,SNP2Vec: Scalable Self-Supervised Pre-Training for Genome-Wide Association Study,Samuel Cahyawijaya; Tiezheng Yu; Zihan Liu; Xiaopu Zhou; Tze Wing Tiffany Mak; Yuk Yu Nancy Ip; Pascale Fung,,,bionlp2022.txt
+15,2022,paper,Biomedical NER using Novel Schema and Distant Supervision,Anshita Khandelwal; Alok Kar; Veera Raghavendra Chikka; Kamalakar Karlapalem,,,bionlp2022.txt
+15,2022,paper,Improving Supervised Drug-Protein Relation Extraction with Distantly Supervised Models,Naoki Iinuma; Makoto Miwa; Yutaka Sasaki,,,bionlp2022.txt
+15,2022,paper,Named Entity Recognition for Cancer Immunology Research Using Distant Supervision,Hai-Long Trieu; Makoto Miwa; Sophia Ananiadou,,,bionlp2022.txt
+15,2022,paper,Intra-Template Entity Compatibility based Slot-Filling for Clinical Trial Information Extraction,Christian Witte; Philipp Cimiano,,,bionlp2022.txt
+15,2022,paper,Pretrained Biomedical Language Models for Clinical NLP in Spanish,Casimiro Pio Carrino; Joan Llop; Marc Pàmies; Asier Gutiérrez-Fandiño; Jordi Armengol-Estapé; Joaquín Silveira-Ocampo; Alfonso Valencia; Aitor Gonzalez-Agirre; Marta Villegas,,,bionlp2022.txt
+15,2022,paper,Few-Shot Cross-lingual Transfer for Coarse-grained De-identification of Code-Mixed Clinical Texts,Saadullah Amin; Noon Pokaratsiri Goldstein; Morgan Wixted; Alejandro Garcia-Rudolph; Catalina Martínez-Costa; Guenter Neumann,,,bionlp2022.txt
+15,2022,paper,VPAI_Lab at MedVidQA 2022: A Two-Stage Cross-modal Fusion Method for Medical Instructional Video Classification,Bin Li; Yixuan Weng; Fei Xia; Bin Sun; Shutao Li,,,bionlp2022.txt
+15,2022,paper,GenCompareSum: a hybrid unsupervised summarization method using salience,Jennifer Bishop; Qianqian Xie; Sophia Ananiadou,,,bionlp2022.txt
+15,2022,paper,BioCite: A Deep Learning-based Citation Linkage Framework for Biomedical Research Articles,Sudipta Singha Roy; Robert E. Mercer,,,bionlp2022.txt
+15,2022,paper,Low Resource Causal Event Detection from Biomedical Literature,Zhengzhong Liang; Enrique Noriega-Atala; Clayton Morrison; Mihai Surdeanu,,,bionlp2022.txt
+15,2022,paper,Overview of the MedVidQA 2022 Shared Task on Medical Video Question-Answering,Deepak Gupta; Dina Demner-Fushman,,,bionlp2022.txt
+15,2022,paper,Inter-annotator agreement is not the ceiling of machine learning performance: Evidence from a comprehensive set of simulations,Russell Richie; Sachin Grover; Fuchiang (Rich) Tsui,,,bionlp2022.txt
+15,2022,paper,Conversational Bots for Psychotherapy: A Study of Generative Transformer Models Using Domain-specific Dialogues,Avisha Das; Salih Selek; Alia R. Warner; Xu Zuo; Yan Hu; Vipina Kuttichi Keloth; Jianfu Li; W. Jim Zheng; Hua Xu,,,bionlp2022.txt
+15,2022,paper,BEEDS: Large-Scale Biomedical Event Extraction using Distant Supervision and Question Answering,Xing David Wang; Ulf Leser; Leon Weber,,,bionlp2022.txt
+15,2022,paper,Data Augmentation for Rare Symptoms in Vaccine Side-Effect Detection,Bosung Kim; Ndapa Nakashole,,,bionlp2022.txt
+15,2022,paper,Improving Romanian BioNER Using a Biologically Inspired System,Maria Mitrofan; Vasile Pais,,,bionlp2022.txt
+15,2022,paper,BanglaBioMed: A Biomedical Named-Entity Annotated Corpus for Bangla (Bengali),Salim Sazzed,,,bionlp2022.txt
+15,2022,paper,ICDBigBird: A Contextual Embedding Model for ICD Code Classification,George Michalopoulos; Michal Malyska; Nicola Sahar; Alexander Wong; Helen Chen,,,bionlp2022.txt
+15,2022,paper,Doctor XAvIer: Explainable Diagnosis on Physician-Patient Dialogues and XAI Evaluation,Hillary Ngai; Frank Rudzicz,,,bionlp2022.txt
+15,2022,paper,"DISTANT-CTO: A Zero Cost, Distantly Supervised Approach to Improve Low-Resource Entity Extraction Using Clinical Trials Literature",Anjani Dhrangadhariya; Henning Müller,,,bionlp2022.txt
+15,2022,paper,EchoGen: Generating Conclusions from Echocardiogram Notes,Liyan Tang; Shravan Kooragayalu; Yanshan Wang; Ying Ding; Greg Durrett; Justin F. Rousseau; Yifan Peng,,,bionlp2022.txt
+15,2022,paper,Quantifying Clinical Outcome Measures in Patients with Epilepsy Using the Electronic Health Record,Kevin Xie; Brian Litt; Dan Roth; Colin A. Ellis,,,bionlp2022.txt
+15,2022,paper,Comparing Encoder-Only and Encoder-Decoder Transformers for Relation Extraction from Biomedical Texts: An Empirical Study on Ten Benchmark Datasets,Mourad Sarrouti; Carson Tao; Yoann Mamy Randriamihaja,,,bionlp2022.txt
+15,2022,paper,Utility Preservation of Clinical Text After De-Identification,Thomas Vakili; Hercules Dalianis,,,bionlp2022.txt
+15,2022,paper,Horses to Zebras: Ontology-Guided Data Augmentation and Synthesis for ICD-9 Coding,Matúš Falis; Hang Dong; Alexandra Birch; Beatrice Alex,,,bionlp2022.txt
+15,2022,paper,Towards Automatic Curation of Antibiotic Resistance Genes via Statement Extraction from Scientific Papers: A Benchmark Dataset and Models,Sidhant Chandak; Liqing Zhang; Connor Brown; Lifu Huang,,,bionlp2022.txt
+15,2022,paper,Model Distillation for Faithful Explanations of Medical Code Predictions,Zach Wood-Doughty; Isabel Cachola; Mark Dredze,,,bionlp2022.txt
+15,2022,paper,Towards Generalizable Methods for Automating Risk Score Calculation,Jennifer J Liang; Eric Lehman; Ananya Iyengar; Diwakar Mahajan; Preethi Raghavan; Cindy Y. Chang; Peter Szolovits,,,bionlp2022.txt
+15,2022,paper,DoSSIER at MedVidQA 2022: Text-based Approaches to Medical Video Answer Localization Problem,Wojciech Kusa; Georgios Peikos; Óscar Espitia; Allan Hanbury; Gabriella Pasi,,,bionlp2022.txt
+15,2022,session,Organizers,,,,bionlp2022.txt
+15,2022,talk,Organizing committee,Dina Demner-Fushman (organizer); Kevin Bretonnel Cohen (organizer); Sophia Ananiadou (organizer); Jun’ichi Tsujii (organizer),Organizers,,bionlp2022.txt
+16,2023,paper,"Multi-Source (Pre-)Training for Cross-Domain Measurement, Unit and Context Extraction",Yueling Li; Sebastian Martschat; Simone Paolo Ponzetto,,,bionlp2023.txt
+16,2023,paper,Gaussian Distributed Prototypical Network for Few-shot Genomic Variant Detection,Jiarun Cao; Niels Peek; Andrew Renehan; Sophia Ananiadou,,,bionlp2023.txt
+16,2023,paper,Exploring Partial Knowledge Base Inference in Biomedical Entity Linking,Hongyi Yuan; Keming Lu; Zheng Yuan,,,bionlp2023.txt
+16,2023,paper,Boosting Radiology Report Generation by Infusing Comparison Prior,Sanghwan Kim; Farhad Nooralahzadeh; Morteza Rohanian; Koji Fujimoto; Mizuho Nishio; Ryo Sakamoto; Fabio Rinaldi; Michael Krauthammer,,,bionlp2023.txt
+16,2023,paper,Using Bottleneck Adapters to Identify Cancer in Clinical Notes under Low-Resource Constraints,Omid Rohanian; Hannah Jauncey; Mohammadmahdi Nouriborji; Vinod Kumar; Bronner P. Gonalves; Christiana Kartsonaki; Isaric Clinical Characterisation Group; Laura Merson; David Clifton,,,bionlp2023.txt
+16,2023,paper,Evaluating and Improving Automatic Speech Recognition using Severity,Ryan Whetten; Casey Kennington,,,bionlp2023.txt
+16,2023,paper,Zero-shot Temporal Relation Extraction with ChatGPT,Chenhan Yuan; Qianqian Xie; Sophia Ananiadou,,,bionlp2023.txt
+16,2023,paper,"Good Data, Large Data, or No Data? Comparing Three Approaches in Developing Research Aspect Classifiers for Biomedical Papers",Shreya Chandrasekhar; Chieh-Yang Huang; Ting-Hao Huang,,,bionlp2023.txt
+16,2023,paper,Sentiment-guided Transformer with Severity-aware Contrastive Learning for Depression Detection on Social Media,Tianlin Zhang; Kailai Yang; Sophia Ananiadou,,,bionlp2023.txt
+16,2023,paper,Exploring Drug Switching in Patients: A Deep Learning-based Approach to Extract Drug Changes and Reasons from Social Media,Mourad Sarrouti; Carson Tao; Yoann Mamy Randriamihaja,,,bionlp2023.txt
+16,2023,paper,Is the ranking of PubMed similar articles good enough? An evaluation of text similarity methods for three datasets,Mariana Neves; Ines Schadock; Beryl Eusemann; Gilbert Schnfelder; Bettina Bert; Daniel Butzke,,,bionlp2023.txt
+16,2023,paper,How Much do Knowledge Graphs Impact Transformer Models for Extracting Biomedical Events?,Laura Zanella; Yannick Toussaint,,,bionlp2023.txt
+16,2023,paper,An end-to-end neural model based on cliques and scopes for frame extraction in long breast radiology reports,Perceval Wajsburt; Xavier Tannier,,,bionlp2023.txt
+16,2023,paper,DISTANT: Distantly Supervised Entity Span Detection and Classification,Ken Yano; Makoto Miwa; Sophia Ananiadou,,,bionlp2023.txt
+16,2023,paper,Large Language Models as Instructors: A Study on Multilingual Clinical Entity Extraction,Simon Meoni; Eric De la Clergerie; Theo Ryffel,,,bionlp2023.txt
+16,2023,paper,Event-independent temporal positioning: application to French clinical text,Nesrine Bannour; Bastien Rance; Xavier Tannier; Aurélie Névéol,,,bionlp2023.txt
+16,2023,paper,ADEQA: A Question Answer based approach for joint ADE-Suspect Extraction using Sequence-To-Sequence Transformers,Vinayak Arannil; Tomal Deb; Atanu Roy,,,bionlp2023.txt
+16,2023,paper,Privacy Aware Question-Answering System for Online Mental Health Risk Assessment,Prateek Chhikara; Ujjwal Pasupulety; John Marshall; Dhiraj Chaurasia; Shweta Kumari,,,bionlp2023.txt
+16,2023,paper,AliBERT: A Pre-trained Language Model for French Biomedical Text,Aman Berhe; Guillaume Draznieks; Vincent Martenot; Valentin Masdeu; Lucas Davy; Jean-Daniel Zucker,,,bionlp2023.txt
+16,2023,paper,Multiple Evidence Combination for Fact-Checking of Health-Related Information,Pritam Deka; Anna Jurek-Loughrey; Deepak P,,,bionlp2023.txt
+16,2023,paper,Building a Corpus for Biomedical Relation Extraction of Species Mentions,Oumaima El Khettari; Solen Quiniou; Samuel Chaffron,,,bionlp2023.txt
+16,2023,paper,"Automated Extraction of Molecular Interactions and Pathway Knowledge using Large Language Model, Galactica: Opportunities and Challenges",Gilchan Park; Byung-Jun Yoon; Xihaier Luo; Vanessa Lpez-Marrero; Patrick Johnstone; Shinjae Yoo; Francis Alexander,,,bionlp2023.txt
+16,2023,paper,Automatic Glossary of Clinical Terminology: a Large-Scale Dictionary of Biomedical Definitions Generated from Ontological Knowledge,François Remy; Kris Demuynck; Thomas Demeester,,,bionlp2023.txt
+16,2023,paper,Comparing and combining some popular NER approaches on Biomedical tasks,Harsh Verma; Sabine Bergler; Narjesossadat Tahaei,,,bionlp2023.txt
+16,2023,paper,Extracting Drug-Drug and Protein-Protein Interactions from Text using a Continuous Update of Tree-Transformers,Sudipta Singha Roy; Robert E. Mercer,,,bionlp2023.txt
+16,2023,paper,Resolving Elliptical Compounds in German Medical Text,Niklas Kammer; Florian Borchert; Silvia Winkler; Gerard de Melo; Matthieu-P. Schapranow,,,bionlp2023.txt
+16,2023,paper,Augmenting Reddit Posts to Determine Wellness Dimensions impacting Mental Health,Chandreen Liyanage; Muskan Garg; Vijay Mago; Sunghwan Sohn,,,bionlp2023.txt
+16,2023,paper,End-to-end clinical temporal information extraction with multi-head attention,Timothy Miller; Steven Bethard; Dmitriy Dligach; Guergana Savova,,,bionlp2023.txt
+16,2023,paper,Intermediate Domain Finetuning for Weakly Supervised Domain-adaptive Clinical NER,Shilpa Suresh; Nazgol Tavabi; Shahriar Golchin; Leah Gilreath; Rafael Garcia-Andujar; Alexander Kim; Joseph Murray; Blake Bacevich; Ata Kiapour,,,bionlp2023.txt
+16,2023,paper,Evaluation of ChatGPT on Biomedical Tasks: A Zero-Shot Comparison with Fine-Tuned Generative Transformers,Israt Jahan; Md Tahmid Rahman Laskar; Chun Peng; Jimmy Huang,,,bionlp2023.txt
+16,2023,paper,BIOptimus: Pre-training an Optimal Biomedical Language Model with Curriculum Learning for Named Entity Recognition,Vera Pavlova; Mohammed Makhlouf,,,bionlp2023.txt
+16,2023,paper,Biomedical Language Models are Robust to Sub-optimal Tokenization,Bernal Jimenez Gutierrez; Huan Sun; Yu Su,,,bionlp2023.txt
+16,2023,paper,Distantly Supervised Document-Level Biomedical Relation Extraction with Neighborhood Knowledge Graphs,Takuma Matsubara; Makoto Miwa; Yutaka Sasaki,,,bionlp2023.txt
+16,2023,paper,BioNART: A Biomedical Non-AutoRegressive Transformer for Natural Language Generation,Masaki Asada; Makoto Miwa,,,bionlp2023.txt
+16,2023,paper,Biomedical Relation Extraction with Entity Type Markers and Relation-specific Question Answering,Koshi Yamada; Makoto Miwa; Yutaka Sasaki,,,bionlp2023.txt
+16,2023,paper,Biomedical Document Classification with Literature Graph Representations of Bibliographies and Entities,Ryuki Ida; Makoto Miwa; Yutaka Sasaki,,,bionlp2023.txt
+16,2023,paper,Zero-Shot Information Extraction for Clinical Meta-Analysis using Large Language Models,David Kartchner; Selvi Ramalingam; Irfan Al-Hussaini; Olivia Kronick; Cassie Mitchell,,,bionlp2023.txt
+16,2023,paper,Can Social Media Inform Dietary Approaches for Health Management? A Dataset and Benchmark for Low-Carb Diet,Skyler Zou; Xiang Dai; Grant Brinkworth; Pennie Taylor; Sarvnaz Karimi,,,bionlp2023.txt
+16,2023,paper,Promoting Fairness in Classification of Quality of Medical Evidence,Simon Suster; Timothy Baldwin; Karin Verspoor,,,bionlp2023.txt
+16,2023,paper,WeLT: Improving Biomedical Fine-tuned Pre-trained Language Models with Cost-sensitive Learning,Ghadeer Mobasher; Wolfgang Müller; Olga Krebs; Michael Gertz,,,bionlp2023.txt
+16,2023,paper,Hospital Discharge Summarization Data Provenance,Paul Landes; Aaron Chaise; Kunal Patel; Sean Huang; Barbara Di Eugenio,,,bionlp2023.txt
+16,2023,paper,RadAdapt: Radiology Report Summarization via Lightweight Domain Adaptation of Large Language Models,Dave Van Veen; Cara Van Uden; Maayane Attias; Anuj Pareek; Christian Bluethgen; Malgorzata Polacin; Wah Chiu; Jean-Benoit Delbrouck; Juan Manuel Zambrano Chaves; Curtis P. Langlotz; Akshay S. Chaudhari; John Pauly,,,bionlp2023.txt
+16,2023,paper,Overview of the Problem List Summarization (ProbSum) 2023 Shared Task on Summarizing Patients’ Active Diagnoses and Problems from Electronic Health Record Progress Notes,Yanjun Gao; Dmitriy Dligach; Timothy Miller; Majid Afshar,,,bionlp2023.txt
+16,2023,paper,Overview of the BioLaySumm 2023 Shared Task on Lay Summarization of Biomedical Research Articles,Tomas Goldsack; Zheheng Luo; Qianqian Xie; Carolina Scarton; Matthew Shardlow; Sophia Ananiadou; Chenghua Lin,,,bionlp2023.txt
+16,2023,paper,Overview of the RadSum23 Shared Task on Multi-modal and Multi-anatomical Radiology Report Summarization,Jean-Benoit Delbrouck; Maya Varma; Pierre Chambon; Curtis P. Langlotz,,,bionlp2023.txt
+16,2023,paper,"GRASUM at BioLaySumm Task 1: Background Knowledge Grounding for Readable, Relevant, and Factual Biomedical Lay Summaries",Domenic Rosati,,,bionlp2023.txt
+16,2023,paper,DeakinNLP at ProbSum 2023: Clinical Progress Note Summarization with Rules and Language ModelsClinical Progress Note Summarization with Rules and Languague Models,Ming Liu; Dan Zhang; Weicong Tan; He Zhang,,,bionlp2023.txt
+16,2023,paper,TALP-UPC at ProbSum 2023: Fine-tuning and Data Augmentation Strategies for NER,Neil Torrero; Gerard Sant; Carlos Escolano,,,bionlp2023.txt
+16,2023,paper,Team:PULSAR at ProbSum 2023:PULSAR: Pre-training with Extracted Healthcare Terms for Summarising Patients’ Problems and Data Augmentation with Black-box Large Language Models,Hao Li; Yuping Wu; Viktor Schlegel; Riza Theresa Batista-Navarro; Thanh-Tung Nguyen; Abhinav Ramesh Kashyap; Xiao-Jun Zeng; Daniel Beck; Stefan Winkler; Goran Nenadic,,,bionlp2023.txt
+16,2023,paper,Team Converge at ProbSum 2023: Abstractive Text Summarization of Patient Progress Notes,Gaurav Kolhatkar; Aditya Paranjape; Omkar Gokhale; Dipali Kadam,,,bionlp2023.txt
+16,2023,paper,CUED at ProbSum 2023: Hierarchical Ensemble of Summarization Models,Potsawee Manakul; Yassir Fathullah; Adian Liusie; Vyas Raina; Vatsal Raina; Mark Gales,,,bionlp2023.txt
+16,2023,paper,ELiRF-VRAIN at BioNLP Task 1B: Radiology Report Summarization,Vicent Ahuir; Encarna Segarra; Lluís-F. Hurtado,,,bionlp2023.txt
+16,2023,paper,SINAI at RadSum23: Radiology Report Summarization Based on Domain-Specific Sequence-To-Sequence Transformer Model,Mariia Chizhikova; Manuel Carlos Díaz-Galiano; L. Alfonso Urena-Lopez; María-Teresa Martín-Valdivia,,,bionlp2023.txt
+16,2023,paper,KnowLab at RadSum23: comparing pre-trained language models in radiology report summarization,Jinge Wu; Daqian Shi; Abul Hasan; Honghan Wu,,,bionlp2023.txt
+16,2023,paper,nav-nlp at RadSum23: Abstractive Summarization of Radiology Reports using BART Finetuning,Sri Macharla; Ashok Madamanchi; Nikhilesh Kancharla,,,bionlp2023.txt
+16,2023,paper,e-Health CSIRO at RadSum23: Adapting a Chest X-Ray Report Generator to Multimodal Radiology Report Summarisation,Aaron Nicolson; Jason Dowling; Bevan Koopman,,,bionlp2023.txt
+16,2023,paper,shs-nlp at RadSum23: Domain-Adaptive Pre-training of Instruction-tuned LLMs for Radiology Report Impression Generation,Sanjeev Kumar Karn; Rikhiya Ghosh; Kusuma P; Oladimeji Farri,,,bionlp2023.txt
+16,2023,paper,UTSA-NLP at RadSum23: Multi-modal Retrieval-Based Chest X-Ray Report Summarization,Tongnian Wang; Xingmeng Zhao; Anthony Rios,,,bionlp2023.txt
+16,2023,paper,KU-DMIS-MSRA at RadSum23: Pre-trained Vision-Language Model for Radiology Report Summarization,Gangwoo Kim; Hajung Kim; Lei Ji; Seongsu Bae; Chanhwi Kim; Mujeen Sung; Hyunjae Kim; Kun Yan; Eric Chang; Jaewoo Kang,,,bionlp2023.txt
+16,2023,paper,VBD-NLP at BioLaySumm Task 1: Explicit and Implicit Key Information Selection for Lay Summarization on Biomedical Long Documents,Phuc Phan; Tri Tran; Hai-Long Trieu,,,bionlp2023.txt
+16,2023,paper,"APTSumm at BioLaySumm Task 1: Biomedical Breakdown, Improving Readability by Relevancy Based Selection",A.S. Poornash; Atharva Deshmukh; Archit Sharma; Sriparna Saha,,,bionlp2023.txt
+16,2023,paper,NCUEE-NLP at BioLaySumm Task 2: Readability-Controlled Summarization of Biomedical Articles Using the PRIMERA Models,Chao-Yi Chen; Jen-Hao Yang; Lung-Hao Lee,,,bionlp2023.txt
+16,2023,paper,"Pathology Dynamics at BioLaySumm: the trade-off between Readability, Relevance, and Factuality in Lay Summarization",Irfan Al-Hussaini; Austin Wu; Cassie Mitchell,,,bionlp2023.txt
+16,2023,paper,IKM_Lab at BioLaySumm Task 1: Longformer-based Prompt Tuning for Biomedical Lay Summary Generation,Yu-Hsuan Wu; Ying-Jia Lin; Hung-Yu Kao,,,bionlp2023.txt
+16,2023,paper,MDC at BioLaySumm Task 1: Evaluating GPT Models for Biomedical Lay Summarization,Oisín Turbitt; Robert Bevan; Mouhamad Aboshokor,,,bionlp2023.txt
+16,2023,paper,LHS712EE at BioLaySumm 2023: Using BART and LED to summarize biomedical research articles,Quancheng Liu; Xiheng Ren; V.G.Vinod Vydiswaran,,,bionlp2023.txt
+16,2023,paper,IITR at BioLaySumm Task 1:Lay Summarization of BioMedical articles using Transformers,Venkat praneeth Reddy; Pinnapu Reddy Harshavardhan Reddy; Karanam Sai Sumedh; Raksha Sharma,,,bionlp2023.txt
+16,2023,paper,CSIRO Data61 Team at BioLaySumm Task 1: Lay Summarisation of Biomedical Research Articles Using Generative Models,Mong Yuan Sim; Xiang Dai; Maciej Rybinski; Sarvnaz Karimi,,,bionlp2023.txt
+16,2023,paper,ISIKSumm at BioLaySumm Task 1: BART-based Summarization System Enhanced with Bio-Entity Labels,Cagla Colak; Lknur Karadeniz,,,bionlp2023.txt
+16,2023,session,Organizers,,,,bionlp2023.txt
+16,2023,talk,Organizing committee,Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); Kevin Bretonnel Cohen (organizer),Organizers,,bionlp2023.txt
+17,2024,paper,Improving Self-training with Prototypical Learning for Source-Free Domain Adaptation on Clinical Text,Seiji Shimizu; Shuntaro Yada; Lisa Raithel; Eiji Aramaki,,,bionlp2024.txt
+17,2024,paper,Generation and Evaluation of Synthetic Endoscopy Free-Text Reports with Differential Privacy,Agathe Zecevic; Xinyue Zhang; Sebastian Zeki; Angus Roberts,,,bionlp2024.txt
+17,2024,paper,Evaluating the Robustness of Adverse Drug Event Classification Models using Templates,Dorothea MacPhail; David Harbecke; Lisa Raithel; Sebastian Möller,,,bionlp2024.txt
+17,2024,paper,Advancing Healthcare Automation: Multi-Agent System for Medical Necessity Justification,Himanshu Gautam Pandey; Akhil Amod; Shivang Kumar,,,bionlp2024.txt
+17,2024,paper,Open (Clinical) LLMs are Sensitive to Instruction Phrasings,Alberto Mario Ceballos-Arroyo; Monica Munnangi; Jiuding Sun; Karen Zhang; Jered McInerney; Byron C. Wallace; Silvio Amir,,,bionlp2024.txt
+17,2024,paper,Analysing zero-shot temporal relation extraction on clinical notes using temporal consistency,Vasiliki Kougia; Anastasiia Sedova; Andreas Joseph Stephan; Klim Zaporojets; Benjamin Roth,,,bionlp2024.txt
+17,2024,paper,Overview of the First Shared Task on Clinical Text Generation: RRG24 and “Discharge Me!”,Justin Xu; Zhihong Chen; Andrew Johnston; Louis Blankemeier; Maya Varma; Jason Hom; William J. Collins; Ankit Modi; Robert Lloyd; Benjamin Hopkins; Curtis P. Langlotz; Jean-Benoit Delbrouck,,,bionlp2024.txt
+17,2024,paper,e-Health CSIRO at RRG24: Entropy-Augmented Self-Critical Sequence Training for Radiology Report Generation,Aaron Nicolson; Jinghui Liu; Jason Dowling; Anthony Nguyen; Bevan Koopman,,,bionlp2024.txt
+17,2024,paper,"WisPerMed at “Discharge Me!”: Advancing Text Generation in Healthcare with Large Language Models, Dynamic Expert Selection, and Priming Techniques on MIMIC-IV",Hendrik Damm; Tabea Margareta Grace Pakull; Bahadır Eryılmaz; Helmut Becker; Ahmad Idrissi-Yaghir; Henning Schäfer; Sergej Schultenkämper; Christoph M. Friedrich,,,bionlp2024.txt
+17,2024,paper,Overview of the BioLaySumm 2024 Shared Task on the Lay Summarization of Biomedical Research Articles,Tomas Goldsack; Carolina Scarton; Matthew Shardlow; Chenghua Lin,,,bionlp2024.txt
+17,2024,paper,UIUC_BioNLP at BioLaySumm: An Extract-then-Summarize Approach Augmented with Wikipedia Knowledge for Biomedical Lay Summarization,Zhiwen You; Shruthan Radhakrishna; Shufan Ming; Halil Kilicoglu,,,bionlp2024.txt
+17,2024,paper,End-to-End Relation Extraction of Pharmacokinetic Estimates from the Scientific Literature,Ferran Gonzalez Hernandez; Victoria Smith; Quang Nguyen; Palang Chotsiri; Thanaporn Wattanakul; José Antonio Cordero; Maria Rosa Ballester; Albert Sole; Gill Mundin; Watjana Lilaonitkul; Joseph F. Standing; Frank Kloprogge,,,bionlp2024.txt
+17,2024,paper,KG-Rank: Enhancing Large Language Models for Medical QA with Knowledge Graphs and Ranking Techniques,Rui Yang; Haoran Liu; Edison Marrese-Taylor; Qingcheng Zeng; Yuhe Ke; Wanxin Li; Lechao Cheng; Qingyu Chen; James Caverlee; Yutaka Matsuo; Irene Li,,,bionlp2024.txt
+17,2024,paper,MedExQA: Medical Question Answering Benchmark with Multiple Explanations,Yunsoo Kim; Jinge Wu; Yusuf Abdulle; Honghan Wu,,,bionlp2024.txt
+17,2024,paper,Do Clinicians Know How to Prompt? The Need for Automatic Prompt Optimization Help in Clinical Note Generation,Zonghai Yao; Ahmed Jaafar; Beining Wang; Zhichao Yang; Hong Yu,,,bionlp2024.txt
+17,2024,paper,Domain-specific or Uncertainty-aware models: Does it really make a difference for biomedical text classification?,Aman Sinha; Timothee Mickus; Marianne Clausel; Mathieu Constant; Xavier Coubez,,,bionlp2024.txt
+17,2024,paper,Can Rule-Based Insights Enhance LLMs for Radiology Report Classification? Introducing the RadPrompt Methodology,Panagiotis Fytas; Anna Breger; Ian Selby; Simon Baker; Shahab Shahipasand; Anna Korhonen,,,bionlp2024.txt
+17,2024,paper,Using Large Language Models to Evaluate Biomedical Query-Focused Summarisation,Hashem Hijazi; Diego Molla; Vincent Nguyen; Sarvnaz Karimi,,,bionlp2024.txt
+17,2024,paper,Continuous Predictive Modeling of Clinical Notes and ICD Codes in Patient Health Records,Mireia Hernandez Caralt; Clarence Boon Liang Ng; Marek Rei,,,bionlp2024.txt
+17,2024,paper,Can GPT Redefine Medical Understanding? Evaluating GPT on Biomedical Machine Reading Comprehension,Shubham Vatsal; Ayush Singh,,,bionlp2024.txt
+17,2024,paper,Get the Best out of 1B LLMs: Insights from Information Extraction on Clinical Documents,Saeed Farzi; Soumitra Ghosh; Alberto Lavelli; Bernardo Magnini,,,bionlp2024.txt
+17,2024,paper,K-QA: A Real-World Medical Q&A Benchmark,Itay Manes; Naama Ronn; David Cohen; Ran Ilan Ber; Zehavi Horowitz-Kugler; Gabriel Stanovsky,,,bionlp2024.txt
+17,2024,paper,Large Language Models for Biomedical Knowledge Graph Construction: Information extraction from EMR notes,Vahan Arsenyan; Spartak Bughdaryan; Fadi Shaya; Kent Wilson Small; Davit Shahnazaryan,,,bionlp2024.txt
+17,2024,paper,Document-level Clinical Entity and Relation extraction via Knowledge Base-Guided Generation,Kriti Bhattarai; Inez Y. Oh; Zachary B. Abrams; Albert M. Lai,,,bionlp2024.txt
+17,2024,paper,BiCAL: Bi-directional Contrastive Active Learning for Clinical Report Generation,Tianyi Wu; Jingqing Zhang; Wenjia Bai; Kai Sun,,,bionlp2024.txt
+17,2024,paper,Generation and De-Identification of Indian Clinical Discharge Summaries using LLMs,Sanjeet Singh; Shreya Gupta; Niralee Gupta; Naimish Sharma; Lokesh Srivastava; Vibhu Agarwal; Ashutosh Modi,,,bionlp2024.txt
+17,2024,paper,Pre-training data selection for biomedical domain adaptation using journal impact metrics,Mathieu Lai-king; Patrick Paroubek,,,bionlp2024.txt
+17,2024,paper,Leveraging LLMs and Web-based Visualizations for Profiling Bacterial Host Organisms and Genetic Toolboxes,Gilchan Park; Vivek Mutalik; Christopher Neely; Carlos Soto; Shinjae Yoo; Paramvir Dehal,,,bionlp2024.txt
+17,2024,paper,REAL: A Retrieval-Augmented Entity Linking Approach for Biomedical Concept Recognition,Darya Shlyk; Tudor Groza; Marco Mesiti; Stefano Montanelli; Emanuele Cavalleri,,,bionlp2024.txt
+17,2024,paper,Is That the Right Dose? Investigating Generative Language Model Performance on Veterinary Prescription Text Analysis,Brian Hur; Lucy Lu Wang; Laura Hardefeldt; Meliha Yetisgen,,,bionlp2024.txt
+17,2024,paper,MiDRED: An Annotated Corpus for Microbiome Knowledge Base Construction,William Hogan; Andrew Bartko; Jingbo Shang; Chun-Nan Hsu,,,bionlp2024.txt
+17,2024,paper,Do Numbers Matter? Types and Prevalence of Numbers in Clinical Texts,Rahmad Mahendra; Damiano Spina; Lawrence Cavedon; Karin Verspoor,,,bionlp2024.txt
+17,2024,paper,A Fine-grained citation graph for biomedical academic papers: the finding-citation graph,Yuan Liang; Massimo Poesio; Roonak Rezvani,,,bionlp2024.txt
+17,2024,paper,Evaluating Large Language Models for Predicting Protein Behavior under Radiation Exposure and Disease Conditions,Ryan Engel; Gilchan Park,,,bionlp2024.txt
+17,2024,paper,XrayGPT: Chest Radiographs Summarization using Large Medical Vision-Language Models,Omkar Chakradhar Thawakar; Abdelrahman M. Shaker; Sahal Shaji Mullappilly; Hisham Cholakkal; Rao Muhammad Anwer; Salman Khan; Jorma Laaksonen; Fahad Khan,,,bionlp2024.txt
+17,2024,paper,Multilevel Analysis of Biomedical Domain Adaptation of Llama 2: What Matters the Most? A Case Study,Vicente Ivan Sanchez Carmona; Shanshan Jiang; Takeshi Suzuki; Bin Dong,,,bionlp2024.txt
+17,2024,paper,Mention-Agnostic Information Extraction for Ontological Annotation of Biomedical Articles,Oumaima El Khettari; Noriki Nishida; Shanshan Liu; Rumana Ferdous Munne; Yuki Yamagata; Solen Quiniou; Samuel Chaffron; Yuji Matsumoto,,,bionlp2024.txt
+17,2024,paper,Automatic Extraction of Disease Risk Factors from Medical Publications,Maxim Rubchinsky; Ella Rabinovich; Adi Shribman; Netanel Golan; Tali Sahar; Dorit Shweiki,,,bionlp2024.txt
+17,2024,paper,Intervention extraction in preclinical animal studies of Alzheimer’s Disease: Enhancing regex performance with language model-based filtering,Yiyuan Pu; Kaitlyn Hair; Daniel Beck; Mike Conway; Malcolm MacLeod; Karin Verspoor,,,bionlp2024.txt
+17,2024,paper,Efficient Biomedical Entity Linking: Clinical Text Standardization with Low-Resource Techniques,Akshit Achara; Sanand Sasidharan; Gagan N,,,bionlp2024.txt
+17,2024,paper,XAI for Better Exploitation of Text in Medical Decision Support,Ajay Madhavan Ravichandran; Julianna Grune; Nils Feldhus; Aljoscha Burchardt; Roland Roller; Sebastian Möller,,,bionlp2024.txt
+17,2024,paper,Optimizing Multimodal Large Language Models for Detection of Alcohol Advertisements via Adaptive Prompting,Daniel Cabrera Lozoya; Jiahe Liu; Simon D’Alfonso; Mike Conway,,,bionlp2024.txt
+17,2024,paper,Extracting Epilepsy Patient Data with Llama 2,Ben Holgate; Shichao Fang; Anthony Shek; Matthew McWilliam; Pedro Viana; Joel S. Winston; James T. Teo; Mark P. Richardson,,,bionlp2024.txt
+17,2024,paper,How do you know that? Teaching Generative Language Models to Reference Answers to Biomedical Questions,Bojana Bašaragin; Adela Ljajić; Darija Medvecki; Lorenzo Cassano; Miloš Košprdić; Nikola Milošević,,,bionlp2024.txt
+17,2024,paper,Low Resource ICD Coding of Hospital Discharge Summaries,Ashton Williamson; David de Hilster; Amnon Meyers; Nina Hubig; Amy Apon,,,bionlp2024.txt
+17,2024,paper,Towards ML-supported Triage Prediction in Real-World Emergency Room Scenarios,Faraz Maschhur; Klaus Netter; Sven Schmeier; Katrin Ostermann; Rimantas Palunis; Tobias Strapatsas; Roland Roller,,,bionlp2024.txt
+17,2024,paper,Creating Ontology-annotated Corpora from Wikipedia for Medical Named-entity Recognition,Johann Frei; Frank Kramer,,,bionlp2024.txt
+17,2024,paper,Paragraph Retrieval for Enhanced Question Answering in Clinical Documents,Vojtech Lanz; Pavel Pecina,,,bionlp2024.txt
+17,2024,paper,CID at RRG24: Attempting in a Conditionally Initiated Decoding of Radiology Report Generation with Clinical Entities,Yuxiang Liao; Yuanbang Liang; Yipeng Qin; Hantao Liu; Irena Spasic,,,bionlp2024.txt
+17,2024,paper,MAIRA at RRG24: A specialised large multimodal model for radiology report generation,Shaury Srivastav; Mercy Ranjit; Fernando Pérez-García; Kenza Bouzid; Shruthi Bannur; Daniel C. Castro; Anton Schwaighofer; Harshita Sharma; Maximilian Ilse; Valentina Salvatelli; Sam Bond-Taylor; Fabian Falck; Anja Thieme; Hannah Richardson; Matthew P. Lungren; Stephanie L. Hyland; Javier Alvarez-Valle,,,bionlp2024.txt
+17,2024,paper,AIRI at RRG24: LLaVa with specialised encoder and decoder,Marina Munkhoeva; Dmitry Umerenkov; Valentin Samokhin,,,bionlp2024.txt
+17,2024,paper,iHealth-Chile-1 at RRG24: In-context Learning and Finetuning of a Large Multimodal Model for Radiology Report Generation,Diego Campanini; Oscar Loch; Pablo Messina; Rafael Elberg; Denis Parra,,,bionlp2024.txt
+17,2024,paper,iHealth-Chile-3&2 at RRG24: Template Based Report Generation,Oscar Loch; Pablo Messina; Rafael Elberg; Diego Campanini; Álvaro Soto; René Vidal; Denis Parra,,,bionlp2024.txt
+17,2024,paper,Gla-AI4BioMed at RRG24: Visual Instruction-tuned Adaptation for Radiology Report Generation,Xi Zhang; Zaiqiao Meng; Jake Lever; Edmond S.L. Ho,,,bionlp2024.txt
+17,2024,paper,SICAR at RRG2024: GPU Poor’s Guide to Radiology Report Generation,Kiartnarin Udomlapsakul; Parinthapat Pengpun; Tossaporn Saengja; Kanyakorn Veerakanjana; Krittamate Tiankanon; Pitikorn Khlaisamniang; Pasit Supholkhan; Amrest Chinkamol; Pubordee Aussavavirojekul; Hirunkul Phimsiri; Tara Sripo; Chiraphat Boonnag; Trongtum Tongdee; Thanongchai Siriapisith; Pairash Saiviroonporn; Jiramet Kinchagawat; Piyalitt Ittichaiwong,,,bionlp2024.txt
+17,2024,paper,Shimo Lab at “Discharge Me!”: Discharge Summarization by Prompt-Driven Concatenation of Electronic Health Record Sections,Yunzhen He; Hiroaki Yamagiwa; Hidetoshi Shimodaira,,,bionlp2024.txt
+17,2024,paper,Ixa-Med at Discharge Me! Retrieval-Assisted Generation for Streamlining Discharge Documentation,Jordan C. Koontz; Maite Oronoz; Alicia Pérez,,,bionlp2024.txt
+17,2024,paper,QUB-Cirdan at “Discharge Me!”: Zero shot discharge letter generation by open-source LLM,Rui Guo; Greg Farnan; Niall McLaughlin; Barry Devereux,,,bionlp2024.txt
+17,2024,paper,e-Health CSIRO at “Discharge Me!” 2024: Generating Discharge Summary Sections with Fine-tuned Language Models,Jinghui Liu; Aaron Nicolson; Jason Dowling; Bevan Koopman; Anthony Nguyen,,,bionlp2024.txt
+17,2024,paper,UF-HOBI at “Discharge Me!”: A Hybrid Solution for Discharge Summary Generation Through Prompt-based Tuning of GatorTronGPT Models,Mengxian Lyu; Cheng Peng; Daniel Paredes; Ziyi Chen; Aokun Chen; Jiang Bian; Yonghui Wu,,,bionlp2024.txt
+17,2024,paper,EPFL-MAKE at “Discharge Me!”: An LLM System for Automatically Generating Discharge Summaries of Clinical Electronic Health Record,Haotian Wu; Paul Boulenger; Antonin Faure; Berta Céspedes; Farouk Boukil; Nastasia Morel; Zeming Chen; Antoine Bosselut,,,bionlp2024.txt
+17,2024,paper,UoG Siephers at “Discharge Me!”: Exploring Ways to Generate Synthetic Patient Notes From Multi-Part Electronic Health Records,Erlend Frayling; Jake Lever; Graham McDonald,,,bionlp2024.txt
+17,2024,paper,"Roux-lette at “Discharge Me!”: Reducing EHR Chart Burden with a Simple, Scalable, Clinician-Driven AI Approach",Suzanne Wendelken; Anson Antony; Rajashekar Korutla; Bhanu Pachipala; Dushyant Mahajan; James Shanahan; Walid Saba,,,bionlp2024.txt
+17,2024,paper,Yale at “Discharge Me!”: Evaluating Constrained Generation of Discharge Summaries with Unstructured and Structured Information,Vimig Socrates; Thomas Huang; Xuguang Ai; Soraya Fereydooni; Qingyu Chen; R Andrew Taylor; David Chartash,,,bionlp2024.txt
+17,2024,paper,IgnitionInnovators at “Discharge Me!”: Chain-of-Thought Instruction Finetuning Large Language Models for Discharge Summaries,An Quang Tang; Xiuzhen Zhang; Minh Ngoc Dinh,,,bionlp2024.txt
+17,2024,paper,MLBMIKABR at “Discharge Me!”: Concept Based Clinical Text Description Generation,Abir Naskar; Jane Hocking; Patty Chondros; Douglas Boyle; Mike Conway,,,bionlp2024.txt
+17,2024,paper,DeakinNLP at BioLaySumm: Evaluating Fine-tuning Longformer and GPT-4 Prompting for Biomedical Lay Summarization,Huy Quoc To; Ming Liu; Guangyan Huang,,,bionlp2024.txt
+17,2024,paper,ELiRF-VRAIN at BioLaySumm: Boosting Lay Summarization Systems Performance with Ranking Models,Vicent Ahuir; Diego Torres; Encarna Segarra; Lluís-F. Hurtado,,,bionlp2024.txt
+17,2024,paper,BioLay_AK_SS at BioLaySumm: Domain Adaptation by Two-Stage Fine-Tuning of Large Language Models used for Biomedical Lay Summary Generation,Akanksha Karotia; Seba Susan,,,bionlp2024.txt
+17,2024,paper,WisPerMed at BioLaySumm: Adapting Autoregressive Large Language Models for Lay Summarization of Scientific Articles,Tabea Margareta Grace Pakull; Hendrik Damm; Ahmad Idrissi-Yaghir; Henning Schäfer; Peter A. Horn; Christoph M. Friedrich,,,bionlp2024.txt
+17,2024,paper,HULAT-UC3M at BiolaySumm: Adaptation of BioBART and Longformer models to summarizing biomedical documents,Adrian Gonzalez Sanchez; Paloma Martínez,,,bionlp2024.txt
+17,2024,paper,Saama Technologies at BioLaySumm: Abstract based fine-tuned models with LoRA,Hwanmun Kim; Kamal raj Kanakarajan; Malaikannan Sankarasubbu,,,bionlp2024.txt
+17,2024,paper,AUTH at BioLaySumm 2024: Bringing Scientific Content to Kids,Loukritia Stefanou; Tatiana Passali; Grigorios Tsoumakas,,,bionlp2024.txt
+17,2024,paper,SINAI at BioLaySumm: Self-Play Fine-Tuning of Large Language Models for Biomedical Lay Summarisation,Mariia Chizhikova; Manuel Carlos Díaz-Galiano; L. Alfonso Urena-Lopez; María-Teresa Martín-Valdivia,,,bionlp2024.txt
+17,2024,paper,RAG-RLRC-LaySum at BioLaySumm: Integrating Retrieval-Augmented Generation and Readability Control for Layman Summarization of Biomedical Texts,Yuelyu Ji; Zhuochun Li; Rui Meng; Sonish Sivarajkumar; Yanshan Wang; Zeshui Yu; Hui Ji; Yushui Han; Hanyu Zeng; Daqing He,,,bionlp2024.txt
+17,2024,paper,Team YXZ at BioLaySumm: Adapting Large Language Models for Biomedical Lay Summarization,Jieli Zhou; Cheng Ye; Pengcheng Xu; Hongyi Xin,,,bionlp2024.txt
+17,2024,paper,Eulerian at BioLaySumm: Preprocessing Over Abstract is All You Need,Satyam Modi; T Karthikeyan,,,bionlp2024.txt
+17,2024,paper,HGP-NLP at BioLaySumm: Leveraging LoRA for Lay Summarization of Biomedical Research Articles using Seq2Seq Transformers,Hemang Malik; Gaurav Pradeep; Pratinav Seth,,,bionlp2024.txt
+17,2024,paper,Ctyun AI at BioLaySumm: Enhancing Lay Summaries of Biomedical Articles Through Large Language Models and Data Augmentation,Siyu Bao; Ruijing Zhao; Siqin Zhang; Jinghui Zhang; Weiyin Wang; Yunian Ru,,,bionlp2024.txt
+17,2024,session,Organizers,,,,bionlp2024.txt
+17,2024,talk,Organizing committee,Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); Makoto Miwa (organizer); Kirk Roberts (organizer); Jun’ichi Tsujii (organizer),Organizers,,bionlp2024.txt
+18,2025,paper,Understanding the Impact of Confidence in Retrieval Augmented Generation: A Case Study in the Medical Domain,Shintaro Ozaki; Yuta Kato; Siyuan Feng; Masayo Tomita; Kazuki Hayashi; Wataru Hashimoto; Ryoma Obara; Masafumi Oyamada; Katsuhiko Hayashi; Hidetaka Kamigaito; Taro Watanabe,,,bionlp2025.txt
+18,2025,paper,Effect of Multilingual and Domain-adapted Continual Pre-training on Few-shot Promptability,Ken Yano; Makoto Miwa,,,bionlp2025.txt
+18,2025,paper,MedSummRAG: Domain-Specific Retrieval for Medical Summarization,Guanting Luo; Yuki Arase,,,bionlp2025.txt
+18,2025,paper,Enhancing Stress Detection on Social Media Through Multi-Modal Fusion of Text and Synthesized Visuals,Efstathia Soufleri; Sophia Ananiadou,,,bionlp2025.txt
+18,2025,paper,Fine-tuning LLMs to Extract Epilepsy Seizure Frequency Data from Health Records,Ben Holgate; Joe Davies; Shichao Fang; Joel S. Winston; James T. Teo; Mark P. Richardson,,,bionlp2025.txt
+18,2025,paper,AdaBioBERT: Adaptive Token Sequence Learning for Biomedical Named Entity Recognition,Sumit Kumar; Tanmay Basu,,,bionlp2025.txt
+18,2025,paper,Transformer-Based Medical Statement Classification in Doctor-Patient Dialogues,Farnod Bahrololloomi; Johannes Luderschmidt; Biying Fu,,,bionlp2025.txt
+18,2025,paper,PreClinIE: An Annotated Corpus for Information Extraction in Preclinical Studies,Simona Doneva; Hanna Hubarava; Pia Härvelid; Wolfgang Zürrer; Julia Bugajska; Bernard Hild; David Brüschweiler; Gerold Schneider; Tilia Ellendorff; Benjamin Ineichen,,,bionlp2025.txt
+18,2025,paper,Benchmarking zero-shot biomedical relation triplet extraction across language model architectures,Frederik Gade; Ole Lund; Marie Lisandra Mendoza,,,bionlp2025.txt
+18,2025,paper,RadQA-DPO: A Radiology Question Answering System with Encoder-Decoder Models Enhanced by Direct Preference Optimization,Md Sultan Al Nahian; Ramakanth Kavuluru,,,bionlp2025.txt
+18,2025,paper,Gender-Neutral Large Language Models for Medical Applications: Reducing Bias in PubMed Abstracts,Elizabeth Schaefer; Kirk Roberts,,,bionlp2025.txt
+18,2025,paper,Error Detection in Medical Note through Multi Agent Debate,Abdine Maiga; Anoop Shah; Emine Yilmaz,,,bionlp2025.txt
+18,2025,paper,Accelerating Cross-Encoders in Biomedical Entity Linking,Javier Sanz-Cruzado; Jake Lever,,,bionlp2025.txt
+18,2025,paper,Advancing Biomedical Claim Verification by Using Large Language Models with Better Structured Prompting Strategies,Siting Liang; Daniel Sonntag,,,bionlp2025.txt
+18,2025,paper,A Retrieval-Based Approach to Medical Procedure Matching in Romanian,Andrei Niculae; Adrian Cosma; Emilian Radoi,,,bionlp2025.txt
+18,2025,paper,Improving Barrett’s Oesophagus Surveillance Scheduling with Large Language Models: A Structured Extraction Approach,Xinyue Zhang; Agathe Zecevic; Sebastian Zeki; Angus Roberts,,,bionlp2025.txt
+18,2025,paper,Prompting Large Language Models for Italian Clinical Reports: A Benchmark Study,Livia Lilli; Carlotta Masciocchi; Antonio Marchetti; Giovanni Arcuri; Stefano Patarnello,,,bionlp2025.txt
+18,2025,paper,QoLAS: A Reddit Corpus of Health-Related Quality of Life Aspects of Mental Disorders,Lynn Greschner; Amelie Wührl; Roman Klinger,,,bionlp2025.txt
+18,2025,paper,LLMs as Medical Safety Judges: Evaluating Alignment with Human Annotation in Patient-Facing QA,Yella Diekmann; Chase Fensore; Rodrigo Carrillo-Larco; Eduard Castejon Rosales; Sakshi Shiromani; Rima Pai; Megha Shah; Joyce Ho,,,bionlp2025.txt
+18,2025,paper,Effective Multi-Task Learning for Biomedical Named Entity Recognition,João Ruano; Gonçalo Correia; Leonor Barreiros; Afonso Mendes,,,bionlp2025.txt
+18,2025,paper,Can Large Language Models Classify and Generate Antimicrobial Resistance Genes?,Hyunwoo Yoo; Haebin Shin; Gail Rosen,,,bionlp2025.txt
+18,2025,paper,CaseReportCollective: A Large-Scale LLM-Extracted Dataset for Structured Medical Case Reports,Xiao Yu Cindy Zhang; Melissa Fong; Wyeth Wasserman; Jian Zhu,,,bionlp2025.txt
+18,2025,paper,Enhancing Antimicrobial Drug Resistance Classification by Integrating Sequence-Based and Text-Based Representations,Hyunwoo Yoo; Bahrad Sokhansanj; James Brown,,,bionlp2025.txt
+18,2025,paper,Questioning Our Questions: How Well Do Medical QA Benchmarks Evaluate Clinical Capabilities of Language Models?,Siun Kim; Hyung-Jin Yoon,,,bionlp2025.txt
+18,2025,paper,Beyond Citations: Integrating Finding-Based Relations for Improved Biomedical Article Representations,Yuan Liang; Massimo Poesio; Roonak Rezvani,,,bionlp2025.txt
+18,2025,paper,Converting Annotated Clinical Cases into Structured Case Report Forms,Pietro Ferrazzi; Alberto Lavelli; Bernardo Magnini,,,bionlp2025.txt
+18,2025,paper,MuCoS: Efficient Drug–Target Discovery via Multi-Context-Aware Sampling in Knowledge Graphs,Haji Gul; Abdul Ghani Naim; Ajaz Ahmad Bhat,,,bionlp2025.txt
+18,2025,paper,Overcoming Data Scarcity in Named Entity Recognition: Synthetic Data Generation with Large Language Models,An Dao; Hiroki Teranishi; Yuji Matsumoto; Florian Boudin; Akiko Aizawa,,,bionlp2025.txt
+18,2025,paper,PetEVAL: A veterinary free text electronic health records benchmark,Sean Farrell; Alan Radford; Noura Al Moubayed; Peter-John Noble,,,bionlp2025.txt
+18,2025,paper,Virtual CRISPR: Can LLMs Predict CRISPR Screen Results?,Steven Song; Abdalla Abdrabou; Asmita Dabholkar; Kastan Day; Pavan Dharmoju; Jason Perera; Volodymyr Kindratenko; Aly A. Khan,,,bionlp2025.txt
+18,2025,paper,Overview of the BioLaySumm 2025 Shared Task on Lay Summarization of Biomedical Research Articles and Radiology Reports,Chenghao Xiao; Kun Zhao; Xiao Wang; Siwei Wu; Sixing Yan; Tomas Goldsack; Sophia Ananiadou; Noura Al Moubayed; Liang Zhan; William K. Cheung; Chenghua Lin,,,bionlp2025.txt
+18,2025,paper,Overview of the ClinIQLink 2025 Shared Task on Medical Question-Answering,Brandon Colelough; Davis Bartels; Dina Demner-Fushman,,,bionlp2025.txt
+18,2025,paper,SMAFIRA Shared Task at the BioNLP’2025 Workshop: Assessing the Similarity of the Research Goal,Mariana Neves; Iva Sovadinova; Susanne Fieberg; Celine Heinl; Diana Rubel; Gilbert Schönfelder; Bettina Bert,,,bionlp2025.txt
+18,2025,paper,Overview of the ArchEHR-QA 2025 Shared Task on Grounded Question Answering from Electronic Health Records,Sarvesh Soni; Soumya Gayen; Dina Demner-Fushman,,,bionlp2025.txt
+18,2025,paper,ArgHiTZ at ArchEHR-QA 2025: A Two-Step Divide and Conquer Approach to Patient Question Answering for Top Factuality,Adrian Cuadron Cortes; Aimar Sagasti; Maitane Urruela; Iker De La Iglesia; Ane García Domingo-aldama; Aitziber Atutxa Salazar; Josu Goikoetxea; Ander Barrena,,,bionlp2025.txt
+18,2025,paper,UNIBUC-SD at ArchEHR-QA 2025: Prompting Our Way to Clinical QA with Multi-Model Ensembling,Dragos Ghinea; Ștefania Rîncu,,,bionlp2025.txt
+18,2025,paper,Loyola at ArchEHR-QA 2025: Exploring Unsupervised Attribution of Generated Text: Attention and Clustering-Based Methods,Rohan Sethi; Timothy Miller; Majid Afshar; Dmitriy Dligach,,,bionlp2025.txt
+18,2025,paper,CUNI-a at ArchEHR-QA 2025: Do we need Giant LLMs for Clinical QA?,Vojtech Lanz; Pavel Pecina,,,bionlp2025.txt
+18,2025,paper,"WisPerMed at ArchEHR-QA 2025: A Modular, Relevance-First Approach for Grounded Question Answering on Eletronic Health Records",Jan-Henning Büns; Hendrik Damm; Tabea Margareta Grace Pakull; Felix Nensa; Elisabeth Livingstone,,,bionlp2025.txt
+18,2025,paper,heiDS at ArchEHR-QA 2025: From Fixed-k to Query-dependent-k for Retrieval Augmented Generation,Ashish Chouhan; Michael Gertz,,,bionlp2025.txt
+18,2025,paper,UniBuc-SB at ArchEHR-QA 2025: A Resource-Constrained Pipeline for Relevance Classification and Grounded Answer Synthesis,Sebastian Balmus; Dura Bogdan; Ana Sabina Uban,,,bionlp2025.txt
+18,2025,paper,KR Labs at ArchEHR-QA 2025: A Verbatim Approach for Evidence-Based Question Answering,Adam Kovacs; Paul Schmitt; Gabor Recski,,,bionlp2025.txt
+18,2025,paper,LAILab at ArchEHR-QA 2025: Test-time scaling for evidence selection in grounded question answering from electronic health records,Tuan-Dung Le; Thanh Duong; Shohreh Haddadan; Behzad Jazayeri; Brandon Manley; Thanh Q. Thieu,,,bionlp2025.txt
+18,2025,paper,UTSA-NLP at ArchEHR-QA 2025: Improving EHR Question Answering via Self-Consistency Prompting,Sara Shields-Menard; Zach Reimers; Joshua Gardner; David Perry; Anthony Rios,,,bionlp2025.txt
+18,2025,paper,UTSamuel at ArchEHR-QA 2025: A Clinical Question Answering System for Responding to Patient Portal Messages Using Generative AI,Samuel Reason; Liwei Wang; Hongfang Liu; Ming Huang,,,bionlp2025.txt
+18,2025,paper,LAMAR at ArchEHR-QA 2025: Clinically Aligned LLM-Generated Few-Shot Learning for EHR-Grounded Patient Question Answering,Seksan Yoadsanit; Nopporn Lekuthai; Watcharitpol Sermsrisuwan; Titipat Achakulvisut,,,bionlp2025.txt
+18,2025,paper,Neural at ArchEHR-QA 2025: Agentic Prompt Optimization for Evidence-Grounded Clinical Question Answering,Sai Prasanna Teja Reddy Bogireddy; Abrar Majeedi; Viswanath Gajjala; Zhuoyan Xu; Siddhant Rai; Vaishnav Potlapalli,,,bionlp2025.txt
+18,2025,paper,UIC at ArchEHR-QA 2025: Tri-Step Pipeline for Reliable Grounded Medical Question Answering,Mohammad Arvan; Anuj Gautam; Mohan Zalake; Karl M. Kochendorfer,,,bionlp2025.txt
+18,2025,paper,DMIS Lab at ArchEHR-QA 2025: Evidence-Grounded Answer Generation for EHR-based QA via a Multi-Agent Framework,Hyeon Hwang; Hyeongsoon Hwang; Jongmyung Jung; Jaehoon Yun; Minju Song; Yein Park; Dain Kim; Taewhoo Lee; Jiwoong Sohn; Chanwoong Yoon; Sihyeon Park; Jiwoo Lee; Heechul Yang; Jaewoo Kang,,,bionlp2025.txt
+18,2025,paper,CogStack-KCL-UCL at ArchEHR-QA 2025: Investigating Hybrid LLM Approaches for Grounded Clinical Question Answering,Shubham Agarwal; Thomas Searle; Kawsar Noor; Richard Dobson,,,bionlp2025.txt
+18,2025,paper,SzegedAI at ArchEHR-QA 2025: Combining LLMs with traditional methods for grounded question answering,Soma Nagy; Bálint Nyerges; Zsombor Kispéter; Gábor Tóth; András Szlúka; Gábor Kőrösi; Zsolt Szántó; Richárd Farkas,,,bionlp2025.txt
+18,2025,paper,LIMICS at ArchEHR-QA 2025: Prompting LLMs Beats Fine-Tuned Embeddings,Adam Remaki; Armand Violle; Vikram Natraj; Étienne Guével; Akram Redjdal,,,bionlp2025.txt
+18,2025,paper,razreshili at ArchEHR-QA 2025: Contrastive Fine-Tuning for Retrieval-Augmented Biomedical QA,Arina Zemchyk,,,bionlp2025.txt
+18,2025,paper,DKITNLP at ArchEHR-QA 2025: A Retrieval Augmented LLM Pipeline for Evidence-Based Patient Question Answering,Provia Kadusabe; Abhishek Kaushik; Fiona Lawless,,,bionlp2025.txt
+18,2025,paper,AEHRC at BioLaySumm 2025: Leveraging T5 for Lay Summarisation of Radiology Reports,Wenjun Zhang; Shekhar Chandra; Bevan Koopman; Jason Dowling; Aaron Nicolson,,,bionlp2025.txt
+18,2025,paper,MetninOzU at BioLaySumm2025: Text Summarization with Reverse Data Augmentation and Injecting Salient Sentences,Egecan Evgin; Ilknur Karadeniz; Olcay Taner Yıldız,,,bionlp2025.txt
+18,2025,paper,Shared Task at Biolaysumm2025 : Extract then summarize approach Augmented with UMLS based Definition Retrieval for Lay Summary generation,Aaradhya Gupta; Parameswari Krishnamurthy,,,bionlp2025.txt
+18,2025,paper,RainCityNLP at BioLaySumm2025: Extract then Summarize at Home,Jen Wilson; Michael Pollack; Rachel Edwards; Avery Bellamy; Helen Salgi,,,bionlp2025.txt
+18,2025,paper,"TLPIQ at BioLaySumm: Hide and Seq, a FLAN-T5 Model for Biomedical Summarization",Melody Bechler; Carly Crowther; Emily Luedke; Natasha Schimka; Ibrahim Sharaf,,,bionlp2025.txt
+18,2025,paper,LaySummX at BioLaySumm: Retrieval-Augmented Fine-Tuning for Biomedical Lay Summarization Using Abstracts and Retrieved Full-Text Context,Fan Lin; Dezhi Yu,,,bionlp2025.txt
+18,2025,paper,"5cNLP at BioLaySumm2025: Prompts, Retrieval, and Multimodal Fusion",Juan Antonio Lossio-Ventura; Callum Chan; Arshitha Basavaraj; Hugo Alatrista-Salas; Francisco Pereira; Diana Inkpen,,,bionlp2025.txt
+18,2025,paper,MIRAGES at BioLaySumm2025: The Impact of Search Terms and Data Curation for Biomedical Lay Summarization,Benjamin Pong; Ju-Hui Chen; Jonathan Jiang; Abimael Jimenez; Melody Vahadi,,,bionlp2025.txt
+18,2025,paper,SUWMIT at BioLaySumm2025: Instruction-based Summarization with Contrastive Decoding,Priyam Basu; Jose Cols; Daniel Jarvis; Yongsin Park; Daniel Rodabaugh,,,bionlp2025.txt
+18,2025,paper,BDA-UC3M @ BioLaySumm: Efficient Lay Summarization with Small-Scale SoTA LLMs,Ilyass Ramzi; Isabel Segura-Bedmar,,,bionlp2025.txt
+18,2025,paper,KHU_LDI at BioLaySumm2025: Fine-tuning and Refinement for Lay Radiology Report Generation,Nur Alya Dania Binti Moriazi; Mujeen Sung,,,bionlp2025.txt
+18,2025,paper,CUTN_Bio at BioLaySumm: Multi-Task Prompt Tuning with External Knowledge and Readability adaptation for Layman Summarization,Bhuvaneswari Sivagnanam; Rivo Krishnu C H; Princi Chauhan; Saranya Rajiakodi,,,bionlp2025.txt
+18,2025,paper,"Team XSZ at BioLaySumm2025: Section-Wise Summarization, Retrieval-Augmented LLM, and Reinforcement Learning Fine-Tuning for Lay Summaries",Pengcheng Xu; Sicheng Shen; Jieli Zhou; Hongyi Xin,,,bionlp2025.txt
+18,2025,paper,VeReaFine: Iterative Verification Reasoning Refinement RAG for Hallucination-Resistant on Open-Ended Clinical QA,Pakawat Phasook; Rapepong Pitijaroonpong; Jiramet Kinchagawat; Amrest Chinkamol; Tossaporn Saengja; Kiartnarin Udomlapsakul; Jitkapat Sawatphol; Piyalitt Ittichaiwong,,,bionlp2025.txt
+18,2025,session,Organizers,,,,bionlp2025.txt
+18,2025,talk,Organizing committee,Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); Makoto Miwa (organizer); Jun’ichi Tsujii (organizer); Sarvesh Soni (organizer),Organizers,,bionlp2025.txt
+19,2026,paper,The Divergence Hypothesis: Unmasking Lexical Interference and Label Bias in Mental Health NLP,Moustafa Yehia Hassan,,,bionlp2026.txt
+19,2026,paper,Towards Unified Factuality Evaluation for Biomedical QA and Summarization: Aligning Metrics with Clinical Use-Cases,Mahule Roy; Subhas Roy,,,bionlp2026.txt
+19,2026,paper,Using Synthetic Records to Improve Automated Identification of Seizure Freedom in Clinical Text about People with Epilepsy,Stephen H. Barlow; Yujian Gan; Joe Davies; Joel S. Winston; James T. Teo; Mark P. Richardson; Ben Holgate,,,bionlp2026.txt
+19,2026,paper,Analyzing Prompt Design Choices in Biomedical Information Extraction for Low-Resource Languages,Ayesha Khatun; Kadir Bulut Ozler; Steven Bethard; Egoitz Laparra,,,bionlp2026.txt
+19,2026,paper,Hierarchy-Aware Hyperbolic and Semantic Reranking for Ontology-Based Phenotype Linking,Thomas Labbe; Moussa Baddour; Axel Bonesteve; Paul Rollier; Marie De Tayrac; Olivier Dameron,,,bionlp2026.txt
+19,2026,paper,Agentic Feature Selection via LLM for Epileptic Seizure Detection,Aizierjiang Aiersilan; Xiaodong Qu,,,bionlp2026.txt
+19,2026,paper,Training Biomedical Retrievers From Large-Scale Citation Contexts,Xing David Wang; Duy Le Thanh; Ulf Leser,,,bionlp2026.txt
+19,2026,paper,Reliable Automated Triage in Spanish Clinical Notes: A Hybrid Framework for Risk-Aware HIV Suspicion Identification,Rodrigo Morales-Sánchez; Soto Montalvo; Raquel Martínez,,,bionlp2026.txt
+19,2026,paper,Gold Label Errors in the SciFact Benchmark: An LLM-Assisted Annotation Audit,Julien Sylvestre,,,bionlp2026.txt
+19,2026,paper,BioRAG: A Systematic Ablation Study of Retrieval Strategies for Biomedical Question Answering,Krushil Bhojani; Mayank Waghmare; Hima Bindu Nandyala,,,bionlp2026.txt
+19,2026,paper,Post Hoc Agentic Refinement for Improving Precision in Multilingual Clinical Text De-identification,Justin Xu; Alistair Johnson; Thomas Lin; David Eyre; Rodolfo Quispe,,,bionlp2026.txt
+19,2026,paper,Do Syntactic Features Help Biomedical Relation Extraction? An Empirical Study of Verb Token and Dependency Graph Augmentation,Mustafa Sikder; Ernest Kwegyir-Afful,,,bionlp2026.txt
+19,2026,paper,Beyond Knowledge Graphs: PubMedBERT Embeddings as a Competitive Standalone Modality for Drug Re-purposing,Rishik Kondadadi; John E. Ortega,,,bionlp2026.txt
+19,2026,paper,When Demographic Sensitivity Isn’t What It Seems: Baseline-Aware Counterfactual Audits for Clinical NLP,Hyunwoo Yoo,,,bionlp2026.txt
+19,2026,paper,CoreELM: An Open-Source Framework for Aligning Large Language Models to Embedding Spaces,Brian Ondov; Chia-Hsuan Chang; Yujia Zhou; Mauro Giuffrè; Hua Xu,,,bionlp2026.txt
+19,2026,paper,Uncertainty-Aware Multi-Label Routing of Clinical Text to Surveillance Pathways,Agathe Zecevic; Sebastian Zeki; Angus Roberts,,,bionlp2026.txt
+19,2026,paper,"MedCAT v2: a modular, extensible architecture for clinical named entity recognition and linking under real-world privacy and compute constraints",Mart Ratas; Thomas Searle; Adam Sutton; Richard Dobson,,,bionlp2026.txt
+19,2026,paper,Effects of Adaptive Pretraining in Specialized Domains for Named Entity Recognition,Jack Lynam; Sam Henry,,,bionlp2026.txt
+19,2026,paper,Trade-offs in Medical LLM Adaptation: An Empirical Study in French QA,Ikram Belmadani; Oumaima El Khettari; Carlos Ramisch; Frederic Bechet; Richard Dufour; Benoit Favre,,,bionlp2026.txt
+19,2026,paper,PromptRad: Knowledge-Enhanced Multi-Label Prompt-Tuning for Low-Resource Radiology Report Labeling,Ying-Jia Lin; Tzu-Chin Lo; Ping-Chien Li; Chi-Tung Cheng; Chien-Hung Liao; Hung-Yu Kao,,,bionlp2026.txt
+19,2026,paper,Diagnosing Lower Extremity Arteriovenous Diseases Using Agentic LLMs,Zicen Liao; Yunhao Sun; Matthew Purver,,,bionlp2026.txt
+19,2026,paper,KGRxn-LLM: Knowledge Graph Enhanced Large Language Models for Molecular Reaction Reasoning,Weichen Liu; Qiyao Xue; Yuyang Wu; Olexandr Isayev; Natasa Miskov-Zivanov,,,bionlp2026.txt
+19,2026,paper,MAX-EVAL-11: A Large Scale Benchmark for Evaluating Large Language Models on Full-Spectrum ICD-11 Medical Coding,Ujjwal Singh; Sarthak Deshwal; Nitish Dube; Arjun Sharma,,,bionlp2026.txt
+19,2026,paper,Trustworthy NLP for Low-Resource Languages: Agent-Based Uncertainty Modeling for Hebrew Radiology Report Structuring,Hadas Ben Atya; Naama Gavrielov; Zvi Badash; Gili Focht; Ruth Cytter-Kuint; Talar Hagopian; Dan Turner; Moti Freiman,,,bionlp2026.txt
+19,2026,paper,Treating Decoder-Only LLMs as Encoders: A Simple and Effective Fine-tuning Approach for Named Entity Recognition,Ken Yano; Hiroya Takamura,,,bionlp2026.txt
+19,2026,paper,A Multi-View Framework for Cross-Domain Nutrition Misinformation Detection in Social Media,Vishwaa Shah; Indika Kahanda; Andrea Arikawa; Asal Abbaszadeh; Richard Loftis,,,bionlp2026.txt
+19,2026,paper,Ontological Validation of Biomedical Topic Models: SNOMED CT Hierarchy Distance as an Automated Evaluation Metric,Ilan Rubinfeld; Sami Zaidi; Milosh Djuric; Loay Kabbani; Mouhammad Halabi; Alex Shepard,,,bionlp2026.txt
+19,2026,paper,Systematic Evaluation of the Quality of Synthetic Clinical Notes Rephrased by LLMs at Million-Note Scale,Jinghui Liu; Sarvesh Soni; Anthony Nguyen,,,bionlp2026.txt
+19,2026,paper,"Bridging the Version Gap: Multi-version Training Improves ICD Code Prediction, Especially for Rare Codes",Jinghui Liu; Anthony Nguyen,,,bionlp2026.txt
+19,2026,paper,EmCellLLM: Human Peri-Implantation Embryonic Cell Annotation Based on Large Language Models,Xiaorui Guo; Zhiwei Liu; Qianqian Xie; Sophia Ananiadou,,,bionlp2026.txt
+19,2026,paper,Randomized Controlled Trials as the Gold-Standard for Evaluating LLMs: A Primer for Biomedical NLP Researchers,Vicente Ivan Sanchez Carmona; Shanshan Jiang; Bin Dong,,,bionlp2026.txt
+19,2026,paper,Citation-Aware Continual Pre-Training for Biomedical Language Models,Masaki Asada; Tomoki Tsujimura; Tatsuya Ishigaki; Shusaku Egami; Ken Fukuda; Hiroya Takamura,,,bionlp2026.txt
+19,2026,paper,TrackList: Tracing Back Query Linguistic Diversity for Head and Tail Medical Knowledge in Open Large Language Models,Ioana Buhnila; Aman Sinha; Mathieu Constant,,,bionlp2026.txt
+19,2026,paper,Discharge Instructions are not One Task: Grounding Differences Between Surgical and Non-Surgical Admissions,Mayank Jobanputra; Justin Xu; Samarth Oza; Hulma Naseer; Yifan Wang; Blerta Veseli; Chandralekha Kona; Haochen Cui; David Eyre; Vera Demberg,,,bionlp2026.txt
+19,2026,paper,PrionNER: A Named Entity Recognition Dataset for Prion Disease Biomedical Literature,An Dao; Nhan Ly; Thao Tran; Yuji Matsumoto; Akiko Aizawa,,,bionlp2026.txt
+19,2026,paper,Evaluation of Multilingual Text Simplification for the Mental Health Domain: Exploring Small Language Models,Olga Pelloni; Sandra Just; Lars Bongo,,,bionlp2026.txt
+19,2026,paper,BioTopicXplor: A Web Tool for Interactive Exploration of PubMed Literature through Reproducible Topics,Lana Yeganova; Donald Comeau; Won Kim; Natalie Xie; Shubo Tian; W. John Wilbur; Zhiyong Lu,,,bionlp2026.txt
+19,2026,paper,Reading Between the Lines: Toward Translating Verbose Patient-authored Messages into Clinician-Formulated Questions,Sarvesh Soni; Madeline Bittner; Dina Demner-Fushman,,,bionlp2026.txt
+19,2026,paper,Investigating Stigmatizing Language in Clinical Documentation with Open-Source Large Language Models,Rajashree Dahal; Pardis Hossein Pour; Pranathi Kamisetty; Satwik Pamulaparthy; Saeid Tizpaz-Niari; Natalie Parde,,,bionlp2026.txt
+19,2026,paper,Learning to Combine AI Annotations for Improved Biomedical Relevance Labeling,Won Gyu Kim; Lana Yeganova; Shubo Tian; Donald Comeau; W. John Wilbur; Zhiyong Lu,,,bionlp2026.txt
+19,2026,paper,When Does Retrieval Beat Direct LLM Diagnosis in Rare Disease? An Empirical Study of Ontology Coverage,Mohamed Elmofty; Ulf Leser,,,bionlp2026.txt
+19,2026,paper,BioCoref: Benchmarking Biomedical Coreference Resolution with LLMs,Nourah Salem; Elizabeth White; Michael Bada; Lawrence Hunter,,,bionlp2026.txt
+19,2026,paper,A Multi-Agent Open-Source LLM for Structured Cancer Registry Information Extraction from Pathology and Medical Reports,Abdulrahman Aal Abdulsalam; Adhari Al Zaabi; Riham Jeeballah; Habiba El Keraby,,,bionlp2026.txt
+19,2026,paper,BioConflict: A Benchmark for Evaluating Large Language Models in Biomedical Contradiction Detection and Consensus Synthesis,Ashwin Kirubakaran; Henry Gagnier,,,bionlp2026.txt
+19,2026,paper,Tokenization Granularity and Medical Term Representations in Language Models,Vojtech Lanz; Pavel Pecina,,,bionlp2026.txt
+19,2026,paper,CAP: A Source-Grounded Proposition Scaffold for Faithful Clinical Dialogue-to-Note Generation,Hyunkyung Lee; Jisoo Jung; Jeonguk Lee; Jaehyo Yoo; Wooseok Han; Minkyu Kim; Gibaeg Kim,,,bionlp2026.txt
+19,2026,paper,Segmentation Matters: Exploring LLM-Based Strategies for Temporal Clinical Event Identification in Oncology Reports,Cristiano Bellucci; Francesco Madeddu; Chiara Iacomini; Carlotta Masciocchi; Stefano Patarnello; Massimo Bernaschi; Mario Santoro; Livia Lilli,,,bionlp2026.txt
+19,2026,paper,Operation-Mechanism Alignment for Reliable Clinical Reasoning over Electronic Health Records,Guanyu Tao; Siyao Wang; Yong Xue; Ashwani Tanwar; Yuting Ji; Kai Sun; Monica Mok; Marzana Chowdhury; Deepa Gupta; Ashok Gupta; Jingqing Zhang; Vibhor Gupta; Yike Guo,,,bionlp2026.txt
+19,2026,paper,MeSHClass-ES and AnatEM-ES: Open Resources for Spanish Biomedical NLP,Santiago Martinez Novoa; Lina Gomez Mesa; Juan Prieto; Ruben Manrique,,,bionlp2026.txt
+19,2026,paper,When Evidence Conflicts: Uncertainty and Order Effects in Retrieval-Augmented Biomedical Question Answering,Yikun Han; Mengfei Lan; Halil Kilicoglu,,,bionlp2026.txt
+19,2026,paper,A Comparative Analysis of In-Context Learning and Fine-Tuning for Biomedical Information Retrieval and Sentence Extraction Using Research Domain Criteria,Athlene Jones; Khanh Lieu; Indika Kahanda,,,bionlp2026.txt
+19,2026,paper,Clinical Evidence and Patient Reviews: A Linked Dataset for Antidepressant Side Effects,Steven Au,,,bionlp2026.txt
+19,2026,paper,A Deterministic Multi-Stage Retrieval Pipeline for Longitudinal EHR Question Answering,Shubham Agarwal; Thomas Searle; Richard Dobson; Ninoslav Majkic; Niko Moller-Grell,,,bionlp2026.txt
+19,2026,paper,Interpretable ICD Code Classification with Faithful Sentence Extraction,Yichen Wang; Lian Hong; Masato Mizogaki; Shunnosuke Umeda; Toshimune Kenmotsu; Akihiro Tamura; Daniel Andrade,,,bionlp2026.txt
+19,2026,paper,Evaluating LLM-as-a-Judge for Medical Term Simplification,Ioana Buhnila; Aman Sinha; Rohit Agarwal; Dilip K. Prasad; Mathieu Constant,,,bionlp2026.txt
+19,2026,paper,FACT: Functional Group Alignment and Consistency in Token Space for Structure-aware Molecular Representation Learning,Hyeonyeong Nam; Woojae Choi; Deok-Joong Lee; Young-Han Son; Sangwoon Lee; Bogyeong Kang; Eunjung Jo; Tae-Eui Kam,,,bionlp2026.txt
+19,2026,paper,"Small LLMs for Biomedical Claim Verification: Cost-Effective Fine-Tuning, Structural Dataset Shortcuts, and Cross-Domain Generalization",Gaurav Kumar,,,bionlp2026.txt
+19,2026,paper,Diagnosable ColBERT: Debugging Late-Interaction Retrieval Models Using a Learned Latent Space as Reference,François Remy,,,bionlp2026.txt
+19,2026,paper,Developing Literature Annotation Guidelines for Representing Normal Physiology in Biolink-Compatible Knowledge Graphs,Madeline Bittner; Willie Rogers; Dina Demner-Fushman; Richard Scheuermann; Matthew Diller,,,bionlp2026.txt
+19,2026,paper,CENT: Context Engineering Framework for Normalization of Clinical Trial Procedures,Sanya Taneja; Ziqing Ji; Hans Verstraete; Ali Samadani,,,bionlp2026.txt
+19,2026,paper,Agentic AI Architectures for SOAP Note Generation,Keno Hanken,,,bionlp2026.txt
+19,2026,paper,VERICITE: Evaluating Sentence-Level Citation Faithfulness in Retrieval-Augmented Medical Question Answering,Yixian Ma; Bohao Chu; Norbert Fuhr,,,bionlp2026.txt
+19,2026,paper,"Overview of the Medical Decision Extraction, Analysis, and Classification Task (MedExACT) of BioNLP 2026",Mohamed Elgaar; Jiali Cheng; Nidhi Vakil; Mehrnaz Sadrolashrafi; Mitra Mohtarami; Adrian Wong; Hadi Amiri; Leo Celi,,,bionlp2026.txt
+19,2026,paper,"Divide-Prompt-Refine: a Training-Free, Structure-Aware Framework for Biomedical Abstract Generation",Sylvey Lin; Joseph Menke; Shufan Ming; Dongin Nam; Neil Smalheiser; Halil Kilicoglu,,,bionlp2026.txt
+19,2026,paper,AAbAAC: An Annotated Corpus for Autoimmunity Information Extraction,Fabien Maury; Solène Grosdidier; Maud de Dieuleveult; Adrien Coulet,,,bionlp2026.txt
+19,2026,paper,What Do Biomedical NER and Entity Linking Benchmarks Measure? A Corpus-Centric Diagnostic Framework,Robert Leaman; Rezarta Islamaj Doğan; Zhiyong Lu,,,bionlp2026.txt
+19,2026,paper,Towards Grounded Hallucination Definitions for Biomedical Question Answering with Reproducible Examples from ClinIQLink,Brandon Colelough; Davis Bartels; Madeline Bittner; Dina Demner-Fushman,,,bionlp2026.txt
+19,2026,paper,Can NLP Models Detect When One Publication Outweighs Twenty? Predicting Systematic Review Conclusion Changes,Ebrahim Alharbi; Mark Stevenson,,,bionlp2026.txt
+19,2026,paper,VaxScope: Document-Level Structured Evidence Extraction from Immunization Systematic Reviews,Bahar Ilgen; Ebenezer Awotoro; Georges Hattab,,,bionlp2026.txt
+19,2026,paper,Medical Context Variation: A source of impairment for Event classification,Aman Sinha; Marianne Clausel; Mathieu Constant; Xavier Coubez,,,bionlp2026.txt
+19,2026,paper,KALIMBA: Knowledge-Assisted Literature Mining for Biological Interaction Analysis,Niloofar Arazkhani; Maciej Kotecki; Brent Cochran; Natasa Miskov-Zivanov,,,bionlp2026.txt
+19,2026,paper,When Retrieval Doesn’t Help: A Large-Scale Study of Biomedical RAG,Erfan Nourbakhsh; Rocky Slavin; Ke Yang; Anthony Rios,,,bionlp2026.txt
+19,2026,paper,CrossDDI: Cross-Source Evidence-Grounded Drug-Drug Interaction Verification,Hui Wang; Bohao Chu; Norbert Fuhr,,,bionlp2026.txt
+19,2026,paper,GRAFT: Gated Retrieval-Augmented Fine-Tuning for Relation Extraction,Yuhang Jiang; Ramakanth Kavuluru,,,bionlp2026.txt
+19,2026,paper,Overview of the PsyDefDetect Shared Task at BioNLP 2026: Detecting Levels of Psychological Defense Mechanisms in Supportive Conversations,Hongbin Na; Zimu Wang; Zhaoming Chen; Yining Hua; Rena Gao; Kailai Yang; Ling Chen; Wei Wang; Shaoxiong Ji; John Torous; Sophia Ananiadou,,,bionlp2026.txt
+19,2026,paper,SCoPE: Planning for Hybrid Querying over Clinical Trial Data,Suparno Chowdhury; Manan Choudhury; Tejas Anvekar; Muhammed Khan; Kaneez Khakwani; Mohamad Sonbol; Irbaz Riaz; Vivek Gupta,,,bionlp2026.txt
+19,2026,paper,Expert-Guided Schema-Based Structured Extraction from CONSORT Diagrams Using Vision-Language Models,Damian Stachura; Bartosz Przechera; Monika Opałek; Ewelina Sadowska; Ewa Borowiack; Artur Nowak,,,bionlp2026.txt
+19,2026,paper,From Rules to Predictions: Federated Tabular Learning with LLM Reasoning,Afsaneh Mahanipour; Hana Khamfroush,,,bionlp2026.txt
+19,2026,paper,MedBench: Deliberative Evaluation of Medical Language Models,Pratik Jalan; Mukul Joshi; Akhilesh Magotra; Kshitij Jadhav,,,bionlp2026.txt
+19,2026,paper,"Fast, Accurate, and Local Conversion of MIMIC-IV to OMOP with DBT",Adam Sutton; Niko Moller-Grell; Thomas Searle; Richard Dobson,,,bionlp2026.txt
+19,2026,paper,Exploring Novel Drug Research Area using Large Language Models Based on Research Trends in Biomedical Literature,Afnan Afnan; Michael Van Supranes; Tomohiro Nishiyama; Shoko Wakamiya; Eiji Aramaki,,,bionlp2026.txt
+19,2026,paper,FHexchange: Resources for Family Health History Extraction and Normalization From Consumer Dialog Sources,Michelle Nguyen; Nidhi Soley; Ayah Zirikly; João Sedoc; Casey Taylor,,,bionlp2026.txt
+19,2026,paper,Forgotten Words: Benchmarking NeoBERT for Dementia Detection in Low-Resource Conversational Filipino and English Speech,Rez Samantha Floresca; Edric Castel Hao; Hannah Grachiella Buñales; Chelsea Dominique Temprosa; Georgianna Reyes; Kervin Gabriel Chua,,,bionlp2026.txt
+19,2026,paper,IndicMedDialog: A Parallel Multi-Turn Medical Dialogue Dataset for Accessible Healthcare in Indic Languages,Shubham Kumar Nigam; Suparnojit Sarkar; Piyush Patel,,,bionlp2026.txt
+19,2026,paper,Towards a Radiologist Imitation Framework for 3D CT Diagnosis with Multimodal LLMs,Kaidi Zhang; Zhiyuan Yan; Gao Cheng; Zhenyang Cai,,,bionlp2026.txt
+19,2026,paper,Probing and Steering Uncertainty in Biomedical Language Models: Representational Structure and Behavioral Limits,Debmalya Pal,,,bionlp2026.txt
+19,2026,paper,Relations of Linguistic Features and Medical Text Preferences are Nontrivial,Davis Bartels; Brandon Colelough; Dina Demner-Fushman,,,bionlp2026.txt
+19,2026,paper,Overview of the MedGenVidQA 2026 Shared Task on Medical Generative Video Question Answering,Deepak Gupta; Collin Campbell; Pedram Golnari; Dina Demner-Fushman,,,bionlp2026.txt
+19,2026,paper,Overview of the ClinicalSkillQA 2026 Shared Task on Continuous Perception and Procedural Reasoning in Clinical Skill Assessment,Xiyang Huang; Renxiong Wei; Yihuai Xu; Zhiyuan Chen; Keying Wu; Jiayi Xiang; Buzhou Tang; Yanqing Ye; Jinyu Chen; Cheng Zeng; Min Peng; Qianqian Xie; Sophia Ananiadou,,,bionlp2026.txt
+19,2026,paper,NM at CRF Filling 2026: A Two-Stage LLM Pipeline for Clinical CRF Population,Niccolò Morabito,,,bionlp2026.txt
+19,2026,paper,VerbaNexAI at ClinicalSkillQA: From Visual Evidence to Procedural Order A Two-Stage Generative Vision-Language Framework for ClinSkillQA,Andrea Menco Tovar; Jairo E. Serrano; Edwin Puertas; Juan Carlos Martinez-Santos,,,bionlp2026.txt
+19,2026,paper,zzucs at PsyDefDetect: Bridging Long-Tail Imbalance and Clinical Rubrics for DMRS Defense-Level Detection,Bin Huang; Liuyuan Su; Kaixuan Yuan; Guanghui Zhao; Shixin Zhang; Kunli Zhang,,,bionlp2026.txt
+19,2026,paper,zzunlp at ClinicalSkillQA: Perceive-and-Plan with Decomposed In-Context Learning and Saliency-Guided Perception for Clinical Skill Keyframe Reordering,Bin Huang; Yi Luo; Zhontian Hua; Guanghui Zhao; Kaixuan Yuan; Kunli Zhang,,,bionlp2026.txt
+19,2026,paper,DLNLP at ClinicalSkillQA: EvidenceFlow for Structured Zero-Shot Clinical Keyframe Ordering,Kexin Li; Zhekun Wang; Yiran Wang; Di Zhao,,,bionlp2026.txt
+19,2026,paper,UTS at PsyDefDetect: Multi-Agent Councils and Absence-Based Reasoning for Defense Mechanism Classification,Dima Galat; Marian Rizoiu,,,bionlp2026.txt
+19,2026,paper,Otter at MedExAct2026: Diverse Encoder Ensemble for Medical Decision Span Detection,Lalita Lowphansirikul; Piyalitt Ittichaiwong,,,bionlp2026.txt
+19,2026,paper,Eraserhead at PsyDefDetect: Prompt Design and Class Rebalancing for Psychological Defense Mechanism Detection,Muhammad Abu Horaira; Mehreen Rahman; Nahian Chowdhury,,,bionlp2026.txt
+19,2026,paper,Nürnberg NLP at PsyDefDetect: Multi-Axis Voter Ensembles for Psychological Defence Mechanism Classification,Philipp Steigerwald; Eric Rudolph; Jens Albrecht,,,bionlp2026.txt
+19,2026,paper,Neural Nexus at PsyDefDetect: Fine-Tuning RoBERTa with Focal Loss and Role-Tagged Dialogue History for Defense Level Detection,Subhrajyoti Basu,,,bionlp2026.txt
+19,2026,paper,ELiRF-UPV@MedExACT 2026: Dynamic Section Conditioning for Medical Decision Span Detection in Discharge Summaries,Vicent Ahuir; Lluís-F. Hurtado; María Castro-Bleda,,,bionlp2026.txt
+19,2026,paper,VISHC at PsyDefDetect: Mitigating Data Scarcity in Psychological Defense Classification with Context-Aware Synthetic Augmentation,Hoang-Thuy-Duong Vu; Quoc-Cuong Pham; Huy-Hieu Pham,,,bionlp2026.txt
+19,2026,paper,Diverse Transformer Ensemble with Majority Voting for Medical Decision Extraction at MedExACT 2026,Rishik Kondadadi,,,bionlp2026.txt
+19,2026,paper,FBK-NLP at ClinSkill QA 2026: Improving Temporal Reasoning via Keypoint-Augmented Inputs,Pedro Gabriel Campana; Alberto Lavelli; Bernardo Magnini,,,bionlp2026.txt
+19,2026,paper,transformer_1376 at PsyDefDetect: A QLoRA-Based Generative Framework for Context-Aware Psychological Defense Mechanism Detection,Pritha Saha; Shuvodwip Saha; Anik Mahmud Shanto,,,bionlp2026.txt
+19,2026,paper,Explainators at PsyDefDetect: Hierarchical Prompting and Representation-Based Classification for Psychological Defenses,Liudmila Babakova; Christopher Luongo-Vazquez; Ilia Stepin,,,bionlp2026.txt
+19,2026,paper,PerceptionLab at PsyDefDetect: Overcoming Extreme Response Bias in LLMs via Rubric-Grounded Retrieval and Supervised Clinical Reasoning Distillation for Fine-Grained Ordinal Classification,Tamjid Hasan Fahim; Syed Asif Johan; Saad Bin Maksud,,,bionlp2026.txt
+19,2026,paper,LinguIUTics at PsyDefDetect: Iterative Imbalance-Aware Fine-tuning of Qwen3-8B for Psychological Defense Mechanism Classification,Shefayat E Shams Adib; Ahmed Alfey Sani; Md Hasibur Rahman Alif; Ajwad Abrar,,,bionlp2026.txt
+19,2026,paper,TONI-NLP at PsyDefDetect: Defense Mechanism Detection via LLM-based Ensemble Methods,Durjoy Paul; Arshitha Basavaraj; Callum Chan; Veronica Perez-Rosas; Diana Inkpen; Francisco Pereira; Juan Antonio Lossio-Ventura,,,bionlp2026.txt
+19,2026,paper,"Zero-Shot, Fine-Tuned, and Retrieval-Augmented Extraction of Clinical Decisions with Corpus Boundary Diagnostics",Mohammed Alliheedi; Robert E. Mercer; Anemily Machina; Sudipta Roy; Yetian Wang; Xindi Wang,,,bionlp2026.txt
+19,2026,paper,CASPAR: A Context-Aware Span Refinement Approach for Decision Support,Jing Tao; Amir Eskandari; Farhana Zulkernine,,,bionlp2026.txt
+19,2026,paper,KCL-Cogstack at PsyDefDetect: A Hierarchical Approach to Detecting Defense Mechanisms in Supportive Dialogue,Shubham Agarwal; Thomas Searle; Richard Dobson,,,bionlp2026.txt
+19,2026,paper,DAL Team at PsyDefDetect: From Supervised Encoders to Hierarchical LLM-RAG for Psychological Defense Detection,Duc-Luong Tran; Phuong-Anh Chu; Hoang-Dat Do; Tu-Phuong Mai; Duy-Cat Can; Hoang-Quynh Le,,,bionlp2026.txt
+19,2026,paper,CUAMC @ MedExACT 2026: Robust Ensemble Voting for Fair Medical Decision Extraction,William Baumgartner; Lisa Schilling,,,bionlp2026.txt
+19,2026,paper,LAMAR at MedExACT 2026: Agreement-Driven Large Language Model Ensembles for Clinical Decision Extraction from Discharge Summaries,Monrada Chiewhawan; Keetawan Limaroon; Titipat Achakulvisut,,,bionlp2026.txt
+19,2026,paper,CS_Metro at PsyDefDetect: Detecting Psychological Defense Mechanisms in Mental Health Dialogues with Summarization-Enhanced Transformer Ensembles,Oarisa Rebayet; Radiul Walee; Symom Hossain Shohan; Kawsar Ahmed; Mohammed Moshiul Hoque,,,bionlp2026.txt
+19,2026,paper,Sparse Category Routing and Fairness-Aware Optimization for Medical Decision Extraction,Ahmed Elshehaby; Mohamed Abdalla; Youssef Mohamed,,,bionlp2026.txt
+19,2026,paper,AlienAnnotators at PsyDefDetect: What Lies Between the Lines: Probing Lightweight Open-Source LLMs for Psychological Defense Mechanism Detection,Siam Rahman Karip; Nahid Hossain,,,bionlp2026.txt
+19,2026,paper,Team Aurum at MedExACT 2026@ACL: Data Augmentation and Clinical Longformer Fine-Tuning for Medical Decision Extraction,Jyoti Kumari; Vinay Ulli; Anindita Mondal,,,bionlp2026.txt
+19,2026,paper,NJUST-KMG at MedGenVidQA 2026: Cascade Multi-modal Alignment with Gaussian Soft Priors for Medical Visual Answer Localization,Jinglong Li; Yang Yang,,,bionlp2026.txt
+19,2026,paper,LAMAR-2 at MedGenVidQA 2026: Visual Answer Localization in Medical Videos via Multimodal LLM and Context-Augmented Prompting,Watcharitpol Sermsrisuwan; Nopporn Lekuthai; Seksan Yoadsanit; Titipat Achakulvisut,,,bionlp2026.txt
+19,2026,paper,"Varja-Dominators at MedGenVidQA 2026: Hybrid Video and Document Retrieval using PubMedBERT, T5 Query Expansion, and Cross-Encoder Re-Ranking",Pratik Dhaktode; Suhani Bighane; Anupama Phakatkar,,,bionlp2026.txt
+19,2026,paper,Pride-Boiler at MedGenVidQA 2026: LLM-Augmented BM25 Retrieval with Corrective Self-Verification for Biomedical Evidence Retrieval,Basil Ebinesar; Keyuan Jiang; Charansai Maddineni; Ashok Raja,,,bionlp2026.txt
+19,2026,paper,Seahawk at MedGenVidQA 2026: LLM Segment-Range Selection for Medical Visual Answer Localization,Xiaotian Tian; Gulustan Dogan,,,bionlp2026.txt
+19,2026,paper,UNCC at MedGenVidQA 2026: Structured Temporal Grounding for Medical Video Question Answering,Hilmi Demirhan; Wlodek Zadrozny,,,bionlp2026.txt
+19,2026,session,Organizers,,,,bionlp2026.txt
+19,2026,talk,Organizing committee,Dina Demner-Fushman (organizer); Sophia Ananiadou (organizer); Kirk Roberts (organizer); Jun’ichi Tsujii (organizer); Deepak Gupta (organizer),Organizers,,bionlp2026.txt

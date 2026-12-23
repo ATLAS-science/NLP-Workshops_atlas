@@ -1,0 +1,506 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,Using Dependency Order Templates to Improve Generality in Translation,Arul Menezes; Chris Quirk,,,wmt2007.txt
+1,2007,paper,CCG Supertags in Factored Statistical Machine Translation,Alexandra Birch; Miles Osborne; Philipp Koehn,,,wmt2007.txt
+1,2007,paper,Integration of an Arabic Transliteration Module into a Statistical Machine Translation System,Mehdi M. Kashani; Eric Joanis; Roland Kuhn; George Foster; Fred Popowich,,,wmt2007.txt
+1,2007,paper,Exploring Different Representational Units in English-to-Turkish Statistical Machine Translation,Kemal Oflazer; İlknur Durgar El-Kahlout,,,wmt2007.txt
+1,2007,paper,Can We Translate Letters?,David Vilar; Jan-Thorsten Peter; Hermann Ney,,,wmt2007.txt
+1,2007,paper,A Dependency Treelet String Correspondence Model for Statistical Machine Translation,Deyi Xiong; Qun Liu; Shouxun Lin,,,wmt2007.txt
+1,2007,paper,Word Error Rates: Decomposition over POS classes and Applications for Error Analysis,Maja Popović; Hermann Ney,,,wmt2007.txt
+1,2007,paper,Speech-Input Multi-Target Machine Translation,Alicia Pérez; M. Teresa González; M. Inés Torres; Francisco Casacuberta,,,wmt2007.txt
+1,2007,paper,Meta-Structure Transformation Model for Statistical Machine Translation,Jiadong Sun; Tiejun Zhao; Huashen Liang,,,wmt2007.txt
+1,2007,paper,Training Non-Parametric Features for Statistical Machine Translation,Patrick Nguyen; Milind Mahajan; Xiaodong He,,,wmt2007.txt
+1,2007,paper,Using Word-Dependent Transition Models in HMM-Based Word Alignment for Statistical Machine Translation,Xiaodong He,,,wmt2007.txt
+1,2007,paper,Efficient Handling of N-gram Language Models for Statistical Machine Translation,Marcello Federico; Mauro Cettolo,,,wmt2007.txt
+1,2007,paper,Human Evaluation of Machine Translation Through Binary System Comparisons,David Vilar; Gregor Leusch; Hermann Ney; Rafael E. Banchs,,,wmt2007.txt
+1,2007,paper,Labelled Dependencies in Machine Translation Evaluation,Karolina Owczarzak; Josef van Genabith; Andy Way,,,wmt2007.txt
+1,2007,paper,An Iteratively-Trained Segmentation-Free Phrase Translation Model for Statistical Machine Translation,Robert Moore; Chris Quirk,,,wmt2007.txt
+1,2007,paper,Using Paraphrases for Parameter Tuning in Statistical Machine Translation,Nitin Madnani; Necip Fazil Ayan; Philip Resnik; Bonnie Dorr,,,wmt2007.txt
+1,2007,paper,Mixture-Model Adaptation for SMT,George Foster; Roland Kuhn,,,wmt2007.txt
+1,2007,paper,(Meta-) Evaluation of Machine Translation,Chris Callison-Burch; Cameron Shaw Fordyce; Philipp Koehn; Christof Monz; Josh Schroeder,,,wmt2007.txt
+1,2007,paper,Context-aware Discriminative Phrase Selection for Statistical Machine Translation,Jesús Giménez; Lluís Màrquez,,,wmt2007.txt
+1,2007,paper,Ngram-Based Statistical Machine Translation Enhanced with Multiple Weighted Reordering Hypotheses,Marta R. Costa-jussà; Josep M. Crego; Patrik Lambert; Maxim Khalilov; José A. R. Fonollosa; José B. Mariño; Rafael E. Banchs,,,wmt2007.txt
+1,2007,paper,Analysis of Statistical and Morphological Classes to Generate Weigthed Reordering Hypotheses on a Statistical Machine Translation System,Marta R. Costa-jussà; José A. R. Fonollosa,,,wmt2007.txt
+1,2007,paper,Domain Adaptation in Statistical Machine Translation with Mixture Modelling,Jorge Civera; Alfons Juan,,,wmt2007.txt
+1,2007,paper,Getting to Know Moses: Initial Experiments on German-English Factored Translation,Maria Holmqvist; Sara Stymne; Lars Ahrenberg,,,wmt2007.txt
+1,2007,paper,NRC‘s PORTAGE System for WMT 2007,Nicola Ueffing; Michel Simard; Samuel Larkin; Howard Johnson,,,wmt2007.txt
+1,2007,paper,Building a Statistical Machine Translation System for French Using the Europarl Corpus,Holger Schwenk,,,wmt2007.txt
+1,2007,paper,Multi-Engine Machine Translation with an Open-Source SMT Decoder,Yu Chen; Andreas Eisele; Christian Federmann; Eva Hasler; Michael Jellinghaus; Silke Theison,,,wmt2007.txt
+1,2007,paper,The ISL Phrase-Based MT System for the 2007 ACL Workshop on Statistical Machine Translation,Matthias Paulik; Kay Rottmann; Jan Niehues; Silja Hildebrand; Stephan Vogel,,,wmt2007.txt
+1,2007,paper,Rule-Based Translation with Statistical Phrase-Based Post-Editing,Michel Simard; Nicola Ueffing; Pierre Isabelle; Roland Kuhn,,,wmt2007.txt
+1,2007,paper,The “Noisier Channel”: Translation from Morphologically Complex Languages,Christopher J. Dyer,,,wmt2007.txt
+1,2007,paper,UCB System Description for the WMT 2007 Shared Task,Preslav Nakov; Marti Hearst,,,wmt2007.txt
+1,2007,paper,The Syntax Augmented MT (SAMT) System at the Shared Task for the 2007 ACL Workshop on Statistical Machine Translation,Andreas Zollmann; Ashish Venugopal; Matthias Paulik; Stephan Vogel,,,wmt2007.txt
+1,2007,paper,Statistical Post-Editing on SYSTRAN‘s Rule-Based Translation System,Loïc Dugast; Jean Senellart; Philipp Koehn,,,wmt2007.txt
+1,2007,paper,Experiments in Domain Adaptation for Statistical Machine Translation,Philipp Koehn; Josh Schroeder,,,wmt2007.txt
+1,2007,paper,METEOR: An Automatic Metric for MT Evaluation with High Levels of Correlation with Human Judgments,Alon Lavie; Abhaya Agarwal,,,wmt2007.txt
+1,2007,paper,English-to-Czech Factored Machine Translation,Ondřej Bojar,,,wmt2007.txt
+1,2007,paper,Sentence Level Machine Translation Evaluation as a Ranking,Yang Ye; Ming Zhou; Chin-Yew Lin,,,wmt2007.txt
+1,2007,paper,Localization of Difficult-to-Translate Phrases,Behrang Mohit; Rebecca Hwa,,,wmt2007.txt
+1,2007,paper,Linguistic Features for Automatic Evaluation of Heterogenous MT Systems,Jesús Giménez; Lluís Màrquez,,,wmt2007.txt
+1,2007,session,Organizers,,,,wmt2007.txt
+1,2007,talk,Organizing committee,Chris Callison-Burch (organizer); Philipp Koehn (organizer); Cameron Shaw Fordyce (organizer); Christof Monz (organizer),Organizers,,wmt2007.txt
+2,2008,paper,An Empirical Study in Source Word Deletion for Phrase-Based Statistical Machine Translation,Chi-Ho Li; Hailei Zhang; Dongdong Zhang; Mu Li; Ming Zhou,,,wmt2008.txt
+2,2008,paper,Rich Source-Side Context for Statistical Machine Translation,Kevin Gimpel; Noah A. Smith,,,wmt2008.txt
+2,2008,paper,Discriminative Word Alignment via Alignment Matrix Modeling,Jan Niehues; Stephan Vogel,,,wmt2008.txt
+2,2008,paper,Regularization and Search for Minimum Error Rate Training,Daniel Cer; Dan Jurafsky; Christopher D. Manning,,,wmt2008.txt
+2,2008,paper,Learning Performance of a Machine Translation System: a Statistical and Computational Analysis,Marco Turchi; Tijl De Bie; Nello Cristianini,,,wmt2008.txt
+2,2008,paper,Using Syntax to Improve Word Alignment Precision for Syntax-Based Machine Translation,Victoria Fossum; Kevin Knight; Steven Abney,,,wmt2008.txt
+2,2008,paper,Using Shallow Syntax Information to Improve Word Alignment and Reordering for SMT,Josep M. Crego; Nizar Habash,,,wmt2008.txt
+2,2008,paper,Improved Tree-to-String Transducer for Machine Translation,Ding Liu; Daniel Gildea,,,wmt2008.txt
+2,2008,paper,Further Meta-Evaluation of Machine Translation,Chris Callison-Burch; Cameron Shaw Fordyce; Philipp Koehn; Christof Monz; Josh Schroeder,,,wmt2008.txt
+2,2008,paper,Limsi’s Statistical Translation Systems for WMT‘08,Daniel Déchelotte; Gilles Adda; Alexander Allauzen; Hélène Bonneau-Maynard; Olivier Galibert; Jean-Luc Gauvain; Philippe Langlais; François Yvon,,,wmt2008.txt
+2,2008,paper,The MetaMorpho Translation System,Attila Novák; László Tihanyi; Gábor Prószéky,,,wmt2008.txt
+2,2008,paper,"Meteor, M-BLEU and M-TER: Evaluation Metrics for High-Correlation with Human Rankings of Machine Translation Output",Abhaya Agarwal; Alon Lavie,,,wmt2008.txt
+2,2008,paper,First Steps towards a General Purpose French/English Statistical Machine Translation System,Holger Schwenk; Jean-Baptiste Fouet; Jean Senellart,,,wmt2008.txt
+2,2008,paper,The University of Washington Machine Translation System for ACL WMT 2008,Amittai Axelrod; Mei Yang; Kevin Duh; Katrin Kirchhoff,,,wmt2008.txt
+2,2008,paper,The TALP-UPC Ngram-Based Statistical Machine Translation System for ACL-WMT 2008,Maxim Khalilov; Adolfo Hernández H.; Marta R. Costa-jussà; Josep M. Crego; Carlos A. Henríquez Q.; Patrik Lambert; José A. R. Fonollosa; José B. Mariño; Rafael E. Banchs,,,wmt2008.txt
+2,2008,paper,European Language Translation with Weighted Finite State Transducers: The CUED MT System for the 2008 ACL Workshop on SMT,Graeme Blackwood; Adrià de Gispert; Jamie Brunning; William Byrne,,,wmt2008.txt
+2,2008,paper,Effects of Morphological Analysis in Translation between German and English,Sara Stymne; Maria Holmqvist; Lars Ahrenberg,,,wmt2008.txt
+2,2008,paper,Towards better Machine Translation Quality for the German-English Language Pairs,Philipp Koehn; Abhishek Arun; Hieu Hoang,,,wmt2008.txt
+2,2008,paper,Phrase-Based and Deep Syntactic English-to-Czech Statistical Machine Translation,Ondřej Bojar; Jan Hajič,,,wmt2008.txt
+2,2008,paper,"Improving English-Spanish Statistical Machine Translation: Experiments in Domain Adaptation, Sentence Paraphrasing, Tokenization, and Recasing",Preslav Nakov,,,wmt2008.txt
+2,2008,paper,Improving Word Alignment with Language Model Based Confidence Scores,Nguyen Bach; Qin Gao; Stephan Vogel,,,wmt2008.txt
+2,2008,paper,Kernel Regression Framework for Machine Translation: UCL System Description for WMT 2008 Shared Translation Task,Zhuoran Wang; John Shawe-Taylor,,,wmt2008.txt
+2,2008,paper,Using Syntactic Coupling Features for Discriminating Phrase-Based Translations (WMT-08 Shared Translation Task),Vassilina Nikoulina; Marc Dymetman,,,wmt2008.txt
+2,2008,paper,Statistical Transfer Systems for French-English and German-English Machine Translation,Greg Hanneman; Edmund Huber; Abhaya Agarwal; Vamshi Ambati; Alok Parlikar; Erik Peterson; Alon Lavie,,,wmt2008.txt
+2,2008,paper,TectoMT: Highly Modular MT System with Tectogrammatics Used as Transfer Layer,Zdeněk Žabokrtský; Jan Ptáček; Petr Pajas,,,wmt2008.txt
+2,2008,paper,MaTrEx: The DCU MT System for WMT 2008,John Tinsley; Yanjun Ma; Sylwia Ozdowska; Andy Way,,,wmt2008.txt
+2,2008,paper,Can we Relearn an RBMT System?,Loïc Dugast; Jean Senellart; Philipp Koehn,,,wmt2008.txt
+2,2008,paper,Using Moses to Integrate Multiple Rule-Based Machine Translation Engines into a Hybrid System,Andreas Eisele; Christian Federmann; Herve Saint-Amand; Michael Jellinghaus; Teresa Herrmann; Yu Chen,,,wmt2008.txt
+2,2008,paper,Incremental Hypothesis Alignment for Building Confusion Networks with Application to Machine Translation System Combination,Antti-Veikko Rosti; Bing Zhang; Spyros Matsoukas; Richard Schwartz,,,wmt2008.txt
+2,2008,paper,The Role of Pseudo References in MT Evaluation,Joshua Albrecht; Rebecca Hwa,,,wmt2008.txt
+2,2008,paper,Ranking vs. Regression in Machine Translation Evaluation,Kevin Duh,,,wmt2008.txt
+2,2008,paper,A Smorgasbord of Features for Automatic MT Evaluation,Jesús Giménez; Lluís Màrquez,,,wmt2008.txt
+2,2008,paper,"Fast, Easy, and Cheap: Construction of Statistical Machine Translation Models with MapReduce",Chris Dyer; Aaron Cordova; Alex Mont; Jimmy Lin,,,wmt2008.txt
+2,2008,paper,Dynamic Model Interpolation for Statistical Machine Translation,Andrew Finch; Eiichiro Sumita,,,wmt2008.txt
+2,2008,paper,Improved Statistical Machine Translation by Multiple Chinese Word Segmentation,Ruiqiang Zhang; Keiji Yasuda; Eiichiro Sumita,,,wmt2008.txt
+2,2008,paper,Optimizing Chinese Word Segmentation for Machine Translation Performance,Pi-Chuan Chang; Michel Galley; Christopher D. Manning,,,wmt2008.txt
+2,2008,session,Organizers,,,,wmt2008.txt
+2,2008,talk,Organizing committee,Chris Callison-Burch (organizer); Philipp Koehn (organizer); Christof Monz (organizer); Josh Schroeder (organizer); Cameron Shaw Fordyce (organizer),Organizers,,wmt2008.txt
+3,2010,paper,A Semi-Supervised Word Alignment Algorithm with Partial Manual Alignments,Qin Gao; Nguyen Bach; Stephan Vogel,,,wmt2010.txt
+3,2010,paper,Fast Consensus Hypothesis Regeneration for Machine Translation,Boxing Chen; George Foster; Roland Kuhn,,,wmt2010.txt
+3,2010,paper,Findings of the 2010 Joint Workshop on Statistical Machine Translation and Metrics for Machine Translation,Chris Callison-Burch; Philipp Koehn; Christof Monz; Kay Peterson; Mark Przybocki; Omar Zaidan,,,wmt2010.txt
+3,2010,paper,LIMSI’s Statistical Translation Systems for WMT’10,Alexander Allauzen; Josep M. Crego; İlknur Durgar El-Kahlout; François Yvon,,,wmt2010.txt
+3,2010,paper,2010 Failures in English-Czech Phrase-Based MT,Ondřej Bojar; Kamil Kos,,,wmt2010.txt
+3,2010,paper,An Empirical Study on Development Set Selection Strategy for Machine Translation Learning,Cong Hui; Hai Zhao; Bao-Liang Lu; Yan Song,,,wmt2010.txt
+3,2010,paper,The University of Maryland Statistical Machine Translation System for the Fifth Workshop on Machine Translation,Vladimir Eidelman; Chris Dyer; Philip Resnik,,,wmt2010.txt
+3,2010,paper,Further Experiments with Shallow Hybrid MT Systems,Christian Federmann; Andreas Eisele; Yu Chen; Sabine Hunsicker; Jia Xu; Hans Uszkoreit,,,wmt2010.txt
+3,2010,paper,Improved Features and Grammar Selection for Syntax-Based MT,Greg Hanneman; Jonathan Clark; Alon Lavie,,,wmt2010.txt
+3,2010,paper,FBK at WMT 2010: Word Lattices for Morphological Reduction and Chunk-Based Reordering,Christian Hardmeier; Arianna Bisazza; Marcello Federico,,,wmt2010.txt
+3,2010,paper,The RWTH Aachen Machine Translation System for WMT 2010,Carmen Heger; Joern Wuebker; Matthias Huck; Gregor Leusch; Saab Mansour; Daniel Stein; Hermann Ney,,,wmt2010.txt
+3,2010,paper,Using Collocation Segmentation to Augment the Phrase Table,Carlos A. Henríquez Q.; Marta R. Costa-jussà; Vidas Daudaravicius; Rafael E. Banchs; José B. Mariño,,,wmt2010.txt
+3,2010,paper,The RALI Machine Translation System for WMT 2010,Stéphane Huet; Julien Bourdaillet; Alexandre Patry; Philippe Langlais,,,wmt2010.txt
+3,2010,paper,Exodus - Exploring SMT for EU Institutions,Michael Jellinghaus; Alexandros Poulis; David Kolovratník,,,wmt2010.txt
+3,2010,paper,More Linguistic Annotation for Statistical Machine Translation,Philipp Koehn; Barry Haddow; Philip Williams; Hieu Hoang,,,wmt2010.txt
+3,2010,paper,LIUM SMT Machine Translation System for WMT 2010,Patrik Lambert; Sadaf Abdul Rauf; Holger Schwenk,,,wmt2010.txt
+3,2010,paper,Lessons from NRC’s Portage System at WMT 2010,Samuel Larkin; Boxing Chen; George Foster; Ulrich Germann; Eric Joanis; Howard Johnson; Roland Kuhn,,,wmt2010.txt
+3,2010,paper,"Joshua 2.0: A Toolkit for Parsing-Based Machine Translation with Syntax, Semirings, Discriminative Training and Other Goodies",Zhifei Li; Chris Callison-Burch; Chris Dyer; Juri Ganitkevitch; Ann Irvine; Sanjeev Khudanpur; Lane Schwartz; Wren Thornton; Ziyuan Wang; Jonathan Weese; Omar Zaidan,,,wmt2010.txt
+3,2010,paper,The Karlsruhe Institute for Technology Translation System for the ACL-WMT 2010,Jan Niehues; Teresa Herrmann; Mohammed Mediani; Alex Waibel,,,wmt2010.txt
+3,2010,paper,MATREX: The DCU MT System for WMT 2010,Sergio Penkale; Rejwanul Haque; Sandipan Dandapat; Pratyush Banerjee; Ankit K. Srivastava; Jinhua Du; Pavel Pecina; Sudip Kumar Naskar; Mikel Forcada; Andy Way,,,wmt2010.txt
+3,2010,paper,The Cunei Machine Translation Platform for WMT ’10,Aaron Phillips,,,wmt2010.txt
+3,2010,paper,The CUED HiFST System for the WMT10 Translation Shared Task,Juan Pino; Gonzalo Iglesias; Adrià de Gispert; Graeme Blackwood; Jamie Brunning; William Byrne,,,wmt2010.txt
+3,2010,paper,The LIG Machine Translation System for WMT 2010,Marion Potet; Laurent Besacier; Hervé Blanchon,,,wmt2010.txt
+3,2010,paper,Linear Inversion Transduction Grammar Alignments as a Second Translation Path,Markus Saers; Joakim Nivre; Dekai Wu,,,wmt2010.txt
+3,2010,paper,UPV-PRHLT English–Spanish System for WMT10,Germán Sanchis-Trilles; Jesús Andrés-Ferrer; Guillem Gascó; Jesús González-Rubio; Pascual Martínez-Gómez; Martha-Alicia Rocha; Joan-Andreu Sánchez; Francisco Casacuberta,,,wmt2010.txt
+3,2010,paper,Reproducible Results in Parsing-Based Machine Translation: The JHU Shared Task Submission,Lane Schwartz,,,wmt2010.txt
+3,2010,paper,Vs and OOVs: Two Problems for Translation between German and English,Sara Stymne; Maria Holmqvist; Lars Ahrenberg,,,wmt2010.txt
+3,2010,paper,To Cache or Not To Cache? Experiments with Adaptive Models in Statistical Machine Translation,Jörg Tiedemann,,,wmt2010.txt
+3,2010,paper,Applying Morphological Decompositions to Statistical Machine Translation,Sami Virpioja; Jaakko Väyrynen; André Mansikkaniemi; Mikko Kurimo,,,wmt2010.txt
+3,2010,paper,Maximum Entropy Translation Model in Dependency-Based MT Framework,Zdeněk Žabokrtský; Martin Popel; David Mareček,,,wmt2010.txt
+3,2010,paper,UCH-UPV English–Spanish System for WMT10,Francisco Zamora-Martínez; Germán Sanchis-Trilles,,,wmt2010.txt
+3,2010,paper,Hierarchical Phrase-Based MT at the Charles University for the WMT 2010 Shared Task,Daniel Zeman,,,wmt2010.txt
+3,2010,paper,Incremental Decoding for Phrase-Based Statistical Machine Translation,Baskaran Sankaran; Ajeet Grewal; Anoop Sarkar,,,wmt2010.txt
+3,2010,paper,How to Avoid Burning Ducks: Combining Linguistic Analysis and Corpus Statistics for German Compound Processing,Fabienne Fritzinger; Alexander Fraser,,,wmt2010.txt
+3,2010,paper,Chunk-Based Verb Reordering in VSO Sentences for Arabic-English Statistical Machine Translation,Arianna Bisazza; Marcello Federico,,,wmt2010.txt
+3,2010,paper,Head Finalization: A Simple Reordering Rule for SOV Languages,Hideki Isozaki; Katsuhito Sudoh; Hajime Tsukada; Kevin Duh,,,wmt2010.txt
+3,2010,paper,Aiding Pronoun Translation with Co-Reference Resolution,Ronan Le Nagard; Philipp Koehn,,,wmt2010.txt
+3,2010,paper,"Jane: Open Source Hierarchical Translation, Extended with Reordering and Lexicon Models",David Vilar; Daniel Stein; Matthias Huck; Hermann Ney,,,wmt2010.txt
+3,2010,paper,MANY: Open Source MT System Combination at WMT’10,Loïc Barrault,,,wmt2010.txt
+3,2010,paper,Adaptive Model Weighting and Transductive Regression for Predicting Best System Combinations,Ergun Biçici; S. Serdar Kozat,,,wmt2010.txt
+3,2010,paper,L1 Regularized Regression for Reranking and System Combination in Machine Translation,Ergun Biçici; Deniz Yuret,,,wmt2010.txt
+3,2010,paper,An Augmented Three-Pass System Combination Framework: DCU Combination System for WMT 2010,Jinhua Du; Pavel Pecina; Andy Way,,,wmt2010.txt
+3,2010,paper,The UPV-PRHLT Combination System for WMT 2010,Jesús González-Rubio; Germán Sanchis-Trilles; Joan-Andreu Sánchez; Jesús Andrés-Ferrer; Guillem Gascó; Pascual Martínez-Gómez; Martha-Alicia Rocha; Francisco Casacuberta,,,wmt2010.txt
+3,2010,paper,CMU Multi-Engine Machine Translation for WMT 2010,Kenneth Heafield; Alon Lavie,,,wmt2010.txt
+3,2010,paper,CMU System Combination via Hypothesis Selection for WMT’10,Silja Hildebrand; Stephan Vogel,,,wmt2010.txt
+3,2010,paper,JHU System Combination Scheme for WMT 2010,Sushant Narsale,,,wmt2010.txt
+3,2010,paper,The RWTH System Combination System for WMT 2010,Gregor Leusch; Hermann Ney,,,wmt2010.txt
+3,2010,paper,BBN System Description for WMT10 System Combination Task,Antti-Veikko Rosti; Bing Zhang; Spyros Matsoukas; Richard Schwartz,,,wmt2010.txt
+3,2010,paper,LRscore for Evaluating Lexical and Reordering Quality in MT,Alexandra Birch; Miles Osborne,,,wmt2010.txt
+3,2010,paper,Document-Level Automatic MT Evaluation based on Discourse Representations,Elisabet Comelles; Jesús Giménez; Lluís Màrquez; Irene Castellón; Victoria Arranz,,,wmt2010.txt
+3,2010,paper,METEOR-NEXT and the METEOR Paraphrase Tables: Improved Evaluation Support for Five Target Languages,Michael Denkowski; Alon Lavie,,,wmt2010.txt
+3,2010,paper,Normalized Compression Distance Based Measures for MetricsMATR 2010,Marcus Dobrinkat; Tero Tapiovaara; Jaakko Väyrynen; Kimmo Kettunen,,,wmt2010.txt
+3,2010,paper,The DCU Dependency-Based Metric in WMT-MetricsMATR 2010,Yifan He; Jinhua Du; Andy Way; Josef van Genabith,,,wmt2010.txt
+3,2010,paper,TESLA: Translation Evaluation of Sentences with Linear-Programming-Based Analysis,Chang Liu; Daniel Dahlmeier; Hwee Tou Ng,,,wmt2010.txt
+3,2010,paper,The Parameter-Optimized ATEC Metric for MT Evaluation,Billy Wong; Chunyu Kit,,,wmt2010.txt
+3,2010,paper,A Unified Approach to Minimum Risk Training and Decoding,Abhishek Arun; Barry Haddow; Philipp Koehn,,,wmt2010.txt
+3,2010,paper,N-Best Reranking by Multitask Learning,Kevin Duh; Katsuhito Sudoh; Hajime Tsukada; Hideki Isozaki; Masaaki Nagata,,,wmt2010.txt
+3,2010,paper,Taming Structured Perceptrons on Wild Feature Vectors,Ralf Brown,,,wmt2010.txt
+3,2010,paper,Translation Model Adaptation by Resampling,Kashif Shah; Loïc Barrault; Holger Schwenk,,,wmt2010.txt
+3,2010,paper,Integration of Multiple Bilingually-Learned Segmentation Schemes into Statistical Machine Translation,Michael Paul; Andrew Finch; Eiichiro Sumita,,,wmt2010.txt
+3,2010,paper,Improved Translation with Source Syntax Labels,Hieu Hoang; Philipp Koehn,,,wmt2010.txt
+3,2010,paper,Divide and Translate: Improving Long Distance Reordering in Statistical Machine Translation,Katsuhito Sudoh; Kevin Duh; Hajime Tsukada; Tsutomu Hirao; Masaaki Nagata,,,wmt2010.txt
+3,2010,paper,Decision Trees for Lexical Smoothing in Statistical Machine Translation,Rabih Zbib; Spyros Matsoukas; Richard Schwartz; John Makhoul,,,wmt2010.txt
+3,2010,session,Organizers,,,,wmt2010.txt
+3,2010,talk,Organizing committee,Chris Callison-Burch (organizer); Philipp Koehn (organizer); Christof Monz (organizer); Kay Peterson (organizer); Omar Zaidan (organizer),Organizers,,wmt2010.txt
+4,2013,paper,Findings of the 2013 Workshop on Statistical Machine Translation,Ondřej Bojar; Christian Buck; Chris Callison-Burch; Christian Federmann; Barry Haddow; Philipp Koehn; Christof Monz; Matt Post; Radu Soricut; Lucia Specia,,,wmt2013.txt
+4,2013,paper,Results of the WMT13 Metrics Shared Task,Matouš Macháček; Ondřej Bojar,,,wmt2013.txt
+4,2013,paper,The Feasibility of HMEANT as a Human MT Evaluation Metric,Alexandra Birch; Barry Haddow; Ulrich Germann; Maria Nadejde; Christian Buck; Philipp Koehn,,,wmt2013.txt
+4,2013,paper,LIMSI @ WMT13,Alexander Allauzen; Nicolas Pécheux; Quoc Khanh Do; Marco Dinarelli; Thomas Lavergne; Aurélien Max; Hai-Son Le; François Yvon,,,wmt2013.txt
+4,2013,paper,"The CMU Machine Translation Systems at WMT 2013: Syntax, Synthetic Translation Options, and Pseudo-References",Waleed Ammar; Victor Chahuneau; Michael Denkowski; Greg Hanneman; Wang Ling; Austin Matthews; Kenton Murray; Nicola Segall; Alon Lavie; Chris Dyer,,,wmt2013.txt
+4,2013,paper,Feature Decay Algorithms for Fast Deployment of Accurate Statistical Machine Translation Systems,Ergun Biçici,,,wmt2013.txt
+4,2013,paper,CUni Multilingual Matrix in the WMT 2013 Shared Task,Karel Bílek; Daniel Zeman,,,wmt2013.txt
+4,2013,paper,Chimera – Three Heads for English-to-Czech Translation,Ondřej Bojar; Rudolf Rosa; Aleš Tamchyna,,,wmt2013.txt
+4,2013,paper,Yandex School of Data Analysis Machine Translation Systems for WMT13,Alexey Borisov; Jacob Dlougach; Irina Galinskaya,,,wmt2013.txt
+4,2013,paper,The Karlsruhe Institute of Technology Translation Systems for the WMT 2013,Eunah Cho; Thanh-Le Ha; Mohammed Mediani; Jan Niehues; Teresa Herrmann; Isabel Slawik; Alex Waibel,,,wmt2013.txt
+4,2013,paper,TÜBİTAK-BİLGEM German-English Machine Translation Systems for W13,İlknur Durgar El-Kahlout; Coşkun Mermer,,,wmt2013.txt
+4,2013,paper,Edinburgh’s Machine Translation Systems for European Language Pairs,Nadir Durrani; Barry Haddow; Kenneth Heafield; Philipp Koehn,,,wmt2013.txt
+4,2013,paper,Munich-Edinburgh-Stuttgart Submissions of OSM Systems at WMT13,Nadir Durrani; Alexander Fraser; Helmut Schmid; Hassan Sajjad; Richárd Farkas,,,wmt2013.txt
+4,2013,paper,Towards Efficient Large-Scale Feature-Rich Statistical Machine Translation,Vladimir Eidelman; Ke Wu; Ferhan Ture; Philip Resnik; Jimmy Lin,,,wmt2013.txt
+4,2013,paper,"The TALP-UPC Phrase-Based Translation Systems for WMT13: System Combination with Morphology Generation, Domain Adaptation and Corpus Filtering",Lluís Formiga; Marta R. Costa-jussà; José B. Mariño; José A. R. Fonollosa; Alberto Barrón-Cedeño; Lluís Màrquez,,,wmt2013.txt
+4,2013,paper,PhraseFix: Statistical Post-Editing of TectoMT,Petra Galuščáková; Martin Popel; Ondřej Bojar,,,wmt2013.txt
+4,2013,paper,Feature-Rich Phrase-based Translation: Stanford University’s Submission to the WMT 2013 Translation Task,Spence Green; Daniel Cer; Kevin Reschke; Rob Voigt; John Bauer; Sida Wang; Natalia Silveira; Julia Neidert; Christopher D. Manning,,,wmt2013.txt
+4,2013,paper,Factored Machine Translation Systems for Russian-English,Stéphane Huet; Elena Manishina; Fabrice Lefèvre,,,wmt2013.txt
+4,2013,paper,Omnifluent English-to-French and Russian-to-English Systems for the 2013 Workshop on Statistical Machine Translation,Evgeny Matusov; Gregor Leusch,,,wmt2013.txt
+4,2013,paper,Pre-Reordering for Machine Translation Using Transition-Based Walks on Dependency Parse Trees,Antonio Valerio Miceli Barone; Giuseppe Attardi,,,wmt2013.txt
+4,2013,paper,Edinburgh’s Syntax-Based Machine Translation Systems,Maria Nadejde; Philip Williams; Philipp Koehn,,,wmt2013.txt
+4,2013,paper,Shallow Semantically-Informed PBSMT and HPBSMT,Tsuyoshi Okita; Qun Liu; Josef van Genabith,,,wmt2013.txt
+4,2013,paper,Joint WMT 2013 Submission of the QUAERO Project,Stephan Peitz; Saab Mansour; Matthias Huck; Markus Freitag; Hermann Ney; Eunah Cho; Teresa Herrmann; Mohammed Mediani; Jan Niehues; Alex Waibel; Alexander Allauzen; Quoc Khanh Do; Bianka Buschbeck; Tonio Wandmacher,,,wmt2013.txt
+4,2013,paper,The RWTH Aachen Machine Translation System for WMT 2013,Stephan Peitz; Saab Mansour; Jan-Thorsten Peter; Christoph Schmidt; Joern Wuebker; Matthias Huck; Markus Freitag; Hermann Ney,,,wmt2013.txt
+4,2013,paper,The University of Cambridge Russian-English System at WMT13,Juan Pino; Aurelien Waite; Tong Xiao; Adrià de Gispert; Federico Flego; William Byrne,,,wmt2013.txt
+4,2013,paper,"Joshua 5.0: Sparser, Better, Faster, Server",Matt Post; Juri Ganitkevitch; Luke Orland; Jonathan Weese; Yuan Cao; Chris Callison-Burch,,,wmt2013.txt
+4,2013,paper,The CNGL-DCU-Prompsit Translation Systems for WMT13,Raphael Rubino; Antonio Toral; Santiago Cortés Vaíllo; Jun Xie; Xiaofeng Wu; Stephen Doherty; Qun Liu,,,wmt2013.txt
+4,2013,paper,QCRI-MES Submission at WMT13: Using Transliteration Mining to Improve Statistical Machine Translation,Hassan Sajjad; Svetlana Smekalova; Nadir Durrani; Alexander Fraser; Helmut Schmid,,,wmt2013.txt
+4,2013,paper,Tunable Distortion Limits and Corpus Cleaning for SMT,Sara Stymne; Christian Hardmeier; Jörg Tiedemann; Joakim Nivre,,,wmt2013.txt
+4,2013,paper,Munich-Edinburgh-Stuttgart Submissions at WMT13: Morphological and Syntactic Processing for SMT,Marion Weller-Di Marco; Max Kisselew; Svetlana Smekalova; Alexander Fraser; Helmut Schmid; Nadir Durrani; Hassan Sajjad; Richárd Farkas,,,wmt2013.txt
+4,2013,paper,Coping with the Subjectivity of Human Judgements in MT Quality Estimation,Marco Turchi; Matteo Negri; Marcello Federico,,,wmt2013.txt
+4,2013,paper,Online Polylingual Topic Models for Fast Document Translation Detection,Kriste Krstovski; David A. Smith,,,wmt2013.txt
+4,2013,paper,Combining Bilingual and Comparable Corpora for Low Resource Machine Translation,Ann Irvine; Chris Callison-Burch,,,wmt2013.txt
+4,2013,paper,Generating English Determiners in Phrase-Based Translation with Synthetic Translation Options,Yulia Tsvetkov; Chris Dyer; Lori Levin; Archna Bhatia,,,wmt2013.txt
+4,2013,paper,Dramatically Reducing Training Data Size Through Vocabulary Saturation,William Lewis; Sauleh Eetemadi,,,wmt2013.txt
+4,2013,paper,Multi-Task Learning for Improved Discriminative Training in SMT,Patrick Simianer; Stefan Riezler,,,wmt2013.txt
+4,2013,paper,Online Learning Approaches in Computer Assisted Translation,Prashant Mathur; Mauro Cettolo; Marcello Federico,,,wmt2013.txt
+4,2013,paper,Length-Incremental Phrase Training for SMT,Joern Wuebker; Hermann Ney,,,wmt2013.txt
+4,2013,paper,Positive Diversity Tuning for Machine Translation System Combination,Daniel Cer; Christopher D. Manning; Dan Jurafsky,,,wmt2013.txt
+4,2013,paper,Selecting Feature Sets for Comparative and Time-Oriented Quality Estimation of Machine Translation Output,Eleftherios Avramidis; Maja Popović,,,wmt2013.txt
+4,2013,paper,SHEF-Lite: When Less is More for Translation Quality Estimation,Daniel Beck; Kashif Shah; Trevor Cohn; Lucia Specia,,,wmt2013.txt
+4,2013,paper,Referential Translation Machines for Quality Estimation,Ergun Biçici,,,wmt2013.txt
+4,2013,paper,FBK-UEdin Participation to the WMT13 Quality Estimation Shared Task,José Guilherme Camargo de Souza; Christian Buck; Marco Turchi; Matteo Negri,,,wmt2013.txt
+4,2013,paper,The TALP-UPC Approach to System Selection: Asiya Features and Pairwise Classification Using Random Forests,Lluís Formiga; Meritxell Gonzàlez; Alberto Barrón-Cedeño; José A. R. Fonollosa; Lluís Màrquez,,,wmt2013.txt
+4,2013,paper,Quality Estimation for Machine Translation Using the Joint Method of Evaluation Criteria and Statistical Modeling,Aaron Li-Feng Han; Yi Lu; Derek F. Wong; Lidia S. Chao; Liangye He; Junwen Xing,,,wmt2013.txt
+4,2013,paper,MT Quality Estimation: The CMU System for WMT‘13,Silja Hildebrand; Stephan Vogel,,,wmt2013.txt
+4,2013,paper,LORIA System for the WMT13 Quality Estimation Shared Task,David Langlois; Kamel Smaïli,,,wmt2013.txt
+4,2013,paper,LIG System for WMT13 QE Task: Investigating the Usefulness of Features in Word Confidence Estimation for MT,Ngoc Quang Luong; Benjamin Lecouteux; Laurent Besacier,,,wmt2013.txt
+4,2013,paper,DCU-Symantec at the WMT 2013 Quality Estimation Shared Task,Raphael Rubino; Joachim Wagner; Jennifer Foster; Johann Roturier; Rasoul Samad Zadeh Kaljahi; Fred Hollowood,,,wmt2013.txt
+4,2013,paper,LIMSI Submission for the WMT‘13 Quality Estimation Task: an Experiment with N-Gram Posteriors,Anil Kumar Singh; Guillaume Wisniewski; François Yvon,,,wmt2013.txt
+4,2013,paper,Ranking Translations using Error Analysis and Quality Estimation,Mark Fishel,,,wmt2013.txt
+4,2013,paper,Are ACT’s Scores Increasing with Better Translation Quality?,Najeh Hajlaoui,,,wmt2013.txt
+4,2013,paper,A Description of Tunable Machine Translation Evaluation Systems in WMT13 Metrics Task,Aaron Li-Feng Han; Derek F. Wong; Lidia S. Chao; Yi Lu; Liangye He; Yiming Wang; Jiaji Zhou,,,wmt2013.txt
+4,2013,paper,"MEANT at WMT 2013: A Tunable, Accurate yet Inexpensive Semantic Frame Based MT Evaluation Metric",Chi-kiu Lo; Dekai Wu,,,wmt2013.txt
+4,2013,paper,An Approach Using Style Classification Features for Quality Estimation,Erwan Moreau; Raphael Rubino,,,wmt2013.txt
+4,2013,paper,DCU Participation in WMT2013 Metrics Task,Xiaofeng Wu; Hui Yu; Qun Liu,,,wmt2013.txt
+4,2013,paper,Efficient Solutions for Word Reordering in German-English Phrase-Based Statistical Machine Translation,Arianna Bisazza; Marcello Federico,,,wmt2013.txt
+4,2013,paper,A Phrase Orientation Model for Hierarchical Machine Translation,Matthias Huck; Joern Wuebker; Felix Rietig; Hermann Ney,,,wmt2013.txt
+4,2013,paper,A Dependency-Constrained Hierarchical Model with Moses,Yvette Graham,,,wmt2013.txt
+4,2013,paper,Investigations in Exact Inference for Hierarchical Translation,Wilker Aziz; Marc Dymetman; Sriram Venkatapathy,,,wmt2013.txt
+4,2013,paper,Evaluating (and Improving) Sentence Alignment under Noisy Conditions,Omar Zaidan; Vishal Chowdhary,,,wmt2013.txt
+4,2013,paper,Multi-Rate HMMs for Word Alignment,Elif Eyigöz; Daniel Gildea; Kemal Oflazer,,,wmt2013.txt
+4,2013,paper,Hidden Markov Tree Model for Word Alignment,Shuhei Kondo; Kevin Duh; Yuji Matsumoto,,,wmt2013.txt
+4,2013,paper,An MT Error-Driven Discriminative Word Lexicon using Sentence Structure Features,Jan Niehues; Alex Waibel,,,wmt2013.txt
+4,2013,session,Organizers,,,,wmt2013.txt
+4,2013,talk,Organizing committee,Ondřej Bojar (organizer); Christian Buck (organizer); Chris Callison-Burch (organizer); Barry Haddow (organizer); Philipp Koehn (organizer); Christof Monz (organizer); Matt Post (organizer); Herve Saint-Amand (organizer); Radu Soricut (organizer); Lucia Specia (organizer),Organizers,,wmt2013.txt
+5,2014,paper,Efficient Elicitation of Annotations for Human Evaluation of Machine Translation,Keisuke Sakaguchi; Matt Post; Benjamin Van Durme,,,wmt2014.txt
+5,2014,paper,Findings of the 2014 Workshop on Statistical Machine Translation,Ondřej Bojar; Christian Buck; Christian Federmann; Barry Haddow; Philipp Koehn; Johannes Leveling; Christof Monz; Pavel Pecina; Matt Post; Herve Saint-Amand; Radu Soricut; Lucia Specia; Aleš Tamchyna,,,wmt2014.txt
+5,2014,paper,Parallel FDA5 for Fast Deployment of Accurate Statistical Machine Translation Systems,Ergun Biçici; Qun Liu; Andy Way,,,wmt2014.txt
+5,2014,paper,Yandex School of Data Analysis Russian-English Machine Translation System for WMT14,Alexey Borisov; Irina Galinskaya,,,wmt2014.txt
+5,2014,paper,CimS – The CIS and IMS joint submission to WMT 2014 translating from English into German,Fabienne Cap; Marion Weller-Di Marco; Anita Ramm; Alexander Fraser,,,wmt2014.txt
+5,2014,paper,English-to-Hindi system description for WMT 2014: Deep Source-Context Features for Moses,Marta R. Costa-jussà; Parth Gupta; Paolo Rosso; Rafael E. Banchs,,,wmt2014.txt
+5,2014,paper,The KIT-LIMSI Translation System for WMT 2014,Quoc Khanh Do; Teresa Herrmann; Jan Niehues; Alexander Allauzen; François Yvon; Alex Waibel,,,wmt2014.txt
+5,2014,paper,The IIT Bombay Hindi-English Translation System at WMT 2014,Piyush Dungarwal; Rajen Chatterjee; Abhijit Mishra; Anoop Kunchukuttan; Ritesh Shah; Pushpak Bhattacharyya,,,wmt2014.txt
+5,2014,paper,Edinburgh’s Phrase-based Machine Translation Systems for WMT-14,Nadir Durrani; Barry Haddow; Philipp Koehn; Kenneth Heafield,,,wmt2014.txt
+5,2014,paper,EU-BRIDGE MT: Combined Machine Translation,Markus Freitag; Stephan Peitz; Joern Wuebker; Hermann Ney; Matthias Huck; Rico Sennrich; Nadir Durrani; Maria Nadejde; Philip Williams; Philipp Koehn; Teresa Herrmann; Eunah Cho; Alex Waibel,,,wmt2014.txt
+5,2014,paper,Phrasal: A Toolkit for New Directions in Statistical Machine Translation,Spence Green; Daniel Cer; Christopher D. Manning,,,wmt2014.txt
+5,2014,paper,Anaphora Models and Reordering for Phrase-Based SMT,Christian Hardmeier; Sara Stymne; Jörg Tiedemann; Aaron Smith; Joakim Nivre,,,wmt2014.txt
+5,2014,paper,The Karlsruhe Institute of Technology Translation Systems for the WMT 2014,Teresa Herrmann; Mohammed Mediani; Eunah Cho; Thanh-Le Ha; Jan Niehues; Isabel Slawik; Yuqi Zhang; Alex Waibel,,,wmt2014.txt
+5,2014,paper,The DCU-ICTCAS MT system at WMT 2014 on German-English Translation Task,Liangyou Li; Xiaofeng Wu; Santiago Cortés Vaíllo; Jun Xie; Andy Way; Qun Liu,,,wmt2014.txt
+5,2014,paper,The CMU Machine Translation Systems at WMT 2014,Austin Matthews; Waleed Ammar; Archna Bhatia; Weston Feely; Greg Hanneman; Eva Schlinger; Swabha Swayamdipta; Yulia Tsvetkov; Alon Lavie; Chris Dyer,,,wmt2014.txt
+5,2014,paper,Stanford University’s Submissions to the WMT 2014 Translation Task,Julia Neidert; Sebastian Schuster; Spence Green; Kenneth Heafield; Christopher D. Manning,,,wmt2014.txt
+5,2014,paper,The RWTH Aachen German-English Machine Translation System for WMT 2014,Stephan Peitz; Joern Wuebker; Markus Freitag; Hermann Ney,,,wmt2014.txt
+5,2014,paper,Large-scale Exact Decoding: The IMS-TTT submission to WMT14,Daniel Quernheim; Fabienne Cap,,,wmt2014.txt
+5,2014,paper,Abu-MaTran at WMT 2014 Translation Task: Two-step Data Selection and RBMT-Style Synthetic Rules,Raphael Rubino; Antonio Toral; Víctor M. Sánchez-Cartagena; Jorge Ferrández-Tordera; Sergio Ortiz-Rojas; Gema Ramírez-Sánchez; Felipe Sánchez-Martínez; Andy Way,,,wmt2014.txt
+5,2014,paper,The UA-Prompsit hybrid machine translation system for the 2014 Workshop on Statistical Machine Translation,Víctor M. Sánchez-Cartagena; Juan Antonio Pérez-Ortiz; Felipe Sánchez-Martínez,,,wmt2014.txt
+5,2014,paper,Machine Translation and Monolingual Postediting: The AFRL WMT-14 System,Lane Schwartz; Tim Anderson; Jeremy Gwinnup; Katherine Young,,,wmt2014.txt
+5,2014,paper,CUNI in WMT14: Chimera Still Awaits Bellerophon,Aleš Tamchyna; Martin Popel; Rudolf Rosa; Ondřej Bojar,,,wmt2014.txt
+5,2014,paper,Manawi: Using Multi-Word Expressions and Named Entities to Improve Machine Translation,Liling Tan; Santanu Pal,,,wmt2014.txt
+5,2014,paper,Edinburgh’s Syntax-Based Systems at WMT 2014,Philip Williams; Rico Sennrich; Maria Nadejde; Matthias Huck; Eva Hasler; Philipp Koehn,,,wmt2014.txt
+5,2014,paper,DCU-Lingo24 Participation in WMT 2014 Hindi-English Translation task,Xiaofeng Wu; Rejwanul Haque; Tsuyoshi Okita; Piyush Arora; Andy Way; Qun Liu,,,wmt2014.txt
+5,2014,paper,Machine Translation of Medical Texts in the Khresmoi Project,Ondřej Dušek; Jan Hajič; Jaroslava Hlaváčová; Michal Novák; Pavel Pecina; Rudolf Rosa; Aleš Tamchyna; Zdeňka Urešová; Daniel Zeman,,,wmt2014.txt
+5,2014,paper,Postech’s System Description for Medical Text Translation Task,Jianri Li; Se-Jong Kim; Hwidong Na; Jong-Hyeok Lee,,,wmt2014.txt
+5,2014,paper,Domain Adaptation for Medical Text Translation using Web Resources,Yi Lu; Longyue Wang; Derek F. Wong; Lidia S. Chao; Yiming Wang,,,wmt2014.txt
+5,2014,paper,DCU Terminology Translation System for Medical Query Subtask at WMT14,Tsuyoshi Okita; Ali Vahid; Andy Way; Qun Liu,,,wmt2014.txt
+5,2014,paper,LIMSI @ WMT’14 Medical Translation Task,Nicolas Pécheux; Li Gong; Quoc Khanh Do; Benjamin Marie; Yulia Ivanishcheva; Alexander Allauzen; Thomas Lavergne; Jan Niehues; Aurélien Max; François Yvon,,,wmt2014.txt
+5,2014,paper,Combining Domain Adaptation Approaches for Medical Text Translation,Longyue Wang; Yi Lu; Derek F. Wong; Lidia S. Chao; Yiming Wang; Francisco Oliveira,,,wmt2014.txt
+5,2014,paper,Experiments in Medical Translation Shared Task at WMT 2014,Jian Zhang,,,wmt2014.txt
+5,2014,paper,Randomized Significance Tests in Machine Translation,Yvette Graham; Nitika Mathur; Timothy Baldwin,,,wmt2014.txt
+5,2014,paper,Estimating Word Alignment Quality for SMT Reordering Tasks,Sara Stymne; Jörg Tiedemann; Joakim Nivre,,,wmt2014.txt
+5,2014,paper,Dependency-based Automatic Enumeration of Semantically Equivalent Word Orders for Evaluating Japanese Translations,Hideki Isozaki; Natsume Kouchi; Tsutomu Hirao,,,wmt2014.txt
+5,2014,paper,Results of the WMT14 Metrics Shared Task,Matouš Macháček; Ondřej Bojar,,,wmt2014.txt
+5,2014,paper,Efforts on Machine Learning over Human-mediated Translation Edit Rate,Eleftherios Avramidis,,,wmt2014.txt
+5,2014,paper,SHEF-Lite 2.0: Sparse Multi-task Gaussian Processes for Translation Quality Estimation,Daniel Beck; Kashif Shah; Lucia Specia,,,wmt2014.txt
+5,2014,paper,Referential Translation Machines for Predicting Translation Quality,Ergun Biçici; Andy Way,,,wmt2014.txt
+5,2014,paper,FBK-UPV-UEdin participation in the WMT14 Quality Estimation shared-task,José Guilherme Camargo de Souza; Jesús González-Rubio; Christian Buck; Marco Turchi; Matteo Negri,,,wmt2014.txt
+5,2014,paper,Target-Centric Features for Translation Quality Estimation,Chris Hokamp; Iacer Calixto; Joachim Wagner; Jian Zhang,,,wmt2014.txt
+5,2014,paper,LIG System for Word Level QE task at WMT14,Ngoc Quang Luong; Laurent Besacier; Benjamin Lecouteux,,,wmt2014.txt
+5,2014,paper,Exploring Consensus in Machine Translation for Quality Estimation,Carolina Scarton; Lucia Specia,,,wmt2014.txt
+5,2014,paper,LIMSI Submission for WMT’14 QE Task,Guillaume Wisniewski; Nicolas Pécheux; Alexander Allauzen; François Yvon,,,wmt2014.txt
+5,2014,paper,Parmesan: Meteor without Paraphrases with Paraphrased References,Petra Barančíková,,,wmt2014.txt
+5,2014,paper,A Systematic Comparison of Smoothing Techniques for Sentence-Level BLEU,Boxing Chen; Colin Cherry,,,wmt2014.txt
+5,2014,paper,VERTa participation in the WMT14 Metrics Task,Elisabet Comelles; Jordi Atserias,,,wmt2014.txt
+5,2014,paper,Meteor Universal: Language Specific Translation Evaluation for Any Target Language,Michael Denkowski; Alon Lavie,,,wmt2014.txt
+5,2014,paper,Application of Prize based on Sentence Length in Chunk-based Automatic Evaluation of Machine Translation,Hiroshi Echizen’ya; Kenji Araki; Eduard Hovy,,,wmt2014.txt
+5,2014,paper,LAYERED: Metric for Machine Translation Evaluation,Shubham Gautam; Pushpak Bhattacharyya,,,wmt2014.txt
+5,2014,paper,IPA and STOUT: Leveraging Linguistic and Source-based Features for Machine Translation Evaluation,Meritxell Gonzàlez; Alberto Barrón-Cedeño; Lluís Màrquez,,,wmt2014.txt
+5,2014,paper,DiscoTK: Using Discourse Structure for Machine Translation Evaluation,Shafiq Joty; Francisco Guzmán; Lluís Màrquez; Preslav Nakov,,,wmt2014.txt
+5,2014,paper,Tolerant BLEU: a Submission to the WMT14 Metrics Task,Jindřich Libovický; Pavel Pecina,,,wmt2014.txt
+5,2014,paper,BEER: BEtter Evaluation as Ranking,Miloš Stanojević; Khalil Sima’an,,,wmt2014.txt
+5,2014,paper,"RED, The DCU-CASICT Submission of Metrics Tasks",Xiaofeng Wu; Hui Yu; Qun Liu,,,wmt2014.txt
+5,2014,paper,Crowdsourcing High-Quality Parallel Data Extraction from Twitter,Wang Ling; Luís Marujo; Chris Dyer; Alan W. Black; Isabel Trancoso,,,wmt2014.txt
+5,2014,paper,Using Comparable Corpora to Adapt MT Models to New Domains,Ann Irvine; Chris Callison-Burch,,,wmt2014.txt
+5,2014,paper,Dynamic Topic Adaptation for SMT using Distributional Profiles,Eva Hasler; Barry Haddow; Philipp Koehn,,,wmt2014.txt
+5,2014,paper,Unsupervised Adaptation for Statistical Machine Translation,Saab Mansour; Hermann Ney,,,wmt2014.txt
+5,2014,paper,An Empirical Comparison of Features and Tuning for Phrase-based Machine Translation,Spence Green; Daniel Cer; Christopher D. Manning,,,wmt2014.txt
+5,2014,paper,Bayesian Reordering Model with Feature Selection,Abdullah Alrajeh; Mahesan Niranjan,,,wmt2014.txt
+5,2014,paper,Augmenting String-to-Tree and Tree-to-String Translation with Non-Syntactic Phrases,Matthias Huck; Hieu Hoang; Philipp Koehn,,,wmt2014.txt
+5,2014,paper,Linear Mixture Models for Robust Machine Translation,Marine Carpuat; Cyril Goutte; George Foster,,,wmt2014.txt
+5,2014,session,Organizers,,,,wmt2014.txt
+5,2014,talk,Organizing committee,Ondřej Bojar (organizer); Christian Buck (organizer); Christian Federmann (organizer); Barry Haddow (organizer); Philipp Koehn (organizer); Christof Monz (organizer); Matt Post (organizer); Lucia Specia (organizer),Organizers,,wmt2014.txt
+6,2016,paper,Cross-language Projection of Dependency Trees with Constrained Partial Parsing for Tree-to-Tree Machine Translation,Yu Shen; Chenhui Chu; Fabien Cromieres; Sadao Kurohashi,,,wmt2016.txt
+6,2016,paper,Improving Pronoun Translation by Modeling Coreference Uncertainty,Ngoc Quang Luong; Andrei Popescu-Belis,,,wmt2016.txt
+6,2016,paper,Modeling verbal inflection for English to German SMT,Anita Ramm; Alexander Fraser,,,wmt2016.txt
+6,2016,paper,Modeling Selectional Preferences of Verbs and Nouns in String-to-Tree Machine Translation,Maria Nadejde; Alexandra Birch; Philipp Koehn,,,wmt2016.txt
+6,2016,paper,Modeling Complement Types in Phrase-Based SMT,Marion Weller-Di Marco; Alexander Fraser; Sabine Schulte im Walde,,,wmt2016.txt
+6,2016,paper,Alignment-Based Neural Machine Translation,Tamer Alkhouli; Gabriel Bretschner; Jan-Thorsten Peter; Mohammed Hethnawi; Andreas Guta; Hermann Ney,,,wmt2016.txt
+6,2016,paper,Neural Network-based Word Alignment through Score Aggregation,Joël Legrand; Michael Auli; Ronan Collobert,,,wmt2016.txt
+6,2016,paper,Using Factored Word Representation in Neural Network Language Models,Jan Niehues; Thanh-Le Ha; Eunah Cho; Alex Waibel,,,wmt2016.txt
+6,2016,paper,Linguistic Input Features Improve Neural Machine Translation,Rico Sennrich; Barry Haddow,,,wmt2016.txt
+6,2016,paper,A Framework for Discriminative Rule Selection in Hierarchical Moses,Fabienne Braune; Alexander Fraser; Hal Daumé III; Aleš Tamchyna,,,wmt2016.txt
+6,2016,paper,Fast and highly parallelizable phrase table for statistical machine translation,Nikolay Bogoychev; Hieu Hoang,,,wmt2016.txt
+6,2016,paper,A Comparative Study on Vocabulary Reduction for Phrase Table Smoothing,Yunsu Kim; Andreas Guta; Joern Wuebker; Hermann Ney,,,wmt2016.txt
+6,2016,paper,Examining the Relationship between Preordering and Word Order Freedom in Machine Translation,Joachim Daiber; Miloš Stanojević; Wilker Aziz; Khalil Sima’an,,,wmt2016.txt
+6,2016,paper,Findings of the 2016 Conference on Machine Translation,Ondřej Bojar; Rajen Chatterjee; Christian Federmann; Yvette Graham; Barry Haddow; Matthias Huck; Antonio Jimeno Yepes; Philipp Koehn; Varvara Logacheva; Christof Monz; Matteo Negri; Aurélie Névéol; Mariana Neves; Martin Popel; Matt Post; Raphael Rubino; Carolina Scarton; Lucia Specia; Marco Turchi; Karin Verspoor; Marcos Zampieri,,,wmt2016.txt
+6,2016,paper,Results of the WMT16 Metrics Shared Task,Ondřej Bojar; Yvette Graham; Amir Kamran; Miloš Stanojević,,,wmt2016.txt
+6,2016,paper,Results of the WMT16 Tuning Shared Task,Bushra Jawaid; Amir Kamran; Miloš Stanojević; Ondřej Bojar,,,wmt2016.txt
+6,2016,paper,LIMSI@WMT’16: Machine Translation of News,Alexander Allauzen; Lauriane Aufrant; Franck Burlot; Ophélie Lacroix; Elena Knyazeva; Thomas Lavergne; Guillaume Wisniewski; François Yvon,,,wmt2016.txt
+6,2016,paper,TÜBİTAK SMT System Submission for WMT2016,Emre Bektaş; Ertuğrul Yilmaz; Coşkun Mermer; İlknur Durgar El-Kahlout,,,wmt2016.txt
+6,2016,paper,ParFDA for Instance Selection for Statistical Machine Translation,Ergun Biçici,,,wmt2016.txt
+6,2016,paper,Sheffield Systems for the English-Romanian WMT Translation Task,Frédéric Blain; Xingyi Song; Lucia Specia,,,wmt2016.txt
+6,2016,paper,MetaMind Neural Machine Translation System for WMT 2016,James Bradbury; Richard Socher,,,wmt2016.txt
+6,2016,paper,NYU-MILA Neural Machine Translation Systems for WMT’16,Junyoung Chung; Kyunghyun Cho; Yoshua Bengio,,,wmt2016.txt
+6,2016,paper,The JHU Machine Translation Systems for WMT 2016,Shuoyang Ding; Kevin Duh; Huda Khayrallah; Philipp Koehn; Matt Post,,,wmt2016.txt
+6,2016,paper,Yandex School of Data Analysis approach to English-Turkish translation at WMT16 News Translation Task,Anton Dvorkovich; Sergey Gubanov; Irina Galinskaya,,,wmt2016.txt
+6,2016,paper,Hybrid Morphological Segmentation for Phrase-Based Machine Translation,Stig-Arne Grönroos; Sami Virpioja; Mikko Kurimo,,,wmt2016.txt
+6,2016,paper,The AFRL-MITLL WMT16 News-Translation Task Systems,Jeremy Gwinnup; Tim Anderson; Grant Erdmann; Katherine Young; Michaeel Kazi; Elizabeth Salesky; Brian Thompson,,,wmt2016.txt
+6,2016,paper,The Karlsruhe Institute of Technology Systems for the News Translation Task in WMT 2016,Thanh-Le Ha; Eunah Cho; Jan Niehues; Mohammed Mediani; Matthias Sperber; Alexander Allauzen; Alex Waibel,,,wmt2016.txt
+6,2016,paper,The Edinburgh/LMU Hierarchical Machine Translation System for WMT 2016,Matthias Huck; Alexander Fraser; Barry Haddow,,,wmt2016.txt
+6,2016,paper,The AMU-UEDIN Submission to the WMT16 News Translation Task: Attention-based NMT Models as Feature Functions in Phrase-based SMT,Marcin Junczys-Dowmunt; Tomasz Dwojak; Rico Sennrich,,,wmt2016.txt
+6,2016,paper,NRC Russian-English Machine Translation System for WMT 2016,Chi-kiu Lo; Colin Cherry; George Foster; Darlene Stewart; Rabib Islam; Anna Kazantseva; Roland Kuhn,,,wmt2016.txt
+6,2016,paper,Merged bilingual trees based on Universal Dependencies in Machine Translation,David Mareček,,,wmt2016.txt
+6,2016,paper,PROMT Translation Systems for WMT 2016 Translation Tasks,Alexander Molchanov; Fedor Bykov,,,wmt2016.txt
+6,2016,paper,The QT21/HimL Combined Machine Translation System,Jan-Thorsten Peter; Tamer Alkhouli; Hermann Ney; Matthias Huck; Fabienne Braune; Alexander Fraser; Aleš Tamchyna; Ondřej Bojar; Barry Haddow; Rico Sennrich; Frédéric Blain; Lucia Specia; Jan Niehues; Alex Waibel; Alexander Allauzen; Lauriane Aufrant; Franck Burlot; Elena Knyazeva; Thomas Lavergne; François Yvon; Marcis Pinnis; Stella Frank,,,wmt2016.txt
+6,2016,paper,The RWTH Aachen University English-Romanian Machine Translation System for WMT 2016,Jan-Thorsten Peter; Tamer Alkhouli; Andreas Guta; Hermann Ney,,,wmt2016.txt
+6,2016,paper,"Abu-MaTran at WMT 2016 Translation Task: Deep Learning, Morphological Segmentation and Tuning on Character Sequences",Víctor M. Sánchez-Cartagena; Antonio Toral,,,wmt2016.txt
+6,2016,paper,Edinburgh Neural Machine Translation Systems for WMT 16,Rico Sennrich; Barry Haddow; Alexandra Birch,,,wmt2016.txt
+6,2016,paper,The Edit Distance Transducer in Action: The University of Cambridge English-German System at WMT16,Felix Stahlberg; Eva Hasler; William Byrne,,,wmt2016.txt
+6,2016,paper,CUNI-LMU Submissions in WMT2016: Chimera Constrained and Beaten,Aleš Tamchyna; Roman Sudarikov; Ondřej Bojar; Alexander Fraser,,,wmt2016.txt
+6,2016,paper,"Phrase-Based SMT for Finnish with More Data, Better Models and Alternative Alignment and Translation Tools",Jörg Tiedemann; Fabienne Cap; Jenna Kanerva; Filip Ginter; Sara Stymne; Robert Östling; Marion Weller-Di Marco,,,wmt2016.txt
+6,2016,paper,Edinburgh’s Statistical Machine Translation Systems for WMT16,Philip Williams; Rico Sennrich; Maria Nadejde; Matthias Huck; Barry Haddow; Ondřej Bojar,,,wmt2016.txt
+6,2016,paper,PJAIT Systems for the WMT 2016,Krzysztof Wolk; Krzysztof Marasek,,,wmt2016.txt
+6,2016,paper,"DFKI’s system for WMT16 IT-domain task, including analysis of systematic errors",Eleftherios Avramidis; Aljoscha Burchardt; Vivien Macketanz; Ankit Srivastava,,,wmt2016.txt
+6,2016,paper,ILLC-UvA Adaptation System (Scorpio) at WMT’16 IT-DOMAIN Task,Hoang Cuong; Stella Frank; Khalil Sima’an,,,wmt2016.txt
+6,2016,paper,Data Selection for IT Texts using Paragraph Vector,Mirela-Stefania Duma; Wolfgang Menzel,,,wmt2016.txt
+6,2016,paper,SMT and Hybrid systems of the QTLeap project in the WMT16 IT-task,Rosa Gaudio; Gorka Labaka; Eneko Agirre; Petya Osenova; Kiril Simov; Martin Popel; Dieke Oele; Gertjan van Noord; Luís Gomes; João António Rodrigues; Steven Neale; João Silva; Andreia Querido; Nuno Rendeiro; António Branco,,,wmt2016.txt
+6,2016,paper,JU-USAAR: A Domain Adaptive MT System,Koushik Pahari; Alapan Kuila; Santanu Pal; Sudip Kumar Naskar; Sivaji Bandyopadhyay; Josef van Genabith,,,wmt2016.txt
+6,2016,paper,Dictionary-based Domain Adaptation of MT Systems without Retraining,Rudolf Rosa; Roman Sudarikov; Michal Novák; Martin Popel; Ondřej Bojar,,,wmt2016.txt
+6,2016,paper,English-Portuguese Biomedical Translation Task Using a Genuine Phrase-Based Statistical Machine Translation Approach,José Aires; Gabriel Pereira Lopes; Luís Gomes,,,wmt2016.txt
+6,2016,paper,The TALP–UPC Spanish–English WMT Biomedical Task: Bilingual Embeddings and Char-based Neural Language Model Rescoring in a Phrase-based System,Marta R. Costa-jussà; Cristina España-Bonet; Pranava Madhyastha; Carlos Escolano; José A. R. Fonollosa,,,wmt2016.txt
+6,2016,paper,LIMSI’s Contribution to the WMT’16 Biomedical Translation Task,Julia Ive; Aurélien Max; François Yvon,,,wmt2016.txt
+6,2016,paper,IXA Biomedical Translation System at WMT16 Biomedical Translation Task,Olatz Perez-de-Viñaspre; Gorka Labaka,,,wmt2016.txt
+6,2016,paper,CobaltF: A Fluent Metric for MT Evaluation,Marina Fomicheva; Núria Bel; Lucia Specia; Iria da Cunha; Anton Malinovskiy,,,wmt2016.txt
+6,2016,paper,DTED: Evaluation of Machine Translation Structure Using Dependency Parsing and Tree Edit Distance,Martin McCaffery; Mark-Jan Nederhof,,,wmt2016.txt
+6,2016,paper,chrF deconstructed: beta parameters and n-gram weights,Maja Popović,,,wmt2016.txt
+6,2016,paper,CharacTer: Translation Edit Rate on Character Level,Weiyue Wang; Jan-Thorsten Peter; Hendrik Rosendahl; Hermann Ney,,,wmt2016.txt
+6,2016,paper,Extract Domain-specific Paraphrase from Monolingual Corpus for Automatic Evaluation of Machine Translation,Lilin Zhang; Zhen Weng; Wenyan Xiao; Jianyi Wan; Zhiming Chen; Yiming Tan; Maoxi Li; Mingwen Wang,,,wmt2016.txt
+6,2016,paper,Particle Swarm Optimization Submission for WMT16 Tuning Task,Viktor Kocur; Ondřej Bojar,,,wmt2016.txt
+6,2016,paper,Findings of the 2016 WMT Shared Task on Cross-lingual Pronoun Prediction,Liane Guillou; Christian Hardmeier; Preslav Nakov; Sara Stymne; Jörg Tiedemann; Yannick Versley; Mauro Cettolo; Bonnie Webber; Andrei Popescu-Belis,,,wmt2016.txt
+6,2016,paper,A Shared Task on Multimodal Machine Translation and Crosslingual Image Description,Lucia Specia; Stella Frank; Khalil Sima’an; Desmond Elliott,,,wmt2016.txt
+6,2016,paper,Findings of the WMT 2016 Bilingual Document Alignment Shared Task,Christian Buck; Philipp Koehn,,,wmt2016.txt
+6,2016,paper,Cross-lingual Pronoun Prediction with Linguistically Informed Features,Rachel Bawden,,,wmt2016.txt
+6,2016,paper,The Kyoto University Cross-Lingual Pronoun Translation System,Raj Dabre; Yevgeniy Puzikov; Fabien Cromieres; Sadao Kurohashi,,,wmt2016.txt
+6,2016,paper,Pronoun Prediction with Latent Anaphora Resolution,Christian Hardmeier,,,wmt2016.txt
+6,2016,paper,It-disambiguation and source-aware language models for cross-lingual pronoun prediction,Sharid Loáiciga; Liane Guillou; Christian Hardmeier,,,wmt2016.txt
+6,2016,paper,Pronoun Language Model and Grammatical Heuristics for Aiding Pronoun Prediction,Ngoc Quang Luong; Andrei Popescu-Belis,,,wmt2016.txt
+6,2016,paper,Cross-Lingual Pronoun Prediction with Deep Recurrent Neural Networks,Juhani Luotolahti; Jenna Kanerva; Filip Ginter,,,wmt2016.txt
+6,2016,paper,Pronoun Prediction with Linguistic Features and Example Weighing,Michal Novák,,,wmt2016.txt
+6,2016,paper,Feature Exploration for Cross-Lingual Pronoun Prediction,Sara Stymne,,,wmt2016.txt
+6,2016,paper,A Linear Baseline Classifier for Cross-Lingual Pronoun Prediction,Jörg Tiedemann,,,wmt2016.txt
+6,2016,paper,"Cross-lingual Pronoun Prediction for English, French and German with Maximum Entropy Classification",Dominikus Wetzel,,,wmt2016.txt
+6,2016,paper,Does Multimodality Help Human and Machine for Translation and Image Captioning?,Ozan Caglayan; Walid Aransa; Yaxing Wang; Marc Masana; Mercedes García-Martínez; Fethi Bougares; Loïc Barrault; Joost van de Weijer,,,wmt2016.txt
+6,2016,paper,DCU-UvA Multimodal MT System Report,Iacer Calixto; Desmond Elliott; Stella Frank,,,wmt2016.txt
+6,2016,paper,Attention-based Multimodal Neural Machine Translation,Po-Yao Huang; Frederick Liu; Sz-Rung Shiang; Jean Oh; Chris Dyer,,,wmt2016.txt
+6,2016,paper,CUNI System for WMT16 Automatic Post-Editing and Multimodal Translation Tasks,Jindřich Libovický; Jindřich Helcl; Marek Tlustý; Ondřej Bojar; Pavel Pecina,,,wmt2016.txt
+6,2016,paper,WMT 2016 Multimodal Translation System Description based on Bidirectional Recurrent Neural Networks with Double-Embeddings,Sergio Rodríguez Guasch; Marta R. Costa-jussà,,,wmt2016.txt
+6,2016,paper,SHEF-Multimodal: Grounding Machine Translation on Images,Kashif Shah; Josiah Wang; Lucia Specia,,,wmt2016.txt
+6,2016,paper,DOCAL - Vicomtech’s Participation in the WMT16 Shared Task on Bilingual Document Alignment,Andoni Azpeitia; Thierry Etchegoyhen,,,wmt2016.txt
+6,2016,paper,Quick and Reliable Document Alignment via TF/IDF-weighted Cosine Distance,Christian Buck; Philipp Koehn,,,wmt2016.txt
+6,2016,paper,YODA System for WMT16 Shared Task: Bilingual Document Alignment,Aswarth Abhilash Dara; Yiu-Chang Lin,,,wmt2016.txt
+6,2016,paper,Bitextor’s participation in WMT’16: shared task on document alignment,Miquel Esplà-Gomis; Mikel Forcada; Sergio Ortiz-Rojas; Jorge Ferrández-Tordera,,,wmt2016.txt
+6,2016,paper,Bilingual Document Alignment with Latent Semantic Indexing,Ulrich Germann,,,wmt2016.txt
+6,2016,paper,First Steps Towards Coverage-Based Document Alignment,Luís Gomes; Gabriel Pereira Lopes,,,wmt2016.txt
+6,2016,paper,BAD LUC@WMT 2016: a Bilingual Document Alignment Platform Based on Lucene,Laurent Jakubina; Philippe Langlais,,,wmt2016.txt
+6,2016,paper,Using Term Position Similarity and Language Modeling for Bilingual Document Alignment,Thanh C. Le; Hoa Trong Vu; Jonathan Oberländer; Ondřej Bojar,,,wmt2016.txt
+6,2016,paper,The ADAPT Bilingual Document Alignment system at WMT16,Pintu Lohar; Haithem Afli; Chao-Hong Liu; Andy Way,,,wmt2016.txt
+6,2016,paper,WMT2016: A Hybrid Approach to Bilingual Document Alignment,Sainik Kumar Mahata; Dipankar Das; Santanu Pal,,,wmt2016.txt
+6,2016,paper,English-French Document Alignment Based on Keywords and Statistical Translation,Marek Medveď; Miloš Jakubíček; Vojtech Kovář,,,wmt2016.txt
+6,2016,paper,The ILSP/ARC submission to the WMT 2016 Bilingual Document Alignment Shared Task,Vassilis Papavassiliou; Prokopis Prokopidis; Stelios Piperidis,,,wmt2016.txt
+6,2016,paper,Word Clustering Approach to Bilingual Document Alignment (WMT 2016 Shared Task),Vadim Shchukin; Dmitry Khristich; Irina Galinskaya,,,wmt2016.txt
+6,2016,paper,The FBK Participation in the WMT 2016 Automatic Post-editing Shared Task,Rajen Chatterjee; José Guilherme Camargo de Souza; Matteo Negri; Marco Turchi,,,wmt2016.txt
+6,2016,paper,Log-linear Combinations of Monolingual and Bilingual Neural Machine Translation Models for Automatic Post-Editing,Marcin Junczys-Dowmunt; Roman Grundkiewicz,,,wmt2016.txt
+6,2016,paper,USAAR: An Operation Sequential Model for Automatic Statistical Post-Editing,Santanu Pal; Marcos Zampieri; Josef van Genabith,,,wmt2016.txt
+6,2016,paper,Bilingual Embeddings and Word Alignments for Translation Quality Estimation,Amal Abdelsalam; Ondřej Bojar; Samhaa El-Beltagy,,,wmt2016.txt
+6,2016,paper,SHEF-MIME: Word-level Quality Estimation Using Imitation Learning,Daniel Beck; Andreas Vlachos; Gustavo Paetzold; Lucia Specia,,,wmt2016.txt
+6,2016,paper,Referential Translation Machines for Predicting Translation Performance,Ergun Biçici,,,wmt2016.txt
+6,2016,paper,UAlacant word-level and phrase-level machine translation quality estimation systems at WMT 2016,Miquel Esplà-Gomis; Felipe Sánchez-Martínez; Mikel Forcada,,,wmt2016.txt
+6,2016,paper,Recurrent Neural Network based Translation Quality Estimation,Hyun Kim; Jong-Hyeok Lee,,,wmt2016.txt
+6,2016,paper,YSDA Participation in the WMT’16 Quality Estimation Shared Task,Anna Kozlova; Mariya Shmatova; Anton Frolov,,,wmt2016.txt
+6,2016,paper,USFD’s Phrase-level Quality Estimation Systems,Varvara Logacheva; Frédéric Blain; Lucia Specia,,,wmt2016.txt
+6,2016,paper,Unbabel’s Participation in the WMT16 Word-Level Translation Quality Estimation Shared Task,André F. T. Martins; Ramón Astudillo; Chris Hokamp; Fabio Kepler,,,wmt2016.txt
+6,2016,paper,SimpleNets: Quality Estimation with Resource-Light Neural Networks,Gustavo Paetzold; Lucia Specia,,,wmt2016.txt
+6,2016,paper,Translation Quality Estimation using Recurrent Neural Network,Raj Nath Patel; Sasikumar M,,,wmt2016.txt
+6,2016,paper,The UU Submission to the Machine Translation Quality Estimation Task,Oscar Sagemo; Sara Stymne,,,wmt2016.txt
+6,2016,paper,Word embeddings and discourse information for Quality Estimation,Carolina Scarton; Daniel Beck; Kashif Shah; Karin Sim Smith; Lucia Specia,,,wmt2016.txt
+6,2016,paper,SHEF-LIUM-NN: Sentence level Quality Estimation with Neural Network Features,Kashif Shah; Fethi Bougares; Loïc Barrault; Lucia Specia,,,wmt2016.txt
+6,2016,paper,UGENT-LT3 SCATE Submission for WMT16 Shared Task on Quality Estimation,Arda Tezcan; Véronique Hoste; Lieve Macken,,,wmt2016.txt
+6,2016,session,Organizers,,,,wmt2016.txt
+6,2016,talk,Organizing committee,Ondřej Bojar (organizer); Christian Buck (organizer); Rajen Chatterjee (organizer); Christian Federmann (organizer); Liane Guillou (organizer); Barry Haddow (organizer); Matthias Huck (organizer); Antonio Jimeno Yepes (organizer); Aurélie Névéol (organizer); Mariana Neves (organizer); Pavel Pecina (organizer); Martin Popel (organizer); Philipp Koehn (organizer); Christof Monz (organizer); Matteo Negri (organizer); Matt Post (organizer); Lucia Specia (organizer); Karin Verspoor (organizer); Jörg Tiedemann (organizer); Marco Turchi (organizer),Organizers,,wmt2016.txt
+7,2019,paper,Saliency-driven Word Alignment Interpretation for Neural Machine Translation,Shuoyang Ding; Hainan Xu; Philipp Koehn,,,wmt2019.txt
+7,2019,paper,Improving Zero-shot Translation with Language-Independent Constraints,Ngoc-Quan Pham; Jan Niehues; Thanh-Le Ha; Alex Waibel,,,wmt2019.txt
+7,2019,paper,Incorporating Source Syntax into Transformer-Based Neural Machine Translation,Anna Currey; Kenneth Heafield,,,wmt2019.txt
+7,2019,paper,APE at Scale and Its Implications on MT Evaluation Biases,Markus Freitag; Isaac Caswell; Scott Roy,,,wmt2019.txt
+7,2019,paper,Generalizing Back-Translation in Neural Machine Translation,Miguel Graça; Yunsu Kim; Julian Schamper; Shahram Khadivi; Hermann Ney,,,wmt2019.txt
+7,2019,paper,Tagged Back-Translation,Isaac Caswell; Ciprian Chelba; David Grangier,,,wmt2019.txt
+7,2019,paper,Hierarchical Document Encoder for Parallel Corpus Mining,Mandy Guo; Yinfei Yang; Keith Stevens; Daniel Cer; Heming Ge; Yun-hsuan Sung; Brian Strope; Ray Kurzweil,,,wmt2019.txt
+7,2019,paper,The Effect of Translationese in Machine Translation Test Sets,Mike Zhang; Antonio Toral,,,wmt2019.txt
+7,2019,paper,Customizing Neural Machine Translation for Subtitling,Evgeny Matusov; Patrick Wilken; Yota Georgakopoulou,,,wmt2019.txt
+7,2019,paper,Integration of Dubbing Constraints into Machine Translation,Ashutosh Saboo; Timo Baumann,,,wmt2019.txt
+7,2019,paper,Widening the Representation Bottleneck in Neural Machine Translation with Lexical Shortcuts,Denis Emelin; Ivan Titov; Rico Sennrich,,,wmt2019.txt
+7,2019,paper,A High-Quality Multilingual Dataset for Structured Documentation Translation,Kazuma Hashimoto; Raffaella Buschiazzo; James Bradbury; Teresa Marshall; Richard Socher; Caiming Xiong,,,wmt2019.txt
+7,2019,paper,Findings of the 2019 Conference on Machine Translation (WMT19),Loïc Barrault; Ondřej Bojar; Marta R. Costa-jussà; Christian Federmann; Mark Fishel; Yvette Graham; Barry Haddow; Matthias Huck; Philipp Koehn; Shervin Malmasi; Christof Monz; Mathias Müller; Santanu Pal; Matt Post; Marcos Zampieri,,,wmt2019.txt
+7,2019,paper,Results of the WMT19 Metrics Shared Task: Segment-Level and Strong MT Systems Pose Big Challenges,Qingsong Ma; Johnny Wei; Ondřej Bojar; Yvette Graham,,,wmt2019.txt
+7,2019,paper,Findings of the First Shared Task on Machine Translation Robustness,Xian Li; Paul Michel; Antonios Anastasopoulos; Yonatan Belinkov; Nadir Durrani; Orhan Firat; Philipp Koehn; Graham Neubig; Juan Pino; Hassan Sajjad,,,wmt2019.txt
+7,2019,paper,The University of Edinburgh’s Submissions to the WMT19 News Translation Task,Rachel Bawden; Nikolay Bogoychev; Ulrich Germann; Roman Grundkiewicz; Faheem Kirefu; Antonio Valerio Miceli Barone; Alexandra Birch,,,wmt2019.txt
+7,2019,paper,GTCOM Neural Machine Translation Systems for WMT19,Chao Bei; Hao Zong; Conghu Yuan; Qingming Liu; Baoyong Fan,,,wmt2019.txt
+7,2019,paper,"Machine Translation with parfda, Moses, kenlm, nplm, and PRO",Ergun Biçici,,,wmt2019.txt
+7,2019,paper,LIUM’s Contributions to the WMT2019 News Translation Task: Data and Systems for German-French Language Pairs,Fethi Bougares; Jane Wottawa; Anne Baillot; Loïc Barrault; Adrien Bardet,,,wmt2019.txt
+7,2019,paper,The University of Maryland’s Kazakh-English Neural Machine Translation System at WMT19,Eleftheria Briakou; Marine Carpuat,,,wmt2019.txt
+7,2019,paper,DBMS-KU Interpolation for WMT19 News Translation Task,Sari Dewi Budiwati; Al Hafiz Akbar Maulana Siagian; Tirana Noor Fatyanosa; Masayoshi Aritsugi,,,wmt2019.txt
+7,2019,paper,Lingua Custodia at WMT’19: Attempts to Control Terminology,Franck Burlot,,,wmt2019.txt
+7,2019,paper,The TALP-UPC Machine Translation Systems for WMT19 News Translation Task: Pivoting Techniques for Low Resource MT,Noe Casas; José A. R. Fonollosa; Carlos Escolano; Christine Basta; Marta R. Costa-jussà,,,wmt2019.txt
+7,2019,paper,Kyoto University Participation to the WMT 2019 News Shared Task,Fabien Cromieres; Sadao Kurohashi,,,wmt2019.txt
+7,2019,paper,NICT’s Supervised Neural Machine Translation Systems for the WMT19 News Translation Task,Raj Dabre; Kehai Chen; Benjamin Marie; Rui Wang; Atsushi Fujita; Masao Utiyama; Eiichiro Sumita,,,wmt2019.txt
+7,2019,paper,The University of Sydney’s Machine Translation System for WMT19,Liang Ding; Dacheng Tao,,,wmt2019.txt
+7,2019,paper,UdS-DFKI Participation at WMT 2019: Low-Resource (en-gu) and Coreference-Aware (en-de) Systems,Cristina España-Bonet; Dana Ruiter,,,wmt2019.txt
+7,2019,paper,The IIIT-H Gujarati-English Machine Translation System for WMT19,Vikrant Goyal; Dipti Misra Sharma,,,wmt2019.txt
+7,2019,paper,Kingsoft’s Neural Machine Translation System for WMT19,Xinze Guo; Chang Liu; Xiaolong Li; Yiran Wang; Guoliang Li; Feng Wang; Zhitao Xu; Liuyi Yang; Li Ma; Changliang Li,,,wmt2019.txt
+7,2019,paper,The AFRL WMT19 Systems: Old Favorites and New Tricks,Jeremy Gwinnup; Grant Erdmann; Tim Anderson,,,wmt2019.txt
+7,2019,paper,Evaluating the Supervised and Zero-shot Performance of Multi-lingual Translation Models,Chris Hokamp; John Glover; Demian Gholipour Ghalandari,,,wmt2019.txt
+7,2019,paper,The MLLP-UPV Supervised Machine Translation Systems for WMT19 News Translation Task,Javier Iranzo-Sánchez; Gonçal V. Garcés Díaz-Munío; Jorge Civera; Alfons Juan,,,wmt2019.txt
+7,2019,paper,Microsoft Translator at WMT 2019: Towards Large-Scale Document-Level Neural Machine Translation,Marcin Junczys-Dowmunt,,,wmt2019.txt
+7,2019,paper,CUNI Submission for Low-Resource Languages in WMT News 2019,Tom Kocmi; Ondřej Bojar,,,wmt2019.txt
+7,2019,paper,CUNI Systems for the Unsupervised News Translation Task in WMT 2019,Ivana Kvapilíková; Dominik Macháček; Ondřej Bojar,,,wmt2019.txt
+7,2019,paper,A Comparison on Fine-grained Pre-trained Embeddings for the WMT19Chinese-English News Translation Task,Zhenhao Li; Lucia Specia,,,wmt2019.txt
+7,2019,paper,The NiuTrans Machine Translation Systems for WMT19,Bei Li; Yinqiao Li; Chen Xu; Ye Lin; Jiqiang Liu; Hui Liu; Ziyang Wang; Yuhao Zhang; Nuo Xu; Zeyang Wang; Kai Feng; Hexuan Chen; Tengbo Liu; Yanyang Li; Qiang Wang; Tong Xiao; Jingbo Zhu,,,wmt2019.txt
+7,2019,paper,Multi-Source Transformer for Kazakh-Russian-English Neural Machine Translation,Patrick Littell; Chi-kiu Lo; Samuel Larkin; Darlene Stewart,,,wmt2019.txt
+7,2019,paper,Incorporating Word and Subword Units in Unsupervised Machine Translation Using Language Model Rescoring,Zihan Liu; Yan Xu; Genta Indra Winata; Pascale Fung,,,wmt2019.txt
+7,2019,paper,JUMT at WMT2019 News Translation Task: A Hybrid Approach to Machine Translation for Lithuanian to English,Sainik Kumar Mahata; Avishek Garain; Adityar Rayala; Dipankar Das; Sivaji Bandyopadhyay,,,wmt2019.txt
+7,2019,paper,Johns Hopkins University Submission for WMT News Translation Task,Kelly Marchisio; Yash Kumar Lal; Philipp Koehn,,,wmt2019.txt
+7,2019,paper,NICT’s Unsupervised Neural and Statistical Machine Translation Systems for the WMT19 News Translation Task,Benjamin Marie; Haipeng Sun; Rui Wang; Kehai Chen; Atsushi Fujita; Masao Utiyama; Eiichiro Sumita,,,wmt2019.txt
+7,2019,paper,PROMT Systems for WMT 2019 Shared Translation Task,Alexander Molchanov,,,wmt2019.txt
+7,2019,paper,JU-Saarland Submission to the WMT2019 English–Gujarati Translation Shared Task,Riktim Mondal; Shankha Raj Nayek; Aditya Chowdhury; Santanu Pal; Sudip Kumar Naskar; Josef van Genabith,,,wmt2019.txt
+7,2019,paper,Facebook FAIR’s WMT19 News Translation Task Submission,Nathan Ng; Kyra Yee; Alexei Baevski; Myle Ott; Michael Auli; Sergey Edunov,,,wmt2019.txt
+7,2019,paper,eTranslation’s Submissions to the WMT 2019 News Translation Task,Csaba Oravecz; Katina Bontcheva; Adrien Lardilleux; László Tihanyi; Andreas Eisele,,,wmt2019.txt
+7,2019,paper,Tilde’s Machine Translation Systems for WMT 2019,Marcis Pinnis; Rihards Krišlauks; Matīss Rikters,,,wmt2019.txt
+7,2019,paper,Apertium-fin-eng–Rule-based Shallow Machine Translation for WMT 2019 Shared Task,Tommi A Pirinen,,,wmt2019.txt
+7,2019,paper,English-Czech Systems in WMT19: Document-Level Transformer,Martin Popel; Dominik Macháček; Michal Auersperger; Ondřej Bojar; Pavel Pecina,,,wmt2019.txt
+7,2019,paper,The RWTH Aachen University Machine Translation Systems for WMT 2019,Jan Rosendahl; Christian Herold; Yunsu Kim; Miguel Graça; Weiyue Wang; Parnia Bahar; Yingbo Gao; Hermann Ney,,,wmt2019.txt
+7,2019,paper,The Universitat d’Alacant Submissions to the English-to-Kazakh News Translation Task at WMT 2019,Víctor M. Sánchez-Cartagena; Juan Antonio Pérez-Ortiz; Felipe Sánchez-Martínez,,,wmt2019.txt
+7,2019,paper,CUED@WMT19:EWC&LMs,Felix Stahlberg; Danielle Saunders; Adrià de Gispert; William Byrne,,,wmt2019.txt
+7,2019,paper,Baidu Neural Machine Translation Systems for WMT19,Meng Sun; Bojian Jiang; Hao Xiong; Zhongjun He; Hua Wu; Haifeng Wang,,,wmt2019.txt
+7,2019,paper,University of Tartu’s Multilingual Multi-domain WMT19 News Translation Shared Task Submission,Andre Tättar; Elizaveta Korotkova; Mark Fishel,,,wmt2019.txt
+7,2019,paper,Neural Machine Translation for English–Kazakh with Morphological Segmentation and Synthetic Data,Antonio Toral; Lukas Edman; Galiya Yeshmagambetova; Jennifer Spenader,,,wmt2019.txt
+7,2019,paper,The LMU Munich Unsupervised Machine Translation System for WMT19,Dario Stojanovski; Viktor Hangya; Matthias Huck; Alexander Fraser,,,wmt2019.txt
+7,2019,paper,Combining Local and Document-Level Context: The LMU Munich Neural Machine Translation System at WMT19,Dario Stojanovski; Alexander Fraser,,,wmt2019.txt
+7,2019,paper,IITP-MT System for Gujarati-English News Translation Task at WMT 2019,Sukanta Sen; Kamal Kumar Gupta; Asif Ekbal; Pushpak Bhattacharyya,,,wmt2019.txt
+7,2019,paper,The University of Helsinki Submissions to the WMT19 News Translation Task,Aarne Talman; Umut Sulubacak; Raúl Vázquez; Yves Scherrer; Sami Virpioja; Alessandro Raganato; Arvi Hurskainen; Jörg Tiedemann,,,wmt2019.txt
+7,2019,paper,Microsoft Research Asia’s Systems for WMT19,Yingce Xia; Xu Tan; Fei Tian; Fei Gao; Di He; Weicong Chen; Yang Fan; Linyuan Gong; Yichong Leng; Renqian Luo; Yiren Wang; Lijun Wu; Jinhua Zhu; Tao Qin; Tie-Yan Liu,,,wmt2019.txt
+7,2019,paper,The En-Ru Two-way Integrated Machine Translation System Based on Transformer,Doron Yu,,,wmt2019.txt
+7,2019,paper,DFKI-NMT Submission to the WMT19 News Translation Task,Jingyi Zhang; Josef van Genabith,,,wmt2019.txt
+7,2019,paper,Linguistic Evaluation of German-English Machine Translation Using a Test Suite,Eleftherios Avramidis; Vivien Macketanz; Ursula Strohriegel; Hans Uszkoreit,,,wmt2019.txt
+7,2019,paper,A Test Suite and Manual Evaluation of Document-Level NMT at WMT19,Kateřina Rysová; Magdaléna Rysová; Tomáš Musil; Lucie Poláková; Ondřej Bojar,,,wmt2019.txt
+7,2019,paper,Evaluating Conjunction Disambiguation on English-to-German and French-to-German WMT 2019 Translation Hypotheses,Maja Popović,,,wmt2019.txt
+7,2019,paper,The MuCoW Test Suite at WMT 2019: Automatically Harvested Multilingual Contrastive Word Sense Disambiguation Test Sets for Machine Translation,Alessandro Raganato; Yves Scherrer; Jörg Tiedemann,,,wmt2019.txt
+7,2019,paper,SAO WMT19 Test Suite: Machine Translation of Audit Reports,Tereza Vojtěchová; Michal Novák; Miloš Klouček; Ondřej Bojar,,,wmt2019.txt
+7,2019,paper,WMDO: Fluency-based Word Mover’s Distance for Machine Translation Evaluation,Julian Chow; Lucia Specia; Pranava Madhyastha,,,wmt2019.txt
+7,2019,paper,Meteor++ 2.0: Adopt Syntactic Level Paraphrase Knowledge into Machine Translation Evaluation,Yinuo Guo; Junfeng Hu,,,wmt2019.txt
+7,2019,paper,YiSi - a Unified Semantic MT Quality Evaluation and Estimation Metric for Languages with Different Levels of Available Resources,Chi-kiu Lo,,,wmt2019.txt
+7,2019,paper,EED: Extended Edit Distance Measure for Machine Translation,Peter Stanchev; Weiyue Wang; Hermann Ney,,,wmt2019.txt
+7,2019,paper,Filtering Pseudo-References by Paraphrasing for Automatic Evaluation of Machine Translation,Ryoma Yoshimura; Hiroki Shimanaka; Yukio Matsumura; Hayahide Yamagishi; Mamoru Komachi,,,wmt2019.txt
+7,2019,paper,Naver Labs Europe’s Systems for the WMT19 Machine Translation Robustness Task,Alexandre Berard; Ioan Calapodescu; Claude Roux,,,wmt2019.txt
+7,2019,paper,NICT’s Supervised Neural Machine Translation Systems for the WMT19 Translation Robustness Task,Raj Dabre; Eiichiro Sumita,,,wmt2019.txt
+7,2019,paper,System Description: The Submission of FOKUS to the WMT 19 Robustness Task,Cristian Grozea,,,wmt2019.txt
+7,2019,paper,CUNI System for the WMT19 Robustness Task,Jindřich Helcl; Jindřich Libovický; Martin Popel,,,wmt2019.txt
+7,2019,paper,NTT’s Machine Translation Systems for WMT19 Robustness Task,Soichiro Murakami; Makoto Morishita; Tsutomu Hirao; Masaaki Nagata,,,wmt2019.txt
+7,2019,paper,JHU 2019 Robustness Task System Description,Matt Post; Kevin Duh,,,wmt2019.txt
+7,2019,paper,Robust Machine Translation with Domain Sensitive Pseudo-Sources: Baidu-OSU WMT19 MT Robustness Shared Task System Report,Renjie Zheng; Hairong Liu; Mingbo Ma; Baigong Zheng; Liang Huang,,,wmt2019.txt
+7,2019,paper,Improving Robustness of Neural Machine Translation with Multi-task Learning,Shuyan Zhou; Xiangkai Zeng; Yingqi Zhou; Antonios Anastasopoulos; Graham Neubig,,,wmt2019.txt
+7,2019,paper,Findings of the WMT 2019 Shared Tasks on Quality Estimation,Erick Fonseca; Lisa Yankovskaya; André F. T. Martins; Mark Fishel; Christian Federmann,,,wmt2019.txt
+7,2019,paper,Findings of the WMT 2019 Shared Task on Automatic Post-Editing,Rajen Chatterjee; Christian Federmann; Matteo Negri; Marco Turchi,,,wmt2019.txt
+7,2019,paper,Findings of the WMT 2019 Biomedical Translation Shared Task: Evaluation for MEDLINE Abstracts and Biomedical Terminologies,Rachel Bawden; Kevin Bretonnel Cohen; Cristian Grozea; Antonio Jimeno Yepes; Madeleine Kittner; Martin Krallinger; Nancy Mah; Aurélie Névéol; Mariana Neves; Felipe Soares; Amy Siu; Karin Verspoor; Maika Vicente Navarro,,,wmt2019.txt
+7,2019,paper,Findings of the WMT 2019 Shared Task on Parallel Corpus Filtering for Low-Resource Conditions,Philipp Koehn; Francisco Guzmán; Vishrav Chaudhary; Juan Pino,,,wmt2019.txt
+7,2019,paper,RTM Stacking Results for Machine Translation Performance Prediction,Ergun Biçici,,,wmt2019.txt
+7,2019,paper,Unbabel’s Participation in the WMT19 Translation Quality Estimation Shared Task,Fabio Kepler; Jonay Trénous; Marcos Treviso; Miguel Vera; António Góis; M. Amin Farajian; António V. Lopes; André F. T. Martins,,,wmt2019.txt
+7,2019,paper,QE BERT: Bilingual BERT Using Multi-task Learning for Neural Quality Estimation,Hyun Kim; Joon-Ho Lim; Hyun-Ki Kim; Seung-Hoon Na,,,wmt2019.txt
+7,2019,paper,MIPT System for World-Level Quality Estimation,Mikhail Mosyagin; Varvara Logacheva,,,wmt2019.txt
+7,2019,paper,NJU Submissions for the WMT19 Quality Estimation Shared Task,Hou Qi,,,wmt2019.txt
+7,2019,paper,Quality Estimation and Translation Metrics via Pre-trained Word and Sentence Embeddings,Lisa Yankovskaya; Andre Tättar; Mark Fishel,,,wmt2019.txt
+7,2019,paper,SOURCE: SOURce-Conditional Elmo-style Model for Machine Translation Quality Estimation,Junpei Zhou; Zhisong Zhang; Zecong Hu,,,wmt2019.txt
+7,2019,paper,Transformer-based Automatic Post-Editing Model with Joint Encoder and Multi-source Attention of Decoder,WonKee Lee; Jaehun Shin; Jong-Hyeok Lee,,,wmt2019.txt
+7,2019,paper,Unbabel’s Submission to the WMT2019 APE Shared Task: BERT-Based Encoder-Decoder for Automatic Post-Editing,António V. Lopes; M. Amin Farajian; Gonçalo M. Correia; Jonay Trénous; André F. T. Martins,,,wmt2019.txt
+7,2019,paper,USAAR-DFKI – The Transference Architecture for English–German Automatic Post-Editing,Santanu Pal; Hongfei Xu; Nico Herbig; Antonio Krüger; Josef van Genabith,,,wmt2019.txt
+7,2019,paper,APE through Neural and Statistical MT with Augmented Data. ADAPT/DCU Submission to the WMT 2019 APE Shared Task,Dimitar Shterionov; Joachim Wagner; Félix do Carmo,,,wmt2019.txt
+7,2019,paper,Effort-Aware Neural Automatic Post-Editing,Amirhossein Tebbifakhr; Matteo Negri; Marco Turchi,,,wmt2019.txt
+7,2019,paper,UdS Submission for the WMT 19 Automatic Post-Editing Task,Hongfei Xu; Qiuhui Liu; Josef van Genabith,,,wmt2019.txt
+7,2019,paper,Terminology-Aware Segmentation and Domain Feature for the WMT19 Biomedical Translation Task,Casimiro Pio Carrino; Bardia Rafieian; Marta R. Costa-jussà; José A. R. Fonollosa,,,wmt2019.txt
+7,2019,paper,Exploring Transfer Learning and Domain Data Selection for the Biomedical Translation,Noor-e-Hira; Sadaf Abdul Rauf; Kiran Kiani; Ammara Zafar; Raheel Nawaz,,,wmt2019.txt
+7,2019,paper,Huawei’s NMT Systems for the WMT 2019 Biomedical Translation Task,Wei Peng; Jianfeng Liu; Liangyou Li; Qun Liu,,,wmt2019.txt
+7,2019,paper,UCAM Biomedical Translation at WMT19: Transfer Learning Multi-domain Ensembles,Danielle Saunders; Felix Stahlberg; William Byrne,,,wmt2019.txt
+7,2019,paper,BSC Participation in the WMT Translation of Biomedical Abstracts,Felipe Soares; Martin Krallinger,,,wmt2019.txt
+7,2019,paper,The MLLP-UPV Spanish-Portuguese and Portuguese-Spanish Machine Translation Systems for WMT19 Similar Language Translation Task,Pau Baquero-Arnal; Javier Iranzo-Sánchez; Jorge Civera; Alfons Juan,,,wmt2019.txt
+7,2019,paper,The TALP-UPC System for the WMT Similar Language Task: Statistical vs Neural Machine Translation,Magdalena Biesialska; Lluis Guardia; Marta R. Costa-jussà,,,wmt2019.txt
+7,2019,paper,Machine Translation from an Intercomprehension Perspective,Yu Chen; Tania Avgustinova,,,wmt2019.txt
+7,2019,paper,Utilizing Monolingual Data in NMT for Similar Languages: Submission to Similar Language Translation Task,Jyotsana Khatri; Pushpak Bhattacharyya,,,wmt2019.txt
+7,2019,paper,Neural Machine Translation: Hindi-Nepali,Sahinur Rahman Laskar; Partha Pakray; Sivaji Bandyopadhyay,,,wmt2019.txt
+7,2019,paper,NICT’s Machine Translation Systems for the WMT19 Similar Language Translation Task,Benjamin Marie; Raj Dabre; Atsushi Fujita,,,wmt2019.txt
+7,2019,paper,Panlingua-KMI MT System for Similar Language Translation Task at WMT 2019,Atul Kr. Ojha; Ritesh Kumar; Akanksha Bansal; Priya Rani,,,wmt2019.txt
+7,2019,paper,UDS–DFKI Submission to the WMT2019 Czech–Polish Similar Language Translation Shared Task,Santanu Pal; Marcos Zampieri; Josef van Genabith,,,wmt2019.txt
+7,2019,paper,Neural Machine Translation of Low-Resource and Similar Languages with Backtranslation,Michael Przystupa; Muhammad Abdul-Mageed,,,wmt2019.txt
+7,2019,paper,The University of Helsinki Submissions to the WMT19 Similar Language Translation Task,Yves Scherrer; Raúl Vázquez; Sami Virpioja,,,wmt2019.txt
+7,2019,paper,Dual Monolingual Cross-Entropy Delta Filtering of Noisy Parallel Data,Amittai Axelrod; Anish Kumar; Steve Sloto,,,wmt2019.txt
+7,2019,paper,NRC Parallel Corpus Filtering System for WMT 2019,Gabriel Bernier-Colborne; Chi-kiu Lo,,,wmt2019.txt
+7,2019,paper,Low-Resource Corpus Filtering Using Multilingual Sentence Embeddings,Vishrav Chaudhary; Yuqing Tang; Francisco Guzmán; Holger Schwenk; Philipp Koehn,,,wmt2019.txt
+7,2019,paper,Quality and Coverage: The AFRL Submission to the WMT19 Parallel Corpus Filtering for Low-Resource Conditions Task,Grant Erdmann; Jeremy Gwinnup,,,wmt2019.txt
+7,2019,paper,Webinterpret Submission to the WMT2019 Shared Task on Parallel Corpus Filtering,Jesús González-Rubio,,,wmt2019.txt
+7,2019,paper,Noisy Parallel Corpus Filtering through Projected Word Embeddings,Murathan Kurfalı; Robert Östling,,,wmt2019.txt
+7,2019,paper,Filtering of Noisy Parallel Corpora Based on Hypothesis Generation,Zuzanna Parcheta; Germán Sanchis-Trilles; Francisco Casacuberta,,,wmt2019.txt
+7,2019,paper,Parallel Corpus Filtering Based on Fuzzy String Matching,Sukanta Sen; Asif Ekbal; Pushpak Bhattacharyya,,,wmt2019.txt
+7,2019,paper,The University of Helsinki Submission to the WMT19 Parallel Corpus Filtering Task,Raúl Vázquez; Umut Sulubacak; Jörg Tiedemann,,,wmt2019.txt
+7,2019,session,Organizers,,,,wmt2019.txt
+7,2019,talk,Organizing committee,Ondřej Bojar (organizer); Rajen Chatterjee (organizer); Christian Federmann (organizer); Mark Fishel (organizer); Yvette Graham (organizer); Barry Haddow (organizer); Matthias Huck (organizer); Antonio Jimeno Yepes (organizer); Philipp Koehn (organizer); André F. T. Martins (organizer); Christof Monz (organizer); Matteo Negri (organizer); Aurélie Névéol (organizer); Mariana Neves (organizer); Matt Post (organizer); Marco Turchi (organizer); Karin Verspoor (organizer),Organizers,,wmt2019.txt

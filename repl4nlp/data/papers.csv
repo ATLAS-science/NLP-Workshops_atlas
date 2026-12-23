@@ -1,0 +1,267 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Explaining Predictions of Non-Linear Classifiers in NLP,Leila Arras; Franziska Horn; Grégoire Montavon; Klaus-Robert Müller; Wojciech Samek,,,repl4nlp2016.txt
+1,2016,paper,Joint Learning of Sentence Embeddings for Relevance and Entailment,Petr Baudiš; Silvestr Stanko; Jan Šedivý,,,repl4nlp2016.txt
+1,2016,paper,A Joint Model for Word Embedding and Word Morphology,Kris Cao; Marek Rei,,,repl4nlp2016.txt
+1,2016,paper,On the Compositionality and Semantic Interpretation of English Noun Compounds,Corina Dima,,,repl4nlp2016.txt
+1,2016,paper,Functional Distributional Semantics,Guy Emerson; Ann Copestake,,,repl4nlp2016.txt
+1,2016,paper,Assisting Discussion Forum Users using Deep Recurrent Neural Networks,Jacob Hagstedt P Suorra; Olof Mogren,,,repl4nlp2016.txt
+1,2016,paper,Adjusting Word Embeddings with Semantic Intensity Orders,Joo-Kyung Kim; Marie-Catherine de Marneffe; Eric Fosler-Lussier,,,repl4nlp2016.txt
+1,2016,paper,Towards Abstraction from Extraction: Multiple Timescale Gated Recurrent Unit for Summarization,Minsoo Kim; Dennis Singh Moirangthem; Minho Lee,,,repl4nlp2016.txt
+1,2016,paper,An Empirical Evaluation of doc2vec with Practical Insights into Document Embedding Generation,Jey Han Lau; Timothy Baldwin,,,repl4nlp2016.txt
+1,2016,paper,Quantifying the Vanishing Gradient and Long Distance Dependency Problem in Recursive Neural Networks and Recursive LSTMs,Phong Le; Willem Zuidema,,,repl4nlp2016.txt
+1,2016,paper,LSTM-Based Mixture-of-Experts for Knowledge-Aware Dialogues,Phong Le; Marc Dymetman; Jean-Michel Renders,,,repl4nlp2016.txt
+1,2016,paper,Mapping Unseen Words to Task-Trained Embedding Spaces,Pranava Swaroop Madhyastha; Mohit Bansal; Kevin Gimpel; Karen Livescu,,,repl4nlp2016.txt
+1,2016,paper,Multilingual Modal Sense Classification using a Convolutional Neural Network,Ana Marasović; Anette Frank,,,repl4nlp2016.txt
+1,2016,paper,Towards cross-lingual distributed representations without parallel text trained with adversarial autoencoders,Antonio Valerio Miceli Barone,,,repl4nlp2016.txt
+1,2016,paper,Decomposing Bilexical Dependencies into Semantic and Syntactic Vectors,Jeff Mitchell,,,repl4nlp2016.txt
+1,2016,paper,Learning Semantic Relatedness in Community Question Answering Using Neural Models,Henry Nassif; Mitra Mohtarami; James Glass,,,repl4nlp2016.txt
+1,2016,paper,Learning Text Similarity with Siamese Recurrent Networks,Paul Neculoiu; Maarten Versteegh; Mihai Rotaru,,,repl4nlp2016.txt
+1,2016,paper,A Two-stage Approach for Extending Event Detection to New Types via Neural Networks,Thien Huu Nguyen; Lisheng Fu; Kyunghyun Cho; Ralph Grishman,,,repl4nlp2016.txt
+1,2016,paper,Parameterized context windows in Random Indexing,Tobias Norlund; David Nilsson; Magnus Sahlgren,,,repl4nlp2016.txt
+1,2016,paper,Making Sense of Word Embeddings,Maria Pelevina; Nikolay Arefiev; Chris Biemann; Alexander Panchenko,,,repl4nlp2016.txt
+1,2016,paper,Pair Distance Distribution: A Model of Semantic Representation,Yonatan Ramni; Oded Maimon; Evgeni Khmelnitsky,,,repl4nlp2016.txt
+1,2016,paper,Measuring Semantic Similarity of Words Using Concept Networks,Gábor Recski; Eszter Iklódi; Katalin Pajkossy; András Kornai,,,repl4nlp2016.txt
+1,2016,paper,Using Embedding Masks for Word Categorization,Stefan Ruseti; Traian Rebedea; Stefan Trausan-Matu,,,repl4nlp2016.txt
+1,2016,paper,Sparsifying Word Representations for Deep Unordered Sentence Modeling,Prasanna Sattigeri; Jayaraman J. Thiagarajan,,,repl4nlp2016.txt
+1,2016,paper,Why “Blow Out”? A Structural Analysis of the Movie Dialog Dataset,Richard Searle; Megan Bingham-Walker,,,repl4nlp2016.txt
+1,2016,paper,Learning Word Importance with the Neural Bag-of-Words Model,Imran Sheikh; Irina Illina; Dominique Fohr; Georges Linarès,,,repl4nlp2016.txt
+1,2016,paper,A Vector Model for Type-Theoretical Semantics,Konstantin Sokolov,,,repl4nlp2016.txt
+1,2016,paper,Towards Generalizable Sentence Embeddings,Eleni Triantafillou; Jamie Ryan Kiros; Raquel Urtasun; Richard Zemel,,,repl4nlp2016.txt
+1,2016,paper,Domain Adaptation for Neural Networks by Parameter Augmentation,Yusuke Watanabe; Kazuma Hashimoto; Yoshimasa Tsuruoka,,,repl4nlp2016.txt
+1,2016,paper,Neural Associative Memory for Dual-Sequence Modeling,Dirk Weissenborn,,,repl4nlp2016.txt
+1,2016,session,Organizers,,,,repl4nlp2016.txt
+1,2016,talk,Organizing committee,Phil Blunsom (organizer); Kyunghyun Cho (organizer); Shay Cohen (organizer); Edward Grefenstette (organizer); Karl Moritz Hermann (organizer); Laura Rimell (organizer); Jason Weston (organizer); Scott Wen-tau Yih (organizer),Organizers,,repl4nlp2016.txt
+2,2017,paper,Sense Contextualization in a Dependency-Based Compositional Distributional Model,Pablo Gamallo,,,repl4nlp2017.txt
+2,2017,paper,Context encoders as a simple but powerful extension of word2vec,Franziska Horn,,,repl4nlp2017.txt
+2,2017,paper,Machine Comprehension by Text-to-Text Neural Question Generation,Xingdi Yuan; Tong Wang; Caglar Gulcehre; Alessandro Sordoni; Philip Bachman; Saizheng Zhang; Sandeep Subramanian; Adam Trischler,,,repl4nlp2017.txt
+2,2017,paper,Emergent Predication Structure in Hidden State Vectors of Neural Readers,Hai Wang; Takeshi Onishi; Kevin Gimpel; David McAllester,,,repl4nlp2017.txt
+2,2017,paper,Towards Harnessing Memory Networks for Coreference Resolution,Joe Cheri Ross; Pushpak Bhattacharyya,,,repl4nlp2017.txt
+2,2017,paper,Combining Word-Level and Character-Level Representations for Relation Classification of Informal Text,Dongyun Liang; Weiran Xu; Yinge Zhao,,,repl4nlp2017.txt
+2,2017,paper,Transfer Learning for Neural Semantic Parsing,Xing Fan; Emilio Monti; Lambert Mathias; Markus Dreyer,,,repl4nlp2017.txt
+2,2017,paper,Modeling Large-Scale Structured Relationships with Shared Memory for Knowledge Base Completion,Yelong Shen; Po-Sen Huang; Ming-Wei Chang; Jianfeng Gao,,,repl4nlp2017.txt
+2,2017,paper,Knowledge Base Completion: Baselines Strike Back,Rudolf Kadlec; Ondrej Bajgar; Jan Kleindienst,,,repl4nlp2017.txt
+2,2017,paper,Sequential Attention: A Context-Aware Alignment Function for Machine Reading,Sebastian Brarda; Philip Yeres; Samuel R. Bowman,,,repl4nlp2017.txt
+2,2017,paper,Semantic Vector Encoding and Similarity Search Using Fulltext Search Engines,Jan Rygl; Jan Pomikálek; Radim Řehůřek; Michal Růžička; Vít Novotný; Petr Sojka,,,repl4nlp2017.txt
+2,2017,paper,Multi-task Domain Adaptation for Sequence Tagging,Nanyun Peng; Mark Dredze,,,repl4nlp2017.txt
+2,2017,paper,Beyond Bilingual: Multi-sense Word Embeddings using Multilingual Context,Shyam Upadhyay; Kai-Wei Chang; Matt Taddy; Adam Kalai; James Zou,,,repl4nlp2017.txt
+2,2017,paper,DocTag2Vec: An Embedding Based Multi-label Learning Approach for Document Tagging,Sheng Chen; Akshay Soni; Aasish Pappu; Yashar Mehdad,,,repl4nlp2017.txt
+2,2017,paper,Binary Paragraph Vectors,Karol Grzegorczyk; Marcin Kurdziel,,,repl4nlp2017.txt
+2,2017,paper,Representing Compositionality based on Multiple Timescales Gated Recurrent Neural Networks with Adaptive Temporal Hierarchy for Character-Level Language Models,Dennis Singh Moirangthem; Jegyung Son; Minho Lee,,,repl4nlp2017.txt
+2,2017,paper,Learning Bilingual Projections of Embeddings for Vocabulary Expansion in Machine Translation,Pranava Swaroop Madhyastha; Cristina España-Bonet,,,repl4nlp2017.txt
+2,2017,paper,Prediction of Frame-to-Frame Relations in the FrameNet Hierarchy with Frame Embeddings,Teresa Botschen; Hatem Mousselly-Sergieh; Iryna Gurevych,,,repl4nlp2017.txt
+2,2017,paper,Learning Joint Multilingual Sentence Representations with Neural Machine Translation,Holger Schwenk; Matthijs Douze,,,repl4nlp2017.txt
+2,2017,paper,Transfer Learning for Speech Recognition on a Budget,Julius Kunze; Louis Kirsch; Ilia Kurenkov; Andreas Krug; Jens Johannsmeier; Sebastian Stober,,,repl4nlp2017.txt
+2,2017,paper,Gradual Learning of Matrix-Space Models of Language for Sentiment Analysis,Shima Asaadi; Sebastian Rudolph,,,repl4nlp2017.txt
+2,2017,paper,Improving Language Modeling using Densely Connected Recurrent Neural Networks,Fréderic Godin; Joni Dambre; Wesley De Neve,,,repl4nlp2017.txt
+2,2017,paper,NewsQA: A Machine Comprehension Dataset,Adam Trischler; Tong Wang; Xingdi Yuan; Justin Harris; Alessandro Sordoni; Philip Bachman; Kaheer Suleman,,,repl4nlp2017.txt
+2,2017,paper,Intrinsic and Extrinsic Evaluation of Spatiotemporal Text Representations in Twitter Streams,Lawrence Phillips; Kyle Shaffer; Dustin Arendt; Nathan Hodas; Svitlana Volkova,,,repl4nlp2017.txt
+2,2017,paper,Rethinking Skip-thought: A Neighborhood based Approach,Shuai Tang; Hailin Jin; Chen Fang; Zhaowen Wang; Virginia de Sa,,,repl4nlp2017.txt
+2,2017,paper,A Frame Tracking Model for Memory-Enhanced Dialogue Systems,Hannes Schulz; Jeremie Zumer; Layla El Asri; Shikhar Sharma,,,repl4nlp2017.txt
+2,2017,paper,"Plan, Attend, Generate: Character-Level Neural Machine Translation with Planning",Caglar Gulcehre; Francis Dutil; Adam Trischler; Yoshua Bengio,,,repl4nlp2017.txt
+2,2017,paper,Does the Geometry of Word Embeddings Help Document Classification? A Case Study on Persistent Homology-Based Representations,Paul Michel; Abhilasha Ravichander; Shruti Rijhwani,,,repl4nlp2017.txt
+2,2017,paper,Adversarial Generation of Natural Language,Sandeep Subramanian; Sai Rajeswar; Francis Dutil; Chris Pal; Aaron Courville,,,repl4nlp2017.txt
+2,2017,paper,Deep Active Learning for Named Entity Recognition,Yanyao Shen; Hyokun Yun; Zachary Lipton; Yakov Kronrod; Animashree Anandkumar,,,repl4nlp2017.txt
+2,2017,paper,Learning when to skim and when to read,Alexander Johansen; Richard Socher,,,repl4nlp2017.txt
+2,2017,paper,Learning to Embed Words in Context for Syntactic Tasks,Lifu Tu; Kevin Gimpel; Karen Livescu,,,repl4nlp2017.txt
+2,2017,session,Organizers,,,,repl4nlp2017.txt
+2,2017,talk,Organizing committee,Phil Blunsom (organizer); Antoine Bordes (organizer); Kyunghyun Cho (organizer); Shay Cohen (organizer); Chris Dyer (organizer); Edward Grefenstette (organizer); Karl Moritz Hermann (organizer); Laura Rimell (organizer); Jason Weston (organizer); Scott Wen-tau Yih (organizer),Organizers,,repl4nlp2017.txt
+3,2018,paper,Corpus Specificity in LSA and Word2vec: The Role of Out-of-Domain Documents,Edgar Altszyler; Mariano Sigman; Diego Fernández Slezak,,,repl4nlp2018.txt
+3,2018,paper,Hierarchical Convolutional Attention Networks for Text Classification,Shang Gao; Arvind Ramanathan; Georgia Tourassi,,,repl4nlp2018.txt
+3,2018,paper,Extrofitting: Enriching Word Representation and its Vector Space with Semantic Lexicons,Hwiyeol Jo; Stanley Jungkyu Choi,,,repl4nlp2018.txt
+3,2018,paper,Chat Discrimination for Intelligent Conversational Agents with a Hybrid CNN-LMTGRU Network,Dennis Singh Moirangthem; Minho Lee,,,repl4nlp2018.txt
+3,2018,paper,Text Completion using Context-Integrated Dependency Parsing,Amr Rekaby Salama; Özge Alaçam; Wolfgang Menzel,,,repl4nlp2018.txt
+3,2018,paper,Quantum-Inspired Complex Word Embedding,Qiuchi Li; Sagar Uprety; Benyou Wang; Dawei Song,,,repl4nlp2018.txt
+3,2018,paper,Natural Language Inference with Definition Embedding Considering Context On the Fly,Kosuke Nishida; Kyosuke Nishida; Hisako Asano; Junji Tomita,,,repl4nlp2018.txt
+3,2018,paper,Comparison of Representations of Named Entities for Document Classification,Lidia Pivovarova; Roman Yangarber,,,repl4nlp2018.txt
+3,2018,paper,Speeding up Context-based Sentence Representation Learning with Non-autoregressive Convolutional Decoding,Shuai Tang; Hailin Jin; Chen Fang; Zhaowen Wang; Virginia de Sa,,,repl4nlp2018.txt
+3,2018,paper,Connecting Supervised and Unsupervised Sentence Embeddings,Gil Levi,,,repl4nlp2018.txt
+3,2018,paper,A Hybrid Learning Scheme for Chinese Word Embedding,Wenfan Chen; Weiguo Sheng,,,repl4nlp2018.txt
+3,2018,paper,Unsupervised Random Walk Sentence Embeddings: A Strong but Simple Baseline,Kawin Ethayarajh,,,repl4nlp2018.txt
+3,2018,paper,Evaluating Word Embeddings in Multi-label Classification Using Fine-Grained Name Typing,Yadollah Yaghoobzadeh; Katharina Kann; Hinrich Schuetze,,,repl4nlp2018.txt
+3,2018,paper,Exploiting Common Characters in Chinese and Japanese to Learn Cross-Lingual Word Embeddings via Matrix Factorization,Jilei Wang; Shiying Luo; Weiyan Shi; Tao Dai; Shu-Tao Xia,,,repl4nlp2018.txt
+3,2018,paper,WordNet Embeddings,Chakaveh Saedi; António Branco; João António Rodrigues; João Silva,,,repl4nlp2018.txt
+3,2018,paper,Knowledge Graph Embedding with Numeric Attributes of Entities,Yanrong Wu; Zhichun Wang,,,repl4nlp2018.txt
+3,2018,paper,Injecting Lexical Contrast into Word Vectors by Guiding Vector Space Specialisation,Ivan Vulić,,,repl4nlp2018.txt
+3,2018,paper,Characters or Morphemes: How to Represent Words?,Ahmet Üstün; Murathan Kurfalı; Burcu Can,,,repl4nlp2018.txt
+3,2018,paper,Learning Hierarchical Structures On-The-Fly with a Recurrent-Recursive Model for Sequences,Athul Paul Jacob; Zhouhan Lin; Alessandro Sordoni; Yoshua Bengio,,,repl4nlp2018.txt
+3,2018,paper,Limitations of Cross-Lingual Learning from Image Search,Mareike Hartmann; Anders Søgaard,,,repl4nlp2018.txt
+3,2018,paper,Learning Semantic Textual Similarity from Conversations,Yinfei Yang; Steve Yuan; Daniel Cer; Sheng-yi Kong; Noah Constant; Petr Pilar; Heming Ge; Yun-Hsuan Sung; Brian Strope; Ray Kurzweil,,,repl4nlp2018.txt
+3,2018,paper,Multilingual Seq2seq Training with Similarity Loss for Cross-Lingual Document Classification,Katherine Yu; Haoran Li; Barlas Oguz,,,repl4nlp2018.txt
+3,2018,paper,LSTMs Exploit Linguistic Attributes of Data,Nelson F. Liu; Omer Levy; Roy Schwartz; Chenhao Tan; Noah A. Smith,,,repl4nlp2018.txt
+3,2018,paper,Learning Distributional Token Representations from Visual Features,Samuel Broscheit,,,repl4nlp2018.txt
+3,2018,paper,Jointly Embedding Entities and Text with Distant Supervision,Denis Newman-Griffis; Albert M Lai; Eric Fosler-Lussier,,,repl4nlp2018.txt
+3,2018,paper,A Sequence-to-Sequence Model for Semantic Role Labeling,Angel Daza; Anette Frank,,,repl4nlp2018.txt
+3,2018,paper,Predicting Concreteness and Imageability of Words Within and Across Languages via Word Embeddings,Nikola Ljubešić; Darja Fišer; Anita Peti-Stantić,,,repl4nlp2018.txt
+3,2018,session,Organizers,,,,repl4nlp2018.txt
+3,2018,talk,Organizing committee,Isabelle Augenstein (organizer); Kris Cao (organizer); He He (organizer); Felix Hill (organizer); Spandana Gella (organizer); Jamie Ryan Kiros (organizer); Hongyuan Mei (organizer); Dipendra Misra (organizer),Organizers,,repl4nlp2018.txt
+4,2019,paper,Deep Generalized Canonical Correlation Analysis,Adrian Benton; Huda Khayrallah; Biman Gujral; Dee Ann Reisinger; Sheng Zhang; Raman Arora,,,repl4nlp2019.txt
+4,2019,paper,To Tune or Not to Tune? Adapting Pretrained Representations to Diverse Tasks,Matthew E. Peters; Sebastian Ruder; Noah A. Smith,,,repl4nlp2019.txt
+4,2019,paper,Generative Adversarial Networks for Text Using Word2vec Intermediaries,Akshay Budhkar; Krishnapriya Vishnubhotla; Safwan Hossain; Frank Rudzicz,,,repl4nlp2019.txt
+4,2019,paper,An Evaluation of Language-Agnostic Inner-Attention-Based Representations in Machine Translation,Alessandro Raganato; Raúl Vázquez; Mathias Creutz; Jörg Tiedemann,,,repl4nlp2019.txt
+4,2019,paper,Multilingual NMT with a Language-Independent Attention Bridge,Raúl Vázquez; Alessandro Raganato; Jörg Tiedemann; Mathias Creutz,,,repl4nlp2019.txt
+4,2019,paper,Efficient Language Modeling with Automatic Relevance Determination in Recurrent Neural Networks,Maxim Kodryan; Artem Grachev; Dmitry Ignatov; Dmitry Vetrov,,,repl4nlp2019.txt
+4,2019,paper,MoRTy: Unsupervised Learning of Task-specialized Word Embeddings by Autoencoding,Nils Rethmeier; Barbara Plank,,,repl4nlp2019.txt
+4,2019,paper,Pitfalls in the Evaluation of Sentence Embeddings,Steffen Eger; Andreas Rücklé; Iryna Gurevych,,,repl4nlp2019.txt
+4,2019,paper,Learning Bilingual Sentence Embeddings via Autoencoding and Computing Similarities with a Multilayer Perceptron,Yunsu Kim; Hendrik Rosendahl; Nick Rossenbach; Jan Rosendahl; Shahram Khadivi; Hermann Ney,,,repl4nlp2019.txt
+4,2019,paper,Specializing Distributional Vectors of All Words for Lexical Entailment,Aishwarya Kamath; Jonas Pfeiffer; Edoardo Maria Ponti; Goran Glavaš; Ivan Vulić,,,repl4nlp2019.txt
+4,2019,paper,Composing Noun Phrase Vector Representations,Aikaterini-Lida Kalouli; Valeria de Paiva; Richard Crouch,,,repl4nlp2019.txt
+4,2019,paper,Towards Robust Named Entity Recognition for Historic German,Stefan Schweter; Johannes Baiter,,,repl4nlp2019.txt
+4,2019,paper,On Evaluating Embedding Models for Knowledge Base Completion,Yanjie Wang; Daniel Ruffinelli; Rainer Gemulla; Samuel Broscheit; Christian Meilicke,,,repl4nlp2019.txt
+4,2019,paper,Constructive Type-Logical Supertagging With Self-Attention Networks,Konstantinos Kogkalidis; Michael Moortgat; Tejaswini Deoskar,,,repl4nlp2019.txt
+4,2019,paper,Auto-Encoding Variational Neural Machine Translation,Bryan Eikema; Wilker Aziz,,,repl4nlp2019.txt
+4,2019,paper,Learning Bilingual Word Embeddings Using Lexical Definitions,Weijia Shi; Muhao Chen; Yingtao Tian; Kai-Wei Chang,,,repl4nlp2019.txt
+4,2019,paper,An Empirical Study on Pre-trained Embeddings and Language Models for Bot Detection,Andres Garcia-Silva; Cristian Berrio; José Manuel Gómez-Pérez,,,repl4nlp2019.txt
+4,2019,paper,Probing Multilingual Sentence Representations With X-Probe,Vinit Ravishankar; Lilja Øvrelid; Erik Velldal,,,repl4nlp2019.txt
+4,2019,paper,Fine-Grained Entity Typing in Hyperbolic Space,Federico López; Benjamin Heinzerling; Michael Strube,,,repl4nlp2019.txt
+4,2019,paper,Learning Multilingual Meta-Embeddings for Code-Switching Named Entity Recognition,Genta Indra Winata; Zhaojiang Lin; Pascale Fung,,,repl4nlp2019.txt
+4,2019,paper,Investigating Sub-Word Embedding Strategies for the Morphologically Rich and Free Phrase-Order Hungarian,Bálint Döbrössy; Márton Makrai; Balázs Tarján; György Szaszák,,,repl4nlp2019.txt
+4,2019,paper,A Self-Training Approach for Short Text Clustering,Amir Hadifar; Lucas Sterckx; Thomas Demeester; Chris Develder,,,repl4nlp2019.txt
+4,2019,paper,Improving Word Embeddings Using Kernel PCA,Vishwani Gupta; Sven Giesselbach; Stefan Rüping; Christian Bauckhage,,,repl4nlp2019.txt
+4,2019,paper,Assessing Incrementality in Sequence-to-Sequence Models,Dennis Ulmer; Dieuwke Hupkes; Elia Bruni,,,repl4nlp2019.txt
+4,2019,paper,On Committee Representations of Adversarial Learning Models for Question-Answer Ranking,Sparsh Gupta; Vitor Carvalho,,,repl4nlp2019.txt
+4,2019,paper,Meta-Learning Improves Lifelong Relation Extraction,Abiola Obamuyide; Andreas Vlachos,,,repl4nlp2019.txt
+4,2019,paper,Best Practices for Learning Domain-Specific Cross-Lingual Embeddings,Lena Shakurova; Beata Nyari; Chao Li; Mihai Rotaru,,,repl4nlp2019.txt
+4,2019,paper,Effective Dimensionality Reduction for Word Embeddings,Vikas Raunak; Vivek Gupta; Florian Metze,,,repl4nlp2019.txt
+4,2019,paper,Learning Word Embeddings without Context Vectors,Alexey Zobnin; Evgenia Elistratova,,,repl4nlp2019.txt
+4,2019,paper,Learning Cross-Lingual Sentence Representations via a Multi-task Dual-Encoder Model,Muthu Chidambaram; Yinfei Yang; Daniel Cer; Steve Yuan; Yun-Hsuan Sung; Brian Strope; Ray Kurzweil,,,repl4nlp2019.txt
+4,2019,paper,Modality-based Factorization for Multimodal Fusion,Elham J. Barezi; Pascale Fung,,,repl4nlp2019.txt
+4,2019,paper,Leveraging Pre-Trained Embeddings for Welsh Taggers,Ignatius Ezeani; Scott Piao; Steven Neale; Paul Rayson; Dawn Knight,,,repl4nlp2019.txt
+4,2019,session,Organizers,,,,repl4nlp2019.txt
+4,2019,talk,Organizing committee,Isabelle Augenstein (organizer); Spandana Gella (organizer); Sebastian Ruder (organizer); Katharina Kann (organizer); Burcu Can (organizer); Johannes Welbl (organizer); Alexis Conneau (organizer); Xiang Ren (organizer); Marek Rei (organizer),Organizers,,repl4nlp2019.txt
+5,2020,paper,Zero-Resource Cross-Domain Named Entity Recognition,Zihan Liu; Genta Indra Winata; Pascale Fung,,,repl4nlp2020.txt
+5,2020,paper,Encodings of Source Syntax: Similarities in NMT Representations Across Target Languages,Tyler A. Chang; Anna Rafferty,,,repl4nlp2020.txt
+5,2020,paper,Learning Probabilistic Sentence Representations from Paraphrases,Mingda Chen; Kevin Gimpel,,,repl4nlp2020.txt
+5,2020,paper,Word Embeddings as Tuples of Feature Probabilities,Siddharth Bhat; Alok Debnath; Souvik Banerjee; Manish Shrivastava,,,repl4nlp2020.txt
+5,2020,paper,Compositionality and Capacity in Emergent Languages,Abhinav Gupta; Cinjon Resnick; Jakob Foerster; Andrew Dai; Kyunghyun Cho,,,repl4nlp2020.txt
+5,2020,paper,Learning Geometric Word Meta-Embeddings,Pratik Jawanpuria; Satya Dev N T V; Anoop Kunchukuttan; Bamdev Mishra,,,repl4nlp2020.txt
+5,2020,paper,Improving Bilingual Lexicon Induction with Unsupervised Post-Processing of Monolingual Word Vector Spaces,Ivan Vulić; Anna Korhonen; Goran Glavaš,,,repl4nlp2020.txt
+5,2020,paper,Adversarial Training for Commonsense Inference,Lis Pereira; Xiaodong Liu; Fei Cheng; Masayuki Asahara; Ichiro Kobayashi,,,repl4nlp2020.txt
+5,2020,paper,Evaluating Natural Alpha Embeddings on Intrinsic and Extrinsic Tasks,Riccardo Volpi; Luigi Malagò,,,repl4nlp2020.txt
+5,2020,paper,Exploring the Limits of Simple Learners in Knowledge Distillation for Document Classification with DocBERT,Ashutosh Adhikari; Achyudh Ram; Raphael Tang; William L. Hamilton; Jimmy Lin,,,repl4nlp2020.txt
+5,2020,paper,Joint Training with Semantic Role Labeling for Better Generalization in Natural Language Inference,Cemil Cengiz; Deniz Yuret,,,repl4nlp2020.txt
+5,2020,paper,A Metric Learning Approach to Misogyny Categorization,Juan Manuel Coria; Sahar Ghannay; Sophie Rosset; Hervé Bredin,,,repl4nlp2020.txt
+5,2020,paper,On the Choice of Auxiliary Languages for Improved Sequence Tagging,Lukas Lange; Heike Adel; Jannik Strötgen,,,repl4nlp2020.txt
+5,2020,paper,Adversarial Alignment of Multilingual Models for Extracting Temporal Expressions from Text,Lukas Lange; Anastasiia Iurshina; Heike Adel; Jannik Strötgen,,,repl4nlp2020.txt
+5,2020,paper,Contextual and Non-Contextual Word Embeddings: an in-depth Linguistic Investigation,Alessio Miaschi; Felice Dell’Orletta,,,repl4nlp2020.txt
+5,2020,paper,Are All Languages Created Equal in Multilingual BERT?,Shijie Wu; Mark Dredze,,,repl4nlp2020.txt
+5,2020,paper,Staying True to Your Word: (How) Can Attention Become Explanation?,Martin Tutek; Jan Snajder,,,repl4nlp2020.txt
+5,2020,paper,Compressing BERT: Studying the Effects of Weight Pruning on Transfer Learning,Mitchell Gordon; Kevin Duh; Nicholas Andrews,,,repl4nlp2020.txt
+5,2020,paper,On Dimensional Linguistic Properties of the Word Embedding Space,Vikas Raunak; Vaibhav Kumar; Vivek Gupta; Florian Metze,,,repl4nlp2020.txt
+5,2020,paper,A Cross-Task Analysis of Text Span Representations,Shubham Toshniwal; Haoyue Shi; Bowen Shi; Lingyu Gao; Karen Livescu; Kevin Gimpel,,,repl4nlp2020.txt
+5,2020,paper,Enhancing Transformer with Sememe Knowledge,Yuhui Zhang; Chenghao Yang; Zhengping Zhou; Zhiyuan Liu,,,repl4nlp2020.txt
+5,2020,paper,Evaluating Compositionality of Sentence Representation Models,Hanoz Bhathena; Angelica Willis; Nathan Dass,,,repl4nlp2020.txt
+5,2020,paper,Supertagging with CCG primitives,Aditya Bhargava; Gerald Penn,,,repl4nlp2020.txt
+5,2020,paper,What’s in a Name? Are BERT Named Entity Representations just as Good for any other Name?,Sriram Balasubramanian; Naman Jain; Gaurav Jindal; Abhijeet Awasthi; Sunita Sarawagi,,,repl4nlp2020.txt
+5,2020,session,Organizers,,,,repl4nlp2020.txt
+5,2020,talk,Organizing committee,Spandana Gella (organizer); Johannes Welbl (organizer); Marek Rei (organizer); Fabio Petroni (organizer); Patrick Lewis (organizer); Emma Strubell (organizer); Minjoon Seo (organizer); Hannaneh Hajishirzi (organizer),Organizers,,repl4nlp2020.txt
+6,2021,paper,Improving Cross-lingual Text Classification with Zero-shot Instance-Weighting,Irene Li; Prithviraj Sen; Huaiyu Zhu; Yunyao Li; Dragomir Radev,,,repl4nlp2021.txt
+6,2021,paper,Probing Multilingual Language Models for Discourse,Murathan Kurfalı; Robert Östling,,,repl4nlp2021.txt
+6,2021,paper,Comprehension Based Question Answering using Bloom’s Taxonomy,Pritish Sahu; Michael Cogswell; Ajay Divakaran; Sara Rutherford-Quach,,,repl4nlp2021.txt
+6,2021,paper,Larger-Scale Transformers for Multilingual Masked Language Modeling,Naman Goyal; Jingfei Du; Myle Ott; Giri Anantharaman; Alexis Conneau,,,repl4nlp2021.txt
+6,2021,paper,Learning Sparse Sentence Encoding without Supervision: An Exploration of Sparsity in Variational Autoencoders,Victor Prokhorov; Yingzhen Li; Ehsan Shareghi; Nigel Collier,,,repl4nlp2021.txt
+6,2021,paper,Temporal-aware Language Representation Learning From Crowdsourced Labels,Yang Hao; Xiao Zhai; Wenbiao Ding; Zitao Liu,,,repl4nlp2021.txt
+6,2021,paper,Structure-aware Sentence Encoder in Bert-Based Siamese Network,Qiwei Peng; David Weir; Julie Weeds,,,repl4nlp2021.txt
+6,2021,paper,Preserving Cross-Linguality of Pre-trained Models via Continual Learning,Zihan Liu; Genta Indra Winata; Andrea Madotto; Pascale Fung,,,repl4nlp2021.txt
+6,2021,paper,Text Style Transfer: Leveraging a Style Classifier on Entangled Latent Representations,Xiaoyan Li; Sun Sun; Yunli Wang,,,repl4nlp2021.txt
+6,2021,paper,Inductively Representing Out-of-Knowledge-Graph Entities by Optimal Estimation Under Translational Assumptions,Damai Dai; Hua Zheng; Fuli Luo; Pengcheng Yang; Tianyu Liu; Zhifang Sui; Baobao Chang,,,repl4nlp2021.txt
+6,2021,paper,Revisiting Pretraining with Adapters,Seungwon Kim; Alex Shum; Nathan Susanj; Jonathan Hilgart,,,repl4nlp2021.txt
+6,2021,paper,Knodle: Modular Weakly Supervised Learning with PyTorch,Anastasiia Sedova; Andreas Stephan; Marina Speranskaya; Benjamin Roth,,,repl4nlp2021.txt
+6,2021,paper,X2Parser: Cross-Lingual and Cross-Domain Framework for Task-Oriented Compositional Semantic Parsing,Zihan Liu; Genta Indra Winata; Peng Xu; Pascale Fung,,,repl4nlp2021.txt
+6,2021,paper,Unsupervised Representation Disentanglement of Text: An Evaluation on Synthetic Datasets,Lan Zhang; Victor Prokhorov; Ehsan Shareghi,,,repl4nlp2021.txt
+6,2021,paper,Learn The Big Picture: Representation Learning for Clustering,Sumanta Kashyapi; Laura Dietz,,,repl4nlp2021.txt
+6,2021,paper,Probing Cross-Modal Representations in Multi-Step Relational Reasoning,Iuliia Parfenova; Desmond Elliott; Raquel Fernández; Sandro Pezzelle,,,repl4nlp2021.txt
+6,2021,paper,In-Batch Negatives for Knowledge Distillation with Tightly-Coupled Teachers for Dense Retrieval,Sheng-Chieh Lin; Jheng-Hong Yang; Jimmy Lin,,,repl4nlp2021.txt
+6,2021,paper,NPVec1: Word Embeddings for Nepali - Construction and Evaluation,Pravesh Koirala; Nobal B. Niraula,,,repl4nlp2021.txt
+6,2021,paper,Deriving Word Vectors from Contextualized Language Models using Topic-Aware Mention Selection,Yixiao Wang; Zied Bouraoui; Luis Espinosa Anke; Steven Schockaert,,,repl4nlp2021.txt
+6,2021,paper,Zero-shot Sequence Labeling for Transformer-based Sentence Classifiers,Kamil Bujel; Helen Yannakoudakis; Marek Rei,,,repl4nlp2021.txt
+6,2021,paper,Predicting the Success of Domain Adaptation in Text Similarity,Nick Pogrebnyakov; Shohreh Shaghaghian,,,repl4nlp2021.txt
+6,2021,paper,Syntagmatic Word Embeddings for Unsupervised Learning of Selectional Preferences,Renjith P. Ravindran; Akshay Badola; Narayana Kavi Murthy,,,repl4nlp2021.txt
+6,2021,paper,Bayesian Model-Agnostic Meta-Learning with Matrix-Valued Kernels for Quality Estimation,Abiola Obamuyide; Marina Fomicheva; Lucia Specia,,,repl4nlp2021.txt
+6,2021,paper,Knowledge Informed Semantic Parsing for Conversational Question Answering,Raghuveer Thirukovalluru; Mukund Sridhar; Dung Thai; Shruti Chanumolu; Nicholas Monath; Sankaranarayanan Ananthakrishnan; Andrew McCallum,,,repl4nlp2021.txt
+6,2021,paper,Simultaneously Self-Attending to Text and Entities for Knowledge-Informed Text Representations,Dung Thai; Raghuveer Thirukovalluru; Trapit Bansal; Andrew McCallum,,,repl4nlp2021.txt
+6,2021,paper,Deriving Contextualised Semantic Features from BERT (and Other Transformer Model) Embeddings,Jacob Turton; Robert Elliott Smith; David Vinson,,,repl4nlp2021.txt
+6,2021,paper,Syntactic Perturbations Reveal Representational Correlates of Hierarchical Phrase Structure in Pretrained Language Models,Matteo Alleman; Jonathan Mamou; Miguel A Del Rio; Hanlin Tang; Yoon Kim; SueYeon Chung,,,repl4nlp2021.txt
+6,2021,paper,Box-To-Box Transformations for Modeling Joint Hierarchies,Shib Sankar Dasgupta; Xiang Lorraine Li; Michael Boratko; Dongxu Zhang; Andrew McCallum,,,repl4nlp2021.txt
+6,2021,paper,An Overview of Uncertainty Calibration for Text Classification and the Role of Distillation,Han Guo; Ramakanth Pasunuru; Mohit Bansal,,,repl4nlp2021.txt
+6,2021,paper,Entity and Evidence Guided Document-Level Relation Extraction,Kevin Huang; Peng Qi; Guangtao Wang; Tengyu Ma; Jing Huang,,,repl4nlp2021.txt
+6,2021,paper,Scaling Deep Contrastive Learning Batch Size under Memory Limited Setup,Luyu Gao; Yunyi Zhang; Jiawei Han; Jamie Callan,,,repl4nlp2021.txt
+6,2021,paper,Direction is what you need: Improving Word Embedding Compression in Large Language Models,Klaudia Bałazy; Mohammadreza Banaei; Rémi Lebret; Jacek Tabor; Karl Aberer,,,repl4nlp2021.txt
+6,2021,session,Organizers,,,,repl4nlp2021.txt
+6,2021,talk,Organizing committee,Anna Rogers (organizer); Iacer Calixto (organizer); Ivan Vulić (organizer); Naomi Saphra (organizer); Nora Kassner (organizer); Oana-Maria Camburu (organizer); Trapit Bansal (organizer); Vered Shwartz (organizer),Organizers,,repl4nlp2021.txt
+7,2022,paper,Distributionally Robust Recurrent Decoders with Random Network Distillation,Antonio Valerio Miceli Barone; Alexandra Birch; Rico Sennrich,,,repl4nlp2022.txt
+7,2022,paper,Q-Learning Scheduler for Multi Task Learning Through the use of Histogram of Task Uncertainty,Kourosh Meshgi; Maryam Sadat Mirzaei; Satoshi Sekine,,,repl4nlp2022.txt
+7,2022,paper,When does CLIP generalize better than unimodal models? When judging human-centric concepts,Romain Bielawski; Benjamin Devillers; Tim Van De Cruys; Rufin VanRullen,,,repl4nlp2022.txt
+7,2022,paper,From Hyperbolic Geometry Back to Word Embeddings,Zhenisbek Assylbekov; Sultan Nurmukhamedov; Arsen Sheverdin; Thomas Mach,,,repl4nlp2022.txt
+7,2022,paper,A Comparative Study of Pre-trained Encoders for Low-Resource Named Entity Recognition,Yuxuan Chen; Jonas Mikkelsen; Arne Binder; Christoph Alt; Leonhard Hennig,,,repl4nlp2022.txt
+7,2022,paper,Clozer”:” Adaptable Data Augmentation for Cloze-style Reading Comprehension,Holy Lovenia; Bryan Wilie; Willy Chung; Zeng Min; Samuel Cahyawijaya; Dan Su; Pascale Fung,,,repl4nlp2022.txt
+7,2022,paper,Analyzing Gender Representation in Multilingual Models,Hila Gonen; Shauli Ravfogel; Yoav Goldberg,,,repl4nlp2022.txt
+7,2022,paper,Detecting Textual Adversarial Examples Based on Distributional Characteristics of Data Representations,Na Liu; Mark Dras; Wei Emma Zhang,,,repl4nlp2022.txt
+7,2022,paper,A Vocabulary-Free Multilingual Neural Tokenizer for End-to-End Task Learning,Md Mofijul Islam; Gustavo Aguilar; Pragaash Ponnusamy; Clint Solomon Mathialagan; Chengyuan Ma; Chenlei Guo,,,repl4nlp2022.txt
+7,2022,paper,Identifying the Limits of Cross-Domain Knowledge Transfer for Pretrained Models,Zhengxuan Wu; Nelson F. Liu; Christopher Potts,,,repl4nlp2022.txt
+7,2022,paper,Temporal Knowledge Graph Reasoning with Low-rank and Model-agnostic Representations,Ioannis Dikeoulias; Saadullah Amin; Günter Neumann,,,repl4nlp2022.txt
+7,2022,paper,ANNA: Enhanced Language Representation for Question Answering,Changwook Jun; Hansol Jang; Myoseop Sim; Hyun Kim; Jooyoung Choi; Kyungkoo Min; Kyunghoon Bae,,,repl4nlp2022.txt
+7,2022,paper,Video Language Co-Attention with Multimodal Fast-Learning Feature Fusion for VideoQA,Adnen Abdessaied; Ekta Sood; Andreas Bulling,,,repl4nlp2022.txt
+7,2022,paper,Detecting Word-Level Adversarial Text Attacks via SHapley Additive exPlanations,Lukas Huber; Marc Alexander Kühn; Edoardo Mosca; Georg Groh,,,repl4nlp2022.txt
+7,2022,paper,Binary Encoded Word Mover’s Distance,Christian Johnson,,,repl4nlp2022.txt
+7,2022,paper,Unsupervised Geometric and Topological Approaches for Cross-Lingual Sentence Representation and Comparison,Shaked Haim Meirom; Omer Bobrowski,,,repl4nlp2022.txt
+7,2022,paper,A Study on Entity Linking Across Domains: Which Data is Best for Fine-Tuning?,Hassan Soliman; Heike Adel; Mohamed H. Gad-Elrab; Dragan Milchevski; Jannik Strötgen,,,repl4nlp2022.txt
+7,2022,paper,TRAttack: Text Rewriting Attack Against Text Retrieval,Junshuai Song; Jiangshan Zhang; Jifeng Zhu; Mengyun Tang; Yong Yang,,,repl4nlp2022.txt
+7,2022,paper,On the Geometry of Concreteness,Christian Wartena,,,repl4nlp2022.txt
+7,2022,paper,Towards Improving Selective Prediction Ability of NLP Systems,Neeraj Varshney; Swaroop Mishra; Chitta Baral,,,repl4nlp2022.txt
+7,2022,paper,On Target Representation in Continuous-output Neural Machine Translation,Evgeniia Tokarchuk; Vlad Niculae,,,repl4nlp2022.txt
+7,2022,paper,Zero-shot Cross-lingual Transfer is Under-specified Optimization,Shijie Wu; Benjamin Van Durme; Mark Dredze,,,repl4nlp2022.txt
+7,2022,paper,Same Author or Just Same Topic? Towards Content-Independent Style Representations,Anna Wegmann; Marijn Schraagen; Dong Nguyen,,,repl4nlp2022.txt
+7,2022,paper,"WeaNF”:"" Weak Supervision with Normalizing Flows",Andreas Stephan; Benjamin Roth,,,repl4nlp2022.txt
+7,2022,session,Organizers,,,,repl4nlp2022.txt
+7,2022,talk,Organizing committee,Spandana Gella (organizer); He He (organizer); Bodhisattwa Prasad Majumder (organizer); Burcu Can (organizer); Eleonora Giunchiglia (organizer); Samuel Cahyawijaya (organizer); Sewon Min (organizer); Maximilian Mozes (organizer); Xiang Lorraine Li (organizer); Isabelle Augenstein (organizer); Anna Rogers (organizer); Kyunghyun Cho (organizer); Edward Grefenstette (organizer); Laura Rimell (organizer); Chris Dyer (organizer),Organizers,,repl4nlp2022.txt
+8,2023,paper,Adversarial Clean Label Backdoor Attacks and Defenses on Text Classification Systems,Ashim Gupta; Amrith Krishna,,,repl4nlp2023.txt
+8,2023,paper,Do not Mask Randomly: Effective Domain-adaptive Pre-training by Masking In-domain Keywords,Shahriar Golchin; Mihai Surdeanu; Nazgol Tavabi; Ata Kiapour,,,repl4nlp2023.txt
+8,2023,paper,Grammatical information in BERT sentence embeddings as two-dimensional arrays,Vivi Nastase; Paola Merlo,,,repl4nlp2023.txt
+8,2023,paper,A Multilingual Evaluation of NER Robustness to Adversarial Inputs,Akshay Srinivasan; Sowmya Vajjala,,,repl4nlp2023.txt
+8,2023,paper,Retrieval-Augmented Domain Adaptation of Language Models,Benfeng Xu; Chunxu Zhao; Wenbin Jiang; PengFei Zhu; Songtai Dai; Chao Pang; Zhuo Sun; Shuohuan Wang; Yu Sun,,,repl4nlp2023.txt
+8,2023,paper,Fine-grained Text Style Transfer with Diffusion-Based Language Models,Yiwei Lyu; Tiange Luo; Jiacheng Shi; Todd Hollon; Honglak Lee,,,repl4nlp2023.txt
+8,2023,paper,Enhancing text comprehension for Question Answering with Contrastive Learning,Seungyeon Lee; Minho Lee,,,repl4nlp2023.txt
+8,2023,paper,Towards Flow Graph Prediction of Open-Domain Procedural Texts,Keisuke Shirai; Hirotaka Kameko; Shinsuke Mori,,,repl4nlp2023.txt
+8,2023,paper,One does not fit all! On the Complementarity of Vision Encoders for Vision and Language Tasks,Gregor Geigle; Chen Cecilia Liu; Jonas Pfeiffer; Iryna Gurevych,,,repl4nlp2023.txt
+8,2023,paper,SPC: Soft Prompt Construction for Cross Domain Generalization,Wenbo Zhao; Arpit Gupta; Tagyoung Chung; Jing Huang,,,repl4nlp2023.txt
+8,2023,paper,Friendly Neighbors: Contextualized Sequence-to-Sequence Link Prediction,Adrian Kochsiek; Apoorv Saxena; Inderjeet Nair; Rainer Gemulla,,,repl4nlp2023.txt
+8,2023,paper,Extracting Multi-valued Relations from Language Models,Sneha Singhania; Simon Razniewski; Gerhard Weikum,,,repl4nlp2023.txt
+8,2023,paper,Hierarchical Multi-Instance Multi-Label Learning for Detecting Propaganda Techniques,Anni Chen; Bhuwan Dhingra,,,repl4nlp2023.txt
+8,2023,paper,Contrastive Loss is All You Need to Recover Analogies as Parallel Lines,Narutatsu Ri; Fei-Tzin Lee; Nakul Verma,,,repl4nlp2023.txt
+8,2023,paper,Syntax-Aware Graph-to-Graph Transformer for Semantic Role Labelling,Alireza Mohammadshahi; James Henderson,,,repl4nlp2023.txt
+8,2023,paper,Improving Zero-shot Relation Classification via Automatically-acquired Entailment Templates,Mahdi Rahimi; Mihai Surdeanu,,,repl4nlp2023.txt
+8,2023,paper,MUX-PLMs: Pre-training Language Models with Data Multiplexing,Vishvak Murahari; Ameet Deshpande; Carlos Jimenez; Izhak Shafran; Mingqiu Wang; Yuan Cao; Karthik Narasimhan,,,repl4nlp2023.txt
+8,2023,paper,Mixed Orthographic/Phonemic Language Modeling: Beyond Orthographically Restricted Transformers (BORT),Robert C. Gale; Alexandra C. Salem; Gerasimos Fergadiotis; Steven Bedrick,,,repl4nlp2023.txt
+8,2023,paper,Effectiveness of Data Augmentation for Parameter Efficient Tuning with Limited Data,Stephen Obadinma; Hongyu Guo; Xiaodan Zhu,,,repl4nlp2023.txt
+8,2023,paper,Relational Sentence Embedding for Flexible Semantic Matching,Bin Wang; Haizhou Li,,,repl4nlp2023.txt
+8,2023,paper,Tucker Decomposition with Frequency Attention for Temporal Knowledge Graph Completion,Likang Xiao; Richong Zhang; Zijie Chen; Junfan Chen,,,repl4nlp2023.txt
+8,2023,paper,CLIP-based image captioning via unsupervised cycle-consistency in the latent space,Romain Bielawski; Rufin VanRullen,,,repl4nlp2023.txt
+8,2023,paper,Token-level Fitting Issues of Seq2seq Models,Guangsheng Bao; Zhiyang Teng; Yue Zhang,,,repl4nlp2023.txt
+8,2023,paper,Revealing the Blind Spot of Sentence Encoder Evaluation by HEROS,Cheng-Han Chiang; Hung-yi Lee; Yung-Sung Chuang; James Glass,,,repl4nlp2023.txt
+8,2023,paper,One-Shot Exemplification Modeling via Latent Sense Representations,John Harvill; Mark Hasegawa-Johnson; Hee Suk Yoon; Chang D. Yoo; Eunseop Yoon,,,repl4nlp2023.txt
+8,2023,paper,Sen2Pro: A Probabilistic Perspective to Sentence Embedding from Pre-trained Language Model,Lingfeng Shen; Haiyun Jiang; Lemao Liu; Shuming Shi,,,repl4nlp2023.txt
+8,2023,paper,Visual Coherence Loss for Coherent and Visually Grounded Story Generation,Xudong Hong; Vera Demberg; Asad Sayeed; Qiankun Zheng; Bernt Schiele,,,repl4nlp2023.txt
+8,2023,session,Organizers,,,,repl4nlp2023.txt
+8,2023,talk,Organizing committee,Burcu Can (organizer); Maximilian Mozes (organizer); Samuel Cahyawijaya (organizer); Naomi Saphra (organizer); Nora Kassner (organizer); Shauli Ravfogel (organizer); Abhilasha Ravichander (organizer); Chen Zhao (organizer); Isabelle Augenstein (organizer); Anna Rogers (organizer); Kyunghyun Cho (organizer); Edward Grefenstette (organizer); Lena Voita (organizer),Organizers,,repl4nlp2023.txt
+9,2024,paper,Learning Contextualized Box Embeddings with Prototypical Networks,Kohei Oda; Kiyoaki Shirai; Natthawut Kertkeidkachorn,,,repl4nlp2024.txt
+9,2024,paper,DomainInv: Domain Invariant Fine Tuning and Adversarial Label Correction For Unsupervised QA Domain Adaptation,Anant Khandelwal,,,repl4nlp2024.txt
+9,2024,paper,Relevance-aware Diverse Query Generation for Out-of-domain Text Ranking,Jia-Huei Ju; Huck Chao-Han Yang; Szu-Wei Fu; Ming-Feng Tsai; Chuan-Ju Wang,,,repl4nlp2024.txt
+9,2024,paper,Learning from Others: Similarity-based Regularization for Mitigating Dataset Bias,Reda Igbaria; Yonatan Belinkov,,,repl4nlp2024.txt
+9,2024,paper,Prior Knowledge-Guided Adversarial Training,Lis Pereira; Fei Cheng; Wan Jou She; Masayuki Asahara; Ichiro Kobayashi,,,repl4nlp2024.txt
+9,2024,paper,IT-Tuning : Parameter Efficient Information Token Tuning for Language Model,Jungu Kim; Hyeoncheol Kim,,,repl4nlp2024.txt
+9,2024,paper,Bridging the Gap: Transfer Learning from English PLMs to Malaysian English,Mohan Raj Chanthran; Lay-Ki Soon; Ong Huey Fang; Bhawani Selvaretnam,,,repl4nlp2024.txt
+9,2024,paper,Unified Interpretation of Smoothing Methods for Negative Sampling Loss Functions in Knowledge Graph Embedding,Xincan Feng; Hidetaka Kamigaito; Katsuhiko Hayashi; Taro Watanabe,,,repl4nlp2024.txt
+9,2024,paper,How Useful is Continued Pre-Training for Generative Unsupervised Domain Adaptation?,Rheeya Uppaal; Yixuan Li; Junjie Hu,,,repl4nlp2024.txt
+9,2024,paper,Word Boundary Information Isn’t Useful for Encoder Language Models,Edward Gow-Smith; Dylan Phelps; Harish Tayyar Madabushi; Carolina Scarton; Aline Villavicencio,,,repl4nlp2024.txt
+9,2024,paper,Beyond Link Prediction: On Pre-Training Knowledge Graph Embeddings,Daniel Ruffinelli; Rainer Gemulla,,,repl4nlp2024.txt
+9,2024,paper,Learn it or Leave it: Module Composition and Pruning for Continual Learning,Mingyang Wang; Heike Adel; Lukas Lange; Jannik Strötgen; Hinrich Schuetze,,,repl4nlp2024.txt
+9,2024,paper,Text-Guided Alternative Image Clustering,Andreas Stephan; Lukas Miklautz; Collin Leiber; Pedro Henrique Luz De Araujo; Dominik Répás; Claudia Plant; Benjamin Roth,,,repl4nlp2024.txt
+9,2024,paper,QAVSA: Question Answering using Vector Symbolic Algebras,Ryan Laube; Chris Eliasmith,,,repl4nlp2024.txt
+9,2024,paper,Tracking linguistic information in transformer-based sentence embeddings through targeted sparsification,Vivi Nastase; Paola Merlo,,,repl4nlp2024.txt
+9,2024,paper,Learning New Tasks from a Few Examples with Soft-Label Prototypes,Avyav Singh; Ekaterina Shutova; Helen Yannakoudakis,,,repl4nlp2024.txt
+9,2024,paper,Learned Transformer Position Embeddings Have a Low-Dimensional Structure,Ulme Wennberg; Gustav Henter,,,repl4nlp2024.txt
+9,2024,paper,Multi-label Learning with Random Circular Vectors,Ken Nishida; Kojiro Machi; Kazuma Onishi; Katsuhiko Hayashi; Hidetaka Kamigaito,,,repl4nlp2024.txt
+9,2024,paper,Mitigating Semantic Leakage in Cross-lingual Embeddings via Orthogonality Constraint,Dayeon Ki; Cheonbok Park; Hyunjoong Kim,,,repl4nlp2024.txt
+9,2024,paper,Whitening Not Recommended for Classification Tasks in LLMs,Ali Forooghi; Shaghayegh Sadeghi; Jianguo Lu,,,repl4nlp2024.txt
+9,2024,session,Organizers,,,,repl4nlp2024.txt
+9,2024,talk,Organizing committee,Chen Zhao (organizer); Marius Mosbach (organizer); Pepa Atanasova (organizer); Seraphina Goldfarb-Tarrent (organizer); Peter Hase (organizer); Arian Hosseini (organizer); Maha Elbayad (organizer); Sandro Pezzelle (organizer); Maximilian Mozes (organizer),Organizers,,repl4nlp2024.txt

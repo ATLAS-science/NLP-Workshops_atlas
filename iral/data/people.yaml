@@ -1,0 +1,72 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akira-kumano-dblpfaxfddi, dblp: "50/5338"}
+  - {id: name:akira-maeda-dblpbfxgie, dblp: "15/684"}
+  - {id: name:akira-nagai-dblpbexfhdg, dblp: "14/5736"}
+  - {id: name:byeong-man-kim-dblpdcxfidd, dblp: "32/5833"}
+  - {id: name:canasai-kruengkrai-dblpbgxgjig, dblp: "16/6986"}
+  - {id: name:chin-yew-lin-dblpgexgied, dblp: "64/6843"}
+  - {id: name:chuleerat-jaruskulchai-dblpjxchuleeratjaruskulchai, dblp: "j/ChuleeratJaruskulchai"}
+  - {id: name:dale-schuurmans-dblpjgxggga, dblp: "96/6660"}
+  - {id: name:eiko-yamamoto-dblpcjxeefb, dblp: "29/4451"}
+  - {id: name:euisok-chung-dblpehxbef, dblp: "47/145"}
+  - {id: name:fatiha-sadat-dblpbfxbfgc, dblp: "15/1562"}
+  - {id: name:fuchun-peng-dblpgaxedhh, dblp: "60/4377"}
+  - {id: name:fuminori-kimura-dblphdxhg, dblp: "73/76"}
+  - {id: name:gina-anne-levow-dblphexbbij, dblp: "74/1189"}
+  - {id: name:hae-chang-rim-dblpgbxefid, dblp: "61/4583"}
+  - {id: name:hee-cheol-seo-dblpagxdidb, dblp: "06/3831"}
+  - {id: name:hozumi-tanaka-dblpgixhaah, dblp: "68/7007"}
+  - {id: name:hyo-jung-oh-dblpijxdhfj, dblp: "89/3759"}
+  - {id: name:jae-ho-kim-dblpedxfcgi, dblp: "43/5268"}
+  - {id: name:jong-wan-kim-dblpjgxfdgh, dblp: "96/5367"}
+  - {id: name:jun-adachi-dblpacxfadf, dblp: "02/5035"}
+  - {id: name:jun-goto-dblpecxddif, dblp: "42/3385"}
+  - {id: name:kam-fai-wong-dblpwxkamfaiwong, dblp: "w/KamFaiWong"}
+  - {id: name:kam-lai-wong-dblpjgxijhh, dblp: "96/8977"}
+  - {id: name:key-sun-choi-dblpjhxgjgj, dblp: "97/6969"}
+  - {id: name:kyoji-umemura-dblphaxeaai, dblp: "70/4008"}
+  - {id: name:liang-chen-dblpabxfdjeybc, dblp: "01/5394-12"}
+  - {id: name:makoto-koyama-dblpidxchdh, dblp: "83/2737"}
+  - {id: name:masahiro-kishida-dblpbixcaif, dblp: "18/2085"}
+  - {id: name:masaru-miyazaki-dblpjgxggdc, dblp: "96/6632"}
+  - {id: name:masaru-suzuki-dblpgexegj, dblp: "64/469"}
+  - {id: name:masatoshi-yoshikawa-dblpyxmasatoshiyoshikawa, dblp: "y/MasatoshiYoshikawa"}
+  - {id: name:mineki-takechi-dblpabxegaf, dblp: "01/4605"}
+  - {id: name:minh-le-nguyen-dblpnxminhlenguyen, dblp: "n/MinhLeNguyen"}
+  - {id: name:minoru-uehara-dblpdfxhbd, dblp: "35/713"}
+  - {id: name:moon-soo-chang-dblpifxcdfb, dblp: "85/2351"}
+  - {id: name:myung-gil-jang-dblphhxbaag, dblp: "77/1006"}
+  - {id: name:nam-kiu-chan-dblpidxfhgc, dblp: "83/5762"}
+  - {id: name:naoyuki-tokuda-dblpagxejac, dblp: "06/4902"}
+  - {id: name:nobuyoshi-sato-dblphexfdaf, dblp: "74/5305"}
+  - {id: name:qing-li-dblpbibxcgijyf, dblp: "181/2689-5"}
+  - {id: name:sang-bum-kim-dblpcfxced, dblp: "25/243"}
+  - {id: name:seung-shik-kang-dblpcfxchhj, dblp: "25/2779"}
+  - {id: name:shaojun-wang-dblpgcxgaea, dblp: "62/6040"}
+  - {id: name:shih-hung-wu-dblpidxefbc, dblp: "83/4512"}
+  - {id: name:shunsuke-uemura-dblpjhxedaf, dblp: "97/4305"}
+  - {id: name:susumu-horiguchi-dblphbxjjg, dblp: "71/996"}
+  - {id: name:takenobu-tokunaga-dblpdfxegbe, dblp: "35/4614"}
+  - {id: name:tetsuya-sakai-dblpbixgdcb, dblp: "18/6321"}
+  - {id: name:toshihiko-manabe-dblpjixcagg, dblp: "98/2066"}
+  - {id: name:tzong-han-tsai-dblptxtzonghantsai, dblp: "t/TzongHanTsai"}
+  - {id: name:wen-lian-hsu-dblpbaxehfh, dblp: "10/4757"}
+  - {id: name:xiangji-huang-dblphxxiangjihuang, dblp: "h/XiangjiHuang"}
+  - {id: name:yeun-bae-kim-dblpaexfgbd, dblp: "04/5613"}
+  - {id: name:yi-gyu-hwang-dblpfhxgahd, dblp: "57/6073"}
+  - {id: name:yinghui-xu-dblpbfxchhf, dblp: "15/2775"}
+  - {id: name:yoshifumi-sakai-dblpbfxedce, dblp: "15/4324"}
+  - {id: name:yoshinori-takenami-dblpifxdbig, dblp: "85/3186"}
+  - {id: name:yoshiyuki-takeda-dblpccxbedc, dblp: "22/1432"}
+  - {id: name:yuji-matsumoto-dblpbbxegbj, dblp: "11/4619"}

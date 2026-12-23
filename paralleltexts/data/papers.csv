@@ -1,0 +1,39 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,Association-Based Bilingual Word Alignment,Robert C. Moore,,,paralleltexts2005.txt
+1,2005,paper,Cross Language Text Categorization by Acquiring Multilingual Domain Models from Comparable Corpora,Alfio Gliozzo; Carlo Strapparava,,,paralleltexts2005.txt
+1,2005,paper,Parsing Word-Aligned Parallel Corpora in a Grammar Induction Context,Jonas Kuhn,,,paralleltexts2005.txt
+1,2005,paper,Bilingual Word Spectral Clustering for Statistical Machine Translation,Bing Zhao; Eric P. Xing; Alex Waibel,,,paralleltexts2005.txt
+1,2005,paper,Revealing Phonological Similarities between Related Languages from Automatically Generated Parallel Corpora,Karin Müller,,,paralleltexts2005.txt
+1,2005,paper,Augmenting a Small Parallel Text with Morpho-Syntactic Language,Maja Popović; David Vilar; Hermann Ney; Slobodan Jovičić; Zoran Šarić,,,paralleltexts2005.txt
+1,2005,paper,Induction of Fine-Grained Part-of-Speech Taggers via Classifier Combination and Crosslingual Projection,Elliott Drábek; David Yarowsky,,,paralleltexts2005.txt
+1,2005,paper,A Hybrid Approach to Align Sentences and Words in English-Hindi Parallel Corpora,Niraj Aswani; Robert Gaizauskas,,,paralleltexts2005.txt
+1,2005,paper,Word Alignment for Languages with Scarce Resources,Joel Martin; Rada Mihalcea; Ted Pedersen,,,paralleltexts2005.txt
+1,2005,paper,NUKTI: English-Inuktitut Word Alignment System Description,Philippe Langlais; Fabrizio Gotti; Guihong Cao,,,paralleltexts2005.txt
+1,2005,paper,Models for Inuktitut-English Word Alignment,Charles Schafer; Elliott Drábek,,,paralleltexts2005.txt
+1,2005,paper,Improved HMM Alignment Models for Languages with Scarce Resources,Adam Lopez; Philip Resnik,,,paralleltexts2005.txt
+1,2005,paper,Symmetric Probabilistic Alignment,Ralf D. Brown; Jae Dong Kim; Peter J. Jansen; Jaime G. Carbonell,,,paralleltexts2005.txt
+1,2005,paper,ISI‘s Participation in the Romanian-English Alignment Task,Alexander Fraser; Daniel Marcu,,,paralleltexts2005.txt
+1,2005,paper,Experiments Using MAR for Aligning Corpora,Juan Miguel Vilar,,,paralleltexts2005.txt
+1,2005,paper,"Comparison, Selection and Use of Sentence Alignment Algorithms for New Language Pairs",Anil Kumar Singh; Samar Husain,,,paralleltexts2005.txt
+1,2005,paper,Combined Word Alignments,Dan Tufiş; Radu Ion; Alexandru Ceauşu; Dan Ştefănescu,,,paralleltexts2005.txt
+1,2005,paper,LIHLA: Shared Task System Description,Helena M. Caseli; Maria G. V. Nunes; Mikel L. Forcada,,,paralleltexts2005.txt
+1,2005,paper,Aligning Words in English-Hindi Parallel Corpora,Niraj Aswani; Robert Gaizauskas,,,paralleltexts2005.txt
+1,2005,paper,Shared Task: Statistical Machine Translation between European Languages,Philipp Koehn; Christof Monz,,,paralleltexts2005.txt
+1,2005,paper,Improved Language Modeling for Statistical Machine Translation,Katrin Kirchhoff; Mei Yang,,,paralleltexts2005.txt
+1,2005,paper,PORTAGE: A Phrase-Based Machine Translation System,Fatiha Sadat; Howard Johnson; Akakpo Agbago; George Foster; Roland Kuhn; Joel Martin; Aaron Tikuisis,,,paralleltexts2005.txt
+1,2005,paper,Statistical Machine Translation of Euparl Data by using Bilingual N-grams,Rafael E. Banchs; Josep M. Crego; Adrià de Gispert; Patrik Lambert; José B. Mariño,,,paralleltexts2005.txt
+1,2005,paper,RALI: SMT Shared Task System Description,Philippe Langlais; Guihong Cao; Fabrizio Gotti,,,paralleltexts2005.txt
+1,2005,paper,A Generalized Alignment-Free Phrase Extraction,Bing Zhao; Stephan Vogel,,,paralleltexts2005.txt
+1,2005,paper,Combining Linguistic Data Views for Phrase-based SMT,Jesús Giménez; Lluís Màrquez,,,paralleltexts2005.txt
+1,2005,paper,Improving Phrase-Based Statistical Translation by Modifying Phrase Extraction and Including Several Features,Marta Ruiz Costa-jussà; José A. R. Fonollosa,,,paralleltexts2005.txt
+1,2005,paper,First Steps towards Multi-Engine Machine Translation,Andreas Eisele,,,paralleltexts2005.txt
+1,2005,paper,Competitive Grouping in Integrated Phrase Segmentation and Alignment Model,Ying Zhang; Stephan Vogel,,,paralleltexts2005.txt
+1,2005,paper,Deploying Part-of-Speech Patterns to Enhance Statistical Phrase-Based Machine Translation Resources,Christina Lioma; Iadh Ounis,,,paralleltexts2005.txt
+1,2005,paper,Novel Reordering Approaches in Phrase-Based Statistical Machine Translation,Stephan Kanthak; David Vilar; Evgeny Matusov; Richard Zens; Hermann Ney,,,paralleltexts2005.txt
+1,2005,paper,Gaming Fluency: Evaluating the Bounds and Expectations of Segment-based Translation Memory,John Henderson; William Morgan,,,paralleltexts2005.txt
+1,2005,paper,Hybrid Example-Based SMT: the Best of Both Worlds?,Declan Groves; Andy Way,,,paralleltexts2005.txt
+1,2005,paper,Word Graphs for Statistical Machine Translation,Richard Zens; Hermann Ney,,,paralleltexts2005.txt
+1,2005,paper,A Recursive Statistical Translation Model,Juan Miguel Vilar; Enrique Vidal,,,paralleltexts2005.txt
+1,2005,paper,Training and Evaluating Error Minimization Decision Rules for Statistical Machine Translation,Ashish Venugopal; Andreas Zollmann; Alex Waibel,,,paralleltexts2005.txt
+1,2005,session,Organizers,,,,paralleltexts2005.txt
+1,2005,talk,Organizing committee,Philipp Koehn (organizer); Joel Martin (organizer); Rada Mihalcea (organizer); Christof Monz (organizer); Ted Pedersen (organizer),Organizers,,paralleltexts2005.txt

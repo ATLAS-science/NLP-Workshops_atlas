@@ -1,0 +1,68 @@
+# SemEval 2004, held with ACL 2004
+# source: https://aclanthology.org/volumes/W04-8/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+The Basque lexical-sample task | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Itziar Aldabe {Itziar Aldabe Dblpfhxebdj}; Mikel Lersundi {Mikel Lersundi Dblpeixcagc}; David Martínez {David Martinez Dblpacxfhhdyb}; Eli Pociello {Eli Pociello Dblpeaxcgab}; Larraitz Uria {Larraitz Uria Dblphfxgejh}
+The Senseval-3 Multilingual English-Hindi lexical sample task | Timothy Chklovski {Timothy Chklovski Dblpjfxgjjf}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Ted Pedersen {Ted Pedersen Dblphbxhja}; Amruta Purandare {Amruta Purandare Dblpgexfbgd}
+Senseval-3 task: Automatic labeling of semantic roles | Ken Litkowski {Ken Litkowski Dblpbeixeeic}
+Senseval-3 task: Word Sense Disambiguation of WordNet glosses | Ken Litkowski {Ken Litkowski Dblpbeixeeic}
+The Italian lexical sample task at Senseval-3 | Bernardo Magnini {Bernardo Magnini Dblpajxbice}; Danilo Giampiccolo {Danilo Giampiccolo Dblpjcxeihh}; Alessandro Vallin {Alessandro Vallin Dblpibxfhfd}
+Senseval-3: The Spanish lexical sample task | Lluis Màrquez {Lluís Màrquez Dblpgcxd}; Mariona Taulé {Mariona Taulé Dblpaaxfffe}; Antonia Martí {Antonia Martí Dblpicxeejc}; Núria Artigas {Núria Artigas Dblpbbgxadba}; Mar García {Mar García Dblpcbdxcgdg}; Francis Real {Francis Real Dblpabxggbg}; Dani Ferrés {Dani Ferrés Dblpcbdxdegb}
+The Senseval-3 English lexical sample task | Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Timothy Chklovski {Timothy Chklovski Dblpjfxgjjf}; Adam Kilgarriff {Adam Kilgarriff Dblpagxfddi}
+An evaluation exercise for Romanian Word Sense Disambiguation | Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Vivi Năstase {Vivi Nastase Dblpafxccja}; Timothy Chklovski {Timothy Chklovski Dblpjfxgjjf}; Doina Tătar {Doina Tătar Dblptxdoinatatar}; Dan Tufiş {Dan Tufiş Dblpcixcjec}; Florentina Hristea {Florentina Hristea Dblpidxebge}
+WSD for subcategorization acquisition task description | Judita Preiss {Judita Preiss Dblpcbxdhbc}; Anna Korhonen {Anna Korhonen Dblpbexgfdc}
+A first evaluation of logic form identification systems | Vasile Rus {Vasile Rus Dblphexgehi}
+The English all-words task | Benjamin Snyder {Benjamin Snyder Dblpgfxfdjh}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+Senseval-3: The Italian all-words task | Marisa Ulivieri {Marisa Ulivieri Dblpjixege}; Elisabetta Guazzini {Elisabetta Guazzini Dblpbbgxaggi}; Francesca Bertagna {Francesca Bertagna Dblpeixdhgd}; Nicoletta Calzolari {Nicoletta Calzolari Dblpjcxchfj}
+The Basque Country University system: English and Basque tasks | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; David Martínez {David Martinez Dblpacxfhhdyb}
+The University of Amsterdam at Senseval-3: Semantic roles and Logic forms | David Ahn {David Ahn Dblpjixeged}; Sisay Fissaha {Sisay Fissaha Dblpbaxcg}; Valentin Jijkoun {Valentin Jijkoun Dblphdxdjfe}; Maarten De Rijke {Maarten De Rijke Dblprxmdrijke}
+Dependency based logical form transformations | Stephen Anthony {Stephen Anthony Dblpedxjfaa}; Jon Patrick {Jon Patrick Dblpbfxfjgf}
+Word Sense Disambiguation based on term to term similarity in a context space | Javier Artiles {Javier Artiles Dblpeaxchcj}; Anselmo Penas {Anselmo Penas Dblpihxccih}; Felisa Verdejo {Felisa Verdejo Dblpvxmfelisaverdejo}
+Semantic role labelling with similarity-based generalization using EM-based clustering | Ulrike Baldewein {Ulrike Baldewein Dblpedxcdbb}; Katrin Erk {Katrin Erk Dblpcdxffg}; Sebastian Padó {Sebastian Padó Dblppxsebastianpado}; Detlef Prescher {Detlef Prescher Dblpacxejjg}
+The MITRE logical form generation system | Samuel Bayer {Samuel Bayer Dblpbexbfhg}; John Burger {John Burger Dblpicxbagd}; John Greiff {John Greiff Dblpiixcahj}; Ben Wellner {Ben Wellner Dblphhxbegg}
+Semantic parsing based on FrameNet | Cosmin Adrian Bejan {Cosmin Adrian Bejan Dblpdbxfbfe}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}; Paul Morărescu {Paul Morărescu Dblpabxfdci}; Gabriel Nicolae {Gabriel Nicolae Dblpajxbahf}; Sanda Harabagiu {Sanda Harabagiu Dblpfbxdief}
+The upv-unige-CIAOSENSO WSD system | Davide Buscaldi {Davide Buscaldi Dblpdexeiec}; Paolo Rosso {Paolo Rosso Dblpafxdegd}; Francesco Masulli {Francesco Masulli Dblpdbxcbhb}
+The University of Maryland Senseval-3 system descriptions | Clara Cabezas {Clara Cabezas Dblpeaxgihj}; Indrajit Bhattacharya {Indrajit Bhattacharya Dblpbxindrajitbhattacharya}; Philip Resnik {Philip Resnik Dblppxphilipresnik}
+Augmenting ensemble classification for Word Sense Disambiguation with a kernel PCA model | Marine Carpuat {Marine Carpuat Dblphbxbich}; Weifeng Su {Weifeng Su Dblpeaxdi}; Dekai Wu {Dekai Wu Dblpgixdeif}
+The TALP systems for disambiguating WordNet glosses | Mauro Castillo {Mauro Castillo Dblpefxfhhg}; Francis Real {Francis Real Dblpabxggbg}; Jordi Asterias; German Rigau {German Rigau Dblpggxbefg}
+Multi-component Word Sense Disambiguation | Massimiliano Ciaramita {Massimiliano Ciaramita Dblpdbxjbg}; Mark Johnson {Mark Johnson Dblphfxggdcyb}
+Contextual semantics for WSD | Eric Crestan {Eric Crestan Dblpdjxccdh}
+UBBNBC WSD system description | András Csomai {Andras Csomai Dblpjjxfjai}
+GAMBL, genetic algorithm optimization of memory-based WSD | Bart Decadt {Bart Decadt Dblpgjxchbb}; Véronique Hoste {Véronique Hoste Dblphxveroniquehoste}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}; Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}
+TALP system for the English lexical sample task | Gerard Escudero {Gerard Escudero Dblpehxddca}; Lluis Màrquez {Lluís Màrquez Dblpgcxd}; German Rigau {German Rigau Dblpggxbefg}
+WSD based on mutual information and syntactic patterns | David Férnandez-Amorós {David Fernández-Amorós Dblpidxfbjb}
+The University of Jaén Word Sense Disambiguation system | Manuel García-Vega {Manuel García Dblpbaxcdei}; Miguel García-Cumbreras {Miguel García-Cumbreras Dblphfxffhd}; M. Teresa Martín-Valdivia {M. Teresa Martín-Valdivia Dblpmxmariateresamartinvaldivia}; L. Alfonso Urena-López {L. Alfonso Ureña-López Dblpifxbff}
+Finding optimal parameter settings for high performance word sense disambiguation | Cristian Grozea {Cristian Grozea Dblpgdxgdfb}
+Senseval automatic labeling of semantic roles using Maximum Entropy models | Namhee Kwon {Namhee Kwon Dblpcjxefda}; Michael Fleischman {Michael Fleischman Dblpdexdfda}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Simple features for statistical Word Sense Disambiguation | Abolfazl Lamjiri {Abolfazl Lamjiri Dblpfexhacb}; Osama El Demerdash {Osama El Demerdash Dblpdxosamaeldemerdash}; Leila Kosseim {Leila Kosseim Dblpkxleilakosseim}
+Supervised Word Sense Disambiguation with Support Vector Machines and multiple knowledge sources | Yoong Keok Lee {Yoong Keok Lee Dblpjbxccii}; Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}; Tee Kiah Chia {Tee Kiah Chia Dblpbexfecc}
+Explorations in disambiguation using XML text representation | Ken Litkowski {Ken Litkowski Dblpbeixeeic}
+Senseval-3: The Catalan lexical sample task | Lluis Màrquez {Lluís Màrquez Dblpgcxd}; Mariona Taulé {Mariona Taulé Dblpaaxfffe}; Antonia Martí {Antonia Martí Dblpicxeejc}; Mar García {Mar García Dblpcbdxcgdg}; Francis Real {Francis Real Dblpabxggbg}; Dani Ferrés {Dani Ferrés Dblpcbdxdegb}
+Using automatically acquired predominant senses for Word Sense Disambiguation | Diana McCarthy {Diana McCarthy Dblpejxbbce}; Rob Koeling {Rob Koeling Dblpaixfdge}; Julie Weeds {Julie Weeds Dblpfexjje}; John Carroll {John Carroll Dblpcxjohnacarroll}
+SenseLearner: Minimally supervised Word Sense Disambiguation for all words in open text | Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Ehsanul Faruque {Ehsanul Faruque Dblpcbdxdfdc}
+Complementarity of lexical and simple syntactic features: The SyntaLex approach to Senseval-3 | Saif Mohammad {Saif Mohammad Dblpfixdia}; Ted Pedersen {Ted Pedersen Dblphbxhja}
+Senseval-3 logic forms: A system and possible improvements | Altaf Mohammed {Altaf Mohammed Dblpcbdxdeie}; Dan Moldovan {Dan Moldovan Dblpmxdanimoldovan}; Paul Parker {Paul Parker Dblpcbdxdfab}
+SVM classification of FrameNet semantic roles | Dan Moldovan {Dan Moldovan Dblpmxdanimoldovan}; Roxana Gîrju {Roxana Girju Dblphgxbagd}; Marian Olteanu {Marian Olteanu Dblpjgxbcgf}; Ovidiu Fortu {Ovidiu Fortu Dblpjbxbebj}
+WSD system based on specialized Hidden Markov Model (upv-shmm-eaw) | Antonio Molina {Antonio Molina Dblpfaxca}; Ferran Pla {Ferran Pla Dblphjxbdb}; Encarna Segarra {Encarna Segarra Dblpcdxcbcb}
+Using a Word Sense Disambiguation system for translation disambiguation: the LIA-LIDILEM team experiment | Grégoire Moreau de Montcheuil {Grégoire Moreau de Montcheuil Dblpcbdxdeid}; Marc El-Bèze {Marc El-Bèze Dblpcgxcibb}; Boxing Chen {Boxing Chen Dblpbcxbaib}; Olivier Kraif {Olivier Kraif Dblpbbfxfaji}
+Structural semantic interconnection: a knowledge-based approach to Word Sense Disambiguation | Roberto Navigli {Roberto Navigli Dblpnxrobertonavigli}; Paola Velardi {Paola Velardi Dblpbcxciah}
+Semantic role labeling with Boosting, SVMs, Maximum Entropy, SNOW, and Decision Lists | Grace Ngai {Grace Ngai Dblpaaxbiid}; Dekai Wu {Dekai Wu Dblpgixdeif}; Marine Carpuat {Marine Carpuat Dblphbxbich}; Chi-Shing Wang {Chi-Shing Wang Dblpcbdxdfai}; Chi-Yung Wang {Chi-Yung Wang Dblpcbdxdfdf}
+Context clustering for Word Sense Disambiguation based on modeling pairwise context similarities | Cheng Niu {Cheng Niu Dblpeixcaac}; Wei Li {Wei Li Dblpgexgacfyd}; Rohini K. Srihari {Rohini K. Srihari Dblpfjxgihh}; Huifeng Li {Huifeng Li Dblpgfxcchd}; Laurie Crist {Laurie Crist Dblpcbdxdfcf}
+Optimizing feature set for Chinese Word Sense Disambiguation | Zheng-Yu Niu {Zheng-Yu Niu Dblpdbxjdbb}; Dong-Hong Ji {Dong-Hong Ji Dblpedxec}; Chew-Lim Tan {Chew-Lim Tan Dblptxchewlimtan}
+LCC’s WSD systems for Senseval-3 | Adrian Novischi {Adrian Novischi Dblpeexfcgb}; Dan Moldovan {Dan Moldovan Dblpmxdanimoldovan}; Paul Parker {Paul Parker Dblpcbdxdfab}; Adriana Bădulescu {Adriana Badulescu Dblpafxba}; Bob Hauser {Bob Hauser Dblpcbdxdebj}
+Class-based collocations for Word Sense Disambiguation | Tom O’Hara {Tom O’Hara Dblpcdxgfeb}; Rebecca Bruce {Rebecca Bruce Dblpccxdihc}; Jeff Donner {Jeff Donner Dblpcbdxdfbi}; Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}
+The Duluth lexical sample systems in Senseval-3 | Ted Pedersen {Ted Pedersen Dblphbxhja}
+Regularized Least-Squares classification for Word Sense Disambiguation | Marius Popescu {Marius Popescu Dblphhxdaah}
+Probabilistic WSD in Senseval-3 | Judita Preiss {Judita Preiss Dblpcbxdhbc}
+A gloss-centered algorithm for disambiguation | Ganesh Ramakrishnan {Ganesh Ramakrishnan Dblprxganeshramakrishnan}; B. Prithviraj {B. Prithviraj Dblpcbdxdeff}; Pushpak Bhattacharyya {Pushpak Bhattacharyya Dblppxpushpakbhattacharyya}
+KUNLP system in Senseval-3 | Hee-Cheol Seo {Hee-Cheol Seo Dblpagxdidb}; Hae-Chang Rim {Hae-Chang Rim Dblpgbxefid}; Soo-Hong Kim {Soo-Hong Kim Dblpibxjdj}
+UBB system at Senseval-3 | Gabriela Şerban {Gabriela Şerban Dblpggxhj}; Doina Tătar {Doina Tătar Dblptxdoinatatar}
+Pattern abstraction and term similarity for Word Sense Disambiguation: IRST at Senseval-3 | Carlo Strapparava {Carlo Strapparava Dblpfbxccdh}; Alfio Gliozzo {Alfio Gliozzo Dblpfhxcdih}; Claudio Giuliano {Claudio Giuliano Dblpahxcjbd}
+Generative models for semantic role labeling | Cynthia A. Thompson {Cynthia A. Thompson Dblpcbdxdfbf}; Siddharth Patwardhan {Siddharth Patwardhan Dblpafxgfgc}; Carolin Arnold {Carolin Arnold Dblpcbdxdfbg}
+Word Sense Disambiguation by Web mining for word co-occurrence probabilities | Peter Turney {Peter Turney Dblptxpeterdturney}
+The University of Alicante systems at Senseval-3 | Sonia Vázquez {Sonia Vázquez Dblpjgxgaah}; Rafael Romero {Rafael Romero Dblphfxjfayb}; Armando Suárez {Armando Suárez Dblpcixbbfb}; Andrés Montoyo {Andrés Montoyo Dblpgfxgech}; Iulia Nica {Iulia Nica Dblphdxfeag}; Antonia Martí {Antonia Martí Dblpicxeejc}
+The R2D2 team at Senseval-3 | Sonia Vázquez {Sonia Vázquez Dblpjgxgaah}; Rafael Romero {Rafael Romero Dblphfxjfayb}; Armando Suárez {Armando Suárez Dblpcixbbfb}; Andrés Montoyo {Andrés Montoyo Dblpgfxgech}; Manuel García {Manuel García Dblpbaxcdei}; M. Teresa Martín {M. Teresa Martín-Valdivia Dblpmxmariateresamartinvaldivia}; M. Ángel García {M. Ángel García Dblpcbdxdfca}; L. Alfonso Urena {L. Alfonso Ureña-López Dblpifxbff}
+The “Meaning” system on the English all-words task | Luís Villarejo {Luis Villarejo Dblpbaxbeac}; Lluis Màrquez {Lluís Màrquez Dblpgcxd}; Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; David Martínez {David Martinez Dblpacxfhhdyb}; Bernardo Magnini {Bernardo Magnini Dblpajxbice}; Carlo Strapparava {Carlo Strapparava Dblpfbxccdh}; Diana McCarthy {Diana McCarthy Dblpejxbbce}; Andrés Montoyo {Andrés Montoyo Dblpgfxgech}; Armando Suárez {Armando Suárez Dblpcixbbfb}
+The Swarthmore College Senseval-3 system | Richard Wicentowski {Richard Wicentowski Dblpaexdhjb}; Emily Thomforde {Emily Thomforde Dblpgbxbaeij}; Adrian Packel {Adrian Packel Dblpjgxdchg}
+Joining forces to resolve lexical ambiguity: East meets West in Barcelona | Richard Wicentowski {Richard Wicentowski Dblpaexdhjb}; Grace Ngai {Grace Ngai Dblpaaxbiid}; Dekai Wu {Dekai Wu Dblpgixdeif}; Marine Carpuat {Marine Carpuat Dblphbxbich}; Emily Thomforde {Emily Thomforde Dblpgbxbaeij}; Adrian Packel {Adrian Packel Dblpjgxdchg}
+Some experiments with a Naive Bayes WSD system | Deniz Yuret {Deniz Yuret Dblpiexebga}

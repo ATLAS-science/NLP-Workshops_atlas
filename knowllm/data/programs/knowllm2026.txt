@@ -1,0 +1,19 @@
+# KnowLLM 2026, held with ACL 2026
+# source: https://aclanthology.org/volumes/2026.knowfm-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Annotation Frameworks Shape Model Knowledge: Safety Alignment in Large Language Models | Wajdi Zaghouani {Wajdi Zaghouani Dblpdaxfgei}
+Blind Single-Layer Activation Edits Show a Break/Fix Asymmetry in Factual Recall | Zacharie Bugaud {Zacharie Bugaud Dblpecdxhacd}
+What Does Alignment Cost? The Structural Brittleness of Chain-of-Thought Reasoning | Joanna Hao; Shanduojiao Jiang {Shanduojiao Jiang Dblpcgbxcidc}; Sai Asish Nakka
+bLLeQA: Benchmarking LLMs for Grounded Legal Question-Answering in French and Dutch | Nikolay Banar {Nikolay Banar Dblpcgcxgdei}; Ehsan Lotfi {Ehsan Lotfi Dblpbhxhgbfyc}; Jens Van Nooten {Jens Van Nooten Dblpdbfxjdhh}; Marija Kliocaite {Marija Kliocaite Dblpebhxhcch}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+VLA-Forget: Vision-Language-Action Unlearning for Embodied Foundation Models | Ravi Ranjan {Ravi Ranjan Dblpccxbaedj}; Agoritsa Polyzou {Agoritsa Polyzou Dblpbhixeegj}
+Overcoming the Impedance Mismatch: A Theoretical Roadmap for Fusing Foundation Models and Knowledge Graphs | Sahil Rajesh Dhayalkar {Sahil Rajesh Dhayalkar Dblpdhexjejc}
+LLM-MemCluster: Empowering Large Language Models with Dynamic Memory for Text Clustering | Yuanjie Zhu {Yuanjie Zhu Dblpcahxhhib}; Liangwei Yang {Liangwei Yang Dblpcgaxfage}; Ke Xu {Ke Xu Dblpbibxcgcgybi}; Weizhi Zhang {Weizhi Zhang Dblpcafxaehdyb}; Zihe Song {Zihe Song Dblpchgxdffhyb}; Jindong Wang {Jindong Wang Dblpbjxcjgjyb}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+Test-Time Training for Zero-Resource Dense Retrieval Reranking | Shiyan Liu {Shiyan Liu Dblpchdxgaec}; Yichen Li {Yichen Li Dblpchxccei}
+Multimodal Generative Engine Optimization: Rank Manipulation for Vision–Language Model Rankers | Yixuan Du {Yixuan Du Dblpbhdxahjf}; Chenxiao Yu {Chenxiao Yu Dblpcdhxiifj}; Haoyan Xu {Haoyan Xu Dblpbiixjagd}; Ziyi Wang {Ziyi Wang Dblpbgaxcbhbybc}; Yue Zhao {Yue Zhao Dblpeixhgybg}; Xiyang Hu {Xiyang Hu Dblpcdjxiheb}
+Beyond Retrieval: Bi-Temporal State Arbitration for Longitudinal Healthcare Agents | Jianing Zhao {Jianing Zhao Dblpafxibca}; Xiaoquan Zhi {Xiaoquan Zhi Dblpedfxagba}; Xinqiang Yu {Xinqiang Yu Dblpdejxhhcb}
+RSCE: Training-Free Residual Stream Encoding for Persistent Context Amortization | Adam Kamel {Adam Kamel Dblpecexjbhe}; Eric Xu {Eric Xu Dblpihxdjcb}
+Tricking Open-World Object Recognition Models: Uncertainty in Out-of-Distribution Detection | Wout Teillers; Matias Valdenegro-Toro {Matias Valdenegro-Toro Dblpbifxeahc}
+Knowledge Localization and Editability in Small Language Models: A Multi-Stage Experimental Study | Pranamya Nilesh Deshpande; Aiswarya Konavoor {Aiswarya Konavoor Dblpebfxbffd}; Sreedath Panat {Sreedath Panat Dblpcbgxaaja}
+One Retrieval to Cover Them All: Co-occurrence-Aware Knowledge Base Reorganization for Session-Level RAG | Shivam Ratnakar {Shivam Ratnakar Dblpdiaxebjd}; Yixuan Zhu {Yixuan Zhu Dblpcixgaef}; Cecilia Cheng {Cecilia Cheng Dblpbffxjfac}; Chaya Vijayakumar {Chaya Vijayakumar Dblpeeaxeeic}
+@session Organizers |
+@talk Organizing committee | Canyu Chen {Canyu Chen Dblpdbjxcdda} [organizer]; Yuji Zhang [organizer]; Zoey Sha Li [organizer]; Zihan Wang [organizer]; Qineng Wang {Qineng Wang Dblpdgaxgfgb} [organizer]; Jinyan Su {Jinyan Su Dblpbeexdjih} [organizer]; Priyanka Kargupta {Priyanka Kargupta Dblpcfhxighd} [organizer]; Sara Vera Marjanović {Sara Vera Marjanović Dblpdajxghbe} [organizer]; Jeff Z. Pan {Jeff Z. Pan Dblpfjxgeja} [organizer]; Mohit Bansal {Mohit Bansal Dblpdcxfced} [organizer]; Isabelle Augenstein {Isabelle Augenstein Dblpjdxbbece} [organizer]; Jiawei Han {Jiawei Han Dblphxjiaweihan} [organizer]; Heng Ji {Heng Ji Dblpgbxceaiyb} [organizer]; Manling Li {Manling Li Dblpbhixdgca} [organizer]

@@ -1,0 +1,24 @@
+# Settings of the NLP4DH atlas. It has no repository of its own: it lives in
+# the folder nlp4dh/ of the atlas of natural language processing workshops, and its page is docs/nlp4dh/
+# (build: ATLAS_SUB=nlp4dh). Made by tools/import_workshops.py.
+id: nlp4dh
+short: "NLP4DH"
+name: "International Conference on Natural Language Processing for Digital Humanities"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NLP-Workshops_atlas
+site: https://atlas-science.github.io/NLP-Workshops_atlas/nlp4dh/
+intro: >-
+  Every circle is a person who took part in NLP4DH (International Conference on Natural Language Processing for Digital Humanities).
+  It is about language programs for the study of literature, history and art.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops held with other conferences than ACL.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

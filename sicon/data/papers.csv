@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Eliciting Rich Positive Emotions in Dialogue Generation,Ziwei Gong; Qingkai Min; Yue Zhang,,,sicon2023.txt
+1,2023,paper,Detoxifying Online Discourse: A Guided Response Generation Approach for Reducing Toxicity in User-Generated Text,Ritwik Bose; Ian Perera; Bonnie Dorr,,,sicon2023.txt
+1,2023,paper,Large Language Models respond to Influence like Humans,Lewis Griffin; Bennett Kleinberg; Maximilian Mozes; Kimberly Mai; Maria Do Mar Vau; Matthew Caldwell; Augustine Mavor-Parker,,,sicon2023.txt
+1,2023,paper,What Makes a Good Counter-Stereotype? Evaluating Strategies for Automated Responses to Stereotypical Text,Kathleen Fraser; Svetlana Kiritchenko; Isar Nejadgholi; Anna Kerkhof,,,sicon2023.txt
+1,2023,paper,BCause: Reducing group bias and promoting cohesive discussion in online deliberation processes through a simple and engaging online deliberation tool,Lucas Anastasiou; Anna De Liddo,,,sicon2023.txt
+1,2023,paper,Measuring Lexico-Semantic Alignment in Debates with Contextualized Word Representations,Aina Garí Soler; Matthieu Labeau; Chloé Clavel,,,sicon2023.txt
+1,2023,paper,Exploring Linguistic Style Matching in Online Communities: The Role of Social Context and Conversation Dynamics,Aparna Ananthasubramaniam; Hong Chen; Jason Yan; Kenan Alkiek; Jiaxin Pei; Agrima Seth; Lavinia Dunagan; Minje Choi; Benjamin Litterer; David Jurgens,,,sicon2023.txt
+1,2023,session,Organizers,,,,sicon2023.txt
+1,2023,talk,Organizing committee,Kushal Chawla (organizer); Weiyan Shi (organizer),Organizers,,sicon2023.txt
+2,2025,paper,LLM Roleplay: Simulating Human-Chatbot Interaction,Hovhannes Tamoyan; Hendrik Schuff; Iryna Gurevych,,,sicon2025.txt
+2,2025,paper,Prompt Refinement or Fine-tuning? Best Practices for using LLMs in Computational Social Science Tasks,Anders Giovanni Møller; Luca Maria Aiello,,,sicon2025.txt
+2,2025,paper,DecepBench: Benchmarking Multimodal Deception Detection,Ethan Braverman; Vittesh Maganti; Nysa Lalye; Ethan Chen; Akhil Ganti; Aryan Sudhir; Michael Lu; Kevin Zhu; Vasu Sharma; Sean O’Brien,,,sicon2025.txt
+2,2025,paper,Should I go vegan: Evaluating the Persuasiveness of LLMs in Persona-Grounded Dialogues,Shruthi Chockkalingam; Seyed Hossein Alavi; Raymond T. Ng; Vered Shwartz,,,sicon2025.txt
+2,2025,paper,PROTECT: Policy-Related Organizational Value Taxonomy for Ethical Compliance and Trust,Avni Mittal; Sree Hari Nagaralu; Sandipan Dandapat,,,sicon2025.txt
+2,2025,paper,Too Polite to be Human: Evaluating LLM Empathy in Korean Conversations via a DCT-Based Framework,Seoyoon Park; Jaehee Kim; Hansaem Kim,,,sicon2025.txt
+2,2025,paper,Masculine Defaults via Gendered Discourse in Podcasts and Large Language Models,Maria Teleki; Xiangjue Dong; Haoran Liu; James Caverlee,,,sicon2025.txt
+2,2025,paper,CLAIM: An Intent-Driven Multi-Agent Framework for Analyzing Manipulation in Courtroom Dialogues,Disha Sheshanarayana; Tanishka Magar; Ayushi Mittal; Neelam Chaplot,,,sicon2025.txt
+2,2025,paper,Steering Conversational Large Language Models for Long Emotional Support Conversations,Navid Madani; Rohini Srihari,,,sicon2025.txt
+2,2025,paper,Text Overlap: An LLM with Human-like Conversational Behaviors,JiWoo Kim; Minsuk Chang; JinYeong Bak,,,sicon2025.txt
+2,2025,paper,Investment-Driven Social Influence: A Statistical Physics Approach to Advertising Response,Javier Marín,,,sicon2025.txt
+2,2025,paper,Extended Abstract: Probing-Guided Parameter-Efficient Fine-Tuning for Balancing Linguistic Adaptation and Safety in LLM-based Social Influence Systems,Manyana Tiwari,,,sicon2025.txt
+2,2025,session,Organizers,,,,sicon2025.txt
+2,2025,talk,Organizing committee,James Hale (organizer); Brian Deuksin Kwon (organizer); Ritam Dutt (organizer),Organizers,,sicon2025.txt

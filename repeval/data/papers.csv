@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Intrinsic Evaluation of Word Vectors Fails to Predict Extrinsic Performance,Billy Chiu; Anna Korhonen; Sampo Pyysalo,,,repeval2016.txt
+1,2016,paper,A critique of word similarity as a method for evaluating distributional semantic models,Miroslav Batchkarov; Thomas Kober; Jeremy Reffin; Julie Weeds; David Weir,,,repeval2016.txt
+1,2016,paper,Issues in evaluating semantic spaces using word analogies,Tal Linzen,,,repeval2016.txt
+1,2016,paper,Evaluating Word Embeddings Using a Representative Suite of Practical Tasks,Neha Nayak Kennard; Gabor Angeli; Christopher D. Manning,,,repeval2016.txt
+1,2016,paper,Story Cloze Evaluator: Vector Space Representation Evaluation by Predicting What Happens Next,Nasrin Mostafazadeh; Lucy Vanderwende; Wen-tau Yih; Pushmeet Kohli; James Allen,,,repeval2016.txt
+1,2016,paper,Problems With Evaluation of Word Embeddings Using Word Similarity Tasks,Manaal Faruqui; Yulia Tsvetkov; Pushpendre Rastogi; Chris Dyer,,,repeval2016.txt
+1,2016,paper,Intrinsic Evaluations of Word Embeddings: What Can We Do Better?,Anna Gladkova; Aleksandr Drozd,,,repeval2016.txt
+1,2016,paper,Find the word that does not belong: A Framework for an Intrinsic Evaluation of Word Vector Representations,José Camacho-Collados; Roberto Navigli,,,repeval2016.txt
+1,2016,paper,Capturing Discriminative Attributes in a Distributional Space: Task Proposal,Alicia Krebs; Denis Paperno,,,repeval2016.txt
+1,2016,paper,An Improved Crowdsourcing Based Evaluation Technique for Word Embedding Methods,Farhana Ferdousi Liza; Marek Grześ,,,repeval2016.txt
+1,2016,paper,Evaluation of acoustic word embeddings,Sahar Ghannay; Yannick Estève; Nathalie Camelin; Paul Deleglise,,,repeval2016.txt
+1,2016,paper,Evaluating Embeddings using Syntax-based Classification Tasks as a Proxy for Parser Performance,Arne Köhn,,,repeval2016.txt
+1,2016,paper,Evaluating vector space models using human semantic priming results,Allyson Ettinger; Tal Linzen,,,repeval2016.txt
+1,2016,paper,Evaluating embeddings on dictionary-based similarity,Judit Ács; András Kornai,,,repeval2016.txt
+1,2016,paper,Evaluating multi-sense embeddings for semantic resolution monolingually and in word translation,Gábor Borbély; Márton Makrai; Dávid Márk Nemeskey; András Kornai,,,repeval2016.txt
+1,2016,paper,Subsumption Preservation as a Comparative Measure for Evaluating Sense-Directed Embeddings,Ali Seyed,,,repeval2016.txt
+1,2016,paper,Evaluating Informal-Domain Word Representations With UrbanDictionary,Naomi Saphra; Adam Lopez,,,repeval2016.txt
+1,2016,paper,Thematic fit evaluation: an aspect of selectional preferences,Asad Sayeed; Clayton Greenberg; Vera Demberg,,,repeval2016.txt
+1,2016,paper,Improving Reliability of Word Similarity Evaluation by Redesigning Annotation Task and Performance Measure,Oded Avraham; Yoav Goldberg,,,repeval2016.txt
+1,2016,paper,Correlation-based Intrinsic Evaluation of Word Vector Representations,Yulia Tsvetkov; Manaal Faruqui; Chris Dyer,,,repeval2016.txt
+1,2016,paper,Evaluating word embeddings with fMRI and eye-tracking,Anders Søgaard,,,repeval2016.txt
+1,2016,paper,Defining Words with Words: Beyond the Distributional Hypothesis,Iuliana-Elena Parasca; Andreas Lukas Rauter; Jack Roper; Aleksandar Rusinov; Guillaume Bouchard; Sebastian Riedel; Pontus Stenetorp,,,repeval2016.txt
+1,2016,paper,A Proposal for Linguistic Similarity Datasets Based on Commonality Lists,Dmitrijs Milajevs; Sascha Griffiths,,,repeval2016.txt
+1,2016,paper,Probing for semantic evidence of composition by means of simple classification tasks,Allyson Ettinger; Ahmed Elgohary; Philip Resnik,,,repeval2016.txt
+1,2016,paper,SLEDDED: A Proposed Dataset of Event Descriptions for Evaluating Phrase Representations,Laura Rimell; Eva Maria Vecchi,,,repeval2016.txt
+1,2016,paper,Sentence Embedding Evaluation Using Pyramid Annotation,Tal Baumel; Raphael Cohen; Michael Elhadad,,,repeval2016.txt

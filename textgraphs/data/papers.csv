@@ -1,0 +1,84 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,"Social (distributed) language modeling, clustering and dialectometry",David Ellis,,,textgraphs2009.txt
+1,2009,paper,Network analysis reveals structure indicative of syntax in the corpus of undeciphered Indus civilization inscriptions,Sitabhra Sinha; Raj Kumar Pan; Nisha Yadav; Mayank Vahia; Iravatham Mahadevan,,,textgraphs2009.txt
+1,2009,paper,Bipartite spectral graph partitioning to co-cluster varieties and sound correspondences in dialectology,Martijn Wieling; John Nerbonne,,,textgraphs2009.txt
+1,2009,paper,Random Walks for Text Semantic Similarity,Daniel Ramage; Anna N. Rafferty; Christopher D. Manning,,,textgraphs2009.txt
+1,2009,paper,Classifying Japanese Polysemous Verbs based on Fuzzy C-means Clustering,Yoshimi Suzuki; Fumiyo Fukumoto,,,textgraphs2009.txt
+1,2009,paper,WikiWalk: Random walks on Wikipedia for Semantic Relatedness,Eric Yeh; Daniel Ramage; Christopher D. Manning; Eneko Agirre; Aitor Soroa,,,textgraphs2009.txt
+1,2009,paper,Measuring semantic relatedness with vector space models and random walks,Amaç Herdağdelen; Katrin Erk; Marco Baroni,,,textgraphs2009.txt
+1,2009,paper,Graph-based Event Coreference Resolution,Zheng Chen; Heng Ji,,,textgraphs2009.txt
+1,2009,paper,Ranking and Semi-supervised Classification on Large Scale Graphs Using Map-Reduce,Delip Rao; David Yarowsky,,,textgraphs2009.txt
+1,2009,paper,Opinion Graphs for Polarity and Discourse Classification,Swapna Somasundaran; Galileo Namata; Lise Getoor; Janyce Wiebe,,,textgraphs2009.txt
+1,2009,paper,A Cohesion Graph Based Approach for Unsupervised Recognition of Literal and Non-literal Use of Multiword Expressions,Linlin Li; Caroline Sporleder,,,textgraphs2009.txt
+1,2009,paper,Quantitative analysis of treebanks using frequent subtree mining methods,Scott Martens,,,textgraphs2009.txt
+1,2009,session,Organizers,,,,textgraphs2009.txt
+1,2009,talk,Organizing committee,Monojit Choudhury (organizer); Samer Hassan (organizer); Animesh Mukherjee (organizer); Smaranda Muresan (organizer),Organizers,,textgraphs2009.txt
+2,2010,paper,Graph-Based Clustering for Computational Linguistics: A Survey,Zheng Chen; Heng Ji,,,textgraphs2010.txt
+2,2010,paper,Towards the Automatic Creation of a Wordnet from a Term-Based Lexical Network,Hugo Gonçalo Oliveira; Paulo Gomes,,,textgraphs2010.txt
+2,2010,paper,An Investigation on the Influence of Frequency on the Lexical Organization of Verbs,Daniel Cerato Germann; Aline Villavicencio; Maity Siqueira,,,textgraphs2010.txt
+2,2010,paper,Robust and Efficient Page Rank for Word Sense Disambiguation,Diego De Cao; Roberto Basili; Matteo Luciani; Francesco Mesiano; Riccardo Rossi,,,textgraphs2010.txt
+2,2010,paper,Hierarchical Spectral Partitioning of Bipartite Graphs to Cluster Dialects and Identify Distinguishing Features,Martijn Wieling; John Nerbonne,,,textgraphs2010.txt
+2,2010,paper,A Character-Based Intersection Graph Approach to Linguistic Phylogeny,Jessica Enright,,,textgraphs2010.txt
+2,2010,paper,Spectral Approaches to Learning in the Graph Domain,Edwin Hancock,,,textgraphs2010.txt
+2,2010,paper,Cross-Lingual Comparison between Distributionally Determined Word Similarity Networks,Olof Görnerup; Jussi Karlgren,,,textgraphs2010.txt
+2,2010,paper,Co-Occurrence Cluster Features for Lexical Substitutions in Context,Chris Biemann,,,textgraphs2010.txt
+2,2010,paper,Contextually-Mediated Semantic Similarity Graphs for Topic Segmentation,Geetu Ambwani; Anthony Davis,,,textgraphs2010.txt
+2,2010,paper,MuLLinG: MultiLevel Linguistic Graphs for Knowledge Extraction,Vincent Archer,,,textgraphs2010.txt
+2,2010,paper,Experiments with CST-Based Multidocument Summarization,Maria Lucía Castro Jorge; Thiago Pardo,,,textgraphs2010.txt
+2,2010,paper,Distinguishing between Positive and Negative Opinions with Complex Network Features,Diego Raphael Amancio; Renato Fabbri; Osvaldo Novais Oliveira Jr.; Maria das Graças Volpe Nunes; Luciano da Fontoura Costa,,,textgraphs2010.txt
+2,2010,paper,Image and Collateral Text in Support of Auto-Annotation and Sentiment Analysis,Pamela Zontone; Giulia Boato; Jonathon Hare; Paul Lewis; Stefan Siersdorfer; Enrico Minack,,,textgraphs2010.txt
+2,2010,paper,Aggregating Opinions: Explorations into Graphs and Media Content Analysis,Gabriele Tatzl; Christoph Waldhauser,,,textgraphs2010.txt
+2,2010,paper,Eliminating Redundancy by Spectral Relaxation for Multi-Document Summarization,Fumiyo Fukumoto; Akina Sakai; Yoshimi Suzuki,,,textgraphs2010.txt
+2,2010,paper,Computing Word Senses by Semantic Mirroring and Spectral Graph Partitioning,Martin Fagerlund; Magnus Merkel; Lars Eldén; Lars Ahrenberg,,,textgraphs2010.txt
+2,2010,session,Organizers,,,,textgraphs2010.txt
+2,2010,talk,Organizing committee,Carmen Banea (organizer); Alessandro Moschitti (organizer); Swapna Somasundaran (organizer); Fabio Massimo Zanzotto (organizer),Organizers,,textgraphs2010.txt
+3,2011,paper,A Combination of Topic Models with Max-margin Learning for Relation Detection,Dingcheng Li; Swapna Somasundaran; Amit Chakraborty,,,textgraphs2011.txt
+3,2011,paper,Nonparametric Bayesian Word Sense Induction,Xuchen Yao; Benjamin Van Durme,,,textgraphs2011.txt
+3,2011,paper,Invariants and Variability of Synonymy Networks: Self Mediated Agreement by Confluence,Benoît Gaillard; Bruno Gaume; Emmanuel Navarro,,,textgraphs2011.txt
+3,2011,paper,Word Sense Induction by Community Detection,David Jurgens,,,textgraphs2011.txt
+3,2011,paper,Using a Wikipedia-based Semantic Relatedness Measure for Document Clustering,Majid Yazdani; Andrei Popescu-Belis,,,textgraphs2011.txt
+3,2011,paper,"GrawlTCQ: Terminology and Corpora Building by Ranking Simultaneously Terms, Queries and Documents using Graph Random Walks",Xavier Tannier; Javier Couto; Clément de Groc,,,textgraphs2011.txt
+3,2011,paper,Simultaneous Similarity Learning and Feature-Weight Learning for Document Clustering,Pradeep Muthukrishnan; Dragomir Radev; Qiaozhu Mei,,,textgraphs2011.txt
+3,2011,paper,Unrestricted Quantifier Scope Disambiguation,Mehdi Manshadi; James Allen,,,textgraphs2011.txt
+3,2011,paper,From ranked words to dependency trees: two-stage unsupervised non-projective dependency parsing,Anders Søgaard,,,textgraphs2011.txt
+3,2011,session,Organizers,,,,textgraphs2011.txt
+3,2011,talk,Organizing committee,Irina Matveeva (organizer); Alessandro Moschitti (organizer); Lluís Màrquez (organizer); Fabio Massimo Zanzotto (organizer),Organizers,,textgraphs2011.txt
+4,2012,paper,A New Parametric Estimation Method for Graph-based Clustering,Javid Ebrahimi; Mohammad Saniee Abadeh,,,textgraphs2012.txt
+4,2012,paper,Extracting Signed Social Networks from Text,Ahmed Hassan; Amjad Abu-Jbara; Dragomir Radev,,,textgraphs2012.txt
+4,2012,paper,Using Link Analysis to Discover Interesting Messages Spread Across Twitter,Min-Chul Yang; Jung-Tae Lee; Hae-Chang Rim,,,textgraphs2012.txt
+4,2012,paper,Graph Based Similarity Measures for Synonym Extraction from Parsed Text,Einat Minkov; William Cohen,,,textgraphs2012.txt
+4,2012,paper,Semantic Relatedness for Biomedical Word Sense Disambiguation,Kiem-Hieu Nguyen; Cheol-Young Ock,,,textgraphs2012.txt
+4,2012,paper,Identifying Untyped Relation Mentions in a Corpus given an Ontology,Gabor Melli,,,textgraphs2012.txt
+4,2012,paper,Cause-Effect Relation Learning,Zornitsa Kozareva,,,textgraphs2012.txt
+4,2012,paper,Bringing the Associative Ability to Social Tag Recommendation,Miao Fan; Yingnan Xiao; Qiang Zhou,,,textgraphs2012.txt
+4,2012,session,Organizers,,,,textgraphs2012.txt
+4,2012,talk,Organizing committee,Irina Matveeva (organizer); Ahmed Hassan (organizer); Gael Dias (organizer),Organizers,,textgraphs2012.txt
+5,2017,paper,On the “Calligraphy” of Books,Vanessa Queiroz Marinho; Henrique Ferraz de Arruda; Thales Sinelli; Luciano da Fontoura Costa; Diego Raphael Amancio,,,textgraphs2017.txt
+5,2017,paper,Adapting predominant and novel sense discovery algorithms for identifying corpus-specific sense differences,Binny Mathew; Suman Kalyan Maity; Pratip Sarkar; Animesh Mukherjee; Pawan Goyal,,,textgraphs2017.txt
+5,2017,paper,Merging knowledge bases in different languages,Jerónimo Hernández-González; Estevam R. Hruschka Jr.; Tom M. Mitchell,,,textgraphs2017.txt
+5,2017,paper,Parameter Free Hierarchical Graph-Based Clustering for Analyzing Continuous Word Embeddings,Thomas Alexander Trost; Dietrich Klakow,,,textgraphs2017.txt
+5,2017,paper,Spectral Graph-Based Method of Multimodal Word Embedding,Kazuki Fukui; Takamasa Oshikiri; Hidetoshi Shimodaira,,,textgraphs2017.txt
+5,2017,paper,Graph Methods for Multilingual FrameNets,Collin F. Baker; Michael Ellsworth,,,textgraphs2017.txt
+5,2017,paper,Extract with Order for Coherent Multi-Document Summarization,Mir Tafseer Nayeem; Yllias Chali,,,textgraphs2017.txt
+5,2017,paper,"Work Hard, Play Hard: Email Classification on the Avocado and Enron Corpora",Sakhar Alkhereyf; Owen Rambow,,,textgraphs2017.txt
+5,2017,paper,A Graph Based Semi-Supervised Approach for Analysis of Derivational Nouns in Sanskrit,Amrith Krishna; Pavankumar Satuluri; Harshavardhan Ponnada; Muneeb Ahmed; Gulab Arora; Kaustubh Hiware; Pawan Goyal,,,textgraphs2017.txt
+5,2017,paper,Evaluating text coherence based on semantic similarity graph,Jan Wira Gotama Putra; Takenobu Tokunaga,,,textgraphs2017.txt
+5,2017,session,Organizers,,,,textgraphs2017.txt
+5,2017,talk,Organizing committee,Martin Riedl (organizer); Swapna Somasundaran (organizer); Goran Glavaš (organizer); Eduard Hovy (organizer),Organizers,,textgraphs2017.txt
+6,2024,paper,Learning Human Action Representations from Temporal Context in Lifestyle Vlogs,Oana Ignat; Santiago Castro; Weiji Li; Rada Mihalcea,,,textgraphs2024.txt
+6,2024,paper,ConGraT: Self-Supervised Contrastive Pretraining for Joint Graph and Text Embeddings,William Brannon; Wonjune Kang; Suyash Fulay; Hang Jiang; Brandon Roy; Deb Roy; Jad Kabbara,,,textgraphs2024.txt
+6,2024,paper,Uniform Meaning Representation Parsing as a Pipelined Approach,Jayeol Chun; Nianwen Xue,,,textgraphs2024.txt
+6,2024,paper,Financial Product Ontology Population with Large Language Models,Chanatip Saetia; Jiratha Phruetthiset; Tawunrat Chalothorn; Monchai Lertsutthiwong; Supawat Taerungruang; Pakpoom Buabthong,,,textgraphs2024.txt
+6,2024,paper,Prompt Me One More Time: A Two-Step Knowledge Extraction Pipeline with Ontology-Based Verification,Alla Chepurova; Yuri Kuratov; Aydar Bulatov; Mikhail Burtsev,,,textgraphs2024.txt
+6,2024,paper,Towards Understanding Attention-based Reasoning through Graph Structures in Medical Codes Classification,Noon Pokaratsiri Goldstein; Saadullah Amin; Günter Neumann,,,textgraphs2024.txt
+6,2024,paper,Leveraging Graph Structures to Detect Hallucinations in Large Language Models,Noa Nonkes; Sergei Agaronian; Evangelos Kanoulas; Roxana Petcu,,,textgraphs2024.txt
+6,2024,paper,Semantic Graphs for Syntactic Simplification: A Revisit from the Age of LLM,Peiran Yao; Kostyantyn Guzhva; Denilson Barbosa,,,textgraphs2024.txt
+6,2024,paper,TextGraphs 2024 Shared Task on Text-Graph Representations for Knowledge Graph Question Answering,Andrey Sakhovskiy; Mikhail Salnikov; Irina Nikishina; Aida Usmanova; Angelie Kraft; Cedric Möller; Debayan Banerjee; Junbo Huang; Longquan Jiang; Rana Abdullah; Xi Yan; Dmitry Ustalov; Elena Tutubalina; Ricardo Usbeck; Alexander Panchenko,,,textgraphs2024.txt
+6,2024,paper,nlp_enjoyers at TextGraphs-17 Shared Task: Text-Graph Representations for Knowledge Graph Question Answering using all-MPNet,Nikita Kurdiukov; Viktoriia Zinkovich; Sergey Karpukhin; Pavel Tikhomirov,,,textgraphs2024.txt
+6,2024,paper,HW-TSC at TextGraphs-17 Shared Task: Enhancing Inference Capabilities of LLMs with Knowledge Graphs,Wei Tang; Xiaosong Qiao; Xiaofeng Zhao; Min Zhang; Chang Su; Yuang Li; Yinglu Li; Yilun Liu; Feiyu Yao; Shimin Tao; Hao Yang; He Xianghui,,,textgraphs2024.txt
+6,2024,paper,TIGFORMER at TextGraphs-17 Shared Task: A Late Interaction Method for text and Graph Representations in KBQA Classification Task,Mayank Rakesh; Parikshit Saikia; Saket Shrivastava,,,textgraphs2024.txt
+6,2024,paper,NLPeople at TextGraphs-17 Shared Task: Chain of Thought Questioning to Elicit Decompositional Reasoning,Movina Moses; Vishnudev Kuruvanthodi; Mohab Elkaref; Shinnosuke Tanaka; James Barry; Geeth De Mel; Campbell D Watson,,,textgraphs2024.txt
+6,2024,paper,Skoltech at TextGraphs-17 Shared Task: Finding GPT-4 Prompting Strategies for Multiple Choice Questions,Maria Lysyuk; Pavel Braslavski,,,textgraphs2024.txt
+6,2024,paper,JellyBell at TextGraphs-17 Shared Task: Fusing Large Language Models with External Knowledge for Enhanced Question Answering,Julia Belikova; Evegeniy Beliakin; Vasily Konovalov,,,textgraphs2024.txt
+6,2024,session,Organizers,,,,textgraphs2024.txt
+6,2024,talk,Organizing committee,Dmitry Ustalov (organizer); Yanjun Gao (organizer); Alexander Panchenko (organizer); Elena Tutubalina (organizer); Irina Nikishina (organizer); Arti Ramesh (organizer); Andrey Sakhovskiy (organizer); Ricardo Usbeck (organizer); Gerald Penn (organizer); Marco Valentino (organizer),Organizers,,textgraphs2024.txt

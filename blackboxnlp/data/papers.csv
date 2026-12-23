@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Transcoding Compositionally: Using Attention to Find More Generalizable Solutions,Kris Korrel; Dieuwke Hupkes; Verna Dankers; Elia Bruni,,,blackboxnlp2019.txt
+1,2019,paper,Sentiment Analysis Is Not Solved! Assessing and Probing Sentiment Classification,Jeremy Barnes; Lilja Øvrelid; Erik Velldal,,,blackboxnlp2019.txt
+1,2019,paper,Second-order Co-occurrence Sensitivity of Skip-Gram with Negative Sampling,Dominik Schlechtweg; Cennet Oguz; Sabine Schulte im Walde,,,blackboxnlp2019.txt
+1,2019,paper,Can Neural Networks Understand Monotonicity Reasoning?,Hitomi Yanaka; Koji Mineshima; Daisuke Bekki; Kentaro Inui; Satoshi Sekine; Lasha Abzianidze; Johan Bos,,,blackboxnlp2019.txt
+1,2019,paper,Multi-Granular Text Encoding for Self-Explaining Categorization,Zhiguo Wang; Yue Zhang; Mo Yu; Wei Zhang; Lin Pan; Linfeng Song; Kun Xu; Yousef El-Kurdi,,,blackboxnlp2019.txt
+1,2019,paper,The Meaning of “Most” for Visual Question Answering Models,Alexander Kuhnle; Ann Copestake,,,blackboxnlp2019.txt
+1,2019,paper,Do Human Rationales Improve Machine Explanations?,Julia Strout; Ye Zhang; Raymond Mooney,,,blackboxnlp2019.txt
+1,2019,paper,Analyzing the Structure of Attention in a Transformer Language Model,Jesse Vig; Yonatan Belinkov,,,blackboxnlp2019.txt
+1,2019,paper,Detecting Political Bias in News Articles Using Headline Attention,Rama Rohit Reddy Gangula; Suma Reddy Duggenpudi; Radhika Mamidi,,,blackboxnlp2019.txt
+1,2019,paper,Testing the Generalization Power of Neural Network Models across NLI Benchmarks,Aarne Talman; Stergios Chatzikyriakidis,,,blackboxnlp2019.txt
+1,2019,paper,Character Eyes: Seeing Language through Character-Level Taggers,Yuval Pinter; Marc Marone; Jacob Eisenstein,,,blackboxnlp2019.txt
+1,2019,paper,Faithful Multimodal Explanation for Visual Question Answering,Jialin Wu; Raymond Mooney,,,blackboxnlp2019.txt
+1,2019,paper,Evaluating Recurrent Neural Network Explanations,Leila Arras; Ahmed Osman; Klaus-Robert Müller; Wojciech Samek,,,blackboxnlp2019.txt
+1,2019,paper,On the Realization of Compositionality in Neural Networks,Joris Baan; Jana Leible; Mitja Nikolaus; David Rau; Dennis Ulmer; Tim Baumgärtner; Dieuwke Hupkes; Elia Bruni,,,blackboxnlp2019.txt
+1,2019,paper,Learning the Dyck Language with Attention-based Seq2Seq Models,Xiang Yu; Ngoc Thang Vu; Jonas Kuhn,,,blackboxnlp2019.txt
+1,2019,paper,Modeling Paths for Explainable Knowledge Base Completion,Josua Stadelmaier; Sebastian Padó,,,blackboxnlp2019.txt
+1,2019,paper,Probing Word and Sentence Embeddings for Long-distance Dependencies Effects in French and English,Paola Merlo,,,blackboxnlp2019.txt
+1,2019,paper,Derivational Morphological Relations in Word Embeddings,Tomáš Musil; Jonáš Vidra; David Mareček,,,blackboxnlp2019.txt
+1,2019,paper,Hierarchical Representation in Neural Language Models: Suppression and Recovery of Expectations,Ethan Wilcox; Roger Levy; Richard Futrell,,,blackboxnlp2019.txt
+1,2019,paper,Blackbox Meets Blackbox: Representational Similarity & Stability Analysis of Neural Language Models and Brains,Samira Abnar; Lisa Beinborn; Rochelle Choenni; Willem Zuidema,,,blackboxnlp2019.txt
+1,2019,paper,An LSTM Adaptation Study of (Un)grammaticality,Shammur Absar Chowdhury; Roberto Zamparelli,,,blackboxnlp2019.txt
+1,2019,paper,An Analysis of Source-Side Grammatical Errors in NMT,Antonios Anastasopoulos,,,blackboxnlp2019.txt
+1,2019,paper,Finding Hierarchical Structure in Neural Stacks Using Unsupervised Parsing,William Merrill; Lenny Khazan; Noah Amsel; Yiding Hao; Simon Mendelsohn; Robert Frank,,,blackboxnlp2019.txt
+1,2019,paper,Adversarial Attack on Sentiment Classification,Yi-Ting Tsai; Min-Chu Yang; Han-Yu Chen,,,blackboxnlp2019.txt
+1,2019,paper,Open Sesame: Getting inside BERT’s Linguistic Knowledge,Yongjie Lin; Yi Chern Tan; Robert Frank,,,blackboxnlp2019.txt
+1,2019,paper,GEval: Tool for Debugging NLP Datasets and Models,Filip Graliński; Anna Wróblewska; Tomasz Stanisławek; Kamil Grabowski; Tomasz Górecki,,,blackboxnlp2019.txt
+1,2019,paper,From Balustrades to Pierre Vinken: Looking for Syntax in Transformer Self-Attentions,David Mareček; Rudolf Rosa,,,blackboxnlp2019.txt
+1,2019,paper,What Does BERT Look at? An Analysis of BERT’s Attention,Kevin Clark; Urvashi Khandelwal; Omer Levy; Christopher D. Manning,,,blackboxnlp2019.txt
+1,2019,session,Organizers,,,,blackboxnlp2019.txt
+1,2019,talk,Organizing committee,Tal Linzen (organizer); Grzegorz Chrupała (organizer); Yonatan Belinkov (organizer); Dieuwke Hupkes (organizer),Organizers,,blackboxnlp2019.txt

@@ -1,0 +1,28 @@
+# BioNLP 2015, held with ACL 2015
+# source: https://aclanthology.org/volumes/W15-38/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Complex Event Extraction using DRUM | James Allen {James Allen Dblpaxjfallen}; Will de Beaumont {Will de Beaumont Dblpbixicbi}; Lucian Galescu {Lucian Galescu Dblpbaxbafj}; Choh Man Teng {Choh Man Teng Dblptxchohmanteng}
+Making the most of limited training data using distant supervision | Roland Roller {Roland Roller Dblpdbxheaa}; Mark Stevenson {Mark Stevenson Dblpgixgyb}
+An extended dependency graph for relation extraction in biomedical texts | Yifan Peng {Yifan Peng Dblpbfaxhcjfyc}; Samir Gupta {Samir Gupta Dblpcexgegb}; Cathy H. Wu {Cathy Wu Dblpwxcathyhwu}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}
+Event Extraction in pieces:Tackling the partial event identification problem on unseen corpora | Chrysoula Zerva {Chrysoula Zerva Dblpbjaxcajh}; Sophia Ananiadou {Sophia Ananiadou Dblpehxebec}
+Extracting Biological Pathway Models From NLP Event Representations | Michael Spranger {Michael Spranger Dblpdbxfidg}; Sucheendra Palaniappan {Sucheendra Palaniappan Dblpcdxbafga}; Samik Ghosh {Samik Ghosh Dblpaaxeghd}
+Shallow Training is cheap but is it good enough? Experiments with Medical Fact Coding | Ramesh Nallapati {Ramesh Nallapati Dblpfjxehjh}; Radu Florian {Radu Florian Dblpjbxggd}
+Stacked Generalization for Medical Concept Extraction from Clinical Notes | Youngjun Kim {Youngjun Kim Dblpdexdcfc}; Ellen Riloff {Ellen Riloff Dblprxeriloff}
+Extracting Disease-Symptom Relationships by Learning Syntactic Patterns from Dependency Graphs | Mohsen Hassan {Mohsen Hassan Dblpbfcxgbie}; Olfa Makkaoui {Olfa Makkaoui Dblpadxjgfh}; Adrien Coulet {Adrien Coulet Dblpicxefbd}; Yannick Toussaint {Yannick Toussaint Dblpchxcafg}
+Extracting Time Expressions from Clinical Text | Timothy Miller {Timothy Miller Dblpbbhxggcf}; Steven Bethard {Steven Bethard Dblpfcxfceg}; Dmitriy Dligach {Dmitriy Dligach Dblpidxdeeb}; Chen Lin {Chen Lin Dblpdhxdbacyc}; Guergana Savova {Guergana Savova Dblphdxfefb}
+Exploiting Task-Oriented Resources to Learn Word Embeddings for Clinical Abbreviation Expansion | Yue Liu {Yue Liu Dblphexbjdc}; Tao Ge {Tao Ge Dblpbdgxhjcd}; Kusum Mathews {Kusum Mathews Dblpbgaxjeib}; Heng Ji {Heng Ji Dblpgbxceaiyb}; Deborah McGuinness {Deborah McGuinness Dblpmxdlmcguinness}
+Semantic Type Classification of Common Words in Biomedical Noun Phrases | Amy Siu {Amy Siu Dblpbchxbegj}; Gerhard Weikum {Gerhard Weikum Dblpwxgerhardweikum}
+CoMAGD: Annotation of Gene-Depression Relations | Rize Jin {Rize Jin Dblpebxigah}; Jinseon You {Jinseon You Dblpbhexheej}; Jin-Woo Chung {Jin-Woo Chung Dblpehxjgfg}; Hee-Jin Lee {Hee-Jin Lee Dblpbdhxbhci}; Maria Wolters {Maria Wolters Dblpbgxjfeg}; Jong Park {Jong Park Dblphdxfdhg}
+Lexical Characteristics Analysis of Chinese Clinical Documents | Meizhi Ju {Meizhi Ju Dblpbgixhhbi}; Haomin Li {Haomin Li Dblpfgxejcfyb}; Huilong Duan {Huilong Duan Dblpbdxgijb}
+Using word embedding for bio-event extraction | Chen Li {Chen Li Dblplxchenlibb}; Runqing Song {Runqing Song Dblpcaexhbfd}; Maria Liakata {Maria Liakata Dblpgfxgcge}; Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}; Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}; Xiangrong Zhang {Xiangrong Zhang Dblpfcxfcdh}
+Measuring the readability of medical research journal abstracts | Samuel J. Severance {Samuel J. Severance Dblpcaexhafa}; K. Bretonnel Cohen {Kevin Bretonnel Cohen Dblpcxkbretonnelcohen}
+Translating Electronic Health Record Notes from English to Spanish: A Preliminary Study | Weisong Liu {Weisong Liu Dblpgfxcehi}; Shu Cai {Shu Cai Dblpfcxiefb}
+Automatic Detection of Answers to Research Questions from Medline Abstracts | Abdulaziz Alamri {Abdulaziz Alamri Dblpbhexadfj}; Mark Stevenson {Mark Stevenson Dblpgixgyb}
+A preliminary study on automatic identification of patient smoking status in unstructured electronic health records | Jitendra Jonnagaddala {Jitendra Jonnagaddala Dblpbfgxccdi}; Hong-Jie Dai {Hong-Jie Dai Dblpjbxgahi}; Pradeep Ray {Pradeep Ray Dblpegxgbdj}; Siaw-Teng Liaw {Siaw-Teng Liaw Dblpibxheab}
+Restoring the intended structure of Hungarian ophthalmology documents | Borbála Siklósi {Borbála Siklósi Dblpbdaxhihh}; Attila Novák {Attila Novák Dblpbbgxacda}
+Evaluating distributed word representations for capturing semantics of biomedical concepts | Muneeb TH {Muneeb TH Dblpcaexgjac}; Sunil Sahu {Sunil Sahu Dblpbicxcfii}; Ashish Anand {Ashish Anand Dblpacxbbec}
+Investigating Public Health Surveillance using Twitter | Antonio Jimeno Yepes {Antonio Jimeno Yepes Dblpfaxiaii}; Andrew MacKinlay {Andrew MacKinlay Dblpbbixdgad}; Bo Han {Bo Han Dblpaaxdfahyc}
+Clinical Abbreviation Disambiguation Using Neural Word Embeddings | Yonghui Wu {Yonghui Wu Dblpcgxcbijyb}; Jun Xu {Jun Xu Dblpjaxfbeyh}; Yaoyun Zhang {Yaoyun Zhang Dblphhxicag}; Hua Xu {Hua Xu Dblpdbxebbeyb}
+Representing Clinical Diagnostic Criteria in Quality Data Model Using Natural Language Processing | Na Hong {Na Hong Dblpbcexhgje}; Dingcheng Li {Dingcheng Li Dblpigxjhgj}; Yue Yu {Yue Yu Dblpffxcaaiybc}; Hongfang Liu {Hongfang Liu Dblpjcxceah}; Christopher G. Chute {Christopher G. Chute Dblpbdxfffc}; Guoqian Jiang {Guoqian Jiang Dblpgbxbbej}
+@session Organizers |
+@talk Organizing committee | Kevin Bretonnel Cohen {Kevin Bretonnel Cohen Dblpcxkbretonnelcohen} [organizer]; Dina Demner-Fushman {Dina Demner-Fushman Dblpfjxcacj} [organizer]; Sophia Ananiadou {Sophia Ananiadou Dblpehxebec} [organizer]; Jun-ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii} [organizer]

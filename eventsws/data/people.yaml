@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ann-bies-dblpdexgajc, dblp: "34/6092"}
+  - {id: name:anthony-kimball-dblpcagxehhj, dblp: "206/4779"}
+  - {id: name:benjamin-van-durme-dblpagxehhf, dblp: "06/4775"}
+  - {id: name:charley-beller-dblpbdgxihag, dblp: "136/8706"}
+  - {id: name:delia-rusu-dblphfxhcfb, dblp: "75/7251"}
+  - {id: name:eduard-hovy-dblpehxcefe, dblp: "47/2454"}
+  - {id: name:fatemeh-torabi-asr-dblpfaxcbjb, dblp: "50/2191"}
+  - {id: name:jacqueline-aguilar-dblpbegxdjbc, dblp: "146/3912"}
+  - {id: name:james-hodson-dblpbchxfdbcyd, dblp: "127/5312-3"}
+  - {id: name:jan-hajic-dblpeaxbcig, dblp: "40/1286"}
+  - {id: name:joe-ellis-dblpbcgxiibd, dblp: "126/8813"}
+  - {id: name:jonathan-sonntag-dblpbegxebbc, dblp: "146/4112"}
+  - {id: name:jun-araki-dblpbeaxcjeb, dblp: "140/2941"}
+  - {id: name:justin-mott-dblpcdxjhgj, dblp: "23/9769"}
+  - {id: name:manfred-stede-dblpdaxfgff, dblp: "30/5655"}
+  - {id: name:mariah-hamang-dblpcagxehbj, dblp: "206/4719"}
+  - {id: name:martha-palmer-dblppxmarthastonepalmer, dblp: "p/MarthaStonePalmer"}
+  - {id: name:mary-brunson-dblpbiexighf, dblp: "184/8675"}
+  - {id: name:ondrej-dusek-dblpbcgxihdj, dblp: "126/8739"}
+  - {id: name:paul-mcnamee-dblphdxeibg, dblp: "73/4816"}
+  - {id: name:pushpendre-rastogi-dblpbegxebga, dblp: "146/4160"}
+  - {id: name:rachel-rudinger-dblpbdgxihea, dblp: "136/8740"}
+  - {id: name:rei-ikuta-dblpcagxegjh, dblp: "206/4697"}
+  - {id: name:sean-monahan-dblpbejxbead, dblp: "149/1403"}
+  - {id: name:seth-kulick-dblpdbxeigg, dblp: "31/4866"}
+  - {id: name:stephanie-strassel-dblpgfxbgee, dblp: "65/1644"}
+  - {id: name:teruko-mitamura-dblpjaxhif, dblp: "90/785"}
+  - {id: name:tim-o-gorman-dblpbgfxahhi, dblp: "165/0778"}
+  - {id: name:will-styler-dblpbdgxjceb, dblp: "136/9241"}
+  - {id: name:yulia-grishina-dblpbifxfgab, dblp: "185/5601"}
+  - {id: name:zdenka-uresova-dblpfbxjhha, dblp: "51/9770"}
+  - {id: name:zhiyi-song-dblpcbxibfe, dblp: "21/8154"}
