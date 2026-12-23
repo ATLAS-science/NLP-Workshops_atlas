@@ -1,5 +1,5 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:george-giannakopoulos-dblphfxgjcg,George Giannakopoulos,,3,0,0,0,0,0,0,2013,2013,2013,6,0,high,one spelling of the name
+name:george-giannakopoulos-dblphfxgjcg,George Giannakopoulos,,3,0,0,0,0,1,0,2013,2013,2013,6,0,high,one spelling of the name
 name:jeff-kubina-dblpbggxaeag,Jeff Kubina,,2,0,0,0,0,0,0,2013,2013,2013,5,1,high,one spelling of the name
 name:john-conroy-dblpdixbcif,John Conroy,,2,0,0,0,0,0,0,2013,2013,2013,5,1,high,one spelling of the name
 name:josef-steinberger-dblpgdxfibe,Josef Steinberger,,2,0,0,0,0,0,0,2013,2013,2013,3,0,high,one spelling of the name
@@ -56,3 +56,4 @@ name:xiaoge-li-dblpbfdxdjhe,Xiaoge Li,,1,0,0,0,0,0,0,2003,2003,2003,3,3,high,one
 name:yi-kai-liu,Yi-Kai Liu,,1,0,0,0,0,0,0,2013,2013,2013,5,1,high,one spelling of the name
 name:yu-liu,Yu Liu,,1,0,0,0,0,0,0,2013,2013,2013,4,0,high,one spelling of the name
 name:yutaka-sasaki-dblpjdxebih,Yutaka Sasaki,,1,0,0,0,0,0,0,2003,2003,2003,3,4,high,one spelling of the name
+name:georgios-petasis-dblpdbxdcfa,Georgios Petasis,,0,0,0,0,0,1,0,2013,2013,2013,0,-1,medium,"speaker or session chair only, known by name"

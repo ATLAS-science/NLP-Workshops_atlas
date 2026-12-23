@@ -1,12 +1,13 @@
 # SIGMORPHON 2002, held with ACL 2002
-# source: https://aclanthology.org/volumes/W02-6/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W02-06/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Unsupervised Learning of Morphology for Building Lexicon for a Highly Inflectional Language | Utpal Sharma {Utpal Sharma Dblphhxdfaa}; Jugal Kalita {Jugal Kalita Dblphixfggc}; Rajib Das {Rajib Das Dblpihxffcd}
 Unsupervised Learning of Morphology Using a Novel Directed Search Algorithm: Taking the First Step | Matthew G. Snover {Matthew G. Snover Dblpjcxcabb}; Gaja E. Jarosz {Gaja E. Jarosz Dblpbgbxhhdi}; Michael R. Brent {Michael R. Brent Dblpjcxgdfc}
 Unsupervised Discovery of Morphemes | Mathias Creutz {Mathias Creutz Dblpfbxbbej}; Krista Lagus {Krista Lagus Dblpadxbgjf}
 Unsupervised Learning of Morphology Without Morphemes | Sylvain Neuvel {Sylvain Neuvel Dblpbaxfcjj}; Sean A. Fulop {Sean A. Fulop Dblpejxfiff}
-Using eigenvectors of the bigram graph to infer morpheme identity | Mikhail Belkin {Mikhail Belkin Dblpebxcddh}; John Goldsmith {John Goldsmith Dblpeixfcjh}
+Using eigenvectors of the bigram graph to infer morpheme identity | Mikhail Belkin {Mikhail Belkin Dblpebxcddh}; John Goldsmith {John A. Goldsmith Dblpeixfcjh}
 Unsupervised discovery of morphologically related words based on orthographic and semantic similarity | Marco Baroni {Marco Baroni Dblpibxdiii}; Johannes Matiasek {Johannes Matiasek Dblpjgxhig}; Harald Trost {Harald Trost Dblpacxgdcg}
 Modeling English Past Tense Intuitions with Minimal Generalization | Adam Albright {Adam Albright Dblphcxiifd}; Bruce Hayes {Bruce Hayes Dblpbfhxccbj}
 Probabilistic Context-Free Grammars for Phonology | Karin Müller {Karin Müller Dblpfdxbbfi}
+@session Organizers |
+@talk Organizing committee | Mike Maxwell {Mike Maxwell Dblpjaxebij} [organizer]

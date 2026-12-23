@@ -24,7 +24,7 @@
    "year": 2002,
    "dates": "July 6-12, 2002",
    "place": "Philadelphia, PA, USA",
-   "web": "https://aclanthology.org/volumes/W02-2/",
+   "web": "https://aclanthology.org/volumes/W02-02/",
    "programme": true,
    "host": "acl"
   },
@@ -51,7 +51,7 @@
    "year": 2008,
    "dates": "June 15-20, 2008",
    "place": "Columbus, OH, USA",
-   "web": "https://aclanthology.org/volumes/W08-1/",
+   "web": "https://aclanthology.org/volumes/W08-01/",
    "programme": true,
    "host": "acl"
   },
@@ -4739,18 +4739,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:koiti-hasida-dblphhxfiic",
-   "name": "Kôiti Hasida",
-   "aliases": [],
-   "dblp": [
-    "77/5882"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
    "id": "name:laila-dybkjaer-dblpgjxcejb",
    "name": "Laila Dybkjær",
    "aliases": [],
@@ -4763,11 +4751,59 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:akira-kurematsu-dblpfixghff",
+   "name": "Akira Kurematsu",
+   "aliases": [],
+   "dblp": [
+    "58/6755"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:alexander-i-rudnicky-dblpcjxfeab",
+   "name": "Alexander I. Rudnicky",
+   "aliases": [],
+   "dblp": [
+    "29/5401"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:koiti-hasida-dblphhxfiic",
+   "name": "Kôiti Hasida",
+   "aliases": [],
+   "dblp": [
+    "77/5882"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:susan-mcroy-dblpmxsusanmcroy",
    "name": "Susan McRoy",
    "aliases": [],
    "dblp": [
     "m/SusanMcRoy"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:syun-tutiya-dblpiexcded",
+   "name": "Syun Tutiya",
+   "aliases": [],
+   "dblp": [
+    "84/2343"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6350,6 +6386,50 @@
     {
      "id": "name:evely-vutt-dblpdgxcdgf",
      "as_printed": "Evely Vutt"
+    }
+   ]
+  },
+  {
+   "id": "sigdial2003:028",
+   "edition": 3,
+   "year": 2003,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sigdial2003:029",
+   "edition": 3,
+   "year": 2003,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:akira-kurematsu-dblpfixghff",
+     "as_printed": "Akira Kurematsu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alexander-i-rudnicky-dblpcjxfeab",
+     "as_printed": "Alexander I. Rudnicky",
+     "role": "organizer"
+    },
+    {
+     "id": "name:syun-tutiya-dblpiexcded",
+     "as_printed": "Syun Tutiya",
+     "role": "organizer"
+    },
+    {
+     "id": "name:laila-dybkjaer-dblpgjxcejb",
+     "as_printed": "Laila Dybkjær",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-traum-dblpeixcjdc",
+     "as_printed": "David R. Traum",
+     "role": "organizer"
     }
    ]
   },

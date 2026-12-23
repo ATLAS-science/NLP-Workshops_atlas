@@ -6,7 +6,7 @@ edition,year,kind,title,people,session,track,programme
 1,2000,paper,"Sinica Treebank: Design Criteria, Annotation Guidelines, and On-line Interface",Chu-Ren Huang; Feng-Yi Chen; Keh-Jiann Chen; Zhao-ming Gao; Kuang-Yu Chen,,,sighan2000.txt
 1,2000,paper,Enhancement of a Chinese Discourse Marker Tagger with C4.5,Benjamin K. T’sou; Tom B.Y Lai; Samuel W.K. Chan; Weijun Gao; Xuegang Zhan,,,sighan2000.txt
 1,2000,paper,Statistically-Enhanced New Word Identification in a Rule-Based Chinese System,Andi Wu; Zixin Jiang,,,sighan2000.txt
-1,2000,paper,"Comparing Lexicalized Treebank Grammars Extracted from Chinese, Korean, and English Corpora",Fei Xia; Chunghye Han; Martha Palmer; Aravind Joshi,,,sighan2000.txt
+1,2000,paper,"Comparing Lexicalized Treebank Grammars Extracted from Chinese, Korean, and English Corpora",Fei Xia; Chunghye Han; Martha Palmer; Aravind K. Joshi,,,sighan2000.txt
 1,2000,paper,The Research of Word Sense Disambiguation Method Based on Co-occurrence Frequency of Hownet,Erhong Yang; Guoqing Zhang; Yongkui Zhang,,,sighan2000.txt
 1,2000,paper,A Trainable Method for Extracting Chinese Entity Names and Their Relations,Yimin Zhang; Joe F. Zhou,,,sighan2000.txt
 1,2000,paper,Statistics Based Hybrid Approach to Chinese Base Phrase Identification,Tie-jun Zhao; Mu-yun Yang; Fang Liu; Jian-min Yao; Hao Yu,,,sighan2000.txt
@@ -20,6 +20,8 @@ edition,year,kind,title,people,session,track,programme
 1,2000,paper,Extraction of Chinese Compound Words - An Experimental Study on a Very Large Corpus,Jian Zhang; Jianfeng Gao; Ming Zhou,,,sighan2000.txt
 1,2000,paper,An Algorithm for Situation Classification of Chinese Verbs,Xiaodan Zhu; Chunfa Yuan; Kam-Fai Wong; Wenjie Li,,,sighan2000.txt
 1,2000,paper,Zero Anaphors in Chinese Discourse Processing,Chin-Chuan Cheng,,,sighan2000.txt
+1,2000,session,Organizers,,,,sighan2000.txt
+1,2000,talk,Organizing committee,Martha Palmer (organizer); Mitchell P. Marcus (organizer); Aravind K. Joshi (organizer); Fei Xia (organizer),Organizers,,sighan2000.txt
 2,2003,paper,Unsupervised Training for Overlapping Ambiguity Resolution in Chinese Word Segmentation,Mu Li; Jianfeng Gao; Chang-Ning Huang; Jianfeng Li,,,sighan2003.txt
 2,2003,paper,Class Based Sense Definition Model for Word Sense Tagging and Disambiguation,Tracy Lin; Jason S. Chang,,,sighan2003.txt
 2,2003,paper,Utterance Segmentation Using Combined Approach Based on Bi-directional N-gram and Maximum Entropy,Ding Liu; Chengqing Zong,,,sighan2003.txt
@@ -51,6 +53,8 @@ edition,year,kind,title,people,session,track,programme
 2,2003,paper,SYSTRAN’s Chinese Word Segmentation,Jin Yang; Jean Senellart; Remi Zajac,,,sighan2003.txt
 2,2003,paper,HHMM-based Chinese Lexical Analyzer ICTCLAS,Hua-Ping Zhang; Hong-Kui Yu; De-Yi Xiong; Qun Liu,,,sighan2003.txt
 2,2003,paper,Chunking-based Chinese Word Tokenization,GuoDong Zhou,,,sighan2003.txt
+2,2003,session,Organizers,,,,sighan2003.txt
+2,2003,talk,Organizing committee,Qing Ma (organizer); Fei Xia (organizer),Organizers,,sighan2003.txt
 3,2004,paper,Segmentation of Chinese Long Sentences Using Commas,Meixun Jin; Mi-Young Kim; Dongil Kim; Jong-Hyeok Lee,,,sighan2004.txt
 3,2004,paper,A Preliminary Study on Probabilistic Models for Chinese Abbreviations,Jing-Shin Chang; Yu-Tso Lai,,,sighan2004.txt
 3,2004,paper,Document Re-ranking based on Global and Local Terms,Lingpeng Yang; DongHong Ji; Li Tang,,,sighan2004.txt
@@ -73,6 +77,8 @@ edition,year,kind,title,people,session,track,programme
 3,2004,paper,A New Chinese Natural Language Understanding Architecture Based on Multilayer Search Mechanism,Wanxiang Che; Ting Liu; Sheng Li,,,sighan2004.txt
 3,2004,paper,Aligning Bilingual Corpora Using Sentences Location Information,Weigang Li; Ting Liu; Zhen Wang; Sheng Li,,,sighan2004.txt
 3,2004,paper,An Integrated Method for Chinese Unknown Word Extraction,Zhiyong Luo; Rou Song,,,sighan2004.txt
+3,2004,session,Organizers,,,,sighan2004.txt
+3,2004,talk,Organizing committee,Qin Lu (organizer); Oliver Streiter (organizer),Organizers,,sighan2004.txt
 4,2006,paper,Improving Context Vector Models by Feature Clustering for Automatic Thesaurus Construction,Jia-Ming You; Keh-Jiann Chen,,,sighan2006.txt
 4,2006,paper,Regional Variation of Domain-Specific Lexical Items: Toward a Pan-Chinese Lexical Resource,Olivia O.Y. Kwong; Benjamin K. T’sou,,,sighan2006.txt
 4,2006,paper,Mining Atomic Chinese Abbreviation Pairs: A Probabilistic Model for Single Character Word Recovery,Jing-Shin Chang; Wei-Lun Teng,,,sighan2006.txt

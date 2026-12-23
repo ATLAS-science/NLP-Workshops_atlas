@@ -1,7 +1,6 @@
 # MWE 2004, held with ACL 2004
-# source: https://aclanthology.org/volumes/W04-4/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W04-04/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Statistical Measures of the Semi-Productivity of Light Verb Constructions | Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}; Afsaneh Fazly {Afsaneh Fazly Dblpiexbjgj}; Ryan North {Ryan North Dblpafxdgbe}
 Paraphrasing of Japanese Light-verb Constructions Based on Lexical Conceptual Structure | Atsushi Fujita {Atsushi Fujita Dblpeexcich}; Kentaro Furihata {Kentaro Furihata Dblpbhgxchbj}; Kentaro Inui {Kentaro Inui Dblpjaxddbf}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}; Koichi Takeuchi {Koichi Takeuchi Dblpgcxbgac}
 What is at Stake: a Case Study of Russian Expressions Starting with a Preposition | Serge Sharoff {Serge Sharoff Dblpejxgah}
@@ -15,3 +14,5 @@ Frozen Sentences of Portuguese: Formal Descriptions for NLP | Jorge Baptista {Jo
 Lexical Encoding of MWEs | Aline Villavicencio {Aline Villavicencio Dblpvxalinevillavicencio}; Ann Copestake {Ann Copestake Dblphdxfiab}; Benjamin Waldron {Benjamin Waldron Dblphbxibgd}; Fabre Lambeau {Fabre Lambeau Dblpbbgxacij}
 Non-Contiguous Word Sequences for Information Retrieval | Antoine Doucet {Antoine Doucet Dblpigxbgjb}; Helana Ahonen-Myka
 NP-External Arguments: A Study of Argument Sharing in English | Adam Meyers {Adam Meyers Dblpjexhfba}; Ruth Reeves {Ruth Reeves Dblpbbgxaebg}; Catherine Macleod {Catherine Macleod Dblpfcxfga}
+@session Organizers |
+@talk Organizing committee | Takaaki Tanaka {Takaaki Tanaka Dblpdfxchfc} [organizer]; Aline Villavicencio {Aline Villavicencio Dblpvxalinevillavicencio} [organizer]; Francis Bond {Francis Bond Dblpgbxbiai} [organizer]; Anna Korhonen {Anna Korhonen Dblpbexgfdc} [organizer]

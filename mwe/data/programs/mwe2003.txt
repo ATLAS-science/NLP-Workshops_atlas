@@ -1,7 +1,6 @@
 # MWE 2003, held with ACL 2003
 # source: https://aclanthology.org/volumes/W03-18/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Complex Structuring of Term Variants for Question Answering | James Dowdall {James Dowdall Dblpcdxdbb}; Fabio Rinaldi {Fabio Rinaldi Dblpeixghji}; Fidelia Ibekwe-SanJuan {Fidelia Ibekwe-SanJuan Dblphaxbdff}; Eric SanJuan {Eric SanJuan Dblpjexgihh}
 Conceptual Structuring through Term Variations | Béatrice Daille {Béatrice Daille Dblpegxccf}
 Noun-Noun Compound Machine Translation A Feasibility Study on Shallow Processing | Takaaki Tanaka {Takaaki Tanaka Dblpdfxchfc}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}
@@ -15,3 +14,5 @@ Detecting a Continuum of Compositionality in Phrasal Verbs | Diana McCarthy {Dia
 A Disambiguation Method for Japanese Compound Verbs | Kiyoko Uchiyama {Kiyoko Uchiyama Dblpbgxbajj}; Shun Ishizaki {Shun Ishizaki Dblpefxdchf}
 An Empirical Model of Multiword Expression Decomposability | Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Colin Bannard {Colin Bannard Dblpiixdhfc}; Takaaki Tanaka {Takaaki Tanaka Dblpdfxchfc}; Dominic Widdows {Dominic Widdows Dblpihxebbd}
 Licensing Complex Prepositions via Lexical Constraints | Beata Trawinski {Beata Trawinski Dblpibxibgc}
+@session Organizers |
+@talk Organizing committee | Francis Bond {Francis Bond Dblpgbxbiai} [organizer]; Anna Korhonen {Anna Korhonen Dblpbexgfdc} [organizer]; Diana McCarthy {Diana McCarthy Dblpejxbbce} [organizer]; Aline Villavicencio {Aline Villavicencio Dblpvxalinevillavicencio} [organizer]

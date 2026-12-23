@@ -24,7 +24,7 @@
    "year": 2004,
    "dates": "July 21-26, 2004",
    "place": "Barcelona, Spain",
-   "web": "https://aclanthology.org/volumes/W04-4/",
+   "web": "https://aclanthology.org/volumes/W04-04/",
    "programme": true,
    "host": "acl"
   },
@@ -60,7 +60,7 @@
    "year": 2011,
    "dates": "June 19-24, 2011",
    "place": "Portland, OR, USA",
-   "web": "https://aclanthology.org/volumes/W11-8/",
+   "web": "https://aclanthology.org/volumes/W11-08/",
    "programme": true,
    "host": "acl"
   },
@@ -154,6 +154,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:takaaki-tanaka-dblpdfxchfc",
+   "name": "Takaaki Tanaka",
+   "aliases": [],
+   "dblp": [
+    "35/2752"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:afsaneh-fazly-dblpiexbjgj",
    "name": "Afsaneh Fazly",
    "aliases": [],
@@ -171,18 +183,6 @@
    "aliases": [],
    "dblp": [
     "88/3752"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:takaaki-tanaka-dblpdfxchfc",
-   "name": "Takaaki Tanaka",
-   "aliases": [],
-   "dblp": [
-    "35/2752"
    ],
    "orcid": "",
    "affiliations": [],
@@ -460,23 +460,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:agata-savary-dblpdcxgbbh",
-   "name": "Agata Savary",
+   "id": "name:francis-bond-dblpgbxbiai",
+   "name": "Francis Bond",
    "aliases": [],
    "dblp": [
-    "32/6117"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:begona-villada-moiron-dblpacxiage",
-   "name": "Begoña Villada Moirón",
-   "aliases": [],
-   "dblp": [
-    "02/8064"
+    "61/1808"
    ],
    "orcid": "",
    "affiliations": [],
@@ -496,11 +484,23 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:francis-bond-dblpgbxbiai",
-   "name": "Francis Bond",
+   "id": "name:agata-savary-dblpdcxgbbh",
+   "name": "Agata Savary",
    "aliases": [],
    "dblp": [
-    "61/1808"
+    "32/6117"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:begona-villada-moiron-dblpacxiage",
+   "name": "Begoña Villada Moirón",
+   "aliases": [],
+   "dblp": [
+    "02/8064"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3264,6 +3264,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:anna-korhonen-dblpbexgfdc",
+   "name": "Anna Korhonen",
+   "aliases": [],
+   "dblp": [
+    "14/6532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:carla-parra-escartin-dblpbcgxigaf",
    "name": "Carla Parra Escartín",
    "aliases": [],
@@ -3616,6 +3628,45 @@
    ]
   },
   {
+   "id": "mwe2003:013",
+   "edition": 1,
+   "year": 2003,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mwe2003:014",
+   "edition": 1,
+   "year": 2003,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:francis-bond-dblpgbxbiai",
+     "as_printed": "Francis Bond",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anna-korhonen-dblpbexgfdc",
+     "as_printed": "Anna Korhonen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:diana-mccarthy-dblpejxbbce",
+     "as_printed": "Diana McCarthy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aline-villavicencio-dblpvxalinevillavicencio",
+     "as_printed": "Aline Villavicencio",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
    "id": "mwe2004:000",
    "edition": 2,
    "year": 2004,
@@ -3898,6 +3949,45 @@
     {
      "id": "name:catherine-macleod-dblpfcxfga",
      "as_printed": "Catherine Macleod"
+    }
+   ]
+  },
+  {
+   "id": "mwe2004:013",
+   "edition": 2,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mwe2004:014",
+   "edition": 2,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:takaaki-tanaka-dblpdfxchfc",
+     "as_printed": "Takaaki Tanaka",
+     "role": "organizer"
+    },
+    {
+     "id": "name:aline-villavicencio-dblpvxalinevillavicencio",
+     "as_printed": "Aline Villavicencio",
+     "role": "organizer"
+    },
+    {
+     "id": "name:francis-bond-dblpgbxbiai",
+     "as_printed": "Francis Bond",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anna-korhonen-dblpbexgfdc",
+     "as_printed": "Anna Korhonen",
+     "role": "organizer"
     }
    ]
   },

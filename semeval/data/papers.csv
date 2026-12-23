@@ -105,6 +105,8 @@ edition,year,kind,title,people,session,track,programme
 2,2004,paper,The Swarthmore College Senseval-3 system,Richard Wicentowski; Emily Thomforde; Adrian Packel,,,semeval2004.txt
 2,2004,paper,Joining forces to resolve lexical ambiguity: East meets West in Barcelona,Richard Wicentowski; Grace Ngai; Dekai Wu; Marine Carpuat; Emily Thomforde; Adrian Packel,,,semeval2004.txt
 2,2004,paper,Some experiments with a Naive Bayes WSD system,Deniz Yuret,,,semeval2004.txt
+2,2004,session,Organizers,,,,semeval2004.txt
+2,2004,talk,Organizing committee,Rada Mihalcea (organizer); Philip Edmonds (organizer),Organizers,,semeval2004.txt
 3,2007,paper,SemEval-2007 Task 01: Evaluating WSD on Cross-Language Information Retrieval,Eneko Agirre; Bernardo Magnini; Oier Lopez de Lacalle; Arantxa Otegi; German Rigau; Piek Vossen,,,semeval2007.txt
 3,2007,paper,SemEval-2007 Task 02: Evaluating Word Sense Induction and Discrimination Systems,Eneko Agirre; Aitor Soroa,,,semeval2007.txt
 3,2007,paper,SemEval-2007 Task 04: Classification of Semantic Relations between Nominals,Roxana Girju; Preslav Nakov; Vivi Nastase; Stan Szpakowicz; Peter Turney; Deniz Yuret,,,semeval2007.txt

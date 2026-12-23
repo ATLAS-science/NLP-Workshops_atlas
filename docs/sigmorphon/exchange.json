@@ -15,7 +15,7 @@
    "year": 1994,
    "dates": "June 27-30, 1994",
    "place": "Las Cruces, NM, USA",
-   "web": "https://aclanthology.org/volumes/W94-2/",
+   "web": "https://aclanthology.org/volumes/W94-02/",
    "programme": true,
    "host": "acl"
   },
@@ -33,7 +33,7 @@
    "year": 1998,
    "dates": "August 10-14, 1998",
    "place": "Montreal, Canada",
-   "web": "https://aclanthology.org/volumes/W98-9/",
+   "web": "https://aclanthology.org/volumes/W98-09/",
    "programme": true,
    "host": "acl"
   },
@@ -42,7 +42,7 @@
    "year": 2002,
    "dates": "July 6-12, 2002",
    "place": "Philadelphia, PA, USA",
-   "web": "https://aclanthology.org/volumes/W02-6/",
+   "web": "https://aclanthology.org/volumes/W02-06/",
    "programme": true,
    "host": "acl"
   },
@@ -51,7 +51,7 @@
    "year": 2004,
    "dates": "July 21-26, 2004",
    "place": "Barcelona, Spain",
-   "web": "https://aclanthology.org/volumes/W04-1/",
+   "web": "https://aclanthology.org/volumes/W04-01/",
    "programme": true,
    "host": "acl"
   },
@@ -69,7 +69,7 @@
    "year": 2008,
    "dates": "June 15-20, 2008",
    "place": "Columbus, OH, USA",
-   "web": "https://aclanthology.org/volumes/W08-7/",
+   "web": "https://aclanthology.org/volumes/W08-07/",
    "programme": true,
    "host": "acl"
   },
@@ -593,6 +593,18 @@
    "aliases": [],
    "dblp": [
     "52/4310"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-bird-dblpaixddba",
+   "name": "Steven Bird",
+   "aliases": [],
+   "dblp": [
+    "08/3310"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1186,18 +1198,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:steven-bird-dblpaixddba",
-   "name": "Steven Bird",
-   "aliases": [],
-   "dblp": [
-    "08/3310"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:sudeshna-sarkar-dblpgbxdbjh",
    "name": "Sudeshna Sarkar",
    "aliases": [],
@@ -1294,11 +1294,37 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:richard-wicentowski-dblpaexdhjb",
+   "name": "Richard Wicentowski",
+   "aliases": [],
+   "dblp": [
+    "04/3791"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jason-eisner-dblpdhxdcgd",
    "name": "Jason Eisner",
    "aliases": [],
    "dblp": [
     "37/3263"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-a-goldsmith-dblpeixfcjh",
+   "name": "John A. Goldsmith",
+   "aliases": [
+    "John Goldsmith"
+   ],
+   "dblp": [
+    "48/5297"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1323,18 +1349,6 @@
    "aliases": [],
    "dblp": [
     "51/2464"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:richard-wicentowski-dblpaexdhjb",
-   "name": "Richard Wicentowski",
-   "aliases": [],
-   "dblp": [
-    "04/3791"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3407,18 +3421,6 @@
    "aliases": [],
    "dblp": [
     "96/786"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:john-goldsmith-dblpeixfcjh",
-   "name": "John Goldsmith",
-   "aliases": [],
-   "dblp": [
-    "48/5297"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5964,6 +5966,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:mike-maxwell-dblpjaxebij",
+   "name": "Mike Maxwell",
+   "aliases": [],
+   "dblp": [
+    "90/4189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:sandra-kuebler-dblpbaxbgeb",
    "name": "Sandra Kuebler",
    "aliases": [],
@@ -6114,6 +6128,30 @@
     {
      "id": "name:michael-r-brent-dblpjcxgdfc",
      "as_printed": "Michael R. Brent"
+    }
+   ]
+  },
+  {
+   "id": "sigmorphon1994:008",
+   "edition": 1,
+   "year": 1994,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sigmorphon1994:009",
+   "edition": 1,
+   "year": 1994,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:steven-bird-dblpaixddba",
+     "as_printed": "Steven Bird",
+     "role": "organizer"
     }
    ]
   },
@@ -6478,7 +6516,7 @@
      "as_printed": "Mikhail Belkin"
     },
     {
-     "id": "name:john-goldsmith-dblpeixfcjh",
+     "id": "name:john-a-goldsmith-dblpeixfcjh",
      "as_printed": "John Goldsmith"
     }
    ]
@@ -6534,6 +6572,30 @@
     {
      "id": "name:karin-muller-dblpfdxbbfi",
      "as_printed": "Karin Müller"
+    }
+   ]
+  },
+  {
+   "id": "sigmorphon2002:008",
+   "edition": 4,
+   "year": 2002,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sigmorphon2002:009",
+   "edition": 4,
+   "year": 2002,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mike-maxwell-dblpjaxebij",
+     "as_printed": "Mike Maxwell",
+     "role": "organizer"
     }
    ]
   },
@@ -6752,6 +6814,35 @@
     {
      "id": "name:yasin-y-lmaz-dblphfxfahhyb",
      "as_printed": "Yasin Yılmaz"
+    }
+   ]
+  },
+  {
+   "id": "sigmorphon2004:011",
+   "edition": 5,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sigmorphon2004:012",
+   "edition": 5,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:john-a-goldsmith-dblpeixfcjh",
+     "as_printed": "John A. Goldsmith",
+     "role": "organizer"
+    },
+    {
+     "id": "name:richard-wicentowski-dblpaexdhjb",
+     "as_printed": "Richard Wicentowski",
+     "role": "organizer"
     }
    ]
   },

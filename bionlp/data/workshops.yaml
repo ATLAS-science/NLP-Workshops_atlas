@@ -10,10 +10,10 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2002, dates: "July 6-12, 2002", place: "Philadelphia, PA, USA", web: "https://aclanthology.org/volumes/W02-3/", program: "bionlp2002.txt", checked: true, host: acl}
+- {n: 1, year: 2002, dates: "July 6-12, 2002", place: "Philadelphia, PA, USA", web: "https://aclanthology.org/volumes/W02-03/", program: "bionlp2002.txt", checked: true, host: acl}
 - {n: 2, year: 2003, dates: "July 7-12, 2003", place: "Sapporo, Japan", web: "https://aclanthology.org/volumes/W03-13/", program: "bionlp2003.txt", checked: true, host: acl}
 - {n: 3, year: 2007, dates: "June 23-30, 2007", place: "Prague, Czech Republic", web: "https://aclanthology.org/volumes/W07-10/", program: "bionlp2007.txt", checked: true, host: acl}
-- {n: 4, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-6/", program: "bionlp2008.txt", checked: true, host: acl}
+- {n: 4, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-06/", program: "bionlp2008.txt", checked: true, host: acl}
 - {n: 5, year: 2010, dates: "July 11-16, 2010", place: "Uppsala, Sweden", web: "https://aclanthology.org/volumes/W10-19/", program: "bionlp2010.txt", checked: true, host: acl}
 - {n: 6, year: 2011, dates: "June 19-24, 2011", place: "Portland, OR, USA", web: "https://aclanthology.org/volumes/W11-18/", program: "bionlp2011.txt", checked: true, host: acl}
 - {n: 7, year: 2013, dates: "August 4-9, 2013", place: "Sofia, Bulgaria", web: "https://aclanthology.org/volumes/W13-19/", program: "bionlp2013.txt", checked: true, host: acl}

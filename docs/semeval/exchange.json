@@ -24,7 +24,7 @@
    "year": 2004,
    "dates": "July 21-26, 2004",
    "place": "Barcelona, Spain",
-   "web": "https://aclanthology.org/volumes/W04-8/",
+   "web": "https://aclanthology.org/volumes/W04-08/",
    "programme": true,
    "host": "acl"
   },
@@ -361,18 +361,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:hongfei-lin-dblpahxbgee",
-   "name": "Hongfei Lin",
-   "aliases": [],
-   "dblp": [
-    "07/1644"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:rada-mihalcea-dblpmxradamihalcea",
    "name": "Rada Mihalcea",
    "aliases": [
@@ -380,6 +368,18 @@
    ],
    "dblp": [
     "m/RadaMihalcea"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hongfei-lin-dblpahxbgee",
+   "name": "Hongfei Lin",
+   "aliases": [],
+   "dblp": [
+    "07/1644"
    ],
    "orcid": "",
    "affiliations": [],
@@ -11089,6 +11089,18 @@
    "aliases": [],
    "dblp": [
     "31/9014"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-edmonds-dblpexphilipedmonds",
+   "name": "Philip Edmonds",
+   "aliases": [],
+   "dblp": [
+    "e/PhilipEdmonds"
    ],
    "orcid": "",
    "affiliations": [],
@@ -39802,18 +39814,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:philip-edmonds-dblpexphilipedmonds",
-   "name": "Philip Edmonds",
-   "aliases": [],
-   "dblp": [
-    "e/PhilipEdmonds"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:philip-schulz-dblpbiexdhhd",
    "name": "Philip Schulz",
    "aliases": [],
@@ -56617,6 +56617,35 @@
     {
      "id": "name:deniz-yuret-dblpiexebga",
      "as_printed": "Deniz Yuret"
+    }
+   ]
+  },
+  {
+   "id": "semeval2004:064",
+   "edition": 2,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "semeval2004:065",
+   "edition": 2,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:rada-mihalcea-dblpmxradamihalcea",
+     "as_printed": "Rada Mihalcea",
+     "role": "organizer"
+    },
+    {
+     "id": "name:philip-edmonds-dblpexphilipedmonds",
+     "as_printed": "Philip Edmonds",
+     "role": "organizer"
     }
    ]
   },

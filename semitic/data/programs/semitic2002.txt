@@ -1,7 +1,6 @@
 # Semitic Languages 2002, held with ACL 2002
-# source: https://aclanthology.org/volumes/W02-5/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W02-05/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Parsing Akkadian Verbs with Prolog | Aaron Macks {Aaron Macks Dblpbjxgjed}
 Generating Hebrew Verb Morphology by Default Inheritance Hierarchies | Raphael Finkel {Raphael Finkel Dblpfxrafinkel}; Gregory Stump {Gregory Stump Dblpedxbbbbe}
 Acquisition System for Arabic Noun Morphology | Saleem Abuleil {Saleem Abuleil Dblpeexcibb}; Khalid Alsamara {Khalid Alsamara Dblpgfxefhe}; Martha Evens {Martha Evens Dblpexmarthawevens}
@@ -11,3 +10,5 @@ Building a Shallow Arabic Morphological Analyser in One Day | Kareem Darwish {Ka
 QARAB: A: Question Answering System to Support the Arabic Language | Bassam Hammo {Bassam Hammo Dblpjfxbagd}; Hani Abu-Salem {Hani Abu-Salem Dblphaxfifc}; Steven Lytinen {Steven Lytinen Dblpdhxdfjj}; Martha Evens {Martha Evens Dblpexmarthawevens}
 A Morphological, Syntactic and Semantic Search Engine for Hebrew Texts | Uzzi Ornan {Uzzi Ornan Dblpejxedje}
 A Comprehensive NLP System for Modern Standard Arabic and Modern Hebrew | Dror Kamir {Dror Kamir Dblpcbgxhbcf}; Naama Soreq {Naama Soreq Dblpcbgxhcii}; Yoni Neeman {Yoni Neeman Dblpcbgxhdga}
+@session Organizers |
+@talk Organizing committee | Michael Rosner {Michael Rosner Dblpbcxgagc} [organizer]; Shuly Wintner {Shuly Wintner Dblpcfxdcce} [organizer]

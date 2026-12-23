@@ -10,6 +10,6 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 1993, dates: "June 22-26, 1993", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W93-3/", program: "vlc1993.txt", checked: true, host: acl}
-- {n: 2, year: 1995, dates: "June 26-30, 1995", place: "Cambridge, MA, USA", web: "https://aclanthology.org/volumes/W95-1/", program: "vlc1995.txt", checked: true, host: acl}
+- {n: 1, year: 1993, dates: "June 22-26, 1993", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W93-03/", program: "vlc1993.txt", checked: true, host: acl}
+- {n: 2, year: 1995, dates: "June 26-30, 1995", place: "Cambridge, MA, USA", web: "https://aclanthology.org/volumes/W95-01/", program: "vlc1995.txt", checked: true, host: acl}
 - {n: 3, year: 1998, dates: "August 10-14, 1998", place: "Montreal, Canada", web: "https://aclanthology.org/volumes/W98-11/", program: "vlc1998.txt", checked: true, host: acl}

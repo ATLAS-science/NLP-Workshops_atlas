@@ -12,6 +12,8 @@ edition,year,kind,title,people,session,track,programme
 1,1993,paper,Corpus-Based Adaptation Mechanisms for Chinese Homophone Disambiguation,Chao-Huang Chang,,,vlc1993.txt
 1,1993,paper,Example-Based Sense Tagging of Running Chinese Text,Xiang Tong; Chang-ning Huang; Cheng-ming Guo,,,vlc1993.txt
 1,1993,paper,Experience about Compound Dictionary on Computer Networks,Kyoji Umemura; Akihiro Umemura; Etsuko Suzuki,,,vlc1993.txt
+1,1993,session,Organizers,,,,vlc1993.txt
+1,1993,talk,Organizing committee,Kenneth Church (organizer),Organizers,,vlc1993.txt
 2,1995,paper,Unsupervised Learning of Disambiguation Rules for Part of Speech Tagging,Eric Brill,,,vlc1995.txt
 2,1995,paper,"Lexical Heads, Phrase Structure and the Induction of Grammar",Carl de Marcken,,,vlc1995.txt
 2,1995,paper,Prepositional Phrase Attachment through a Backed-off Model,Michael Collins; James Brooks,,,vlc1995.txt

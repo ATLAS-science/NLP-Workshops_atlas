@@ -1,4 +1,5 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:kentaro-inui-dblpjaxddbf,Kentaro Inui,,1,0,0,0,0,1,0,2003,2003,2003,4,0,high,one spelling of the name
 name:ali-ibrahim-dblpacxbjcj,Ali Ibrahim,,1,0,0,0,0,0,0,2003,2003,2003,2,2,high,one spelling of the name
 name:atsushi-fujita-dblpeexcich,Atsushi Fujita,,1,0,0,0,0,0,0,2003,2003,2003,4,0,high,one spelling of the name
 name:boris-katz-dblpkxboriskatz,Boris Katz,,1,0,0,0,0,0,0,2003,2003,2003,2,2,high,one spelling of the name
@@ -21,7 +22,6 @@ name:kaarel-kaljurand-dblpebxffjh,Kaarel Kaljurand,,1,0,0,0,0,0,0,2003,2003,2003
 name:kathleen-f-mccoy-dblpbebxdjcg,Kathleen F. McCoy,,1,0,0,0,0,0,0,2003,2003,2003,2,6,high,one spelling of the name
 name:kengo-sato-dblpeixdcaf,Kengo Sato,,1,0,0,0,0,0,0,2003,2003,2003,2,3,high,one spelling of the name
 name:kenji-kimura-dblpjdxcfbd,Kenji Kimura,,1,0,0,0,0,0,0,2003,2003,2003,2,7,high,one spelling of the name
-name:kentaro-inui-dblpjaxddbf,Kentaro Inui,,1,0,0,0,0,0,0,2003,2003,2003,4,0,high,one spelling of the name
 name:masao-utiyama-dblphgxfhef,Masao Utiyama,,1,0,0,0,0,0,0,2003,2003,2003,2,4,high,one spelling of the name
 name:michael-hess-dblphxmichaelhess,Michael Hess,,1,0,0,0,0,0,0,2003,2003,2003,4,1,high,one spelling of the name
 name:ming-zhou-dblpbgxbbgbyb,Ming Zhou,,1,0,0,0,0,0,0,2003,2003,2003,1,9,high,one spelling of the name
@@ -35,3 +35,4 @@ name:tetsuro-takahashi-dblpgaxceee,Tetsuro Takahashi,,1,0,0,0,0,0,0,2003,2003,20
 name:tomoya-iwakura-dblpabxdf,Tomoya Iwakura,,1,0,0,0,0,0,0,2003,2003,2003,4,0,high,one spelling of the name
 name:yingying-wen-dblpghxeafh,Yingying Wen,,1,0,0,0,0,0,0,2003,2003,2003,2,5,high,one spelling of the name
 name:yusuke-shinyama-dblpchxcbfj,Yusuke Shinyama,,1,0,0,0,0,0,0,2003,2003,2003,1,10,high,one spelling of the name
+name:ulf-hermjakob-dblpiaxfdbh,Ulf Hermjakob,,0,0,0,0,0,1,0,2003,2003,2003,0,-1,medium,"speaker or session chair only, known by name"

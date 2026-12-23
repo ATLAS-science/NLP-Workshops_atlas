@@ -15,7 +15,7 @@
    "year": 2002,
    "dates": "July 6-12, 2002",
    "place": "Philadelphia, PA, USA",
-   "web": "https://aclanthology.org/volumes/W02-3/",
+   "web": "https://aclanthology.org/volumes/W02-03/",
    "programme": true,
    "host": "acl"
   },
@@ -42,7 +42,7 @@
    "year": 2008,
    "dates": "June 15-20, 2008",
    "place": "Columbus, OH, USA",
-   "web": "https://aclanthology.org/volumes/W08-6/",
+   "web": "https://aclanthology.org/volumes/W08-06/",
    "programme": true,
    "host": "acl"
   },
@@ -200,7 +200,8 @@
    "name": "Jun’ichi Tsujii",
    "aliases": [
     "Junichi Tsujii",
-    "Jun-ichi Tsujii"
+    "Jun-ichi Tsujii",
+    "Jun'ichi Tsujii"
    ],
    "dblp": [
     "t/JunichiTsujii"
@@ -2294,11 +2295,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:james-pustejovsky-dblphfxfde",
+   "name": "James Pustejovsky",
+   "aliases": [],
+   "dblp": [
+    "75/534"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jung-jae-kim-dblpidxbbjbyb",
    "name": "Jung-jae Kim",
    "aliases": [],
    "dblp": [
     "83/1191-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:udo-hahn-dblphxudohahn",
+   "name": "Udo Hahn",
+   "aliases": [],
+   "dblp": [
+    "h/UdoHahn"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3399,18 +3424,6 @@
    "aliases": [],
    "dblp": [
     "a/JFAllen"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:james-pustejovsky-dblphfxfde",
-   "name": "James Pustejovsky",
-   "aliases": [],
-   "dblp": [
-    "75/534"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4913,18 +4926,6 @@
    "aliases": [],
    "dblp": [
     "65/5636"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:udo-hahn-dblphxudohahn",
-   "name": "Udo Hahn",
-   "aliases": [],
-   "dblp": [
-    "h/UdoHahn"
    ],
    "orcid": "",
    "affiliations": [],
@@ -28852,6 +28853,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jerry-r-hobbs-dblpjjxfgeg",
+   "name": "Jerry R. Hobbs",
+   "aliases": [],
+   "dblp": [
+    "99/5646"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:stephen-johnson-dblphfxfigc",
    "name": "Stephen Johnson",
    "aliases": [],
@@ -29546,6 +29559,50 @@
     {
      "id": "name:benjamin-stapley-dblphixhbbj",
      "as_printed": "Benjamin Stapley"
+    }
+   ]
+  },
+  {
+   "id": "bionlp2003:016",
+   "edition": 2,
+   "year": 2003,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "bionlp2003:017",
+   "edition": 2,
+   "year": 2003,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sophia-ananiadou-dblpehxebec",
+     "as_printed": "Sophia Ananiadou",
+     "role": "organizer"
+    },
+    {
+     "id": "name:udo-hahn-dblphxudohahn",
+     "as_printed": "Udo Hahn",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jerry-r-hobbs-dblpjjxfgeg",
+     "as_printed": "Jerry R. Hobbs",
+     "role": "organizer"
+    },
+    {
+     "id": "name:james-pustejovsky-dblphfxfde",
+     "as_printed": "James Pustejovsky",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jun-ichi-tsujii-dblptxjunichitsujii",
+     "as_printed": "Jun'ichi Tsujii",
+     "role": "organizer"
     }
    ]
   },

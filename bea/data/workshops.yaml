@@ -10,8 +10,8 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2005, dates: "June 25-30, 2005", place: "Ann Arbor, MI, USA", web: "https://aclanthology.org/volumes/W05-2/", program: "bea2005.txt", checked: true, host: acl}
-- {n: 2, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-9/", program: "bea2008.txt", checked: true, host: acl}
+- {n: 1, year: 2005, dates: "June 25-30, 2005", place: "Ann Arbor, MI, USA", web: "https://aclanthology.org/volumes/W05-02/", program: "bea2005.txt", checked: true, host: acl}
+- {n: 2, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-09/", program: "bea2008.txt", checked: true, host: acl}
 - {n: 3, year: 2011, dates: "June 19-24, 2011", place: "Portland, OR, USA", web: "https://aclanthology.org/volumes/W11-14/", program: "bea2011.txt", checked: true, host: acl}
 - {n: 4, year: 2014, dates: "June 22-27, 2014", place: "Baltimore, MD, USA", web: "https://aclanthology.org/volumes/W14-18/", program: "bea2014.txt", checked: true, host: acl}
 - {n: 5, year: 2019, dates: "July 28 - August 2, 2019", place: "Florence, Italy", web: "https://aclanthology.org/volumes/W19-44/", program: "bea2019.txt", checked: true, host: acl}

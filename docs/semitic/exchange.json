@@ -24,7 +24,7 @@
    "year": 2002,
    "dates": "July 6-12, 2002",
    "place": "Philadelphia, PA, USA",
-   "web": "https://aclanthology.org/volumes/W02-5/",
+   "web": "https://aclanthology.org/volumes/W02-05/",
    "programme": true,
    "host": "acl"
   },
@@ -33,7 +33,7 @@
    "year": 2005,
    "dates": "June 25-30, 2005",
    "place": "Ann Arbor, MI, USA",
-   "web": "https://aclanthology.org/volumes/W05-7/",
+   "web": "https://aclanthology.org/volumes/W05-07/",
    "programme": true,
    "host": "acl"
   },
@@ -42,7 +42,7 @@
    "year": 2007,
    "dates": "June 23-30, 2007",
    "place": "Prague, Czech Republic",
-   "web": "https://aclanthology.org/volumes/W07-8/",
+   "web": "https://aclanthology.org/volumes/W07-08/",
    "programme": true,
    "host": "acl"
   }
@@ -78,6 +78,18 @@
    "aliases": [],
    "dblp": [
     "83/64"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shuly-wintner-dblpcfxdcce",
+   "name": "Shuly Wintner",
+   "aliases": [],
+   "dblp": [
+    "25/3224"
    ],
    "orcid": "",
    "affiliations": [],
@@ -181,18 +193,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:shuly-wintner-dblpcfxdcce",
-   "name": "Shuly Wintner",
-   "aliases": [],
-   "dblp": [
-    "25/3224"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:yael-dahan-netzer-dblpcaxide",
    "name": "Yael Dahan Netzer",
    "aliases": [
@@ -212,6 +212,20 @@
    "aliases": [],
    "dblp": [
     "09/520"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-rosner-dblpbcxgagc",
+   "name": "Michael Rosner",
+   "aliases": [
+    "M. Rosner"
+   ],
+   "dblp": [
+    "12/6062"
    ],
    "orcid": "",
    "affiliations": [],
@@ -656,18 +670,6 @@
    "aliases": [],
    "dblp": [
     "50/4588"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:m-rosner-dblpbcxgagc",
-   "name": "M. Rosner",
-   "aliases": [],
-   "dblp": [
-    "12/6062"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1287,7 +1289,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:m-rosner-dblpbcxgagc",
+     "id": "name:michael-rosner-dblpbcxgagc",
      "as_printed": "M. Rosner"
     },
     {
@@ -1325,6 +1327,30 @@
     {
      "id": "name:ali-m-obaid-dblpcbgxhdhd",
      "as_printed": "Ali M. Obaid"
+    }
+   ]
+  },
+  {
+   "id": "semitic1998:015",
+   "edition": 1,
+   "year": 1998,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "semitic1998:016",
+   "edition": 1,
+   "year": 1998,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:michael-rosner-dblpbcxgagc",
+     "as_printed": "Michael Rosner",
+     "role": "organizer"
     }
    ]
   },
@@ -1487,6 +1513,35 @@
     {
      "id": "name:yoni-neeman-dblpcbgxhdga",
      "as_printed": "Yoni Neeman"
+    }
+   ]
+  },
+  {
+   "id": "semitic2002:009",
+   "edition": 2,
+   "year": 2002,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "semitic2002:010",
+   "edition": 2,
+   "year": 2002,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:michael-rosner-dblpbcxgagc",
+     "as_printed": "Michael Rosner",
+     "role": "organizer"
+    },
+    {
+     "id": "name:shuly-wintner-dblpcfxdcce",
+     "as_printed": "Shuly Wintner",
+     "role": "organizer"
     }
    ]
   },

@@ -15,12 +15,24 @@
    "year": 2004,
    "dates": "July 21-26, 2004",
    "place": "Barcelona, Spain",
-   "web": "https://aclanthology.org/volumes/W04-6/",
+   "web": "https://aclanthology.org/volumes/W04-06/",
    "programme": true,
    "host": "acl"
   }
  ],
  "people": [
+  {
+   "id": "name:laurent-romary-dblpcbxecci",
+   "name": "Laurent Romary",
+   "aliases": [],
+   "dblp": [
+    "21/4228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:andrew-zschorn-dblpbiixijhb",
    "name": "Andrew Zschorn",
@@ -159,18 +171,6 @@
    "aliases": [],
    "dblp": [
     "56/5324"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:laurent-romary-dblpcbxecci",
-   "name": "Laurent Romary",
-   "aliases": [],
-   "dblp": [
-    "21/4228"
    ],
    "orcid": "",
    "affiliations": [],
@@ -368,6 +368,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:graham-wilcock-dblpgaxcjgj",
+   "name": "Graham Wilcock",
+   "aliases": [],
+   "dblp": [
+    "60/2969"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nancy-ide-dblpixnancyide",
+   "name": "Nancy Ide",
+   "aliases": [],
+   "dblp": [
+    "i/NancyIde"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -574,6 +598,40 @@
     {
      "id": "name:andrew-zschorn-dblpbiixijhb",
      "as_printed": "Andrew Zschorn"
+    }
+   ]
+  },
+  {
+   "id": "nlpxml2004:009",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "nlpxml2004:010",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:nancy-ide-dblpixnancyide",
+     "as_printed": "Nancy Ide",
+     "role": "organizer"
+    },
+    {
+     "id": "name:laurent-romary-dblpcbxecci",
+     "as_printed": "Laurent Romary",
+     "role": "organizer"
+    },
+    {
+     "id": "name:graham-wilcock-dblpgaxcjgj",
+     "as_printed": "Graham Wilcock",
+     "role": "organizer"
     }
    ]
   }

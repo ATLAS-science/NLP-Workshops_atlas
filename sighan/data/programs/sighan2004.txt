@@ -1,7 +1,6 @@
 # SIGHAN 2004, held with ACL 2004
 # source: https://aclanthology.org/volumes/W04-11/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Segmentation of Chinese Long Sentences Using Commas | Meixun Jin {Meixun Jin Dblpbexbaejc}; Mi-Young Kim {Mi-Young Kim Dblpjfxcgdg}; Dongil Kim {Dongil Kim Dblpgbxbgfa}; Jong-Hyeok Lee {Jong-Hyeok Lee Dblpefxid}
 A Preliminary Study on Probabilistic Models for Chinese Abbreviations | Jing-Shin Chang {Jing-Shin Chang Dblpfaxcabf}; Yu-Tso Lai {Yu-Tso Lai Dblpcbdxdegg}
 Document Re-ranking based on Global and Local Terms | Lingpeng Yang {Lingpeng Yang Dblpfixbfji}; DongHong Ji {DongHong Ji Dblpedxec}; Li Tang {Li Tang Dblpjbxeica}
@@ -24,3 +23,5 @@ A Semi-Supervised Approach to Build Annotated Corpus for Chinese Named Entity Re
 A New Chinese Natural Language Understanding Architecture Based on Multilayer Search Mechanism | Wanxiang Che {Wanxiang Che Dblpjixegea}; Ting Liu {Ting Liu Dblpfcxfbfayb}; Sheng Li {Sheng Li Dblpcdxdedjyd}
 Aligning Bilingual Corpora Using Sentences Location Information | Weigang Li {Weigang Li Dblpcifxceifyd}; Ting Liu {Ting Liu Dblpfcxfbfayb}; Zhen Wang {Zhen Wang Dblphixghch}; Sheng Li {Sheng Li Dblpcdxdedjyd}
 An Integrated Method for Chinese Unknown Word Extraction | Zhiyong Luo {Zhiyong Luo Dblpeixfgff}; Rou Song {Rou Song Dblpcdxijh}
+@session Organizers |
+@talk Organizing committee | Qin Lu {Qin Lu Dblpcjxhggyb} [organizer]; Oliver Streiter {Oliver Streiter Dblpbjxdjfe} [organizer]

@@ -1,7 +1,6 @@
 # Text Meaning 2004, held with ACL 2004
-# source: https://aclanthology.org/volumes/W04-9/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W04-09/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Interpretation in a cognitive architecture | Harold Paredes-Frigolett {Harold Paredes-Frigolett Dblpbghxheif}
 Solving logic puzzles: From robust processing to precise semantics | Iddo Lev {Iddo Lev Dblpdixbccb}; Bill MacCartney {Bill MacCartney Dblpdgxcchf}; Christopher Manning {Christopher Manning Dblpmxchristopherdmanning}; Roger Levy {Roger Levy Dblpcdxja}
 Constructing text sense representations | Ronald Winnemöller {Ronald Winnemöller Dblpjaxhjce}
@@ -17,3 +16,5 @@ Underspecification of ‘meaning’: The case of Russian imperfective aspect | B
 Text Understanding with GETARUNS for Q/A and Summarization | Rodolfo Delmonte {Rodolfo Delmonte Dblphcxcdbg}
 Semantic forensics: An application of ontological semantics to information assurance | Victor Raskin {Victor Raskin Dblpcexcaca}; Christian F. Hempelmann {Christian F. Hempelmann Dblpihxdfjd}; Katrina E. Triezenberg {Katrina E. Triezenberg Dblpccxfjda}
 Interpreting communicative goals in constrained domains using generation and interactive negotiation | Aurélien Max {Aurélien Max Dblpejxficc}
+@session Organizers |
+@talk Organizing committee | Graeme Hirst {Graeme Hirst Dblphxgraemehirst} [organizer]; Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf} [organizer]
