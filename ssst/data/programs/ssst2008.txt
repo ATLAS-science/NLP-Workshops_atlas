@@ -1,0 +1,16 @@
+# SSST 2008, held with ACL 2008
+# source: https://aclanthology.org/volumes/W08-4/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Imposing Constraints from the Source Tree on ITG Constraints for SMT | Hirofumi Yamamoto {Hirofumi Yamamoto Dblpbbxdhcf}; Hideo Okuma {Hideo Okuma Dblphexgbac}; Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+A Scalable Decoder for Parsing-Based Machine Translation with Equivalent Language Model State Maintenance | Zhifei Li {Zhifei Li Dblplxzhifeiliyb}; Sanjeev Khudanpur {Sanjeev Khudanpur Dblphhxejbj}
+Prior Derivation Models For Formally Syntax-Based Translation Using Linguistically Syntactic Parsing and Tree Kernels | Bowen Zhou {Bowen Zhou Dblpgbxfaceyg}; Bing Xiang {Bing Xiang Dblpicxfefg}; Xiaodan Zhu {Xiaodan Zhu Dblpjdxdba}; Yuqing Gao {Yuqing Gao Dblpbgxeag}
+Generalizing Local Translation Models | Michael Subotin {Michael Subotin Dblpfexjic}
+A Rule-Driven Dynamic Programming Decoder for Statistical MT | Christoph Tillmann {Christoph Tillmann Dblpbexcda}
+Syntactic Reordering Integrated with Phrase-Based SMT | Jakob Elming {Jakob Elming Dblpaexgib}
+Experiments in Discriminating Phrase-Based Translations on the Basis of Syntactic Coupling Features | Vassilina Nikoulina {Vassilina Nikoulina Dblpdcxbbece}; Marc Dymetman {Marc Dymetman Dblphexbccb}
+Multiple Reorderings in Phrase-Based Machine Translation | Niyu Ge {Niyu Ge Dblpdgxfjea}; Abe Ittycheriah {Abe Ittycheriah Dblphcxdhjc}; Kishore Papineni {Kishore Papineni Dblpgdxdigb}
+Improving Word Alignment Using Syntactic Dependencies | Yanjun Ma {Yanjun Ma Dblphjxcccf}; Sylwia Ozdowska {Sylwia Ozdowska Dblpgaxbfjd}; Yanli Sun {Yanli Sun Dblpigxbiad}; Andy Way {Andy Way Dblpgjxfeda}
+Inductive Detection of Language Features via Clustering Minimal Pairs: Toward Feature-Rich Grammars in Machine Translation | Jonathan H. Clark {Jonathan H. Clark Dblpafxefgg}; Robert Frederking {Robert Frederking Dblpaaxeieh}; Lori Levin {Lori Levin Dblpchxcigd}
+Syntax-Driven Learning of Sub-Sentential Translation Equivalents and Translation Rules from Parsed Parallel Corpora | Alon Lavie {Alon Lavie Dblpgexcdgj}; Alok Parlikar {Alok Parlikar Dblpabxjcdc}; Vamshi Ambati {Vamshi Ambati Dblpifxejed}
+@session Organizers |
+@talk Organizing committee | David Chiang [organizer]; Dekai Wu {Dekai Wu Dblpgixdeif} [organizer]

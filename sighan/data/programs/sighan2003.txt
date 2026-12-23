@@ -1,0 +1,35 @@
+# SIGHAN 2003, held with ACL 2003
+# source: https://aclanthology.org/volumes/W03-17/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Unsupervised Training for Overlapping Ambiguity Resolution in Chinese Word Segmentation | Mu Li {Mu Li Dblpdgxefcgyb}; Jianfeng Gao {Jianfeng Gao Dblpjcxfddj}; Chang-Ning Huang {Chang-Ning Huang Dblpfdxeaib}; Jianfeng Li {Jianfeng Li Dblpbaxdiee}
+Class Based Sense Definition Model for Word Sense Tagging and Disambiguation | Tracy Lin {Tracy Lin Dblpaixchga}; Jason S. Chang {Jason S. Chang Dblpjdxgeb}
+Utterance Segmentation Using Combined Approach Based on Bi-directional N-gram and Maximum Entropy | Ding Liu {Ding Liu Dblpcgxfcaa}; Chengqing Zong {Chengqing Zong Dblpdixgajd}
+Two-Character Chinese Word Extraction Based on Hybrid of Internal and Contextual Measures | Shengfen Luo {Shengfen Luo Dblpjcxciaa}; Maosong Sun {Maosong Sun Dblpjfxdcjb}
+A Bottom-up Merging Algorithm for Chinese Unknown Word Extraction | Wei-Yun Ma {Wei-Yun Ma Dblphcxebci}; Keh-Jiann Chen {Keh-Jiann Chen Dblpehxfjef}
+The Effect of Rhythm on Structural Disambiguation in Chinese | Honglin Sun {Honglin Sun Dblpabxgaif}; Dan Jurafsky {Dan Jurafsky Dblpdbxjif}
+Annotating the Propositions in the Penn Chinese Treebank | Nianwen Xue {Nianwen Xue Dblpabxcjdd}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+CHINERS: A Chinese Named Entity Recognition System for the Sports Domain | Tianfang Yao {Tianfang Yao Dblphdxibh}; Wei Ding {Wei Ding Dblpfjxgcc}; Gregor Erbach {Gregor Erbach Dblpcfxggai}
+Chinese Lexical Analysis Using Hierarchical Hidden Markov Model | Hua-Ping Zhang {Hua-Ping Zhang Dblpihxejdd}; Qun Liu {Qun Liu Dblphfxeeacyb}; Xue-Qi Cheng {Xue-Qi Cheng Dblpeexjbcyb}; Hao Zhang {Hao Zhang Dblpffxcchayei}; Hong-Kui Yu {Hong-Kui Yu Dblpcaxejdg}
+Modeling of Long Distance Context Dependency in Chinese | GuoDong Zhou {GuoDong Zhou Dblpecxggcayb}
+A Chinese Efficient Analyser Integrating Word Segmentation, Part-Of-Speech Tagging, Partial Parsing and Full Parsing | GuoDong Zhou {GuoDong Zhou Dblpecxggcayb}; Jian Su {Jian Su Dblpjbxbdiiyc}
+Building a Large Chinese Corpus Annotated with Semantic Dependency | Mingqin Li {Mingqin Li Dblpcbdxdehb}; Juanzi Li {Juanzi Li Dblplxjuanzili}; Zhendong Dong {Zhendong Dong Dblpghxjcib}; Zuoying Wang {Zuoying Wang Dblpbgxdcef}; Dajin Lu {Dajin Lu Dblpfixfjdb}
+News-Oriented Automatic Chinese Keyword Indexing | Sujian Li {Sujian Li Dblpafxecii}; Houfeng Wang {Houfeng Wang Dblpdixbdfi}; Shiwen Yu {Shiwen Yu Dblpbbxgfc}; Chengsheng Xin {Chengsheng Xin Dblpcbdxdabd}
+Semantic Maps for Word Alignment in Bilingual Parallel Corpora | Qing Ma {Qing Ma Dblpdaxeffg}; Yujie Zhang {Yujie Zhang Dblpddxbgif}; Masaki Murata {Masaki Murata Dblpijxcbff}; Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}
+Abductive Explanation-based Learning Improves Parsing Accuracy and Efficiency | Oliver Streiter {Oliver Streiter Dblpbjxdjfe}
+The semantic Knowledge-base of Contemporary Chinese and Its Applications in WSD | Hui Wang {Hui Wang Dblpdjxhcbyj}; Shiwen Yu {Shiwen Yu Dblpbbxgfc}
+Learning Verb-Noun Relations to Improve Parsing | Andi Wu {Andi Wu Dblpjaxefdc}
+Single Character Chinese Named Entity Recognition | Xiaodan Zhu {Xiaodan Zhu Dblpjdxdba}; Mu Li {Mu Li Dblpdgxefcgyb}; Jianfeng Gao {Jianfeng Gao Dblpjcxfddj}; Chang-Ning Huang {Chang-Ning Huang Dblpfdxeaib}
+The First International Chinese Word Segmentation Bakeoff | Richard Sproat {Richard Sproat Dblpiaxcdhb}; Thomas Emerson {Thomas Emerson Dblpicxbfj}
+Combining Segmenter and Chunker for Chinese Word Segmentation | Masayuki Asahara {Masayuki Asahara Dblpccxfcej}; Chooi Ling Goh {Chooi Ling Goh Dblpjexgaec}; Xiaojie Wang {Xiaojie Wang Dblpjjxhadd}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Chinese Word Segmentation Using Minimal Linguistic Knowledge | Aitao Chen {Aitao Chen Dblphcxbjec}
+Chinese Word Segmentation at Peking University | Huiming Duan {Huiming Duan Dblpbbxgcda}; Xiaojing Bai {Xiaojing Bai Dblphdxghac}; Baobao Chang {Baobao Chang Dblpjbxgafb}; Shiwen Yu {Shiwen Yu Dblpbbxgfc}
+A Two-stage Statistical Word Segmentation System for Chinese | Guohong Fu {Guohong Fu Dblpcdxfcae}; Kang-Kwong Luke {Kang-Kwong Luke Dblpjjxcaia}
+Integrating Ngram Model and Case-based Learning for Chinese Word Segmentation | Chunyu Kit {Chunyu Kit Dblpeixdiii}; Zhiming Xu {Zhiming Xu Dblpigxejgh}; Jonathan J. Webster {Jonathan J. Webster Dblpjhxgajb}
+A Unicode Based Adaptive Segmentor | Q. Lu {Q. Lu Dblpgjxfaf}; S. T. Chan {S. T. Chan Dblpcbdxdfbc}; R. F. Xu {R. F. Xu Dblpcbdxdeed}; T. S. Chiu {T. S. Chiu Dblpcbdxdefh}; B. L. Li {B. L. Li Dblpcbdxdeeg}; S. W. Yu {S. W. Yu Dblpcbdxdehg}
+Introduction to CKIP Chinese Word Segmentation System for the First International Chinese Word Segmentation Bakeoff | Wei-Yun Ma {Wei-Yun Ma Dblphcxebci}; Keh-Jiann Chen {Keh-Jiann Chen Dblpehxfjef}
+Chinese Word Segmentation in MSR-NLP | Andi Wu {Andi Wu Dblpjaxefdc}
+Chinese Word Segmentation as LMR Tagging | Nianwen Xue {Nianwen Xue Dblpabxcjdd}; Libin Shen {Libin Shen Dblpagxfaij}
+SYSTRAN’s Chinese Word Segmentation | Jin Yang {Jin Yang Dblpfbxcija}; Jean Senellart {Jean Senellart Dblpcfxcejh}; Remi Zajac {Remi Zajac Dblpeexefbc}
+HHMM-based Chinese Lexical Analyzer ICTCLAS | Hua-Ping Zhang {Hua-Ping Zhang Dblpihxejdd}; Hong-Kui Yu {Hong-Kui Yu Dblpcaxejdg}; De-Yi Xiong {De-Yi Xiong Dblpffxgfei}; Qun Liu {Qun Liu Dblphfxeeacyb}
+Chunking-based Chinese Word Tokenization | GuoDong Zhou {GuoDong Zhou Dblpecxggcayb}

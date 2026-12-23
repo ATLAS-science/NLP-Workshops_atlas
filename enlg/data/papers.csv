@@ -1,0 +1,55 @@
+edition,year,kind,title,people,session,track,programme
+1,2001,paper,A Two-Staged Model For Content Determination,Somayajula G. Sripada; Ehud Reiter; Jim Hunter; Jin Yu,,,enlg2001.txt
+1,2001,paper,Document Structuring à la SDRT,Laurence Danlos; Bertrand Gaiffe; Laurent Roussarie,,,enlg2001.txt
+1,2001,paper,Logical Form Equivalence: the Case of Referring Expressions Generation,Kees van Deemter; Magnús M. Halldórsson,,,enlg2001.txt
+1,2001,paper,A Meta-Algorithm for the Generation of Referring Expressions,Emiel Krahmer; Sebastiaan van Erk; André Verleg,,,enlg2001.txt
+1,2001,paper,An Algorithm for Efficiently Generating Summary Paragraphs Using Tree-Adjoining Grammar,Bruce Eddy; Diana Bental; Alison Cawsey,,,enlg2001.txt
+1,2001,paper,On Using a Parallel Graph Rewriting Formalism in Generation,Bernd Bohnet; Leo Wanner,,,enlg2001.txt
+1,2001,paper,Multilingual Sentence Generation,Takako Aikawa; Maite Melero; Lee Schwartz; Andi Wu,,,enlg2001.txt
+1,2001,paper,Generation of Vietnamese for French-Vietnamese and English-Vietnamese Machine Translation,Hai Doan-Nguyen,,,enlg2001.txt
+1,2001,paper,Linear Order as Higher-Level Decision: Information Structure in Strategic and Tactical Generation,Geert-Jan M. Kruijff; Ivana Kruijff-Korbayovà; John Bateman; Elke Teich,,,enlg2001.txt
+1,2001,paper,Reusing a Statistical Language Model for Generation,Kevin Humphreys; Mike Calcagno; David Weise,,,enlg2001.txt
+1,2001,paper,Applying Natural Language Generation to Indicative Summarization,Min-Yen Kan; Kathleen R. McKeown; Judith L. Klavans,,,enlg2001.txt
+1,2001,paper,A Paraphrase-Based Exploration of Cohesiveness Criteria,Kentaro Inui; Masaru Nogami,,,enlg2001.txt
+1,2001,paper,Evaluating Text Quality: Judging Output Texts Without a Clear Source,Anthony Hartley; Donia Scott,,,enlg2001.txt
+1,2001,session,Talks and panels,,,,enlg2001.txt
+1,2001,invited,Corpus-Based Methods in Natural Language Generation: Friends or Foe? (invited talk),Owen Rambow,Talks and panels,,enlg2001.txt
+1,2001,invited,"Learn to Speak and to Write, Learn to Use Your Mind The Relevance of the Work of Natural Language Generation (invited talk)",Michael Zock,Talks and panels,,enlg2001.txt
+1,2001,session,Organizers,,,,enlg2001.txt
+1,2001,talk,Organizing committee,Helmut Horacek (organizer); Nicolas Nicolov (organizer); Leo Wanner (organizer),Organizers,,enlg2001.txt
+2,2013,paper,Aligning Formal Meaning Representations with Surface Strings for Wide-Coverage Text Generation,Valerio Basile; Johan Bos,,,enlg2013.txt
+2,2013,paper,Exploiting Ontology Lexica for Generating Natural Language Texts from RDF Data,Philipp Cimiano; Janna Lüker; David Nagel; Christina Unger,,,enlg2013.txt
+2,2013,paper,"User-Controlled, Robust Natural Language Generation from an Evolving Knowledge Base",Eva Banik; Eric Kow; Vinay Chaudhri,,,enlg2013.txt
+2,2013,paper,Enhancing the Expression of Contrast in the SPaRKy Restaurant Corpus,David Howcroft; Crystal Nakatsu; Michael White,,,enlg2013.txt
+2,2013,paper,Generating Elliptic Coordination,Claire Gardent; Shashi Narayan,,,enlg2013.txt
+2,2013,paper,"Using Integer Linear Programming for Content Selection, Lexicalization, and Aggregation to Produce Compact Texts from OWL Ontologies",Gerasimos Lampouras; Ion Androutsopoulos,,,enlg2013.txt
+2,2013,paper,Generating and Interpreting Referring Expressions as Belief State Planning and Plan Recognition,Dustin Smith; Henry Lieberman,,,enlg2013.txt
+2,2013,paper,Graphs and Spatial Relations in the Generation of Referring Expressions,Jette Viethen; Margaret Mitchell; Emiel Krahmer,,,enlg2013.txt
+2,2013,paper,What and Where: An Empirical Investigation of Pointing Gestures and Descriptions in Multimodal Referring Actions,Albert Gatt; Patrizia Paggio,,,enlg2013.txt
+2,2013,paper,Natural Language Generation and Summarization at RALI,Guy Lapalme,,,enlg2013.txt
+2,2013,paper,The KBGen Challenge,Eva Banik; Claire Gardent; Eric Kow,,,enlg2013.txt
+2,2013,paper,Overview of the First Content Selection Challenge from Open Semantic Web Data,Nadjet Bouayad-Agha; Gerard Casamayor; Leo Wanner; Chris Mellish,,,enlg2013.txt
+2,2013,paper,Narrative Composition: Achieving the Perceived Linearity of Narrative,Pablo Gervás,,,enlg2013.txt
+2,2013,paper,Generating Natural Language Questions to Support Learning On-Line,David Lindberg; Fred Popowich; John Nesbit; Phil Winne,,,enlg2013.txt
+2,2013,paper,Generating Student Feedback from Time-Series Data Using Reinforcement Learning,Dimitra Gkatzia; Helen Hastie; Srinivasan Janarthanam; Oliver Lemon,,,enlg2013.txt
+2,2013,paper,Deconstructing Human Literature Reviews – A Framework for Multi-Document Summarization,Kokil Jaidka; Christopher Khoo; Jin-Cheon Na,,,enlg2013.txt
+2,2013,paper,Abstractive Meeting Summarization with Entailment and Fusion,Yashar Mehdad; Giuseppe Carenini; Frank Tompa; Raymond T. Ng,,,enlg2013.txt
+2,2013,paper,Automatic Voice Selection in Japanese based on Various Linguistic Information,Ryu Iida; Takenobu Tokunaga,,,enlg2013.txt
+2,2013,paper,MIME - NLG in Pre-Hospital Care,Anne Schneider; Alasdair Mort; Chris Mellish; Ehud Reiter; Phil Wilson; Pierre-Luc Vaudry,,,enlg2013.txt
+2,2013,paper,Generation of Quantified Referring Expressions: Evidence from Experimental Data,Dale Barr; Kees van Deemter; Raquel Fernández,,,enlg2013.txt
+2,2013,paper,POS-Tag Based Poetry Generation with WordNet,Manex Agirrezabal; Bertol Arrieta; Aitzol Astigarraga; Mans Hulden,,,enlg2013.txt
+2,2013,paper,Greetings Generation in Video Role Playing Games,Björn Schlünder; Ralf Klabunde,,,enlg2013.txt
+2,2013,paper,On the Feasibility of Automatically Describing n-dimensional Objects,Pablo Duboue,,,enlg2013.txt
+2,2013,paper,GenNext: A Consolidated Domain Adaptable NLG System,Frank Schilder; Blake Howald; Ravi Kondadadi,,,enlg2013.txt
+2,2013,paper,Adapting SimpleNLG for Bilingual English-French Realisation,Pierre-Luc Vaudry; Guy Lapalme,,,enlg2013.txt
+2,2013,paper,A Case Study Towards Turkish Paraphrase Alignment,Seniz Demir; İlknur Durgar El-Kahlout; Erdem Unal,,,enlg2013.txt
+2,2013,paper,Towards NLG for Physiological Data Monitoring with Body Area Networks,Hadi Banaee; Mobyen Uddin Ahmed; Amy Loutfi,,,enlg2013.txt
+2,2013,paper,MIME- NLG Support for Complex and Unstable Pre-hospital Emergencies,Anne Schneider; Alasdair Mort; Chris Mellish; Ehud Reiter; Phil Wilson; Pierre-Luc Vaudry,,,enlg2013.txt
+2,2013,paper,Thoughtland: Natural Language Descriptions for Machine Learning n-dimensional Error Functions,Pablo Duboue,,,enlg2013.txt
+2,2013,paper,An Automatic Method for Building a Data-to-Text Generator,Sina Zarriess; Kyle Richardson,,,enlg2013.txt
+2,2013,paper,"LOR-KBGEN, A Hybrid Approach To Generating from the KBGen Knowledge-Base",Bikash Gyawali; Claire Gardent,,,enlg2013.txt
+2,2013,paper,Team UDEL KBGen 2013 Challenge,Keith Butler; Priscilla Moraes; Ian Tabolt; Kathleen F. McCoy,,,enlg2013.txt
+2,2013,paper,Content Selection Challenge - University of Aberdeen Entry,Roman Kutlak; Chris Mellish; Kees van Deemter,,,enlg2013.txt
+2,2013,paper,UIC-CSC: The Content Selection Challenge Entry from the University of Illinois at Chicago,Hareen Venigalla; Barbara Di Eugenio,,,enlg2013.txt
+2,2013,session,Organizers,,,,enlg2013.txt
+2,2013,talk,Organizing committee,Albert Gatt (organizer); Horacio Saggion (organizer),Organizers,,enlg2013.txt

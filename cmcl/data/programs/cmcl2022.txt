@@ -1,0 +1,21 @@
+# CMCL 2022, held with ACL 2022
+# source: https://aclanthology.org/volumes/2022.cmcl-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Seeing the advantage: visually grounding word embeddings to better capture human semantic knowledge | Danny Merkx {Danny Merkx Dblpcbfxdfgi}; Stefan Frank {Stefan Frank Dblpbdxgcdc}; Mirjam Ernestus {Mirjam Ernestus Dblpbhxiabe}
+A Neural Model for Compositional Word Embeddings and Sentence Processing | Shalom Lappin {Shalom Lappin Dblpehxeccf}; Jean-Philippe Bernardy {Jean-Philippe Bernardy Dblpehxjcj}
+Visually Grounded Interpretation of Noun-Noun Compounds in English | Inga Lang; Lonneke Plas {Lonneke Plas Dblpjexbag}; Malvina Nissim {Malvina Nissim Dblpjbxcdjc}; Albert Gatt {Albert Gatt Dblpdixddja}
+Less Descriptive yet Discriminative: Quantifying the Properties of Multimodal Referring Utterances via CLIP | Ece Takmaz {Ece Takmaz Dblpcdjxeicg}; Sandro Pezzelle {Sandro Pezzelle Dblpbicxccga}; Raquel Fernández {Raquel Fernández Dblpacxfdie}
+Codenames as a Game of Co-occurrence Counting | Réka Cserháti {Réka Cserháti Dblpcjjxbegc}; Istvan Kollath {Istvan Kollath Dblpdifxcjba}; András Kicsi {András Kicsi Dblpcaexiecc}; Gábor Berend {Gábor Berend Dblpfhxidjd}
+Estimating word co-occurrence probabilities from pretrained static embeddings using a log-bilinear model | Richard Futrell {Richard Futrell Dblpbgjxdbhc}
+Modeling the Relationship between Input Distributions and Learning Trajectories with the Tolerance Principle | Jordan Kodner {Jordan Kodner Dblpcbcxedei}
+Predicting scalar diversity with context-driven uncertainty over alternatives | Jennifer Hu {Jennifer Hu Dblpcbhxbigc}; Roger Levy {Roger Levy Dblpcdxja}; Sebastian Schuster {Sebastian Schuster Dblpiaxciedyb}
+Eye Gaze and Self-attention: How Humans and Transformers Attend Words in Sentences | Joshua Bensemann {Joshua Bensemann Dblpdbaxbgdj}; Alex Peng {Alex Peng Dblpcijxbdhg}; Diana Benavides-Prado {Diana Benavides-Prado Dblpbdjxchah}; Yang Chen {Yang Chen Dblpeixehjcyci}; Neset Tan {Neset Tan Dblpdcfxfeag}; Paul Michael Corballis; Patricia Riddle {Patricia Riddle Dblpbixcjbf}; Michael Witbrock {Michael Witbrock Dblpwxmichaeljwitbrock}
+About Time: Do Transformers Learn Temporal Verbal Aspect? | Eleni Metheniti {Eleni Metheniti Dblpcbgxhdaf}; Tim Van de Cruys {Tim Van de Cruys Dblpgbxdeea}; Nabil Hathout {Nabil Hathout Dblpeexbhh}
+Poirot at CMCL 2022 Shared Task: Zero Shot Crosslingual Eye-Tracking Data Prediction using Multilingual Transformer Models | Harshvardhan Srivastava {Harshvardhan Srivastava Dblpchixidhb}
+NU HLT at CMCL 2022 Shared Task: Multilingual and Crosslingual Prediction of Human Reading Behavior in Universal Language Space | Joseph Marvin Imperial {Joseph Marvin Imperial Dblpcegxegeh}
+HkAmsters at CMCL 2022 Shared Task: Predicting Eye-Tracking Data from a Gradient Boosting Framework with Linguistic Features | Lavinia Salicchi {Lavinia Salicchi Dblpcajxcjad}; Rong Xiang {Rong Xiang Dblpafxhiai}; Yu-Yin Hsu {Yu-Yin Hsu Dblpbfhxcbhh}
+CMCL 2022 Shared Task on Multilingual and Crosslingual Prediction of Human Reading Behavior | Nora Hollenstein {Nora Hollenstein Dblpbfexeeic}; Emmanuele Chersoni {Emmanuele Chersoni Dblpbidxggba}; Cassandra Jacobs {Cassandra Jacobs Dblpcbgxeccc}; Yohei Oseki {Yohei Oseki Dblpcejxgiic}; Laurent Prévot {Laurent Prévot Dblpbgxdbfg}; Enrico Santus {Enrico Santus Dblpbeixeffg}
+Team ÚFAL at CMCL 2022 Shared Task: Figuring out the correct recipe for predicting Eye-Tracking features using Pretrained Language Models | Sunit Bhattacharya {Sunit Bhattacharya Dblpbjaxeaaf}; Rishu Kumar {Rishu Kumar Dblpcjaxgjab}; Ondrej Bojar {Ondrej Bojar Dblphdxdajh}
+Team DMG at CMCL 2022 Shared Task: Transformer Adapters for the Multi- and Cross-Lingual Prediction of Human Reading Behavior | Ece Takmaz {Ece Takmaz Dblpcdjxeicg}
+@session Organizers |
+@talk Organizing committee | Emmanuele Chersoni {Emmanuele Chersoni Dblpbidxggba} [organizer]; Nora Hollenstein {Nora Hollenstein Dblpbfexeeic} [organizer]; Cassandra Jacobs {Cassandra Jacobs Dblpcbgxeccc} [organizer]; Yohei Oseki {Yohei Oseki Dblpcejxgiic} [organizer]; Laurent Prévot {Laurent Prévot Dblpbgxdbfg} [organizer]; Enrico Santus {Enrico Santus Dblpbeixeffg} [organizer]

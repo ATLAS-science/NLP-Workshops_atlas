@@ -1,0 +1,58 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Challenges and Applications of Automated Extraction of Socio-political Events from Text (CASE 2021): Workshop and Shared Task Report,Ali Hürriyetoğlu; Hristo Tanev; Vanni Zavarella; Jakub Piskorski; Reyyan Yeniterzi; Osman Mutlu; Deniz Yuret; Aline Villavicencio,,,casework2021.txt
+1,2021,paper,PROTEST-ER: Retraining BERT for Protest Event Extraction,Tommaso Caselli; Osman Mutlu; Angelo Basile; Ali Hürriyetoğlu,,,casework2021.txt
+1,2021,paper,ArgFuse: A Weakly-Supervised Framework for Document-Level Event Argument Aggregation,Debanjana Kar; Sudeshna Sarkar; Pawan Goyal,,,casework2021.txt
+1,2021,paper,Modality and Negation in Event Extraction,Sander Bijl de Vroe; Liane Guillou; Miloš Stanojević; Nick McKenna; Mark Steedman,,,casework2021.txt
+1,2021,paper,"Characterizing News Portrayal of Civil Unrest in Hong Kong, 1998–2020",James Scharf; Arya D. McCarthy; Giovanna Maria Dora Dore,,,casework2021.txt
+1,2021,paper,Regressing Location on Text for Probabilistic Geocoding,Benjamin J. Radford,,,casework2021.txt
+1,2021,paper,Extracting Events from Industrial Incident Reports,Nitin Ramrakhiyani; Swapnil Hingmire; Sangameshwar Patil; Alok Kumar; Girish Palshikar,,,casework2021.txt
+1,2021,paper,Automatic Fake News Detection in Political Platforms - A Transformer-based Approach,Shaina Raza,,,casework2021.txt
+1,2021,paper,"Multilingual Protest News Detection - Shared Task 1, CASE 2021",Ali Hürriyetoğlu; Osman Mutlu; Erdem Yörük; Farhana Ferdousi Liza; Ritesh Kumar; Shyam Ratan,,,casework2021.txt
+1,2021,paper,Shared Task 1 System Description : Exploring different approaches for multilingual tasks,Sureshkumar Vivek Kalyan; Tan Paul; Tan Shaun; Martin Andrews,,,casework2021.txt
+1,2021,paper,IIITT at CASE 2021 Task 1: Leveraging Pretrained Language Models for Multilingual Protest Detection,Pawan Kalyan; Duddukunta Reddy; Adeep Hande; Ruba Priyadharshini; Ratnasingam Sakuntharaj; Bharathi Raja Chakravarthi,,,casework2021.txt
+1,2021,paper,NUS-IDS at CASE 2021 Task 1: Improving Multilingual Event Sentence Coreference Identification With Linguistic Information,Fiona Anting Tan; Sujatha Das Gollapalli; See-Kiong Ng,,,casework2021.txt
+1,2021,paper,FKIE_itf_2021 at CASE 2021 Task 1: Using Small Densely Fully Connected Neural Nets for Event Detection and Clustering,Nils Becker; Theresa Krumbiegel,,,casework2021.txt
+1,2021,paper,DAAI at CASE 2021 Task 1: Transformer-based Multilingual Socio-political and Crisis Event Detection,Hansi Hettiarachchi; Mariam Adedoyin-Olowe; Jagdev Bhogal; Mohamed Medhat Gaber,,,casework2021.txt
+1,2021,paper,SU-NLP at CASE 2021 Task 1: Protest News Detection for English,Furkan Çelik; Tuğberk Dalkılıç; Fatih Beyhan; Reyyan Yeniterzi,,,casework2021.txt
+1,2021,paper,IBM MNLP IE at CASE 2021 Task 1: Multigranular and Multilingual Event Detection on Protest News,Parul Awasthy; Jian Ni; Ken Barker; Radu Florian,,,casework2021.txt
+1,2021,paper,ALEM at CASE 2021 Task 1: Multilingual Text Classification on News Articles,Alaeddin Gürel; Emre Emin,,,casework2021.txt
+1,2021,paper,Team “NoConflict” at CASE 2021 Task 1: Pretraining for Sentence-Level Protest Event Detection,Tiancheng Hu; Niklas Stoehr,,,casework2021.txt
+1,2021,paper,AMU-EURANOVA at CASE 2021 Task 1: Assessing the stability of multilingual BERT,Léo Bouscarrat; Antoine Bonnefoy; Cécile Capponi; Carlos Ramisch,,,casework2021.txt
+1,2021,paper,Team “DaDeFrNi” at CASE 2021 Task 1: Document and Sentence Classification for Protest Event Detection,Francesco Re; Daniel Vegh; Dennis Atzenhofer; Niklas Stoehr,,,casework2021.txt
+1,2021,paper,"Fine-grained Event Classification in News-like Text Snippets - Shared Task 2, CASE 2021",Jacek Haneczok; Guillaume Jacquet; Jakub Piskorski; Nicolas Stefanovitch,,,casework2021.txt
+1,2021,paper,IBM MNLP IE at CASE 2021 Task 2: NLI Reranking for Zero-Shot Text Classification,Ken Barker; Parul Awasthy; Jian Ni; Radu Florian,,,casework2021.txt
+1,2021,paper,CASE 2021 Task 2: Zero-Shot Classification of Fine-Grained Sociopolitical Events with Transformer Models,Benjamin J. Radford,,,casework2021.txt
+1,2021,paper,CASE 2021 Task 2 Socio-political Fine-grained Event Classification using Fine-tuned RoBERTa Document Embeddings,Samantha Kent; Theresa Krumbiegel,,,casework2021.txt
+1,2021,paper,"Discovering Black Lives Matter Events in the United States: Shared Task 3, CASE 2021",Salvatore Giorgi; Vanni Zavarella; Hristo Tanev; Nicolas Stefanovitch; Sy Hwang; Hansi Hettiarachchi; Tharindu Ranasinghe; Vivek Kalyan; Paul Tan; Shaun Tan; Martin Andrews; Tiancheng Hu; Niklas Stoehr; Francesco Ignazio Re; Daniel Vegh; Dennis Atzenhofer; Brenda Curtis; Ali Hürriyetoğlu,,,casework2021.txt
+1,2021,session,Talks and panels,,,,casework2021.txt
+1,2021,invited,Keynote Abstract: Events on a Global Scale: Towards Language-Agnostic Event Extraction,Elizabeth Boschee,Talks and panels,,casework2021.txt
+1,2021,invited,"Keynote Abstract: Machine Learning in Conflict Studies: Reflections on Ethics, Collaboration, and Ongoing Challenges",Kristine Eck,Talks and panels,,casework2021.txt
+1,2021,session,Organizers,,,,casework2021.txt
+1,2021,talk,Organizing committee,Ali Hürriyetoğlu (organizer),Organizers,,casework2021.txt
+2,2026,paper,Overview of the Workshop on Event Extraction and Understanding: Challenges and Applications,Ali Hürriyetoğlu; Surendrabikram Thapa; Hristo Tanev; Laxmi Thapa; Surabhi Adhikari,,,casework2026.txt
+2,2026,paper,Understanding Toxic Behavior in Gaming Communities Using AI to Promote Healthier Digital Spaces,Surendrabikram Thapa; Shuvam Shiwakoti; Siddhant Bikram Shah; Kritesh Rauniyar; Laxmi Thapa; Surabhi Adhikari; Kristina T. Johnson; Ali Hürriyetoğlu; Hristo Tanev; Usman Naseem,,,casework2026.txt
+2,2026,paper,Multimodal Identification of Vaccine Content Stance on Social Media,Surendrabikram Thapa; Shuvam Shiwakoti; Siddhant Bikram Shah; Kritesh Rauniyar; Laxmi Thapa; Surabhi Adhikari; Kristina T. Johnson; Ali Hürriyetoğlu; Hristo Tanev; Usman Naseem,,,casework2026.txt
+2,2026,paper,Constructing a Silver Corpus for Weakly Supervised Vietnamese Event Extraction using Cross-Document N-ary Relation Filtering,Phạm Xuân Hiệu; Tuan Vu Minh; Mai-Vu Tran; Hoang-Quynh Le,,,casework2026.txt
+2,2026,paper,When Tasks Share Structure: A Comparative Study of Training Strategies for Generative Event Extraction,Rishi Ravikumar; Riza Batista-Navarro,,,casework2026.txt
+2,2026,paper,A Qualia-Based Audit of Procedural Event Annotations,Kyeongmin Rim; Marc Verhagen; James Pustejovsky,,,casework2026.txt
+2,2026,paper,Benchmarking Models for Low-Resource Nepali Event Extraction with Trigger Phrase Identification and Event Classification,Sujal Maharjan; Astha Shrestha; Lakshmojee Koduru; Sweta Poudel; Shuvam Shiwakoti; Rabin Thapa; Kritesh Rauniyar; Surendrabikram Thapa,,,casework2026.txt
+2,2026,paper,A Self-Reflective LLM-based Architecture for Semi-Open Event Extraction,Hristo Tanev; Michel de Bollivier; Bertrand De Longueville,,,casework2026.txt
+2,2026,paper,GENOME: A New Geopolitical Event Methodology and Dataset using Large Language Models,Alessandro Dell’Orto; Jesse Kommandeur,,,casework2026.txt
+2,2026,paper,FNLP412@EEUCA 2026: Understanding Toxic Behavioral Intent in Gaming Chat Logs using Transfer Learning and Synthetic Data Augmentation,Mihai Radu Radulescu,,,casework2026.txt
+2,2026,paper,wangkongqiang@EEUCA 2026: Understanding Toxic Behavioral Intent in Gaming Chat Logs,Kongqiang Wang; Peng Zhang; Quingli Tan,,,casework2026.txt
+2,2026,paper,wangkongqiang@EEUCA 2026: Multimodal Identification of Vaccine Critical Content on Social Media,Kongqiang Wang; Peng Zhang; Quingli Tan,,,casework2026.txt
+2,2026,paper,Quasar@EEUCA 2026: Multimodal Deep Learning for Vaccine Stance Detection in Memes,Adiba Fairooz Chowdhury; MD Sagor Chowdhury,,,casework2026.txt
+2,2026,paper,CUET_SYNTHETICA@EEUCA 2026: Gated Cross-Modal Attention with Domain-Adapted Text Encoding for Vaccine-Critical Meme Detection,Sumaiya Zaman; Miftahul Jannat Rishta; Shiti Chowdhury,,,casework2026.txt
+2,2026,paper,"wenbin@EEUCA 2026: MoEs-VaxAgent, A Two-Stage Framework for Multimodal Vaccine Critical Meme Detection",Wenbin Shen,,,casework2026.txt
+2,2026,paper,thaulab@EEUCA 2026: Who Said What to Whom? A Targeting-Aware Neural-Symbolic Pipeline for Gaming Toxicity Detection,Anmol Guragain; Marcos Estecha-Garitagoitia; Luis Fernando D’Haro; Ricardo de Córdoba,,,casework2026.txt
+2,2026,paper,syuhhh@EEUCA 2026: A Three-Stage Progressive Training Framework for Fine-Grained Toxicity Detection in Online Gaming Communities,Yuhao Shi; Yu Wang; Shengjie Zhao,,,casework2026.txt
+2,2026,paper,CSECU-Learners@EEUCA 2026: Vaccine Critical Memes Identification using Two-Stage Early Fusion of Transformers,Monir Ahmad; Md. Saif Uddin,,,casework2026.txt
+2,2026,paper,ShriNep@EEUCA 2026: RAKSHAK – Multi-Task DeBERTa with Rationale Distillation and Jigsaw-Augmented Training for Toxic Intent Classification,Binayak Karki; Aryan Kafle; Pingala Ghimire,,,casework2026.txt
+2,2026,paper,_alexcristea@EEUCA 2026: A Robust Early-Fusion ERNIE Pipeline for Multimodal COVID-19 Vaccine Meme Classification,Cristea Alexandru-Marian; Costin Ionescu,,,casework2026.txt
+2,2026,paper,PSK@EEUCA 2026: Fine-tuning Large Language Models with Synthetic Data Augmentation for Multi-class Toxicity Detection in Gaming Chat,Srikar Kashyap Pulipaka,,,casework2026.txt
+2,2026,paper,TAGA@EEUCA 2026: Token-Attribution Guided Attention for Fine-Grained Toxic Behaviour Classification in Online Gaming Communities,Akshyat Shah; Shashi Sah; Aryan Gupta; Kavinder Singh,,,casework2026.txt
+2,2026,paper,LilyMeme@EEUCA 2026: Multimodal Vaccine Meme Stance Detection with Task-Adapted MemeCLIP and Complementary Ensembling,Yixuan Li; Xiaolong Yin; Yang Yang,,,casework2026.txt
+2,2026,paper,LINUS@EEUCA 2026: Fine-grained Toxicity Detection in Gaming Chat using Multilingual Transformers,Prajwal Ghimire; Aashish Mahato; Sunil Regmi,,,casework2026.txt
+2,2026,paper,Linus@EEUCA 2026: Multimodal and Text-Only Approaches to Vaccine-Critical Meme Detection,Darwin Acharya; Shiv Ram Saud; Sunil Regmi,,,casework2026.txt
+2,2026,session,Organizers,,,,casework2026.txt
+2,2026,talk,Organizing committee,Ali Hürriyetoğlu (organizer); Surendrabikram Thapa (organizer); Hristo Tanev (organizer); Surabhi Adhikari (organizer),Organizers,,casework2026.txt

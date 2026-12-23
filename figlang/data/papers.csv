@@ -1,0 +1,50 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Conversational Metaphors in Use: Exploring the Contrast between Technical and Everyday Notions of Metaphor,Hyeju Jang; Mario Piergallini; Miaomiao Wen; Carolyn Rosé,,,figlang2014.txt
+1,2014,paper,"Different Texts, Same Metaphors: Unigrams and Beyond",Beata Beigman Klebanov; Ben Leong; Michael Heilman; Michael Flor,,,figlang2014.txt
+1,2014,paper,Metaphor Detection through Term Relevance,Marc Schulder; Eduard Hovy,,,figlang2014.txt
+1,2014,paper,Multi-dimensional abstractness in cross-domain mappings,Jonathan Dunn,,,figlang2014.txt
+1,2014,paper,Abductive Inference for Interpretation of Metaphors,Ekaterina Ovchinnikova; Ross Israel; Suzanne Wertheim; Vladimir Zaytsev; Niloofar Montazeri; Jerry Hobbs,,,figlang2014.txt
+1,2014,paper,Computing Affect in Metaphors,Tomek Strzalkowski; Samira Shaikh; Kit Cho; George Aaron Broadwell; Laurie Feldman; Sarah Taylor; Boris Yamrom; Ting Liu; Ignacio Cases; Yuliya Peshkova; Kyle Elliot,,,figlang2014.txt
+1,2014,paper,A Service-Oriented Architecture for Metaphor Processing,Tony Veale,,,figlang2014.txt
+1,2014,session,Organizers,,,,figlang2014.txt
+1,2014,talk,Organizing committee,Beata Beigman Klebanov (organizer); Ekaterina Shutova (organizer); Patricia Lichtenstein (organizer),Organizers,,figlang2014.txt
+2,2020,paper,A Report on the 2020 Sarcasm Detection Shared Task,Debanjan Ghosh; Avijit Vajpayee; Smaranda Muresan,,,figlang2020.txt
+2,2020,paper,Augmenting Data for Sarcasm Detection with Unlabeled Conversation Context,Hankyol Lee; Youngjae Yu; Gunhee Kim,,,figlang2020.txt
+2,2020,paper,A Report on the 2020 VUA and TOEFL Metaphor Detection Shared Task,Chee Wee (Ben) Leong; Beata Beigman Klebanov; Chris Hamill; Egon Stemle; Rutuja Ubale; Xianyang Chen,,,figlang2020.txt
+2,2020,paper,DeepMet: A Reading Comprehension Paradigm for Token-level Metaphor Detection,Chuandong Su; Fumiyo Fukumoto; Xiaoxi Huang; Jiyi Li; Rongbo Wang; Zhiqun Chen,,,figlang2020.txt
+2,2020,paper,Context-Driven Satirical News Generation,Zachary Horvitz; Nam Do; Michael L. Littman,,,figlang2020.txt
+2,2020,paper,Sarcasm Detection using Context Separators in Online Discourse,Tanvi Dadu; Kartikey Pant,,,figlang2020.txt
+2,2020,paper,Sarcasm Detection in Tweets with BERT and GloVe Embeddings,Akshay Khatri; Pranav P,,,figlang2020.txt
+2,2020,paper,C-Net: Contextual Network for Sarcasm Detection,Amit Kumar Jena; Aman Sinha; Rohit Agarwal,,,figlang2020.txt
+2,2020,paper,Applying Transformers and Aspect-based Sentiment Analysis approaches on Sarcasm Detection,Taha Shangipour ataei; Soroush Javdan; Behrouz Minaei-Bidgoli,,,figlang2020.txt
+2,2020,paper,Sarcasm Identification and Detection in Conversion Context using BERT,Kalaivani A.; Thenmozhi D.,,,figlang2020.txt
+2,2020,paper,Neural Sarcasm Detection using Conversation Context,Nikhil Jaiswal,,,figlang2020.txt
+2,2020,paper,Context-Aware Sarcasm Detection Using BERT,Arup Baruah; Kaushik Das; Ferdous Barbhuiya; Kuntal Dey,,,figlang2020.txt
+2,2020,paper,Transformers on Sarcasm Detection with Context,Amardeep Kumar; Vivek Anand,,,figlang2020.txt
+2,2020,paper,A Novel Hierarchical BERT Architecture for Sarcasm Detection,Himani Srivastava; Vaibhav Varshney; Surabhi Kumari; Saurabh Srivastava,,,figlang2020.txt
+2,2020,paper,Detecting Sarcasm in Conversation Context Using Transformer-Based Models,Adithya Avvaru; Sanath Vobilisetty; Radhika Mamidi,,,figlang2020.txt
+2,2020,paper,Using Conceptual Norms for Metaphor Detection,Mingyu Wan; Kathleen Ahrens; Emmanuele Chersoni; Menghan Jiang; Qi Su; Rong Xiang; Chu-Ren Huang,,,figlang2020.txt
+2,2020,paper,ALBERT-BiLSTM for Sequential Metaphor Detection,Shuqun Li; Jingjie Zeng; Jinhui Zhang; Tao Peng; Liang Yang; Hongfei Lin,,,figlang2020.txt
+2,2020,paper,Character aware models with similarity learning for metaphor detection,Tarun Kumar; Yashvardhan Sharma,,,figlang2020.txt
+2,2020,paper,Sky + Fire = Sunset. Exploring Parallels between Visually Grounded Metaphors and Image Classifiers,Yuri Bizzoni; Simon Dobnik,,,figlang2020.txt
+2,2020,paper,Recognizing Euphemisms and Dysphemisms Using Sentiment Analysis,Christian Felt; Ellen Riloff,,,figlang2020.txt
+2,2020,paper,IlliniMet: Illinois System for Metaphor Detection with Contextual and Linguistic Information,Hongyu Gong; Kshitij Gupta; Akriti Jain; Suma Bhat,,,figlang2020.txt
+2,2020,paper,Adaptation of Word-Level Benchmark Datasets for Relation-Level Metaphor Identification,Omnia Zayed; John P. McCrae; Paul Buitelaar,,,figlang2020.txt
+2,2020,paper,Generating Ethnographic Models from Communities’ Online Data,Tomek Strzalkowski; Anna Newheiser; Nathan Kemper; Ning Sa; Bharvee Acharya; Gregorios Katsios,,,figlang2020.txt
+2,2020,paper,Oxymorons: a preliminary corpus investigation,Marta La Pietra; Francesca Masini,,,figlang2020.txt
+2,2020,paper,Can Humor Prediction Datasets be used for Humor Generation? Humorous Headline Generation via Style Transfer,Orion Weller; Nancy Fulda; Kevin Seppi,,,figlang2020.txt
+2,2020,paper,Evaluating a Bi-LSTM Model for Metaphor Detection in TOEFL Essays,Kevin Kuo; Marine Carpuat,,,figlang2020.txt
+2,2020,paper,Neural Metaphor Detection with a Residual biLSTM-CRF Model,Andrés Torres Rivera; Antoni Oliver; Salvador Climent; Marta Coll-Florit,,,figlang2020.txt
+2,2020,paper,Augmenting Neural Metaphor Detection with Concreteness,Ghadi Alnafesah; Harish Tayyar Madabushi; Mark Lee,,,figlang2020.txt
+2,2020,paper,Supervised Disambiguation of German Verbal Idioms with a BiLSTM Architecture,Rafael Ehren; Timm Lichte; Laura Kallmeyer; Jakub Waszczuk,,,figlang2020.txt
+2,2020,paper,Metaphor Detection using Context and Concreteness,Rowan Hall Maudslay; Tiago Pimentel; Ryan Cotterell; Simone Teufel,,,figlang2020.txt
+2,2020,paper,Being neighbourly: Neural metaphor identification in discourse,Verna Dankers; Karan Malhotra; Gaurav Kudva; Volodymyr Medentsiy; Ekaterina Shutova,,,figlang2020.txt
+2,2020,paper,Go Figure! Multi-task transformer-based architecture for metaphor detection using idioms: ETS team in 2020 metaphor shared task,Xianyang Chen; Chee Wee (Ben) Leong; Michael Flor; Beata Beigman Klebanov,,,figlang2020.txt
+2,2020,paper,Metaphor Detection using Ensembles of Bidirectional Recurrent Neural Networks,Jennifer Brooks; Abdou Youssef,,,figlang2020.txt
+2,2020,paper,Metaphor Detection Using Contextual Word Embeddings From Transformers,Jerry Liu; Nathan O’Hara; Alexander Rubin; Rachel Draelos; Cynthia Rudin,,,figlang2020.txt
+2,2020,paper,Testing the role of metadata in metaphor identification,Egon Stemle; Alexander Onysko,,,figlang2020.txt
+2,2020,paper,Sarcasm Detection Using an Ensemble Approach,Jens Lemmens; Ben Burtenshaw; Ehsan Lotfi; Ilia Markov; Walter Daelemans,,,figlang2020.txt
+2,2020,paper,A Transformer Approach to Contextual Sarcasm Detection in Twitter,Hunter Gregory; Steven Li; Pouya Mohammadi; Natalie Tarn; Rachel Draelos; Cynthia Rudin,,,figlang2020.txt
+2,2020,paper,Transformer-based Context-aware Sarcasm Detection in Conversation Threads from Social Media,Xiangjue Dong; Changmao Li; Jinho D. Choi,,,figlang2020.txt
+2,2020,session,Organizers,,,,figlang2020.txt
+2,2020,talk,Organizing committee,Beata Beigman Klebanov (organizer); Ekaterina Shutova (organizer); Patricia Lichtenstein (organizer); Smaranda Muresan (organizer); Chee Wee (organizer); Anna Feldman (organizer); Debanjan Ghosh (organizer),Organizers,,figlang2020.txt

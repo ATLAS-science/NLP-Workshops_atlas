@@ -1,0 +1,93 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Mind the data gap(s): Investigating power in speech and language datasets,Nina Markl,,,ltedi2022.txt
+1,2022,paper,Regex in a Time of Deep Learning: The Role of an Old Technology in Age Discrimination Detection in Job Advertisements,Anna Pillar; Kyrill Poelmans; Martha Larson,,,ltedi2022.txt
+1,2022,paper,Doing not Being: Concrete Language as a Bridge from Language Technology to Ethnically Inclusive Job Ads,Jetske Adams; Kyrill Poelmans; Iris Hendrickx; Martha Larson,,,ltedi2022.txt
+1,2022,paper,Measuring Harmful Sentence Completion in Language Models for LGBTQIA+ Individuals,Debora Nozza; Federico Bianchi; Anne Lauscher; Dirk Hovy,,,ltedi2022.txt
+1,2022,paper,Using BERT Embeddings to Model Word Importance in Conversational Transcripts for Deaf and Hard of Hearing Users,Akhter Al Amin; Saad Hassan; Cecilia Alm; Matt Huenerfauth,,,ltedi2022.txt
+1,2022,paper,Detoxifying Language Models with a Toxic Corpus,Yoona Park; Frank Rudzicz,,,ltedi2022.txt
+1,2022,paper,Inferring Gender: A Scalable Methodology for Gender Detection with Online Lexical Databases,Marion Bartl; Susan Leavy,,,ltedi2022.txt
+1,2022,paper,Debiasing Pre-Trained Language Models via Efficient Fine-Tuning,Michael Gira; Ruisu Zhang; Kangwook Lee,,,ltedi2022.txt
+1,2022,paper,Disambiguation of morpho-syntactic features of African American English – the case of habitual be,Harrison Santiago; Joshua Martin; Sarah Moeller; Kevin Tang,,,ltedi2022.txt
+1,2022,paper,Behind the Mask: Demographic bias in name detection for PII masking,Courtney Mansfield; Amandalynne Paullada; Kristen Howell,,,ltedi2022.txt
+1,2022,paper,"Mapping the Multilingual Margins: Intersectional Biases of Sentiment Analysis Systems in English, Spanish, and Arabic",António Câmara; Nina Taneja; Tamjeed Azad; Emily Allaway; Richard Zemel,,,ltedi2022.txt
+1,2022,paper,Monte Carlo Tree Search for Interpreting Stress in Natural Language,Kyle Swanson; Joy Hsu; Mirac Suzgun,,,ltedi2022.txt
+1,2022,paper,IIITSurat@LT-EDI-ACL2022: Hope Speech Detection using Machine Learning,Pradeep Roy; Snehaan Bhawal; Abhinav Kumar; Bharathi Raja Chakravarthi,,,ltedi2022.txt
+1,2022,paper,The Best of both Worlds: Dual Channel Language modeling for Hope Speech Detection in low-resourced Kannada,Adeep Hande; Siddhanth U Hegde; Sivanesan Sangeetha; Ruba Priyadharshini; Bharathi Raja Chakravarthi,,,ltedi2022.txt
+1,2022,paper,NYCU_TWD@LT-EDI-ACL2022: Ensemble Models with VADER and Contrastive Learning for Detecting Signs of Depression from Social Media,Wei-Yao Wang; Yu-Chien Tang; Wei-Wei Du; Wen-Chih Peng,,,ltedi2022.txt
+1,2022,paper,UMUTeam@LT-EDI-ACL2022: Detecting homophobic and transphobic comments in Tamil,José García-Díaz; Camilo Caparros-Laiz; Rafael Valencia-García,,,ltedi2022.txt
+1,2022,paper,UMUTeam@LT-EDI-ACL2022: Detecting Signs of Depression from text,José García-Díaz; Rafael Valencia-García,,,ltedi2022.txt
+1,2022,paper,bitsa_nlp@LT-EDI-ACL2022: Leveraging Pretrained Language Models for Detecting Homophobia and Transphobia in Social Media Comments,Vitthal Bhandari; Poonam Goyal,,,ltedi2022.txt
+1,2022,paper,ABLIMET @LT-EDI-ACL2022: A Roberta based Approach for Homophobia/Transphobia Detection in Social Media,Abulimiti Maimaitituoheti,,,ltedi2022.txt
+1,2022,paper,MUCIC@LT-EDI-ACL2022: Hope Speech Detection using Data Re-Sampling and 1D Conv-LSTM,Anusha Gowda; Fazlourrahman Balouchzahi; Hosahalli Shashirekha; Grigori Sidorov,,,ltedi2022.txt
+1,2022,paper,DeepBlues@LT-EDI-ACL2022: Depression level detection modelling through domain specific BERT and short text Depression classifiers,Nawshad Farruque; Osmar Zaiane; Randy Goebel; Sudhakar Sivapalan,,,ltedi2022.txt
+1,2022,paper,"SSN_ARMM@ LT-EDI -ACL2022: Hope Speech Detection for Equality, Diversity, and Inclusion Using ALBERT model",Praveenkumar Vijayakumar; Prathyush S; Aravind P; Angel S; Rajalakshmi Sivanaiah; Sakaya Milton Rajendram; Mirnalinee T T,,,ltedi2022.txt
+1,2022,paper,SUH_ASR@LT-EDI-ACL2022: Transformer based Approach for Speech Recognition for Vulnerable Individuals in Tamil,Suhasini S; Bharathi B,,,ltedi2022.txt
+1,2022,paper,LPS@LT-EDI-ACL2022:An Ensemble Approach about Hope Speech Detection,Yue Zhu,,,ltedi2022.txt
+1,2022,paper,CURAJ_IIITDWD@LT-EDI-ACL 2022: Hope Speech Detection in English YouTube Comments using Deep Learning Techniques,Vanshita Jha; Ankit Mishra; Sunil Saumya,,,ltedi2022.txt
+1,2022,paper,SSN_MLRG3 @LT-EDI-ACL2022-Depression Detection System from Social Media Text using Transformer Models,Sarika Esackimuthu; Shruthi Hariprasad; Rajalakshmi Sivanaiah; Angel S; Sakaya Milton Rajendram; Mirnalinee T T,,,ltedi2022.txt
+1,2022,paper,BERT 4EVER@LT-EDI-ACL2022-Detecting signs of Depression from Social Media:Detecting Depression in Social Media using Prompt-Learning and Word-Emotion Cluster,Xiaotian Lin; Yingwen Fu; Ziyu Yang; Nankai Lin; Shengyi Jiang,,,ltedi2022.txt
+1,2022,paper,CIC@LT-EDI-ACL2022: Are transformers the only hope? Hope speech detection for Spanish and English comments,Fazlourrahman Balouchzahi; Sabur Butt; Grigori Sidorov; Alexander Gelbukh,,,ltedi2022.txt
+1,2022,paper,scubeMSEC@LT-EDI-ACL2022: Detection of Depression using Transformer Models,Sivamanikandan S; Santhosh V; Sanjaykumar N; Jerin Mahibha C; Thenmozhi Durairaj,,,ltedi2022.txt
+1,2022,paper,"SSNCSE_NLP@LT-EDI-ACL2022:Hope Speech Detection for Equality, Diversity and Inclusion using sentence transformers",Bharathi B; Dhanya Srinivasan; Josephine Varsha; Thenmozhi Durairaj; Senthil Kumar B,,,ltedi2022.txt
+1,2022,paper,SOA_NLP@LT-EDI-ACL2022: An Ensemble Model for Hope Speech Detection from YouTube Comments,Abhinav Kumar; Sunil Saumya; Pradeep Roy,,,ltedi2022.txt
+1,2022,paper,"IIT Dhanbad @LT-EDI-ACL2022- Hope Speech Detection for Equality, Diversity, and Inclusion",Vishesh Gupta; Ritesh Kumar; Rajendra Pamula,,,ltedi2022.txt
+1,2022,paper,IISERB@LT-EDI-ACL2022: A Bag of Words and Document Embeddings Based Framework to Identify Severity of Depression Over Social Media,Tanmay Basu,,,ltedi2022.txt
+1,2022,paper,SSNCSE_NLP@LT-EDI-ACL2022: Homophobia/Transphobia Detection in Multiple Languages using SVM Classifiers and BERT-based Transformers,Krithika Swaminathan; Bharathi B; Gayathri G L; Hrishik Sampath,,,ltedi2022.txt
+1,2022,paper,KUCST@LT-EDI-ACL2022: Detecting Signs of Depression from Social Media Text,Manex Agirrezabal; Janek Amann,,,ltedi2022.txt
+1,2022,paper,"E8-IJS@LT-EDI-ACL2022 - BERT, AutoML and Knowledge-graph backed Detection of Depression",Ilija Tavchioski; Boshko Koloski; Blaž Škrlj; Senja Pollak,,,ltedi2022.txt
+1,2022,paper,Nozza@LT-EDI-ACL2022: Ensemble Modeling for Homophobia and Transphobia Detection,Debora Nozza,,,ltedi2022.txt
+1,2022,paper,KADO@LT-EDI-ACL2022: BERT-based Ensembles for Detecting Signs of Depression from Social Media Text,Morteza Janatdoust; Fatemeh Ehsani-Besheli; Hossein Zeinali,,,ltedi2022.txt
+1,2022,paper,Sammaan@LT-EDI-ACL2022: Ensembled Transformers Against Homophobia and Transphobia,Ishan Sanjeev Upadhyay; Kv Aditya Srivatsa; Radhika Mamidi,,,ltedi2022.txt
+1,2022,paper,OPI@LT-EDI-ACL2022: Detecting Signs of Depression from Social Media Text using RoBERTa Pre-trained Language Models,Rafał Poświata; Michał Perełkiewicz,,,ltedi2022.txt
+1,2022,paper,FilipN@LT-EDI-ACL2022-Detecting signs of Depression from Social Media: Examining the use of summarization methods as data augmentation for text classification,Filip Nilsson; György Kovács,,,ltedi2022.txt
+1,2022,paper,"NAYEL @LT-EDI-ACL2022: Homophobia/Transphobia Detection for Equality, Diversity, and Inclusion using SVM",Nsrin Ashraf; Mohamed Taha; Ahmed Taha; Hamada Nayel,,,ltedi2022.txt
+1,2022,paper,giniUs @LT-EDI-ACL2022: Aasha: Transformers based Hope-EDI,Basavraj Chinagundi; Harshul Surana,,,ltedi2022.txt
+1,2022,paper,SSN_MLRG1@LT-EDI-ACL2022: Multi-Class Classification using BERT models for Detecting Depression Signs from Social Media Text,Karun Anantharaman; Angel S; Rajalakshmi Sivanaiah; Saritha Madhavan; Sakaya Milton Rajendram,,,ltedi2022.txt
+1,2022,paper,DepressionOne@LT-EDI-ACL2022: Using Machine Learning with SMOTE and Random UnderSampling to Detect Signs of Depression on Social Media Text,Suman Dowlagar; Radhika Mamidi,,,ltedi2022.txt
+1,2022,paper,LeaningTower@LT-EDI-ACL2022: When Hope and Hate Collide,Arianna Muti; Marta Marchiori Manerba; Katerina Korre; Alberto Barrón-Cedeño,,,ltedi2022.txt
+1,2022,paper,MUCS@Text-LT-EDI@ACL 2022: Detecting Sign of Depression from Social Media Text using Supervised Learning Approach,Asha Hegde; Sharal Coelho; Ahmad Elyas Dashti; Hosahalli Shashirekha,,,ltedi2022.txt
+1,2022,paper,SSNCSE_NLP@LT-EDI-ACL2022: Speech Recognition for Vulnerable Individuals in Tamil using pre-trained XLSR models,Dhanya Srinivasan; Bharathi B; Thenmozhi Durairaj; Senthil Kumar B,,,ltedi2022.txt
+1,2022,paper,IDIAP_TIET@LT-EDI-ACL2022 : Hope Speech Detection in Social Media using Contextualized BERT with Attention Mechanism,Deepanshu Khanna; Muskaan Singh; Petr Motlicek,,,ltedi2022.txt
+1,2022,paper,SSN@LT-EDI-ACL2022: Transfer Learning using BERT for Detecting Signs of Depression from Social Media Texts,Adarsh S; Betina Antony,,,ltedi2022.txt
+1,2022,paper,Findings of the Shared Task on Detecting Signs of Depression from Social Media,Kayalvizhi S; Thenmozhi Durairaj; Bharathi Raja Chakravarthi; Jerin Mahibha C,,,ltedi2022.txt
+1,2022,paper,Findings of the Shared Task on Speech Recognition for Vulnerable Individuals in Tamil,Bharathi B; Bharathi Raja Chakravarthi; Subalalitha Chinnaudayar Navaneethakrishnan; Sripriya N; Arunaggiri Pandian; Swetha Valli,,,ltedi2022.txt
+1,2022,paper,DLRG@LT-EDI-ACL2022:Detecting signs of Depression from Social Media using XGBoost Method,Herbert Sharen; Ratnavel Rajalakshmi,,,ltedi2022.txt
+1,2022,paper,"IDIAP Submission@LT-EDI-ACL2022 : Hope Speech Detection for Equality, Diversity and Inclusion",Muskaan Singh; Petr Motlicek,,,ltedi2022.txt
+1,2022,paper,IDIAP Submission@LT-EDI-ACL2022: Homophobia/Transphobia Detection in social media comments,Muskaan Singh; Petr Motlicek,,,ltedi2022.txt
+1,2022,paper,IDIAP Submission@LT-EDI-ACL2022: Detecting Signs of Depression from Social Media Text,Muskaan Singh; Petr Motlicek,,,ltedi2022.txt
+1,2022,paper,Overview of The Shared Task on Homophobia and Transphobia Detection in Social Media Comments,Bharathi Raja Chakravarthi; Ruba Priyadharshini; Thenmozhi Durairaj; John Philip McCrae; Paul Buitelaar; Rahul Ponnusamy; Prasanna Kumar Kumaresan,,,ltedi2022.txt
+1,2022,paper,"Overview of the Shared Task on Hope Speech Detection for Equality, Diversity, and Inclusion",Bharathi Raja Chakravarthi; Vigneshwaran Muralidaran; Ruba Priyadharshini; Subalalitha Chinnaudayar Navaneethakrishnan; John Philip McCrae; Miguel Ángel García-Cumbreras; Salud María Jiménez-Zafra; Rafael Valencia-García; Prasanna Kumar Kumaresan; Rahul Ponnusamy; Daniel García-Baena; José García-Díaz,,,ltedi2022.txt
+1,2022,session,Organizers,,,,ltedi2022.txt
+1,2022,talk,Organizing committee,Bharathi Raja Chakravarthi (organizer); Bharathi B (organizer); John Philip McCrae (organizer); Manel Zarrouk (organizer); Kalika Bali (organizer); Paul Buitelaar (organizer),Organizers,,ltedi2022.txt
+2,2026,paper,Behind the Laughter: Uncovering Gender Bias in Code-Mixed Bangla Memes,Jannatul Ferdusi; Labanya Saha; Paria Chowdhury; Jawad Hossain; Noor Mairukh Khan Arnob,,,ltedi2026.txt
+2,2026,paper,Bring Your Own Prompts: Use-Case-Specific Bias and Fairness Evaluation for LLMs,Dylan Bouchard,,,ltedi2026.txt
+2,2026,paper,Dual-Axis Compositional Contrastive Few-Shot Learning using Prototypes Across Linguistic and Semantic Dimensions for Indic Low-Resource Multilingual NLU,Kathakali Mitra; Sakshi Singh; Sree Nithish Reddy Gunapati; Aruna Malapati; Mark G. Lee,,,ltedi2026.txt
+2,2026,paper,Equilibrium Dynamics and Mitigation of Gender Bias in Synthetically Generated Data,Ashish Kattamuri; Arpita Vats; Harshwardhan Fartale; Rahul Raja; Akshata Kishore Moharir; Ishita Prasad,,,ltedi2026.txt
+2,2026,paper,Evaluating Direct Preference Optimization for Personalizing German Automatic Text Simplifications for Persons with Intellectual Disabilities,Yingqiang Gao; Kaede Johnson; David Fröhlich; Luisa Carrer; Sarah Ebling,,,ltedi2026.txt
+2,2026,paper,From Form to Meaning: Interlingua Sense-Alignment of Offensive Language with LLMs,Maria Alexandra Roussopoulou; Stella Markantonatou,,,ltedi2026.txt
+2,2026,paper,GYAAN-SAHIT: A Persona-Driven Multi-Agent Framework for Caste-Based Hate Speech Detection,Sakshi Gupta; Shunmuga Priya Muthusamy Chinnan; Saranya Rajiakodi; Ratnavel Rajalakshmi; Bharathi Raja Chakravarthi,,,ltedi2026.txt
+2,2026,paper,"I’m Sorry, but I Can’t Help with Braille: Revealing Accessibility Failures in State-of-the-Art LLMs",Abdullah,,,ltedi2026.txt
+2,2026,paper,Multimodal Transformer Framework for Multilingual Harmful Meme Classification,Charmathi Rajkumar; Malliga Subramanian; Bharathi Raja Chakravarthi,,,ltedi2026.txt
+2,2026,paper,Translation-Augmented Multilingual Summarization for Low-Resource Languages,Prasanth Yadla,,,ltedi2026.txt
+2,2026,paper,Findings of Shared Task on Counter Narrative Generation on Homophobic and Transphobic Comments,Prasanna Kumar Kumaresan; Praveen Prasannan; Tanay Singh; Ruba Priyadharshini; Subalalitha Chinnaudayar Navaneethakrishnan; Saranya Rajiakodi; Paul Buitelaar; Bharathi Raja Chakravarthi,,,ltedi2026.txt
+2,2026,paper,Insights from Multilingual Gender Inclusive Language Generation Shared Task,Bharathi Raja Chakravarthi; Shunmuga Priya Muthusamy Chinnan; Paul Buitelaar; Miguel Ángel García-Cumbreras; Salud María Jiménez-Zafra; Thomas Mandl; Sylvia Jaki; Rahul Ponnusamy; Anand Kumar Madasamy; Dhanalakshmi V; Bharathi B; Premjith B; Senthil Kumar B; Sathiyaraj Thangasamy,,,ltedi2026.txt
+2,2026,paper,Overview of the Multimodal Homophobia and Transphobia Meme Classification Shared Task,Kishore Kumar Ponnusamy; Bharathi Raja Chakravarthi; Mahesh Susaladi; Junru Ren; Prasanna Kumar Kumaresan; Premjith B; Thenmozhi Durairaj; Ruba Priyadharshini; Subalalitha Chinnaudayar Navaneethakrishnan,,,ltedi2026.txt
+2,2026,paper,CAI@LTEDI 2026: Multilingual Gender Inclusive Language Generation using Instruction-Guided mT5 Transformer Model,Aiswariya p Nair; Sree S Bhagya; Chinnu Jacob,,,ltedi2026.txt
+2,2026,paper,CuriousVectors@LT-EDI 2026: Detection of Homophobic and Transphobic Memes on Social Media Using a Hybrid Multimodal Approach,Saloni Kushwaha; Jishnu Bandyopadhyay; Deepawali Sharma; Aakash Singh,,,ltedi2026.txt
+2,2026,paper,DLRG@LT-EDI 2026: Automating Counter-Narratives for Homophobic and Transphobic Comments,Ramesh Kannan R; Ratnavel Rajalakshmi,,,ltedi2026.txt
+2,2026,paper,DuoNova@LTEDI 2026: Multilingual Span Detection and Counter-Narrative Generation on Homophobic and Transphobic Comments,Manasa S; Arohi Rawat; Anbukkarasi Sampath,,,ltedi2026.txt
+2,2026,paper,Igniters@LTEDI 2026: Multilingual Gender-Inclusive Language Generation with mT5 and Counter-Narrative Generation Using Llama-3,Rajendran S; Ramkumar N; Malarselvi R,,,ltedi2026.txt
+2,2026,paper,IHLC@LT-EDI 2026: Steering Toward Inclusivity - A Representation Engineering for Gender-Neutral Rewriting,Akhil Rajeev P; Manoj Balaji Jagadeeshan,,,ltedi2026.txt
+2,2026,paper,IReL_IIT(BHU)@LTEDI 2026: Fine-Tuning Instruction-Tuned Transformers for Gender-Inclusive Rewriting and Counterfactual Bias Mitigation,Anurag Balaji; Arjun Mukherjee; Krishna Tewari; Sukomal Pal,,,ltedi2026.txt
+2,2026,paper,JusticeBots@LT-EDI 2026: Prompt-Based Counter-Narrative Generation for Homophobia and Transphobia Comments,TT Pranesh; K.K.Thamizhmathi; S Vigneshwaran; Bharathi B,,,ltedi2026.txt
+2,2026,paper,JustGen@LT-EDI 2026: Controlled Gender Inclusive and Bias-Aware Language Generation using LLMs,Nilendu Adhikary; Supriya Chanda; Sukomal Pal,,,ltedi2026.txt
+2,2026,paper,MemeScouts@LT-EDI 2026: Asking the Right Questions - Prompted Weak Supervision for Meme Hate Speech Detection,Ivo Bueno; Lea Hirlimann; Enkelejda Kasneci,,,ltedi2026.txt
+2,2026,paper,NEUNI@LT-EDI 2026: Counter Narrative Generation on Homophobic and Transphobic Comments,Preethi Gajawada; Bhanu Harsha Yanamadala; Akankshya Kar; Sahil Wadhwa; Divya Chaudhary,,,ltedi2026.txt
+2,2026,paper,RspectNLP@LT-EDI 2026:Rubric-Driven Prompting for Safe Multilingual Counter Narrative Generation,S.B.Priya; Bharathi B,,,ltedi2026.txt
+2,2026,paper,SAJI_English@LT-EDI 2026: Detection of Homophobia and Transphobia in Internet Memes Using Zero-Shot Learning,Jishnu Bandyopadhyay; Saloni Kushwaha; Deepawali Sharma; Aakash Singh,,,ltedi2026.txt
+2,2026,paper,Susmitha@LT-EDI 2026: Detecting LGBTQ+ Phobia in Multilingual Memes via Joint Representation,Susmitha Jaishri; Kogilavani Shanmugavadivel; Malliga Subramanian; Mouleeshuwarapprabu R,,,ltedi2026.txt
+2,2026,paper,SigJBS@LT-EDI 2026: Multimodal Homophobia and Transphobia Meme Classification,Gaurangi Sinha; Rajarajeswari Palacharla; Manoj Balaji Jagadeeshan,,,ltedi2026.txt
+2,2026,paper,SigJBS@LT-EDI 2026: QLoRA-Tuned Homophobic and Transphobic Counter Narrative Generation,Gaurangi Sinha; Rajarajeswari Palacharla; Manoj Balaji Jagadeeshan,,,ltedi2026.txt
+2,2026,paper,TeamV at LT-EDI 2026: Multilingual Hate Speech Span Detection and Counter-Narrative Generation via Few-Shot In-Context Learning,Vinay Babu Ulli; Jyoti Kumari,,,ltedi2026.txt
+2,2026,session,Organizers,,,,ltedi2026.txt
+2,2026,talk,Organizing committee,Bharathi Raja Chakravarthi (organizer); Bharathi B (organizer); Thenmozhi Durairaj (organizer); Miguel Ángel García-Cumbreras (organizer); Salud María Jiménez-Zafra (organizer),Organizers,,ltedi2026.txt

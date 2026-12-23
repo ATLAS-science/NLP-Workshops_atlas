@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:achim-rettinger-dblpffxgdgd, dblp: "55/6363"}
+  - {id: name:aifen-sui-dblpdecxjeca, dblp: "342/9420"}
+  - {id: name:alexander-m-fichtl-dblpdgfxiahf, dblp: "365/8075"}
+  - {id: name:allyson-ettinger-dblpbgfxahfi, dblp: "165/0758"}
+  - {id: name:andrew-hoblitzell-dblpjhxifce, dblp: "97/8524"}
+  - {id: name:antonios-anastasopoulos-dblpbeixjehj, dblp: "148/9479"}
+  - {id: name:damian-trilling-dblpbjjxjaja, dblp: "199/9090"}
+  - {id: name:dayeon-ki-dblpdeixgdaj, dblp: "348/6309"}
+  - {id: name:edoardo-mosca-dblpihxdjj, dblp: "87/399"}
+  - {id: name:fred-philippy-dblpdegxacdh, dblp: "346/0237"}
+  - {id: name:georg-groh-dblpajxfddf, dblp: "09/5335"}
+  - {id: name:georgios-tzachristas-dblpecexeigf, dblp: "424/4865"}
+  - {id: name:ioannis-tzachristas-dblpdjfxciei, dblp: "395/2848"}
+  - {id: name:jacques-klein-dblpkxjacquesklein, dblp: "k/JacquesKlein"}
+  - {id: name:jeremias-bohn-dblpdabxiadh, dblp: "301/8037"}
+  - {id: name:josefin-kelber-dblpebixhedj, dblp: "418/7439"}
+  - {id: name:kent-k-chang-dblpdefxjiii, dblp: "345/9888"}
+  - {id: name:nathan-schneider-dblpdbxjabe, dblp: "31/9014"}
+  - {id: name:nishant-subramani-dblpbjfxibif, dblp: "195/8185"}
+  - {id: name:nora-kassner-dblpcfcxfcfb, dblp: "252/5251"}
+  - {id: name:sebastian-ruder-dblpbigxhagg, dblp: "186/7066"}
+  - {id: name:simon-munker-dblpdaaxcagh, dblp: "300/2067"}
+  - {id: name:siwen-guo-dblpbdgxbbae, dblp: "136/1104"}
+  - {id: name:tegawende-f-bissyande-dblpaaxiaag, dblp: "00/8006"}
+  - {id: name:verna-dankers-dblpcecxhhbb, dblp: "242/7711"}
+  - {id: name:wajdi-zaghouani-dblpdaxfgei, dblp: "30/5648"}
+  - {id: name:yanai-elazar-dblpccdxefdd, dblp: "223/4533"}

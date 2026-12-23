@@ -1,0 +1,20 @@
+# BioNLP 2003, held with ACL 2003
+# source: https://aclanthology.org/volumes/W03-13/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Gene Name Extraction Using FlyBase Resources | Alex Morgan {Alex Morgan Dblpdbxebhf}; Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}; Alexander Yeh {Alexander Yeh Dblpbcxcegj}; Marc Colosimo {Marc Colosimo Dblpfdxdjaa}
+Unsupervised Monolingual and Bilingual Word-Sense Disambiguation of Medical Documents using UMLS | Dominic Widdows {Dominic Widdows Dblpihxebbd}; Stanley Peters {Stanley Peters Dblpdexfage}; Scott Cederberg {Scott Cederberg Dblpfjxggc}; Chiu-Ki Chan {Chiu-Ki Chan Dblpbbgxahhh}; Diana Steffen {Diana Steffen Dblphgxcjef}; Paul Buitelaar {Paul Buitelaar Dblpaixdahf}
+Using Domain-Specific Verbs for Term Classification | Irena Spasic {Irena Spasic Dblpfixchde}; Goran Nenadic {Goran Nenadic Dblpgaxghbh}; Sophia Ananiadou {Sophia Ananiadou Dblpehxebec}
+Enhancing Performance of Protein Name Recognizers Using Collocation | Wen-Juan Hou {Wen-Juan Hou Dblpdaxhaed}; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda}
+Two-Phase Biomedical NE Recognition based on SVMs | Ki-Joong Lee {Ki-Joong Lee Dblpbaxfbdf}; Young-Sook Hwang {Young-Sook Hwang Dblpdjxchfg}; Hae-Chang Rim {Hae-Chang Rim Dblpgbxefid}
+Boosting Precision and Recall of Dictionary-Based Protein Name Recognition | Yoshimasa Tsuruoka {Yoshimasa Tsuruoka Dblpbixdhih}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Effective Adaptation of Hidden Markov Model-based Named Entity Recognizer for Biomedical Domain | Dan Shen {Dan Shen Dblpigxdfgcyb}; Jie Zhang {Jie Zhang Dblpiexgiijybb}; Guodong Zhou {Guodong Zhou Dblpecxggcayb}; Jian Su {Jian Su Dblpjbxbdiiyc}; Chew-Lim Tan {Chew-Lim Tan Dblptxchewlimtan}
+Bio-Medical Entity Extraction using Support Vector Machines | Koichi Takeuchi {Koichi Takeuchi Dblpgcxbgac}; Nigel Collier {Nigel Collier Dblpjaxcgbj}
+Protein Name Tagging for Biomedical Annotation in Text | Kaoru Yamamoto {Kaoru Yamamoto Dblpcixdbga}; Taku Kudo {Taku Kudo Dblphaxfgic}; Akihiko Konagaya {Akihiko Konagaya Dblpeixbaai}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Answering Clinical Questions with Role Identification | Yun Niu {Yun Niu Dblpajxcji}; Graeme Hirst {Graeme Hirst Dblphxgraemehirst}; Gregory McArthur {Gregory McArthur Dblpiaxebhd}; Patricia Rodriguez-Gianolli {Patricia Rodriguez-Gianolli Dblpgbxicdf}
+Extracting Information on Pneumonia in Infants Using Natural Language Processing of Radiology Reports | Eneida A. Mendonca {Eneida A. Mendonca Dblpcgxgfda}; Janet Haas {Janet Haas Dblpbcxcfaa}; Lyudmila Shagina {Lyudmila Shagina Dblpebxcjfg}; Elaine Larson {Elaine Larson Dblpdbxefai}; Carol Friedman {Carol Friedman Dblpgixgagb}
+Identification of Patients with Congestive Heart Failure using a Binary Classifier: A Case Study | Serguei V. Pakhomov {Serguei V. Pakhomov Dblpffxbhad}; James Buntrock {James Buntrock Dblpdbxbgac}; Christopher G. Chute {Christopher G. Chute Dblpbdxfffc}
+Encoding Biomedical Resources in TEI: The Case of the GENIA Corpus | Tomaz Erjavec {Tomaz Erjavec Dblpgjxfbaf}; Jin-Dong Kim {Jin-Dong Kim Dblpdbxcgcc}; Tomoko Ohta {Tomoko Ohta Dblpagxgbag}; Yuka Tateisi {Yuka Tateisi Dblpfexbeb}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Exploring Adjectival Modification in Biomedical Discourse Across Two Genres | Olivier Bodenreider {Olivier Bodenreider Dblpcjxdafb}; Serguei V. Pakhomov {Serguei V. Pakhomov Dblpffxbhad}
+An Investigation of Various Information Sources for Classifying Biological names | Manabu Torii {Manabu Torii Dblpihxghce}; Sachin Kamboj {Sachin Kamboj Dblpcjxbgee}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}
+Selecting Text Features for Gene Name Classification: from Documents to Terms | Goran Nenadic {Goran Nenadic Dblpgaxghbh}; Simon Rice {Simon Rice Dblpeexhbcd}; Irena Spasic {Irena Spasic Dblpfixchde}; Sophia Ananiadou {Sophia Ananiadou Dblpehxebec}; Benjamin Stapley {Benjamin Stapley Dblphixhbbj}

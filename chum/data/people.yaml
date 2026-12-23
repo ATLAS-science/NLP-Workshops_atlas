@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adith-santosh-thaniserikaran-dblpddhxdebb, dblp: "337/3411"}
+  - {id: name:chahan-vidal-gorene-dblpcggxahfe, dblp: "266/0754"}
+  - {id: name:chen-shani-dblpcgexfaea, dblp: "264/5040"}
+  - {id: name:christian-f-hempelmann-dblpihxdfjd, dblp: "87/3593"}
+  - {id: name:dafna-shahaf-dblpacxcghc, dblp: "02/2672"}
+  - {id: name:florian-cafiero-dblpcejxcfed, dblp: "249/2543"}
+  - {id: name:guillaume-bied-dblpdfexaijf, dblp: "354/0895"}
+  - {id: name:hannu-toivonen-dblptxhannutoivonen, dblp: "t/HannuToivonen"}
+  - {id: name:huyen-ngo-dblpdidxjfih, dblp: "383/9587"}
+  - {id: name:jatin-agrawal-dblpcchxehhf, dblp: "227/4775"}
+  - {id: name:jens-lemmens-dblpcgixhgci, dblp: "268/7628"}
+  - {id: name:jeremy-genette-dblpdgaxjegb, dblp: "360/9461"}
+  - {id: name:joe-toplyn-dblpdajxaacb, dblp: "309/0021"}
+  - {id: name:julia-rayz-dblpcaaxaecc, dblp: "200/0422"}
+  - {id: name:mor-turgeman-dblpebfxefff, dblp: "415/4555"}
+  - {id: name:ori-amir-dblpcacxbahg, dblp: "202/1076"}
+  - {id: name:radhika-mamidi-dblpbdexghhj, dblp: "134/6779"}
+  - {id: name:tiansi-dong-dblpcexghib, dblp: "24/6781"}
+  - {id: name:tijl-de-bie-dblpejxcabi, dblp: "49/2018"}
+  - {id: name:tony-veale-dblpdcxceia, dblp: "32/2480"}
+  - {id: name:tristan-miller-dblpmxtristanmiller, dblp: "m/TristanMiller"}
+  - {id: name:vincent-lepinay-dblpeddxacjg, dblp: "433/0296"}
+  - {id: name:wajdi-zaghouani-dblpdaxfgei, dblp: "30/5648"}
+  - {id: name:walter-daelemans-dblpdxwalterdaelemans, dblp: "d/WalterDaelemans"}
+  - {id: name:yaelle-zribi-dblpedcxjjih, dblp: "432/9987"}
+  - {id: name:yousra-fettach-dblpcfjxaehd, dblp: "259/0473"}

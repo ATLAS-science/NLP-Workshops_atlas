@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anders-berglund-dblpfixdgac, dblp: "58/3602"}
+  - {id: name:aurelien-max-dblpejxficc, dblp: "49/5822"}
+  - {id: name:barbara-sonnenhauser-dblpcjdxcggd, dblp: "293/2663"}
+  - {id: name:benoit-lavoie-dblpbbxfagb, dblp: "11/5061"}
+  - {id: name:bill-maccartney-dblpdgxcchf, dblp: "36/2275"}
+  - {id: name:bonnie-dorr-dblpdxbonniejdorr, dblp: "d/BonnieJDorr"}
+  - {id: name:christian-f-hempelmann-dblpihxdfjd, dblp: "87/3593"}
+  - {id: name:christopher-manning-dblpmxchristopherdmanning, dblp: "m/ChristopherDManning"}
+  - {id: name:claire-gardent-dblphbxgibj, dblp: "71/6819"}
+  - {id: name:evelyne-jacquey-dblpfixhebc, dblp: "58/7412"}
+  - {id: name:harold-paredes-frigolett-dblpbghxheif, dblp: "167/7485"}
+  - {id: name:helmut-horacek-dblpaaxfbai, dblp: "00/5108"}
+  - {id: name:iddo-lev-dblpdixbccb, dblp: "38/1221"}
+  - {id: name:ivana-kruijff-korbayova-dblpjcxgeeh, dblp: "92/6447"}
+  - {id: name:katrina-e-triezenberg-dblpccxfjda, dblp: "22/5930"}
+  - {id: name:magdalena-wolska-dblpfgxjji, dblp: "56/998"}
+  - {id: name:margalit-zabludowski-dblpiaxdbad, dblp: "80/3103"}
+  - {id: name:marilisa-amoia-dblpgcxibgb, dblp: "62/8161"}
+  - {id: name:marjorie-mcshane-dblpagxcbca, dblp: "06/2120"}
+  - {id: name:pierre-nugues-dblpgdxcgef, dblp: "63/2645"}
+  - {id: name:rebecca-green-dblpjixcggi, dblp: "98/2668"}
+  - {id: name:richard-johansson-dblpfgxdhgh, dblp: "56/3767"}
+  - {id: name:rodolfo-delmonte-dblphcxcdbg, dblp: "72/2316"}
+  - {id: name:roger-levy-dblpcdxja, dblp: "23/90"}
+  - {id: name:ronald-winnemoller-dblpjaxhjce, dblp: "90/7924"}
+  - {id: name:sergei-nirenburg-dblpcixfegf, dblp: "28/5465"}
+  - {id: name:stephen-beale-dblpchxeijb, dblp: "27/4891"}
+  - {id: name:tanya-korelsky-dblpeixbfid, dblp: "48/1583"}
+  - {id: name:timothy-baldwin-dblpgfxeigd, dblp: "65/4863"}
+  - {id: name:victor-raskin-dblpcexcaca, dblp: "24/2020"}

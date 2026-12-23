@@ -1,0 +1,41 @@
+# Parallel Texts 2005, held with ACL 2005
+# source: https://aclanthology.org/volumes/W05-8/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Association-Based Bilingual Word Alignment | Robert C. Moore {Robert C. Moore Dblpdbxjhj}
+Cross Language Text Categorization by Acquiring Multilingual Domain Models from Comparable Corpora | Alfio Gliozzo {Alfio Gliozzo Dblpfhxcdih}; Carlo Strapparava {Carlo Strapparava Dblpfbxccdh}
+Parsing Word-Aligned Parallel Corpora in a Grammar Induction Context | Jonas Kuhn {Jonas Kuhn Dblpdcxechb}
+Bilingual Word Spectral Clustering for Statistical Machine Translation | Bing Zhao {Bing Zhao Dblpbexgbgeyf}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Revealing Phonological Similarities between Related Languages from Automatically Generated Parallel Corpora | Karin Müller {Karin Müller Dblpfdxbbfi}
+Augmenting a Small Parallel Text with Morpho-Syntactic Language | Maja Popović {Maja Popović Dblpdbxhfc}; David Vilar {David Vilar Dblpagxgiid}; Hermann Ney {Hermann Ney Dblpnxhermannney}; Slobodan Jovičić {Slobodan Jovičić Dblpedxjchj}; Zoran Šarić {Zoran Šarić Dblpahxfbbg}
+Induction of Fine-Grained Part-of-Speech Taggers via Classifier Combination and Crosslingual Projection | Elliott Drábek {Elliott Drábek Dblpfdxbbig}; David Yarowsky {David Yarowsky Dblpcfxdiaf}
+A Hybrid Approach to Align Sentences and Words in English-Hindi Parallel Corpora | Niraj Aswani {Niraj Aswani Dblpdhxcjgj}; Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}
+Word Alignment for Languages with Scarce Resources | Joel Martin {Joel Martin Dblpafxhiaj}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Ted Pedersen {Ted Pedersen Dblphbxhja}
+NUKTI: English-Inuktitut Word Alignment System Description | Philippe Langlais {Philippe Langlais Dblpggxbbac}; Fabrizio Gotti {Fabrizio Gotti Dblpdaxchh}; Guihong Cao {Guihong Cao Dblpdaxfhc}
+Models for Inuktitut-English Word Alignment | Charles Schafer {Charles Schafer Dblpdbxdecg}; Elliott Drábek {Elliott Drábek Dblpfdxbbig}
+Improved HMM Alignment Models for Languages with Scarce Resources | Adam Lopez {Adam Lopez Dblpgfxfche}; Philip Resnik {Philip Resnik Dblppxphilipresnik}
+Symmetric Probabilistic Alignment | Ralf D. Brown {Ralf D. Brown Dblphaxcdbb}; Jae Dong Kim {Jae Dong Kim Dblpbegxgajd}; Peter J. Jansen {Peter J. Jansen Dblphixggih}; Jaime G. Carbonell {Jaime G. Carbonell Dblpfgxddjf}
+ISI‘s Participation in the Romanian-English Alignment Task | Alexander Fraser {Alexander Fraser Dblpbefxidhh}; Daniel Marcu {Daniel Marcu Dblpafxfdcg}
+Experiments Using MAR for Aligning Corpora | Juan Miguel Vilar {Juan Miguel Vilar Dblpfcxfd}
+Comparison, Selection and Use of Sentence Alignment Algorithms for New Language Pairs | Anil Kumar Singh {Anil Kumar Singh Dblpdfxbdfeyb}; Samar Husain {Samar Husain Dblpaixffg}
+Combined Word Alignments | Dan Tufiş {Dan Tufiş Dblpcixcjec}; Radu Ion {Radu Ion Dblpiexeeaj}; Alexandru Ceauşu {Alexandru Ceauşu Dblphfxcha}; Dan Ştefănescu {Dan Ştefănescu Dblpsxdanstefanescu}
+LIHLA: Shared Task System Description | Helena M. Caseli {Helena M. Caseli Dblpbfxcgfd}; Maria G. V. Nunes {Maria G. V. Nunes Dblpfjxbjcd}; Mikel L. Forcada {Mikel L. Forcada Dblpahxfdg}
+Aligning Words in English-Hindi Parallel Corpora | Niraj Aswani {Niraj Aswani Dblpdhxcjgj}; Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}
+Shared Task: Statistical Machine Translation between European Languages | Philipp Koehn {Philipp Koehn Dblpiexefdi}; Christof Monz {Christof Monz Dblpmxchristofmonz}
+Improved Language Modeling for Statistical Machine Translation | Katrin Kirchhoff {Katrin Kirchhoff Dblpcbxfadb}; Mei Yang {Mei Yang Dblpdcxgefi}
+PORTAGE: A Phrase-Based Machine Translation System | Fatiha Sadat {Fatiha Sadat Dblpbfxbfgc}; Howard Johnson {Howard Johnson Dblpfcxcici}; Akakpo Agbago {Akakpo Agbago Dblpbeexhceg}; George Foster {George Foster Dblpacxbhbc}; Roland Kuhn {Roland Kuhn Dblpcdxgihj}; Joel Martin {Joel Martin Dblpgjxbeag}; Aaron Tikuisis {Aaron Tikuisis Dblpcbdxagdg}
+Statistical Machine Translation of Euparl Data by using Bilingual N-grams | Rafael E. Banchs {Rafael E. Banchs Dblpdaxcfaa}; Josep M. Crego {Josep M. Crego Dblpjexdgb}; Adrià de Gispert {Adrià de Gispert Dblpdgxdgjg}; Patrik Lambert {Patrik Lambert Dblpejxbgbb}; José B. Mariño {José B. Mariño Dblpbbxdcae}
+RALI: SMT Shared Task System Description | Philippe Langlais {Philippe Langlais Dblpggxbbac}; Guihong Cao {Guihong Cao Dblpdaxfhc}; Fabrizio Gotti {Fabrizio Gotti Dblpdaxchh}
+A Generalized Alignment-Free Phrase Extraction | Bing Zhao {Bing Zhao Dblpbexgbgeyf}; Stephan Vogel {Stephan Vogel Dblpbbxeaib}
+Combining Linguistic Data Views for Phrase-based SMT | Jesús Giménez {Jesús Giménez Dblpcbxbche}; Lluís Màrquez {Lluís Màrquez Dblpgcxd}
+Improving Phrase-Based Statistical Translation by Modifying Phrase Extraction and Including Several Features | Marta Ruiz Costa-jussà {Marta Ruiz Costa-jussà Dblpbhxcbid}; José A. R. Fonollosa {José A. R. Fonollosa Dblpgixbdcg}
+First Steps towards Multi-Engine Machine Translation | Andreas Eisele {Andreas Eisele Dblpbexcdeeyb}
+Competitive Grouping in Integrated Phrase Segmentation and Alignment Model | Ying Zhang {Ying Zhang Dblpbdxghgjyei}; Stephan Vogel {Stephan Vogel Dblpbbxeaib}
+Deploying Part-of-Speech Patterns to Enhance Statistical Phrase-Based Machine Translation Resources | Christina Lioma {Christina Lioma Dblpbgxbjbh}; Iadh Ounis {Iadh Ounis Dblpcbxbeb}
+Novel Reordering Approaches in Phrase-Based Statistical Machine Translation | Stephan Kanthak {Stephan Kanthak Dblpbgxccej}; David Vilar {David Vilar Dblpagxgiid}; Evgeny Matusov {Evgeny Matusov Dblpfgxedah}; Richard Zens {Richard Zens Dblpjfxfdea}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Gaming Fluency: Evaluating the Bounds and Expectations of Segment-based Translation Memory | John Henderson {John Henderson Dblpjfxccdf}; William Morgan {William Morgan Dblpdjxb}
+Hybrid Example-Based SMT: the Best of Both Worlds? | Declan Groves {Declan Groves Dblphgxcbed}; Andy Way {Andy Way Dblpgjxfeda}
+Word Graphs for Statistical Machine Translation | Richard Zens {Richard Zens Dblpjfxfdea}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+A Recursive Statistical Translation Model | Juan Miguel Vilar {Juan Miguel Vilar Dblpfcxfd}; Enrique Vidal {Enrique Vidal Dblpdjxdhfi}
+Training and Evaluating Error Minimization Decision Rules for Statistical Machine Translation | Ashish Venugopal {Ashish Venugopal Dblpbgxdcfj}; Andreas Zollmann {Andreas Zollmann Dblpfexfdfd}; Alex Waibel {Alex Waibel Dblpaixcefg}
+@session Organizers |
+@talk Organizing committee | Philipp Koehn {Philipp Koehn Dblpiexefdi} [organizer]; Joel Martin {Joel Martin Dblpafxhiaj} [organizer]; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea} [organizer]; Christof Monz {Christof Monz Dblpmxchristofmonz} [organizer]; Ted Pedersen {Ted Pedersen Dblphbxhja} [organizer]

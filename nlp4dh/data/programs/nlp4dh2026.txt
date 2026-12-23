@@ -1,0 +1,41 @@
+# NLP4DH 2026, held with ACL 2026
+# source: https://aclanthology.org/volumes/2026.nlp4dh-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+From OCR to Analysis: Tracking Correction Provenance in Digital Humanities Pipelines | Haoze Guo {Haoze Guo Dblpebexigdf}; Ziqi Wei {Ziqi Wei Dblpebhxjdbf}
+Frequency Accelerates Semantic Change: Evidence from 500 Years of Korean | Cheonkam Jeong {Cheonkam Jeong Dblpdeexcbid}; Yeeun Choi {Yeeun Choi Dblpcfxihea}
+Narrative Landscape: Mapping Narrative Dispositions Across LLMs | Donghoon Jung {Donghoon Jung Dblpebdxbhih}; Jiwoo Choi {Jiwoo Choi Dblpdedxaabb}; Songeun Chae {Songeun Chae Dblpebjxfdbj}; Seohyon Jung {Seohyon Jung Dblpdjexfcdc}
+100,000+ Movie Reviews from Kazakhstan: Russian, Kazakh, and Code-Switched Texts | Rustem Yeshpanov {Rustem Yeshpanov Dblpdahxfabc}
+Quantifying Text Reuse Across Three Kṛṣṇa Yajurveda Recensions: Using Multi-Algorithm Computational Collation | So Miyagawa {So Miyagawa Dblpcjbxajej}; Kyoko Amano; Yuzuki Tsukagoshi {Yuzuki Tsukagoshi Dblpecgxfagh}; Yuki Kyogoku {Yuki Kyogoku Dblpcedxajhb}
+Data Contamination in Neural Hieroglyphic Translation: A Reproducibility Study | Ammar Toutou {Ammar Toutou Dblpedhxdffb}; Abdelrahman Harb {Abdelrahman Harb Dblpedhxdjcd}; Christine Basta {Christine Basta Dblpcdjxfhdi}
+Beyond Prompt-Sensitive Emotion Words: Stable Embeddings for Tang Poetry Analysis | Linyue Zhang {Linyue Zhang Dblpcfdxdbdh}; Feiyue Li {Feiyue Li Dblpdjxiia}
+Measuring Embedding Sensitivity to Authorial Style in French: Comparing Literary Texts with Language Model Rewritings | Benjamin Icard {Benjamin Icard Dblpdafxaffj}; Lila Sainero {Lila Sainero Dblpdjfxechc}; Alice Breton {Alice Breton Dblpddxbhgi}; Evangelia Zve {Evangelia Zve Dblpdjfxeedc}; Jean-Gabriel Ganascia {Jean-Gabriel Ganascia Dblpgxjgganascia}
+Prompting the Past: Linguistic Transformations and Cultural Accuracy in AI-Generated Image Reconstructions for Multivocal Cultural Heritage | Ravini Wimalasuriya; Lea Krause {Lea Krause Dblpcjdxgjaa}; Gert-Jan Burgers {Gert-Jan Burgers Dblpbdbxbbjh}
+Temporal Text Classification with Large Language Models | Nishat Raihan {Nishat Raihan Dblpcebxgija}; Marcos Zampieri {Marcos Zampieri Dblpehxhjid}
+Evaluating Latin and Ancient Greek Sentence Alignment through Parallel Sentence Mining | Sebastian Reichbauer; Shu Okabe {Shu Okabe Dblpcgixajbc}; Alexander Fraser {Alexander Fraser Dblpbefxidhh}
+Modeling the "Dalet" Clitic in Historical Hebrew Texts: A New Prefix-Segmented BERT Model and Stylistic Analysis | Rachel Tal; Cheyn Shmuel Shmidman {Cheyn Shmuel Shmidman Dblpdcgxahcc}; Avi Shmidman {Avi Shmidman Dblpbhgxffeb}
+Beyond Genre Categories: How Narrative Pattern Coherence and Spanning Distance Shape Film Success | Zhichao Wang; Zeyu Lyu {Zeyu Lyu Dblpcfbxahea}
+Register Mixing Is the Norm on the Web | Erik Henriksson {Erik Henriksson Dblpbjxhbeb}; Alireza Razzaghi {Alireza Razzaghi Dblpdagxacde}; Tuomas Lundberg; Antti Kanner {Antti Kanner Dblpcebxdjdg}; Veronika Laippala {Veronika Laippala Dblpijxiadc}
+Scaling Sentence Similarity for Classical Tibetan with Automatic Annotations | Shay Cohen {Shay Cohen Dblpechxdaae}; Jingyi Yang {Jingyi Yang Dblpjaxfcda}; Gal Rabinovitz; Sonam Choden {Sonam Choden Dblpechxcihg}; Ofir Shtrosberg; Nicola Bajetta {Nicola Bajetta Dblpechxciec}; Goody Ben Horin; Rebecca Sundén {Rebecca Sundén Dblpechxcjfa}; Omri Drori {Omri Drori Dblpeecxgcaj}; Sonam Jamtsho {Sonam Jamtsho Dblpbgjxadej}; Dorji Wangchuk {Dorji Wangchuk Dblpcbgxhagj}; Kfir Bar {Kfir Bar Dblpcdxigai}; Orna Almogi {Orna Almogi Dblpbigxiabd}; Shai Fine {Shai Fine Dblpdfxgied}
+PHMartialLawNER: A Tagalog Named Entity Recognition Corpus for the Philippine Martial Law Era | Abdiel Clarence Tabuzo; Vladimir Gray Velazco; Cassandra Cabral; Moneah Shaila Lacsam; Charmaine Salvador Ponay {Charmaine Salvador Ponay Dblpcjjxifbb}
+Fluency and Faithfulness in Human and Machine Literary Translation | Sarah Griebel {Sarah Griebel Dblpdjaxeeeh}; Ted Underwood {Ted Underwood Dblpbdfxgabg}
+Directional Alignment and Narrative Agency in Human–LLM Co-Writing | Halfdan Nordahl Fundal {Halfdan Nordahl Fundal Dblpecexhjda}; Yuri Bizzoni {Yuri Bizzoni Dblpbegxeaei}
+Bias Mitigation in Hiring-Related NLP: Interactions Between Masking, Rewriting, and Adversarial Debiasing | Alexandre Puttick {Alexandre Puttick Dblpdbixacaf}; Rami El-Wazzi
+Matching Meaning at Scale: Evaluating Semantic Search for 18th-Century Intellectual History through the Case of Locke | Yu Wu {Yu Wu Dblpccxa}; Ananth Mahadevan {Ananth Mahadevan Dblpcjgxbihh}; Filip Ginter {Filip Ginter Dblpacxcgie}; Michael Mathioudakis {Michael Mathioudakis Dblpiaxdfga}; Mikko Tolonen {Mikko Tolonen Dblpcbixhgba}
+Tracing Thematic Change in Early English-Language Science Fiction, 1818-1930 | Jonathan Gordon {Jonathan Gordon Dblpedxhffa}
+Twenty’s Plenty: Semantic Scaffolding and Span Architecture for 19-Label NER in Medieval Latin Charters | Tamás Kovács {Tamás Kovács Dblphdxghjj}; Giuseppe Consolo; Georg Vogeler {Georg Vogeler Dblphaxgahd}
+Artistic Interventions for NLP Annotation Challenges: The Stress Test of Machinic Glossolalia | Tyler Grimes {Tyler Grimes Dblpdagxfcdd}; Marshall Washington
+In Search of Lost Adventure Novels: Supervised Genre Retrieval and Corpus Refinement in Gallica | Jean Barré {Jean Barré Dblpdgbxdeff}
+Computational Modeling of Educational Theory in Low-Socioeconomic Contexts | Jadon Swearingen; Mustafa Ocal {Mustafa Ocal Dblpcggxbach}; Md Tarique Hasan Khan {Md Tarique Hasan Khan Dblpbjgxdaib}; Labiba Jahan {Labiba Jahan Dblpccexgaeh}
+Lost in Translation? Exploring the Shift in Grammatical Gender from Latin to Occitan | Ahan Chatterjee {Ahan Chatterjee Dblpcjexbibh}; Matthias Schöffel {Matthias Schöffel Dblpdffxaeie}; Matthias Aßenmacher {Matthias Aßenmacher Dblpcfgxajei}; Marinus Wiedner {Marinus Wiedner Dblpeabxjaij}; Esteban Garces Arias {Esteban Garces Arias Dblpeeaxcdjc}
+From Traditional Taggers to LLMs: A Comparative Study of POS Tagging for Medieval Romance Languages | Matthias Schöffel {Matthias Schöffel Dblpdffxaeie}; Esteban Garces Arias {Esteban Garces Arias Dblpeeaxcdjc}
+Statistical Structure in Indus Sign Sequences | Tanishk Tiwari
+Exploring Topological Invariance in Semantic Embeddings | Fangzhou Gao {Fangzhou Gao Dblpdcgxbfii}; Justin Brody {Justin Brody Dblpdhxbbdch}
+MADRAG: Multi-Agent Debate with Retrieval-Augmented Generation for Training-Free Analytic Essay Scoring | Ali Keramati {Ali Keramati Dblpdjexhdac}; Shiyuan Zhou {Shiyuan Zhou Dblpcfbxiacf}; Sharad Mehrotra {Sharad Mehrotra Dblpmxsharadmehrotra}; Mark Warschauer {Mark Warschauer Dblpbfxghji}
+Never Care For What They Say ? Platform vs Genre Rules in Online Horror Narratives (2007–2024) | Alexandre Lionnet-Rollin; Florian Cafiero {Florian Cafiero Dblpcejxcfed}
+StoicLLM: Preference Optimization for Philosophical Alignment in Small Language Models | Ishmam Khan {Ishmam Khan Dblpedhxcaaf}; Sindhuja Thogarrati {Sindhuja Thogarrati Dblpedhxdeeh}; Shuo Zhang {Shuo Zhang Dblpidxdhbe}
+Between Whispers and Screams: Loudness Standard Deviation as a Proxy for Explicit Content Detection in US Romance Novels | Svenja Guhr {Svenja Guhr Dblpchaxbgjc}
+Computational Authorship Attribution in the Children’s Tales of Oscar and Constance Wilde: The Case of "The Selfish Giant" | Liviu P Dinu {Liviu P Dinu Dblpfaxdgee}; Alina Iacob {Alina Iacob Dblpedfxghaj}; Cosmin Ciotlos
+Evaluating Open-Source LLMs for Text Summarization and Named Entity Recognition in Long, Unstructured Text | Pauline Kister {Pauline Kister Dblpdhcxbfjb}; Miriam Schirmer {Miriam Schirmer Dblpdbixajhb}
+Perspectives – Interactive Document Clustering for Qualitative Data Analysis | Tim Fischer {Tim Fischer Dblpdixcdgiyc}; Chris Biemann {Chris Biemann Dblpcaxgbaa}
+@session Organizers |
+@talk Organizing committee | Sil Hamilton {Sil Hamilton Dblpddbxcide} [organizer]; Emily Öhman {Emily Öhman Dblpcbdxcdcf} [organizer]; Rebecca M. M. Hicke {Rebecca M. M. Hicke Dblpddbxcbfb} [organizer]; Yuri Bizzoni {Yuri Bizzoni Dblpbegxeaei} [organizer]; Axel Bax [organizer]; Jacob A. Matthews {Jacob A. Matthews Dblpjjxdjfg} [organizer]; Mika Hämäläinen {Mika Hämäläinen Dblpcbjxfgah} [organizer]

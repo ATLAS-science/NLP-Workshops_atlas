@@ -1,0 +1,543 @@
+edition,year,kind,title,people,session,track,programme
+1,1997,paper,A Trainable Message Understanding System,Amit Bagga; Joyce Yue Chai,,,conll1997.txt
+1,1997,paper,Relational Learning of Pattern-Match Rules for Information Extraction,Mary Elaine Califf; Raymond Mooney,,,conll1997.txt
+1,1997,paper,A Preliminary Study of Word Clustering Based on Syntactic Behavior,Wide R. Hogenhout; Yuji Matsumoto,,,conll1997.txt
+1,1997,paper,Learning New Compositions from Given Ones,Donghong Ji; Jun He; Changning Huang,,,conll1997.txt
+1,1997,paper,A Statistical Decision Making Method: A Case Study on Prepositional Phrase Attachment,Mehmet Kayaalp; Ted Pedersen; Rebecca Bruce,,,conll1997.txt
+1,1997,paper,Method for Improving Automatic Word Categorization,Emin Erkan Korkmaz; Gokturk Ucoluk,,,conll1997.txt
+1,1997,paper,From Psycholinguistic Modelling of Interlanguage in Second Language Acquisition to a Computational Model,Montse Maritxalar; Arantza Diaz de Ilarraza; Maite Oronoz,,,conll1997.txt
+1,1997,paper,What makes a word: Learning base units in Japanese for speech recognition,Laura Mayfield Tomokiyo; Klaus Ries,,,conll1997.txt
+1,1997,paper,Evolution of a Rapidly Learned Representation for Speech,Ramin Charles Nakisa; Kim Plunkett,,,conll1997.txt
+1,1997,paper,Learning Stochastic Categorial Grammars,Miles Osborne; Ted Briscoe,,,conll1997.txt
+1,1997,paper,Learning and Application of Differential Grammars,David M. W. Powers,,,conll1997.txt
+1,1997,paper,Recurrent Neural-Network Learning of Phonological Regularities in Turkish,Jennifer Rodd,,,conll1997.txt
+1,1997,paper,Explanation-Based Learning of Data-Oriented Parsing,Khalil Sima’an,,,conll1997.txt
+1,1997,paper,Word Triggers and the EM Algorithm,Christoph Tillmann; Hermann Ney,,,conll1997.txt
+1,1997,paper,A Comparative Study of the Application of Different Learning Techniques to Natural Language Interfaces,Werner Winiwarter; Yahiko Kambayashi,,,conll1997.txt
+1,1997,paper,Resolving PP attachment Ambiguities with Memory-Based Learning,Jakub Zavrel; Walter Daelemans; Jorn Veenstra,,,conll1997.txt
+1,1997,session,Organizers,,,,conll1997.txt
+1,1997,talk,Organizing committee,T. Mark Ellison (organizer),Organizers,,conll1997.txt
+2,2001,paper,Multidimensional transformation-based learning,Radu Florian; Grace Ngai,,,conll2001.txt
+2,2001,paper,Combining a self-organising map with memory-based learning,James Hammerton; Erik F. Tjong Kim Sang,,,conll2001.txt
+2,2001,paper,Learning class-to-class selectional preferences,Eneko Agirre; David Martinez,,,conll2001.txt
+2,2001,paper,Semantic pattern learning through maximum entropy-based WSD technique,Maximiliano Saiz-Noeda; Armando Suárez; Manuel Palomar,,,conll2001.txt
+2,2001,paper,Automatic verb classification using multilingual resources,Vivian Tsang; Suzanne Stevenson,,,conll2001.txt
+2,2001,paper,Exploring evidence for shallow parsing,Xin Li; Dan Roth,,,conll2001.txt
+2,2001,paper,Probabilistic models for PP-attachment resolution and NP analysis,Eric Gaussier; Nicola Cancedda,,,conll2001.txt
+2,2001,paper,Introduction to the CoNLL-2001 shared task: clause identification,Erik F. Tjong Kim Sang; Hervé Déjean,,,conll2001.txt
+2,2001,paper,A mixture-of-experts framework for text classification,Andrew Estabrooks; Nathalie Japkowicz,,,conll2001.txt
+2,2001,paper,On minimizing training corpus for parser acquisition,Rebecca Hwa,,,conll2001.txt
+2,2001,paper,Morpholog: Constrained and Supervised Learning of Morphology,Rémi Zajac,,,conll2001.txt
+2,2001,paper,Learning Computational Grammars,John Nerbonne; Anja Belz; Nicola Cancedda; Hervé Déjean; James Hammerton; Rob Koeling; Stasinos Konstantopoulos; Miles Osborne; Franck Thollard; Erik F. Tjong Kim Sang,,,conll2001.txt
+2,2001,paper,Unsupervised induction of stochastic context-free grammars using distributional clustering,Alexander Clark,,,conll2001.txt
+2,2001,paper,Distributional phrase structure induction,Dan Klein; Christopher D. Manning,,,conll2001.txt
+2,2001,paper,Automatic distinction of arguments and modifiers: the case of prepositional phrases,Paola Merlo; Matthias Leybold,,,conll2001.txt
+2,2001,paper,Learning to identify animate references,Constantin Orasan; Richard Evans,,,conll2001.txt
+2,2001,paper,Coreference resolution with syntactico-semantic rules and corpus statistics,Sven Hartrumpf,,,conll2001.txt
+2,2001,paper,Inducing probabilistic invertible translation grammars from aligned texts,Michael Carl,,,conll2001.txt
+2,2001,paper,Combining linguistic and machine learning techniques for email summarization,Smaranda Muresan; Evelyne Tzoukermann; Judith L. Klavans,,,conll2001.txt
+2,2001,paper,A psychologically plausible and computationally effective approach to learning syntax,Stephen Watkinson; Suresh Manandhar,,,conll2001.txt
+2,2001,paper,Boosted decision graphs for NLP learning tasks,Jon D. Patrick; Ishaan Goyal,,,conll2001.txt
+2,2001,paper,Clause identification with long short-term memory,James Hammerton,,,conll2001.txt
+2,2001,paper,Using ALLiS for clausing,Hervé Déjean,,,conll2001.txt
+2,2001,paper,Memory-based clause identification,Erik F. Tjong Kim Sang,,,conll2001.txt
+2,2001,paper,Clause detection using HMM,Antonio Molina; Ferran Pla,,,conll2001.txt
+2,2001,paper,Boosting trees for clause splitting,Xavier Carreras; Lluís Màrquez,,,conll2001.txt
+2,2001,session,Organizers,,,,conll2001.txt
+2,2001,talk,Organizing committee,Walter Daelemans (organizer); Rémi Zajac (organizer),Organizers,,conll2001.txt
+3,2005,paper,Effective use of WordNet Semantics via Kernel-Based Learning,Roberto Basili; Marco Cammisa; Alessandro Moschitti,,,conll2005.txt
+3,2005,paper,A Statistical Semantic Parser that Integrates Syntax and Semantics,Ruifang Ge; Raymond Mooney,,,conll2005.txt
+3,2005,paper,Search Engine Statistics Beyond the n-Gram: Application to Noun Compound Bracketing,Preslav Nakov; Marti Hearst,,,conll2005.txt
+3,2005,paper,New Experiments in Distributional Representations of Synonymy,Dayne Freitag; Matthias Blume; John Byrnes; Edmond Chow; Sadik Kapadia; Richard Rohwer; Zhiqiang Wang,,,conll2005.txt
+3,2005,paper,Word Independent Context Pair Classification Model for Word Sense Disambiguation,Cheng Niu; Wei Li; Rohini K. Srihari; Huifeng Li,,,conll2005.txt
+3,2005,paper,Computing Word Similarity and Identifying Cognates with Pair Hidden Markov Models,Wesley Mackay; Grzegorz Kondrak,,,conll2005.txt
+3,2005,paper,A Bayesian Mixture Model for Term Re-occurrence and Burstiness,Avik Sarkar; Paul H Garthwaite; Anne De Roeck,,,conll2005.txt
+3,2005,paper,Domain Kernels for Text Categorization,Alfio Gliozzo; Carlo Strapparava,,,conll2005.txt
+3,2005,paper,Discriminative Training of Clustering Functions: Theory and Experiments with Entity Identification,Xin Li; Dan Roth,,,conll2005.txt
+3,2005,paper,Using Uneven Margins SVM and Perceptron for Information Extraction,Yaoyong Li; Kalina Bontcheva; Hamish Cunningham,,,conll2005.txt
+3,2005,paper,Improving Sequence Segmentation Learning by Predicting Trigrams,Antal van den Bosch; Walter Daelemans,,,conll2005.txt
+3,2005,paper,An Expectation Maximization Approach to Pronoun Resolution,Colin Cherry; Shane Bergsma,,,conll2005.txt
+3,2005,paper,Probabilistic Head-Driven Parsing for Discourse Structure,Jason Baldridge; Alex Lascarides,,,conll2005.txt
+3,2005,paper,Intentional Context in Situated Natural Language Learning,Michael Fleischman; Deb Roy,,,conll2005.txt
+3,2005,paper,Representational Bias in Unsupervised Learning of Syllable Structure,Sharon Goldwater; Mark Johnson,,,conll2005.txt
+3,2005,paper,An Analogical Learner for Morphological Analysis,Nicolas Stroppa; François Yvon,,,conll2005.txt
+3,2005,paper,Morphology Induction from Term Clusters,Dayne Freitag,,,conll2005.txt
+3,2005,paper,Beyond the Pipeline: Discrete Optimization in NLP,Tomasz Marciniak; Michael Strube,,,conll2005.txt
+3,2005,paper,Investigating the Effects of Selective Sampling on the Annotation Task,Ben Hachey; Beatrice Alex; Markus Becker,,,conll2005.txt
+3,2005,paper,Introduction to the CoNLL-2005 Shared Task: Semantic Role Labeling,Xavier Carreras; Lluís Màrquez,,,conll2005.txt
+3,2005,paper,Inferring Semantic Roles Using Sub-Categorization Frames and Maximum Entropy Model,Akshar Bharati; Sriram Venkatapathy; Prashanth Reddy,,,conll2005.txt
+3,2005,paper,Semantic Role Labelling with Tree Conditional Random Fields,Trevor Cohn; Philip Blunsom,,,conll2005.txt
+3,2005,paper,A Joint Model for Semantic Role Labeling,Aria Haghighi; Kristina Toutanova; Christopher D. Manning,,,conll2005.txt
+3,2005,paper,Sparse Bayesian Classification of Predicate Arguments,Richard Johansson; Pierre Nugues,,,conll2005.txt
+3,2005,paper,Generalized Inference with Multiple Semantic Role Labeling Systems,Peter Koomen; Vasin Punyakanok; Dan Roth; Wen-tau Yih,,,conll2005.txt
+3,2005,paper,Semantic Role Labeling via Consensus in Pattern-Matching,Chi-San Lin; Tony C. Smith,,,conll2005.txt
+3,2005,paper,Semantic Role Labeling System Using Maximum Entropy Classifier,Ting Liu; Wanxiang Che; Sheng Li; Yuxuan Hu; Huaijun Liu,,,conll2005.txt
+3,2005,paper,Semantic Role Labeling as Sequential Tagging,Lluís Màrquez; Pere Comas; Jesús Giménez; Neus Català,,,conll2005.txt
+3,2005,paper,Semantic Role Labeling Using Support Vector Machines,Tomohiro Mitsumori; Masaki Murata; Yasushi Fukuda; Kouichi Doi; Hirohumi Doi,,,conll2005.txt
+3,2005,paper,Hierarchical Semantic Role Labeling,Alessandro Moschitti; Ana-Maria Giuglea; Bonaventura Coppola; Roberto Basili,,,conll2005.txt
+3,2005,paper,Semantic Role Labeling Using libSVM,Necati Ercan Ozgencil; Nancy McCracken,,,conll2005.txt
+3,2005,paper,Maximum Entropy Based Semantic Role Labeling,Kyung-Mi Park; Hae-Chang Rim,,,conll2005.txt
+3,2005,paper,Semantic Role Labeling Using Lexical Statistical Information,Simone Paolo Ponzetto; Michael Strube,,,conll2005.txt
+3,2005,paper,Semantic Role Chunking Combining Complementary Syntactic Views,Sameer Pradhan; Kadri Hacioglu; Wayne Ward; James H. Martin; Daniel Jurafsky,,,conll2005.txt
+3,2005,paper,Semantic Role Labeling Using Complete Syntactic Analysis,Mihai Surdeanu; Jordi Turmo,,,conll2005.txt
+3,2005,paper,Joint Parsing and Semantic Role Labeling,Charles Sutton; Andrew McCallum,,,conll2005.txt
+3,2005,paper,Applying Spelling Error Correction Techniques for Improving Semantic Role Labelling,Erik F. Tjong Kim Sang; Sander Canisius; Antal van den Bosch; Toine Bogers,,,conll2005.txt
+3,2005,paper,Exploiting Full Parsing Information to Label Semantic Roles Using an Ensemble of ME and SVM via Integer Linear Programming,Tzong-Han Tsai; Chia-Wei Wu; Yu-Chun Lin; Wen-Lian Hsu,,,conll2005.txt
+3,2005,paper,The Integration of Syntactic Parsing and Semantic Role Labeling,Szu-ting Yi; Martha Palmer,,,conll2005.txt
+3,2005,session,Organizers,,,,conll2005.txt
+3,2005,talk,Organizing committee,Ido Dagan (organizer); Daniel Gildea (organizer),Organizers,,conll2005.txt
+4,2010,paper,Improvements in Unsupervised Co-Occurrence Based Parsing,Christian Hänig,,,conll2010.txt
+4,2010,paper,Viterbi Training Improves Unsupervised Dependency Parsing,Valentin I. Spitkovsky; Hiyan Alshawi; Daniel Jurafsky; Christopher D. Manning,,,conll2010.txt
+4,2010,paper,Driving Semantic Parsing from the World’s Response,James Clarke; Dan Goldwasser; Ming-Wei Chang; Dan Roth,,,conll2010.txt
+4,2010,paper,"Efficient, Correct, Unsupervised Learning for Context-Sensitive Languages",Alexander Clark,,,conll2010.txt
+4,2010,paper,Identifying Patterns for Unsupervised Grammar Induction,Jesús Santamaría; Lourdes Araujo,,,conll2010.txt
+4,2010,paper,Learning Better Monolingual Models with Unannotated Bilingual Text,David Burkett; Slav Petrov; John Blitzer; Dan Klein,,,conll2010.txt
+4,2010,paper,Improved Unsupervised POS Induction Using Intrinsic Clustering Quality and a Zipfian Constraint,Roi Reichart; Raanan Fattal; Ari Rappoport,,,conll2010.txt
+4,2010,paper,Syntactic and Semantic Structure for Opinion Expression Detection,Richard Johansson; Alessandro Moschitti,,,conll2010.txt
+4,2010,paper,Type Level Clustering Evaluation: New Measures and a POS Induction Case Study,Roi Reichart; Omri Abend; Ari Rappoport,,,conll2010.txt
+4,2010,paper,Recession Segmentation: Simpler Online Word Segmentation Using Limited Resources,Constantine Lignos; Charles Yang,,,conll2010.txt
+4,2010,paper,Computing Optimal Alignments for the IBM-3 Translation Model,Thomas Schoenemann,,,conll2010.txt
+4,2010,paper,Semi-Supervised Recognition of Sarcasm in Twitter and Amazon,Dmitry Davidov; Oren Tsur; Ari Rappoport,,,conll2010.txt
+4,2010,paper,Learning Probabilistic Synchronous CFGs for Phrase-Based Translation,Markos Mylonakis; Khalil Sima’an,,,conll2010.txt
+4,2010,paper,A Semi-Supervised Batch-Mode Active Learning Strategy for Improved Statistical Machine Translation,Sankaranarayanan Ananthakrishnan; Rohit Prasad; David Stallard; Prem Natarajan,,,conll2010.txt
+4,2010,paper,Improving Word Alignment by Semi-Supervised Ensemble,Shujian Huang; Kangxi Li; Xinyu Dai; Jiajun Chen,,,conll2010.txt
+4,2010,paper,A Comparative Study of Bayesian Models for Unsupervised Sentiment Detection,Chenghua Lin; Yulan He; Richard Everson,,,conll2010.txt
+4,2010,paper,A Hybrid Approach to Emotional Sentence Polarity and Intensity Classification,Jorge Carrillo de Albornoz; Laura Plaza; Pablo Gervás,,,conll2010.txt
+4,2010,paper,Cross-Caption Coreference Resolution for Automatic Image Understanding,Micah Hodosh; Peter Young; Cyrus Rashtchian; Julia Hockenmaier,,,conll2010.txt
+4,2010,paper,Improved Natural Language Learning via Variance-Regularization Support Vector Machines,Shane Bergsma; Dekang Lin; Dale Schuurmans,,,conll2010.txt
+4,2010,paper,Online Entropy-Based Model of Lexical Category Acquisition,Grzegorz Chrupała; Afra Alishahi,,,conll2010.txt
+4,2010,paper,Tagging and Linking Web Forum Posts,Su Nam Kim; Li Wang; Timothy Baldwin,,,conll2010.txt
+4,2010,paper,Joint Entity and Relation Extraction Using Card-Pyramid Parsing,Rohit J. Kate; Raymond Mooney,,,conll2010.txt
+4,2010,paper,Distributed Asynchronous Online Learning for Natural Language Processing,Kevin Gimpel; Dipanjan Das; Noah A. Smith,,,conll2010.txt
+4,2010,paper,On Reverse Feature Engineering of Syntactic Tree Kernels,Daniele Pighin; Alessandro Moschitti,,,conll2010.txt
+4,2010,paper,Inspecting the Structural Biases of Dependency Parsing Algorithms,Yoav Goldberg; Michael Elhadad,,,conll2010.txt
+4,2010,paper,The CoNLL-2010 Shared Task: Learning to Detect Hedges and their Scope in Natural Language Text,Richárd Farkas; Veronika Vincze; György Móra; János Csirik; György Szarvas,,,conll2010.txt
+4,2010,paper,A Cascade Method for Detecting Hedges and their Scope in Natural Language Text,Buzhou Tang; Xiaolong Wang; Xuan Wang; Bo Yuan; Shixi Fan,,,conll2010.txt
+4,2010,paper,Detecting Speculative Language Using Syntactic Dependencies and Logistic Regression,Andreas Vlachos; Mark Craven,,,conll2010.txt
+4,2010,paper,A Hedgehop over a Max-Margin Framework Using Hedge Cues,Maria Georgescul,,,conll2010.txt
+4,2010,paper,Detecting Hedge Cues and their Scopes with Average Perceptron,Feng Ji; Xipeng Qiu; Xuanjing Huang,,,conll2010.txt
+4,2010,paper,Memory-Based Resolution of In-Sentence Scopes of Hedge Cues,Roser Morante; Vincent Van Asch; Walter Daelemans,,,conll2010.txt
+4,2010,paper,Resolving Speculation: MaxEnt Cue Classification and Dependency-Based Scope Rules,Erik Velldal; Lilja Øvrelid; Stephan Oepen,,,conll2010.txt
+4,2010,paper,Combining Manual Rules and Supervised Learning for Hedge Cue and Scope Detection,Marek Rei; Ted Briscoe,,,conll2010.txt
+4,2010,paper,Hedge Detection Using the RelHunter Approach,Eraldo Fernandes; Carlos Crestana; Ruy Milidiú,,,conll2010.txt
+4,2010,paper,A High-Precision Approach to Detecting Hedges and their Scopes,Halil Kilicoglu; Sabine Bergler,,,conll2010.txt
+4,2010,paper,Exploiting Rich Features for Detecting Hedges and their Scope,Xinxin Li; Jianping Shen; Xiang Gao; Xuan Wang,,,conll2010.txt
+4,2010,paper,Uncertainty Detection as Approximate Max-Margin Sequence Labelling,Oscar Täckström; Sumithra Velupillai; Martin Hassel; Gunnar Eriksson; Hercules Dalianis; Jussi Karlgren,,,conll2010.txt
+4,2010,paper,Hedge Detection and Scope Finding by Sequence Labeling with Procedural Feature Selection,Shaodian Zhang; Hai Zhao; Guodong Zhou; Bao-Liang Lu,,,conll2010.txt
+4,2010,paper,Learning to Detect Hedges and their Scope Using CRF,Qi Zhao; Chengjie Sun; Bingquan Liu; Yong Cheng,,,conll2010.txt
+4,2010,paper,Exploiting Multi-Features to Detect Hedges and their Scope in Biomedical Texts,Huiwei Zhou; Xiaoyan Li; Degen Huang; Zezhong Li; Yuansheng Yang,,,conll2010.txt
+4,2010,paper,A Lucene and Maximum Entropy Model Based Hedge Detection System,Lin Chen; Barbara Di Eugenio,,,conll2010.txt
+4,2010,paper,HedgeHunter: A System for Hedge Detection and Uncertainty Classification,David Clausen,,,conll2010.txt
+4,2010,paper,Exploiting CCG Structures with Tree Kernels for Speculation Detection,Liliana Mamani Sánchez; Baoli Li; Carl Vogel,,,conll2010.txt
+4,2010,paper,Uncertainty Learning Using SVMs and CRFs,Vinodkumar Prabhakaran,,,conll2010.txt
+4,2010,paper,Features for Detecting Hedge Cues,Nobuyuki Shimizu; Hiroshi Nakagawa,,,conll2010.txt
+4,2010,paper,A Simple Ensemble Method for Hedge Identification,Ferenc Szidarovszky; Illés Solt; Domonkos Tikk,,,conll2010.txt
+4,2010,paper,A Baseline Approach for Detecting Sentences Containing Uncertainty,Erik F. Tjong Kim Sang,,,conll2010.txt
+4,2010,paper,Hedge Classification with Syntactic Dependency Features Based on an Ensemble Classifier,Yi Zheng; Qifeng Dai; Qiming Luo; Enhong Chen,,,conll2010.txt
+4,2010,session,Talks and panels,,,,conll2010.txt
+4,2010,invited,"(Invited Talk) Clueless: Explorations in Unsupervised, Knowledge-Lean Extraction of Lexical-Semantic Information",Lillian Lee,Talks and panels,,conll2010.txt
+4,2010,invited,(Invited Talk) Bayesian Hidden Markov Models and Extensions,Zoubin Ghahramani,Talks and panels,,conll2010.txt
+4,2010,session,Organizers,,,,conll2010.txt
+4,2010,talk,Organizing committee,Mirella Lapata (organizer); Anoop Sarkar (organizer); Richárd Farkas (organizer); Veronika Vincze (organizer); György Szarvas (organizer); György Móra (organizer); János Csirik (organizer),Organizers,,conll2010.txt
+5,2011,paper,CoNLL-2011 Shared Task: Modeling Unrestricted Coreference in OntoNotes,Sameer Pradhan; Lance Ramshaw; Mitchell Marcus; Martha Palmer; Ralph Weischedel; Nianwen Xue,,,conll2011.txt
+5,2011,paper,Stanford’s Multi-Pass Sieve Coreference Resolution System at the CoNLL-2011 Shared Task,Heeyoung Lee; Yves Peirsman; Angel Chang; Nathanael Chambers; Mihai Surdeanu; Daniel Jurafsky,,,conll2011.txt
+5,2011,paper,RelaxCor Participation in CoNLL Shared Task on Coreference Resolution,Emili Sapena; Lluís Padró; Jordi Turmo,,,conll2011.txt
+5,2011,paper,Inference Protocols for Coreference Resolution,Kai-Wei Chang; Rajhans Samdani; Alla Rozovskaya; Nick Rizzolo; Mark Sammons; Dan Roth,,,conll2011.txt
+5,2011,paper,Exploring Lexicalized Features for Coreference Resolution,Anders Björkelund; Pierre Nugues,,,conll2011.txt
+5,2011,paper,Rule and Tree Ensembles for Unrestricted Coreference Resolution,Cicero Nogueira dos Santos; Davi Lopes Carvalho,,,conll2011.txt
+5,2011,paper,Unrestricted Coreference Resolution via Global Hypergraph Partitioning,Jie Cai; Éva Mújdricza-Maydt; Michael Strube,,,conll2011.txt
+5,2011,paper,Multi-metric optimization for coreference: The UniTN / IITP / Essex submission to the 2011 CONLL Shared Task,Olga Uryupina; Sriparna Saha; Asif Ekbal; Massimo Poesio,,,conll2011.txt
+5,2011,paper,Combining Syntactic and Semantic Features by SVM for Unrestricted Coreference Resolution,Huiwei Zhou; Yao Li; Degen Huang; Yan Zhang; Chunlong Wu; Yuansheng Yang,,,conll2011.txt
+5,2011,paper,Supervised Coreference Resolution with SUCRE,Hamidreza Kobdani; Hinrich Schütze,,,conll2011.txt
+5,2011,paper,ETS: An Error Tolerable System for Coreference Resolution,Hao Xiong; Linfeng Song; Fandong Meng; Yang Liu; Qun Liu; Yajuan Lv,,,conll2011.txt
+5,2011,paper,An Incremental Model for Coreference Resolution with Restrictive Antecedent Accessibility,Manfred Klenner; Don Tuggener,,,conll2011.txt
+5,2011,paper,Narrative Schema as World Knowledge for Coreference Resolution,Joseph Irwin; Mamoru Komachi; Yuji Matsumoto,,,conll2011.txt
+5,2011,paper,Hybrid Approach for Coreference Resolution,Lalitha Devi Sobha; Pattabhi RK Rao; Vijay Sundar Ram; Malarkodi C.S.; A. Akilandeswari,,,conll2011.txt
+5,2011,paper,Poly-co: a multilayer perceptron approach for coreference detection,Eric Charton; Michel Gagnon,,,conll2011.txt
+5,2011,paper,Mention Detection: Heuristics for the OntoNotes annotations,Jonathan K. Kummerfeld; Mohit Bansal; David Burkett; Dan Klein,,,conll2011.txt
+5,2011,paper,Coreference Resolution with Loose Transitivity Constraints,Xinxin Li; Xuan Wang; Shuhan Qi,,,conll2011.txt
+5,2011,paper,UBIU: A Robust System for Resolving Unrestricted Coreference,Desislava Zhekova; Sandra Kübler,,,conll2011.txt
+5,2011,paper,A Machine Learning-Based Coreference Detection System for OntoNotes,Yaqin Yang; Nianwen Xue; Peter Anick,,,conll2011.txt
+5,2011,paper,Reconciling OntoNotes: Unrestricted Coreference Resolution in OntoNotes with Reconcile,Veselin Stoyanov; Uday Babbar; Pracheer Gupta; Claire Cardie,,,conll2011.txt
+5,2011,paper,Coreference Resolution System using Maximum Entropy Classifier,Weipeng Chen; Muyu Zhang; Bing Qin,,,conll2011.txt
+5,2011,paper,Link Type Based Pre-Cluster Pair Model for Coreference Resolution,Yang Song; Houfeng Wang; Jing Jiang,,,conll2011.txt
+5,2011,paper,Modeling Syntactic Context Improves Morphological Segmentation,Yoong Keok Lee; Aria Haghighi; Regina Barzilay,,,conll2011.txt
+5,2011,paper,"The Effect of Automatic Tokenization, Vocalization, Stemming, and POS Tagging on Arabic Dependency Parsing",Emad Mohamed,,,conll2011.txt
+5,2011,paper,Punctuation: Making a Point in Unsupervised Dependency Parsing,Valentin I. Spitkovsky; Hiyan Alshawi; Daniel Jurafsky,,,conll2011.txt
+5,2011,paper,Modeling Infant Word Segmentation,Constantine Lignos,,,conll2011.txt
+5,2011,paper,Word Segmentation as General Chunking,Daniel Hewlett; Paul Cohen,,,conll2011.txt
+5,2011,paper,Search-based Structured Prediction applied to Biomedical Event Extraction,Andreas Vlachos; Mark Craven,,,conll2011.txt
+5,2011,paper,Using Sequence Kernels to identify Opinion Entities in Urdu,Smruthi Mukund; Debanjan Ghosh; Rohini K. Srihari,,,conll2011.txt
+5,2011,paper,Subword and Spatiotemporal Models for Identifying Actionable Information in Haitian Kreyol,Robert Munro,,,conll2011.txt
+5,2011,paper,Gender Attribution: Tracing Stylometric Evidence Beyond Topic and Genre,Ruchita Sarawgi; Kailash Gajulapalli; Yejin Choi,,,conll2011.txt
+5,2011,paper,Improving the Impact of Subjectivity Word Sense Disambiguation on Contextual Opinion Analysis,Cem Akkaya; Janyce Wiebe; Alexander Conrad; Rada Mihalcea,,,conll2011.txt
+5,2011,paper,Effects of Meaning-Preserving Corrections on Language Learning,Dana Angluin; Leonor Becerra-Bonache,,,conll2011.txt
+5,2011,paper,Assessing Benefit from Feature Feedback in Active Learning for Text Classification,Shilpa Arora; Eric Nyberg,,,conll2011.txt
+5,2011,paper,ULISSE: an Unsupervised Algorithm for Detecting Reliable Dependency Parses,Felice Dell’Orletta; Giulia Venturi; Simonetta Montemagni,,,conll2011.txt
+5,2011,paper,Language Models as Representations for Weakly Supervised NLP Tasks,Fei Huang; Alexander Yates; Arun Ahuja; Doug Downey,,,conll2011.txt
+5,2011,paper,Automatic Keyphrase Extraction by Bridging Vocabulary Gap,Zhiyuan Liu; Xinxiong Chen; Yabin Zheng; Maosong Sun,,,conll2011.txt
+5,2011,paper,Using Second-order Vectors in a Knowledge-based Method for Acronym Disambiguation,Bridget T. McInnes; Ted Pedersen; Ying Liu; Serguei V. Pakhomov; Genevieve B. Melton,,,conll2011.txt
+5,2011,paper,Using the Mutual k-Nearest Neighbor Graphs for Semi-supervised Classification on Natural Language Data,Kohei Ozaki; Masashi Shimbo; Mamoru Komachi; Yuji Matsumoto,,,conll2011.txt
+5,2011,paper,Automatically Building Training Examples for Entity Extraction,Marco Pennacchiotti; Patrick Pantel,,,conll2011.txt
+5,2011,paper,Probabilistic Word Alignment under the L_0-norm,Thomas Schoenemann,,,conll2011.txt
+5,2011,paper,Authorship Attribution with Latent Dirichlet Allocation,Yanir Seroussi; Ingrid Zukerman; Fabian Bohnert,,,conll2011.txt
+5,2011,paper,Evaluating a Semantic Network Automatically Constructed from Lexical Co-occurrence on a Word Sense Disambiguation Task,Sean Szumlanski; Fernando Gomez,,,conll2011.txt
+5,2011,paper,Filling the Gap: Semi-Supervised Learning for Opinion Detection Across Domains,Ning Yu; Sandra Kübler,,,conll2011.txt
+5,2011,paper,A Normalized-Cut Alignment Model for Mapping Hierarchical Semantic Structures onto Spoken Documents,Xiaodan Zhu,,,conll2011.txt
+5,2011,paper,Composing Simple Image Descriptions using Web-scale N-grams,Siming Li; Girish Kulkarni; Tamara L Berg; Alexander C Berg; Yejin Choi,,,conll2011.txt
+5,2011,paper,Adapting Text instead of the Model: An Open Domain Approach,Gourab Kundu; Dan Roth,,,conll2011.txt
+5,2011,paper,Learning with Lookahead: Can History-Based Models Rival Globally Optimized Models?,Yoshimasa Tsuruoka; Yusuke Miyao; Jun’ichi Kazama,,,conll2011.txt
+5,2011,paper,Learning Discriminative Projections for Text Similarity Measures,Wen-tau Yih; Kristina Toutanova; John C. Platt; Christopher Meek,,,conll2011.txt
+5,2011,session,Talks and panels,,,,conll2011.txt
+5,2011,invited,"(Invited talk) Computational Linguistics for Studying Language in People: Principles, Applications and Research Problems",Bruce Hayes,Talks and panels,,conll2011.txt
+5,2011,invited,(Invited talk) Bayesian Tools for Natural Language Learning,Yee Whye Teh,Talks and panels,,conll2011.txt
+5,2011,session,Organizers,,,,conll2011.txt
+5,2011,talk,Organizing committee,Sameer Pradhan (organizer); Sharon Goldwater (organizer); Christopher D. Manning (organizer),Organizers,,conll2011.txt
+6,2013,paper,Online Active Learning for Cost Sensitive Domain Adaptation,Min Xiao; Yuhong Guo,,,conll2013.txt
+6,2013,paper,Analysis of Stopping Active Learning based on Stabilizing Predictions,Michael Bloodgood; John Grothendieck,,,conll2013.txt
+6,2013,paper,Improving Pointwise Mutual Information (PMI) by Incorporating Significant Co-occurrence,Om Damani,,,conll2013.txt
+6,2013,paper,Supervised Morphological Segmentation in a Low-Resource Learning Setting using Conditional Random Fields,Teemu Ruokolainen; Oskar Kohonen; Sami Virpioja; Mikko Kurimo,,,conll2013.txt
+6,2013,paper,Graph-Based Posterior Regularization for Semi-Supervised Structured Prediction,Luheng He; Jennifer Gillenwater; Ben Taskar,,,conll2013.txt
+6,2013,paper,A Boosted Semi-Markov Perceptron,Tomoya Iwakura,,,conll2013.txt
+6,2013,paper,Spectral Learning of Refinement HMMs,Karl Stratos; Alexander Rush; Shay B. Cohen; Michael Collins,,,conll2013.txt
+6,2013,paper,Sentence Compression with Joint Structural Inference,Kapil Thadani; Kathleen McKeown,,,conll2013.txt
+6,2013,paper,Learning Adaptable Patterns for Passage Reranking,Aliaksei Severyn; Massimo Nicosia; Alessandro Moschitti,,,conll2013.txt
+6,2013,paper,Documents and Dependencies: an Exploration of Vector Space Models for Semantic Composition,Alona Fyshe; Brian Murphy; Partha Talukdar; Tom Mitchell,,,conll2013.txt
+6,2013,paper,Hidden Markov tree models for semantic class induction,Édouard Grave; Guillaume Obozinski; Francis Bach,,,conll2013.txt
+6,2013,paper,Better Word Representations with Recursive Neural Networks for Morphology,Thang Luong; Richard Socher; Christopher D. Manning,,,conll2013.txt
+6,2013,paper,Separating Disambiguation from Composition in Distributional Semantics,Dimitri Kartsaklis; Mehrnoosh Sadrzadeh; Stephen Pulman,,,conll2013.txt
+6,2013,paper,Frame Semantics for Stance Classification,Kazi Saidul Hasan; Vincent Ng,,,conll2013.txt
+6,2013,paper,Philosophers are Mortal: Inferring the Truth of Unseen Facts,Gabor Angeli; Christopher D. Manning,,,conll2013.txt
+6,2013,paper,Towards Robust Linguistic Analysis using OntoNotes,Sameer Pradhan; Alessandro Moschitti; Nianwen Xue; Hwee Tou Ng; Anders Björkelund; Olga Uryupina; Yuchen Zhang; Zhi Zhong,,,conll2013.txt
+6,2013,paper,Dynamic Knowledge-Base Alignment for Coreference Resolution,Jiaping Zheng; Luke Vilnis; Sameer Singh; Jinho D. Choi; Andrew McCallum,,,conll2013.txt
+6,2013,paper,A Non-Monotonic Arc-Eager Transition System for Dependency Parsing,Matthew Honnibal; Yoav Goldberg; Mark Johnson,,,conll2013.txt
+6,2013,paper,Collapsed Variational Bayesian Inference for PCFGs,Pengyu Wang; Philip Blunsom,,,conll2013.txt
+6,2013,paper,Polyglot: Distributed Word Representations for Multilingual NLP,Rami Al-Rfou’; Bryan Perozzi; Steven Skiena,,,conll2013.txt
+6,2013,paper,Exploiting multiple hypotheses for Multilingual Spoken Language Understanding,Marcos Calvo; Fernando García; Lluís-F. Hurtado; Santiago Jiménez; Emilio Sanchis,,,conll2013.txt
+6,2013,paper,Multilingual WSD-like Constraints for Paraphrase Extraction,Wilker Aziz; Lucia Specia,,,conll2013.txt
+6,2013,paper,Topic Models + Word Alignment = A Flexible Framework for Extracting Bilingual Dictionary from Comparable Corpus,Xiaodong Liu; Kevin Duh; Yuji Matsumoto,,,conll2013.txt
+6,2013,paper,Terminology Extraction Approaches for Product Aspect Detection in Customer Reviews,Jürgen Broß; Heiko Ehrig,,,conll2013.txt
+6,2013,paper,Acquisition of Desires before Beliefs: A Computional Investigation,Libby Barak; Afsaneh Fazly; Suzanne Stevenson,,,conll2013.txt
+6,2013,paper,The CoNLL-2013 Shared Task on Grammatical Error Correction,Hwee Tou Ng; Siew Mei Wu; Yuanbin Wu; Christian Hadiwinoto; Joel Tetreault,,,conll2013.txt
+6,2013,paper,The University of Illinois System in the CoNLL-2013 Shared Task,Alla Rozovskaya; Kai-Wei Chang; Mark Sammons; Dan Roth,,,conll2013.txt
+6,2013,paper,CoNLL-2013 Shared Task: Grammatical Error Correction NTHU System Description,Ting-Hui Kao; Yu-Wei Chang; Hsun-Wen Chiu; Tzu-Hsi Yen; Joanne Boisson; Jian-Cheng Wu; Jason S. Chang,,,conll2013.txt
+6,2013,paper,NAIST at 2013 CoNLL Grammatical Error Correction Shared Task,Ippei Yoshimoto; Tomoya Kose; Kensuke Mitsuzawa; Keisuke Sakaguchi; Tomoya Mizumoto; Yuta Hayashibe; Mamoru Komachi; Yuji Matsumoto,,,conll2013.txt
+6,2013,paper,UM-Checker: A Hybrid System for English Grammatical Error Correction,Junwen Xing; Longyue Wang; Derek F. Wong; Lidia S. Chao; Xiaodong Zeng,,,conll2013.txt
+6,2013,paper,A Tree Transducer Model for Grammatical Error Correction,Jan Buys; Brink van der Merwe,,,conll2013.txt
+6,2013,paper,Constrained Grammatical Error Correction using Statistical Machine Translation,Zheng Yuan; Mariano Felice,,,conll2013.txt
+6,2013,paper,LFG-based Features for Noun Number and Article Grammatical Errors,Gábor Berend; Veronika Vincze; Sina Zarrieß; Richárd Farkas,,,conll2013.txt
+6,2013,paper,Toward More Precision in Correction of Grammatical Errors,Dan Flickinger; Jiye Yu,,,conll2013.txt
+6,2013,paper,Grammatical Error Correction as Multiclass Classification with Single Model,Zhongye Jia; Peilu Wang; Hai Zhao,,,conll2013.txt
+6,2013,paper,IITB System for CoNLL 2013 Shared Task: A Hybrid Approach to Grammatical Error Correction,Anoop Kunchukuttan; Ritesh Shah; Pushpak Bhattacharyya,,,conll2013.txt
+6,2013,paper,UdS at CoNLL 2013 Shared Task,Desmond Darma Putra; Lili Szabó,,,conll2013.txt
+6,2013,paper,Rule-based System for Automatic Grammar Correction Using Syntactic N-grams for English Language Learning (L2),Grigori Sidorov; Anubhav Gupta; Martin Tozer; Dolors Catala; Angels Catena; Sandrine Fuentes,,,conll2013.txt
+6,2013,paper,Memory-based Grammatical Error Correction,Antal van den Bosch; Peter Berck,,,conll2013.txt
+6,2013,paper,A Noisy Channel Model Framework for Grammatical Correction,L. Amber Wilcox-O’Hearn,,,conll2013.txt
+6,2013,paper,A Hybrid Model For Grammatical Error Correction,Yang Xiang; Bo Yuan; Yaoyun Zhang; Xiaolong Wang; Wen Zheng; Chongqiang Wei,,,conll2013.txt
+6,2013,paper,KUNLP Grammatical Error Correction System For CoNLL-2013 Shared Task,Bong-Jun Yi; Ho-Chang Lee; Hae-Chang Rim,,,conll2013.txt
+6,2013,session,Organizers,,,,conll2013.txt
+6,2013,talk,Organizing committee,Julia Hockenmaier (organizer); Sebastian Riedel (organizer); Hwee Tou Ng (organizer); Joel Tetreault (organizer); Siew Mei Wu (organizer); Yuanbin Wu (organizer); Christian Hadiwinoto (organizer),Organizers,,conll2013.txt
+7,2014,paper,The CoNLL-2014 Shared Task on Grammatical Error Correction,Hwee Tou Ng; Siew Mei Wu; Ted Briscoe; Christian Hadiwinoto; Raymond Hendy Susanto; Christopher Bryant,,,conll2014.txt
+7,2014,paper,Grammatical error correction using hybrid systems and type filtering,Mariano Felice; Zheng Yuan; Øistein E. Andersen; Helen Yannakoudakis; Ekaterina Kochmar,,,conll2014.txt
+7,2014,paper,The AMU System in the CoNLL-2014 Shared Task: Grammatical Error Correction by Data-Intensive and Feature-Rich Statistical Machine Translation,Marcin Junczys-Dowmunt; Roman Grundkiewicz,,,conll2014.txt
+7,2014,paper,The Illinois-Columbia System in the CoNLL-2014 Shared Task,Alla Rozovskaya; Kai-Wei Chang; Mark Sammons; Dan Roth; Nizar Habash,,,conll2014.txt
+7,2014,paper,RACAI GEC – A hybrid approach to Grammatical Error Correction,Tiberiu Boros; Stefan Daniel Dumitrescu; Adrian Zafiu; Verginica Barbu Mititelu; Ionut Paul Văduva,,,conll2014.txt
+7,2014,paper,Grammatical Error Detection Using Tagger Disagreement,Anubhav Gupta,,,conll2014.txt
+7,2014,paper,CoNLL 2014 Shared Task: Grammatical Error Correction with a Syntactic N-gram Language Model from a Big Corpora,S. David Hernandez; Hiram Calvo,,,conll2014.txt
+7,2014,paper,Tuning a Grammar Correction System for Increased Precision,Anoop Kunchukuttan; Sriram Chaudhury; Pushpak Bhattacharyya,,,conll2014.txt
+7,2014,paper,POSTECH Grammatical Error Correction System in the CoNLL-2014 Shared Task,Kyusong Lee; Gary Geunbae Lee,,,conll2014.txt
+7,2014,paper,Grammatical Error Detection and Correction using a Single Maximum Entropy Model,Peilu Wang; Zhongye Jia; Hai Zhao,,,conll2014.txt
+7,2014,paper,Factored Statistical Machine Translation for Grammatical Error Correction,Yiming Wang; Longyue Wang; Xiaodong Zeng; Derek F. Wong; Lidia S. Chao; Yi Lu,,,conll2014.txt
+7,2014,paper,NTHU at the CoNLL-2014 Shared Task,Jian-Cheng Wu; Tzu-Hsi Yen; Jim Chang; Guan-Cheng Huang; Jimmy Chang; Hsiang-Ling Hsu; Yu-Wei Chang; Jason S. Chang,,,conll2014.txt
+7,2014,paper,A Unified Framework for Grammar Error Correction,Longkai Zhang; Houfeng Wang,,,conll2014.txt
+7,2014,session,Organizers,,,,conll2014.txt
+7,2014,talk,Organizing committee,Hwee Tou Ng (organizer); Siew Mei Wu (organizer); Ted Briscoe (organizer); Christian Hadiwinoto (organizer); Raymond Hendy Susanto (organizer); Christopher Bryant (organizer),Organizers,,conll2014.txt
+8,2015,paper,A Coactive Learning View of Online Structured Prediction in Statistical Machine Translation,Artem Sokolov; Stefan Riezler; Shay B. Cohen,,,conll2015.txt
+8,2015,paper,A Joint Framework for Coreference Resolution and Mention Head Detection,Haoruo Peng; Kai-Wei Chang; Dan Roth,,,conll2015.txt
+8,2015,paper,A Supertag-Context Model for Weakly-Supervised CCG Parser Learning,Dan Garrette; Chris Dyer; Jason Baldridge; Noah A. Smith,,,conll2015.txt
+8,2015,paper,A Synchronous Hyperedge Replacement Grammar based approach for AMR parsing,Xiaochang Peng; Linfeng Song; Daniel Gildea,,,conll2015.txt
+8,2015,paper,AIDA2: A Hybrid Approach for Token and Sentence Level Dialect Identification in Arabic,Mohamed Al-Badrashiny; Heba Elfardy; Mona Diab,,,conll2015.txt
+8,2015,paper,An Iterative Similarity based Adaptation Technique for Cross-domain Text Classification,Himanshu Sharad Bhatt; Deepali Semwal; Shourya Roy,,,conll2015.txt
+8,2015,paper,"Analyzing Optimization for Statistical Machine Translation: MERT Learns Verbosity, PRO Learns Length",Francisco Guzmán; Preslav Nakov; Stephan Vogel,,,conll2015.txt
+8,2015,paper,Annotation Projection-based Representation Learning for Cross-lingual Dependency Parsing,Min Xiao; Yuhong Guo,,,conll2015.txt
+8,2015,paper,"Big Data Small Data, In Domain Out-of Domain, Known Word Unknown Word: The Impact of Word Representations on Sequence Labelling Tasks",Lizhen Qu; Gabriela Ferraro; Liyuan Zhou; Weiwei Hou; Nathan Schneider; Timothy Baldwin,,,conll2015.txt
+8,2015,paper,Contrastive Analysis with Predictive Power: Typology Driven Estimation of Grammatical Error Distributions in ESL,Yevgeni Berzak; Roi Reichart; Boris Katz,,,conll2015.txt
+8,2015,paper,Cross-lingual syntactic variation over age and gender,Anders Johannsen; Dirk Hovy; Anders Søgaard,,,conll2015.txt
+8,2015,paper,Cross-lingual Transfer for Unsupervised Dependency Parsing Without Parallel Data,Long Duong; Trevor Cohn; Steven Bird; Paul Cook,,,conll2015.txt
+8,2015,paper,Detecting Semantically Equivalent Questions in Online User Forums,Dasha Bogdanova; Cicero Nogueira dos Santos; Luciano Barbosa; Bianca Zadrozny,,,conll2015.txt
+8,2015,paper,Entity Linking Korean Text: An Unsupervised Learning Approach using Semantic Relations,Youngsik Kim; Key-Sun Choi,,,conll2015.txt
+8,2015,paper,Incremental Recurrent Neural Network Dependency Parser with Search-based Discriminative Training,Majid Yazdani; James Henderson,,,conll2015.txt
+8,2015,paper,Instance Selection Improves Cross-Lingual Model Training for Fine-Grained Sentiment Analysis,Roman Klinger; Philipp Cimiano,,,conll2015.txt
+8,2015,paper,Labeled Morphological Segmentation with Semi-Markov Models,Ryan Cotterell; Thomas Müller; Alexander Fraser; Hinrich Schütze,,,conll2015.txt
+8,2015,paper,Learning to Exploit Structured Resources for Lexical Inference,Vered Shwartz; Omer Levy; Ido Dagan; Jacob Goldberger,,,conll2015.txt
+8,2015,paper,Linking Entities Across Images and Text,Rebecka Weegar; Kalle Åström; Pierre Nugues,,,conll2015.txt
+8,2015,paper,Making the Most of Crowdsourced Document Annotations: Confused Supervised LDA,Paul Felt; Eric Ringger; Jordan Boyd-Graber; Kevin Seppi,,,conll2015.txt
+8,2015,paper,Multichannel Variable-Size Convolution for Sentence Classification,Wenpeng Yin; Hinrich Schütze,,,conll2015.txt
+8,2015,paper,Opinion Holder and Target Extraction based on the Induction of Verbal Categories,Michael Wiegand; Josef Ruppenhofer,,,conll2015.txt
+8,2015,paper,"Quantity, Contrast, and Convention in Cross-Situated Language Comprehension",Ian Perera; James Allen,,,conll2015.txt
+8,2015,paper,Recovering Traceability Links in Requirements Documents,Zeheng Li; Mingrui Chen; LiGuo Huang; Vincent Ng,,,conll2015.txt
+8,2015,paper,Structural and lexical factors in adjective placement in complex noun phrases across Romance languages,Kristina Gulordava; Paola Merlo,,,conll2015.txt
+8,2015,paper,Symmetric Pattern Based Word Embeddings for Improved Word Similarity Prediction,Roy Schwartz; Roi Reichart; Ari Rappoport,,,conll2015.txt
+8,2015,paper,Task-Oriented Learning of Word Embeddings for Semantic Relation Classification,Kazuma Hashimoto; Pontus Stenetorp; Makoto Miwa; Yoshimasa Tsuruoka,,,conll2015.txt
+8,2015,paper,Temporal Information Extraction from Korean Texts,Young-Seob Jeong; Zae Myung Kim; Hyun-Woo Do; Chae-Gyun Lim; Ho-Jin Choi,,,conll2015.txt
+8,2015,paper,Transition-based Spinal Parsing,Miguel Ballesteros; Xavier Carreras,,,conll2015.txt
+8,2015,paper,Accurate Cross-lingual Projection between Count-based Word Vectors by Exploiting Translatable Context Pairs,Shonosuke Ishiwatari; Nobuhiro Kaji; Naoki Yoshinaga; Masashi Toyoda; Masaru Kitsuregawa,,,conll2015.txt
+8,2015,paper,Deep Neural Language Models for Machine Translation,Thang Luong; Michael Kayser; Christopher D. Manning,,,conll2015.txt
+8,2015,paper,Finding Opinion Manipulation Trolls in News Community Forums,Todor Mihaylov; Georgi Georgiev; Preslav Nakov,,,conll2015.txt
+8,2015,paper,Do dependency parsing metrics correlate with human judgments?,Barbara Plank; Héctor Martínez Alonso; Željko Agić; Danijela Merkler; Anders Søgaard,,,conll2015.txt
+8,2015,paper,Feature Selection for Short Text Classification using Wavelet Packet Transform,Anuj Mahajan; Sharmistha Jat; Shourya Roy,,,conll2015.txt
+8,2015,paper,Learning Adjective Meanings with a Tensor-Based Skip-Gram Model,Jean Maillard; Stephen Clark,,,conll2015.txt
+8,2015,paper,Model Selection for Type-Supervised Learning with Application to POS Tagging,Kristina Toutanova; Waleed Ammar; Pallavi Choudhury; Hoifung Poon,,,conll2015.txt
+8,2015,paper,One Million Sense-Tagged Instances for Word Sense Disambiguation and Induction,Kaveh Taghipour; Hwee Tou Ng,,,conll2015.txt
+8,2015,paper,Reading behavior predicts syntactic categories,Maria Barrett; Anders Søgaard,,,conll2015.txt
+8,2015,paper,The CoNLL-2015 Shared Task on Shallow Discourse Parsing,Nianwen Xue; Hwee Tou Ng; Sameer Pradhan; Rashmi Prasad; Christopher Bryant; Attapol Rutherford,,,conll2015.txt
+8,2015,paper,A Refined End-to-End Discourse Parser,Jianxiang Wang; Man Lan,,,conll2015.txt
+8,2015,paper,The UniTN Discourse Parser in CoNLL 2015 Shared Task: Token-level Sequence Labeling with Argument-specific Models,Evgeny Stepanov; Giuseppe Riccardi; Ali Orkan Bayer,,,conll2015.txt
+8,2015,paper,The SoNLP-DP System in the CoNLL-2015 shared Task,Fang Kong; Sheng Li; Guodong Zhou,,,conll2015.txt
+8,2015,paper,Shallow Discourse Parsing Using Constituent Parsing Tree,Changge Chen; Peilu Wang; Hai Zhao,,,conll2015.txt
+8,2015,paper,A Minimalist Approach to Shallow Discourse Parsing and Implicit Relation Recognition,Christian Chiarcos; Niko Schenk,,,conll2015.txt
+8,2015,paper,A Hybrid Discourse Relation Parser in CoNLL 2015,Lalitha Devi Sobha; Sindhuja Gopalan; Lakshmi S.; Pattabhi RK Rao; Vijay Sundar Ram; Malarkodi C.S.,,,conll2015.txt
+8,2015,paper,The CLaC Discourse Parser at CoNLL-2015,Majid Laali; Elnaz Davoodi; Leila Kosseim,,,conll2015.txt
+8,2015,paper,Shallow Discourse Parsing with Syntactic and (a Few) Semantic Features,Shubham Mukherjee; Abhishek Tiwari; Mohit Gupta; Anil Kumar Singh,,,conll2015.txt
+8,2015,paper,JAIST: A two-phase machine learning approach for identifying discourse relations in newswire texts,Truong Son Nguyen; Bao Quoc Ho; Le Minh Nguyen,,,conll2015.txt
+8,2015,paper,The DCU Discourse Parser: A Sense Classification Task,Tsuyoshi Okita; Longyue Wang; Qun Liu,,,conll2015.txt
+8,2015,paper,Improving a Pipeline Architecture for Shallow Discourse Parsing,Yangqiu Song; Haoruo Peng; Parisa Kordjamshidi; Mark Sammons; Dan Roth,,,conll2015.txt
+8,2015,paper,A Shallow Discourse Parsing System Based On Maximum Entropy Model,Jia Sun; Peijia Li; Weiqun Xu; Yonghong Yan,,,conll2015.txt
+8,2015,paper,"The DCU Discourse Parser for Connective, Argument Identification and Explicit Sense Classification",Longyue Wang; Chris Hokamp; Tsuyoshi Okita; Xiaojun Zhang; Qun Liu,,,conll2015.txt
+8,2015,paper,Hybrid Approach to PDTB-styled Discourse Parsing for CoNLL-2015,Yasuhisa Yoshida; Katsuhiko Hayashi; Tsutomu Hirao; Masaaki Nagata,,,conll2015.txt
+8,2015,session,Organizers,,,,conll2015.txt
+8,2015,talk,Organizing committee,Afra Alishahi (organizer); Alessandro Moschitti (organizer); Nianwen Xue (organizer); Hwee Tou Ng (organizer); Sameer Pradhan (organizer); Rashmi Prasad (organizer); Christopher Bryant (organizer); Attapol Rutherford (organizer),Organizers,,conll2015.txt
+9,2016,paper,Computational Natural Language Learning: +-20years +-Data +-Features +-Multimodal +-Bioplausible,David M. W. Powers,,,conll2016.txt
+9,2016,paper,Generating Sentences from a Continuous Space,Samuel R. Bowman; Luke Vilnis; Oriol Vinyals; Andrew Dai; Rafal Jozefowicz; Samy Bengio,,,conll2016.txt
+9,2016,paper,Identifying Temporal Orientation of Word Senses,Mohammed Hasanuzzaman; Gaël Dias; Stéphane Ferrari; Yann Mathet; Andy Way,,,conll2016.txt
+9,2016,paper,Semi-supervised Clustering for Short Text via Deep Representation Learning,Zhiguo Wang; Haitao Mi; Abraham Ittycheriah,,,conll2016.txt
+9,2016,paper,Neighborhood Mixture Model for Knowledge Base Completion,Dat Quoc Nguyen; Kairit Sirts; Lizhen Qu; Mark Johnson,,,conll2016.txt
+9,2016,paper,context2vec: Learning Generic Context Embedding with Bidirectional LSTM,Oren Melamud; Jacob Goldberger; Ido Dagan,,,conll2016.txt
+9,2016,paper,Learning to Jointly Predict Ellipsis and Comparison Structures,Omid Bakhshandeh; Alexis Cornelia Wellwood; James Allen,,,conll2016.txt
+9,2016,paper,Event Embeddings for Semantic Script Modeling,Ashutosh Modi,,,conll2016.txt
+9,2016,paper,Beyond Centrality and Structural Features: Learning Information Importance for Text Summarization,Markus Zopf; Eneldo Loza Mencía; Johannes Fürnkranz,,,conll2016.txt
+9,2016,paper,Incremental Prediction of Sentence-final Verbs: Humans versus Machines,Alvin Grissom II; Naho Orita; Jordan Boyd-Graber,,,conll2016.txt
+9,2016,paper,A Data-driven Investigation of Corrective Feedback on Subject Omission Errors in First Language Acquisition,Sarah Hiller; Raquel Fernández,,,conll2016.txt
+9,2016,paper,Redefining part-of-speech classes with distributional semantic models,Andrey Kutuzov; Erik Velldal; Lilja Øvrelid,,,conll2016.txt
+9,2016,paper,Analyzing Learner Understanding of Novel L2 Vocabulary,Rebecca Knowles; Adithya Renduchintala; Philipp Koehn; Jason Eisner,,,conll2016.txt
+9,2016,paper,Modeling language evolution with codes that utilize context and phonetic features,Javad Nouri; Roman Yangarber,,,conll2016.txt
+9,2016,paper,Harnessing Sequence Labeling for Sarcasm Detection in Dialogue from TV Series ‘Friends’,Aditya Joshi; Vaibhav Tripathi; Pushpak Bhattacharyya; Mark J. Carman,,,conll2016.txt
+9,2016,paper,Leveraging Cognitive Features for Sentiment Analysis,Abhijit Mishra; Diptesh Kanojia; Seema Nagar; Kuntal Dey; Pushpak Bhattacharyya,,,conll2016.txt
+9,2016,paper,Modelling Context with User Embeddings for Sarcasm Detection in Social Media,Silvio Amir; Byron C. Wallace; Hao Lyu; Paula Carvalho; Mário J. Silva,,,conll2016.txt
+9,2016,paper,Learning when to trust distant supervision: An application to low-resource POS tagging using cross-lingual projection,Meng Fang; Trevor Cohn,,,conll2016.txt
+9,2016,paper,"Greedy, Joint Syntactic-Semantic Parsing with Stack LSTMs",Swabha Swayamdipta; Miguel Ballesteros; Chris Dyer; Noah A. Smith,,,conll2016.txt
+9,2016,paper,Beyond Prefix-Based Interactive Translation Prediction,Jesús González-Rubio; Daniel Ortiz-Martínez; Francisco Casacuberta; José Miguel Benedi Ruiz,,,conll2016.txt
+9,2016,paper,Exploring Prediction Uncertainty in Machine Translation Quality Estimation,Daniel Beck; Lucia Specia; Trevor Cohn,,,conll2016.txt
+9,2016,paper,Cross-Lingual Named Entity Recognition via Wikification,Chen-Tse Tsai; Stephen Mayhew; Dan Roth,,,conll2016.txt
+9,2016,paper,Coreference in Wikipedia: Main Concept Resolution,Abbas Ghaddar; Phillippe Langlais,,,conll2016.txt
+9,2016,paper,Event Linking with Sentential Features from Convolutional Neural Networks,Sebastian Krause; Feiyu Xu; Hans Uszkoreit; Dirk Weissenborn,,,conll2016.txt
+9,2016,paper,Joint Learning of the Embedding of Words and Entities for Named Entity Disambiguation,Ikuya Yamada; Hiroyuki Shindo; Hideaki Takeda; Yoshiyasu Takefuji,,,conll2016.txt
+9,2016,paper,Entity Disambiguation by Knowledge and Text Jointly Embedding,Wei Fang; Jianwen Zhang; Dilin Wang; Zheng Chen; Ming Li,,,conll2016.txt
+9,2016,paper,Substring-based unsupervised transliteration with phonetic and contextual knowledge,Anoop Kunchukuttan; Pushpak Bhattacharyya; Mitesh M. Khapra,,,conll2016.txt
+9,2016,paper,Abstractive Text Summarization using Sequence-to-sequence RNNs and Beyond,Ramesh Nallapati; Bowen Zhou; Cicero Nogueira dos Santos; Çağlar Gu̇lçehre; Bing Xiang,,,conll2016.txt
+9,2016,paper,Compression of Neural Machine Translation Models via Pruning,Abigail See; Minh-Thang Luong; Christopher D. Manning,,,conll2016.txt
+9,2016,paper,Modelling the Usage of Discourse Connectives as Rational Speech Acts,Frances Yung; Kevin Duh; Taku Komura; Yuji Matsumoto,,,conll2016.txt
+9,2016,paper,Semi-supervised Convolutional Networks for Translation Adaptation with Tiny Amount of In-domain Data,Boxing Chen; Fei Huang,,,conll2016.txt
+9,2016,paper,CoNLL 2016 Shared Task on Multilingual Shallow Discourse Parsing,Nianwen Xue; Hwee Tou Ng; Sameer Pradhan; Attapol Rutherford; Bonnie Webber; Chuan Wang; Hongmin Wang,,,conll2016.txt
+9,2016,paper,"OPT: Oslo–Potsdam–Teesside. Pipelining Rules, Rankers, and Classifier Ensembles for Shallow Discourse Parsing",Stephan Oepen; Jonathon Read; Tatjana Scheffler; Uladzimir Sidarenka; Manfred Stede; Erik Velldal; Lilja Øvrelid,,,conll2016.txt
+9,2016,paper,An End-to-End Chinese Discourse Parser with Adaptation to Explicit and Non-explicit Relation Recognition,Xiaomian Kang; Haoran Li; Long Zhou; Jiajun Zhang; Chengqing Zong,,,conll2016.txt
+9,2016,paper,Two End-to-end Shallow Discourse Parsers for English and Chinese in CoNLL-2016 Shared Task,Jianxiang Wang; Man Lan,,,conll2016.txt
+9,2016,paper,Do We Really Need All Those Rich Linguistic Features? A Neural Network-Based Approach to Implicit Sense Labeling,Niko Schenk; Christian Chiarcos; Kathrin Donandt; Samuel Rönnqvist; Evgeny Stepanov; Giuseppe Riccardi,,,conll2016.txt
+9,2016,paper,Discourse Sense Classification from Scratch using Focused RNNs,Gregor Weiss; Marko Bajec,,,conll2016.txt
+9,2016,paper,Robust Non-Explicit Neural Discourse Parser in English and Chinese,Attapol Rutherford; Nianwen Xue,,,conll2016.txt
+9,2016,paper,A Constituent Syntactic Parse Tree Based Discourse Parser,Zhongyi Li; Hai Zhao; Chenxi Pang; Lili Wang; Huan Wang,,,conll2016.txt
+9,2016,paper,SoNLP-DP System for ConLL-2016 English Shallow Discourse Parsing,Fang Kong; Sheng Li; Junhui Li; Muhua Zhu; Guodong Zhou,,,conll2016.txt
+9,2016,paper,Shallow Discourse Parsing Using Convolutional Neural Network,Lianhui Qin; Zhisong Zhang; Hai Zhao,,,conll2016.txt
+9,2016,paper,SoNLP-DP System for ConLL-2016 Chinese Shallow Discourse Parsing,Junhui Li; Fang Kong; Sheng Li; Muhua Zhu; Guodong Zhou,,,conll2016.txt
+9,2016,paper,UniTN End-to-End Discourse Parser for CoNLL 2016 Shared Task,Evgeny Stepanov; Giuseppe Riccardi,,,conll2016.txt
+9,2016,paper,The CLaC Discourse Parser at CoNLL-2016,Majid Laali; Andre Cianflone; Leila Kosseim,,,conll2016.txt
+9,2016,paper,Discourse Relation Sense Classification Using Cross-argument Semantic Similarity Based on Word Embeddings,Todor Mihaylov; Anette Frank,,,conll2016.txt
+9,2016,paper,IIT (BHU) Submission on the CoNLL-2016 Shared Task: Shallow Discourse Parsing using Semantic Lexicons,Manpreet Kaur; Nishu Kumari; Anil Kumar Singh; Rajeev Sangal,,,conll2016.txt
+9,2016,paper,The Virginia Tech System at CoNLL-2016 Shared Task on Shallow Discourse Parsing,Prashant Chandrasekar; Xuan Zhang; Saurabh Chakravarty; Arijit Ray; John Krulick; Alla Rozovskaya,,,conll2016.txt
+9,2016,paper,DA-IICT Submission for PDTB-styled Discourse Parser,Devanshu Jain; Prasenjit Majumder,,,conll2016.txt
+9,2016,paper,Discourse Relation Sense Classification with Two-Step Classifiers,Yusuke Kido; Akiko Aizawa,,,conll2016.txt
+9,2016,paper,Adapting Event Embedding for Implicit Discourse Relation Recognition,Maria Leonor Pacheco; I-Ta Lee; Xiao Zhang; Abdullah Khan Zehady; Pranjal Daga; Di Jin; Ayush Parolia; Dan Goldwasser,,,conll2016.txt
+9,2016,paper,SDP-JAIST: A Shallow Discourse Parsing system @ CoNLL 2016 Shared Task,Le Minh Nguyen,,,conll2016.txt
+9,2016,paper,Finding Arguments as Sequence Labeling in Discourse Parsing,Ziwei Fan; Zhenghua Li; Min Zhang,,,conll2016.txt
+9,2016,paper,Discourse Relation Sense Classification Systems for CoNLL-2016 Shared Task,Ping Jian; Xiaohan She; Chenwei Zhang; Pengcheng Zhang; Jian Feng,,,conll2016.txt
+9,2016,session,Organizers,,,,conll2016.txt
+9,2016,talk,Organizing committee,Stefan Riezler (organizer); Yoav Goldberg (organizer); Nianwen Xue (organizer),Organizers,,conll2016.txt
+10,2017,paper,Should Neural Network Architecture Reflect Linguistic Structure?,Chris Dyer,,,conll2017.txt
+10,2017,paper,Rational Distortions of Learners’ Linguistic Input,Naomi Feldman,,,conll2017.txt
+10,2017,paper,Exploring the Syntactic Abilities of RNNs with Multi-task Learning,Émile Enguehard; Yoav Goldberg; Tal Linzen,,,conll2017.txt
+10,2017,paper,The Effect of Different Writing Tasks on Linguistic Style: A Case Study of the ROC Story Cloze Task,Roy Schwartz; Maarten Sap; Ioannis Konstas; Leila Zilles; Yejin Choi; Noah A. Smith,,,conll2017.txt
+10,2017,paper,Parsing for Grammatical Relations via Graph Merging,Weiwei Sun; Yantao Du; Xiaojun Wan,,,conll2017.txt
+10,2017,paper,Leveraging Eventive Information for Better Metaphor Detection and Classification,I-Hsuan Chen; Yunfei Long; Qin Lu; Chu-Ren Huang,,,conll2017.txt
+10,2017,paper,Collaborative Partitioning for Coreference Resolution,Olga Uryupina; Alessandro Moschitti,,,conll2017.txt
+10,2017,paper,Named Entity Disambiguation for Noisy Text,Yotam Eshel; Noam Cohen; Kira Radinsky; Shaul Markovitch; Ikuya Yamada; Omer Levy,,,conll2017.txt
+10,2017,paper,Tell Me Why: Using Question Answering as Distant Supervision for Answer Justification,Rebecca Sharp; Mihai Surdeanu; Peter Jansen; Marco A. Valenzuela-Escárcega; Peter Clark; Michael Hammond,,,conll2017.txt
+10,2017,paper,Learning What is Essential in Questions,Daniel Khashabi; Tushar Khot; Ashish Sabharwal; Dan Roth,,,conll2017.txt
+10,2017,paper,Top-Rank Enhanced Listwise Optimization for Statistical Machine Translation,Huadong Chen; Shujian Huang; David Chiang; Xinyu Dai; Jiajun Chen,,,conll2017.txt
+10,2017,paper,Embedding Words and Senses Together via Joint Knowledge-Enhanced Training,Massimiliano Mancini; Jose Camacho-Collados; Ignacio Iacobacci; Roberto Navigli,,,conll2017.txt
+10,2017,paper,Automatic Selection of Context Configurations for Improved Class-Specific Word Representations,Ivan Vulić; Roy Schwartz; Ari Rappoport; Roi Reichart; Anna Korhonen,,,conll2017.txt
+10,2017,paper,Modeling Context Words as Regions: An Ordinal Regression Approach to Word Embedding,Shoaib Jameel; Steven Schockaert,,,conll2017.txt
+10,2017,paper,An Artificial Language Evaluation of Distributional Semantic Models,Fatemeh Torabi Asr; Michael Jones,,,conll2017.txt
+10,2017,paper,Learning Word Representations with Regularization from Prior Knowledge,Yan Song; Chia-Jung Lee; Fei Xia,,,conll2017.txt
+10,2017,paper,Attention-based Recurrent Convolutional Neural Network for Automatic Essay Scoring,Fei Dong; Yue Zhang; Jie Yang,,,conll2017.txt
+10,2017,paper,Feature Selection as Causal Inference: Experiments with Text Classification,Michael J. Paul,,,conll2017.txt
+10,2017,paper,"A Joint Model for Semantic Sequences: Frames, Entities, Sentiments",Haoruo Peng; Snigdha Chaturvedi; Dan Roth,,,conll2017.txt
+10,2017,paper,Neural Sequence-to-sequence Learning of Internal Word Structure,Tatiana Ruzsics; Tanja Samardžić,,,conll2017.txt
+10,2017,paper,A Supervised Approach to Extractive Summarisation of Scientific Papers,Ed Collins; Isabelle Augenstein; Sebastian Riedel,,,conll2017.txt
+10,2017,paper,An Automatic Approach for Document-level Topic Model Evaluation,Shraey Bhatia; Jey Han Lau; Timothy Baldwin,,,conll2017.txt
+10,2017,paper,Robust Coreference Resolution and Entity Linking on Dialogues: Character Identification on TV Show Transcripts,Henry Y. Chen; Ethan Zhou; Jinho D. Choi,,,conll2017.txt
+10,2017,paper,Cross-language Learning with Adversarial Neural Networks,Shafiq Joty; Preslav Nakov; Lluís Màrquez; Israa Jaradat,,,conll2017.txt
+10,2017,paper,Knowledge Tracing in Sequential Learning of Inflected Vocabulary,Adithya Renduchintala; Philipp Koehn; Jason Eisner,,,conll2017.txt
+10,2017,paper,A Probabilistic Generative Grammar for Semantic Parsing,Abulhair Saparov; Vijay Saraswat; Tom Mitchell,,,conll2017.txt
+10,2017,paper,Learning Contextual Embeddings for Structural Semantic Similarity using Categorical Information,Massimo Nicosia; Alessandro Moschitti,,,conll2017.txt
+10,2017,paper,Making Neural QA as Simple as Possible but not Simpler,Dirk Weissenborn; Georg Wiese; Laura Seiffe,,,conll2017.txt
+10,2017,paper,Neural Domain Adaptation for Biomedical Question Answering,Georg Wiese; Dirk Weissenborn; Mariana Neves,,,conll2017.txt
+10,2017,paper,A phoneme clustering algorithm based on the obligatory contour principle,Mans Hulden,,,conll2017.txt
+10,2017,paper,Learning Stock Market Sentiment Lexicon and Sentiment-Oriented Word Vector from StockTwits,Quanzhi Li; Sameena Shah,,,conll2017.txt
+10,2017,paper,Learning local and global contexts using a convolutional recurrent network model for relation classification in biomedical text,Desh Raj; Sunil Sahu; Ashish Anand,,,conll2017.txt
+10,2017,paper,Idea density for predicting Alzheimer’s disease from transcribed speech,Kairit Sirts; Olivier Piguet; Mark Johnson,,,conll2017.txt
+10,2017,paper,Zero-Shot Relation Extraction via Reading Comprehension,Omer Levy; Minjoon Seo; Eunsol Choi; Luke Zettlemoyer,,,conll2017.txt
+10,2017,paper,The Covert Helps Parse the Overt,Xun Zhang; Weiwei Sun; Xiaojun Wan,,,conll2017.txt
+10,2017,paper,German in Flux: Detecting Metaphoric Change via Word Entropy,Dominik Schlechtweg; Stefanie Eckmann; Enrico Santus; Sabine Schulte im Walde; Daniel Hole,,,conll2017.txt
+10,2017,paper,Encoding of phonology in a recurrent neural model of grounded speech,Afra Alishahi; Marie Barking; Grzegorz Chrupała,,,conll2017.txt
+10,2017,paper,Multilingual Semantic Parsing And Code-Switching,Long Duong; Hadi Afshar; Dominique Estival; Glen Pink; Philip Cohen; Mark Johnson,,,conll2017.txt
+10,2017,paper,Optimizing Differentiable Relaxations of Coreference Evaluation Metrics,Phong Le; Ivan Titov,,,conll2017.txt
+10,2017,paper,Neural Structural Correspondence Learning for Domain Adaptation,Yftah Ziser; Roi Reichart,,,conll2017.txt
+10,2017,paper,A Simple and Accurate Syntax-Agnostic Neural Model for Dependency-based Semantic Role Labeling,Diego Marcheggiani; Anton Frolov; Ivan Titov,,,conll2017.txt
+10,2017,paper,Joint Prediction of Morphosyntactic Categories for Fine-Grained Arabic Part-of-Speech Tagging Exploiting Tag Dictionary Information,Go Inoue; Hiroyuki Shindo; Yuji Matsumoto,,,conll2017.txt
+10,2017,paper,Learning from Relatives: Unified Dialectal Arabic Segmentation,Younes Samih; Mohamed Eldesouki; Mohammed Attia; Kareem Darwish; Ahmed Abdelali; Hamdy Mubarak; Laura Kallmeyer,,,conll2017.txt
+10,2017,paper,Natural Language Generation for Spoken Dialogue System using RNN Encoder-Decoder Networks,Van-Khanh Tran; Le-Minh Nguyen,,,conll2017.txt
+10,2017,paper,Graph-based Neural Multi-Document Summarization,Michihiro Yasunaga; Rui Zhang; Kshitijh Meelu; Ayush Pareek; Krishnan Srinivasan; Dragomir Radev,,,conll2017.txt
+10,2017,paper,CoNLL-SIGMORPHON 2017 Shared Task: Universal Morphological Reinflection in 52 Languages,Ryan Cotterell; Christo Kirov; John Sylak-Glassman; Géraldine Walther; Ekaterina Vylomova; Patrick Xia; Manaal Faruqui; Sandra Kübler; David Yarowsky; Jason Eisner; Mans Hulden,,,conll2017.txt
+10,2017,paper,Training Data Augmentation for Low-Resource Morphological Inflection,Toms Bergmanis; Katharina Kann; Hinrich Schütze; Sharon Goldwater,,,conll2017.txt
+10,2017,paper,The LMU System for the CoNLL-SIGMORPHON 2017 Shared Task on Universal Morphological Reinflection,Katharina Kann; Hinrich Schütze,,,conll2017.txt
+10,2017,paper,Align and Copy: UZH at SIGMORPHON 2017 Shared Task for Morphological Reinflection,Peter Makarov; Tatiana Ruzsics; Simon Clematide,,,conll2017.txt
+10,2017,paper,Morphological Inflection Generation with Multi-space Variational Encoder-Decoders,Chunting Zhou; Graham Neubig,,,conll2017.txt
+10,2017,paper,ISI at the SIGMORPHON 2017 Shared Task on Morphological Reinflection,Abhisek Chakrabarty; Utpal Garain,,,conll2017.txt
+10,2017,paper,Experiments on Morphological Reinflection: CoNLL-2017 Shared Task,Akhilesh Sudhakar; Anil Kumar Singh,,,conll2017.txt
+10,2017,paper,"If you can’t beat them, join them: the University of Alberta system description",Garrett Nicolai; Bradley Hauer; Mohammad Motallebi; Saeed Najafi; Grzegorz Kondrak,,,conll2017.txt
+10,2017,paper,Character Sequence-to-Sequence Model with Global Attention for Universal Morphological Reinflection,Qile Zhu; Yanjun Li; Xiaolin Li,,,conll2017.txt
+10,2017,paper,Data Augmentation for Morphological Reinflection,Miikka Silfverberg; Adam Wiemerslage; Ling Liu; Lingshuang Jack Mao,,,conll2017.txt
+10,2017,paper,Seq2seq for Morphological Reinflection: When Deep Learning Fails,Hajime Senuma; Akiko Aizawa,,,conll2017.txt
+10,2017,paper,SU-RUG at the CoNLL-SIGMORPHON 2017 shared task: Morphological Inflection with Attentional Sequence-to-Sequence Models,Robert Östling; Johannes Bjerva,,,conll2017.txt
+10,2017,paper,CoNLL 2017 Shared Task: Multilingual Parsing from Raw Text to Universal Dependencies,Daniel Zeman; Martin Popel; Milan Straka; Jan Hajič; Joakim Nivre; Filip Ginter; Juhani Luotolahti; Sampo Pyysalo; Slav Petrov; Martin Potthast; Francis Tyers; Elena Badmaeva; Memduh Gokirmak; Anna Nedoluzhko; Silvie Cinková; Jan Hajič jr.; Jaroslava Hlaváčová; Václava Kettnerová; Zdeňka Urešová; Jenna Kanerva; Stina Ojala; Anna Missilä; Christopher D. Manning; Sebastian Schuster; Siva Reddy; Dima Taji; Nizar Habash; Herman Leung; Marie-Catherine de Marneffe; Manuela Sanguinetti; Maria Simi; Hiroshi Kanayama; Valeria de Paiva; Kira Droganova; Héctor Martínez Alonso; Çağrı Çöltekin; Umut Sulubacak; Hans Uszkoreit; Vivien Macketanz; Aljoscha Burchardt; Kim Harris; Katrin Marheinecke; Georg Rehm; Tolga Kayadelen; Mohammed Attia; Ali Elkahky; Zhuoran Yu; Emily Pitler; Saran Lertpradit; Michael Mandl; Jesse Kirchner; Hector Fernandez Alcalde; Jana Strnadová; Esha Banerjee; Ruli Manurung; Antonio Stella; Atsuko Shimada; Sookyoung Kwak; Gustavo Mendonça; Tatiana Lando; Rattima Nitisaroj; Josie Li,,,conll2017.txt
+10,2017,paper,Stanford’s Graph-based Neural Dependency Parser at the CoNLL 2017 Shared Task,Timothy Dozat; Peng Qi; Christopher D. Manning,,,conll2017.txt
+10,2017,paper,Combining Global Models for Parsing Universal Dependencies,Tianze Shi; Felix G. Wu; Xilun Chen; Yao Cheng,,,conll2017.txt
+10,2017,paper,IMS at the CoNLL 2017 UD Shared Task: CRFs and Perceptrons Meet Neural Networks,Anders Björkelund; Agnieszka Falenska; Xiang Yu; Jonas Kuhn,,,conll2017.txt
+10,2017,paper,The HIT-SCIR System for End-to-End Parsing of Universal Dependencies,Wanxiang Che; Jiang Guo; Yuxuan Wang; Bo Zheng; Huaipeng Zhao; Yang Liu; Dechuan Teng; Ting Liu,,,conll2017.txt
+10,2017,paper,A System for Multilingual Dependency Parsing based on Bidirectional LSTM Feature Representations,KyungTae Lim; Thierry Poibeau,,,conll2017.txt
+10,2017,paper,Adversarial Training for Cross-Domain Universal Dependency Parsing,Motoki Sato; Hitoshi Manabe; Hiroshi Noji; Yuji Matsumoto,,,conll2017.txt
+10,2017,paper,Parsing with Context Embeddings,Ömer Kırnap; Berkay Furkan Önder; Deniz Yuret,,,conll2017.txt
+10,2017,paper,"Tokenizing, POS Tagging, Lemmatizing and Parsing UD 2.0 with UDPipe",Milan Straka; Jana Straková,,,conll2017.txt
+10,2017,paper,UParse: the Edinburgh system for the CoNLL 2017 UD shared task,Clara Vania; Xingxing Zhang; Adam Lopez,,,conll2017.txt
+10,2017,paper,Multi-Model and Crosslingual Dependency Analysis,Johannes Heinecke; Munshi Asadullah,,,conll2017.txt
+10,2017,paper,TurkuNLP: Delexicalized Pre-training of Word Embeddings for Dependency Parsing,Jenna Kanerva; Juhani Luotolahti; Filip Ginter,,,conll2017.txt
+10,2017,paper,The parse is darc and full of errors: Universal dependency parsing with transition-based and graph-based algorithms,Kuan Yu; Pavel Sofroniev; Erik Schill; Erhard Hinrichs,,,conll2017.txt
+10,2017,paper,A Novel Neural Network Model for Joint POS Tagging and Graph-based Dependency Parsing,Dat Quoc Nguyen; Mark Dras; Mark Johnson,,,conll2017.txt
+10,2017,paper,A non-DNN Feature Engineering Approach to Dependency Parsing – FBAML at CoNLL 2017 Shared Task,Xian Qian; Yang Liu,,,conll2017.txt
+10,2017,paper,A non-projective greedy dependency parser with bidirectional LSTMs,David Vilares; Carlos Gómez-Rodríguez,,,conll2017.txt
+10,2017,paper,LIMSI@CoNLL’17: UD Shared Task,Lauriane Aufrant; Guillaume Wisniewski; François Yvon,,,conll2017.txt
+10,2017,paper,RACAI’s Natural Language Processing pipeline for Universal Dependencies,Stefan Daniel Dumitrescu; Tiberiu Boros; Dan Tufis,,,conll2017.txt
+10,2017,paper,Delexicalized transfer parsing for low-resource languages using transformed and combined treebanks,Ayan Das; Affan Zaffar; Sudeshna Sarkar,,,conll2017.txt
+10,2017,paper,A Transition-based System for Universal Dependency Parsing,Hao Wang; Hai Zhao; Zhisong Zhang,,,conll2017.txt
+10,2017,paper,Corpus Selection Approaches for Multilingual Parsing from Raw Text to Universal Dependencies,Ryan Hornby; Clark Taylor; Jungyeul Park,,,conll2017.txt
+10,2017,paper,"From Raw Text to Universal Dependencies - Look, No Tags!",Miryam de Lhoneux; Yan Shao; Ali Basirat; Eliyahu Kiperwasser; Sara Stymne; Yoav Goldberg; Joakim Nivre,,,conll2017.txt
+10,2017,paper,Initial Explorations of CCG Supertagging for Universal Dependency Parsing,Burak Kerim Akkus; Heval Azizoglu; Ruket Cakici,,,conll2017.txt
+10,2017,paper,CLCL (Geneva) DINN Parser: a Neural Network Dependency Parser Ten Years Later,Christophe Moor; Paola Merlo; James Henderson; Haozhou Wang,,,conll2017.txt
+10,2017,paper,A Fast and Lightweight System for Multilingual Dependency Parsing,Tao Ji; Yuanbin Wu; Man Lan,,,conll2017.txt
+10,2017,paper,The ParisNLP entry at the ConLL UD Shared Task 2017: A Tale of a #ParsingTragedy,Éric de La Clergerie; Benoît Sagot; Djamé Seddah,,,conll2017.txt
+10,2017,paper,Universal Joint Morph-Syntactic Processing: The Open University of Israel’s Submission to The CoNLL 2017 Shared Task,Amir More; Reut Tsarfaty,,,conll2017.txt
+10,2017,paper,A Semi-universal Pipelined Approach to the CoNLL 2017 UD Shared Task,Hiroshi Kanayama; Masayasu Muraoka; Katsumasa Yoshikawa,,,conll2017.txt
+10,2017,paper,A rule-based system for cross-lingual parsing of Romance languages with Universal Dependencies,Marcos Garcia; Pablo Gamallo,,,conll2017.txt
+10,2017,session,Organizers,,,,conll2017.txt
+10,2017,talk,Organizing committee,Roger P. Levy (organizer); Lucia Specia (organizer); Mans Hulden (organizer); Jan Hajič (organizer); Daniel Zeman (organizer),Organizers,,conll2017.txt
+11,2025,paper,HKCanto-Eval: A Benchmark for Evaluating Cantonese Language Understanding and Cultural Comprehension in LLMs,Tsz Chung Cheng; Chung Shing Cheng; Chaak-ming Lau; Eugene Lam; Wong Chun Yat; Hoi On Yu; Cheuk Hei Chong,,,conll2025.txt
+11,2025,paper,Quasi-symbolic Semantic Geometry over Transformer-based Variational AutoEncoder,Yingji Zhang; Danilo Carvalho; Andre Freitas,,,conll2025.txt
+11,2025,paper,LawToken: a single token worth more than its constituents,Yu-Hsiang Tseng; Hsin-Yu Chou; Shu-Kai Hsieh,,,conll2025.txt
+11,2025,paper,Interpersonal Memory Matters: A New Task for Proactive Dialogue Utilizing Conversational History,Bowen Wu; Wenqing Wang; Haoran Li; Yunhan Deng; Ying Li; Jingsong Yu; Baoxun Wang,,,conll2025.txt
+11,2025,paper,WinoWhat: A Parallel Corpus of Paraphrased WinoGrande Sentences with Common Sense Categorization,Ine Gevers; Victor De Marez; Luna De Bruyne; Walter Daelemans,,,conll2025.txt
+11,2025,paper,Planning for Success: Exploring LLM Long-term Planning Capabilities in Table Understanding,Thi-Nhung Nguyen; Hoang Ngo; Dinh Phung; Thuy-Trang Vu; Dat Quoc Nguyen,,,conll2025.txt
+11,2025,paper,Derivational Probing: Unveiling the Layer-wise Derivation of Syntactic Structures in Neural Language Models,Taiga Someya; Ryo Yoshida; Hitomi Yanaka; Yohei Oseki,,,conll2025.txt
+11,2025,paper,Short-circuiting Shortcuts: Mechanistic Investigation of Shortcuts in Text Classification,Leon Eshuijs; Shihan Wang; Antske Fokkens,,,conll2025.txt
+11,2025,paper,A Linguistically Motivated Analysis of Intonational Phrasing in Text-to-Speech Systems: Revealing Gaps in Syntactic Sensitivity,Charlotte Pouw; Afra Alishahi; Willem Zuidema,,,conll2025.txt
+11,2025,paper,Experiential Semantic Information and Brain Alignment: Are Multimodal Models Better than Language Models?,Anna Bavaresco; Raquel Fernández,,,conll2025.txt
+11,2025,paper,What is an “Abstract Reasoner”? Revisiting Experiments and Arguments about Large Language Models,Tian Yun; Chen Sun; Ellie Pavlick,,,conll2025.txt
+11,2025,paper,Do Construction Distributions Shape Formal Language Learning In German BabyLMs?,Bastian Bunzeck; Daniel Duran; Sina Zarrieß,,,conll2025.txt
+11,2025,paper,Adapting Large Language Models for Movie Domain with Narrative Understanding Tasks,Siqi Shen; Amanmeet Garg,,,conll2025.txt
+11,2025,paper,From Stories to Statistics: Methodological Biases in LLM-Based Narrative Flow Quantification,Amal Sunny; Advay Gupta; Yashashree Chandak; Vishnu Sreekumar,,,conll2025.txt
+11,2025,paper,Components of Creativity: Language Model-based Predictors for Clustering and Switching in Verbal Fluency,Sina Zarrieß; Simeon Junker; Judith Sieker; Özge Alacam,,,conll2025.txt
+11,2025,paper,An Appraisal Theoretic Approach to Modelling Affect Flow in Conversation Corpora,Alok Debnath; Yvette Graham; Owen Conlan,,,conll2025.txt
+11,2025,paper,"Principal Parts Detection for Computational Morphology: Task, Models and Benchmark",Dorin Keshales; Omer Goldman; Reut Tsarfaty,,,conll2025.txt
+11,2025,paper,"Accelerating Large Language Model Pretraining via LFR Pedagogy: Learn, Focus, and Review",Neha Prakriya; Jui-Nan Yen; Cho-Jui Hsieh; Jason Cong,,,conll2025.txt
+11,2025,paper,What does memory retrieval leave on the table? Modelling the Cost of Semi-Compositionality with MINERVA2 and sBERT,Sydelle de Souza; Ivan Vegner; Francis Mollica; Leonidas A. A. Doumas,,,conll2025.txt
+11,2025,paper,Polarity inversion operators in PLM,David Kletz; Pascal Amsili; Marie Candito,,,conll2025.txt
+11,2025,paper,Dynamic Epistemic Friction in Dialogue,Timothy Obiso; Kenneth Lai; Abhijnan Nath; Nikhil Krishnaswamy; James Pustejovsky,,,conll2025.txt
+11,2025,paper,A Three-Tier LLM Framework for Forecasting Student Engagement from Qualitative Longitudinal Data,Ahatsham Hayat; Helen Martinez; Bilal Khan; Mohammad Rashedul Hasan,,,conll2025.txt
+11,2025,paper,Bridging the Socioeconomic Gap in Education: A Hybrid AI and Human Annotation Approach,Nahed Abdelgaber; Labiba Jahan; Arham Vinit Doshi; Rishi Suri; Hamza Reza Pavel; Jia Zhang,,,conll2025.txt
+11,2025,paper,Construction Identification and Disambiguation Using BERT: A Case Study of NPN,Wesley Scivetti; Nathan Schneider,,,conll2025.txt
+11,2025,paper,Evidence of Generative Syntax in Large Language Models,Mary Katie Kennedy,,,conll2025.txt
+11,2025,paper,Timestep Embeddings Trigger Collapse in Diffusion Text Generation,Ryota Nosaka; Takuya Matsuzaki,,,conll2025.txt
+11,2025,paper,Investigating Psychometric Predictive Power of Syntactic Attention,Ryo Yoshida; Yushi Sugimoto; Yohei Oseki,,,conll2025.txt
+11,2025,paper,A Continuous Approach to Metaphorically Motivated Regular Polysemy in Language Models,Anna Temerko; Marcos Garcia; Pablo Gamallo,,,conll2025.txt
+11,2025,paper,Is Incremental Structure Prediction Process Universal across Languages?: Revisiting Parsing Strategy through Speculation,Taiga Ishii; Yusuke Miyao,,,conll2025.txt
+11,2025,paper,Lost in Variation? Evaluating NLI Performance in Basque and Spanish Geographical Variants,Jaione Bengoetxea; Itziar Gonzalez-Dios; Rodrigo Agerri,,,conll2025.txt
+11,2025,paper,Compositionality and Event Retrieval in Complement Coercion: A Study of Language Models in a Low-resource Setting,Matteo Radaelli; Emmanuele Chersoni; Alessandro Lenci; Giosuè Baggio,,,conll2025.txt
+11,2025,paper,DLU: Dictionary Look-Up Data and Prediction,David Strohmaier; Gladys Tyen; Hongyi Gu; Diane Nicholls; Zheng Yuan; Paula Buttery,,,conll2025.txt
+11,2025,paper,IPA CHILDES & G2P+: Feature-Rich Resources for Cross-Lingual Phonology and Phonemic Language Modeling,Zébulon Goriely; Paula Buttery,,,conll2025.txt
+11,2025,paper,BabyLM’s First Words: Word Segmentation as a Phonological Probing Task,Zébulon Goriely; Paula Buttery,,,conll2025.txt
+11,2025,paper,GCG-Based Artificial Languages for Evaluating Inductive Biases of Neural Language Models,Nadine El-Naggar; Tatsuki Kuribayashi; Ted Briscoe,,,conll2025.txt
+11,2025,paper,Beyond Accuracy: Revisiting Out-of-Distribution Generalization in NLI Models,Zahra Delbari; Mohammad Taher Pilehvar,,,conll2025.txt
+11,2025,paper,"Spatial relation marking across languages: extraction, evaluation, analysis",Barend Beekhuizen,,,conll2025.txt
+11,2025,paper,Human-likeness of LLMs in the Mental Lexicon,Bei Xiao; Xufeng Duan; David A. Haslett; Zhenguang Cai,,,conll2025.txt
+11,2025,paper,Vorm: Translations and a constrained hypothesis space support unsupervised morphological segmentation across languages,Barend Beekhuizen,,,conll2025.txt
+11,2025,paper,Do large language models solve verbal analogies like children do?,Tamar Johnson; Mathilde ter Veen; Rochelle Choenni; Han van der Maas; Ekaterina Shutova; Claire E Stevenson,,,conll2025.txt
+11,2025,session,Organizers,,,,conll2025.txt
+11,2025,talk,Organizing committee,Gemma Boleda (organizer); Michael Roth (organizer),Organizers,,conll2025.txt
+12,2026,paper,Evaluating Humanlike Memory Effects in Transformers Using Item Recognition Tasks,Christian Clark; William Schuler,,,conll2026.txt
+12,2026,paper,Information-Theoretic Storage Cost in Sentence Comprehension,Kohei Kajikawa; Shinnosuke Isono; Ethan Gotlieb Wilcox,,,conll2026.txt
+12,2026,paper,Word predictability estimates from language models are not robust to tokenizer vocabulary,Kien Nguyen; Suhas Arehalli,,,conll2026.txt
+12,2026,paper,"Sense and Sensitivity: “Reasoning” Models are More Robust, but can Diverge from Human Consensus in a Legal Interpretation Task",Dawson Petersen; Abhishek Purushothama; Nathan Schneider,,,conll2026.txt
+12,2026,paper,Syntactically-guided Information Maintenance in Sentence Comprehension,Shinnosuke Isono; Kohei Kajikawa,,,conll2026.txt
+12,2026,paper,"Similar Predictions, Different Processes: A Multi-Level Comparison of Human and Multimodal LLM Language Prediction",Shuqi Wang; Zhenguang Cai,,,conll2026.txt
+12,2026,paper,Collocational bootstrapping: A hypothesis about the learning of subject-verb agreement in humans and neural networks,Claire Hobbs; R. Thomas McCoy,,,conll2026.txt
+12,2026,paper,Cognitively Inspired Developmental Trajectories Improve Explore-Exploit Dynamics in Neural Agent Emergent Communication,Jan Dziewoński; Flor Miriam Plaza-del-Arco; Tessa Verhoef,,,conll2026.txt
+12,2026,paper,Addressing the Ecological Fallacy in Larger LMs with Human Context,Nikita Soni; Dhruv Vijay Kunjadiya; Pratham Piyush Shah; Dikshya Mohanty; H. Andrew Schwartz; Niranjan Balasubramanian,,,conll2026.txt
+12,2026,paper,Linguistic Profiling of Transformer Embedding Geometry,Lucia Domenichelli; Dominique Brunato; Felice Dell’Orletta,,,conll2026.txt
+12,2026,paper,Uncovering Autoregressive LLM Knowledge of Thematic Fit in Event Representation,Safeyah Khaled Alshemali; Daniel Bauer; Yuval Marton,,,conll2026.txt
+12,2026,paper,What Brain Data Adds to Language Model Training,Gabriele Merlin; Omer Moussa; Mariya Toneva,,,conll2026.txt
+12,2026,paper,A Method for Learning Large-Scale Computational Construction Grammars from Semantically Annotated Corpora,Paul Van Eecke; Katrien Beuls,,,conll2026.txt
+12,2026,paper,"Child-directed speech facilitates production, not comprehension, in BabyLMs",Bastian Bunzeck; Sina Zarrieß,,,conll2026.txt
+12,2026,paper,"Language Models Learn Constructional Semantics, Not To Mention Syntax: Investigating LM Understanding of Paired-Focus Constructions",Wesley Scivetti; Ethan Gotlieb Wilcox; Nathan Schneider; Kanishka Misra; Leonie Weissweiler,,,conll2026.txt
+12,2026,paper,Differences in Typological Alignment in Language Models’ Treatment of Differential Argument Marking,Iskar Deng; Nathalia Xu; Shane Steinert-Threlkeld,,,conll2026.txt
+12,2026,paper,Harnessing Linguistic Dissimilarity for Language Generalization on Unseen Low-Resource Varieties,Jinju Kim; Haeji Jung; Youjeong Roh; Jong Hwan Ko; David R. Mortensen,,,conll2026.txt
+12,2026,paper,Measuring the Effects of Visual Salience in Human and AI Descriptions with Image Editing,Nina Gregorio; Edoardo Ponti; Sharon Goldwater,,,conll2026.txt
+12,2026,paper,Symbolic Grounding Reveals Representational Bottlenecks in Abstract Visual Reasoning,Mohit Vaishnav; Tanel Tammet,,,conll2026.txt
+12,2026,paper,"Now They See It, Now They Don’t: Multimodal Reward Models Exhibit Unreliability in Physical World Constraints",Sadaf Ghaffari; Nikhil Krishnaswamy,,,conll2026.txt
+12,2026,paper,Who Generates More Empathetic Responses—Humans or LLMs? A Comparative Evaluation with Human and LLM Judges,Anuradha Welivita; Fawzia Zeitoun; Pearl Pu,,,conll2026.txt
+12,2026,paper,Modeling Human Adversarial Strategy Adaptation in Multi-Turn Language Model Interactions,Zijun Ding,,,conll2026.txt
+12,2026,paper,CAIT: A Syntactic Parsing Toolkit for Child–Adult InTeractions,Francesca Padovani; Xiulin Yang; Bastian Bunzeck; Jaap Jumelet; Yevgen Matusevych; Nathan Schneider; Arianna Bisazza,,,conll2026.txt
+12,2026,paper,"When transformers learn “impossible” languages, what do they learn?",Ram Janarthan; Coleman Haley; Sharon Goldwater,,,conll2026.txt
+12,2026,paper,Readers make targeted regressions to plausible errors in reanalysis of “noisy-channel garden-path” sentences,Thomas Hikaru Clark; Roger P. Levy; Edward Gibson,,,conll2026.txt
+12,2026,paper,Presupposition and Reasoning in Conditionals: A Theory-Based Study of Humans and LLMs,Tara Azin; Yongan Yu; Raj Singh; Olessia Jouravlev,,,conll2026.txt
+12,2026,paper,ThinkStruct: RST-Aware Attention for Logical Reasoning in Machine Reading Comprehension,Nhi Thao Tran; Tien Le; Toan Pham; Quoc Hoang Vu,,,conll2026.txt
+12,2026,paper,Could language models win the International Linguistics Olympiad?,Jamie Garnham; Ehsan Shareghi,,,conll2026.txt
+12,2026,paper,From Sparse to Sense-Grounded: Wikipedia Training for Ukrainian Visual-WSD,Yurii Laba; Rostyslav O. Hryniv,,,conll2026.txt
+12,2026,paper,Event-Guided Slot Interaction for Multi-Domain Dialogue State Tracking,Ying Xia; Wei Liu,,,conll2026.txt
+12,2026,paper,Capturing Classic Authorial Style in Long-Form Story Generation with GRPO Fine-Tuning,Jinlong Liu; Mark G. Lee; Mohammed Bahja; Venelin Kovatchev,,,conll2026.txt
+12,2026,paper,On the scaling relationship between cloze probabilities and language model next-token prediction,Cassandra L Jacobs; Morgan Grobol,,,conll2026.txt
+12,2026,paper,RECAP: Resistance Capture in Text-based Mental Health Counseling with Large Language Models,Anqi Li; Yuqian Chen; Yu Lu; Zhaoming Chen; Yi Zhu; Yuan Xie; Zhenzhong Lan,,,conll2026.txt
+12,2026,paper,A framework for analyzing concept representations in neural models,Burin Naowarat; Hao Tang; Sharon Goldwater,,,conll2026.txt
+12,2026,paper,A Dataset for Oral Reading in Young English Readers,Madison Rose; Michael Bennie; Valeria Pagliai; Hatice Kubra Karakis; Qian Shen; Xinyi Tai; Walter L. Leite; Zoey Liu,,,conll2026.txt
+12,2026,paper,From Dependency to CCG to Incremental CCG: Approaches to Flexible Word Order in Turkish,Özge Bakay; Oğuz Kerem Yıldız; Rajesh Bhatt; Brian Dillon; Olcay Taner Yıldız,,,conll2026.txt
+12,2026,paper,Examining Large Language Models’ form-meaning mappings of information structure constructions in Mandarin Chinese,Shihui Li; Xiaojuan Tan; Jelke Bloem,,,conll2026.txt
+12,2026,paper,Mechanistic Interpretability of Animacy Effects on Structure Choice in GPT-2,Yue Li; Yan Cong; Elaine J. Francis,,,conll2026.txt
+12,2026,paper,Discovering Lexical Gaps Using Embeddings from Multilingual LLMs,Yoonwon Jung; Aaron S. Cohen; Ben Bergen,,,conll2026.txt
+12,2026,paper,Revisiting Age of Acquisition in Curriculum Learning: Disentangling Lexical Features and Semantic Structure,Ian Gifford; Aaron Shah; Catherine Chen; Taimaa Kassab Bachi; Eva Portelance,,,conll2026.txt
+12,2026,paper,Logic-Level Evaluation of Logical Table-to-Text Generation,Lena Trigg; Dean F. Hougen; Ahsan Bilal,,,conll2026.txt
+12,2026,paper,What Exactly do Children Receive in Language Acquisition? A Case Study on CHILDES with Automated Detection of Filler-Gap Dependencies,Zhenghao Zhou; William Dai; Maya Viswanathan; Simon Charlow; R. Thomas McCoy; Robert Frank,,,conll2026.txt
+12,2026,paper,An Information-Theoretic Study of RLHF-Induced Uniformity in Large Language Model Outputs,Nolan Chai; Tianqi Zhang; Alex Warstadt,,,conll2026.txt
+12,2026,paper,Bridging Linguistic Structure and Mechanistic Interpretability for Conceptual Interpretation in Language Models,Nura Aljaafari; Danilo Carvalho; Andre Freitas,,,conll2026.txt
+12,2026,paper,Traces of Social Competence in Large Language Models,Tom Kouwenhoven; Michiel T. van der Meer; Max J. van Duijn,,,conll2026.txt
+12,2026,paper,"Metric Grammars: A usage-based grammatical formalism that supports generation, parsing and morphological innovation",Whitney Tabor; Hyosun Lee,,,conll2026.txt
+12,2026,paper,Automated Refinement of Essay Scoring Rubrics for Language Models via Reflect-and-Revise,Keno Harada; Lui Yoshida; Takeshi Kojima; Yusuke Iwasawa; Yutaka Matsuo,,,conll2026.txt
+12,2026,session,Organizers,,,,conll2026.txt
+12,2026,talk,Organizing committee,Claire Bonial (organizer); Yevgeni Berzak (organizer),Organizers,,conll2026.txt

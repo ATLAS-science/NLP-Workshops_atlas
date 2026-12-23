@@ -1,0 +1,31 @@
+# SIGMORPHON 2019, held with ACL 2019
+# source: https://aclanthology.org/volumes/W19-42/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+AX Semantics’ Submission to the SIGMORPHON 2019 Shared Task | Andreas Madsack {Andreas Madsack Dblpbixjcdi}; Robert Weißgraeber {Robert Weißgraeber Dblpcbcxdagj}
+Cognate Projection for Low-Resource Inflection Generation | Bradley Hauer {Bradley Hauer Dblpbchxgjgh}; Amir Ahmad Habibi {Amir Ahmad Habibi Dblpcgixgeja}; Yixing Luan {Yixing Luan Dblpcdhxjahd}; Rashed Rubby Riyadh {Rashed Rubby Riyadh Dblpccdxaagd}; Grzegorz Kondrak {Grzegorz Kondrak Dblpeaxdhhe}
+Cross-Lingual Lemmatization and Morphology Tagging with Two-Stage Multilingual BERT Fine-Tuning | Dan Kondratyuk {Dan Kondratyuk Dblpcbfxdifj}
+CBNU System for SIGMORPHON 2019 Shared Task 2: a Pipeline Model | Uygun Shadikhodjaev; Jae Sung Lee
+Morpheus: A Neural Network for Jointly Learning Contextual Lemmatization and Morphological Tagging | Eray Yildiz {Eray Yildiz Dblpbhixigbc}; A. Cüneyd Tantuğ
+Multi-Team: A Multi-attention, Multi-decoder Approach to Morphological Analysis | Ahmet Üstün {Ahmet Üstün Dblpbigxaijg}; Rob van der Goot {Rob van der Goot Dblpbiexifcg}; Gosse Bouma {Gosse Bouma Dblpbxgossebouma}; Gertjan van Noord {Gertjan van Noord Dblpajxebed}
+IT–IST at the SIGMORPHON 2019 Shared Task: Sparse Two-headed Models for Inflection | Ben Peters {Ben Peters Dblpcafxcddi}; André F. T. Martins {André F. T. Martins Dblpmxandreftmartins}
+CMU-01 at the SIGMORPHON 2019 Shared Task on Crosslinguality and Context in Morphology | Aditi Chaudhary {Aditi Chaudhary Dblpccfxhgie}; Elizabeth Salesky {Elizabeth Salesky Dblpbiexijca}; Gayatri Bhat {Gayatri Bhat Dblpbjcxbjaa}; David R. Mortensen {David R. Mortensen Dblpbiaxfeed}; Jaime Carbonell {Jaime Carbonell Dblpfgxddjf}; Yulia Tsvetkov {Yulia Tsvetkov Dblphfxibfh}
+Cross-lingual morphological inflection with explicit alignment | Çağrı Çöltekin {Çağrı Çöltekin Dblpjcxibff}
+THOMAS: The Hegemonic OSU Morphological Analyzer using Seq2seq | Byung-Doh Oh {Byung-Doh Oh Dblpcjhxecag}; Pranav Maneriker {Pranav Maneriker Dblpbiixhaai}; Nanjiang Jiang {Nanjiang Jiang Dblpcefxigdb}
+Sigmorphon 2019 Task 2 system description paper: Morphological analysis in context for many languages, with supervision from only a few | Brad Aiken; Jared Kelly; Alexis Palmer {Alexis Palmer Dblpbhxbeje}; Suleyman Olcay Polat {Suleyman Olcay Polat Dblpcccxdfdj}; Taraka Rama {Taraka Rama Dblpefxibfj}; Rodney Nielsen {Rodney Nielsen Dblpfixcfcg}
+UDPipe at SIGMORPHON 2019: Contextualized Embeddings, Regularization with Morphological Categories, Corpora Merging | Milan Straka {Milan Straka Dblpbixbfcc}; Jana Straková {Jana Straková Dblphfxibff}; Jan Hajic {Jan Hajic Dblpeaxbcig}
+CUNI–Malta system at SIGMORPHON 2019 Shared Task on Morphological Analysis and Lemmatization in context: Operation-based word formation | Ronald Cardenas {Ronald Cardenas Dblpcccxjeia}; Claudia Borg {Claudia Borg Dblpdcxibff}; Daniel Zeman {Daniel Zeman Dblpzxdanielzeman}
+A Little Linguistics Goes a Long Way: Unsupervised Segmentation with Limited Language Specific Guidance | Alexander Erdmann {Alexander Erdmann Dblpcbbxhije}; Salam Khalifa {Salam Khalifa Dblpbgjxdcfc}; Mai Oudah {Mai Oudah Dblpbchxaajc}; Nizar Habash {Nizar Habash Dblpdexbjji}; Houda Bouamor {Houda Bouamor Dblpdixhbdf}
+Equiprobable mappings in weighted constraint grammars | Arto Anttila {Arto Anttila Dblpcaixgjeb}; Scott Borgeson {Scott Borgeson Dblpceexjgjf}; Giorgio Magri {Giorgio Magri Dblpbcjxhjce}
+Unbounded Stress in Subregular Phonology | Yiding Hao {Yiding Hao Dblpcafxjace}; Samuel Andersson {Samuel Andersson Dblpicxhdb}
+Data mining Mandarin tone contour shapes | Shuo Zhang {Shuo Zhang Dblpidxdhbe}
+Convolutional neural networks for low-resource morpheme segmentation: baseline or state-of-the-art? | Alexey Sorokin {Alexey Sorokin Dblpigxjaja}
+What do phone embeddings learn about Phonology? | Sudheer Kolachina {Sudheer Kolachina Dblpgfxibfd}; Lilla Magyar
+Inverting and Modeling Morphological Inflection | Yohei Oseki {Yohei Oseki Dblpcejxgiic}; Yasutada Sudo {Yasutada Sudo Dblpbbgxejhj}; Hiromu Sakai {Hiromu Sakai Dblpbhfxjijf}; Alec Marantz {Alec Marantz Dblpdhxfcbb}
+Augmenting a German Morphological Database by Data-Intense Methods | Petra Steiner {Petra Steiner Dblpsxpetrasteiner}
+Unsupervised Morphological Segmentation for Low-Resource Polysynthetic Languages | Ramy Eskander {Ramy Eskander Dblpbdgxjaif}; Judith Klavans {Judith Klavans Dblpkxjudithklavans}; Smaranda Muresan {Smaranda Muresan Dblpeexha}
+Weakly deterministic transformations are subregular | Andrew Lamont {Andrew Lamont Dblpbifxffdc}; Charlie O’Hara; Caitlin Smith {Caitlin Smith Dblpbeaxcgii}
+Encoder-decoder models for latent phonological representations of words | Cassandra L. Jacobs {Cassandra L. Jacobs Dblpcbgxeccc}; Frédéric Mailhot {Frédéric Mailhot Dblpcadxgfjc}
+Action-Sensitive Phonological Dependencies | Yiding Hao {Yiding Hao Dblpcafxjace}; Dustin Bowers {Dustin Bowers Dblpcedxcifj}
+The SIGMORPHON 2019 Shared Task: Morphological Analysis in Context and Cross-Lingual Transfer for Inflection | Arya D. McCarthy {Arya D. McCarthy Dblpcbjxfhbc}; Ekaterina Vylomova {Ekaterina Vylomova Dblpbfdxffgi}; Shijie Wu {Shijie Wu Dblpccfxhicc}; Chaitanya Malaviya {Chaitanya Malaviya Dblpbjexdagb}; Lawrence Wolf-Sonkin {Lawrence Wolf-Sonkin Dblpcccxbidh}; Garrett Nicolai {Garrett Nicolai Dblpfbxfegb}; Christo Kirov {Christo Kirov Dblpddxbbafj}; Miikka Silfverberg {Miikka Silfverberg Dblpjjxghbk}; Sabrina J. Mielke {Sabrina J. Mielke Dblpcbixfhjh}; Jeffrey Heinz {Jeffrey Heinz Dblpegxfchj}; Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}; Mans Hulden {Mans Hulden Dblpgjxbgcf}
+@session Organizers |
+@talk Organizing committee | Garrett Nicolai {Garrett Nicolai Dblpfbxfegb} [organizer]; Ryan Cotterell {Ryan Cotterell Dblpbegxedgb} [organizer]

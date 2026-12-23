@@ -1,0 +1,14 @@
+# All EventStory workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2015, dates: "July 26-31, 2015", place: "Beijing, China", web: "https://aclanthology.org/volumes/W15-45/", program: "newsstory2015.txt", checked: true, host: acl}
+- {n: 2, year: 2017, dates: "July 30 - August 4, 2017", place: "Vancouver, Canada", web: "https://aclanthology.org/volumes/W17-27/", program: "newsstory2017.txt", checked: true, host: acl}

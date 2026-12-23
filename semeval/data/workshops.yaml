@@ -1,0 +1,21 @@
+# All SemEval workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2001, dates: "July 6-11, 2001", place: "Toulouse, France", web: "https://aclanthology.org/volumes/S01-1/", program: "semeval2001.txt", checked: true, host: acl}
+- {n: 2, year: 2004, dates: "July 21-26, 2004", place: "Barcelona, Spain", web: "https://aclanthology.org/volumes/W04-8/", program: "semeval2004.txt", checked: true, host: acl}
+- {n: 3, year: 2007, dates: "June 23-30, 2007", place: "Prague, Czech Republic", web: "https://aclanthology.org/volumes/S07-1/", program: "semeval2007.txt", checked: true, host: acl}
+- {n: 4, year: 2010, dates: "July 11-16, 2010", place: "Uppsala, Sweden", web: "https://aclanthology.org/volumes/S10-1/", program: "semeval2010.txt", checked: true, host: acl}
+- {n: 5, year: 2017, dates: "July 30 - August 4, 2017", place: "Vancouver, Canada", web: "https://aclanthology.org/volumes/S17-2/", program: "semeval2017.txt", checked: true, host: acl}
+- {n: 6, year: 2021, dates: "August 1-6, 2021", place: "online", web: "https://aclanthology.org/volumes/2021.semeval-1/", program: "semeval2021.txt", checked: true, host: acl}
+- {n: 7, year: 2023, dates: "July 9-14, 2023", place: "Toronto, Canada", web: "https://aclanthology.org/volumes/2023.semeval-1/", program: "semeval2023.txt", checked: true, host: acl}
+- {n: 8, year: 2025, dates: "July 27 - August 1, 2025", place: "Vienna, Austria", web: "https://aclanthology.org/volumes/2025.semeval-1/", program: "semeval2025.txt", checked: true, host: acl}
+- {n: 9, year: 2026, dates: "July 2-7, 2026", place: "San Diego, CA, USA", web: "https://aclanthology.org/volumes/2026.semeval-1/", program: "semeval2026.txt", checked: true, host: acl}

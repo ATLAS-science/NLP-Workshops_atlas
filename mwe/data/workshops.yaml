@@ -1,0 +1,21 @@
+# All MWE workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2003, dates: "July 7-12, 2003", place: "Sapporo, Japan", web: "https://aclanthology.org/volumes/W03-18/", program: "mwe2003.txt", checked: true, host: acl}
+- {n: 2, year: 2004, dates: "July 21-26, 2004", place: "Barcelona, Spain", web: "https://aclanthology.org/volumes/W04-4/", program: "mwe2004.txt", checked: true, host: acl}
+- {n: 3, year: 2006, dates: "July 17-21, 2006", place: "Sydney, Australia", web: "https://aclanthology.org/volumes/W06-12/", program: "mwe2006.txt", checked: true, host: acl}
+- {n: 4, year: 2007, dates: "June 23-30, 2007", place: "Prague, Czech Republic", web: "https://aclanthology.org/volumes/W07-11/", program: "mwe2007.txt", checked: true, host: acl}
+- {n: 5, year: 2009, dates: "August 2-7, 2009", place: "Singapore", web: "https://aclanthology.org/volumes/W09-29/", program: "mwe2009.txt", checked: true, host: acl}
+- {n: 6, year: 2011, dates: "June 19-24, 2011", place: "Portland, OR, USA", web: "https://aclanthology.org/volumes/W11-8/", program: "mwe2011.txt", checked: true, host: acl}
+- {n: 7, year: 2016, dates: "August 7-12, 2016", place: "Berlin, Germany", web: "https://aclanthology.org/volumes/W16-18/", program: "mwe2016.txt", checked: true, host: acl}
+- {n: 8, year: 2019, dates: "July 28 - August 2, 2019", place: "Florence, Italy", web: "https://aclanthology.org/volumes/W19-51/", program: "mwe2019.txt", checked: true, host: acl}
+- {n: 9, year: 2021, dates: "August 1-6, 2021", place: "online", web: "https://aclanthology.org/volumes/2021.mwe-1/", program: "mwe2021.txt", checked: true, host: acl}

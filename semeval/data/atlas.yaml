@@ -1,0 +1,24 @@
+# Settings of the SemEval atlas. It has no repository of its own: it lives in
+# the folder semeval/ of the atlas of natural language processing workshops, and its page is docs/semeval/
+# (build: ATLAS_SUB=semeval). Made by tools/import_workshops.py.
+id: semeval
+short: "SemEval (Senseval)"
+name: "International Workshop on Semantic Evaluation"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NLP-Workshops_atlas
+site: https://atlas-science.github.io/NLP-Workshops_atlas/semeval/
+intro: >-
+  Every circle is a person who took part in SemEval (International Workshop on Semantic Evaluation).
+  It is about a yearly contest of programs that understand the meaning of words and texts.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2001, 2004, 2007, 2010, 2017, 2021, 2023, 2025-2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 2004 (the ACL Anthology does not name them), and the workshops held with other conferences than ACL.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

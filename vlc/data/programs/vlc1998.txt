@@ -1,0 +1,31 @@
+# VLC 1998, held with ACL 1998
+# source: https://aclanthology.org/volumes/W98-11/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Bayesian Stratified Sampling to Assess Corpus Utility | Judith Hochberg {Judith Hochberg Dblpiaxgbgb}; Clint Scovel {Clint Scovel Dblpcfxcjdf}; Timothy Thomas {Timothy Thomas Dblpecxhaci}; Sam Hall {Sam Hall Dblpcjxchdj}
+Encoding Linguistic Corpora | Nancy Ide {Nancy Ide Dblpixnancyide}
+Using a Probabilistic Translation Model for Cross-Language Information Retrieval | Jian-Yun Nie {Jian-Yun Nie Dblpnxjianyunnie}; Pierre Isabelle {Pierre Isabelle Dblphdxeach}; George Foster {George Foster Dblpacxbhbc}
+Using Suffix Arrays to Compute Term Frequency and Document Frequency for All Substrings in a Corpus | Mikio Yamamoto {Mikio Yamamoto Dblpdbxgefb}; Kenneth W. Church {Kenneth Church Dblpcxkennethwardchurch}
+Semantic Tagging using a Probabilistic Context Free Grammar | Michael Collins {Michael Collins Dblpcjxbdeayb}; Scott Miller {Scott Miller Dblpbixbjif}
+An Empirical Approach to Conceptual Case Frame Acquisition | Ellen Riloff {Ellen Riloff Dblprxeriloff}; Mark Schmelzenbach {Mark Schmelzenbach Dblpcbdxeegi}
+Semantic Lexicon Acquisition for Learning Natural Language Interfaces | Cynthia A. Thompson {Cynthia A. Thompson Dblpchxcahb}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+The Effect of Topological Structure on Hierarchical Text Categorization | Stephen D’Alessio {Stephen D’Alessio Dblpccxfgif}; Keitha Murray {Keitha Murray Dblphixffja}; Robert Schiaffino {Robert Schiaffino Dblpccxecej}; Aaron Kershenbaum {Aaron Kershenbaum Dblpgdxgaah}
+Refining the Automatic Identification of Conceptual Relations in Large-scale Corpora | Alex Collier {Alex Collier Dblphbxeadb}; Mike Pacey {Mike Pacey Dblpcbdxeeid}; Antoinette Renouf {Antoinette Renouf Dblpbbxfbja}
+Generalized unknown morpheme guessing for hybrid POS tagging of Korean | Jeongwon Cha {Jeongwon Cha Dblpjexgidg}; Geunbae Lee {Geunbae Lee Dblplxgglee}; Jong-Hyeok Lee {Jong-Hyeok Lee Dblpefxid}
+Language Identification With Confidence Limits | David Elworthy {David Elworthy Dblpcgxefhb}
+Aligning tagged bitexts | Raquel Martinez {Raquel Martinez Dblpidxdgedyb}; Joseba Abaitua {Joseba Abaitua Dblpifxdfgi}; Arantza Casillas {Arantza Casillas Dblpecxgfgd}
+Towards Unsupervised Extraction of Verb Paradigms from Large Corpora | Cornelia H. Parkes {Cornelia H. Parkes Dblpcbdxegaf}; Alexander M. Malek {Alexander M. Malek Dblpcbdxeibd}; Mitchell P. Marcus {Mitch Marcus Dblpijxciab}
+Can Subcategorisation Probabilities Help a Statistical Parser | John Carroll {John Carroll Dblpcxjohnacarroll}; Guido Minnen {Guido Minnen Dblpcjxehc}; Ted Briscoe {Ted Briscoe Dblpagxgccc}
+Edge-Based Best-First Chart Parsing | Eugene Charniak {Eugene Charniak Dblpcxecharniak}; Sharon Goldwater {Sharon Goldwater Dblphfxfhjj}; Mark Johnson {Mark Johnson Dblphfxggdcyb}
+What grammars tell us about corpora: the case of reduced relative clauses | Paola Merlo {Paola Merlo Dblpjexcjah}; Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}
+A Maximum-Entropy Partial Parser for Unrestricted Text | Wojciech Skut {Wojciech Skut Dblphexebba}; Thorsten Brants {Thorsten Brants Dblpcjxbhgf}
+Exploiting Diverse Knowledge Sources via Maximum Entropy in Named Entity Recognition | Andrew Borthwick {Andrew Borthwick Dblpjixbjjh}; John Sterling {John Sterling Dblpefxdifj}; Eugene Agichtein {Eugene Agichtein Dblpcgxbbif}; Ralph Grishman {Ralph Grishman Dblpdcxdbhf}
+A Statistical Approach to Anaphora Resolution | Niyu Ge {Niyu Ge Dblpdgxfjea}; John Hale {John Hale Dblphgxcabh}; Eugene Charniak {Eugene Charniak Dblpcxecharniak}
+A Decision Tree Method for Finding and Classifying Names in Japanese Texts | Satoshi Sekine {Satoshi Sekine Dblpbaxbgd}; Ralph Grishman {Ralph Grishman Dblpdcxdbhf}; Hiroyuki Shinnou {Hiroyuki Shinnou Dblpbhxggeg}
+POS Tagging versus Classes in Language Modeling | Peter A. Heeman {Peter A. Heeman Dblpbixdjag}
+Automatic Acquisition of Phrase Grammars for Stochastic Language Modeling | Giuseppe Riccardi {Giuseppe Riccardi Dblpchxbdbd}; Srinivas Bangalore {Srinivas Bangalore Dblpjexdfga}
+Linear Segmentation and Segment Significance | Min-Yen Kan {Min-Yen Kan Dblpkxminyenkan}; Judith L. Klavans {Judith L. Klavans Dblpkxjudithklavans}; Kathleen R. McKeown {Kathleen R. McKeown Dblpmxkathleenmckeown}
+Improving summarization through rhetorical parsing tuning | Daniel Marcu {Daniel Marcu Dblpafxfdcg}
+Discourse Parsing: A Decision Tree Approach | Tadashi Nomoto {Tadashi Nomoto Dblpifxcaia}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Mapping Collocational Properties into Machine Learning Features | Janyce M. Wiebe {Janyce M. Wiebe Dblpbgxeaab}; Kenneth J. McKeever {Kenneth J. McKeever Dblpbgxbeja}; Rebecca F. Bruce {Rebecca F. Bruce Dblpccxdihc}
+@session Organizers |
+@talk Organizing committee | Eugene Charniak {Eugene Charniak Dblpcxecharniak} [organizer]

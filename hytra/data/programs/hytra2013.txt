@@ -1,0 +1,23 @@
+# HyTra 2013, held with ACL 2013
+# source: https://aclanthology.org/volumes/W13-28/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Workshop on Hybrid Approaches to Translation: Overview and Developments | Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}; Rafael Banchs {Rafael E. Banchs Dblpdaxcfaa}; Reinhard Rapp {Reinhard Rapp Dblpbdxccgh}; Patrik Lambert {Patrik Lambert Dblpejxbgbb}; Kurt Eberle {Kurt Eberle Dblpjixbbea}; Bogdan Babych {Bogdan Babych Dblpggxgjea}
+Statistical MT Systems Revisited: How much Hybridity do they have? | Hermann Ney {Hermann Ney Dblpnxhermannney}
+Hybrid Selection of Language Model Training Data Using Linguistic Information and Perplexity | Antonio Toral {Antonio Toral Dblpfhxfadh}
+Machine Learning Disambiguation of Quechua Verb Morphology | Annette Rios Gonzales {Annette Rios Gonzales Dblpbcgxihcb}; Anne Göhring {Anne Göhring Dblpcjxfgjf}
+Improvements to Syntax-based Machine Translation using Ensemble Dependency Parsers | Nathan Green {Nathan Green Dblpfgxdjce}; Zdeněk Žabokrtský {Zdeněk Žabokrtský Dblpifxcgih}
+Using unlabeled dependency parsing for pre-reordering for Chinese-to-Japanese statistical machine translation | Dan Han {Dan Han Dblpafxfbh}; Pascual Martínez-Gómez {Pascual Martínez-Gómez Dblpbjxjbcf}; Yusuke Miyao {Yusuke Miyao Dblpdexegh}; Katsuhito Sudoh {Katsuhito Sudoh Dblpggxcdia}; Masaaki Nagata {Masaaki Nagata Dblpbgxdfca}
+Reordering rules for English-Hindi SMT | Raj Nath Patel {Raj Nath Patel Dblpbifxffgd}; Rohit Gupta {Rohit Gupta Dblpehxddea}; Prakash B. Pimpale {Prakash B. Pimpale Dblpbifxgfad}; Sasikumar M {Sasikumar M Dblpcexbhbiyb}
+English to Hungarian Morpheme-based Statistical Machine Translation System with Reordering Rules | László Laki {László Laki Dblpbdaxhjdc}; Attila Novák {Attila Novák Dblpbbgxacda}; Borbála Siklósi {Borbála Siklósi Dblpbdaxhihh}
+Controlled Ascent: Imbuing Statistical MT with Linguistic Knowledge | William Lewis {William Lewis Dblpigxecei}; Chris Quirk {Chris Quirk Dblpgdxhbid}
+Unsupervised Transduction Grammar Induction via Minimum Description Length | Markus Saers {Markus Saers Dblpdixibfb}; Karteek Addanki {Karteek Addanki Dblpdfxbagej}; Dekai Wu {Dekai Wu Dblpgixdeif}
+Integrating morpho-syntactic features in English-Arabic statistical machine translation | Ines Turki Khemakhem {Ines Turki Khemakhem Dblpbedxgjge}; Salma Jamoussi {Salma Jamoussi Dblpbixibi}; Abdelmajid Ben Hamadou {Abdelmajid Ben Hamadou Dblpbixfhji}
+Experiments with POS-based restructuring and alignment-based reordering for statistical machine translation | Shuo Li {Shuo Li Dblpejxfjf}; Derek F. Wong {Derek F. Wong Dblpbcdxafdd}; Lidia S. Chao {Lidia S. Chao Dblpbcdxagbc}
+Building bilingual lexicon to create Dialect Tunisian corpora and adapt language model | Rahma Boujelbane {Rahma Boujelbane Dblpbegxedaj}; Mariem Ellouze khemekhem {Mariem Ellouze khemekhem Dblphjxeiba}; Siwar BenAyed {Siwar BenAyed Dblpbifxgfcc}; Lamia Hadrich Belguith {Lamia Hadrich Belguith Dblpfjxbgic}
+A Hybrid Word Alignment Model for Phrase-Based Statistical Machine Translation | Santanu Pal {Santanu Pal Dblpfaxiecg}; Sudip Naskar {Sudip Naskar Dblpbexjih}; Sivaji Bandyopadhyay {Sivaji Bandyopadhyay Dblpaexcijh}
+Lexical Selection for Hybrid MT with Sequence Labeling | Alex Rudnick {Alex Rudnick Dblpfhxgie}; Michael Gasser {Michael Gasser Dblpjexejji}
+Two Approaches to Correcting Homophone Confusions in a Hybrid Machine Translation System | Pierrette Bouillon {Pierrette Bouillon Dblpjixgfcb}; Johanna Gerlach {Johanna Gerlach Dblpiaxibfe}; Ulrich Germann {Ulrich Germann Dblphixecj}; Barry Haddow {Barry Haddow Dblpbcxfjbf}; Manny Rayner {Manny Rayner Dblpaaxbghf}
+Uses of Monolingual In-Domain Corpora for Cross-Domain Adaptation with Hybrid MT Approaches | An-Chang Hsieh {An-Chang Hsieh Dblpbifxgfaj}; Hen-Hsen Huang {Hen-Hsen Huang Dblpcdxbaeij}; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda}
+Language-independent hybrid MT with PRESEMT | George Tambouratzis {George Tambouratzis Dblpgexchge}; Sokratis Sofianopoulos {Sokratis Sofianopoulos Dblpdbxjeg}; Marina Vassiliou {Marina Vassiliou Dblpbbxfbah}
+@session Organizers |
+@talk Organizing committee | Marta Ruiz Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid} [organizer]; Reinhard Rapp {Reinhard Rapp Dblpbdxccgh} [organizer]; Patrik Lambert {Patrik Lambert Dblpejxbgbb} [organizer]; Kurt Eberle {Kurt Eberle Dblpjixbbea} [organizer]; Rafael E. Banchs {Rafael E. Banchs Dblpdaxcfaa} [organizer]; Bogdan Babych {Bogdan Babych Dblpggxgjea} [organizer]

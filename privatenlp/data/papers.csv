@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Noisy Neighbors: Efficient membership inference attacks against LLMs,Filippo Galli; Luca Melis; Tommaso Cucinotta,,,privatenlp2024.txt
+1,2024,paper,Don’t forget private retrieval: distributed private similarity search for large language models,Guy Zyskind; Tobin South; Alex Pentland,,,privatenlp2024.txt
+1,2024,paper,Characterizing Stereotypical Bias from Privacy-preserving Pre-Training,Stefan Arnold; Rene Gröbner; Annika Schreiner,,,privatenlp2024.txt
+1,2024,paper,Protecting Privacy in Classifiers by Token Manipulation,Re’em Harel; Yair Elboher; Yuval Pinter,,,privatenlp2024.txt
+1,2024,paper,A Collocation-based Method for Addressing Challenges in Word-level Metric Differential Privacy,Stephen Meisenbacher; Maulik Chevli; Florian Matthes,,,privatenlp2024.txt
+1,2024,paper,Preset-Voice Matching for Privacy Regulated Speech-to-Speech Translation Systems,Daniel Platnick; Bishoy Abdelnour; Eamon Earl; Rahul Kumar; Zahra Rezaei; Thomas Tsangaris; Faraj Lagum,,,privatenlp2024.txt
+1,2024,paper,PII-Compass: Guiding LLM training data extraction prompts towards the target PII via grounding,Krishna Kanth Nakka; Ahmed Frikha; Ricardo Mendes; Xue Jiang; Xuebing Zhou,,,privatenlp2024.txt
+1,2024,paper,Unlocking the Potential of Large Language Models for Clinical Text Anonymization: A Comparative Study,David Pissarra; Isabel Curioso; João Alveira; Duarte Pereira; Bruno Ribeiro; Tomás Souper; Vasco Gomes; André Carreiro; Vitor Rolla,,,privatenlp2024.txt
+1,2024,paper,Anonymization Through Substitution: Words vs Sentences,Vasco Alves; Vitor Rolla; João Alveira; David Pissarra; Duarte Pereira; Isabel Curioso; André Carreiro; Henrique Lopes Cardoso,,,privatenlp2024.txt
+1,2024,paper,PocketLLM: Enabling On-Device Fine-Tuning for Personalized LLMs,Dan Peng; Zhihui Fu; Jun Wang,,,privatenlp2024.txt
+1,2024,paper,Smart Lexical Search for Label Flipping Adversial Attack,Alberto Gutiérrez-Megías; Salud María Jiménez-Zafra; L. Alfonso Ureña; Eugenio Martínez-Cámara,,,privatenlp2024.txt
+1,2024,paper,Can LLMs get help from other LLMs without revealing private information?,Florian Hartmann; Duc-Hieu Tran; Peter Kairouz; Victor Cărbune; Blaise Aguera Y Arcas,,,privatenlp2024.txt
+1,2024,paper,Cloaked Classifiers: Pseudonymization Strategies on Sensitive Classification Tasks,Arij Riabi; Menel Mahamdi; Virginie Mouilleron; Djamé Seddah,,,privatenlp2024.txt
+1,2024,paper,Improving Authorship Privacy: Adaptive Obfuscation with the Dynamic Selection of Techniques,Hemanth Kandula; Damianos Karakos; Haoling Qiu; Brian Ulicny,,,privatenlp2024.txt
+1,2024,paper,Deconstructing Classifiers: Towards A Data Reconstruction Attack Against Text Classification Models,Adel Elmahdy; Ahmed Salem,,,privatenlp2024.txt
+1,2024,paper,PrivaT5: A Generative Language Model for Privacy Policies,Mohammad Zoubi; Santosh T.Y.S.S; Edgar Rosas; Matthias Grabmair,,,privatenlp2024.txt
+1,2024,paper,Reinforcement Learning-Driven LLM Agent for Automated Attacks on LLMs,Xiangwen Wang; Jie Peng; Kaidi Xu; Huaxiu Yao; Tianlong Chen,,,privatenlp2024.txt
+1,2024,paper,A Privacy-preserving Approach to Ingest Knowledge from Proprietary Web-based to Locally Run Models for Medical Progress Note Generation,Sarvesh Soni; Dina Demner-Fushman,,,privatenlp2024.txt
+1,2024,session,Organizers,,,,privatenlp2024.txt
+1,2024,talk,Organizing committee,Ivan Habernal (organizer); Sepideh Ghanavati (organizer); Abhilasha Ravichander (organizer); Vijayanta Jain (organizer); Patricia Thaine (organizer); Timour Igamberdiev (organizer); Niloofar Mireshghallah (organizer); Oluwaseyi Feyisetan (organizer),Organizers,,privatenlp2024.txt
+2,2026,paper,From Conventional Web Privacy to Agentic Disclosure: How Tool Schemas May Invite LLM Oversharing,Shahriar Shayesteh; Shomir Wilson,,,privatenlp2026.txt
+2,2026,paper,The Challenge of Identifying the Origin of Black-Box Large Language Models,Ziqing Yang; Yixin Wu; Yun Shen; Wei Dai; Michael Backes; Yang Zhang,,,privatenlp2026.txt
+2,2026,paper,SecureLLM: Using Inference-time Compositionality to Build Secure Language Models,Abdulrahman Alabdulkareem; Christian Michael Arnold; Yerim Lee; Pieter M Feenstra; Conner Arnold; Boris Katz; Andrei Barbu; Brian Cheung,,,privatenlp2026.txt
+2,2026,paper,STAMP-R: Stylometric Text Anonymization with Memory-guided Policy Rewriting,Zhan Shi; Yefeng Yuan; Liang Cheng; Yuhong Liu,,,privatenlp2026.txt
+2,2026,paper,Loss Masking Under the Hood: Backdoor Concealment and Private Data Memorization in LLMs,Tagore Rao Kosireddy; Evan Lucas,,,privatenlp2026.txt
+2,2026,paper,Prompt Stylometry for On-Device Affect-Adaptive AI: A Feasibility Study in Linguistic Signal Detection and Response Steering,Debmalya Pal,,,privatenlp2026.txt
+2,2026,paper,Differentially-Private Text Rewriting reshapes Linguistic Style,Stefan Arnold,,,privatenlp2026.txt
+2,2026,paper,Linguistic Identity Leakage: When Language Reveals Identity in Anonymized Text,Wajdi Zaghouani,,,privatenlp2026.txt
+2,2026,paper,A Systematic Exploration of Text Decomposition and Budget Distribution in Differentially Private Text Obfuscation,Stephen Meisenbacher; Angelo Kleinert; Florian Matthes,,,privatenlp2026.txt
+2,2026,paper,Safer Reasoning Traces: Measuring and Mitigating Chain-of-Thought Leakage in LLMs,Patrick Ahrend; Tobias Eder; Xiyang Yang; Zhiyi Pan; Georg Groh,,,privatenlp2026.txt
+2,2026,session,Organizers,,,,privatenlp2026.txt
+2,2026,talk,Organizing committee,Ivan Habernal (organizer); Sepideh Ghanavati (organizer); Sara Haghighi (organizer); Krithika Ramesh (organizer); Timour Igamberdiev (organizer); Shomir Wilson (organizer),Organizers,,privatenlp2026.txt

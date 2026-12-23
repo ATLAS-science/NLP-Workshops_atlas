@@ -1,0 +1,35 @@
+# RepL4NLP 2016, held with ACL 2016
+# source: https://aclanthology.org/volumes/W16-16/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Explaining Predictions of Non-Linear Classifiers in NLP | Leila Arras {Leila Arras Dblpbicxcabb}; Franziska Horn {Franziska Horn Dblpbicxcedd}; Grégoire Montavon {Grégoire Montavon Dblpjgxbaefc}; Klaus-Robert Müller {Klaus-Robert Müller Dblpmxkrmuller}; Wojciech Samek {Wojciech Samek Dblphjxjhdg}
+Joint Learning of Sentence Embeddings for Relevance and Entailment | Petr Baudiš {Petr Baudiš Dblpbbhxcfig}; Silvestr Stanko {Silvestr Stanko Dblpbiaxfjfj}; Jan Šedivý {Jan Šedivý Dblpbixgghi}
+A Joint Model for Word Embedding and Word Morphology | Kris Cao {Kris Cao Dblpbicxbjjg}; Marek Rei {Marek Rei Dblpbdgxjcdd}
+On the Compositionality and Semantic Interpretation of English Noun Compounds | Corina Dima {Corina Dima Dblpffxheja}
+Functional Distributional Semantics | Guy Emerson {Guy Emerson Dblpbicxcaab}; Ann Copestake {Ann Copestake Dblphdxfiab}
+Assisting Discussion Forum Users using Deep Recurrent Neural Networks | Jacob Hagstedt P Suorra {Jacob Hagstedt P Suorra Dblpcbcxgbbd}; Olof Mogren {Olof Mogren Dblpedxched}
+Adjusting Word Embeddings with Semantic Intensity Orders | Joo-Kyung Kim {Joo-Kyung Kim Dblpfgxffdf}; Marie-Catherine de Marneffe {Marie-Catherine de Marneffe Dblpdgxgfhi}; Eric Fosler-Lussier {Eric Fosler-Lussier Dblpiaxgdcg}
+Towards Abstraction from Extraction: Multiple Timescale Gated Recurrent Unit for Summarization | Minsoo Kim {Minsoo Kim Dblphixggb}; Dennis Singh Moirangthem {Dennis Singh Moirangthem Dblpbidxgcge}; Minho Lee {Minho Lee Dblpjjxcagjyb}
+An Empirical Evaluation of doc2vec with Practical Insights into Document Embedding Generation | Jey Han Lau {Jey Han Lau Dblpdcxjabe}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}
+Quantifying the Vanishing Gradient and Long Distance Dependency Problem in Recursive Neural Networks and Recursive LSTMs | Phong Le {Phong Le Dblphaxiad}; Willem Zuidema {Willem Zuidema Dblpghxbabg}
+LSTM-Based Mixture-of-Experts for Knowledge-Aware Dialogues | Phong Le {Phong Le Dblphaxiad}; Marc Dymetman {Marc Dymetman Dblphexbccb}; Jean-Michel Renders {Jean-Michel Renders Dblpjfxfdag}
+Mapping Unseen Words to Task-Trained Embedding Spaces | Pranava Swaroop Madhyastha {Pranava Swaroop Madhyastha Dblpbfbxifab}; Mohit Bansal {Mohit Bansal Dblpdcxfced}; Kevin Gimpel {Kevin Gimpel Dblpehxbcfc}; Karen Livescu {Karen Livescu Dblpfbxcege}
+Multilingual Modal Sense Classification using a Convolutional Neural Network | Ana Marasović {Ana Marasović Dblpbifxajfa}; Anette Frank {Anette Frank Dblpicxgfhc}
+Towards cross-lingual distributed representations without parallel text trained with adversarial autoencoders | Antonio Valerio Miceli Barone {Antonio Valerio Miceli Barone Dblpbggxbhbg}
+Decomposing Bilexical Dependencies into Semantic and Syntactic Vectors | Jeff Mitchell {Jeff Mitchell Dblpcixibgayb}
+Learning Semantic Relatedness in Community Question Answering Using Neural Models | Henry Nassif {Henry Nassif Dblpcbcxgahf}; Mitra Mohtarami {Mitra Mohtarami Dblphhxheaf}; James Glass {James Glass Dblpdhxgfia}
+Learning Text Similarity with Siamese Recurrent Networks | Paul Neculoiu {Paul Neculoiu Dblpcbcxgahe}; Maarten Versteegh {Maarten Versteegh Dblpigxjccj}; Mihai Rotaru {Mihai Rotaru Dblpjbxcaac}
+A Two-stage Approach for Extending Event Detection to New Types via Neural Networks | Thien Huu Nguyen {Thien Huu Nguyen Dblpbhxjeah}; Lisheng Fu {Lisheng Fu Dblpbfexibgb}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}; Ralph Grishman {Ralph Grishman Dblpdcxdbhf}
+Parameterized context windows in Random Indexing | Tobias Norlund {Tobias Norlund Dblpcbcxgaje}; David Nilsson {David Nilsson Dblpggxjcai}; Magnus Sahlgren {Magnus Sahlgren Dblphgxdgbh}
+Making Sense of Word Embeddings | Maria Pelevina {Maria Pelevina Dblpbfbxfcbh}; Nikolay Arefiev {Nikolay Arefiev Dblpbjfxbaia}; Chris Biemann {Chris Biemann Dblpcaxgbaa}; Alexander Panchenko {Alexander Panchenko Dblpgaxjbgc}
+Pair Distance Distribution: A Model of Semantic Representation | Yonatan Ramni {Yonatan Ramni Dblpcbcxgbbf}; Oded Maimon {Oded Maimon Dblpmxodedmaimon}; Evgeni Khmelnitsky {Evgeni Khmelnitsky Dblpcjxejab}
+Measuring Semantic Similarity of Words Using Concept Networks | Gábor Recski {Gábor Recski Dblpbcgxiadh}; Eszter Iklódi {Eszter Iklódi Dblpcbcxgahj}; Katalin Pajkossy {Katalin Pajkossy Dblpbiexijjd}; András Kornai {András Kornai Dblpjjxbagg}
+Using Embedding Masks for Word Categorization | Stefan Ruseti {Stefan Ruseti Dblpbbixdgce}; Traian Rebedea {Traian Rebedea Dblpbgxifg}; Stefan Trausan-Matu {Stefan Trausan-Matu Dblpihxfche}
+Sparsifying Word Representations for Deep Unordered Sentence Modeling | Prasanna Sattigeri {Prasanna Sattigeri Dblpaaxheci}; Jayaraman J. Thiagarajan {Jayaraman J. Thiagarajan Dblpbgxhiad}
+Why “Blow Out”? A Structural Analysis of the Movie Dialog Dataset | Richard Searle {Richard Searle Dblpbhcxajdc}; Megan Bingham-Walker {Megan Bingham-Walker Dblpbhcxbche}
+Learning Word Importance with the Neural Bag-of-Words Model | Imran Sheikh {Imran Sheikh Dblpbhcxafba}; Irina Illina {Irina Illina Dblpfhxcbfc}; Dominique Fohr {Dominique Fohr Dblpfixgaaa}; Georges Linarès {Georges Linarès Dblpgaxdgei}
+A Vector Model for Type-Theoretical Semantics | Konstantin Sokolov {Konstantin Sokolov Dblpbffxhjig}
+Towards Generalizable Sentence Embeddings | Eleni Triantafillou {Eleni Triantafillou Dblpbidxieda}; Jamie Ryan Kiros {Jamie Kiros Dblpcccxjejf}; Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}; Richard Zemel {Richard Zemel Dblpbgxgdgg}
+Domain Adaptation for Neural Networks by Parameter Augmentation | Yusuke Watanabe {Yusuke Watanabe Dblphaxghie}; Kazuma Hashimoto {Kazuma Hashimoto Dblphgxcgfd}; Yoshimasa Tsuruoka {Yoshimasa Tsuruoka Dblpbixdhih}
+Neural Associative Memory for Dual-Sequence Modeling | Dirk Weissenborn {Dirk Weissenborn Dblpbdexjajf}
+@session Organizers |
+@talk Organizing committee | Phil Blunsom {Phil Blunsom Dblpjgxehaf} [organizer]; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg} [organizer]; Shay Cohen {Shay Cohen Dblpaexfgcj} [organizer]; Edward Grefenstette {Edward Grefenstette Dblpijxjafi} [organizer]; Karl Moritz Hermann {Karl Moritz Hermann Dblpbchxacci} [organizer]; Laura Rimell {Laura Rimell Dblpcjxcaag} [organizer]; Jason Weston {Jason Weston Dblpcjxgjhh} [organizer]; Scott Wen-tau Yih {Scott Wen-tau Yih Dblpahxhbcj} [organizer]

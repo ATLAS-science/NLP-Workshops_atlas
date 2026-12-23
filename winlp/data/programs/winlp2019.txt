@@ -1,0 +1,61 @@
+# WiNLP 2019, held with ACL 2019
+# source: https://aclanthology.org/volumes/W19-36/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Development of a General Purpose Sentiment Lexicon for Igbo Language | Emeka Ogbuju {Emeka Ogbuju Dblpcgexaacj}; Moses Onyesolu {Moses Onyesolu Dblpcgdxjjeh}
+Towards a Resource Grammar for Runyankore and Rukiga | David Bamutura {David Bamutura Dblpcggxajji}; Peter Ljunglöf {Peter Ljunglöf Dblpdgxgab}
+Speech Recognition for Tigrinya language Using Deep Neural Network Approach | Hafte Abera {Hafte Abera Dblpbjaxeaeb}; Sebsibe H/mariam {Sebsibe H/mariam Dblpbecxhcfa}
+Knowledge-Based Word Sense Disambiguation with Distributional Semantic Expansion | Hossein Rouhizadeh {Hossein Rouhizadeh Dblpcghxiiee}; Mehrnoush Shamsfard {Mehrnoush Shamsfard Dblpbjxcieb}; Masoud Rouhizadeh {Masoud Rouhizadeh Dblpggxbabai}
+AspeRa: Aspect-Based Rating Prediction Based on User Reviews | Elena Tutubalina {Elena Tutubalina Dblpbfdxfffe}; Valentin Malykh {Valentin Malykh Dblpbigxgfaf}; Sergey Nikolenko {Sergey Nikolenko Dblpfaxbiha}; Anton Alekseev {Anton Alekseev Dblpbjdxacieyb}; Ilya Shenbin {Ilya Shenbin Dblpcdexifcj}
+Recognizing Arrow Of Time In The Short Stories | Fahimeh Hosseini {Fahimeh Hosseini Dblpcdixabea}; Hosein Fooladi {Hosein Fooladi Dblpcdixacaa}; Mohammad Reza Samsami {Mohammad Reza Samsami Dblpcdixacfi}
+Amharic Word Sequence Prediction | Nuniyat Kifle {Nuniyat Kifle Dblpcghxijcc}
+A Framework for Relation Extraction Across Multiple Datasets in Multiple Domains | Geeticka Chauhan {Geeticka Chauhan Dblpccaxaihe}; Matthew McDermott {Matthew McDermott Dblpcbixgjie}; Peter Szolovits {Peter Szolovits Dblpbbxgaed}
+Learning and Understanding Different Categories of Sexism Using Convolutional Neural Network’s Filters | Sima Sharifirad {Sima Sharifirad Dblpbjjxfeeb}; Alon Jacovi {Alon Jacovi Dblpcbixfjaa}
+Modeling Five Sentence Quality Representations by Finding Latent Spaces Produced with Deep Long Short-Memory Models | Pablo Rivas {Pablo Rivas Dblpihxific}
+English-Ethiopian Languages Statistical Machine Translation | Solomon Teferra Abate {Solomon Teferra Abate Dblpjdxjcei}; Michael Melese {Michael Melese Dblpbiexigfj}; Martha Yifiru Tachbelie {Martha Yifiru Tachbelie Dblpcbxjdfi}; Million Meshesha {Million Meshesha Dblpifxdcec}; Solomon Atinafu {Solomon Atinafu Dblpccexfjhd}; Wondwossen Mulugeta {Wondwossen Mulugeta Dblpbchxabci}; Yaregal Assabie {Yaregal Assabie Dblpecxhcb}; Hafte Abera {Hafte Abera Dblpbjaxeaeb}; Biniyam Ephrem {Biniyam Ephrem Dblpcghxjaec}; Tewodros Gebreselassie {Tewodros Gebreselassie Dblpcgaxbifi}; Wondimagegnhue Tsegaye Tufa {Wondimagegnhue Tsegaye Tufa Dblpccexfjii}; Amanuel Lemma {Amanuel Lemma Dblpccexgace}; Tsegaye Andargie {Tsegaye Andargie Dblpccexgafe}; Seifedin Shifaw {Seifedin Shifaw Dblpccexgbch}
+An automatic discourse relation alignment experiment on TED-MDB | Sibel Ozer {Sibel Ozer Dblpccxddfj}; Deniz Zeyrek {Deniz Zeyrek Dblpbbxjhha}
+The Design and Construction of the Corpus of China English | Lixin Xia {Lixin Xia Dblpbigxdjei}; Yun Xia {Yun Xia Dblpcixhej}
+Learning Trilingual Dictionaries for Urdu – Roman Urdu – English | Moiz Rauf {Moiz Rauf Dblpcfaxjhfi}; Sebastian Padó {Sebastian Padó Dblppxsebastianpado}
+Joint Inference on Bilingual Parse Trees for PP-attachment Disambiguation | Geetanjali Rakshit {Geetanjali Rakshit Dblpacxbabjd}
+Using Attention-based Bidirectional LSTM to Identify Different Categories of Offensive Language Directed Toward Female Celebrities | Sima Sharifirad {Sima Sharifirad Dblpbjjxfeeb}; Stan Matwin {Stan Matwin Dblpmxstanmatwin}
+Sentiment Analysis Model for Opinionated Awngi Text: Case of Music Reviews | Melese Mihret {Melese Mihret Dblpcghxijge}; Muluneh Atinaf {Muluneh Atinaf Dblpbhcxhbde}
+A compositional view of questions | Maria Boritchev {Maria Boritchev Dblpcefxjegb}; Maxime Amblard {Maxime Amblard Dblpfgxijba}
+Controlling the Specificity of Clarification Question Generation | Yang Trista Cao {Yang Trista Cao Dblpcfbxiibd}; Sudha Rao {Sudha Rao Dblpbgfxahgj}; Hal Daumé III {Hal Daumé Dblphhxcifg}
+Non-Monotonic Sequential Text Generation | Kiante Brantley {Kiante Brantley Dblpcafxchga}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}; Hal Daumé {Hal Daumé Dblphhxcifg}; Sean Welleck {Sean Welleck Dblpcajxejej}
+Lipstick on a Pig: Debiasing Methods Cover up Systematic Gender Biases in Word Embeddings But do not Remove Them | Hila Gonen {Hila Gonen Dblpbghxfdbc}; Yoav Goldberg {Yoav Goldberg Dblpgixfcjg}
+How does Grammatical Gender Affect Noun Representations in Gender-Marking Languages? | Hila Gonen {Hila Gonen Dblpbghxfdbc}; Yova Kementchedjhieva {Yova Kementchedjhieva Dblpccfxhhai}; Yoav Goldberg {Yoav Goldberg Dblpgixfcjg}
+Automatic Product Categorization for Official Statistics | Andrea Roberson {Andrea Roberson Dblpcghxihdf}
+An Online Topic Modeling Framework with Topics Automatically Labeled | Jin Fenglei {Jin Fenglei Dblpceexcbhd}; Gao Cuiyun {Gao Cuiyun Dblpegxbacccyb}; Lyu Michael R. {Lyu Michael R. Dblplxmichaelrlyu}
+Construction and Alignment of Multilingual Entailment Graphs for Semantic Inference | Sabine Weber {Sabine Weber Dblpbhgxaifg}; Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+KB-NLG: From Knowledge Base to Natural Language Generation | Wen Cui {Wen Cui Dblpbcbxiehj}; Minghui Zhou {Minghui Zhou Dblpahxehdc}; Rongwen Zhao {Rongwen Zhao Dblpcbaxfdgg}; Narges Norouzi {Narges Norouzi Dblpbfhxjbah}
+Acoustic Characterization of Singaporean Children’s English: Comparisons to American and British Counterparts | Yuling Gu {Yuling Gu Dblpbjexbdeg}; Nancy Chen {Nancy Chen Dblpiexihgb}
+Rethinking Phonotactic Complexity | Tiago Pimentel {Tiago Pimentel Dblpcadxicjc}; Brian Roark {Brian Roark Dblpajxceg}; Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}
+Implementing a Multi-lingual Chatbot for Positive Reinforcement in Young Learners | Francisca Oladipo {Francisca Oladipo Dblpcghxjafa}; Abdulmalik Rufai {Abdulmalik Rufai Dblpcghxjbee}
+A Deep Learning Approach to Language-independent Gender Prediction on Twitter | Reyhaneh Hashempour {Reyhaneh Hashempour Dblpcghxiicc}
+Isolating the Effects of Modeling Recursive Structures: A Case Study in Pronunciation Prediction of Chinese Characters | Minh Nguyen {Minh Nguyen Dblpidxciddyc}; Gia H Ngo {Gia H Ngo Dblpbeixjgji}; Nancy Chen {Nancy Chen Dblpiexihgb}
+Benchmarking Neural Machine Translation for Southern African Languages | Jade Abbott {Jade Abbott Dblpbbhxjabh}; Laura Martinus {Laura Martinus Dblpcdaxebaf}
+OCR Quality and NLP Preprocessing | Margot Mieskes {Margot Mieskes Dblpejxcbhf}; Stefan Schmunk {Stefan Schmunk Dblpbihxjbdg}
+Developing a Fine-grained Corpus for a Less-resourced Language: the case of Kurdish | Roshna Abdulrahman {Roshna Abdulrahman Dblpcejxfede}; Hossein Hassani {Hossein Hassani Dblpgdxhjbhyb}; Sina Ahmadi {Sina Ahmadi Dblpcbdxbadb}
+Amharic Question Answering for Biography, Definition, and Description Questions | Tilahun Abedissa Taffa {Tilahun Abedissa Taffa Dblpcgaxbjig}; Mulugeta Libsie {Mulugeta Libsie Dblphixbee}
+Polysemous Language in Child Directed Speech | Sammy Floyd {Sammy Floyd Dblpcejxhace}; Libby Barak {Libby Barak Dblpacxibfj}; Adele Goldberg {Adele Goldberg Dblpbfhxiheb}; Casey Lew-Williams {Casey Lew-Williams Dblpbhgxbigb}
+Principled Frameworks for Evaluating Ethics in NLP Systems | Shrimai Prabhumoye {Shrimai Prabhumoye Dblpcadxibgj}; Elijah Mayfield {Elijah Mayfield Dblphbxicie}; Alan W Black {Alan W Black Dblpbxalanwblack}
+Understanding the Shades of Sexism in Popular TV Series | Nayeon Lee {Nayeon Lee Dblpcbcxgcjf}; Yejin Bang {Yejin Bang Dblpcgbxciaf}; Jamin Shin {Jamin Shin Dblpccfxfdih}; Pascale Fung {Pascale Fung Dblpcjxebih}
+Evaluating Ways of Adapting Word Similarity | Libby Barak {Libby Barak Dblpacxibfj}; Adele Goldberg {Adele Goldberg Dblpbfhxiheb}
+Exploring the Use of Lexicons to aid Deep Learning towards the Detection of Abusive Language | Anna Koufakou {Anna Koufakou Dblpegxehcg}; Jason Scott {Jason Scott Dblpcfxeife}
+Entity-level Classification of Adverse Drug Reactions: a Comparison of Neural Network Models | Ilseyar Alimova {Ilseyar Alimova Dblpcbbxegde}; Elena Tutubalina {Elena Tutubalina Dblpbfdxfffe}
+Context Effects on Human Judgments of Similarity | Libby Barak {Libby Barak Dblpacxibfj}; Noe Kong-Johnson {Noe Kong-Johnson Dblpcghxjbcf}; Adele Goldberg {Adele Goldberg Dblpbfhxiheb}
+NLP Automation to Read Radiological Reports to Detect the Stage of Cancer Among Lung Cancer Patients | Khushbu Gupta {Khushbu Gupta Dblpcghxieea}; Ratchainant Thammasudjarit {Ratchainant Thammasudjarit Dblpcafxhihc}; Ammarin Thakkinstian {Ammarin Thakkinstian Dblpcadxcgfh}
+Augmenting Named Entity Recognition with Commonsense Knowledge | Gaith Dekhili {Gaith Dekhili Dblpcehxfeba}; Tan Ngoc Le {Tan Ngoc Le Dblpcagxbfbh}; Fatiha Sadat {Fatiha Sadat Dblpbfxbfgc}
+Pardon the Interruption: Automatic Analysis of Gender and Competitive Turn-Taking in United States Supreme Court Hearings | Haley Lepp {Haley Lepp Dblpcecxhbfe}
+Evaluating Coherence in Dialogue Systems using Entailment | Nouha Dziri {Nouha Dziri Dblpccaxcadg}; Ehsan Kamalloo {Ehsan Kamalloo Dblpgbxheae}; Kory Mathewson {Kory Mathewson Dblpbicxbjhb}; Osmar Zaiane {Osmar Zaiane Dblpzxosmarrzaiane}
+Exploiting machine algorithms in vocalic quantification of African English corpora | Lasisi Adeiza Isiaka {Lasisi Adeiza Isiaka Dblpcghxihfh}
+Assessing the Ability of Neural Machine Translation Models to Perform Syntactic Rewriting | Jahkel Robin {Jahkel Robin Dblpcghxjbec}; Alvin Grissom II {Alvin Grissom II Dblpbcgxihcj}; Matthew Roselli {Matthew Roselli Dblpcghxijab}
+Authorship Recognition with Short-Text using Graph-based Techniques | Laura Cruz {Laura Cruz Dblpbgjxdhie}
+A Parallel Corpus Mixtec-Spanish | Cynthia Montaño {Cynthia Montaño Dblpcggxaheb}; Gerardo Sierra Martínez {Gerardo Sierra Martínez Dblpegxdddb}; Gemma Bel-Enguix {Gemma Bel-Enguix Dblpgfxbddb}; Helena Gomez {Helena Gomez Dblpdiexiifj}
+Emoji Usage Across Platforms: A Case Study for the Charlottesville Event | Khyati Mahajan {Khyati Mahajan Dblpcghxjbhb}; Samira Shaikh {Samira Shaikh Dblpfjxbejg}
+Reading KITTY: Pitch Range as an Indicator of Reading Skill | Alfredo Gomez {Alfredo Gomez Dblpbdixahai}; Alicia Ngo {Alicia Ngo Dblpcghxjbdj}; Alessandra Otondo {Alessandra Otondo Dblpcghxjaia}; Julie Medero {Julie Medero Dblpfexibfj}
+Adversarial Attack on Sentiment Classification | Yi-Ting (Alicia) Tsai {Yi-Ting (Alicia) Tsai Dblpcghxigjb}; Min-Chu Yang {Min-Chu Yang Dblpcghxihcf}; Han-Yu Chen {Han-Yu Chen Dblpdjxdecb}
+CSI Peru News: finding the culprit, victim and location in news articles | Gina Bustamante {Gina Bustamante Dblpcgexfgac}; Arturo Oncevay {Arturo Oncevay Dblpbghxcbii}
+Exploring Social Bias in Chatbots using Stereotype Knowledge | Nayeon Lee {Nayeon Lee Dblpcbcxgcjf}; Andrea Madotto {Andrea Madotto Dblpbhexcjaf}; Pascale Fung {Pascale Fung Dblpcjxebih}
+Cross-Sentence Transformations in Text Simplification | Fernando Alva-Manchego {Fernando Alva-Manchego Dblpbihxddbj}; Carolina Scarton {Carolina Scarton Dblpcdxighc}; Lucia Specia {Lucia Specia Dblpcdxcjaa}
+@session Organizers |
+@talk Organizing committee | Amittai Axelrod {Amittai Axelrod Dblpigxjhdh} [organizer]; Diyi Yang {Diyi Yang Dblphaxbbbef} [organizer]; Rossana Cunha {Rossana Cunha Dblpcghxiifi} [organizer]; Samira Shaikh {Samira Shaikh Dblpfjxbejg} [organizer]; Zeerak Waseem {Zeerak Waseem Dblpdafxhebe} [organizer]

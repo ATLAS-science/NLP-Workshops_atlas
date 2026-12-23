@@ -1,0 +1,54 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-conrad-dblpccxbadaa, dblp: "22/10300"}
+  - {id: name:anne-haake-dblpihxgheg, dblp: "87/6746"}
+  - {id: name:baptiste-chardon-dblpbchxbcah, dblp: "127/1207"}
+  - {id: name:benjamin-van-durme-dblpagxehhf, dblp: "06/4775"}
+  - {id: name:bonnie-dorr-dblpdxbonniejdorr, dblp: "d/BonnieJDorr"}
+  - {id: name:cara-calvelli-dblpbeaxchhf, dblp: "140/2775"}
+  - {id: name:caroline-sporleder-dblpabxdiag, dblp: "01/3806"}
+  - {id: name:cecilia-ovesdotter-alm-dblpfjxbbhf, dblp: "59/1175"}
+  - {id: name:chenhao-tan-dblpjfxidbe, dblp: "95/8314"}
+  - {id: name:christine-d-piatko-dblphhxejbh, dblp: "77/4917"}
+  - {id: name:craig-martell-dblpidxcfbc, dblp: "83/2512"}
+  - {id: name:cristian-danescu-niculescu-mizil-dblpejxdjhg, dblp: "49/3976"}
+  - {id: name:dina-wonsever-dblpidxfhff, dblp: "83/5755"}
+  - {id: name:erik-velldal-dblpaexicbi, dblp: "04/8218"}
+  - {id: name:eunsol-choi-dblpbbgxchgf, dblp: "116/2765"}
+  - {id: name:farah-benamara-dblpgdxbcjj, dblp: "63/1299"}
+  - {id: name:guillermo-moncecchi-dblpeexbbadb, dblp: "44/11031"}
+  - {id: name:janyce-wiebe-dblpbgxeaab, dblp: "16/4001"}
+  - {id: name:jean-luc-minel-dblpabxcjbj, dblp: "01/2919"}
+  - {id: name:jeff-b-pelz-dblpjbxfhcj, dblp: "91/5729"}
+  - {id: name:jennifer-spindel-dblpbbgxcici, dblp: "116/2828"}
+  - {id: name:jonathon-read-dblpjhxbfa, dblp: "97/150"}
+  - {id: name:jun-ichi-tsujii-dblptxjunichitsujii, dblp: "t/JunichiTsujii"}
+  - {id: name:kathryn-womack-dblpbeaxcihj, dblp: "140/2879"}
+  - {id: name:lillian-lee-dblplxlillianlee, dblp: "l/LillianLee"}
+  - {id: name:lori-levin-dblpchxcigd, dblp: "27/2863"}
+  - {id: name:michael-bloodgood-dblpijxibfh, dblp: "89/8157"}
+  - {id: name:mona-diab-dblpbfxedaf, dblp: "15/4305"}
+  - {id: name:nicholas-asher-dblpddxddia, dblp: "33/3380"}
+  - {id: name:owen-rambow-dblpffxbdda, dblp: "55/1330"}
+  - {id: name:pengcheng-shi-dblpafxhhd, dblp: "05/773"}
+  - {id: name:pontus-stenetorp-dblpeexidfi, dblp: "44/8358"}
+  - {id: name:pranav-anand-dblpidxgeic, dblp: "83/6482"}
+  - {id: name:rebecca-hwa-dblpcjxdcah, dblp: "29/3207"}
+  - {id: name:roser-morante-dblpaaxeifa, dblp: "00/4850"}
+  - {id: name:sampo-pyysalo-dblpbjxcihh, dblp: "19/2877"}
+  - {id: name:sophia-ananiadou-dblpehxebec, dblp: "47/4142"}
+  - {id: name:tomoko-ohta-dblpagxgbag, dblp: "06/6106"}
+  - {id: name:vinodkumar-prabhakaran-dblpgexjcib, dblp: "64/9281"}
+  - {id: name:vladimir-popescu-dblpjjxcigg, dblp: "99/2866"}
+  - {id: name:wilson-mccoy-dblpbeixebdj, dblp: "148/4139"}
+  - {id: name:yannick-mathieu-dblpiexgfeb, dblp: "84/6541"}

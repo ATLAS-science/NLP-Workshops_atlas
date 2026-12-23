@@ -1,0 +1,15 @@
+# PrivateNLP 2026, held with ACL 2026
+# source: https://aclanthology.org/volumes/2026.privatenlp-main/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+From Conventional Web Privacy to Agentic Disclosure: How Tool Schemas May Invite LLM Oversharing | Shahriar Shayesteh {Shahriar Shayesteh Dblpdcbxiibd}; Shomir Wilson {Shomir Wilson Dblpjixiiie}
+The Challenge of Identifying the Origin of Black-Box Large Language Models | Ziqing Yang {Ziqing Yang Dblpcedxdeeiyc}; Yixin Wu {Yixin Wu Dblpehxcibjyb}; Yun Shen {Yun Shen Dblpbexeebcyb}; Wei Dai {Wei Dai Dblphgxcijh}; Michael Backes {Michael Backes Dblpbxmichaelbackesb}; Yang Zhang {Yang Zhang Dblpagxghifybg}
+SecureLLM: Using Inference-time Compositionality to Build Secure Language Models | Abdulrahman Alabdulkareem {Abdulrahman Alabdulkareem Dblpcgbxjjii}; Christian Michael Arnold; Yerim Lee {Yerim Lee Dblpcicxgccj}; Pieter M Feenstra {Pieter M Feenstra Dblpdhhxhbdh}; Conner Arnold; Boris Katz {Boris Katz Dblpkxboriskatz}; Andrei Barbu {Andrei Barbu Dblpfixidgf}; Brian Cheung {Brian Cheung Dblpdexhejd}
+STAMP-R: Stylometric Text Anonymization with Memory-guided Policy Rewriting | Zhan Shi; Yefeng Yuan {Yefeng Yuan Dblpdhgxaicc}; Liang Cheng; Yuhong Liu {Yuhong Liu Dblpbixfiddyd}
+Loss Masking Under the Hood: Backdoor Concealment and Private Data Memorization in LLMs | Tagore Rao Kosireddy {Tagore Rao Kosireddy Dblpdjaxbjah}; Evan Lucas {Evan Lucas Dblpddjxfehg}
+Prompt Stylometry for On-Device Affect-Adaptive AI: A Feasibility Study in Linguistic Signal Detection and Response Steering | Debmalya Pal {Debmalya Pal Dblpeecxbcfi}
+Differentially-Private Text Rewriting reshapes Linguistic Style | Stefan Arnold {Stefan Arnold Dblpidxihch}
+Linguistic Identity Leakage: When Language Reveals Identity in Anonymized Text | Wajdi Zaghouani {Wajdi Zaghouani Dblpdaxfgei}
+A Systematic Exploration of Text Decomposition and Budget Distribution in Differentially Private Text Obfuscation | Stephen Meisenbacher {Stephen Meisenbacher Dblpdcgxidbj}; Angelo Kleinert {Angelo Kleinert Dblpedgxjcfh}; Florian Matthes {Florian Matthes Dblpmxflorianmatthes}
+Safer Reasoning Traces: Measuring and Mitigating Chain-of-Thought Leakage in LLMs | Patrick Ahrend {Patrick Ahrend Dblpedbxijfc}; Tobias Eder {Tobias Eder Dblpccaxcacc}; Xiyang Yang {Xiyang Yang Dblphixggdd}; Zhiyi Pan {Zhiyi Pan Dblpedbxjgdg}; Georg Groh {Georg Groh Dblpajxfddf}
+@session Organizers |
+@talk Organizing committee | Ivan Habernal {Ivan Habernal Dblpjcxej} [organizer]; Sepideh Ghanavati {Sepideh Ghanavati Dblpdjxgaec} [organizer]; Sara Haghighi {Sara Haghighi Dblpdhexgdic} [organizer]; Krithika Ramesh {Krithika Ramesh Dblpcffxcbdg} [organizer]; Timour Igamberdiev {Timour Igamberdiev Dblpcfgxdggi} [organizer]; Shomir Wilson {Shomir Wilson Dblpjixiiie} [organizer]

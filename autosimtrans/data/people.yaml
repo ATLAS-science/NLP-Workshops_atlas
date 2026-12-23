@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:bin-wang-dblpbdxbijiye, dblp: "13/1898-4"}
+  - {id: name:chengqing-zong-dblpdixgajd, dblp: "38/6093"}
+  - {id: name:chuanqiang-zhang-dblpbjdxieaf, dblp: "193/8405"}
+  - {id: name:chulun-zhou-dblpcegxcjad, dblp: "246/2903"}
+  - {id: name:colin-cherry-dblpjjxggab, dblp: "99/6601"}
+  - {id: name:haiyang-xue-dblpbdhxfcia, dblp: "137/5280"}
+  - {id: name:haodong-cheng-dblpcjbxdjfe, dblp: "291/3954"}
+  - {id: name:jiajun-zhang-dblphbxgjfayb, dblp: "71/6950-1"}
+  - {id: name:jianwei-cui-dblpacxhcaiyc, dblp: "02/7208-2"}
+  - {id: name:jiarui-zhang-dblpbjexadgi, dblp: "194/0368"}
+  - {id: name:jinsong-su-dblpafxjabd, dblp: "05/9013"}
+  - {id: name:junxuan-chen-dblpbhcxaiaj, dblp: "172/0809"}
+  - {id: name:liting-wu-dblpcdbxgiaa, dblp: "231/6800"}
+  - {id: name:long-zhou-dblphjxhhge, dblp: "79/7764"}
+  - {id: name:mark-liberman-dblplxmarkliberman, dblp: "l/MarkLiberman"}
+  - {id: name:minqin-li-dblpeadxjccg, dblp: "403/9226"}
+  - {id: name:muyun-yang-dblpccxcdbc, dblp: "22/2312"}
+  - {id: name:ruiqing-zhang-dblpcdxhhch, dblp: "23/7727"}
+  - {id: name:shuhao-gu-dblpcdjxfahj, dblp: "239/5079"}
+  - {id: name:sijia-zhang-dblpbghxhhff, dblp: "167/7755"}
+  - {id: name:tiejun-zhao-dblpdfxbhih, dblp: "35/1787"}
+  - {id: name:xiang-li-dblpeaxbejbybae, dblp: "40/1491-104"}
+  - {id: name:xuancai-li-dblpcfbxbcaj, dblp: "251/1209"}
+  - {id: name:yang-feng-dblpahxgajfye, dblp: "07/6095-4"}
+  - {id: name:yang-liu-dblpfbxdhbayf, dblp: "51/3710-5"}
+  - {id: name:yuanjie-wang-dblpbbixdghf, dblp: "118/3675"}
+  - {id: name:zhongjun-he-dblpfaxbhcg, dblp: "50/1726"}

@@ -1,0 +1,79 @@
+edition,year,kind,title,people,session,track,programme
+1,2002,paper,Teaching NLP/CL through Games: the Case of Parsing,Hans van Halteren,,,teachingnlp2002.txt
+1,2002,paper,An Interactive Spreadsheet for Teaching the Forward-Backward Algorithm,Jason Eisner,,,teachingnlp2002.txt
+1,2002,paper,A Web-based Instructional Platform for Contraint-Based Grammar Formalisms and Parsing,W. Detmar Meurers; Gerald Penn; Frank Richter,,,teachingnlp2002.txt
+1,2002,paper,Evangelising Language Technology: A Practically-Focussed Undergraduate Program,Robert Dale; Diego Mollá Aliod; Rolf Schwitter,,,teachingnlp2002.txt
+1,2002,paper,"A non-programming introduction to computer science via NLP,IR,and AI",Lillian Lee,,,teachingnlp2002.txt
+1,2002,paper,Design and Evolution of a Language Technologies Curriculum,Robert Frederking; Eric H. Nyberg; Teruko Mitamura; Jaime G. Carbonell,,,teachingnlp2002.txt
+1,2002,paper,A niche at the nexus: situating an NLP curriculum interdisciplinarily,Deryle Lonsdale,,,teachingnlp2002.txt
+1,2002,paper,Using GATE as an Environment for Teaching NLP,Kalina Bontcheva; Hamish Cunningham; Valentin Tablan; Diana Maynard; Oana Hamza,,,teachingnlp2002.txt
+1,2002,paper,NLTK: The Natural Language Toolkit,Edward Loper; Steven Bird,,,teachingnlp2002.txt
+1,2002,paper,Formal Language Theory for Natural Language Processing,Shuly Wintner,,,teachingnlp2002.txt
+1,2002,paper,Lexicalized Grammar 101,Matthew Stone,,,teachingnlp2002.txt
+1,2002,paper,"Teaching Computational Linguistics at the University of Tartu: Experience, Perspectives and Challenges",Mare Koit; Tiit Roosmaa; Haldur Õim,,,teachingnlp2002.txt
+2,2005,paper,Teaching Applied Natural Language Processing: Triumphs and Tribulations,Marti Hearst,,,teachingnlp2005.txt
+2,2005,paper,Teaching Dialogue to Interdisciplinary Teams through Toolkits,Justine Cassell; Matthew Stone,,,teachingnlp2005.txt
+2,2005,paper,“Language and Computers”: Creating an Introduction for a General Undergraduate Audience,Chris Brew; Markus Dickinson; W. Detmar Meurers,,,teachingnlp2005.txt
+2,2005,paper,A Core-Tools Statistical NLP Course,Dan Klein,,,teachingnlp2005.txt
+2,2005,paper,Web-Based Interfaces for Natural Language Processing Tools,Marc Light; Robert Arens; Xin Lu,,,teachingnlp2005.txt
+2,2005,paper,Making Hidden Markov Models More Transparent,Nashira Lincoln; Marc Light,,,teachingnlp2005.txt
+2,2005,paper,Concrete Assignments for Teaching NLP in an M.S. Program,Reva Freedman,,,teachingnlp2005.txt
+2,2005,paper,Language Technology from a European Perspective,Hans Uszkoreit; Valia Kordoni; Vladislav Kubon; Michael Rosner; Sabine Kirchmeier-Andersen,,,teachingnlp2005.txt
+2,2005,paper,Natural Language Processing at the School of Information Studies for Africa,Björn Gambäck; Gunnar Eriksson; Athanassia Fourla,,,teachingnlp2005.txt
+2,2005,paper,Teaching Language Technology at the North-West University,Suléne Pilon; Gerhard B van Huyssteen; Bertus van Rooy,,,teachingnlp2005.txt
+2,2005,paper,Hands-On NLP for an Interdisciplinary Audience,Elizabeth Liddy; Nancy McCracken,,,teachingnlp2005.txt
+2,2005,session,Organizers,,,,teachingnlp2005.txt
+2,2005,talk,Organizing committee,Chris Brew (organizer); Dragomir Radev (organizer),Organizers,,teachingnlp2005.txt
+3,2008,paper,"Teaching Computational Linguistics to a Large, Diverse Student Body: Courses, Tools, and Interdepartmental Interaction",Jason Baldridge; Katrin Erk,,,teachingnlp2008.txt
+3,2008,paper,"Building a Flexible, Collaborative, Intensive Master’s Program in Computational Linguistics",Emily M. Bender; Fei Xia; Erik Bansleben,,,teachingnlp2008.txt
+3,2008,paper,Freshmen’s CL Curriculum: The Benefits of Redundancy,Heike Zinsmeister,,,teachingnlp2008.txt
+3,2008,paper,Defining a Core Body of Knowledge for the Introductory Computational Linguistics Curriculum,Steven Bird,,,teachingnlp2008.txt
+3,2008,paper,Strategies for Teaching “Mixed” Computational Linguistics Classes,Eric Fosler-Lussier,,,teachingnlp2008.txt
+3,2008,paper,The Evolution of a Statistical NLP Course,Fei Xia,,,teachingnlp2008.txt
+3,2008,paper,Exploring Large-Data Issues in the Curriculum: A Case Study with MapReduce,Jimmy Lin,,,teachingnlp2008.txt
+3,2008,paper,Multidisciplinary Instruction with the Natural Language Toolkit,Steven Bird; Ewan Klein; Edward Loper; Jason Baldridge,,,teachingnlp2008.txt
+3,2008,paper,Combining Open-Source with Research to Re-engineer a Hands-on Introductory NLP Course,Nitin Madnani; Bonnie J. Dorr,,,teachingnlp2008.txt
+3,2008,paper,Zero to Spoken Dialogue System in One Quarter: Teaching Computational Linguistics to Linguists Using Regulus,Beth Ann Hockey; Gwen Christian,,,teachingnlp2008.txt
+3,2008,paper,The North American Computational Linguistics Olympiad (NACLO),Dragomir Radev; Lori Levin; Thomas E. Payne,,,teachingnlp2008.txt
+3,2008,paper,Competitive Grammar Writing,Jason Eisner; Noah A. Smith,,,teachingnlp2008.txt
+3,2008,paper,Studying Discourse and Dialogue with SIDGrid,Gina-Anne Levow,,,teachingnlp2008.txt
+3,2008,paper,Teaching NLP to Computer Science Majors via Applications and Experiments,Reva Freedman,,,teachingnlp2008.txt
+3,2008,paper,Psychocomputational Linguistics: A Gateway to the Computational Linguistics Curriculum,William Gregory Sakas,,,teachingnlp2008.txt
+3,2008,paper,Support Collaboration by Teaching Fundamentals,Matthew Stone,,,teachingnlp2008.txt
+3,2008,session,Organizers,,,,teachingnlp2008.txt
+3,2008,talk,Organizing committee,Martha Palmer (organizer); Chris Brew (organizer); Fei Xia (organizer),Organizers,,teachingnlp2008.txt
+4,2013,paper,Rosetta Stone Linguistic Problems,Bozhidar Bozhanov; Ivan Derzhanski,,,teachingnlp2013.txt
+4,2013,paper,Linguistic Problems Based on Text Corpora,Boris Iomdin; Alexander Piperski; Anton Somin,,,teachingnlp2013.txt
+4,2013,paper,Introducing Computational Concepts in a Linguistics Olympiad,Patrick Littell; Lori Levin; Jason Eisner; Dragomir Radev,,,teachingnlp2013.txt
+4,2013,paper,Multilingual Editing of Linguistic Problems,Ivan Derzhanski,,,teachingnlp2013.txt
+4,2013,paper,"Learning from OzCLO, the Australian Computational and Linguistics Olympiad",Dominique Estival; John Henderson; Mary Laughren; Diego Mollá Aliod; Cathy Bow; Rachel Nordlinger; Verna Rieschild; Andrea C. Schalley; Alexander W. Stanley; Colette Mrowa-Hopkins,,,teachingnlp2013.txt
+4,2013,paper,The Swedish Model of Public Outreach of Linguistics to secondary school Students through Olympiads,Patrik Roos; Hedvig Skirgård,,,teachingnlp2013.txt
+4,2013,paper,Correspondence Seminar: Bringing Linguistics to High Schools,Matěj Korvas; Vojtěch Diatka,,,teachingnlp2013.txt
+4,2013,paper,Artificial IntelliDance: Teaching Machine Learning through a Choreography,Apoorv Agarwal; Caitlin Trainor,,,teachingnlp2013.txt
+4,2013,paper,Treebanking for Data-driven Research in the Classroom,John Lee; Ying Cheuk Hui; Yin Hei Kong,,,teachingnlp2013.txt
+4,2013,paper,Learning Computational Linguistics through NLP Evaluation Events: the experience of Russian evaluation initiative,Anastasia Bonch-Osmolovskaya; Svetlana Toldova; Olga Lyashevskaya,,,teachingnlp2013.txt
+4,2013,paper,A Virtual Manipulative for Learning Log-Linear Models,Francis Ferraro; Jason Eisner,,,teachingnlp2013.txt
+4,2013,paper,Teaching the Basics of NLP and ML in an Introductory Course to Information Science,Apoorv Agarwal,,,teachingnlp2013.txt
+4,2013,paper,Semantic Technologies in IBM Watson,Alfio Gliozzo; Or Biran; Siddharth Patwardhan; Kathleen McKeown,,,teachingnlp2013.txt
+4,2013,session,Organizers,,,,teachingnlp2013.txt
+4,2013,talk,Organizing committee,Ivan Derzhanski (organizer); Dragomir Radev (organizer),Organizers,,teachingnlp2013.txt
+5,2024,paper,Documenting the Unwritten Curriculum of Student Research,Shomir Wilson,,,teachingnlp2024.txt
+5,2024,paper,Example-Driven Course Slides on Natural Language Processing Concepts,Natalie Parde,,,teachingnlp2024.txt
+5,2024,paper,Industry vs Academia: Running a Course on Transformers in Two Setups,Irina Nikishina; Maria Tikhonova; Viktoriia Chekalina; Alexey Zaytsev; Artem Vazhentsev; Alexander Panchenko,,,teachingnlp2024.txt
+5,2024,paper,Striking a Balance between Classical and Deep Learning Approaches in Natural Language Processing Pedagogy,Aditya Joshi; Jake Renzella; Pushpak Bhattacharyya; Saurav Jha; Xiangyu Zhang,,,teachingnlp2024.txt
+5,2024,paper,Co-Creational Teaching of Natural Language Processing,John P. McCrae,,,teachingnlp2024.txt
+5,2024,paper,Collaborative Development of Modular Open Source Educational Resources for Natural Language Processing,Matthias Aßenmacher; Andreas Stephan; Leonie Weissweiler; Erion Çano; Ingo Ziegler; Marwin Härttrich; Bernd Bischl; Benjamin Roth; Christian Heumann; Hinrich Schütze,,,teachingnlp2024.txt
+5,2024,paper,From Hate Speech to Societal Empowerment: A Pedagogical Journey Through Computational Thinking and NLP for High School Students,Alessandra Teresa Cignarella; Elisa Chierchiello; Chiara Ferrando; Simona Frenda; Soda Marem Lo; Andrea Marra,,,teachingnlp2024.txt
+5,2024,paper,Tightly Coupled Worksheets and Homework Assignments for NLP,Laura Biester; Winston Wu,,,teachingnlp2024.txt
+5,2024,paper,Teaching LLMs at Charles University: Assignments and Activities,Jindřich Helcl; Zdeněk Kasner; Ondřej Dušek; Tomasz Limisiewicz; Dominik Macháček; Tomáš Musil; Jindřich Libovický,,,teachingnlp2024.txt
+5,2024,paper,Empowering the Future with Multilinguality and Language Diversity,En-Shiun Annie Lee; Kosei Uemura; Syed Mekael Wasti; Mason Shipton,,,teachingnlp2024.txt
+5,2024,paper,A Course Shared Task on Evaluating LLM Output for Clinical Questions,Yufang Hou; Thy Thy Tran; Doan Nam Long Vu; Yiwen Cao; Kai Li; Lukas Rohde; Iryna Gurevych,,,teachingnlp2024.txt
+5,2024,paper,A Prompting Assignment for Exploring Pretrained LLMs,Carolyn Jane Anderson,,,teachingnlp2024.txt
+5,2024,paper,Teaching Natural Language Processing in Law School,Daniel Braun,,,teachingnlp2024.txt
+5,2024,paper,Exploring Language Representation through a Resource Inventory Project,Carolyn Jane Anderson,,,teachingnlp2024.txt
+5,2024,paper,BELT: Building Endangered Language Technology,Michael Ginn; David Saavedra-Beltrán; Camilo Robayo; Alexis Palmer,,,teachingnlp2024.txt
+5,2024,paper,Training an NLP Scholar at a Small Liberal Arts College: A Backwards Designed Course Proposal,Grusha Prasad; Forrest Davis,,,teachingnlp2024.txt
+5,2024,paper,An Interactive Toolkit for Approachable NLP,AriaRay Brown; Julius Steuer; Marius Mosbach; Dietrich Klakow,,,teachingnlp2024.txt
+5,2024,paper,Occam’s Razor and Bender and Koller’s Octopus,Michael Guerzhoy,,,teachingnlp2024.txt
+5,2024,session,Organizers,,,,teachingnlp2024.txt
+5,2024,talk,Organizing committee,Sana Al-azzawi (organizer); Laura Biester (organizer); György Kovács (organizer); Ana Marasović (organizer); Leena Mathur (organizer); Margot Mieskes (organizer); Leonie Weissweiler (organizer),Organizers,,teachingnlp2024.txt

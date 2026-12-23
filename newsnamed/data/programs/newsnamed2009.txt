@@ -1,0 +1,44 @@
+# NEWS 2009, held with ACL 2009
+# source: https://aclanthology.org/volumes/W09-35/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Report of NEWS 2009 Machine Transliteration Shared Task | Haizhou Li {Haizhou Li Dblpdgxebbi}; A Kumaran {A Kumaran Dblpcbxfiib}; Vladimir Pervouchine {Vladimir Pervouchine Dblpjixgeha}; Min Zhang {Min Zhang Dblpidxfdecyec}
+Whitepaper of NEWS 2009 Machine Transliteration Shared Task | Haizhou Li {Haizhou Li Dblpdgxebbi}; A Kumaran {A Kumaran Dblpcbxfiib}; Min Zhang {Min Zhang Dblpidxfdecyf}; Vladimir Pervouchine {Vladimir Pervouchine Dblpjixgeha}
+Automata for Transliteration and Machine Translation | Kevin Knight {Kevin Knight Dblphhxbgba}
+DirecTL: a Language Independent Approach to Transliteration | Sittichai Jiampojamarn {Sittichai Jiampojamarn Dblpdfxfgji}; Aditya Bhargava {Aditya Bhargava Dblpajxibfj}; Qing Dou {Qing Dou Dblpecxciih}; Kenneth Dwyer {Kenneth Dwyer Dblpfixici}; Grzegorz Kondrak {Grzegorz Kondrak Dblpeaxdhhe}
+Named Entity Transcription with Pair n-Gram Models | Martin Jansche {Martin Jansche Dblpahxibg}; Richard Sproat {Richard Sproat Dblpiaxcdhb}
+Machine Transliteration using Target-Language Grapheme and Phoneme: Multi-engine Transliteration Approach | Jong-Hoon Oh {Jong-Hoon Oh Dblpfcxfehf}; Kiyotaka Uchimoto {Kiyotaka Uchimoto Dblpejxbggg}; Kentaro Torisawa {Kentaro Torisawa Dblpecxbhjh}
+A Language-Independent Transliteration Schema Using Character Aligned Models at NEWS 2009 | Praneeth Shishtla {Praneeth Shishtla Dblpjhxiaaj}; Surya Ganesh V; Sethuramalingam Subramaniam {Sethuramalingam Subramaniam Dblpjbxhbif}; Vasudeva Varma {Vasudeva Varma Dblpadxeaef}
+Experiences with English-Hindi, English-Tamil and English-Kannada Transliteration Tasks at NEWS 2009 | Manoj Kumar Chinnakotla {Manoj Kumar Chinnakotla Dblpfixgagg}; Om P. Damani {Om P. Damani Dblpifxcghb}
+Testing and Performance Evaluation of Machine Transliteration System for Tamil Language | Kommaluri Vijayanand {Kommaluri Vijayanand Dblpjhxcfe}
+Transliteration by Bidirectional Statistical Machine Translation | Andrew Finch {Andrew Finch Dblpacxcdfe}; Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+Transliteration of Name Entity via Improved Statistical Translation on Character Sequences | Yan Song {Yan Song Dblpajxbdjiyd}; Chunyu Kit {Chunyu Kit Dblpeixdiii}; Xiao Chen {Xiao Chen Dblpafxdafe}
+Learning Multi Character Alignment Rules and Classification of Training Data for Transliteration | Dipankar Bose {Dipankar Bose Dblpdfxjaca}; Sudeshna Sarkar {Sudeshna Sarkar Dblpgbxdbjh}
+Fast Decoding and Easy Implementation: Transliteration as Sequential Labeling | Eiji Aramaki {Eiji Aramaki Dblpacxcgej}; Takeshi Abekawa {Takeshi Abekawa Dblpcgxdcab}
+NEWS 2009 Machine Transliteration Shared Task System Description: Transliteration with Letter-to-Phoneme Technology | Colin Cherry {Colin Cherry Dblpjjxggab}; Hisami Suzuki {Hisami Suzuki Dblpjdxehia}
+Combining a Two-step Conditional Random Field Model and a Joint Source Channel Model for Machine Transliteration | Dong Yang {Dong Yang Dblpddxebc}; Paul Dixon {Paul Dixon Dblphixegjj}; Yi-Cheng Pan {Yi-Cheng Pan Dblpbdxdcie}; Tasuku Oonishi {Tasuku Oonishi Dblpgixhbfh}; Masanobu Nakamura {Masanobu Nakamura Dblpdaxbhjj}; Sadaoki Furui {Sadaoki Furui Dblphjxeag}
+Phonological Context Approximation and Homophone Treatment for NEWS 2009 English-Chinese Transliteration Shared Task | Oi Yee Kwong {Oi Yee Kwong Dblpfbxfbj}
+English to Hindi Machine Transliteration System at NEWS 2009 | Amitava Das {Amitava Das Dblphfxfaacyb}; Asif Ekbal {Asif Ekbal Dblpbbxdfja}; Tapabrata Mondal {Tapabrata Mondal Dblpgdxcdjj}; Sivaji Bandyopadhyay {Sivaji Bandyopadhyay Dblpaexcijh}
+Improving Transliteration Accuracy Using Word-Origin Detection and Lexicon Lookup | Mitesh Khapra {Mitesh M. Khapra Dblpjaxhjgh}; Pushpak Bhattacharyya {Pushpak Bhattacharyya Dblppxpushpakbhattacharyya}
+A Noisy Channel Model for Grapheme-based Machine Transliteration | Yuxiang Jia {Yuxiang Jia Dblphgxhice}; Danqing Zhu {Danqing Zhu Dblpbihxajge}; Shiwen Yu {Shiwen Yu Dblpbbxgfc}
+Substring-based Transliteration with Conditional Random Fields | Sravana Reddy {Sravana Reddy Dblpadxjabe}; Sonjia Waxmonsky {Sonjia Waxmonsky Dblpiexgcec}
+A Syllable-based Name Transliteration System | Xue Jiang {Xue Jiang Dblphaxiafg}; Le Sun {Le Sun Dblphixfijhyb}; Dakun Zhang {Dakun Zhang Dblpgexeehi}
+Transliteration System Using Pair HMM with Weighted FSTs | Peter Nabende {Peter Nabende Dblpbaxggae}
+English-Hindi Transliteration Using Context-Informed PB-SMT: the DCU System for NEWS 2009 | Rejwanul Haque {Rejwanul Haque Dblpfaxcjec}; Sandipan Dandapat {Sandipan Dandapat Dblphbxeehe}; Ankit Kumar Srivastava {Ankit Kumar Srivastava Dblpcaexejbd}; Sudip Kumar Naskar {Sudip Kumar Naskar Dblpbexjih}; Andy Way {Andy Way Dblpgjxfeda}
+A Hybrid Approach to English-Korean Name Transliteration | Gumwon Hong {Gumwon Hong Dblpdfxdigd}; Min-Jeong Kim {Min-Jeong Kim Dblpeixghge}; Do-Gil Lee {Do-Gil Lee Dblpaaxgefc}; Hae-Chang Rim {Hae-Chang Rim Dblpgbxefid}
+Language Independent Transliteration System Using Phrase-based SMT Approach on Substrings | Sara Noeman {Sara Noeman Dblpbchxhdig}
+Combining MDL Transliteration Training with Discriminative Modeling | Dmitry Zelenko {Dmitry Zelenko Dblphfxghid}
+ε-extension Hidden Markov Models and Weighted Transducers for Machine Transliteration | Balakrishnan Varadarajan {Balakrishnan Varadarajan Dblpaixhech}; Delip Rao {Delip Rao Dblpgfxehhg}
+Modeling Machine Transliteration as a Phrase Based Statistical Machine Translation Problem | Taraka Rama {Taraka Rama Dblpefxibfj}; Karthik Gali {Karthik Gali Dblpdaxfjgb}
+Maximum n-Gram HMM-based Name Transliteration: Experiment in NEWS 2009 on English-Chinese Corpus | Yilu Zhou {Yilu Zhou Dblpdcxcgj}
+Name Transliteration with Bidirectional Perceptron Edit Models | Dayne Freitag {Dayne Freitag Dblpiaxcche}; Zhiqiang Wang {Zhiqiang Wang Dblpghxbih}
+Bridging Languages by SuperSense Entity Tagging | Davide Picca {Davide Picca Dblpiixfgfh}; Alfio Massimiliano Gliozzo {Alfio Massimiliano Gliozzo Dblpfhxcdih}; Simone Campora {Simone Campora Dblpcbcxieah}
+Chinese-English Organization Name Translation Based on Correlative Expansion | Feiliang Ren {Feiliang Ren Dblpjaxdggj}; Muhua Zhu {Muhua Zhu Dblpcexcehh}; Huizhen Wang {Huizhen Wang Dblphexhei}; Jingbo Zhu {Jingbo Zhu Dblphdxcbcj}
+Name Matching between Roman and Chinese Scripts: Machine Complements Human | Ken Samuel {Ken Samuel Dblpdjxibfe}; Alan Rubenstein {Alan Rubenstein Dblpjdxibga}; Sherri Condon {Sherri Condon Dblpdjxghh}; Alex Yeh {Alex Yeh Dblpcbcxiahc}
+Analysis and Robust Extraction of Changing Named Entities | Masatoshi Tsuchiya {Masatoshi Tsuchiya Dblpfbxbbjf}; Shoko Endo {Shoko Endo Dblpcbcxhiid}; Seiichi Nakagawa {Seiichi Nakagawa Dblpbhxbcbj}
+Tag Confidence Measure for Semi-Automatically Updating Named Entity Recognition | Kuniko Saito {Kuniko Saito Dblpafxfj}; Kenji Imamura {Kenji Imamura Dblpbcxebbd}
+A Hybrid Model for Urdu Hindi Transliteration | Abbas Malik {Abbas Malik Dblpbicxhjaa}; Laurent Besacier {Laurent Besacier Dblpghxdiib}; Christian Boitet {Christian Boitet Dblpjjxcefj}; Pushpak Bhattacharyya {Pushpak Bhattacharyya Dblppxpushpakbhattacharyya}
+Graphemic Approximation of Phonological Context for English-Chinese Transliteration | Oi Yee Kwong {Oi Yee Kwong Dblpfbxfbj}
+Czech Named Entity Corpus and SVM-based Recognizer | Jana Kravalová {Jana Kravalová Dblpbixibfj}; Zdeněk Žabokrtský {Zdeněk Žabokrtský Dblpifxcgih}
+Voted NER System using Appropriate Unlabeled Data | Asif Ekbal {Asif Ekbal Dblpbbxdfja}; Sivaji Bandyopadhyay {Sivaji Bandyopadhyay Dblpaexcijh}
+@session Organizers |
+@talk Organizing committee | Haizhou Li [organizer]; A Kumaran {A Kumaran Dblpcbxfiib} [organizer]

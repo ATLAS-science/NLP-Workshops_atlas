@@ -1,0 +1,24 @@
+# Settings of the Big Picture atlas. It has no repository of its own: it lives in
+# the folder bigpicture/ of the atlas of natural language processing workshops, and its page is docs/bigpicture/
+# (build: ATLAS_SUB=bigpicture). Made by tools/import_workshops.py.
+id: bigpicture
+short: "Big Picture"
+name: "The Big Picture Workshop: Crafting a Research Narrative"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NLP-Workshops_atlas
+site: https://atlas-science.github.io/NLP-Workshops_atlas/bigpicture/
+intro: >-
+  Every circle is a person who took part in Big Picture (The Big Picture Workshop: Crafting a Research Narrative).
+  It is about papers that join many small results into one story.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops held with other conferences than ACL.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

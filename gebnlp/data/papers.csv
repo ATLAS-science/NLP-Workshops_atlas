@@ -1,0 +1,106 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Gendered Ambiguous Pronoun (GAP) Shared Task at the Gender Bias in NLP Workshop 2019,Kellie Webster; Marta R. Costa-jussà; Christian Hardmeier; Will Radford,,,gebnlp2019.txt
+1,2019,paper,Proposed Taxonomy for Gender Bias in Text; A Filtering Methodology for the Gender Generalization Subtype,Yasmeen Hitti; Eunbee Jang; Ines Moreno; Carolyne Pelletier,,,gebnlp2019.txt
+1,2019,paper,Relating Word Embedding Gender Biases to Gender Gaps: A Cross-Cultural Analysis,Scott Friedman; Sonja Schmer-Galunder; Anthony Chen; Jeffrey Rye,,,gebnlp2019.txt
+1,2019,paper,Measuring Gender Bias in Word Embeddings across Domains and Discovering New Gender Bias Word Categories,Kaytlin Chaloner; Alfredo Maldonado,,,gebnlp2019.txt
+1,2019,paper,Evaluating the Underlying Gender Bias in Contextualized Word Embeddings,Christine Basta; Marta R. Costa-jussà; Noe Casas,,,gebnlp2019.txt
+1,2019,paper,Conceptor Debiasing of Word Representations Evaluated on WEAT,Saket Karve; Lyle Ungar; João Sedoc,,,gebnlp2019.txt
+1,2019,paper,Filling Gender & Number Gaps in Neural Machine Translation with Black-box Context Injection,Amit Moryossef; Roee Aharoni; Yoav Goldberg,,,gebnlp2019.txt
+1,2019,paper,The Role of Protected Class Word Lists in Bias Identification of Contextualized Word Representations,João Sedoc; Lyle Ungar,,,gebnlp2019.txt
+1,2019,paper,"Good Secretaries, Bad Truck Drivers? Occupational Gender Stereotypes in Sentiment Analysis",Jayadev Bhaskaran; Isha Bhallamudi,,,gebnlp2019.txt
+1,2019,paper,Debiasing Embeddings for Reduced Gender Bias in Text Classification,Flavien Prost; Nithum Thain; Tolga Bolukbasi,,,gebnlp2019.txt
+1,2019,paper,BERT Masked Language Modeling for Co-reference Resolution,Felipe Alfaro; Marta R. Costa-jussà; José A. R. Fonollosa,,,gebnlp2019.txt
+1,2019,paper,Transfer Learning from Pre-trained BERT for Pronoun Resolution,Xingce Bao; Qianqian Qiao,,,gebnlp2019.txt
+1,2019,paper,MSnet: A BERT-based Network for Gendered Pronoun Resolution,Zili Wang,,,gebnlp2019.txt
+1,2019,paper,Look Again at the Syntax: Relational Graph Convolutional Network for Gendered Ambiguous Pronoun Resolution,Yinchuan Xu; Junlin Yang,,,gebnlp2019.txt
+1,2019,paper,Fill the GAP: Exploiting BERT for Pronoun Resolution,Kai-Chou Yang; Timothy Niven; Tzu Hsuan Chou; Hung-Yu Kao,,,gebnlp2019.txt
+1,2019,paper,On GAP Coreference Resolution Shared Task: Insights from the 3rd Place Solution,Artem Abzaliev,,,gebnlp2019.txt
+1,2019,paper,Resolving Gendered Ambiguous Pronouns with BERT,Matei Ionita; Yury Kashnitsky; Ken Krige; Vladimir Larin; Atanas Atanasov; Dennis Logvinenko,,,gebnlp2019.txt
+1,2019,paper,Anonymized BERT: An Augmentation Approach to the Gendered Pronoun Resolution Challenge,Bo Liu,,,gebnlp2019.txt
+1,2019,paper,Gendered Pronoun Resolution using BERT and an Extractive Question Answering Formulation,Rakesh Chada,,,gebnlp2019.txt
+1,2019,paper,Gendered Ambiguous Pronouns Shared Task: Boosting Model Confidence by Evidence Pooling,Sandeep Attree,,,gebnlp2019.txt
+1,2019,paper,Equalizing Gender Bias in Neural Machine Translation with Word Embeddings Techniques,Joel Escudé Font; Marta R. Costa-jussà,,,gebnlp2019.txt
+1,2019,paper,Automatic Gender Identification and Reinflection in Arabic,Nizar Habash; Houda Bouamor; Christine Chung,,,gebnlp2019.txt
+1,2019,paper,Measuring Bias in Contextualized Word Representations,Keita Kurita; Nidhi Vyas; Ayush Pareek; Alan W Black; Yulia Tsvetkov,,,gebnlp2019.txt
+1,2019,paper,On Measuring Gender Bias in Translation of Gender-neutral Pronouns,Won Ik Cho; Ji Won Kim; Seok Min Kim; Nam Soo Kim,,,gebnlp2019.txt
+1,2019,session,Organizers,,,,gebnlp2019.txt
+1,2019,talk,Organizing committee,Marta R. Costa-jussà (organizer); Christian Hardmeier (organizer); Will Radford (organizer); Kellie Webster (organizer),Organizers,,gebnlp2019.txt
+2,2021,paper,gENder-IT: An Annotated English-Italian Parallel Challenge Set for Cross-Linguistic Natural Gender Phenomena,Eva Vanmassenhove; Johanna Monti,,,gebnlp2021.txt
+2,2021,paper,Gender Bias Hidden Behind Chinese Word Embeddings: The Case of Chinese Adjectives,Meichun Jiao; Ziyang Luo,,,gebnlp2021.txt
+2,2021,paper,Evaluating Gender Bias in Hindi-English Machine Translation,Krithika Ramesh; Gauri Gupta; Sanjay Singh,,,gebnlp2021.txt
+2,2021,paper,"Alexa, Google, Siri: What are Your Pronouns? Gender and Anthropomorphism in the Design and Perception of Conversational Assistants",Gavin Abercrombie; Amanda Cercas Curry; Mugdha Pandya; Verena Rieser,,,gebnlp2021.txt
+2,2021,paper,"Gender Bias in Text: Origin, Taxonomy, and Implications",Jad Doughman; Wael Khreich; Maya El Gharib; Maha Wiss; Zahraa Berjawi,,,gebnlp2021.txt
+2,2021,paper,Sexism in the Judiciary: The Importance of Bias Definition in NLP and In Our Courts,Noa Baker Gillis,,,gebnlp2021.txt
+2,2021,paper,Towards Equal Gender Representation in the Annotations of Toxic Language Detection,Elizabeth Excell; Noura Al Moubayed,,,gebnlp2021.txt
+2,2021,paper,Using Gender- and Polarity-Informed Models to Investigate Bias,Samia Touileb; Lilja Øvrelid; Erik Velldal,,,gebnlp2021.txt
+2,2021,paper,Assessing Gender Bias in Wikipedia: Inequalities in Article Titles,Agnieszka Falenska; Özlem Çetinoğlu,,,gebnlp2021.txt
+2,2021,paper,Investigating the Impact of Gender Representation in ASR Training Data: a Case Study on Librispeech,Mahault Garnerin; Solange Rossato; Laurent Besacier,,,gebnlp2021.txt
+2,2021,paper,Generating Gender Augmented Data for NLP,Nishtha Jain; Maja Popović; Declan Groves; Eva Vanmassenhove,,,gebnlp2021.txt
+2,2021,paper,Second Order WinoBias (SoWinoBias) Test Set for Latent Gender Bias Detection in Coreference Resolution,Hillary Dawkins,,,gebnlp2021.txt
+2,2021,session,Organizers,,,,gebnlp2021.txt
+2,2021,talk,Organizing committee,Marta R. Costa-jussà (organizer); Hila Gonen (organizer); Christian Hardmeier (organizer); Kellie Webster (organizer),Organizers,,gebnlp2021.txt
+3,2024,paper,A Parameter-Efficient Multi-Objective Approach to Mitigate Stereotypical Bias in Language Models,Yifan Wang; Vera Demberg,,,gebnlp2024.txt
+3,2024,paper,"Do PLMs and Annotators Share the Same Gender Bias? Definition, Dataset, and Framework of Contextualized Gender Bias",Shucheng Zhu; Bingjie Du; Jishun Zhao; Ying Liu; Pengyuan Liu,,,gebnlp2024.txt
+3,2024,paper,We Don’t Talk About That: Case Studies on Intersectional Analysis of Social Bias in Large Language Models,Hannah Devinney; Jenny Björklund; Henrik Björklund,,,gebnlp2024.txt
+3,2024,paper,An Explainable Approach to Understanding Gender Stereotype Text,Manuela Jeyaraj; Sarah Delany,,,gebnlp2024.txt
+3,2024,paper,A Fairness Analysis of Human and AI-Generated Student Reflection Summaries,Bhiman Kumar Baghel; Arun Balajiee Lekshmi Narayanan; Michael Miller Yoder,,,gebnlp2024.txt
+3,2024,paper,On Shortcuts and Biases: How Finetuned Language Models Distinguish Audience-Specific Instructions in Italian and English,Nicola Fanton; Michael Roth,,,gebnlp2024.txt
+3,2024,paper,The power of Prompts: Evaluating and Mitigating Gender Bias in MT with LLMs,Aleix Sant; Carlos Escolano; Audrey Mash; Francesca De Luca Fornaciari; Maite Melero,,,gebnlp2024.txt
+3,2024,paper,Detecting Gender Discrimination on Actor Level Using Linguistic Discourse Analysis,Stefanie Urchs; Veronika Thurner; Matthias Aßenmacher; Christian Heumann; Stephanie Thiemichen,,,gebnlp2024.txt
+3,2024,paper,What Can Go Wrong in Authorship Profiling: Cross-Domain Analysis of Gender and Age Prediction,Hongyu Chen; Michael Roth; Agnieszka Falenska,,,gebnlp2024.txt
+3,2024,paper,Towards Fairer NLP Models: Handling Gender Bias In Classification Tasks,Nasim Sobhani; Sarah Delany,,,gebnlp2024.txt
+3,2024,paper,Investigating Gender Bias in STEM Job Advertisements,Malika Dikshit; Houda Bouamor; Nizar Habash,,,gebnlp2024.txt
+3,2024,paper,Dissecting Biases in Relation Extraction: A Cross-Dataset Analysis on People’s Gender and Origin,Marco Stranisci; Pere-Lluís Huguet Cabot; Elisa Bassignana; Roberto Navigli,,,gebnlp2024.txt
+3,2024,paper,"Gender Bias in Turkish Word Embeddings: A Comprehensive Study of Syntax, Semantics and Morphology Across Domains",Duygu Altinok,,,gebnlp2024.txt
+3,2024,paper,"Disagreeable, Slovenly, Honest and Un-named Women? Investigating Gender Bias in English Educational Resources by Extending Existing Gender Bias Taxonomies",Haotian Zhu; Kexin Gao; Fei Xia; Mari Ostendorf,,,gebnlp2024.txt
+3,2024,paper,Generating Gender Alternatives in Machine Translation,Sarthak Garg; Mozhdeh Gheini; Clara Emmanuel; Tatiana Likhomanenko; Qin Gao; Matthias Paulik,,,gebnlp2024.txt
+3,2024,paper,Beyond Binary Gender Labels: Revealing Gender Bias in LLMs through Gender-Neutral Name Predictions,Zhiwen You; HaeJin Lee; Shubhanshu Mishra; Sullam Jeoung; Apratim Mishra; Jinseok Kim; Jana Diesner,,,gebnlp2024.txt
+3,2024,paper,Is there Gender Bias in Dependency Parsing? Revisiting “Women’s Syntactic Resilience”,Paul Go; Agnieszka Falenska,,,gebnlp2024.txt
+3,2024,paper,From ‘Showgirls’ to ‘Performers’: Fine-tuning with Gender-inclusive Language for Bias Reduction in LLMs,Marion Bartl; Susan Leavy,,,gebnlp2024.txt
+3,2024,paper,Sociodemographic Bias in Language Models: A Survey and Forward Path,Vipul Gupta; Pranav Narayanan Venkit; Shomir Wilson; Rebecca Passonneau,,,gebnlp2024.txt
+3,2024,paper,Stop! In the Name of Flaws: Disentangling Personal Names and Sociodemographic Attributes in NLP,Vagrant Gautam; Arjun Subramonian; Anne Lauscher; Os Keyes,,,gebnlp2024.txt
+3,2024,paper,Evaluating Gender Bias in Multilingual Multimodal AI Models: Insights from an Indian Context,Kshitish Ghate; Arjun Choudhry; Vanya Bannihatti Kumar,,,gebnlp2024.txt
+3,2024,paper,Detecting and Mitigating LGBTQIA+ Bias in Large Norwegian Language Models,Selma Bergstrand; Björn Gambäck,,,gebnlp2024.txt
+3,2024,paper,Whose wife is it anyway? Assessing bias against same-gender relationships in machine translation,Ian Stewart; Rada Mihalcea,,,gebnlp2024.txt
+3,2024,paper,Analysis of Annotator Demographics in Sexism Detection,Narjes Tahaei; Sabine Bergler,,,gebnlp2024.txt
+3,2024,paper,An Empirical Study of Gendered Stereotypes in Emotional Attributes for Bangla in Multilingual Large Language Models,Jayanta Sadhu; Maneesha Saha; Rifat Shahriyar,,,gebnlp2024.txt
+3,2024,paper,Overview of the Shared Task on Machine Translation Gender Bias Evaluation with Multilingual Holistic Bias,Marta R. Costa-jussà; Pierre Andrews; Christine Basta; Juan Ciro; Agnieszka Falenska; Seraphina Goldfarb-Tarrant; Rafael Mosquera; Debora Nozza; Eduardo Sánchez,,,gebnlp2024.txt
+3,2024,session,Organizers,,,,gebnlp2024.txt
+3,2024,talk,Organizing committee,Agnieszka Falenska (organizer); Christine Basta (organizer); Marta R. Costa-jussà (organizer); Seraphina Goldfarb-Tarrant (organizer); Debora Nozza (organizer),Organizers,,gebnlp2024.txt
+4,2025,paper,JBBQ: Japanese Bias Benchmark for Analyzing Social Biases in Large Language Models,Hitomi Yanaka; Namgi Han; Ryoma Kumon; Lu Jie; Masashi Takeshita; Ryo Sekizawa; Taisei Katô; Hiromi Arai,,,gebnlp2025.txt
+4,2025,paper,Intersectional Bias in Japanese Large Language Models from a Contextualized Perspective,Hitomi Yanaka; Xinqi He; Lu Jie; Namgi Han; Sunjin Oh; Ryoma Kumon; Yuma Matsuoka; Kazuhiko Watabe; Yuko Itatsu,,,gebnlp2025.txt
+4,2025,paper,Detecting Bias and Intersectional Bias in Italian Word Embeddings and Language Models,Alexandre Puttick; Mascha Kurpicz-Briki,,,gebnlp2025.txt
+4,2025,paper,Power(ful) Associations: Rethinking “Stereotype” for NLP,Hannah Devinney,,,gebnlp2025.txt
+4,2025,paper,Introducing MARB — A Dataset for Studying the Social Dimensions of Reporting Bias in Language Models,Tom Södahl Bladsjö; Ricardo Muñoz Sánchez,,,gebnlp2025.txt
+4,2025,paper,Gender Bias in Nepali-English Machine Translation: A Comparison of LLMs and Existing MT Systems,Supriya Khadka; Bijayan Bhattarai,,,gebnlp2025.txt
+4,2025,paper,Mind the Gap: Gender-based Differences in Occupational Embeddings,Olga Kononykhina; Anna-Carolina Haensch; Frauke Kreuter,,,gebnlp2025.txt
+4,2025,paper,Assessing the Reliability of LLMs Annotations in the Context of Demographic Bias and Model Explanation,Hadi Mohammadi; Tina Shahedi; Pablo Mosteiro; Massimo Poesio; Ayoub Bagheri; Anastasia Giachanou,,,gebnlp2025.txt
+4,2025,paper,WoNBias: A Dataset for Classifying Bias & Prejudice Against Women in Bengali Text,Md. Raisul Islam Aupi; Nishat Tafannum; Md. Shahidur Rahman; Kh Mahmudul Hassan; Naimur Rahman,,,gebnlp2025.txt
+4,2025,paper,Strengths and Limitations of Word-Based Task Explainability in Vision Language Models: a Case Study on Biological Sex Biases in the Medical Domain,Lorenzo Bertolini; Valentin Comte; Victoria Ruiz-Serra; Lia Orfei; Mario Ceresa,,,gebnlp2025.txt
+4,2025,paper,Wanted: Personalised Bias Warnings for Gender Bias in Language Models,Chiara Di Bonaventura; Michelle Nwachukwu; Maria Stoica,,,gebnlp2025.txt
+4,2025,paper,GG-BBQ: German Gender Bias Benchmark for Question Answering,Shalaka Satheesh; Katrin Klug; Katharina Beckh; Héctor Allende-Cid; Sebastian Houben; Teena Hassan,,,gebnlp2025.txt
+4,2025,paper,Tag-First: Mitigating Distributional Bias in Synthetic User Profiles through Controlled Attribute Generation,Ismael Garrido-Muñoz; Fernando Martínez-Santiago; Arturo Montejo-Ráez,,,gebnlp2025.txt
+4,2025,paper,Characterizing non-binary French: A first step towards debiasing gender inference,Marie Flesch; Heather Burnett,,,gebnlp2025.txt
+4,2025,paper,Can Explicit Gender Information Improve Zero-Shot Machine Translation?,Van-Hien Tran; Huy Hien Vu; Hideki Tanaka; Masao Utiyama,,,gebnlp2025.txt
+4,2025,paper,Colombian Waitresses y Jueces canadienses: Gender and Country Biases in Occupation Recommendations from LLMs,Elisa Forcada Rodríguez; Olatz Perez-de-Vinaspre; Jon Ander Campos; Dietrich Klakow; Vagrant Gautam,,,gebnlp2025.txt
+4,2025,paper,Bias Attribution in Filipino Language Models: Extending a Bias Interpretability Metric for Application on Agglutinative Languages,Lance Calvin Lim Gamboa; Yue Feng; Mark G. Lee,,,gebnlp2025.txt
+4,2025,paper,"Surface Fairness, Deep Bias: A Comparative Study of Bias in Language Models",Aleksandra Sorokovikova; Pavel Chizhov; Iuliia Eremenko; Ivan P. Yamshchikov,,,gebnlp2025.txt
+4,2025,paper,Measuring Gender Bias in Language Models in Farsi,Hamidreza Saffari; Mohammadamin Shafiei; Donya Rooein; Debora Nozza,,,gebnlp2025.txt
+4,2025,paper,A Diachronic Analysis of Human and Model Predictions on Audience Gender in How-to Guides,Nicola Fanton; Sidharth Ranjan; Titus von der Malsburg; Michael Roth,,,gebnlp2025.txt
+4,2025,paper,"ArGAN: Arabic Gender, Ability, and Nationality Dataset for Evaluating Biases in Large Language Models",Ranwa Aly; Yara Allam; Rana Gaber; Christine Basta,,,gebnlp2025.txt
+4,2025,paper,Assessing Gender Bias of Pretrained Bangla Language Models in STEM and SHAPE Fields,Noor Mairukh Khan Arnob; Saiyara Mahmud; Azmine Toushik Wasi,,,gebnlp2025.txt
+4,2025,paper,One Size Fits None: Rethinking Fairness in Medical AI,Roland Roller; Michael Hahn; Ajay Madhavan Ravichandran; Bilgin Osmanodja; Florian Oetke; Zeineb Sassi; Aljoscha Burchardt; Klaus Netter; Klemens Budde; Anne Herrmann; Tobias Strapatsas; Peter Dabrock; Sebastian Möller,,,gebnlp2025.txt
+4,2025,paper,From Measurement to Mitigation: Exploring the Transferability of Debiasing Approaches to Gender Bias in Maltese Language Models,Melanie Galea; Claudia Borg,,,gebnlp2025.txt
+4,2025,paper,GENDEROUS: Machine Translation and Cross-Linguistic Evaluation of a Gender-Ambiguous Dataset,Janiça Hackenbuchner; Eleni Gkovedarou; Joke Daems,,,gebnlp2025.txt
+4,2025,paper,Fine-Tuning vs Prompting Techniques for Gender-Fair Rewriting of Machine Translations,Paolo Mainardi; Federico Garcea; Alberto Barrón-Cedeño,,,gebnlp2025.txt
+4,2025,paper,Some Myths About Bias: A Queer Studies Reading Of Gender Bias In NLP,Filipa Calado,,,gebnlp2025.txt
+4,2025,paper,GenWriter: Reducing Gender Cues in Biographies through Text Rewriting,Shweta Soundararajan; Sarah Delany,,,gebnlp2025.txt
+4,2025,paper,Examining the Cultural Encoding of Gender Bias in LLMs for Low-Resourced African Languages,Abigail Oppong; Hellina Hailu Nigatu; Chinasa T. Okolo,,,gebnlp2025.txt
+4,2025,paper,"Ableism, Ageism, Gender, and Nationality bias in Norwegian and Multilingual Language Models",Martin Sjåvik; Samia Touileb,,,gebnlp2025.txt
+4,2025,paper,Disentangling Biased Representations: A Causal Intervention Framework for Fairer NLP Models,Yangge Qian; Yilong Hu; Siqi Zhang; Xu Gu; Xiaolin Qin,,,gebnlp2025.txt
+4,2025,paper,Towards Massive Multilingual Holistic Bias,Xiaoqing Tan; Prangthip Hansanti; Arina Turkatenko; Joe Chuang; Carleigh Wood; Bokai Yu; Christophe Ropers; Marta R. Costa-jussà,,,gebnlp2025.txt
+4,2025,paper,Exploring Gender Bias in Large Language Models: An In-depth Dive into the German Language,Kristin Gnadt; David Thulke; Simone Kopeinik; Ralf Schlüter,,,gebnlp2025.txt
+4,2025,paper,Adapting Psycholinguistic Research for LLMs: Gender-inclusive Language in a Coreference Context,Marion Bartl; Thomas Brendan Murphy; Susan Leavy,,,gebnlp2025.txt
+4,2025,paper,Leveraging Large Language Models to Measure Gender Representation Bias in Gendered Language Corpora,Erik Derner; Sara Sansalvador de la Fuente; Yoan Gutiérrez; Paloma Moreda; Nuria Oliver,,,gebnlp2025.txt
+4,2025,session,Organizers,,,,gebnlp2025.txt
+4,2025,talk,Organizing committee,Agnieszka Falenska (organizer); Christine Basta (organizer); Marta R. Costa-jussà (organizer); Karolina Stańczak (organizer); Debora Nozza (organizer),Organizers,,gebnlp2025.txt

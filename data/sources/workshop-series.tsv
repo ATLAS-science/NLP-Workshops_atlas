@@ -1,0 +1,140 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+alr	ALR	Workshop on Asian Language Resources	dictionaries and text collections of the languages of Asia
+alvr	ALVR	Workshop on Advances in Language and Vision Research	programs that see a picture and speak about it
+americasnlp	AmericasNLP	Workshop on Natural Language Processing for Indigenous Languages of the Americas	programs for the native languages of the Americas, such as Quechua and Guarani
+analogyangle	Analogy-Angle	Workshop on Analogical Abstraction in Cognition, Perception, and Language	seeing that two different things are alike, as a heart is like a pump
+arabicnlp	ArabicNLP (WANLP)	Arabic Natural Language Processing Conference (the Arabic Natural Language Processing Workshop until 2022)	programs that read and write Arabic and its dialects
+argmining	ArgMining	Workshop on Argument Mining	finding claims and the reasons for them in debates, essays and court papers
+atanlp	ATANLP	Workshop on Applications of Tree Automata in Natural Language Processing	small machines that read and rewrite the trees of sentences
+autosimtrans	AutoSimTrans	Workshop on Automatic Simultaneous Translation	translating a speech while the speaker is still talking
+bea	BEA	Workshop on Innovative Use of NLP for Building Educational Applications	programs that mark essays, find mistakes and help people learn
+bigpicture	Big Picture	The Big Picture Workshop: Crafting a Research Narrative	papers that join many small results into one story
+bioasq	BioASQ	BioASQ Workshop on Large-Scale Biomedical Semantic Indexing and Question Answering	a contest of programs that answer questions of doctors and biologists
+bionlp	BioNLP	Workshop on Biomedical Natural Language Processing	reading medical records and papers of biology with a computer
+blackboxnlp	BlackboxNLP	Workshop on Analyzing and Interpreting Neural Networks for NLP	looking inside a neural network to see what it knows about language
+bsnlp	Slavic NLP (BSNLP)	Workshop on Slavic Natural Language Processing (Balto-Slavic Natural Language Processing)	programs for Slavic and Baltic languages, such as Polish, Russian and Lithuanian
+bucc	BUCC	Workshop on Building and Using Comparable Corpora	texts in two languages that speak of the same things but are not translations
+c3nlp	C3NLP	Workshop on Cross-Cultural Considerations in NLP	language programs that respect different cultures
+calcs	CALCS	Workshop on Computational Approaches to Linguistic Code-Switching	speech that jumps between two languages in one sentence
+casework	CASE (EEUCA)	Workshop on Challenges and Applications of Automated Extraction of Socio-political Events from Text	finding protests, conflicts and other events of public life in the news
+cawl	CAWL	Workshop on Computation and Written Language	writing systems: letters, signs and spelling
+chum	CHum	Workshop on Computational Humor	programs that understand and make jokes
+climatenlp	ClimateNLP	Workshop on Natural Language Processing Meets Climate Change	reading reports and news about the climate with a computer
+clinicalnlp	ClinicalNLP	Clinical Natural Language Processing Workshop	reading the notes that doctors write about their patients
+clpsych	CLPsych	Workshop on Computational Linguistics and Clinical Psychology	what the words of a person can tell about the health of the mind
+cmcl	CMCL	Workshop on Cognitive Modeling and Computational Linguistics	computer models of how people read, speak and understand
+newsstory	EventStory (CNS)	Events and Stories in the News Workshop (Computing News Storylines)	joining single news items into one long story
+codi	CODI	Workshop on Computational Approaches to Discourse	how sentences make a whole text or a talk
+cogacll	CogACLL	Workshop on Cognitive Aspects of Computational Language Learning	how people and computers learn a language
+computel	ComputEL	Workshop on the Use of Computational Methods in the Study of Endangered Languages	saving languages that few people still speak
+conll	CoNLL	Conference on Computational Natural Language Learning	programs that learn language, with a common contest every year
+constraintws	CONSTRAINT	Workshop on Combating Online Hostile Posts in Regional Languages during Emergency Situations	finding hate and false news in posts during a crisis
+cslp	CSLP	Workshop on Constraints and Language Processing	grammar as a set of conditions that a good sentence must meet
+customnlp4u	CustomNLP4U	Workshop on Customizable NLP	fitting a language program to one person, group or trade
+cvsc	CVSC	Workshop on Continuous Vector Space Models and their Compositionality	words written as rows of numbers, and how to add them up into phrases
+deelio	DeeLIO	Deep Learning Inside Out: Workshop on Knowledge Extraction and Integration for Deep Learning Architectures	taking knowledge out of neural networks and putting it in
+deeplo	DeepLo	Workshop on Deep Learning Approaches for Low-Resource NLP	neural networks for languages and tasks with few examples
+discomt	DiscoMT	Workshop on Discourse in Machine Translation	translating a whole text and not one sentence at a time
+dmr	DMR	International Workshop on Designing Meaning Representations	how to draw the meaning of a sentence as a graph
+dravidianlangtech	DravidianLangTech	Workshop on Speech and Language Technologies for Dravidian Languages	programs for Tamil, Telugu, Kannada, Malayalam and their relatives
+ecnlp	ECNLP	Workshop on e-Commerce and NLP	language programs for web shops: search, reviews, questions of buyers
+econlp	ECONLP	Workshop on Economics and Natural Language Processing	what news and reports say about money and markets
+enlg	ENLG	European Workshop on Natural Language Generation	programs that write texts by themselves, for example a weather report from numbers
+eventsws	EVENTS	Workshop on EVENTS: Definition, Detection, Coreference, and Representation	what an event is and how to find it in a text
+exprom	ExProM	Workshop on Extra-Propositional Aspects of Meaning in Computational Linguistics	doubt, denial and attitude: how sure the writer is
+fever	FEVER	Workshop on Fact Extraction and VERification	checking a statement against trusted texts
+fieldmatters	Field Matters	Workshop on NLP Applications to Field Linguistics	help for linguists who record languages in far villages
+figlang	FigLang (Metaphor)	Workshop on Figurative Language Processing (Workshop on Metaphor in NLP)	metaphors, irony and other words that do not mean what they say
+corpusfront	Frontiers in Corpus Annotation	Workshop on Frontiers in Linguistically Annotated Corpora	joining different marks of grammar and meaning in one collection of texts
+geaf	GEAF	Grammar Engineering Across Frameworks Workshop	writing large grammars for computers in different schools of linguistics
+gebnlp	GeBNLP	Workshop on Gender Bias in Natural Language Processing	programs that treat women and men unequally, and how to repair them
+gemnlg	GEM	Workshop on Natural Language Generation, Evaluation, and Metrics	how to measure whether a text written by a program is good
+gems	GEMS	Workshop on GEometrical Models of Natural Language Semantics	words as points in space: the nearer the points, the closer the meaning
+humeval	HumEval	Workshop on Human Evaluation of NLP Systems	people who judge the work of language programs, and how to ask them properly
+hytra	HyTra	Workshop on Hybrid Approaches to Machine Translation	translation that joins rules with learning from examples
+in2writing	In2Writing	Workshop on Intelligent and Interactive Writing Assistants	programs that help a person write
+inlg	INLG	International Natural Language Generation Conference	programs that write texts by themselves
+insightsnlp	Insights	Workshop on Insights from Negative Results in NLP	good ideas that did not work, and what they teach
+iral	IRAL	International Workshop on Information Retrieval with Asian Languages	search engines for Chinese, Japanese, Korean and other languages of Asia
+iwp	IWP	International Workshop on Paraphrasing	saying the same thing in other words
+iwpt	IWPT	International Conference on Parsing Technologies	finding the structure of a sentence by a computer
+iwslt	IWSLT	International Conference on Spoken Language Translation	programs that translate speech, with a common contest every year
+kallm	KaLLM	Workshop on Knowledge Graphs and Large Language Models	joining nets of facts with language models
+knowllm	KnowLLM (KnowFM)	Workshop on Towards Knowledgeable Language Models (Foundation Models)	what language models know, and how to correct and extend it
+knowledgenlp	KnowledgeNLP	Workshop on Knowledge Augmented Methods for NLP	giving language programs facts from outside
+kraq	KRAQ	Workshop on Knowledge and Reasoning for Answering Questions	answering questions by thinking and not only by searching
+latech	LaTeCH	Workshop on Language Technology for Cultural Heritage, Social Sciences, and Humanities	language programs for museums, archives and the study of history and literature
+lingannot	LAW	Linguistic Annotation Workshop	marking texts by hand, for example nouns and names, so that programs can learn from them
+lchange	LChange	International Workshop on Computational Approaches to Historical Language Change	how the meanings of words change over the centuries
+linkedling	LDL	Workshop on Linked Data in Linguistics	joining dictionaries and text collections of the web into one net
+loresmt	LoResMT	Workshop on Technologies for Machine Translation of Low-Resource Languages	translation for languages with few texts
+lsm	LSM	Workshop on Language in Social Media	how people write in blogs, forums and tweets
+ltedi	LT-EDI	Workshop on Language Technology for Equality, Diversity, and Inclusion	language programs that serve everybody, whatever their language, age or health
+mlri	MLRI	Workshop on Multilingual Language Resources and Interoperability	dictionaries and text collections of many languages that fit together
+mol	MoL	Meeting on the Mathematics of Language	exact mathematics of grammar and meaning
+msrws	MSR	Workshop on Multilingual Surface Realisation	the last step of writing by a computer: putting words in the right order and form
+multiling	MultiLing	Workshop on Multilingual Summarization	summaries of texts in many languages
+mwe	MWE	Workshop on Multiword Expressions	groups of words that act as one, such as "kick the bucket" and "traffic light"
+newsnamed	NEWS	Named Entities Workshop	names of people and places, and how to write them in another alphabet
+ngt	NGT (WNMT)	Workshop on Neural Generation and Translation (Workshop on Neural Machine Translation)	neural networks that translate and write texts
+nlp4convai	NLP4ConvAI	Workshop on Natural Language Processing for Conversational AI	programs that hold a talk with people
+nlp4dh	NLP4DH	International Conference on Natural Language Processing for Digital Humanities	language programs for the study of literature, history and art
+nlp4pi	NLP4PI	Workshop on NLP for Positive Impact	language programs that do good: health, education, help in disasters
+nlpcovid	NLP-COVID19	Workshop on NLP for COVID-19	reading papers and posts about the pandemic of 2020 with a computer
+nlpcss	NLP+CSS	Workshop on Natural Language Processing and Computational Social Science	learning about society from texts
+nlpmc	NLPMC	Workshop on Natural Language Processing for Medical Conversations	what doctors and patients say to each other, written down and understood by a program
+nlposs	NLP-OSS	Workshop for Natural Language Processing Open Source Software	free language programs and the people who make them
+nlptea	NLP-TEA	Workshop on Natural Language Processing Techniques for Educational Applications	programs that find mistakes of people who learn Chinese and other languages
+nlpxml	NLPXML	Workshop on NLP and XML	XML, a common way to mark up texts, in language programs
+olp	OLP	Workshop on Ontology Learning and Population	building maps of notions, such as "a cat is an animal", out of texts
+paralleltexts	Parallel Texts	Workshop on Building and Using Parallel Texts	texts with their translations, from which translation programs learn
+peoplesweb	People's Web	Workshop on the People's Web Meets NLP: Collaboratively Constructed Semantic Resources	using Wikipedia and other works written by many people
+pitr	PITR	Workshop on Predicting and Improving Text Readability for Target Reader Populations	measuring how hard a text is to read, and making it easier
+prepsem	Prepositions	ACL-SIGSEM Workshop on Prepositions	small words such as "in", "on" and "for", which are hard for a computer
+privatenlp	PrivateNLP	Workshop on Privacy in Natural Language Processing	keeping secret what people write while programs learn from it
+psychocomp	PsychoCompLA	Workshop on Psychocomputational Models of Human Language Acquisition	computer models of how a child learns to speak
+qard	QA in Restricted Domains	Workshop on Question Answering in Restricted Domains	answering questions in one narrow field, such as medicine or telephones
+realmagents	REALM	Workshop for Research on Agent Language Models	language models that act by themselves: plan, use tools, finish a task
+repeval	RepEval	Workshop on Evaluating Vector-Space Representations for NLP	testing whether rows of numbers catch the meaning of words
+repl4nlp	RepL4NLP	Workshop on Representation Learning for NLP	how a neural network turns words and sentences into numbers
+robonlp	SpLU-RoboNLP	Workshop on Spatial Language Understanding and Grounded Communication for Robotics (Language Grounding for Robotics)	robots that follow orders such as "bring the cup from the table"
+scil	SCiL	Society for Computation in Linguistics	the study of language itself with the help of computers
+sdproc	SDP	Workshop on Scholarly Document Processing	reading, joining and summarising scientific papers with a computer
+semeval	SemEval (Senseval)	International Workshop on Semantic Evaluation	a yearly contest of programs that understand the meaning of words and texts
+semitic	Semitic Languages	Workshop on Computational Approaches to Semitic Languages	programs for Arabic, Hebrew, Amharic and their relatives
+setqanlp	SETQA-NLP	Workshop on Software Engineering, Testing, and Quality Assurance for Natural Language Processing	building language programs that do not break
+sicon	SICon	Workshop on Social Influence in Conversations	how people persuade, calm and support each other in talk
+sigdial	SIGDIAL	Annual Meeting of the Special Interest Group on Discourse and Dialogue	talk between people and with machines
+sighan	SIGHAN (Chinese Language Processing)	SIGHAN Workshop on Chinese Language Processing	programs for Chinese, for example cutting a line of characters into words
+sigmorphon	SIGMORPHON (SIGPHON)	SIGMORPHON Workshop on Computational Research in Phonetics, Phonology, and Morphology	the sounds of speech and the parts of words
+sigturk	SIGTURK	Workshop on Natural Language Processing for Turkic Languages	programs for Turkish, Kazakh, Uzbek and their relatives
+sigtyp	SIGTYP	Workshop on Computational Typology and Multilingual NLP	what the languages of the world have in common and how they differ
+slpat	SLPAT	Workshop on Speech and Language Processing for Assistive Technologies	speech and language programs for people with disabilities
+smm4h	SMM4H	Social Media Mining for Health Workshop	what posts in social networks tell about medicines and illness
+socialnlp	SocialNLP	International Workshop on Natural Language Processing for Social Media	reading posts and comments with a computer
+spmrl	SPMRL	Workshop on Statistical Parsing of Morphologically Rich Languages	the structure of sentences in languages with many word endings, such as Hebrew and Hungarian
+spnlp	SPNLP	Workshop on Structured Prediction for NLP	programs whose answer is a whole tree or chain and not one label
+ssst	SSST	Workshop on Syntax, Semantics and Structure in Statistical Translation	grammar and meaning in translation programs
+starsem	*SEM	Joint Conference on Lexical and Computational Semantics	the meaning of words and sentences, studied with a computer
+storynlp	StoryNLP	Workshop on Storytelling	programs that tell and understand stories
+sustainlp	SustaiNLP	Workshop on Simple and Efficient Natural Language Processing	small and thrifty language programs that need less electricity
+tagplus	TAG+	International Workshop on Tree Adjoining Grammar and Related Formalisms	grammars that build a sentence by joining small trees
+teachingnlp	TeachingNLP	Workshop on Teaching Natural Language Processing	how to teach students to make language programs
+textgraphs	TextGraphs	Workshop on Graph-based Methods for Natural Language Processing	texts seen as nets of points and lines
+textinfer	TextInfer	Workshop on Applied Textual Inference	what follows from a text though it is not said
+textmeaning	Text Meaning	Workshop on Text Meaning and Interpretation	the full meaning of a text for a computer
+trustnlp	TrustNLP	Workshop on Trustworthy Natural Language Processing	language programs that are fair, safe and can explain themselves
+ucnlg	UCNLG	Workshop on Using Corpora for Natural Language Generation (Language Generation and Summarisation)	programs that learn to write from large collections of texts
+unimplicit	UnImplicit	Workshop on Understanding Implicit and Underspecified Language	what people leave unsaid but mean
+unlp	UNLP	Ukrainian Natural Language Processing Workshop	programs that read and write Ukrainian
+visionlang	VL	Workshop on Vision and Language	joining pictures and words
+vlc	VLC	Workshop on Very Large Corpora	learning from collections of millions of words (the later conference EMNLP grew beside it)
+wac	WAC	Web as Corpus Workshop	the web used as a huge collection of texts
+wassa	WASSA	Workshop on Computational Approaches to Subjectivity, Sentiment & Social Media Analysis	feelings and opinions in texts
+wat	WAT	Workshop on Asian Translation	translation between the languages of Asia, with a common contest
+winlp	WiNLP	Widening Natural Language Processing Workshop	first works of women and of researchers from countries seldom seen at conferences
+wmt	WMT	Conference on Machine Translation (Workshop on Statistical Machine Translation until 2015)	translation by a computer, with the best known yearly contest
+wnu	WNU (NUSE)	Workshop on Narrative Understanding	understanding stories: who does what and why
+wnut	W-NUT	Workshop on Noisy User-generated Text	texts with mistakes and slang, such as tweets
+woah	WOAH (ALW)	Workshop on Online Abuse and Harms (Abusive Language Online)	finding insults and hate on the web

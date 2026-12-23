@@ -1,0 +1,31 @@
+# IWPT 2020, held with ACL 2020
+# source: https://aclanthology.org/volumes/2020.iwpt-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Syntactic Parsing in Humans and Machines | Paola Merlo {Paola Merlo Dblpjexcjah}
+Distilling Neural Networks for Greener and Faster Dependency Parsing | Mark Anderson {Mark Anderson Dblpjjxggjcyf}; Carlos Gómez-Rodríguez {Carlos Gómez-Rodríguez Dblpjfxddbj}
+End-to-End Negation Resolution as Graph Parsing | Robin Kurtz {Robin Kurtz Dblpbdfxajha}; Stephan Oepen {Stephan Oepen Dblpdgxfehh}; Marco Kuhlmann {Marco Kuhlmann Dblpifxfhhh}
+Integrating Graph-Based and Transition-Based Dependency Parsers in the Deep Contextualized Era | Agnieszka Falenska {Agnieszka Falenska Dblpbiexdhea}; Anders Björkelund {Anders Björkelund Dblpcexjcic}; Jonas Kuhn {Jonas Kuhn Dblpdcxechb}
+Semi-supervised Parsing with a Variational Autoencoding Parser | Xiao Zhang {Xiao Zhang Dblpejxeehiybh}; Dan Goldwasser {Dan Goldwasser Dblpdixddic}
+Memory-bounded Neural Incremental Parsing for Psycholinguistic Prediction | Lifeng Jin {Lifeng Jin Dblpggxhgah}; William Schuler {William Schuler Dblpcbxeb}
+Obfuscation for Privacy-preserving Syntactic Parsing | Zhifeng Hu {Zhifeng Hu Dblpjfxcbj}; Serhii Havrylov {Serhii Havrylov Dblpcaaxifch}; Ivan Titov {Ivan Titov Dblpaixfdjbyb}; Shay B. Cohen {Shay B. Cohen Dblpaexfgcj}
+Tensors over Semirings for Latent-Variable Weighted Logic Programs | Esma Balkir {Esma Balkir Dblpbgexfgdg}; Daniel Gildea {Daniel Gildea Dblpfbxiee}; Shay B. Cohen {Shay B. Cohen Dblpaexfgcj}
+Advances in Using Grammars with Latent Annotations for Discontinuous Parsing | Kilian Gebhardt {Kilian Gebhardt Dblpbddxcfgf}
+Lexicalization of Probabilistic Linear Context-free Rewriting Systems | Richard Mörbitz {Richard Mörbitz Dblpcbcxefia}; Thomas Ruprecht {Thomas Ruprecht Dblpcecxecgd}
+Self-Training for Unsupervised Parsing with PRPN | Anhad Mohananey {Anhad Mohananey Dblpccfxgiea}; Katharina Kann {Katharina Kann Dblpbicxbjcd}; Samuel R. Bowman {Samuel R. Bowman Dblpbbgxafac}
+Span-Based LCFRS-2 Parsing | Miloš Stanojević {Miloš Stanojević Dblpbfdxjfja}; Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+Analysis of the Penn Korean Universal Dependency Treebank (PKT-UD): Manual Revision to Build Robust Parsing Model in Korean | Tae Hwan Oh {Tae Hwan Oh Dblpidxifa}; Ji Yoon Han {Ji Yoon Han Dblpbgbxbcia}; Hyonsu Choe {Hyonsu Choe Dblpcggxajhh}; Seokwon Park {Seokwon Park Dblpcggxbeaj}; Han He {Han He Dblpbgexedje}; Jinho D. Choi {Jinho D. Choi Dblpbhxibfg}; Na-Rae Han {Na-Rae Han Dblpafxcjgd}; Jena D. Hwang {Jena D. Hwang Dblpidxbajaf}; Hansaem Kim {Hansaem Kim Dblpbhgxbcjc}
+Statistical Deep Parsing for Spanish Using Neural Networks | Luis Chiruzzo {Luis Chiruzzo Dblpbgcxbffh}; Dina Wonsever {Dina Wonsever Dblpidxfhff}
+The Importance of Category Labels in Grammar Induction with Child-directed Utterances | Lifeng Jin {Lifeng Jin Dblpggxhgah}; William Schuler {William Schuler Dblpcbxeb}
+Overview of the IWPT 2020 Shared Task on Parsing into Enhanced Universal Dependencies | Gosse Bouma {Gosse Bouma Dblpbxgossebouma}; Djamé Seddah {Djamé Seddah Dblpbjxbegh}; Daniel Zeman {Daniel Zeman Dblpzxdanielzeman}
+Turku Enhanced Parser Pipeline: From Raw Text to Enhanced Graphs in the IWPT 2020 Shared Task | Jenna Kanerva {Jenna Kanerva Dblpbejxagjb}; Filip Ginter {Filip Ginter Dblpacxcgie}; Sampo Pyysalo {Sampo Pyysalo Dblpbjxcihh}
+Hybrid Enhanced Universal Dependencies Parsing | Johannes Heinecke {Johannes Heinecke Dblpgcxfhhh}
+Adaptation of Multilingual Transformer Encoder for Robust Enhanced Universal Dependency Parsing | Han He {Han He Dblpbgexedje}; Jinho D. Choi {Jinho D. Choi Dblpbhxibfg}
+Efficient EUD Parsing | Mathieu Dehouck {Mathieu Dehouck Dblpcaexbddj}; Mark Anderson {Mark Anderson Dblpjjxggjcyf}; Carlos Gómez-Rodríguez {Carlos Gómez-Rodríguez Dblpjfxddbj}
+Linear Neural Parsing and Hybrid Enhancement for Enhanced Universal Dependencies | Giuseppe Attardi {Giuseppe Attardi Dblpaxgattardi}; Daniele Sartiano {Daniele Sartiano Dblpbfaxfcgd}; Maria Simi {Maria Simi Dblpiixebfa}
+Enhanced Universal Dependency Parsing with Second-Order Inference and Mixture of Training Data | Xinyu Wang {Xinyu Wang Dblpgixbchhybd}; Yong Jiang {Yong Jiang Dblphexbffcyf}; Kewei Tu {Kewei Tu Dblpccxjbi}
+How Much of Enhanced UD Is Contained in UD? | Adam Ek {Adam Ek Dblpcbbxhebg}; Jean-Philippe Bernardy {Jean-Philippe Bernardy Dblpehxjcj}
+The ADAPT Enhanced Dependency Parser at the IWPT 2020 Shared Task | James Barry {James Barry Dblphcxjg}; Joachim Wagner {Joachim Wagner Dblpiaxfjbfyb}; Jennifer Foster {Jennifer Foster Dblpbexdaab}
+Køpsala: Transition-Based Graph Parsing via Efficient Training and Effective Encoding | Daniel Hershcovich {Daniel Hershcovich Dblpbefxjdce}; Miryam de Lhoneux {Miryam de Lhoneux Dblpbgdxbihd}; Artur Kulmizev {Artur Kulmizev Dblpcafxjcdg}; Elham Pejhan {Elham Pejhan Dblpcggxbdac}; Joakim Nivre {Joakim Nivre Dblpnxjoakimnivre}
+RobertNLP at the IWPT 2020 Shared Task: Surprisingly Simple Enhanced UD Parsing for English | Stefan Grünewald {Stefan Grünewald Dblpgcxghh}; Annemarie Friedrich {Annemarie Friedrich Dblpbcgxihef}
+@session Organizers |
+@talk Organizing committee | Gosse Bouma {Gosse Bouma Dblpbxgossebouma} [organizer]; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj} [organizer]; Stephan Oepen {Stephan Oepen Dblpdgxfehh} [organizer]; Kenji Sagae {Kenji Sagae Dblpbixbeb} [organizer]; Djamé Seddah {Djamé Seddah Dblpbjxbegh} [organizer]; Weiwei Sun {Weiwei Sun Dblpgdxgfgg} [organizer]; Anders Søgaard {Anders Søgaard Dblpdaxchfg} [organizer]; Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg} [organizer]; Dan Zeman {Daniel Zeman Dblpzxdanielzeman} [organizer]

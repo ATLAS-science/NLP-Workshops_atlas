@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Climate Policy Transformer: Utilizing NLP to track the coherence of Climate Policy Documents in the Context of the Paris Agreement,Prashant Singh; Erik Lehmann; Mark Tyrrell,,,climatenlp2024.txt
+1,2024,paper,Informing climate risk analysis using textual information - A research agenda,Andreas Dimmelmeier; Hendrik Doll; Malte Schierholz; Emily Kormanyos; Maurice Fehr; Bolei Ma; Jacob Beck; Alexander Fraser; Frauke Kreuter,,,climatenlp2024.txt
+1,2024,paper,My Climate Advisor: An Application of NLP in Climate Adaptation for Agriculture,Vincent Nguyen; Sarvnaz Karimi; Willow Hallgren; Ashley Harkin; Mahesh Prakash,,,climatenlp2024.txt
+1,2024,paper,Generative Debunking of Climate Misinformation,Francisco Zanartu; Yulia Otmakhova; John Cook; Lea Frermann,,,climatenlp2024.txt
+1,2024,paper,Decoding Climate Disagreement: A Graph Neural Network-Based Approach to Understanding Social Media Dynamics,Ruiran Su; Janet Pierrehumbert,,,climatenlp2024.txt
+1,2024,paper,"Evaluating ChatNetZero, an LLM-Chatbot to Demystify Climate Pledges",Angel Hsu; Mason Laney; Ji Zhang; Diego Manya; Linda Farczadi,,,climatenlp2024.txt
+1,2024,paper,Using LLMs to Build a Database of Climate Extreme Impacts,Ni Li; Shorouq Zahra; Mariana Brito; Clare Flynn; Olof Görnerup; Koffi Worou; Murathan Kurfali; Chanjuan Meng; Wim Thiery; Jakob Zscheischler; Gabriele Messori; Joakim Nivre,,,climatenlp2024.txt
+1,2024,paper,Envisioning NLP for intercultural climate communication,Steven Bird; Angelina Aquino; Ian Gumbula,,,climatenlp2024.txt
+1,2024,paper,EnClaim: A Style Augmented Transformer Architecture for Environmental Claim Detection,Diya Saha; Manjira Sinha; Tirthankar Dasgupta,,,climatenlp2024.txt
+1,2024,paper,LEAF: Predicting the Environmental Impact of Food Products based on their Name,Bas Krahmer,,,climatenlp2024.txt
+1,2024,paper,Large Scale Narrative Messaging around Climate Change: A Cross-Cultural Comparison,Haiqi Zhou; David G Hobson; Derek Ruths; Andrew Piper,,,climatenlp2024.txt
+1,2024,paper,Challenges in End-to-End Policy Extraction from Climate Action Plans,Nupoor Gandhi; Tom Corringham; Emma Strubell,,,climatenlp2024.txt
+1,2024,paper,Structuring Sustainability Reports for Environmental Standards with LLMs guided by Ontology,Aida Usmanova; Ricardo Usbeck,,,climatenlp2024.txt
+1,2024,paper,Unlearning Climate Misinformation in Large Language Models,Michael Fore; Simranjit Singh; Chaehong Lee; Amritanshu Pandey; Antonios Anastasopoulos; Dimitrios Stamoulis,,,climatenlp2024.txt
+1,2024,paper,Statements: Universal Information Extraction from Tables with Large Language Models for ESG KPIs,Lokesh Mishra; Sohayl Dhibi; Yusik Kim; Cesar Berrospi Ramis; Shubham Gupta; Michele Dolfi; Peter Staar,,,climatenlp2024.txt
+1,2024,paper,CLIMATELI: Evaluating Entity Linking on Climate Change Data,Shijia Zhou; Siyao Peng; Barbara Plank,,,climatenlp2024.txt
+1,2024,paper,Aligning Unstructured Paris Agreement Climate Plans with Sustainable Development Goals,Daniel Spokoyny; Janelle Cai; Tom Corringham; Taylor Berg-Kirkpatrick,,,climatenlp2024.txt
+1,2024,paper,Granular Analysis of Social Media Users’ Truthfulness Stances Toward Climate Change Factual Claims,Haiqi Zhang; Zhengyuan Zhu; Zeyu Zhang; Jacob Devasier; Chengkai Li,,,climatenlp2024.txt
+1,2024,paper,SDG target detection in environmental reports using Retrieval-augmented Generation with LLMs,Dario Garigliotti,,,climatenlp2024.txt
+1,2024,paper,Assessing the Effectiveness of GPT-4o in Climate Change Evidence Synthesis and Systematic Assessments: Preliminary Insights,Elphin Joe; Sai Koneru; Christine Kirchhoff,,,climatenlp2024.txt
+1,2024,session,Organizers,,,,climatenlp2024.txt
+1,2024,talk,Organizing committee,Dominik Stammbach (organizer); Jingwei Ni (organizer); Tobias Schimanski (organizer); Kalyan Dutia (organizer); Alok Singh (organizer); Julia Bingler (organizer); Christophe Christiaen (organizer); Neetu Kushwaha (organizer); Veruska Muccione (organizer); Saeid A. Vaghefi (organizer); Markus Leippold (organizer),Organizers,,climatenlp2024.txt
+2,2025,paper,Enhancing Retrieval for ESGLLM via ESG-CID: A Disclosure Content Index Finetuning Dataset for Mapping GRI and ESRS,Shafiuddin Rehan Ahmed; Ankit Shah; Quan Hung Tran; Vivek Khetan; Sukryool Kang; Ankit Mehta; Yujia Bao; Wei Wei,,,climatenlp2025.txt
+2,2025,paper,"Judging It, Washing It: Scoring and Greenwashing Corporate Climate Disclosures using Large Language Models",Marianne Chuang; Gabriel Chuang; Cheryl Chuang; John Chuang,,,climatenlp2025.txt
+2,2025,paper,Bridging AI and Carbon Capture: A Dataset for LLMs in Ionic Liquids and CBE Research,Sougata Saha; Gaurab Sarkar,,,climatenlp2025.txt
+2,2025,paper,Applying the Character-Role Narrative Framework with LLMs to Investigate Environmental Narratives in Scientific Editorials and Tweets,Francesca Grasso; Stefano Locci; Manfred Stede,,,climatenlp2025.txt
+2,2025,paper,Integrating Expert Labels into LLM-based Emission Goal Detection: Example Selection vs Automatic Prompt Design,Marco Wrzalik; Adrian Ulges; Anne Uersfeld; Florian Faust; Viola Campos,,,climatenlp2025.txt
+2,2025,paper,ClimateIE: A Dataset for Climate Science Information Extraction,Huitong Pan; Mustapha Adamu; Qi Zhang; Eduard Dragut; Longin Jan Latecki,,,climatenlp2025.txt
+2,2025,paper,Biodiversity ambition analysis with Large Language Models,Stefan Troost; Roos Immerzeel; Christoph Krueger,,,climatenlp2025.txt
+2,2025,paper,AI and Climate Change Discourse: What Opinions Do Large Language Models Present?,Marcelo Sartori Locatelli; Pedro Dutenhefner; Arthur Buzelin; Pedro Loures Alzamora; Yan Aquino; Pedro Augusto Torres Bento; Samira Malaquias; Victoria Estanislau; Caio Santana; Lucas Dayrell; Marisa Affonso Vasconcelos; Wagner Meira Jr.; Virgilio Almeida,,,climatenlp2025.txt
+2,2025,paper,Evaluating Retrieval Augmented Generation to Communicate UK Climate Change Information,Arjun Biswas; Hatim Chahout; Tristan Pigram; Hang Dong; Hywel T.P. Williams; Fai Fung; Hailun Xie,,,climatenlp2025.txt
+2,2025,paper,An Automated LLM-based Pipeline for Asset-Level Database Creation to Assess Deforestation Impact,Avanija Menon; Ovidiu Serban,,,climatenlp2025.txt
+2,2025,paper,Detecting Hyperpartisanship and Rhetorical Bias in Climate Journalism: A Sentence-Level Italian Dataset,Michele Joshua Maggini; Davide Bassi; Pablo Gamallo,,,climatenlp2025.txt
+2,2025,paper,Scaling Species Diversity Analysis in Carbon Credit Projects with Large-Context LLMs,Jessica Walkenhorst; Colin McCormick,,,climatenlp2025.txt
+2,2025,paper,ClimateEval: A Comprehensive Benchmark for NLP Tasks Related to Climate Change,Murathan Kurfali; Shorouq Zahra; Joakim Nivre; Gabriele Messori,,,climatenlp2025.txt
+2,2025,paper,Bidirectional Topic Matching: Quantifying Thematic Intersections Between Climate Change and Climate Mitigation News Corpora Through Topic Modelling,Raven Adam; Marie Kogler,,,climatenlp2025.txt
+2,2025,paper,CPIQA: Climate Paper Image Question Answering Dataset for Retrieval-Augmented Generation with Context-based Query Expansion,Rudra Mutalik; Abiram Panchalingam; Loitongbam Gyanendro Singh; Timothy J. Osborn; Ed Hawkins; Stuart E. Middleton,,,climatenlp2025.txt
+2,2025,paper,Robust Table Information Extraction from Sustainability Reports: A Time-Aware Hybrid Two-Step Approach,Hendrik Weichel; Martin Simon; Jörg Schäfer,,,climatenlp2025.txt
+2,2025,paper,Listen to the Context: Towards Faithful Large Language Models for Retrieval Augmented Generation on Climate Questions,David Thulke; Jakob Kemmler; Christian Dugast; Hermann Ney,,,climatenlp2025.txt
+2,2025,paper,Interactive platform for the exploration of large-scale ‘living’ systematic maps,Tim Repke,,,climatenlp2025.txt
+2,2025,paper,Transforming adaptation tracking: benchmarking Transformer-based NLP approaches to retrieve adaptation-relevant information from climate policy text,Jetske Bonenkamp; Robbert Biesbroek; Ioannis N. Athanasiadis,,,climatenlp2025.txt
+2,2025,paper,LLM-Driven Estimation of Personal Carbon Footprint from Dialogues,Shuqin Li; Huifang Du; Haofen Wang,,,climatenlp2025.txt
+2,2025,paper,Can Reasoning LLMs Synthesize Complex Climate Statements?,Yucheng Lu,,,climatenlp2025.txt
+2,2025,session,Organizers,,,,climatenlp2025.txt
+2,2025,talk,Organizing committee,Kalyan Dutia (organizer); Peter Henderson (organizer); Markus Leippold (organizer); Christopher Manning (organizer); Gaku Morio (organizer); Veruska Muccione (organizer); Jingwei Ni (organizer); Tobias Schimanski (organizer); Dominik Stammbach (organizer); Alok Singh (organizer); Alba (Ruiran) Su (organizer); Saeid A. Vaghefi (organizer),Organizers,,climatenlp2025.txt

@@ -1,0 +1,25 @@
+# Settings of the SIGTYP atlas. It has no repository of its own: it lives in
+# the folder sigtyp/ of the atlas of natural language processing workshops, and its page is docs/sigtyp/
+# (build: ATLAS_SUB=sigtyp). Made by tools/import_workshops.py.
+id: sigtyp
+short: "SIGTYP"
+name: "Workshop on Computational Typology and Multilingual NLP"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NLP-Workshops_atlas
+site: https://atlas-science.github.io/NLP-Workshops_atlas/sigtyp/
+intro: >-
+  Every circle is a person who took part in SIGTYP (Workshop on Computational Typology and Multilingual NLP).
+  It is about what the languages of the world have in common and how they differ.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2019, 2025), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+  The papers of the workshops held with ACL come from the ACL Anthology.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2019 (the page of the workshop does not name them or their authors), and the workshops held with other conferences than ACL.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

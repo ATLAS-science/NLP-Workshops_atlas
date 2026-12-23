@@ -1,0 +1,45 @@
+# SemEval 2001, held with ACL 2001
+# source: https://aclanthology.org/volumes/S01-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+SENSEVAL-2: Overview | Philip Edmonds {Philip Edmonds Dblpexphilipedmonds}; Scott Cotton {Scott Cotton Dblpgaxbihh}
+The Basque Task: Did Systems Perform in the Upperbound? | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Elena Garcia {Elena Garcia Dblpgjxgjdf}; Mikel Lersundi {Mikel Lersundi Dblpeixcagc}; David Martinez {David Martinez Dblpacxfhhdyb}; Eli Pociello {Eli Pociello Dblpeaxcgab}
+Dutch Word Sense Disambiguation: Data and Preliminary Results | Iris Hendrickx {Iris Hendrickx Dblpdfxcdda}; Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}
+English Lexical Sample Task Description | Adam Kilgarriff {Adam Kilgarriff Dblpagxfddi}
+English Tasks: All-Words and Verb Lexical Sample | Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}; Christiane Fellbaum {Christiane Fellbaum Dblpabxccbf}; Scott Cotton {Scott Cotton Dblpgaxbihh}; Lauren Delfs {Lauren Delfs Dblpcbdxecig}; Hoa Trang Dang {Hoa Trang Dang Dblpacxbdfg}
+Sensiting Inflectionality: Estonian Task for SENSEVAL-2 | Neeme Kahusk {Neeme Kahusk Dblpefxbbaij}; Heili Orav {Heili Orav Dblpbdxbbaij}; Haldur Õim {Haldur Õim Dblpfjxbbaii}
+The Italian Lexical Sample Task | Francesca Bertagna {Francesca Bertagna Dblpeixdhgd}; Claudia Soria {Claudia Soria Dblpjfxdbhj}; Nicoletta Calzolari {Nicoletta Calzolari Dblpjcxchfj}
+SENSEVAL-2 Japanese Dictionary Task | Kiyoaki Shirai {Kiyoaki Shirai Dblpdfxgjfe}
+SENSEVAL-2 Japanese Translation Task | Sadao Kurohashi {Sadao Kurohashi Dblpecxcbej}
+Framework and Results for the Spanish SENSEVAL | German Rigau {German Rigau Dblpggxbefg}; Mariona Taulé {Mariona Taulé Dblpaaxfffe}; Ana Fernandez {Ana Fernandez Dblpcbdxecbi}; Julio Gonzalo {Julio Gonzalo Dblpfcxdffj}
+SENSEVAL-2 The Swedish Framework | Dimitrios Kokkinakis {Dimitrios Kokkinakis Dblpchxcbad}; Jerker Järborg {Jerker Järborg Dblpbbgxagde}; Yvonne Cederholm {Yvonne Cederholm Dblpbbgxabde}
+The SENSEVAL-2 Panel on Domains, Topics and Senses | Paul Buitelaar {Paul Buitelaar Dblpaixdahf}
+The Japanese Translation Task: Lexical and Structural Perspectives | Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Atsushi Okazaki {Atsushi Okazaki Dblpcbdxecja}; Takenobu Tokunaga {Takenobu Tokunaga Dblpdfxegbe}; Hozumi Tanaka {Hozumi Tanaka Dblpgixhaah}
+Supervised Sense Tagging using Support Vector Machines | Clara Cabezas {Clara Cabezas Dblpeaxgihj}; Philip Resnik {Philip Resnik Dblppxphilipresnik}; Jessica Stevens {Jessica Stevens Dblpcbdxecii}
+Probabilistic Network Models for Word Sense Disambiguation | Gerald Chao {Gerald Chao Dblpeixcfii}; Michael G. Dyer {Michael G. Dyer Dblpdxmgdyer}
+Improving WSD with Multi-Level View of Context Monitored by Similarity Measure | Eric Crestan {Eric Crestan Dblpdjxccdh}; Marc El-Bèze {Marc El-Bèze Dblpcgxcibb}; Claude de Loupy {Claude de Loupy Dblpagxgfff}
+Using LazyBoosting for Word Sense Disambiguation | Gerard Escudero {Gerard Escudero Dblpehxddca}; Lluís Màrquez {Lluís Màrquez Dblpgcxd}; German Rigau {German Rigau Dblpggxbefg}
+The UNED Systems at SENSEVAL-2 | David Fernández-Amorós {David Fernández-Amorós Dblpidxfbjb}; Julio Gonzalo {Julio Gonzalo Dblpfcxdffj}; Felisa Verdejo {Felisa Verdejo Dblpvxmfelisaverdejo}
+Semantic Tagging Using WordNet Examples | Sherwood Haynes {Sherwood Haynes Dblpcbdxeccc}
+Classifier Optimization and Combination in the English All Words Task | Véronique Hoste {Véronique Hoste Dblphxveroniquehoste}; Anne Kool {Anne Kool Dblpbfhxegdd}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+Combining Heterogeneous Classifiers for Word-Sense Disambiguation | H. Tolga Ilhan {H. Tolga Ilhan Dblpcbdxdeef}; Sepandar D. Kamvar {Sepandar D. Kamvar Dblpfdxfaae}; Dan Klein {Dan Klein Dblpjdxgaifyb}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}; Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}
+The Språkdata-ML System as Used for SENSEVAL-2 | Dimitrios Kokkinakis {Dimitrios Kokkinakis Dblpchxcbad}
+ATR-SLT System for SENSEVAL-2 Japanese Translation Task | Tadashi Kumano {Tadashi Kumano Dblpfdxbcfj}; Hideki Kashioka {Hideki Kashioka Dblpjcxgjhi}; Hideki Tanaka {Hideki Tanaka Dblpffxdide}
+Sense and Deduction: The Power of Peewees Applied to the SENSEVAL-2 Swedish Lexical Sample Task | Torbjörn Lager {Torbjörn Lager Dblpihxedgi}; Natalia Zinovjeva {Natalia Zinovjeva Dblpcbdxecgb}
+Primitive-Based Word Sense Disambiguation for SENSEVAL-2 | Beng Tat Lim {Beng Tat Lim Dblpcbdxecgj}; Zaharin Yusoff {Zaharin Yusoff Dblpahxcfda}; Enya Kong Tang {Enya Kong Tang Dblpfcxbhii}; Cheng Ming Guo {Cheng Ming Guo Dblpcbdxechh}
+Use of Machine Readable Dictionaries for Word-Sense Disambiguation in SENSEVAL-2 | Kenneth C. Litkowski {Kenneth C. Litkowski Dblpjexecdj}
+Using Domain Information for Word Sense Disambiguation | Bernardo Magnini {Bernardo Magnini Dblpajxbice}; Carlo Strapparava {Carlo Strapparava Dblpfbxccdh}; Giovanni Pezzulo {Giovanni Pezzulo Dblpgaxfcii}; Alfio Gliozzo {Alfio Gliozzo Dblpfhxcdih}
+Decision Lists for English and Basque | David Martinez {David Martinez Dblpacxfhhdyb}; Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}
+Disambiguating Noun and Verb Senses Using Automatically Acquired Selectional Preferences | Diana McCarthy {Diana McCarthy Dblpejxbbce}; John Carroll {John Carroll Dblpcxjohnacarroll}; Judita Preiss {Judita Preiss Dblpcbxdhbc}
+Combination of Contextual Features for Word Sense Disambiguation: LIU-WSD | Magnus Merkel {Magnus Merkel Dblpbfxgcdi}; Mikael Andersson {Mikael Andersson Dblpdaxcggd}
+Pattern Learning and Active Feature Selection for Word Sense Disambiguation | Rada F. Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Dan I. Moldovan {Dan Moldovan Dblpmxdanimoldovan}
+The University of Alicante Word Sense Disambiguation System | Andrés Montoyo {Andrés Montoyo Dblpgfxgech}; Armando Suárez {Armando Suárez Dblpcixbbfb}
+Japanese Word Sense Disambiguation using the Simple Bayes and Support Vector Machine Methods | Masaki Murata {Masaki Murata Dblpijxcbff}; Masao Utiyama {Masao Utiyama Dblphgxfhef}; Kiyotaka Uchimoto {Kiyotaka Uchimoto Dblpejxbggg}; Qing Ma {Qing Ma Dblpdaxeffg}; Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}
+Machine Learning with Lexical Features: The Duluth Approach to SENSEVAL-2 | Ted Pedersen {Ted Pedersen Dblphbxhja}
+Anaphora Resolution with Word Sense Disambiguation | Judita Preiss {Judita Preiss Dblpcbxdhbc}
+KUNLP system using Classification Information Model at SENSEVAL-2 | Hee-Cheol Seo {Hee-Cheol Seo Dblpagxdidb}; Sang-Zoo Lee {Sang-Zoo Lee Dblpjcxbfch}; Hae-Chang Rim {Hae-Chang Rim Dblpgbxefid}; Ho Lee {Ho Lee Dblpdgxbgfj}
+WASP-Bench: a Lexicographic Tool Supporting Word Sense Disambiguation | David Tugwell {David Tugwell Dblpigxdccj}; Adam Kilgarriff {Adam Kilgarriff Dblpagxfddi}
+Word Translation Based on Machine Learning Models Using Translation Memory and Corpora | Kiyotaka Uchimoto {Kiyotaka Uchimoto Dblpejxbggg}; Satoshi Sekine {Satoshi Sekine Dblpbaxbgd}; Masaki Murata {Masaki Murata Dblpijxcbff}; Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}
+Automatic WSD: Does it Make Sense of Estonian? | Kadri Vider {Kadri Vider Dblpjaxbbaii}; Kaarel Kaljurand {Kaarel Kaljurand Dblpebxffjh}
+The John Hopkins SENSEVAL-2 System Descriptions | David Yarowsky {David Yarowsky Dblpcfxdiaf}; Silviu Cucerzan {Silviu Cucerzan Dblpgixeajh}; Radu Florian {Radu Florian Dblpjbxggd}; Charles Schafer {Charles Schafer Dblpdbxdecg}; Richard Wicentowski {Richard Wicentowski Dblpaexdhjb}
+@session Organizers |
+@talk Organizing committee | Judita Preiss {Judita Preiss Dblpcbxdhbc} [organizer]; David Yarowsky {David Yarowsky Dblpcfxdiaf} [organizer]

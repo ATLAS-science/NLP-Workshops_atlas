@@ -1,0 +1,83 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Repetition and Language Models and Comparable Corpora,Ken Church,,,bucc2009.txt
+1,2009,paper,Extracting Lay Paraphrases of Specialized Expressions from Monolingual Comparable Medical Corpora,Louise Deléger; Pierre Zweigenbaum,,,bucc2009.txt
+1,2009,paper,An Extensible Crosslinguistic Readability Framework,Jesse Kirchner; Justin Nuger; Yi Zhang,,,bucc2009.txt
+1,2009,paper,An Analysis of the Calque Phenomena Based on Comparable Corpora,Marie Garnier; Patrick Saint-Dizier,,,bucc2009.txt
+1,2009,paper,Active Learning of Extractive Reference Summaries for Lecture Speech Summarization,Jian Zhang; Pascale Fung,,,bucc2009.txt
+1,2009,paper,Train the Machine with What It Can Learn—Corpus Selection for SMT,Xiwu Han; Hanzhang Li; Tiejun Zhao,,,bucc2009.txt
+1,2009,paper,Mining Name Translations from Comparable Corpora by Creating Bilingual Information Networks,Heng Ji,,,bucc2009.txt
+1,2009,paper,Chinese-Uyghur Sentence Alignment: An Approach Based on Anchor Sentences,Samat Mamitimin; Min Hou,,,bucc2009.txt
+1,2009,paper,Exploiting Comparable Corpora with TER and TERp,Sadaf Abdul-Rauf; Holger Schwenk,,,bucc2009.txt
+1,2009,paper,Compilation of Specialized Comparable Corpora in French and Japanese,Lorraine Goeuriot; Emmanuel Morin; Béatrice Daille,,,bucc2009.txt
+1,2009,paper,Toward Categorization of Sign Language Corpora,Jérémie Segouat; Annelies Braffort,,,bucc2009.txt
+1,2009,session,Organizers,,,,bucc2009.txt
+1,2009,talk,Organizing committee,Pascale Fung (organizer); Pierre Zweigenbaum (organizer); Reinhard Rapp (organizer),Organizers,,bucc2009.txt
+2,2011,paper,Putting a Value on Comparable Data,Kevin Knight,,,bucc2011.txt
+2,2011,paper,The Copiale Cipher,Kevin Knight; Beáta Megyesi; Christiane Schaefer,,,bucc2011.txt
+2,2011,paper,Learning the Optimal Use of Dependency-parsing Information for Finding Translations with Comparable Corpora,Daniel Andrade; Takuya Matsuzaki; Jun’ichi Tsujii,,,bucc2011.txt
+2,2011,paper,Building and Using Comparable Corpora for Domain-Specific Bilingual Lexicon Extraction,Darja Fišer; Nikola Ljubešić; Špela Vintar; Senja Pollak,,,bucc2011.txt
+2,2011,paper,Bilingual Lexicon Extraction from Comparable Corpora Enhanced with Parallel Corpora,Emmanuel Morin; Emmanuel Prochasson,,,bucc2011.txt
+2,2011,paper,Bilingual Lexicon Extraction from Comparable Corpora as Metasearch,Amir Hazem; Emmanuel Morin; Sebastian Peña Saldarriaga,,,bucc2011.txt
+2,2011,paper,Two Ways to Use a Noisy Parallel News Corpus for Improving Statistical Machine Translation,Souhir Gahbiche-Braham; Hélène Bonneau-Maynard; François Yvon,,,bucc2011.txt
+2,2011,paper,Paraphrase Fragment Extraction from Monolingual Comparable Corpora,Rui Wang; Chris Callison-Burch,,,bucc2011.txt
+2,2011,paper,Extracting Parallel Phrases from Comparable Data,Sanjika Hewavitharana; Stephan Vogel,,,bucc2011.txt
+2,2011,paper,Active Learning with Multiple Annotations for Comparable Data Classification Task,Vamshi Ambati; Sanjika Hewavitharana; Stephan Vogel; Jaime Carbonell,,,bucc2011.txt
+2,2011,paper,How Comparable are Parallel Corpora? Measuring the Distribution of General Vocabulary and Connectives,Bruno Cartoni; Sandrine Zufferey; Thomas Meyer; Andrei Popescu-Belis,,,bucc2011.txt
+2,2011,paper,Identifying Parallel Documents from a Large Bilingual Collection of Texts: Application to Parallel Article Extraction in Wikipedia,Alexandre Patry; Phillippe Langlais,,,bucc2011.txt
+2,2011,paper,Comparable Fora,Johanka Spoustová; Miroslav Spousta,,,bucc2011.txt
+2,2011,paper,Unsupervised Alignment of Comparable Data and Text Resources,Anja Belz; Eric Kow,,,bucc2011.txt
+2,2011,paper,Cross-lingual Slot Filling from Comparable Corpora,Matthew Snover; Xiang Li; Wen-Pin Lin; Zheng Chen; Suzanne Tamang; Mingmin Ge; Adam Lee; Qi Li; Hao Li; Sam Anzaroot; Heng Ji,,,bucc2011.txt
+2,2011,paper,Towards a Data Model for the Universal Corpus,Steven Abney; Steven Bird,,,bucc2011.txt
+2,2011,paper,An Expectation Maximization Algorithm for Textual Unit Alignment,Radu Ion; Alexandru Ceauşu; Elena Irimia,,,bucc2011.txt
+2,2011,paper,Building a Web-Based Parallel Corpus and Filtering Out Machine-Translated Text,Alexandra Antonova; Alexey Misyurev,,,bucc2011.txt
+2,2011,paper,Language-Independent Context Aware Query Translation using Wikipedia,Rohit Bharadwaj G; Vasudeva Varma,,,bucc2011.txt
+2,2011,session,Organizers,,,,bucc2011.txt
+2,2011,talk,Organizing committee,Pierre Zweigenbaum (organizer); Reinhard Rapp (organizer); Serge Sharoff (organizer),Organizers,,bucc2011.txt
+3,2013,paper,Cross-lingual WSD for Translation Extraction from Comparable Corpora,Marianna Apidianaki; Nikola Ljubešić; Darja Fišer,,,bucc2013.txt
+3,2013,paper,Bilingual Lexicon Extraction via Pivot Language and Word Alignment Tool,Hong-Seok Kwon; Hyeong-Won Seo; Jae-Hoon Kim,,,bucc2013.txt
+3,2013,paper,Using WordNet and Semantic Similarity for Bilingual Terminology Mining from Comparable Corpora,Dhouha Bouamor; Nasredine Semmar; Pierre Zweigenbaum,,,bucc2013.txt
+3,2013,paper,A Comparison of Smoothing Techniques for Bilingual Lexicon Extraction from Comparable Corpora,Amir Hazem; Emmanuel Morin,,,bucc2013.txt
+3,2013,paper,Chinese–Japanese Parallel Sentence Extraction from Quasi–Comparable Corpora,Chenhui Chu; Toshiaki Nakazawa; Sadao Kurohashi,,,bucc2013.txt
+3,2013,paper,A modular open-source focused crawler for mining monolingual and bilingual corpora from the web,Vassilis Papavassiliou; Prokopis Prokopidis; Gregor Thurmair,,,bucc2013.txt
+3,2013,paper,Building basic vocabulary across 40 languages,Judit Ács; Katalin Pajkossy; András Kornai,,,bucc2013.txt
+3,2013,paper,Scientific registers and disciplinary diversification: a comparable corpus approach,Elke Teich; Stefania Degaetano-Ortlieb; Hannah Kermes; Ekaterina Lapshinova-Koltunski,,,bucc2013.txt
+3,2013,paper,Improving MT System Using Extracted Parallel Fragments of Text from Comparable Corpora,Rajdeep Gupta; Santanu Pal; Sivaji Bandyopadhyay,,,bucc2013.txt
+3,2013,paper,VARTRA: A Comparable Corpus for Analysis of Translation Variation,Ekaterina Lapshinova-Koltunski,,,bucc2013.txt
+3,2013,paper,Building Ontologies from Collaborative Knowledge Bases to Search and Interpret Multilingual Corpora,Yegin Genc; Elizabeth Lennon; Winter Mason; Jeffrey Nickerson,,,bucc2013.txt
+3,2013,paper,Using a Random Forest Classifier to recognise translations of biomedical terms across languages,Georgios Kontonatsios; Ioannis Korkontzelos; Sophia Ananiadou; Jun’ichi Tsujii,,,bucc2013.txt
+3,2013,paper,Comparing Multilingual Comparable Articles Based On Opinions,Motaz Saad; David Langlois; Kamel Smaïli,,,bucc2013.txt
+3,2013,paper,Mining for Domain-specific Parallel Text from Wikipedia,Magdalena Plamadă; Martin Volk,,,bucc2013.txt
+3,2013,paper,Gathering and Generating Paraphrases from Twitter with Application to Normalization,Wei Xu; Alan Ritter; Ralph Grishman,,,bucc2013.txt
+3,2013,paper,Learning Comparable Corpora from Latent Semantic Analysis Simplified Document Space,Ekaterina Stambolieva,,,bucc2013.txt
+3,2013,paper,Finding More Bilingual Webpages with High Credibility via Link Analysis,Chengzhi Zhang; Xuchen Yao; Chunyu Kit,,,bucc2013.txt
+3,2013,session,Organizers,,,,bucc2013.txt
+3,2013,talk,Organizing committee,Serge Sharoff (organizer); Pierre Zweigenbaum (organizer); Reinhard Rapp (organizer),Organizers,,bucc2013.txt
+4,2015,paper,Augmented Comparative Corpora and Monitoring Corpus in Chinese: LIVAC and Sketch Search Engine Compared,Benjamin K. Tsou,,,bucc2015.txt
+4,2015,paper,A Factory of Comparable Corpora from Wikipedia,Alberto Barrón-Cedeño; Cristina España-Bonet; Josu Boldoba; Lluís Màrquez,,,bucc2015.txt
+4,2015,paper,Knowledge-lean projection of coreference chains across languages,Yulia Grishina; Manfred Stede,,,bucc2015.txt
+4,2015,paper,Projective methods for mining missing translations in DBpedia,Laurent Jakubina; Phillippe Langlais,,,bucc2015.txt
+4,2015,paper,Attempting to Bypass Alignment from Comparable Corpora via Pivot Language,Alexis Linard; Béatrice Daille; Emmanuel Morin,,,bucc2015.txt
+4,2015,paper,Application of a Corpus to Identify Gaps between English Learners and Native Speakers,Katsunori Kotani; Takehiko Yoshimi,,,bucc2015.txt
+4,2015,paper,A Generative Model for Extracting Parallel Fragments from Comparable Documents,Somayeh Bakhshaei; Shahram Khadivi; Reza Safabakhsh,,,bucc2015.txt
+4,2015,paper,Evaluating Features for Identifying Japanese-Chinese Bilingual Synonymous Technical Terms from Patent Families,Zi Long; Takehito Utsuro; Tomoharu Mitsuhashi; Mikio Yamamoto,,,bucc2015.txt
+4,2015,paper,Extracting Bilingual Lexica from Comparable Corpora Using Self-Organizing Maps,Hyeong-Won Seo; Minah Cheon; Jae-Hoon Kim,,,bucc2015.txt
+4,2015,paper,Obtaining SMT dictionaries for related languages,Miguel Rios; Serge Sharoff,,,bucc2015.txt
+4,2015,paper,BUCC Shared Task: Cross-Language Document Similarity,Serge Sharoff; Pierre Zweigenbaum; Reinhard Rapp,,,bucc2015.txt
+4,2015,paper,AUT Document Alignment Framework for BUCC Workshop Shared Task,Atefeh Zafarian; Amir Pouya Agha Sadeghi; Fatemeh Azadi; Sonia Ghiasifard; Zeinab Ali Panahloo; Somayeh Bakhshaei; Seyyed Mohammad Mohammadzadeh Ziabary,,,bucc2015.txt
+4,2015,paper,LINA: Identifying Comparable Documents from Wikipedia,Emmanuel Morin; Amir Hazem; Florian Boudin; Elizaveta Loginova-Clouet,,,bucc2015.txt
+4,2015,session,Organizers,,,,bucc2015.txt
+4,2015,talk,Organizing committee,Pierre Zweigenbaum (organizer); Serge Sharoff (organizer); Reinhard Rapp (organizer),Organizers,,bucc2015.txt
+5,2017,paper,Users and Data: The Two Neglected Children of Bilingual Natural Language Processing Research,Phillippe Langlais,,,bucc2017.txt
+5,2017,paper,Deep Investigation of Cross-Language Plagiarism Detection Methods,Jérémy Ferrero; Laurent Besacier; Didier Schwab; Frédéric Agnès,,,bucc2017.txt
+5,2017,paper,Sentence Alignment using Unfolding Recursive Autoencoders,Jeenu Grover; Pabitra Mitra,,,bucc2017.txt
+5,2017,paper,Acquisition of Translation Lexicons for Historically Unwritten Languages via Bridging Loanwords,Michael Bloodgood; Benjamin Strauss,,,bucc2017.txt
+5,2017,paper,"Toward a Comparable Corpus of Latvian, Russian and English Tweets",Dmitrijs Milajevs,,,bucc2017.txt
+5,2017,paper,Automatic Extraction of Parallel Speech Corpora from Dubbed Movies,Alp Öktem; Mireia Farrús; Leo Wanner,,,bucc2017.txt
+5,2017,paper,A parallel collection of clinical trials in Portuguese and English,Mariana Neves,,,bucc2017.txt
+5,2017,paper,Weighted Set-Theoretic Alignment of Comparable Sentences,Andoni Azpeitia; Thierry Etchegoyhen; Eva Martínez Garcia,,,bucc2017.txt
+5,2017,paper,BUCC 2017 Shared Task: a First Attempt Toward a Deep Learning Framework for Identifying Parallel Sentences in Comparable Corpora,Francis Grégoire; Phillippe Langlais,,,bucc2017.txt
+5,2017,paper,zNLP: Identifying Parallel Sentences in Chinese-English Comparable Corpora,Zheng Zhang; Pierre Zweigenbaum,,,bucc2017.txt
+5,2017,paper,BUCC2017: A Hybrid Approach for Identifying Parallel Sentences in Comparable Corpora,Sainik Mahata; Dipankar Das; Sivaji Bandyopadhyay,,,bucc2017.txt
+5,2017,paper,Overview of the Second BUCC Shared Task: Spotting Parallel Sentences in Comparable Corpora,Pierre Zweigenbaum; Serge Sharoff; Reinhard Rapp,,,bucc2017.txt
+5,2017,session,Organizers,,,,bucc2017.txt
+5,2017,talk,Organizing committee,Serge Sharoff (organizer); Pierre Zweigenbaum (organizer); Reinhard Rapp (organizer),Organizers,,bucc2017.txt

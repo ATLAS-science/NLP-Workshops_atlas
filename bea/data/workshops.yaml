@@ -1,0 +1,21 @@
+# All BEA workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2005, dates: "June 25-30, 2005", place: "Ann Arbor, MI, USA", web: "https://aclanthology.org/volumes/W05-2/", program: "bea2005.txt", checked: true, host: acl}
+- {n: 2, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-9/", program: "bea2008.txt", checked: true, host: acl}
+- {n: 3, year: 2011, dates: "June 19-24, 2011", place: "Portland, OR, USA", web: "https://aclanthology.org/volumes/W11-14/", program: "bea2011.txt", checked: true, host: acl}
+- {n: 4, year: 2014, dates: "June 22-27, 2014", place: "Baltimore, MD, USA", web: "https://aclanthology.org/volumes/W14-18/", program: "bea2014.txt", checked: true, host: acl}
+- {n: 5, year: 2019, dates: "July 28 - August 2, 2019", place: "Florence, Italy", web: "https://aclanthology.org/volumes/W19-44/", program: "bea2019.txt", checked: true, host: acl}
+- {n: 6, year: 2020, dates: "July 5-10, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.bea-1/", program: "bea2020.txt", checked: true, host: acl}
+- {n: 7, year: 2023, dates: "July 9-14, 2023", place: "Toronto, Canada", web: "https://aclanthology.org/volumes/2023.bea-1/", program: "bea2023.txt", checked: true, host: acl}
+- {n: 8, year: 2025, dates: "July 27 - August 1, 2025", place: "Vienna, Austria", web: "https://aclanthology.org/volumes/2025.bea-1/", program: "bea2025.txt", checked: true, host: acl}
+- {n: 9, year: 2026, dates: "July 2-7, 2026", place: "San Diego, CA, USA", web: "https://aclanthology.org/volumes/2026.bea-1/", program: "bea2026.txt", checked: true, host: acl}

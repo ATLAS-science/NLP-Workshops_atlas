@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,Question Answering via Bayesian Inference on Lexical Relations,Ganesh Ramakrishnan; Apurva Jadhav; Ashutosh Joshi; Soumen Chakrabarti; Pushpak Bhattacharyya,,,multiling2003.txt
+1,2003,paper,Using Thematic Information in Statistical Headline Generation,Stephen Wan; Mark Dras; Cécile Paris; Robert Dale,,,multiling2003.txt
+1,2003,paper,Combining Optimal Clustering and Hidden Markov Models for Extractive Summarization,Pascale Fung; Grace Ngai; Chi-Shun Cheung,,,multiling2003.txt
+1,2003,paper,Evaluation of Features for Sentence Extraction on Different Types of Corpora,Chikashi Nobata; Satoshi Sekine; Hitoshi Isahara,,,multiling2003.txt
+1,2003,paper,An Evolutionary Approach for Improving the Quality of Automatic Summaries,Constantin Orasan,,,multiling2003.txt
+1,2003,paper,HITIQA: An Interactive Question Answering System: A Preliminary Report,Sharon Small; Ting Liu; Nobuyuki Shimizu; Tomek Strzalkowski,,,multiling2003.txt
+1,2003,paper,Discovery of Manner Relations and Their Applicability to Question Answering,Roxana Girju; Manju Putcha; Dan Moldovan,,,multiling2003.txt
+1,2003,paper,Question Classification using HDAG Kernel,Jun Suzuki; Hirotoshi Taira; Yutaka Sasaki; Eisaku Maeda,,,multiling2003.txt
+1,2003,paper,Statistical QA - Classifier vs. Re-ranker: What’s the difference?,Deepak Ravichandran; Eduard Hovy; Franz Josef Och,,,multiling2003.txt
+1,2003,paper,Automatic Detection of Causal Relations for Question Answering,Roxana Girju,,,multiling2003.txt
+1,2003,paper,Question Answering on a Case Insensitive Corpus,Wei Li; Rohini Srihari; Cheng Niu; Xiaoge Li,,,multiling2003.txt
+2,2013,paper,"Multi-document multilingual summarization corpus preparation, Part 1: Arabic, English, Greek, Chinese, Romanian",Lei Li; Corina Forascu; Mahmoud El-Haj; George Giannakopoulos,,,multiling2013.txt
+2,2013,paper,"Multi-document multilingual summarization corpus preparation, Part 2: Czech, Hebrew and Spanish",Michael Elhadad; Sabino Miranda-Jiménez; Josef Steinberger; George Giannakopoulos,,,multiling2013.txt
+2,2013,paper,Multi-document multilingual summarization and evaluation tracks in ACL 2013 MultiLing Workshop,George Giannakopoulos,,,multiling2013.txt
+2,2013,paper,ACL 2013 MultiLing Pilot Overview,Jeff Kubina; John Conroy; Judith D. Schlesinger,,,multiling2013.txt
+2,2013,paper,CIST System Report for ACL MultiLing 2013 – Track 1: Multilingual Multi-document Summarization,Lei Li; Wei Heng; Jia Yu; Yu Liu; Shuhong Wan,,,multiling2013.txt
+2,2013,paper,Multilingual Multi-Document Summarization with POLY2,Marina Litvak; Natalia Vanetik,,,multiling2013.txt
+2,2013,paper,The UWB Summariser at Multiling-2013,Josef Steinberger,,,multiling2013.txt
+2,2013,paper,Multilingual Summarization: Dimensionality Reduction and a Step Towards Optimal Term Coverage,John Conroy; Sashka T. Davis; Jeff Kubina; Yi-Kai Liu; Dianne P. O’Leary; Judith D. Schlesinger,,,multiling2013.txt
+2,2013,paper,Using a Keyness Metric for Single and Multi Document Summarisation,Mahmoud El-Haj; Paul Rayson,,,multiling2013.txt
+2,2013,paper,Multilingual summarization system based on analyzing the discourse structure at MultiLing 2013,Daniel Anechitei; Eugen Ignat,,,multiling2013.txt
+2,2013,paper,Multilingual Single-Document Summarization with MUSE,Marina Litvak; Mark Last,,,multiling2013.txt

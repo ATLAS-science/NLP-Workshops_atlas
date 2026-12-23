@@ -1,0 +1,25 @@
+# NEWS 2010, held with ACL 2010
+# source: https://aclanthology.org/volumes/W10-24/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Report of NEWS 2010 Transliteration Generation Shared Task | Haizhou Li {Haizhou Li Dblpdgxebbi}; A Kumaran {A Kumaran Dblpcbxfiib}; Min Zhang {Min Zhang Dblpidxfdecyf}; Vladimir Pervouchine {Vladimir Pervouchine Dblpjixgeha}
+Whitepaper of NEWS 2010 Shared Task on Transliteration Generation | Haizhou Li {Haizhou Li Dblpdgxebbi}; A Kumaran {A Kumaran Dblpcbxfiib}; Min Zhang {Min Zhang Dblpidxfdecyf}; Vladimir Pervouchine {Vladimir Pervouchine Dblpjixgeha}
+Report of NEWS 2010 Transliteration Mining Shared Task | A Kumaran {A Kumaran Dblpcbxfiib}; Mitesh M. Khapra {Mitesh M. Khapra Dblpjaxhjgh}; Haizhou Li {Haizhou Li Dblpdgxebbi}
+Whitepaper of NEWS 2010 Shared Task on Transliteration Mining | A Kumaran {A Kumaran Dblpcbxfiib}; Mitesh M. Khapra {Mitesh M. Khapra Dblpjaxhjgh}; Haizhou Li {Haizhou Li Dblpdgxebbi}
+Transliteration Generation and Mining with Limited Training Resources | Sittichai Jiampojamarn {Sittichai Jiampojamarn Dblpdfxfgji}; Kenneth Dwyer {Kenneth Dwyer Dblpfixici}; Shane Bergsma {Shane Bergsma Dblpfhxcfea}; Aditya Bhargava {Aditya Bhargava Dblpajxibfj}; Qing Dou {Qing Dou Dblpecxciih}; Mi-Young Kim {Mi-Young Kim Dblpjfxcgdg}; Grzegorz Kondrak {Grzegorz Kondrak Dblpeaxdhhe}
+Transliteration Using a Phrase-Based Statistical Machine Translation System to Re-Score the Output of a Joint Multigram Model | Andrew Finch {Andrew Finch Dblpacxcdfe}; Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+Transliteration Mining with Phonetic Conflation and Iterative Training | Kareem Darwish {Kareem Darwish Dblpbdxfjbd}
+Language Independent Transliteration Mining System Using Finite State Automata Framework | Sara Noeman {Sara Noeman Dblpbchxhdig}; Amgad Madkour {Amgad Madkour Dblpigxcjij}
+Reranking with Multiple Features for Better Transliteration | Yan Song {Yan Song Dblpajxbdjiyd}; Chunyu Kit {Chunyu Kit Dblpeixdiii}; Hai Zhao {Hai Zhao Dblpcfxbbefyb}
+Syllable-Based Thai-English Machine Transliteration | Chai Wutiwiwatchai {Chai Wutiwiwatchai Dblpafxgbji}; Ausdang Thangthai {Ausdang Thangthai Dblpdgxjcdg}
+English to Indian Languages Machine Transliteration System at NEWS 2010 | Amitava Das {Amitava Das Dblphfxfaacyb}; Tanik Saikh {Tanik Saikh Dblpaaxjabj}; Tapabrata Mondal {Tapabrata Mondal Dblpgdxcdjj}; Asif Ekbal {Asif Ekbal Dblpbbxdfja}; Sivaji Bandyopadhyay {Sivaji Bandyopadhyay Dblpaexcijh}
+Mining Transliterations from Wikipedia Using Pair HMMs | Peter Nabende {Peter Nabende Dblpbaxggae}
+Phrase-Based Transliteration with Simple Heuristics | Avinesh PVS; Ankur Parikh {Ankur Parikh Dblpbaxbaigd}
+Classifying Wikipedia Articles into NE’s Using SVM’s with Threshold Adjustment | Iman Saleh {Iman Saleh Dblpcixddgeyb}; Kareem Darwish {Kareem Darwish Dblpbdxfjbd}; Aly Fahmy {Aly Fahmy Dblpdexccad}
+Assessing the Challenge of Fine-Grained Named Entity Recognition and Classification | Asif Ekbal {Asif Ekbal Dblpbbxdfja}; Eva Sourjikova {Eva Sourjikova Dblpcbcxicbb}; Anette Frank {Anette Frank Dblpicxgfhc}; Simone Paolo Ponzetto {Simone Paolo Ponzetto Dblpaexcfdc}
+Using Deep Belief Nets for Chinese Named Entity Categorization | Yu Chen {Yu Chen Dblpihxbcfeycc}; You Ouyang {You Ouyang Dblpcbcxicjc}; Wenjie Li {Wenjie Li Dblpddxdjjjyc}; Dequan Zheng {Dequan Zheng Dblpijxihg}; Tiejun Zhao {Tiejun Zhao Dblpdfxbhih}
+Simplified Feature Set for Arabic Named Entity Recognition | Ahmed Abdul-Hamid {Ahmed Abdul-Hamid Dblpddxhefi}; Kareem Darwish {Kareem Darwish Dblpbdxfjbd}
+Think Globally, Apply Locally: Using Distributional Characteristics for Hindi Named Entity Identification | Shalini Gupta {Shalini Gupta Dblpbcxbhdi}; Pushpak Bhattacharyya {Pushpak Bhattacharyya Dblppxpushpakbhattacharyya}
+Rule-Based Named Entity Recognition in Urdu | Kashif Riaz {Kashif Riaz Dblpegxhabi}
+CONE: Metrics for Automatic Evaluation of Named Entity Co-Reference Resolution | Bo Lin {Bo Lin Dblpjhxddj}; Rushin Shah {Rushin Shah Dblpdjxjabd}; Robert Frederking {Robert Frederking Dblpaaxeieh}; Anatole Gershman {Anatole Gershman Dblphhxdiic}
+@session Organizers |
+@talk Organizing committee | A Kumaran {A Kumaran Dblpcbxfiib} [organizer]; Haizhou Li {Haizhou Li Dblpdgxebbi} [organizer]

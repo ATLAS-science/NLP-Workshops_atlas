@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrew-zschorn-dblpbiixijhb, dblp: "188/8971"}
+  - {id: name:ashwani-kumar-dblpkxashwanikumaryc, dblp: "k/AshwaniKumar-2"}
+  - {id: name:brian-fitzsimons-dblpcbexbebd, dblp: "214/1413"}
+  - {id: name:chris-nowak-dblpibxgchg, dblp: "81/6276"}
+  - {id: name:christopher-dozier-dblpedxfeja, dblp: "43/5490"}
+  - {id: name:daan-broeder-dblpiixddbd, dblp: "88/3313"}
+  - {id: name:david-schlangen-dblpbbxbbij, dblp: "11/1189"}
+  - {id: name:dominique-estival-dblpdixgcai, dblp: "38/6208"}
+  - {id: name:elena-paslaru-bontas-dblppxelenapaslarubontassimperl, dblp: "p/ElenaPaslaruBontasSimperl"}
+  - {id: name:erica-meena-dblpcbexbdia, dblp: "214/1380"}
+  - {id: name:gary-simons-dblpdexdhda, dblp: "34/3730"}
+  - {id: name:hector-gonzalez-dblpfgxfdce, dblp: "56/5324"}
+  - {id: name:laurent-romary-dblpcbxecci, dblp: "21/4228"}
+  - {id: name:manfred-stede-dblpdaxfgff, dblp: "30/5655"}
+  - {id: name:mark-chaudhary-dblpfexega, dblp: "54/460"}
+  - {id: name:mary-ellen-foster-dblpdjxebei, dblp: "39/4148"}
+  - {id: name:max-froumentin-dblpbjxcdhe, dblp: "19/2374"}
+  - {id: name:michael-white-dblphgxghgdyb, dblp: "76/6763-1"}
+  - {id: name:p-a-gonzalez-calero-dblpfcxggja, dblp: "52/6690"}
+  - {id: name:p-gervas-dblpgxpablogervas, dblp: "g/PabloGervas"}
+  - {id: name:pablo-beltran-ferruz-dblpbexgjeb, dblp: "14/6941"}
+  - {id: name:paul-buitelaar-dblpaixdahf, dblp: "08/3075"}
+  - {id: name:peter-wittenburg-dblphjxbjah, dblp: "79/1907"}
+  - {id: name:scott-farrar-dblpgdxdfad, dblp: "63/3503"}
+  - {id: name:terence-langendoen-dblpbbxfjeg, dblp: "11/5946"}
+  - {id: name:venkatesan-subramanian-dblpjixifgayd, dblp: "98/8560-3"}
+  - {id: name:william-lewis-dblpigxecei, dblp: "86/4248"}
+  - {id: name:xi-guo-dblpgjxdice, dblp: "69/3824"}
+  - {id: name:yogi-arumainayagam-dblpejxfccd, dblp: "49/5223"}

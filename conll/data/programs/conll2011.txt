@@ -1,0 +1,58 @@
+# CoNLL 2011, held with ACL 2011
+# source: https://aclanthology.org/volumes/W11-19/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W11-3/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+CoNLL-2011 Shared Task: Modeling Unrestricted Coreference in OntoNotes | Sameer Pradhan {Sameer Pradhan Dblppxsameerpradhan}; Lance Ramshaw {Lance Ramshaw Dblpacxhgh}; Mitchell Marcus {Mitchell Marcus Dblpijxciab}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}; Ralph Weischedel {Ralph Weischedel Dblpbfxehbe}; Nianwen Xue {Nianwen Xue Dblpabxcjdd}
+Stanford’s Multi-Pass Sieve Coreference Resolution System at the CoNLL-2011 Shared Task | Heeyoung Lee {Heeyoung Lee Dblpjexcbceye}; Yves Peirsman {Yves Peirsman Dblpgixecie}; Angel Chang {Angel Chang Dblpegxbaeij}; Nathanael Chambers {Nathanael Chambers Dblpgaxffh}; Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}; Dan Jurafsky {Daniel Jurafsky Dblpdbxjif}
+RelaxCor Participation in CoNLL Shared Task on Coreference Resolution | Emili Sapena {Emili Sapena Dblpbhxgdga}; Lluís Padró {Lluís Padró Dblpfgxfheh}; Jordi Turmo {Jordi Turmo Dblphgxdgf}
+Inference Protocols for Coreference Resolution | Kai-Wei Chang {Kai-Wei Chang Dblpbixceciyb}; Rajhans Samdani {Rajhans Samdani Dblpfgxhcfb}; Alla Rozovskaya {Alla Rozovskaya Dblpabxcaea}; Nick Rizzolo {Nick Rizzolo Dblpehxfcbb}; Mark Sammons {Mark Sammons Dblpafxeic}; Dan Roth {Dan Roth Dblprxdanroth}
+Exploring Lexicalized Features for Coreference Resolution | Anders Björkelund {Anders Björkelund Dblpcexjcic}; Pierre Nugues {Pierre Nugues Dblpgdxcgef}
+Rule and Tree Ensembles for Unrestricted Coreference Resolution | Cicero Nogueira dos Santos {Cicero Nogueira dos Santos Dblpbexfchi}; Davi Lopes Carvalho {Davi Lopes Carvalho Dblpbfhxccbb}
+Unrestricted Coreference Resolution via Global Hypergraph Partitioning | Jie Cai {Jie Cai Dblpjfxdjbg}; Éva Mújdricza-Maydt {Éva Mújdricza-Maydt Dblpbdbxaaca}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Multi-metric optimization for coreference: The UniTN / IITP / Essex submission to the 2011 CONLL Shared Task | Olga Uryupina {Olga Uryupina Dblpcjxibfg}; Sriparna Saha {Sriparna Saha Dblpchxbggeyb}; Asif Ekbal {Asif Ekbal Dblpbbxdfja}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+Combining Syntactic and Semantic Features by SVM for Unrestricted Coreference Resolution | Huiwei Zhou {Huiwei Zhou Dblpacxhghh}; Yao Li {Yao Li Dblpjgxbd}; Degen Huang {Degen Huang Dblpghxffeh}; Yan Zhang {Yan Zhang Dblpaexddei}; Chunlong Wu {Chunlong Wu Dblpbfhxcajg}; Yuansheng Yang {Yuansheng Yang Dblpyxyuanshengyang}
+Supervised Coreference Resolution with SUCRE | Hamidreza Kobdani {Hamidreza Kobdani Dblpahxihab}; Hinrich Schuetze {Hinrich Schütze Dblpsxhinrichschutze}
+ETS: An Error Tolerable System for Coreference Resolution | Hao Xiong {Hao Xiong Dblpegxfadg}; Linfeng Song {Linfeng Song Dblpbdgxdgba}; Fandong Meng {Fandong Meng Dblpbbhxeafg}; Yang Liu {Yang Liu Dblpfbxdhbayf}; Qun Liu {Qun Liu Dblphfxeeacyb}; Yajuan Lv {Yajuan Lv Dblpghxcceh}
+An Incremental Model for Coreference Resolution with Restrictive Antecedent Accessibility | Manfred Klenner {Manfred Klenner Dblphhxbfbf}; Don Tuggener {Don Tuggener Dblpjixidea}
+Narrative Schema as World Knowledge for Coreference Resolution | Joseph Irwin {Joseph Irwin Dblpbfhxcbbi}; Mamoru Komachi {Mamoru Komachi Dblpiixcedd}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Hybrid Approach for Coreference Resolution | Lalitha Devi Sobha {Lalitha Devi Sobha Dblpaaxgdha}; Pattabhi RK Rao {Pattabhi RK Rao Dblpfgxhejd}; R. Vijay Sundar Ram {R. Vijay Sundar Ram Dblpijxbge}; CS. Malarkodi {CS. Malarkodi Dblpbfhxcbjb}; A. Akilandeswari {A. Akilandeswari Dblpcexieci}
+Poly-co: a multilayer perceptron approach for coreference detection | Eric Charton {Eric Charton Dblpfaxiaah}; Michel Gagnon {Michel Gagnon Dblphbxedfb}
+Mention Detection: Heuristics for the OntoNotes annotations | Jonathan K. Kummerfeld {Jonathan K. Kummerfeld Dblpiexjabb}; Mohit Bansal {Mohit Bansal Dblpdcxfced}; David Burkett {David Burkett Dblpdgxega}; Dan Klein {Dan Klein Dblpjdxgaifyb}
+Coreference Resolution with Loose Transitivity Constraints | Xinxin Li {Xinxin Li Dblpbdxcigh}; Xuan Wang {Xuan Wang Dblpdexehjjyc}; Shuhan Qi {Shuhan Qi Dblpdixbaecc}
+UBIU: A Robust System for Resolving Unrestricted Coreference | Desislava Zhekova {Desislava Zhekova Dblpcgxidgb}; Sandra Kübler {Sandra Kübler Dblpbaxbgeb}
+A Machine Learning-Based Coreference Detection System for OntoNotes | Yaqin Yang {Yaqin Yang Dblpgexejja}; Nianwen Xue {Nianwen Xue Dblpabxcjdd}; Peter Anick {Peter Anick Dblpbeixdffb}
+Reconciling OntoNotes: Unrestricted Coreference Resolution in OntoNotes with Reconcile | Veselin Stoyanov {Veselin Stoyanov Dblpchfxdcfi}; Uday Babbar {Uday Babbar Dblpbfhxcbbg}; Pracheer Gupta {Pracheer Gupta Dblpbfhxcbbe}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Coreference Resolution System using Maximum Entropy Classifier | Weipeng Chen {Weipeng Chen Dblphjxejg}; Muyu Zhang {Muyu Zhang Dblpbfbxieeb}; Bing Qin {Bing Qin Dblpigxfjde}
+Link Type Based Pre-Cluster Pair Model for Coreference Resolution | Yang Song {Yang Song Dblpcexeehaycb}; Houfeng Wang {Houfeng Wang Dblpdixbdfi}; Jing Jiang {Jing Jiang Dblpgixbjheyb}
+Modeling Syntactic Context Improves Morphological Segmentation | Yoong Keok Lee {Yoong Keok Lee Dblpjbxccii}; Aria Haghighi {Aria Haghighi Dblpbdxbhdj}; Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}
+The Effect of Automatic Tokenization, Vocalization, Stemming, and POS Tagging on Arabic Dependency Parsing | Emad Mohamed {Emad Mohamed Dblpgixibfg}
+Punctuation: Making a Point in Unsupervised Dependency Parsing | Valentin I. Spitkovsky {Valentin I. Spitkovsky Dblphaxdbae}; Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}; Daniel Jurafsky {Daniel Jurafsky Dblpdbxjif}
+Modeling Infant Word Segmentation | Constantine Lignos {Constantine Lignos Dblphixedja}
+Word Segmentation as General Chunking | Daniel Hewlett {Daniel Hewlett Dblpaixbace}; Paul Cohen {Paul Cohen Dblpfjxiea}
+Search-based Structured Prediction applied to Biomedical Event Extraction | Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}; Mark Craven {Mark Craven Dblpfexebha}
+Using Sequence Kernels to identify Opinion Entities in Urdu | Smruthi Mukund {Smruthi Mukund Dblpdexiifh}; Debanjan Ghosh {Debanjan Ghosh Dblpchxjic}; Rohini Srihari {Rohini K. Srihari Dblpfjxgihh}
+Subword and Spatiotemporal Models for Identifying Actionable Information in Haitian Kreyol | Robert Munro {Robert Munro Dblpggxgdfa}
+Gender Attribution: Tracing Stylometric Evidence Beyond Topic and Genre | Ruchita Sarawgi {Ruchita Sarawgi Dblpbfhxcbca}; Kailash Gajulapalli {Kailash Gajulapalli Dblpbfhxccda}; Yejin Choi {Yejin Choi Dblpijxfhjyb}
+Improving the Impact of Subjectivity Word Sense Disambiguation on Contextual Opinion Analysis | Cem Akkaya {Cem Akkaya Dblpcjxgjih}; Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}; Alexander Conrad {Alexander Conrad Dblpccxbadaa}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}
+Effects of Meaning-Preserving Corrections on Language Learning | Dana Angluin {Dana Angluin Dblpbexcgh}; Leonor Becerra-Bonache {Leonor Becerra-Bonache Dblpbgxeaah}
+Assessing Benefit from Feature Feedback in Active Learning for Text Classification | Shilpa Arora {Shilpa Arora Dblpaexfaij}; Eric Nyberg {Eric Nyberg Dblpafxfjf}
+ULISSE: an Unsupervised Algorithm for Detecting Reliable Dependency Parses | Felice Dell’Orletta {Felice Dell’Orletta Dblpdexibbe}; Giulia Venturi {Giulia Venturi Dblpefxbeie}; Simonetta Montemagni {Simonetta Montemagni Dblpifxbbhg}
+Language Models as Representations for Weakly Supervised NLP Tasks | Fei Huang {Fei Huang Dblphxfeihuangyi}; Alexander Yates {Alexander Yates Dblpebxfjaj}; Arun Ahuja {Arun Ahuja Dblpbexjabe}; Doug Downey {Doug Downey Dblpfhxfdgd}
+Automatic Keyphrase Extraction by Bridging Vocabulary Gap | Zhiyuan Liu {Zhiyuan Liu Dblpfdxdcefyb}; Xinxiong Chen {Xinxiong Chen Dblpgexbaeij}; Yabin Zheng {Yabin Zheng Dblpbexciic}; Maosong Sun {Maosong Sun Dblpjfxdcjb}
+Using Second-order Vectors in a Knowledge-based Method for Acronym Disambiguation | Bridget T. McInnes {Bridget T. McInnes Dblpegxibga}; Ted Pedersen {Ted Pedersen Dblphbxhja}; Ying Liu {Ying Liu Dblpjbxbbcyec}; Serguei V. Pakhomov {Serguei V. Pakhomov Dblpffxbhad}; Genevieve B. Melton {Genevieve B. Melton Dblpbixechj}
+Using the Mutual k-Nearest Neighbor Graphs for Semi-supervised Classification on Natural Language Data | Kohei Ozaki {Kohei Ozaki Dblpbfhxccdi}; Masashi Shimbo {Masashi Shimbo Dblpjcxfadc}; Mamoru Komachi {Mamoru Komachi Dblpiixcedd}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Automatically Building Training Examples for Entity Extraction | Marco Pennacchiotti {Marco Pennacchiotti Dblpjcxecjc}; Patrick Pantel {Patrick Pantel Dblpdexbidb}
+Probabilistic Word Alignment under the L_0-norm | Thomas Schoenemann {Thomas Schoenemann Dblpfbxegeb}
+Authorship Attribution with Latent Dirichlet Allocation | Yanir Seroussi {Yanir Seroussi Dblpadxicdj}; Ingrid Zukerman {Ingrid Zukerman Dblpzxingridzukerman}; Fabian Bohnert {Fabian Bohnert Dblpijxfecc}
+Evaluating a Semantic Network Automatically Constructed from Lexical Co-occurrence on a Word Sense Disambiguation Task | Sean Szumlanski {Sean Szumlanski Dblpbexibi}; Fernando Gomez {Fernando Gomez Dblpgxfernandogomez}
+Filling the Gap: Semi-Supervised Learning for Opinion Detection Across Domains | Ning Yu {Ning Yu Dblpcexdace}; Sandra Kübler {Sandra Kübler Dblpbaxbgeb}
+A Normalized-Cut Alignment Model for Mapping Hierarchical Semantic Structures onto Spoken Documents | Xiaodan Zhu {Xiaodan Zhu Dblpjdxdba}
+Composing Simple Image Descriptions using Web-scale N-grams | Siming Li {Siming Li Dblphaxjgfj}; Girish Kulkarni {Girish Kulkarni Dblpcdxgibd}; Tamara L Berg {Tamara L Berg Dblpgdxghih}; Alexander C Berg {Alexander C Berg Dblphdxcdei}; Yejin Choi {Yejin Choi Dblpijxfhjyb}
+Adapting Text instead of the Model: An Open Domain Approach | Gourab Kundu {Gourab Kundu Dblpgfxgbfb}; Dan Roth {Dan Roth Dblprxdanroth}
+Learning with Lookahead: Can History-Based Models Rival Globally Optimized Models? | Yoshimasa Tsuruoka {Yoshimasa Tsuruoka Dblpbixdhih}; Yusuke Miyao {Yusuke Miyao Dblpdexegh}; Jun’ichi Kazama {Jun’ichi Kazama Dblphaxgebe}
+Learning Discriminative Projections for Text Similarity Measures | Wen-tau Yih {Wen-tau Yih Dblpahxhbcj}; Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}; John C. Platt {John C. Platt Dblpchxbebi}; Christopher Meek {Christopher Meek Dblpmxchristophermeek}
+@session Talks and panels |
+@invited (Invited talk) Computational Linguistics for Studying Language in People: Principles, Applications and Research Problems | Bruce Hayes {Bruce Hayes Dblpbfhxccbj}
+@invited (Invited talk) Bayesian Tools for Natural Language Learning | Yee Whye Teh {Yee Whye Teh Dblpiixceid}
+@session Organizers |
+@talk Organizing committee | Sameer Pradhan {Sameer Pradhan Dblppxsameerpradhan} [organizer]; Sharon Goldwater {Sharon Goldwater Dblphfxfhjj} [organizer]; Christopher Manning {Christopher D. Manning Dblpmxchristopherdmanning} [organizer]

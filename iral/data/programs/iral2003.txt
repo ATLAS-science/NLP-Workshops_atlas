@@ -1,0 +1,27 @@
+# IRAL 2003, held with ACL 2003
+# source: https://aclanthology.org/volumes/W03-11/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Improving Summarization Performance by Sentence Compression — A Pilot Study | Chin-Yew Lin {Chin-Yew Lin Dblpgexgied}
+A Practical Text Summarizer by Paragraph Extraction for Thai | Chuleerat Jaruskulchai {Chuleerat Jaruskulchai Dblpjxchuleeratjaruskulchai}; Canasai Kruengkrai {Canasai Kruengkrai Dblpbgxgjig}
+An Approach for Combining Content-based and Collaborative Filters | Qing Li {Qing Li Dblpbibxcgijyf}; Byeong Man Kim {Byeong Man Kim Dblpdcxfidd}
+A Differential LSI Method for Document Classification | Liang Chen {Liang Chen Dblpabxfdjeybc}; Naoyuki Tokuda {Naoyuki Tokuda Dblpagxejac}; Akira Nagai {Akira Nagai Dblpbexfhdg}
+Poisson Naive Bayes for Text Classification with Feature Weighting | Sang-Bum Kim {Sang-Bum Kim Dblpcfxced}; Hee-Cheol Seo {Hee-Cheol Seo Dblpagxdidb}; Hae-Chang Rim {Hae-Chang Rim Dblpgbxefid}
+Text Classification in Asian Languages without Word Segmentation | Fuchun Peng {Fuchun Peng Dblpgaxedhh}; Xiangji Huang {Xiangji Huang Dblphxxiangjihuang}; Dale Schuurmans {Dale Schuurmans Dblpjgxggga}; Shaojun Wang {Shaojun Wang Dblpgcxgaea}
+Feature Selection in Categorizing Procedural Expressions | Mineki Takechi {Mineki Takechi Dblpabxegaf}; Takenobu Tokunaga {Takenobu Tokunaga Dblpdfxegbe}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}; Hozumi Tanaka {Hozumi Tanaka Dblpgixhaah}
+Learning Bilingual Translations from Comparable Corpora to Cross-Language Information Retrieval: Hybrid Statistics-based and Linguistics-based Approach | Fatiha Sadat {Fatiha Sadat Dblpbfxbfgc}; Masatoshi Yoshikawa {Masatoshi Yoshikawa Dblpyxmasatoshiyoshikawa}; Shunsuke Uemura {Shunsuke Uemura Dblpjhxedaf}
+BRIDJE over a Language Barrier: Cross-Language Information Access by Integrating Translation and Retrieval | Tetsuya Sakai {Tetsuya Sakai Dblpbixgdcb}; Makoto Koyama {Makoto Koyama Dblpidxchdh}; Masaru Suzuki {Masaru Suzuki Dblpgexegj}; Akira Kumano {Akira Kumano Dblpfaxfddi}; Toshihiko Manabe {Toshihiko Manabe Dblpjixcagg}
+Issues in Pre- and Post-translation Document Expansion: Untranslatable Cognates and Missegmented Words | Gina-Anne Levow {Gina-Anne Levow Dblphexbbij}
+Very Low Dimensional Latent Semantic Indexing for Local Query Regions | Yinghui Xu {Yinghui Xu Dblpbfxchhf}; Kyoji Umemura {Kyoji Umemura Dblphaxeaai}
+AnyQ: Answer Set based Information Retrieval System | Hyo-Jung Oh {Hyo-Jung Oh Dblpijxdhfj}; Myung-Gil Jang {Myung-Gil Jang Dblphhxbaag}; Moon-Soo Chang {Moon-Soo Chang Dblpifxcdfb}
+Dynamic Programming Matching for Large Scale Information Retrieval | Eiko Yamamoto {Eiko Yamamoto Dblpcjxeefb}; Masahiro Kishida {Masahiro Kishida Dblpbixcaif}; Yoshinori Takenami {Yoshinori Takenami Dblpifxdbig}; Yoshiyuki Takeda {Yoshiyuki Takeda Dblpccxbedc}; Kyoji Umemura {Kyoji Umemura Dblphaxeaai}
+Improving Document Clustering by Utilizing Meta-Data | Kam-Fai Wong {Kam-Fai Wong Dblpwxkamfaiwong}; Nam-Kiu Chan {Nam-Kiu Chan Dblpidxfhgc}; Kam-Lai Wong {Kam-Lai Wong Dblpjgxijhh}
+Temporal Ranking for Fresh Information Retrieval | Nobuyoshi Sato {Nobuyoshi Sato Dblphexfdaf}; Minoru Uehara {Minoru Uehara Dblpdfxhbd}; Yoshifumi Sakai {Yoshifumi Sakai Dblpbfxedce}
+Extraction of User Preferences from a Few Positive Documents | Byeong Man Kim {Byeong Man Kim Dblpdcxfidd}; Qing Li {Qing Li Dblpbibxcgijyf}; Jong Wan Kim {Jong Wan Kim Dblpjgxfdgh}
+Keyword-based Document Clustering | Seung-Shik Kang {Seung-Shik Kang Dblpcfxchhj}
+Text Categorization Using Automatically Acquired Domain Ontology | Shih-Hung Wu {Shih-Hung Wu Dblpidxefbc}; Tzong-Han Tsai {Tzong-Han Tsai Dblptxtzonghantsai}; Wen-Lian Hsu {Wen-Lian Hsu Dblpbaxehfh}
+A Sentence Reduction using Syntax Control | Minh Le Nguyen {Minh Le Nguyen Dblpnxminhlenguyen}; Susumu Horiguchi {Susumu Horiguchi Dblphbxjjg}
+Cross-Language Information Retrieval Based on Category Matching Between Language Versions of a Web Directory | Fuminori Kimura {Fuminori Kimura Dblphdxhg}; Akira Maeda {Akira Maeda Dblpbfxgie}; Masatoshi Yoshikawa {Masatoshi Yoshikawa Dblpyxmasatoshiyoshikawa}; Shunsuke Uemura {Shunsuke Uemura Dblpjhxedaf}
+Korean Named Entity Recognition using HMM and CoTraining Model | Euisok Chung {Euisok Chung Dblpehxbef}; Yi-Gyu Hwang {Yi-Gyu Hwang Dblpfhxgahd}; Myung-Gil Jang {Myung-Gil Jang Dblphhxbaag}
+Question-Answering Based on Virtually Integrated Lexical Knowledge Base | Key-Sun Choi {Key-Sun Choi Dblpjhxgjgj}; Jae-Ho Kim {Jae-Ho Kim Dblpedxfcgi}; Masaru Miyazaki {Masaru Miyazaki Dblpjgxggdc}; Jun Goto {Jun Goto Dblpecxddif}; Yeun-Bae Kim {Yeun-Bae Kim Dblpaexfgbd}
+@session Organizers |
+@talk Organizing committee | Jun Adachi {Jun Adachi Dblpacxfadf} [organizer]

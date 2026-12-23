@@ -1,0 +1,115 @@
+# SemEval 2007, held with ACL 2007
+# source: https://aclanthology.org/volumes/S07-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+SemEval-2007 Task 01: Evaluating WSD on Cross-Language Information Retrieval | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Bernardo Magnini {Bernardo Magnini Dblpajxbice}; Oier Lopez de Lacalle {Oier Lopez de Lacalle Dblpbbxeegb}; Arantxa Otegi {Arantxa Otegi Dblpjjxdcdd}; German Rigau {German Rigau Dblpggxbefg}; Piek Vossen {Piek Vossen Dblpvxpietvossen}
+SemEval-2007 Task 02: Evaluating Word Sense Induction and Discrimination Systems | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Aitor Soroa {Aitor Soroa Dblpadxghde}
+SemEval-2007 Task 04: Classification of Semantic Relations between Nominals | Roxana Girju {Roxana Girju Dblphgxbagd}; Preslav Nakov {Preslav Nakov Dblpbjxbjeh}; Vivi Nastase {Vivi Nastase Dblpafxccja}; Stan Szpakowicz {Stan Szpakowicz Dblpsxstanszpakowicz}; Peter Turney {Peter Turney Dblptxpeterdturney}; Deniz Yuret {Deniz Yuret Dblpiexebga}
+SemEval-2007 Task 05: Multilingual Chinese-English Lexical Sample | Peng Jin {Peng Jin Dblpidxgbfb}; Yunfang Wu {Yunfang Wu Dblpidxdegd}; Shiwen Yu {Shi-Wen Yu Dblpbbxgfc}
+SemEval-2007 Task 06: Word-Sense Disambiguation of Prepositions | Kenneth C. Litkowski {Kenneth C. Litkowski Dblpjexecdj}; Orin Hargraves {Orin Hargraves Dblpbihxajeh}
+SemEval-2007 Task 07: Coarse-Grained English All-Words Task | Roberto Navigli {Roberto Navigli Dblpnxrobertonavigli}; Kenneth C. Litkowski {Kenneth C. Litkowski Dblpjexecdj}; Orin Hargraves {Orin Hargraves Dblpbihxajeh}
+SemEval-2007 Task 08: Metonymy Resolution at SemEval-2007 | Katja Markert {Katja Markert Dblphaxcehg}; Malvina Nissim {Malvina Nissim Dblpjbxcdjc}
+SemEval-2007 Task 09: Multilevel Semantic Annotation of Catalan and Spanish | Lluís Màrquez {Lluís Màrquez Dblpgcxd}; Luis Villarejo {Luis Villarejo Dblpbaxbeac}; M. A. Martí {Antonia Martí Dblpicxeejc}; Mariona Taulé {Mariona Taulé Dblpaaxfffe}
+SemEval-2007 Task 10: English Lexical Substitution Task | Diana McCarthy {Diana McCarthy Dblpejxbbce}; Roberto Navigli {Roberto Navigli Dblpnxrobertonavigli}
+SemEval-2007 Task 11: English Lexical Sample Task via English-Chinese Parallel Text | Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}; Yee Seng Chan {Yee Seng Chan Dblpjaxbafd}
+SemEval-2007 Task 12: Turkish Lexical Sample Task | Zeynep Orhan {Zeynep Orhan Dblpjdxdfif}; Emine Çelik {Emine Çelik Dblpbihxajdh}; Demirgüç Neslihan {Demirgüç Neslihan Dblpbihxajeg}
+The SemEval-2007 WePS Evaluation: Establishing a benchmark for the Web People Search Task | Javier Artiles {Javier Artiles Dblpeaxchcj}; Julio Gonzalo {Julio Gonzalo Dblpfcxdffj}; Satoshi Sekine {Satoshi Sekine Dblpbaxbgd}
+SemEval-2007 Task 14: Affective Text | Carlo Strapparava {Carlo Strapparava Dblpfbxccdh}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}
+SemEval-2007 Task 15: TempEval Temporal Relation Identification | Marc Verhagen {Marc Verhagen Dblpabxggdf}; Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}; Frank Schilder {Frank Schilder Dblpcbxcebj}; Mark Hepple {Mark Hepple Dblpadxbede}; Graham Katz {Graham Katz Dblpgfxcbfd}; James Pustejovsky {James Pustejovsky Dblphfxfde}
+SemEval-2007 Task 16: Evaluation of Wide Coverage Knowledge Resources | Montse Cuadros {Montse Cuadros Dblpiexibfh}; German Rigau {German Rigau Dblpggxbefg}
+SemEval-2007 Task-17: English Lexical Sample, SRL and All Words | Sameer Pradhan {Sameer Pradhan Dblppxsameerpradhan}; Edward Loper {Edward Loper Dblpiaxcad}; Dmitriy Dligach {Dmitriy Dligach Dblpidxdeeb}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+SemEval-2007 Task 18: Arabic Semantic Labeling | Mona Diab {Mona Diab Dblpbfxedaf}; Musa Alkhalifa {Musa Alkhalifa Dblpicxibga}; Sabry ElKateb {Sabry ElKateb Dblpbihxajff}; Christiane Fellbaum {Christiane Fellbaum Dblpabxccbf}; Aous Mansouri {Aous Mansouri Dblpfcxibgd}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+SemEval-2007 Task 19: Frame Semantic Structure Extraction | Collin Baker {Collin Baker Dblphcxbfag}; Michael Ellsworth {Michael Ellsworth Dblpfexgjeb}; Katrin Erk {Katrin Erk Dblpcdxffg}
+AUG: A combined classification and clustering approach for web people disambiguation | Els Lefever {Els Lefever Dblphaxeg}; Véronique Hoste {Véronique Hoste Dblphxveroniquehoste}; Timur Fayruzov {Timur Fayruzov Dblpfdxeii}
+CITYU-HIF: WSD with Human-Informed Feature Preference | Oi Yee Kwong {Oi Yee Kwong Dblpfbxfbj}
+CLR: Integration of FrameNet in a Text Representation System | Kenneth C. Litkowski {Kenneth C. Litkowski Dblpjexecdj}
+CLaC and CLaC-NB: Knowledge-based and corpus-based approaches to sentiment tagging | Alina Andreevskaia {Alina Andreevskaia Dblpaxalinaandreevskaia}; Sabine Bergler {Sabine Bergler Dblpbxsabinebergler}
+CMU-AT: Semantic Distance and Background Knowledge for Identifying Semantic Relations | Alicia Tribble {Alicia Tribble Dblpgaxfbjd}; Scott E. Fahlman {Scott E. Fahlman Dblpbgxdbhe}
+CU-COMSEM: Exploring Rich Features for Unsupervised Web Personal Name Disambiguation | Ying Chen {Ying Chen Dblpcbxffcb}; James H. Martin {James H. Martin Dblpfgxdddb}
+CU-TMP: Temporal Relation Classification Using Syntactic and Semantic Features | Steven Bethard {Steven Bethard Dblpfcxfceg}; James H. Martin {James H. Martin Dblpfgxdddb}
+CUNIT: A Semantic Role Labeling System for Modern Standard Arabic | Mona Diab {Mona Diab Dblpbfxedaf}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}; Daniele Pighin {Daniele Pighin Dblphdxgidj}
+DFKI2: An Information Extraction Based Approach to People Disambiguation | Andrea Heyl {Andrea Heyl Dblpbbxhdae}; Günter Neumann {Günter Neumann Dblpjexcfbj}
+FBK-IRST: Kernel Methods for Semantic Relation Extraction | Claudio Giuliano {Claudio Giuliano Dblpahxcjbd}; Alberto Lavelli {Alberto Lavelli Dblpiixgccc}; Daniele Pighin {Daniele Pighin Dblphdxgidj}; Lorenza Romano {Lorenza Romano Dblpbexecgh}
+FBK-irst: Lexical Substitution Task Exploiting Domain and Syntagmatic Coherence | Claudio Giuliano {Claudio Giuliano Dblpahxcjbd}; Alfio Gliozzo {Alfio Gliozzo Dblpfhxcdih}; Carlo Strapparava {Carlo Strapparava Dblpfbxccdh}
+FICO: Web Person Disambiguation Via Weighted Similarity of Entity Contexts | Paul Kalmar {Paul Kalmar Dblpfjxiech}; Matthias Blume {Matthias Blume Dblpbxmatthiasblume}
+FUH (FernUniversität in Hagen): Metonymy Recognition Using Different Kinds of Context for a Memory-Based Learner | Johannes Leveling {Johannes Leveling Dblpabxebfh}
+GPLSI: Word Coarse-grained Disambiguation aided by Basic Level Concepts | Rubén Izquierdo {Rubén Izquierdo Dblpiaxcehc}; Armando Suárez {Armando Suárez Dblpcixbbfb}; German Rigau {German Rigau Dblpggxbefg}
+GYDER: Maxent Metonymy Resolution | Richárd Farkas {Richárd Farkas Dblpdbxbej}; Eszter Simon {Eszter Simon Dblpaixhfei}; György Szarvas {György Szarvas Dblpdjxgicc}; Dániel Varga {Dániel Varga Dblpcexdbja}
+HIT-IR-WSD: A WSD System for English Lexical Sample Task | Yuhang Guo {Yuhang Guo Dblphexbaaidyb}; Wanxiang Che {Wanxiang Che Dblpjixegea}; Yuxuan Hu {Yuxuan Hu Dblpbfhxchihyb}; Wei Zhang {Wei Zhang Dblpbaxeggbyfh}; Ting Liu {Ting Liu Dblpfcxfbfayb}
+HIT-WSD: Using Search Engine for Multilingual Chinese-English Lexical Sample Task | PengYuan Liu {Pengyuan Liu Dblpeixhiddyb}; TieJun Zhao {Tiejun Zhao Dblpdfxbhih}; MuYun Yang {MuYun Yang Dblpccxcdbc}
+HIT: Web based Scoring Method for English Lexical Substitution | Shiqi Zhao {Shiqi Zhao Dblpgixiih}; Lin Zhao {Lin Zhao Dblphcxcbjf}; Yu Zhang {Yu Zhang Dblpfaxghbyda}; Ting Liu {Ting Liu Dblpfcxfbfayb}; Sheng Li {Sheng Li Dblpcdxdedjyd}
+I2R: Three Systems for Word Sense Discrimination, Chinese Word Sense Disambiguation, and English Word Sense Disambiguation | Zheng-Yu Niu {Zheng-Yu Niu Dblpdbxjdbb}; Dong-Hong Ji {Dong-Hong Ji Dblpedxec}; Chew-Lim Tan {Chew-Lim Tan Dblptxchewlimtan}
+ILK2: Semantic Role Labeling of Catalan and Spanish using TiMBL | Roser Morante {Roser Morante Dblpaaxeifa}; Bertjan Busser {Bertjan Busser Dblpcexjcjg}
+ILK: Machine learning of semantic relations with shallow features and almost no data | Iris Hendrickx {Iris Hendrickx Dblpdfxcdda}; Roser Morante {Roser Morante Dblpaaxeifa}; Caroline Sporleder {Caroline Sporleder Dblpabxdiag}; Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}
+IRST-BP: Preposition Disambiguation based on Chain Clarifying Relationships Contexts | Octavian Popescu {Octavian Popescu Dblpfixdg}; Sara Tonelli {Sara Tonelli Dblpcaxbdji}; Emanuele Pianta {Emanuele Pianta Dblpgixgjbg}
+IRST-BP: Web People Search Using Name Entities | Octavian Popescu {Octavian Popescu Dblpfixdg}; Bernardo Magnini {Bernardo Magnini Dblpajxbice}
+JHU1 : An Unsupervised Approach to Person Name Disambiguation using Web Snippets | Delip Rao {Delip Rao Dblpgfxehhg}; Nikesh Garera {Nikesh Garera Dblphgxdcc}; David Yarowsky {David Yarowsky Dblpcfxdiaf}
+JU-SKNSB: Extended WordNet Based WSD on the English All-Words Task at SemEval-1 | Sudip Kumar Naskar {Sudip Kumar Naskar Dblpbexjih}; Sivaji Bandyopadhyay {Sivaji Bandyopadhyay Dblpaexcijh}
+KU: Word Sense Disambiguation by Substitution | Deniz Yuret {Deniz Yuret Dblpiexebga}
+LCC-SRN: LCC’s SRN System for SemEval 2007 Task 4 | Adriana Badulescu {Adriana Badulescu Dblpafxba}; Munirathnam Srikanth {Munirathnam Srikanth Dblpmxmunirathnamsrikanth}
+LCC-TE: A Hybrid Approach to Temporal Relation Identification in News Text | Congmin Min {Congmin Min Dblpbihxajcj}; Munirathnam Srikanth {Munirathnam Srikanth Dblpmxmunirathnamsrikanth}; Abraham Fowler {Abraham Fowler Dblpcbxcjef}
+LCC-WSD: System Description for English Coarse Grained All Words Task at SemEval 2007 | Adrian Novischi {Adrian Novischi Dblpeexfcgb}; Muirathnam Srikanth {Muirathnam Srikanth Dblpbihxajcf}; Andrew Bennett {Andrew Bennett Dblpfhxgdia}
+LTH: Semantic Structure Extraction using Nonprojective Dependency Trees | Richard Johansson {Richard Johansson Dblpfgxdhgh}; Pierre Nugues {Pierre Nugues Dblpgdxcgef}
+MELB-KB: Nominal Classification as Noun Compound Interpretation | Su Nam Kim {Su Nam Kim Dblppxsunamkim}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}
+MELB-MKB: Lexical Substitution system based on Relatives in Context | David Martinez {David Martinez Dblpacxfhhdyb}; Su Nam Kim {Su Nam Kim Dblppxsunamkim}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}
+MELB-YB: Preposition Sense Disambiguation Using Rich Semantic Features | Patrick Ye {Patrick Ye Dblpjfxbffa}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}
+NAIST.Japan: Temporal Relation Identification Using Dependency Parsed Tree | Yuchang Cheng {Yuchang Cheng Dblpdgxgedf}; Masayuki Asahara {Masayuki Asahara Dblpccxfcej}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+NUS-ML:Improving Word Sense Disambiguation Using Topic Features | Jun Fu Cai {Jun Fu Cai Dblpbbxibga}; Wee Sun Lee {Wee Sun Lee Dblpigxbeji}; Yee Whye Teh {Yee Whye Teh Dblpiixceid}
+NUS-PT: Exploiting Parallel Texts for Word Sense Disambiguation in the English All-Words Tasks | Yee Seng Chan {Yee Seng Chan Dblpjaxbafd}; Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}; Zhi Zhong {Zhi Zhong Dblpbgxegcd}
+OE: WSD Using Optimal Ensembling (OE) Method | Harri M. T. Saarikoski {Harri M. T. Saarikoski Dblpedxdcdd}
+PKU: Combining Supervised Classifiers with Features Selection | Peng Jin {Peng Jin Dblpidxgbfb}; Danqing Zhu {Danqing Zhu Dblpbihxajge}; Fuxin Li {Fuxin Li Dblpadxchid}; Yunfang Wu {Yunfang Wu Dblpidxdegd}
+PNNL: A Supervised Maximum Entropy Approach to Word Sense Disambiguation | Stephen Tratz {Stephen Tratz Dblpdhxgcbh}; Antonio Sanfilippo {Antonio Sanfilippo Dblpiexfaba}; Michelle Gregory {Michelle Gregory Dblpfcxdfad}; Alan Chappell {Alan Chappell Dblphhxbbbjd}; Christian Posse {Christian Posse Dblpicxcdga}; Paul Whitney {Paul Whitney Dblpjdxcgdj}
+PSNUS: Web People Name Disambiguation by Simple Clustering with Rich Features | Ergin Elmacioglu {Ergin Elmacioglu Dblpdfxecdf}; Yee Fan Tan {Yee Fan Tan Dblptxyeefantan}; Su Yan {Su Yan Dblpgcxfgccyb}; Min-Yen Kan {Min-Yen Kan Dblpkxminyenkan}; Dongwon Lee {Dongwon Lee Dblplxdongwonlee}
+PU-BCD: Exponential Family Models for the Coarse- and Fine-Grained All-Words Tasks | Jonathan Chang {Jonathan Chang Dblpfixeehfyc}; Miroslav Dudík {Miroslav Dudík Dblpdaxcbeg}; David Blei {David Blei Dblpigxbjba}
+PUTOP: Turning Predominant Senses into a Topic Model for Word Sense Disambiguation | Jordan Boyd-Graber {Jordan Boyd-Graber Dblpfhxfjfa}; David Blei {David Blei Dblpigxbjba}
+RACAI: Meaning Affinity Models | Radu Ion {Radu Ion Dblpiexeeaj}; Dan Tufiş {Dan Tufiş Dblpcixcjec}
+RTV: Tree Kernels for Thematic Role Classification | Daniele Pighin {Daniele Pighin Dblphdxgidj}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}; Roberto Basili {Roberto Basili Dblphjxcaaa}
+SHEF: Semantic Tagging and Summarization Techniques Applied to Cross-document Coreference | Horacio Saggion {Horacio Saggion Dblpdgxcgii}
+SICS: Valence annotation based on seeds in word space | Magnus Sahlgren {Magnus Sahlgren Dblphgxdgbh}; Jussi Karlgren {Jussi Karlgren Dblphaxdjab}; Gunnar Eriksson {Gunnar Eriksson Dblpeexeiac}
+SRCB-WSD: Supervised Chinese Word Sense Disambiguation with Key Features | Yun Xing {Yun Xing Dblpajxjgbd}
+SW-AG: Local Context Matching for English Lexical Substitution | George Dahl {George Dahl Dblpbihxajfh}; Anne-Marie Frassica {Anne-Marie Frassica Dblpbihxajch}; Richard Wicentowski {Richard Wicentowski Dblpaexdhjb}
+SWAT-MP:The SemEval-2007 Systems for Task 5 and Task 14 | Phil Katz {Phil Katz Dblpbihxajgb}; Matt Singleton {Matt Singleton Dblpbihxajda}; Richard Wicentowski {Richard Wicentowski Dblpaexdhjb}
+Sussx: WSD using Automatically Acquired Predominant Senses | Rob Koeling {Rob Koeling Dblpaixfdge}; Diana McCarthy {Diana McCarthy Dblpejxbbce}
+TITPI: Web People Search Task Using Semi-Supervised Clustering Approach | Kazunari Sugiyama {Kazunari Sugiyama Dblpfaxhaab}; Manabu Okumura {Manabu Okumura Dblphjxbcf}
+TKB-UO: Using Sense Clustering for WSD | Henry Anaya-Sánchez {Henry Anaya-Sánchez Dblpiexehb}; Aurora Pons-Porrata {Aurora Pons-Porrata Dblpeixdehd}; Rafael Berlanga-Llavori {Rafael Berlanga-Llavori Dblpbxrafaelberlangallavori}
+Tor, TorMd: Distributional Profiles of Concepts for Unsupervised Word Sense Disambiguation | Saif Mohammad {Saif Mohammad Dblpfixdia}; Graeme Hirst {Graeme Hirst Dblphxgraemehirst}; Philip Resnik {Philip Resnik Dblppxphilipresnik}
+UA-ZBSA: A Headline Emotion Classification through Web Information | Zornitsa Kozareva {Zornitsa Kozareva Dblpgdxfdcb}; Borja Navarro {Borja Navarro Dblpecxfacf}; Sonia Vázquez {Sonia Vázquez Dblpjgxgaah}; Andrés Montoyo {Andrés Montoyo Dblpgfxgech}
+UA-ZSA: Web Page Clustering on the basis of Name Disambiguation | Zornitsa Kozareva {Zornitsa Kozareva Dblpgdxfdcb}; Sonia Vazquez {Sonia Vázquez Dblpjgxgaah}; Andres Montoyo {Andrés Montoyo Dblpgfxgech}
+UBC-ALM: Combining k-NN with SVD for WSD | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Oier Lopez de Lacalle {Oier Lopez de Lacalle Dblpbbxeegb}
+UBC-AS: A Graph Based Unsupervised System for Induction and Classification | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Aitor Soroa {Aitor Soroa Dblpadxghde}
+UBC-UMB: Combining unsupervised and supervised systems for all-words WSD | David Martinez {David Martinez Dblpacxfhhdyb}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Oier Lopez de Lacalle {Oier Lopez de Lacalle Dblpbbxeegb}
+UBC-UPC: Sequential SRL Using Selectional Preferences. An approach with Maximum Entropy Markov Models | Beñat Zapirain {Beñat Zapirain Dblpfjxbccj}; Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Lluís Màrquez {Lluís Màrquez Dblpgcxd}
+UBC-ZAS: A k-NN based Multiclassifier System to perform WSD in a Reduced Dimensional Vector Space | Ana Zelaia {Ana Zelaia Dblpbbxighc}; Olatz Arregi {Olatz Arregi Dblpahxighc}; Basilio Sierra {Basilio Sierra Dblpbfxfcbg}
+UC3M_13: Disambiguation of Person Names Based on the Composition of Simple Bags of Typed Terms | David del Valle-Agudo {David del Valle-Agudo Dblpdgxhbhj}; César de Pablo-Sánchez {César de Pablo-Sánchez Dblpgfxdeag}; María Teresa Vicente-Díez {María Teresa Vicente-Díez Dblpegxcgfa}
+UCB: System Description for SemEval Task #4 | Preslav Nakov {Preslav Nakov Dblpbjxbjeh}; Marti Hearst {Marti Hearst Dblphxmartiahearst}
+UCD-FC: Deducing semantic relations using WordNet senses that occur frequently in a database of noun-noun compounds | Fintan J. Costello {Fintan Costello Dblpdaxiidh}
+UCD-PN: Classification of Semantic Relations Between Nominals using WordNet and Web Counts | Paul Nulty {Paul Nulty Dblpdcxgiac}
+UCD-S1: A hybrid model for detecting semantic relations between noun pairs in text | Cristina Butnariu {Cristina Butnariu Dblpaaxibga}; Tony Veale {Tony Veale Dblpdcxceia}
+UCM3: Classification of Semantic Relations between Nominals using Sequential Minimal Optimization | Isabel Segura Bedmar {Isabel Segura-Bedmar Dblphfxcejh}; Doaa Samy {Doaa Samy Dblpchxfhje}; Jose L. Martinez {Jose L. Martinez Dblpgdxbbag}
+UIUC: A Knowledge-rich Approach to Identifying Semantic Relations between Nominals | Brandon Beamer {Brandon Beamer Dblphexgghg}; Suma Bhat {Suma Bhat Dblpggxjabd}; Brant Chee {Brant Chee Dblpbihxajga}; Andrew Fister {Andrew Fister Dblphjxicbi}; Alla Rozovskaya {Alla Rozovskaya Dblpabxcaea}; Roxana Girju {Roxana Girju Dblphgxbagd}
+UMND1: Unsupervised Word Sense Disambiguation Using Contextual Semantic Relatedness | Siddharth Patwardhan {Siddharth Patwardhan Dblpafxgfgc}; Satanjeev Banerjee {Satanjeev Banerjee Dblphgxbgfj}; Ted Pedersen {Ted Pedersen Dblphbxhja}
+UMND2 : SenseClusters Applied to the Sense Induction Task of Senseval-4 | Ted Pedersen {Ted Pedersen Dblphbxhja}
+UNIBA: JIGSAW algorithm for Word Sense Disambiguation | Pierpaolo Basile {Pierpaolo Basile Dblpjixfaic}; Marco de Gemmis {Marco de Gemmis Dblpcixdbeb}; Anna Lisa Gentile {Anna Lisa Gentile Dblpbdxfcdb}; Pasquale Lops {Pasquale Lops Dblphixffbi}; Giovanni Semeraro {Giovanni Semeraro Dblpebxeeg}
+UNN-WePS: Web Person Search using co-Present Names and Lexical Chains | Jeremy Ellman {Jeremy Ellman Dblpbfxehhd}; Gary Emery {Gary Emery Dblpbihxajgc}
+UNT-Yahoo: SuperSenseLearner: Combining SenseLearner with SuperSense and other Coarse Semantic Features | Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Andras Csomai {Andras Csomai Dblpjjxfjai}; Massimiliano Ciaramita {Massimiliano Ciaramita Dblpdbxjbg}
+UNT: SubFinder: Combining Knowledge Sources for Automatic Lexical Substitution | Samer Hassan {Samer Hassan Dblpfbxededyc}; Andras Csomai {Andras Csomai Dblpjjxfjai}; Carmen Banea {Carmen Banea Dblpjexgbig}; Ravi Sinha {Ravi Sinha Dblpgjxjhjj}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}
+UOY: A Hypergraph Model For Word Sense Induction & Disambiguation | Ioannis Klapaftis {Ioannis Klapaftis Dblpaexgcfb}; Suresh Manandhar {Suresh Manandhar Dblpigxdgif}
+UP13: Knowledge-poor Methods (Sometimes) Perform Poorly | Thierry Poibeau {Thierry Poibeau Dblpajxehae}
+UPAR7: A knowledge-based system for headline sentiment tagging | François-Régis Chaumartin {François-Régis Chaumartin Dblphdxjchd}
+UPC: Experiments with Joint Learning within SemEval Task 9 | Lluís Màrquez {Lluís Màrquez Dblpgcxd}; Lluís Padró {Lluís Padró Dblpfgxfheh}; Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}; Luis Villarejo {Luis Villarejo Dblpbaxbeac}
+UPV-SI: Word Sense Induction using Self Term Expansion | David Pinto {David Pinto Dblppxdavidpinto}; Paolo Rosso {Paolo Rosso Dblpafxdegd}; Héctor Jiménez-Salazar {Héctor Jiménez-Salazar Dblpcdxbebg}
+UPV-WSD : Combining different WSD Methods by means of Fuzzy Borda Voting | Davide Buscaldi {Davide Buscaldi Dblpdexeiec}; Paolo Rosso {Paolo Rosso Dblpafxdegd}
+USFD: Preliminary Exploration of Features and Classifiers for the TempEval-2007 Task | Mark Hepple {Mark Hepple Dblpadxbede}; Andrea Setzer {Andrea Setzer Dblphixccj}; Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}
+USP-IBM-1 and USP-IBM-2: The ILP-based Systems for Lexical Sample WSD in SemEval-2007 | Lucia Specia {Lucia Specia Dblpcdxcjaa}; Maria das Graças {Maria das Graças Dblpfjxbjcd}; Volpe Nunes; Ashwin Srinivasan {Ashwin Srinivasan Dblphfxgjdayb}; Ganesh Ramakrishnan {Ganesh Ramakrishnan Dblprxganeshramakrishnan}
+USYD: WSD and Lexical Substitution using the Web1T corpus | Tobias Hawker {Tobias Hawker Dblpbihxajfi}
+UTD-HLT-CG: Semantic Architecture for Metonymy Resolution and Classification of Nominal Relations | Cristina Nicolae {Cristina Nicolae Dblpjaxdjci}; Gabriel Nicolae {Gabriel Nicolae Dblpajxbahf}; Sanda Harabagiu {Sanda Harabagiu Dblpfbxdief}
+UTD-SRL: A Pipeline Architecture for Extracting Frame Semantic Structures | Cosmin Adrian Bejan {Cosmin Adrian Bejan Dblpdbxfbfe}; Chris Hathaway {Chris Hathaway Dblpbihxajef}
+UTH: SVM-based Semantic Relation Classification using Physical Sizes | Eiji Aramaki {Eiji Aramaki Dblpacxcgej}; Takeshi Imai {Takeshi Imai Dblpdaxhddh}; Kengo Miyo {Kengo Miyo Dblpfcxhdea}; Kazuhiko Ohe {Kazuhiko Ohe Dblpbfxhdah}
+UVA: Language Modeling Techniques for Web People Search | Krisztian Balog {Krisztian Balog Dblpifxebcf}; Leif Azzopardi {Leif Azzopardi Dblpcjxeabi}; Maarten de Rijke {Maarten De Rijke Dblprxmdrijke}
+UVAVU: WordNet Similarity and Lexical Patterns for Semantic Relation Classification | Willem Robert van Hage {Willem Robert van Hage Dblphxwrvhage}; Sophia Katrenko {Sophia Katrenko Dblpfexeeic}
+UofL: Word Sense Disambiguation Using Lexical Cohesion | Yllias Chali {Yllias Chali Dblpecxgjjc}; Shafiq R. Joty {Shafiq R. Joty Dblpgcxcahi}
+WIT: Web People Search Disambiguation using Random Walks | José Iria {José Iria Dblphgxeegf}; Lei Xia {Lei Xia Dblpdgxbjhyc}; Ziqi Zhang {Ziqi Zhang Dblpjhxhcdgyb}
+WVALI: Temporal Relation Identification by Syntactico-Semantic Analysis | Georgiana Puşcaşu {Georgiana Puşcaşu Dblpgaxeffa}
+XRCE-M: A Hybrid System for Named Entity Metonymy Resolution | Caroline Brun {Caroline Brun Dblpifxcee}; Maud Ehrmann {Maud Ehrmann Dblpjbxhcgd}; Guillaume Jacquet {Guillaume Jacquet Dblpgaxgfce}
+XRCE-T: XIP Temporal Module for TempEval campaign | Caroline Hagège {Caroline Hagège Dblpfjxdeag}; Xavier Tannier {Xavier Tannier Dblpidxeibb}
+@session Organizers |
+@talk Organizing committee | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre} [organizer]; Lluís Màrquez {Lluís Màrquez Dblpgcxd} [organizer]; Richard Wicentowski {Richard Wicentowski Dblpaexdhjb} [organizer]

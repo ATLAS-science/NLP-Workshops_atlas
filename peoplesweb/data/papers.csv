@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,A Novel Approach to Automatic Gazetteer Generation using Wikipedia,Ziqi Zhang; José Iria,,,peoplesweb2009.txt
+1,2009,paper,Named Entity Recognition in Wikipedia,Dominic Balasuriya; Nicky Ringland; Joel Nothman; Tara Murphy; James R. Curran,,,peoplesweb2009.txt
+1,2009,paper,Wiktionary for Natural Language Processing: Methodology and Limitations,Emmanuel Navarro; Franck Sajous; Bruno Gaume; Laurent Prévot; ShuKai Hsieh; Ivy Kuo; Pierre Magistry; Chu-Ren Huang,,,peoplesweb2009.txt
+1,2009,paper,Using the Wiktionary Graph Structure for Synonym Detection,Timothy Weale; Chris Brew; Eric Fosler-Lussier,,,peoplesweb2009.txt
+1,2009,paper,Automatic Content-Based Categorization of Wikipedia Articles,Zeno Gantner; Lars Schmidt-Thieme,,,peoplesweb2009.txt
+1,2009,paper,Evaluating a Statistical CCG Parser on Wikipedia,Matthew Honnibal; Joel Nothman; James R. Curran,,,peoplesweb2009.txt
+1,2009,paper,Construction of Disambiguated Folksonomy Ontologies Using Wikipedia,Noriko Tomuro; Andriy Shepitsen,,,peoplesweb2009.txt
+1,2009,paper,Acquiring High Quality Non-Expert Knowledge from On-Demand Workforce,Donghui Feng; Sveva Besana; Remi Zajac,,,peoplesweb2009.txt
+1,2009,paper,Constructing an Anaphorically Annotated Corpus with Non-Experts: Assessing the Quality of Collaborative Annotations,Jon Chamberlain; Udo Kruschwitz; Massimo Poesio,,,peoplesweb2009.txt
+1,2009,session,Organizers,,,,peoplesweb2009.txt
+1,2009,talk,Organizing committee,Iryna Gurevych (organizer); Torsten Zesch (organizer),Organizers,,peoplesweb2009.txt
+2,2012,paper,Sentiment Analysis Using a Novel Human Computation Game,Claudiu-Cristian Musat; Alireza Ghasemi; Boi Faltings,,,peoplesweb2012.txt
+2,2012,paper,A Serious Game for Building a Portuguese Lexical-Semantic Network,Mathieu Mangeot; Carlos Ramisch,,,peoplesweb2012.txt
+2,2012,paper,Collaboratively Building Language Resources while Localising the Web,Asanka Wasala; Reinhard Schäler; Ruvan Weerasinghe; Chris Exton,,,peoplesweb2012.txt
+2,2012,paper,Resolving Task Specification and Path Inconsistency in Taxonomy Construction,Hui Yang,,,peoplesweb2012.txt
+2,2012,paper,EAGER: Extending Automatically Gazetteers for Entity Recognition,Omer Farukhan Gunes; Tim Furche; Christian Schallhart; Jens Lehmann; Axel-Cyrille Ngonga Ngomo,,,peoplesweb2012.txt
+2,2012,paper,Extracting Context-Rich Entailment Rules from Wikipedia Revision History,Elena Cabrio; Bernardo Magnini; Angelina Ivanova,,,peoplesweb2012.txt
+2,2012,session,Organizers,,,,peoplesweb2012.txt
+2,2012,talk,Organizing committee,Iryna Gurevych (organizer); Nicoletta Calzolari Zamorani (organizer); Jungi Kim (organizer),Organizers,,peoplesweb2012.txt

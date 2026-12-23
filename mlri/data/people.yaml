@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alain-polguere-dblphjxbigg, dblp: "79/1866"}
+  - {id: name:andrea-marchetti-dblpicxcfih, dblp: "82/2587"}
+  - {id: name:andreas-witt-dblpfbxihe, dblp: "51/874"}
+  - {id: name:chu-ren-huang-dblpejxbgbj, dblp: "49/1619"}
+  - {id: name:claudia-soria-dblpjfxdbhj, dblp: "95/3179"}
+  - {id: name:elena-chiocchetti-dblpaixcjba, dblp: "08/2910"}
+  - {id: name:eric-wehrli-dblphexeibg, dblp: "74/4816"}
+  - {id: name:felix-sasaki-dblpcexgjfc, dblp: "24/6952"}
+  - {id: name:francesca-bertagna-dblpeixdhgd, dblp: "48/3763"}
+  - {id: name:francis-brunet-manquat-dblpdfxejei, dblp: "35/4948"}
+  - {id: name:gil-francopoulo-dblpidxebjh, dblp: "83/4197"}
+  - {id: name:gilles-serasset-dblpgixfeeg, dblp: "68/5446"}
+  - {id: name:jack-halpern-dblphxjackhalpern, dblp: "h/JackHalpern"}
+  - {id: name:jim-breen-dblpcabxccja, dblp: "201/2290"}
+  - {id: name:jonathan-t-mcclain-dblpibxbbcbe, dblp: "81/11214"}
+  - {id: name:kenjiro-taura-dblpecxbhig, dblp: "42/1786"}
+  - {id: name:mandy-pet-dblpjexiagd, dblp: "94/8063"}
+  - {id: name:maurizio-tesconi-dblpfdxdifh, dblp: "53/3857"}
+  - {id: name:monica-monachini-dblpegxdde, dblp: "46/334"}
+  - {id: name:monte-george-dblpfjxiagd, dblp: "59/8063"}
+  - {id: name:nicoletta-calzolari-dblpjcxchfj, dblp: "92/2759"}
+  - {id: name:nuria-bel-dblpabxeehe, dblp: "01/4474"}
+  - {id: name:peter-a-chew-dblpjexeaa, dblp: "94/400"}
+  - {id: name:peter-greenfield-dblpifxfhdi, dblp: "85/5738"}
+  - {id: name:susan-armstrong-dblpbgxbbe, dblp: "16/114"}
+  - {id: name:sylviane-cardey-dblpcdxfaeb, dblp: "23/5041"}
+  - {id: name:takashi-chikayama-dblpdgxchdc, dblp: "36/2732"}
+  - {id: name:travis-l-bauer-dblpcgxjfcg, dblp: "26/9526"}
+  - {id: name:ulrich-heid-dblpadxbiac, dblp: "03/1802"}
+  - {id: name:verena-lyding-dblpbbxidib, dblp: "11/8381"}
+  - {id: name:violeta-seretan-dblpjdxccd, dblp: "93/223"}

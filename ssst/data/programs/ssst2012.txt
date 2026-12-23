@@ -1,0 +1,18 @@
+# SSST 2012, held with ACL 2012
+# source: https://aclanthology.org/volumes/W12-42/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+WSD for n-best reranking and local language modeling in SMT | Marianna Apidianaki {Marianna Apidianaki Dblpfdxbhbc}; Guillaume Wisniewski {Guillaume Wisniewski Dblpfdxddg}; Artem Sokolov {Artem Sokolov Dblphjxdbheyb}; Aurélien Max {Aurélien Max Dblpejxficc}; François Yvon {François Yvon Dblpafxchab}
+Linguistically-Enriched Models for Bulgarian-to-English Machine Translation | Rui Wang {Rui Wang Dblpwxruiwangf}; Petya Osenova {Petya Osenova Dblpidxbfdd}; Kiril Simov {Kiril Simov Dblpaixcggi}
+Enriching Parallel Corpora for Statistical Machine Translation with Semantic Negation Rephrasing | Dominikus Wetzel {Dominikus Wetzel Dblpicxbaeij}; Francis Bond {Francis Bond Dblpgbxbiai}
+Towards a Predicate-Argument Evaluation for MT | Ondřej Bojar {Ondřej Bojar Dblphdxdajh}; Dekai Wu {Dekai Wu Dblpgixdeif}
+Using Parallel Features in Parsing of Machine-Translated Sentences for Correction of Grammatical Errors | Rudolf Rosa {Rudolf Rosa Dblpbbhxcifb}; Ondřej Dušek {Ondřej Dušek Dblpbcgxihdj}; David Mareček {David Mareček Dblpcdxhcei}; Martin Popel {Martin Popel Dblpiixidea}
+Unsupervised vs. supervised weight estimation for semantic MT evaluation metrics | Chi-kiu Lo {Chi-kiu Lo Dblpjcxibfh}; Dekai Wu {Dekai Wu Dblpgixdeif}
+Head Finalization Reordering for Chinese-to-Japanese Machine Translation | Dan Han {Dan Han Dblpafxfbh}; Katsuhito Sudoh {Katsuhito Sudoh Dblpggxcdia}; Xianchao Wu {Xianchao Wu Dblpgbxibfj}; Kevin Duh {Kevin Duh Dblpfixdcbh}; Hajime Tsukada {Hajime Tsukada Dblpajxcadi}; Masaaki Nagata {Masaaki Nagata Dblpbgxdfca}
+Extracting Semantic Transfer Rules from Parallel Corpora with SMT Phrase Aligners | Petter Haugereid {Petter Haugereid Dblpeixbacij}; Francis Bond {Francis Bond Dblpgbxbiai}
+Towards Probabilistic Acceptors and Transducers for Feature Structures | Daniel Quernheim {Daniel Quernheim Dblpjjxgcdg}; Kevin Knight {Kevin Knight Dblphhxbgba}
+Using Domain-specific and Collaborative Resources for Term Translation | Mihael Arcan {Mihael Arcan Dblpcexbaije}; Christian Federmann {Christian Federmann Dblpecxdhjf}; Paul Buitelaar {Paul Buitelaar Dblpaixdahf}
+Improving Statistical Machine Translation through co-joining parts of verbal constructs in English-Hindi translation | Karunesh Kumar Arora {Karunesh Kumar Arora Dblpjjxihja}; R Mahesh K Sinha {R Mahesh K Sinha Dblpsxrmksinha}
+Application of Clause Alignment for Statistical Machine Translation | Svetla Koeva {Svetla Koeva Dblpfgxbcbg}; Svetlozara Leseva {Svetlozara Leseva Dblpiaxibgc}; Ivelina Stoyanova {Ivelina Stoyanova Dblpbcgxigdf}; Rositsa Dekova {Rositsa Dekova Dblpbcgxiidd}; Angel Genov {Angel Genov Dblpbcgxiicf}; Borislav Rizov {Borislav Rizov Dblpcfxibgb}; Tsvetana Dimitrova {Tsvetana Dimitrova Dblpbegxihff}; Ekaterina Tarpomanova {Ekaterina Tarpomanova Dblpbegxihgg}; Hristina Kukova {Hristina Kukova Dblpbihxcbfa}
+Zero Pronoun Resolution can Improve the Quality of J-E Translation | Hirotoshi Taira {Hirotoshi Taira Dblpegxcajh}; Katsuhito Sudoh {Katsuhito Sudoh Dblpggxcdia}; Masaaki Nagata {Masaaki Nagata Dblpbgxdfca}
+@session Organizers |
+@talk Organizing committee | Marine Carpuat {Marine Carpuat Dblphbxbich} [organizer]; Lucia Specia {Lucia Specia Dblpcdxcjaa} [organizer]; Dekai Wu {Dekai Wu Dblpgixdeif} [organizer]

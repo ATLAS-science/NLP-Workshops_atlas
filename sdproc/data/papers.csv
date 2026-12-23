@@ -1,0 +1,70 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Overview of the Fourth Workshop on Scholarly Document Processing,Tirthankar Ghosal; Amanpreet Singh; Anita De Waard; Philipp Mayr; Aakanksha Naik; Orion Weller; Yoonjoo Lee; Shannon Shen; Yanxia Qin,,,sdproc2024.txt
+1,2024,paper,Overview of the DagPap24 Shared Task on Detecting Automatically Generated Scientific Paper,Savvas Chamezopoulos; Drahomira Herrmannova; Anita De Waard; Domenic Rosati; Yury Kashnitsky,,,sdproc2024.txt
+1,2024,paper,Overview of the Context24 Shared Task on Contextualizing Scientific Claims,Chu Sern Joel Chan; Aakanksha Naik; Matthew Akamatsu; Hanna Bekele; Erin Bransom; Ian Campbell; Jenna Sparks,,,sdproc2024.txt
+1,2024,paper,Controllable Citation Sentence Generation with Language Models,Nianlong Gu; Richard Hahnloser,,,sdproc2024.txt
+1,2024,paper,Toward Structured Related Work Generation with Novelty Statements,Kazuya Nishimura; Kuniaki Saito; Tosho Hirasawa; Yoshitaka Ushiku,,,sdproc2024.txt
+1,2024,paper,Understanding Survey Paper Taxonomy about Large Language Models via Graph Representation Learning,Jun Zhuang; Casey Kennington,,,sdproc2024.txt
+1,2024,paper,Beyond Retrieval: Topic-based Alignment of Scientific Papers to Research Proposal,Rudra Nath Palit; Manasi Patwardhan; Lovekesh Vig; Gautam Shroff,,,sdproc2024.txt
+1,2024,paper,Evaluating the Effectiveness of Retrieval-Augmented Large Language Models in Scientific Document Reasoning,Sai Munikoti; Anurag Acharya; Sridevi Wagle; Sameera Horawalavithana,,,sdproc2024.txt
+1,2024,paper,Cited Text Spans for Scientific Citation Text Generation,Xiangci Li; Yi-Hui Lee; Jessica Ouyang,,,sdproc2024.txt
+1,2024,paper,CiteAssist: A System for Automated Preprint Citation and BibTeX Generation,Lars Benedikt Kaesberg; Terry Ruas; Jan Philip Wahle; Bela Gipp,,,sdproc2024.txt
+1,2024,paper,An end-to-end entity recognition and disambiguation framework for identifying Author Affiliation from literature publications,Lianghong Lin; Wenxiu Xie; Zili Chen; Tianyong Hao,,,sdproc2024.txt
+1,2024,paper,Utilizing an Ensemble Model with Anomalous Label Smoothing to Detect Generated Scientific Papers,Yuan Zhao; Junruo Gao; Junlin Wang; Gang Luo; Liang Tang,,,sdproc2024.txt
+1,2024,paper,AffilGood: Building reliable institution name disambiguation tools to improve scientific literature analysis,Nicolau Duran-Silva; Pablo Accuosto; Piotr Przybyła; Horacio Saggion,,,sdproc2024.txt
+1,2024,paper,Metadata Enhancement Using Large Language Models,Hyunju Song; Steven Bethard; Andrea Thomer,,,sdproc2024.txt
+1,2024,paper,MISTI: Metadata-Informed Scientific Text and Image Representation through Contrastive Learning,Pawin Taechoyotin; Daniel Acuna,,,sdproc2024.txt
+1,2024,paper,First Steps in Building a Knowledge Base of Mathematical Results,Shrey Mishra; Yacine Brihmouche; Théo Delemazure; Antoine Gauquier; Pierre Senellart,,,sdproc2024.txt
+1,2024,paper,AutoRef: Generating Refinements of Reviews Given Guidelines,Soham Chitnis; Manasi Patwardhan; Ashwin Srinivasan; Tanmay Tulsidas Verlekar; Lovekesh Vig; Gautam Shroff,,,sdproc2024.txt
+1,2024,paper,Artificial Intuition: Efficient Classification of Scientific Abstracts,Harsh Sakhrani; Naseela Pervez; Anirudh Ravikumar; Fred Morstatter; Alexandra Graddy-Reed; Andrea Belz,,,sdproc2024.txt
+1,2024,paper,Synthetic Context with LLM for Entity Linking from Scientific Tables,Yuji Oshima; Hiroyuki Shindo; Hiroki Teranishi; Hiroki Ouchi; Taro Watanabe,,,sdproc2024.txt
+1,2024,paper,Papilusion at DAGPap24: Paper or Illusion? Detecting AI-generated Scientific Papers,Nikita Andreev; Alexander Shirnin; Vladislav Mikhailov; Ekaterina Artemova,,,sdproc2024.txt
+1,2024,paper,Multi-head Span-based Detector for AI-generated Fragments in Scientific Papers,German Gritsai; Ildar Khabutdinov; Andrey Grabovoy,,,sdproc2024.txt
+1,2024,paper,Guiding Large Language Models via External Attention Prompting for Scientific Extreme Summarization,Yuan Chang; Ziyue Li; Xiaoqiu Le,,,sdproc2024.txt
+1,2024,paper,Simulating Expert Discussions with Multi-agent for Enhanced Scientific Problem Solving,Ziyue Li; Yuan Chang; Xiaoqiu Le,,,sdproc2024.txt
+1,2024,paper,An Analysis of Tasks and Datasets in Peer Reviewing,Moritz Staudinger; Wojciech Kusa; Florina Piroi; Allan Hanbury,,,sdproc2024.txt
+1,2024,paper,Zero-shot Scientific Claim Verification Using LLMs and Citation Text,Carlos Alvarez; Maxwell Bennett; Lucy Wang,,,sdproc2024.txt
+1,2024,paper,Researcher Representations Based on Aggregating Embeddings of Publication Titles: A Case Study in a Japanese Academic Database,Hiroyoshi Nagao; Marie Katsurai,,,sdproc2024.txt
+1,2024,paper,CoSAEmb: Contrastive Section-aware Aspect Embeddings for Scientific Articles,Shruti Singh; Mayank Singh,,,sdproc2024.txt
+1,2024,paper,Integrating Table Representations into Large Language Models for Improved Scholarly Document Comprehension,Buse Sibel Korkmaz; Antonio Del Rio Chanona,,,sdproc2024.txt
+1,2024,paper,Harnessing CLIP for Evidence Identification in Scientific Literature: A Multimodal Approach to Context24 Shared Task,Anukriti Kumar; Lucy Wang,,,sdproc2024.txt
+1,2024,paper,CSIRO at Context24: Contextualising Scientific Figures and Tables in Scientific Literature,Necva Bölücü; Vincent Nguyen; Roelien C. Timmer; Huichen Yang; Maciej Rybinski; Stephen Wan; Sarvnaz Karimi,,,sdproc2024.txt
+1,2024,paper,OSX at Context24: How Well Can GPT Tackle Contexualizing Scientific Figures and Tables,Tosho Hirasawa,,,sdproc2024.txt
+1,2024,session,Organizers,,,,sdproc2024.txt
+1,2024,talk,Organizing committee,Tirthankar Ghosal (organizer); Amanpreet Singh (organizer); Anita Waard (organizer); Philipp Mayr (organizer); Aakanksha Naik (organizer); Orion Weller (organizer); Yoonjoo Lee (organizer); Shannon Shen (organizer); Yanxia Qin (organizer),Organizers,,sdproc2024.txt
+2,2025,paper,Overview of the Fifth Workshop on Scholarly Document Processing,Tirthankar Ghosal; Philipp Mayr; Anita De Waard; Aakanksha Naik; Amanpreet Singh; Dayne Freitag; Georg Rehm; Sonja Schimmler; Dan Li,,,sdproc2025.txt
+2,2025,paper,TeXpert: A Multi-Level Benchmark for Evaluating LaTeX Code Generation by LLMs,Sahil Kale; Vijaykant Nadadur,,,sdproc2025.txt
+2,2025,paper,MathD2: Towards Disambiguation of Mathematical Terms,Shufan Jiang; Mary Ann Tan; Harald Sack,,,sdproc2025.txt
+2,2025,paper,GraphTranslate: Predicting Clinical Trial Translation using Graph Neural Networks on Biomedical Literature,Emily Muller; Justin Boylan-Toomey; Jack Ekinsmyth; Arne Robben; María De La Paz Cardona; Antonia Langfelder,,,sdproc2025.txt
+2,2025,paper,The ClimateCheck Dataset: Mapping Social Media Claims About Climate Change to Corresponding Scholarly Articles,Raia Abu Ahmad; Aida Usmanova; Georg Rehm,,,sdproc2025.txt
+2,2025,paper,Analyzing the Evolution of Scientific Misconduct Based on the Language of Retracted Papers,Christof Bless; Andreas Waldis; Angelina Parfenova; Maria A. Rodriguez; Andreas Marfurt,,,sdproc2025.txt
+2,2025,paper,Collage: Decomposable Rapid Prototyping for Co-Designed Information Extraction on Scientific PDFs,Sireesh Gururaja; Yueheng Zhang; Guannan Tang; Tianhao Zhang; Kevin Murphy; Yu-Tsen Yi; Junwon Seo; Anthony Rollett; Emma Strubell,,,sdproc2025.txt
+2,2025,paper,Literature discovery with natural language queries,Anna Kiepura; Jessica Lam; Nianlong Gu; Richard Hahnloser,,,sdproc2025.txt
+2,2025,paper,Literature-Grounded Novelty Assessment of Scientific Ideas,Simra Shahid; Marissa Radensky; Raymond Fok; Pao Siangliulue; Daniel S Weld; Tom Hope,,,sdproc2025.txt
+2,2025,paper,Data Gatherer: LLM-Powered Dataset Reference Extraction from Scientific Literature,Pietro Marini; Aécio Santos; Nicole Contaxis; Juliana Freire,,,sdproc2025.txt
+2,2025,paper,Predicting The Scholarly Impact of Research Papers Using Retrieval-Augmented LLMs,Tamjid Azad; Ibrahim Al Azher; Sagnik Ray Choudhury; Hamed Alhoori,,,sdproc2025.txt
+2,2025,paper,Document Attribution: Examining Citation Relationships using Large Language Models,Vipula Rawte; Ryan A. Rossi; Franck Dernoncourt; Nedim Lipka,,,sdproc2025.txt
+2,2025,paper,SOMD2025: A Challenging Shared Tasks for Software Related Information Extraction,Sharmila Upadhyaya; Wolfgang Otto; Frank Krüger; Stefan Dietze,,,sdproc2025.txt
+2,2025,paper,From In-Distribution to Out-of-Distribution: Joint Loss for Improving Generalization in Software Mention and Relation Extraction,Stasa Mandic; Georg Niess; Roman Kern,,,sdproc2025.txt
+2,2025,paper,SOMD 2025: Fine-tuning ModernBERT for In- and Out-of-Distribution NER and Relation Extraction of Software Mentions in Scientific Texts,Projan Shakya; Kristina Ghimire; Kashish Bataju; Ashwini Mandal; Sadikshya Gyawali; Manish Dahal; Manish Awale; Shital Adhikari; Sanjay Rijal; Vaghawan Ojha,,,sdproc2025.txt
+2,2025,paper,Inductive Learning on Heterogeneous Graphs Enhanced by LLMs for Software Mention Detection,Gabriel Silva; Mário Rodriges; António Teixeira; Marlene Amorim,,,sdproc2025.txt
+2,2025,paper,Extracting Software Mentions and Relations using Transformers and LLM-Generated Synthetic Data at SOMD 2025,Pranshu Rastogi; Rajneesh Tiwari,,,sdproc2025.txt
+2,2025,paper,SciVQA 2025: Overview of the First Scientific Visual Question Answering Shared Task,Ekaterina Borisova; Nikolas Rauscher; Georg Rehm,,,sdproc2025.txt
+2,2025,paper,Visual Question Answering on Scientific Charts Using Fine-Tuned Vision-Language Models,Florian Schleid; Jan Strich; Chris Biemann,,,sdproc2025.txt
+2,2025,paper,ExpertNeurons at SciVQA-2025: Retrieval Augmented VQA with Vision Language Model (RAVQA-VLM),Nagaraj N Bhat; Joydeb Mondal; Srijon Sarkar,,,sdproc2025.txt
+2,2025,paper,Coling-UniA at SciVQA 2025: Few-Shot Example Retrieval and Confidence-Informed Ensembling for Multimodal Large Language Models,Christian Jaumann; Annemarie Friedrich; Rainer Lienhart,,,sdproc2025.txt
+2,2025,paper,Instruction-tuned QwenChart for Chart Question Answering,Viviana Ventura; Lukas Amadeus Kleybolte; Alessandra Zarcone,,,sdproc2025.txt
+2,2025,paper,Enhancing Scientific Visual Question Answering through Multimodal Reasoning and Ensemble Modeling,Prahitha Movva; Naga Harshita Marupaka,,,sdproc2025.txt
+2,2025,paper,The ClimateCheck Shared Task: Scientific Fact-Checking of Social Media Claims about Climate Change,Raia Abu Ahmad; Aida Usmanova; Georg Rehm,,,sdproc2025.txt
+2,2025,paper,"Winning ClimateCheck: A Multi-Stage System with BM25, BGE-Reranker Ensembles, and LLM-based Analysis for Scientific Abstract Retrieval",Junjun Wang; Kunlong Chen; Zhaoqun Chen; Peng He; Wenlu Zheng,,,sdproc2025.txt
+2,2025,paper,Comparing LLMs and BERT-based Classifiers for Resource-Sensitive Claim Verification in Social Media,Max Upravitelev; Nicolau Duran-Silva; Christian Woerle; Giuseppe Guarino; Salar Mohtaj; Jing Yang; Veronika Solopova; Vera Schmitt,,,sdproc2025.txt
+2,2025,paper,AlexUNLP-FMT at ClimateCheck Shared Task: Hybrid Retrieval with Adaptive Similarity Graph-based Reranking for Climate-related Social Media Claims Fact Checking,Mahmoud Fathallah; Nagwa El-Makky; Marwan Torki,,,sdproc2025.txt
+2,2025,paper,ClimateCheck2025: Multi-Stage Retrieval Meets LLMs for Automated Scientfic Fact-Checking,Anna Kiepura; Jessica Lam,,,sdproc2025.txt
+2,2025,paper,Overview of the SciHal25 Shared Task on Hallucination Detection for Scientific Content,Dan Li; Bogdan Palfi; Colin Zhang; Jaiganesh Subramanian; Adrian Raudaschl; Yoshiko Kakita; Anita De Waard; Zubair Afzal; Georgios Tsatsaronis,,,sdproc2025.txt
+2,2025,paper,Detecting Hallucinations in Scientific Claims by Combining Prompting Strategies and Internal State Classification,Yupeng Cao; Chun-Nam Yu; K.P. Subbalakshmi,,,sdproc2025.txt
+2,2025,paper,A.M.P at SciHal2025: Automated Hallucination Detection in Scientific Content via LLMs and Prompt Engineering,Le Nguyen Anh Khoa; Thìn Đặng Văn,,,sdproc2025.txt
+2,2025,paper,SciBERT Meets Contrastive Learning: A Solution for Scientific Hallucination Detection,Crivoi Carla; Ana Sabina Uban,,,sdproc2025.txt
+2,2025,paper,Natural Language Inference Fine-tuning for Scientific Hallucination Detection,Tim Schopf; Juraj Vladika; Michael Färber; Florian Matthes,,,sdproc2025.txt
+2,2025,paper,From RAG to Reality: Coarse-Grained Hallucination Detection via NLI Fine-Tuning,Daria Galimzianova; Aleksandr Boriskin; Grigory Arshinov,,,sdproc2025.txt
+2,2025,session,Organizers,,,,sdproc2025.txt
+2,2025,talk,Organizing committee,Tirthankar Ghosal (organizer); Philipp Mayr (organizer); Amanpreet Singh (organizer); Aakanksha Naik (organizer); Georg Rehm (organizer); Dayne Freitag (organizer); Dan Li (organizer); Sonja Schimmler (organizer); Anita De Waard (organizer),Organizers,,sdproc2025.txt

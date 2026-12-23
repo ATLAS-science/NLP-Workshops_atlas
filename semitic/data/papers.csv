@@ -1,0 +1,55 @@
+edition,year,kind,title,people,session,track,programme
+1,1998,paper,Discovering Lexical Information by Tagging Arabic Newspaper Text,Saleem Abuleil; Martha Evens,,,semitic1998.txt
+1,1998,paper,"TAGARAB: A Fast, Accurate Arabic Name Recognizer Using High-Precision Morphological Analysis",John Maloney; Michael Niv,,,semitic1998.txt
+1,1998,paper,Etiquetage grammatical de l’arabe voyelle ou non,Fathi Debili; Emna Soussi,,,semitic1998.txt
+1,1998,paper,Finite State Automata and Arabic Writing,Michel Fanton,,,semitic1998.txt
+1,1998,paper,Translating Names and Technical Terms in Arabic Text,Bonnie Glover; Kevin Knight,,,semitic1998.txt
+1,1998,paper,Voyellation automatique de l’arabe,Fathi Debili; Hadhemi Achour,,,semitic1998.txt
+1,1998,paper,Arabic Morphology Using Only Finite-State Operations,Kenneth R. Beesley,,,semitic1998.txt
+1,1998,paper,Paradigmatic Treatment of Arabic Morphology,Martine Smets,,,semitic1998.txt
+1,1998,paper,A Computational Morphology System for Arabic,Riyad Al-Shalabi; Martha Evens,,,semitic1998.txt
+1,1998,paper,A Morphological Analyzer for Akkadian Verbal Forms with a Model of Phonetic Transformations,Francois Barthelemy,,,semitic1998.txt
+1,1998,paper,Towards a linguistically motivated computational grammar for Hebrew,Shuly Wintner,,,semitic1998.txt
+1,1998,paper,Generating Determiners and Quantifiers in Hebrew,Yael Dahan Netzer; Michael Elhadad,,,semitic1998.txt
+1,1998,paper,Maltilex: A Computational Lexicon for Maltese,M. Rosner; J. Caruana; R. Fabri,,,semitic1998.txt
+1,1998,paper,Rule Based Lexical Analysis of Maltese,Paul Micallef,,,semitic1998.txt
+1,1998,paper,A New Pattern Matching Approach to the Recognition of Printed Arabic,Ali M. Obaid,,,semitic1998.txt
+2,2002,paper,Parsing Akkadian Verbs with Prolog,Aaron Macks,,,semitic2002.txt
+2,2002,paper,Generating Hebrew Verb Morphology by Default Inheritance Hierarchies,Raphael Finkel; Gregory Stump,,,semitic2002.txt
+2,2002,paper,Acquisition System for Arabic Noun Morphology,Saleem Abuleil; Khalid Alsamara; Martha Evens,,,semitic2002.txt
+2,2002,paper,An HMM Approach to Vowel Restoration in Arabic and Hebrew,Ya’akov Gal,,,semitic2002.txt
+2,2002,paper,Machine Transliteration of Names in Arabic Texts,Yaser Al-Onaizan; Kevin Knight,,,semitic2002.txt
+2,2002,paper,Building a Shallow Arabic Morphological Analyser in One Day,Kareem Darwish,,,semitic2002.txt
+2,2002,paper,QARAB: A: Question Answering System to Support the Arabic Language,Bassam Hammo; Hani Abu-Salem; Steven Lytinen; Martha Evens,,,semitic2002.txt
+2,2002,paper,"A Morphological, Syntactic and Semantic Search Engine for Hebrew Texts",Uzzi Ornan,,,semitic2002.txt
+2,2002,paper,A Comprehensive NLP System for Modern Standard Arabic and Modern Hebrew,Dror Kamir; Naama Soreq; Yoni Neeman,,,semitic2002.txt
+3,2005,paper,Memory-Based Morphological Analysis Generation and Part-of-Speech Tagging of Arabic,Erwin Marsi; Antal van den Bosch; Abdelhadi Soudi,,,semitic2005.txt
+3,2005,paper,A Finite-State Morphological Grammar of Hebrew,Shlomo Yona; Shuly Wintner,,,semitic2005.txt
+3,2005,paper,Morphological Analysis and Generation for Arabic Dialects,Nizar Habash; Owen Rambow; George Kiraz,,,semitic2005.txt
+3,2005,paper,Examining the Effect of Improved Context Sensitive Morphology on Arabic Information Retrieval,Kareem Darwish; Hany Hassan; Ossama Emam,,,semitic2005.txt
+3,2005,paper,Modifying a Natural Language Processing System for European Languages to Treat Arabic in Information Processing and Information Retrieval Applications,Gregory Grefenstette; Nasredine Semmar; Faïza Elkateb-Gara,,,semitic2005.txt
+3,2005,paper,Choosing an Optimal Architecture for Segmentation and POS-Tagging of Modern Hebrew,Roy Bar-Haim; Khalil Sima’an; Yoad Winter,,,semitic2005.txt
+3,2005,paper,Part of Speech Tagging for Amharic using Conditional Random Fields,Sisay Fissaha Adafre,,,semitic2005.txt
+3,2005,paper,POS Tagging of Dialectal Arabic: A Minimally Supervised Approach,Kevin Duh; Katrin Kirchhoff,,,semitic2005.txt
+3,2005,paper,The Impact of Morphological Stemming on Arabic Mention Detection and Coreference Resolution,Imed Zitouni; Jeffrey Sorensen; Xiaoqiang Luo; Radu Florian,,,semitic2005.txt
+3,2005,paper,Classifying Amharic News Text Using Self-Organizing Maps,Samuel Eyassu; Björn Gambäck,,,semitic2005.txt
+3,2005,paper,Arabic Diacritization Using Weighted Finite-State Transducers,Rani Nelken; Stuart M. Shieber,,,semitic2005.txt
+3,2005,paper,An Integrated Approach for Arabic-English Named Entity Translation,Hany Hassan; Jeffrey Sorensen,,,semitic2005.txt
+3,2005,session,Organizers,,,,semitic2005.txt
+3,2005,talk,Organizing committee,Kareem Darwish (organizer); Mona Diab (organizer); Nizar Habash (organizer),Organizers,,semitic2005.txt
+4,2007,paper,ElixirFM – Implementation of Functional Arabic Morphology,Otakar Smrž,,,semitic2007.txt
+4,2007,paper,Implementation of the Arabic Numerals and their Syntax in GF,Ali Dada,,,semitic2007.txt
+4,2007,paper,Person Name Entity Recognition for Arabic,Khaled Shaalan; Hafsa Raza,,,semitic2007.txt
+4,2007,paper,Arabic Cross-Document Person Name Normalization,Walid Magdy; Kareem Darwish; Ossama Emam; Hany Hassan,,,semitic2007.txt
+4,2007,paper,Syllable-Based Speech Recognition for Amharic,Solomon Teferra Abate; Wolfgang Menzel,,,semitic2007.txt
+4,2007,paper,Adapting a Medical speech to speech translation system (MedSLT) to Arabic,Pierrette Bouillon; Sonia Halimi; Manny Rayner; Beth Ann Hockey,,,semitic2007.txt
+4,2007,paper,Finding Variants of Out-of-Vocabulary Words in Arabic,Abdusalam F.A. Nwesri; S.M.M. Tahaghoghi; Falk Scholer,,,semitic2007.txt
+4,2007,paper,Can You Tag the Modal? You Should,Yael Dahan Netzer; Meni Adler; David Gabay; Michael Elhadad,,,semitic2007.txt
+4,2007,paper,Arabic Tokenization System,Mohammed Attia,,,semitic2007.txt
+4,2007,paper,Arabic to French Sentence Alignment: Exploration of A Cross-language Information Retrieval Approach,Nasredine Semmar; Christian Fluhr,,,semitic2007.txt
+4,2007,paper,An Arabic Slot Grammar Parser,Michael McCord; Violetta Cavalli-Sforza,,,semitic2007.txt
+4,2007,paper,Improved Arabic Base Phrase Chunking with a new enriched POS tag set,Mona Diab,,,semitic2007.txt
+4,2007,paper,Smoothing a Lexicon-based POS Tagger for Arabic and Hebrew,Saib Manour; Khalil Sima’an; Yoad Winter,,,semitic2007.txt
+4,2007,paper,An Amharic Stemmer : Reducing Words to their Citation Forms,Atelach Alemu Argaw; Lars Asker,,,semitic2007.txt
+4,2007,session,Organizers,,,,semitic2007.txt
+4,2007,talk,Organizing committee,Violetta Cavalli-Sforza (organizer); Imed Zitouni (organizer),Organizers,,semitic2007.txt

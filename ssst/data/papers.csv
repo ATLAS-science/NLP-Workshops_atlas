@@ -1,0 +1,46 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Imposing Constraints from the Source Tree on ITG Constraints for SMT,Hirofumi Yamamoto; Hideo Okuma; Eiichiro Sumita,,,ssst2008.txt
+1,2008,paper,A Scalable Decoder for Parsing-Based Machine Translation with Equivalent Language Model State Maintenance,Zhifei Li; Sanjeev Khudanpur,,,ssst2008.txt
+1,2008,paper,Prior Derivation Models For Formally Syntax-Based Translation Using Linguistically Syntactic Parsing and Tree Kernels,Bowen Zhou; Bing Xiang; Xiaodan Zhu; Yuqing Gao,,,ssst2008.txt
+1,2008,paper,Generalizing Local Translation Models,Michael Subotin,,,ssst2008.txt
+1,2008,paper,A Rule-Driven Dynamic Programming Decoder for Statistical MT,Christoph Tillmann,,,ssst2008.txt
+1,2008,paper,Syntactic Reordering Integrated with Phrase-Based SMT,Jakob Elming,,,ssst2008.txt
+1,2008,paper,Experiments in Discriminating Phrase-Based Translations on the Basis of Syntactic Coupling Features,Vassilina Nikoulina; Marc Dymetman,,,ssst2008.txt
+1,2008,paper,Multiple Reorderings in Phrase-Based Machine Translation,Niyu Ge; Abraham Ittycheriah; Kishore Papineni,,,ssst2008.txt
+1,2008,paper,Improving Word Alignment Using Syntactic Dependencies,Yanjun Ma; Sylwia Ozdowska; Yanli Sun; Andy Way,,,ssst2008.txt
+1,2008,paper,Inductive Detection of Language Features via Clustering Minimal Pairs: Toward Feature-Rich Grammars in Machine Translation,Jonathan H. Clark; Robert Frederking; Lori Levin,,,ssst2008.txt
+1,2008,paper,Syntax-Driven Learning of Sub-Sentential Translation Equivalents and Translation Rules from Parsed Parallel Corpora,Alon Lavie; Alok Parlikar; Vamshi Ambati,,,ssst2008.txt
+1,2008,session,Organizers,,,,ssst2008.txt
+1,2008,talk,Organizing committee,David Chiang (organizer); Dekai Wu (organizer),Organizers,,ssst2008.txt
+2,2011,paper,Automatic Projection of Semantic Structures: an Application to Pairwise Translation Ranking,Daniele Pighin; Lluís Màrquez,,,ssst2011.txt
+2,2011,paper,Structured vs. Flat Semantic Role Representations for Machine Translation Evaluation,Chi-kiu Lo; Dekai Wu,,,ssst2011.txt
+2,2011,paper,Semantic Mapping Using Automatic Word Alignment and Semantic Role Labeling,Shumin Wu; Martha Palmer,,,ssst2011.txt
+2,2011,paper,Incorporating Source-Language Paraphrases into Phrase-Based SMT with Confusion Networks,Jie Jiang; Jinhua Du; Andy Way,,,ssst2011.txt
+2,2011,paper,Multi-Word Unit Dependency Forest-based Translation Rule Extraction,Hwidong Na; Jong-Hyeok Lee,,,ssst2011.txt
+2,2011,paper,An Evaluation and Possible Improvement Path for Current SMT Behavior on Ambiguous Nouns,Els Lefever; Véronique Hoste,,,ssst2011.txt
+2,2011,paper,Improving Reordering for Statistical Machine Translation with Smoothed Priors and Syntactic Features,Bing Xiang; Niyu Ge; Abraham Ittycheriah,,,ssst2011.txt
+2,2011,paper,Reestimation of Reified Rules in Semiring Parsing and Biparsing,Markus Saers; Dekai Wu,,,ssst2011.txt
+2,2011,paper,A Dependency Based Statistical Translation Model,Giuseppe Attardi; Atanas Chanev; Antonio Valerio Miceli Barone,,,ssst2011.txt
+2,2011,paper,Improving MT Word Alignment Using Aligned Multi-Stage Parses,Adam Meyers; Michiko Kosaka; Shasha Liao; Nianwen Xue,,,ssst2011.txt
+2,2011,paper,Automatic Category Label Coarsening for Syntax-Based Machine Translation,Greg Hanneman; Alon Lavie,,,ssst2011.txt
+2,2011,paper,Utilizing Target-Side Semantic Role Labels to Assist Hierarchical Phrase-based Machine Translation,Qin Gao; Stephan Vogel,,,ssst2011.txt
+2,2011,paper,Combining statistical and semantic approaches to the translation of ontologies and taxonomies,John McCrae; Mauricio Espinoza; Elena Montiel-Ponsoda; Guadalupe Aguado-de-Cea; Philipp Cimiano,,,ssst2011.txt
+2,2011,paper,A Semantic Feature for Statistical Machine Translation,Rafael E. Banchs; Marta R. Costa-jussà,,,ssst2011.txt
+2,2011,paper,A General-Purpose Rule Extractor for SCFG-Based Machine Translation,Greg Hanneman; Michelle Burroughs; Alon Lavie,,,ssst2011.txt
+2,2011,session,Organizers,,,,ssst2011.txt
+2,2011,talk,Organizing committee,Dekai Wu (organizer); Marianna Apidianaki (organizer); Marine Carpuat (organizer); Lucia Specia (organizer),Organizers,,ssst2011.txt
+3,2012,paper,WSD for n-best reranking and local language modeling in SMT,Marianna Apidianaki; Guillaume Wisniewski; Artem Sokolov; Aurélien Max; François Yvon,,,ssst2012.txt
+3,2012,paper,Linguistically-Enriched Models for Bulgarian-to-English Machine Translation,Rui Wang; Petya Osenova; Kiril Simov,,,ssst2012.txt
+3,2012,paper,Enriching Parallel Corpora for Statistical Machine Translation with Semantic Negation Rephrasing,Dominikus Wetzel; Francis Bond,,,ssst2012.txt
+3,2012,paper,Towards a Predicate-Argument Evaluation for MT,Ondřej Bojar; Dekai Wu,,,ssst2012.txt
+3,2012,paper,Using Parallel Features in Parsing of Machine-Translated Sentences for Correction of Grammatical Errors,Rudolf Rosa; Ondřej Dušek; David Mareček; Martin Popel,,,ssst2012.txt
+3,2012,paper,Unsupervised vs. supervised weight estimation for semantic MT evaluation metrics,Chi-kiu Lo; Dekai Wu,,,ssst2012.txt
+3,2012,paper,Head Finalization Reordering for Chinese-to-Japanese Machine Translation,Dan Han; Katsuhito Sudoh; Xianchao Wu; Kevin Duh; Hajime Tsukada; Masaaki Nagata,,,ssst2012.txt
+3,2012,paper,Extracting Semantic Transfer Rules from Parallel Corpora with SMT Phrase Aligners,Petter Haugereid; Francis Bond,,,ssst2012.txt
+3,2012,paper,Towards Probabilistic Acceptors and Transducers for Feature Structures,Daniel Quernheim; Kevin Knight,,,ssst2012.txt
+3,2012,paper,Using Domain-specific and Collaborative Resources for Term Translation,Mihael Arcan; Christian Federmann; Paul Buitelaar,,,ssst2012.txt
+3,2012,paper,Improving Statistical Machine Translation through co-joining parts of verbal constructs in English-Hindi translation,Karunesh Kumar Arora; R Mahesh K Sinha,,,ssst2012.txt
+3,2012,paper,Application of Clause Alignment for Statistical Machine Translation,Svetla Koeva; Svetlozara Leseva; Ivelina Stoyanova; Rositsa Dekova; Angel Genov; Borislav Rizov; Tsvetana Dimitrova; Ekaterina Tarpomanova; Hristina Kukova,,,ssst2012.txt
+3,2012,paper,Zero Pronoun Resolution can Improve the Quality of J-E Translation,Hirotoshi Taira; Katsuhito Sudoh; Masaaki Nagata,,,ssst2012.txt
+3,2012,session,Organizers,,,,ssst2012.txt
+3,2012,talk,Organizing committee,Marine Carpuat (organizer); Lucia Specia (organizer); Dekai Wu (organizer),Organizers,,ssst2012.txt

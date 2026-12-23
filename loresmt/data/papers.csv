@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,"Tuning LLMs with Contrastive Alignment Instructions for Machine Translation in Unseen, Low-resource Languages",Zhuoyuan Mao; Yen Yu,,,loresmt2024.txt
+1,2024,paper,HeSum: a Novel Dataset for Abstractive Text Summarization in Hebrew,Itai Mondshine; Tzuf Paz-Argaman; Asaf Achi Mordechai; Reut Tsarfaty,,,loresmt2024.txt
+1,2024,paper,KpopMT: Translation Dataset with Terminology for Kpop Fandom,JiWoo Kim; Yunsu Kim; JinYeong Bak,,,loresmt2024.txt
+1,2024,paper,Challenges in Urdu Machine Translation,Abdul Basit; Abdul Hameed Azeemi; Agha Ali Raza,,,loresmt2024.txt
+1,2024,paper,Linguistically Informed Transformers for Text to American Sign Language Translation,Abhishek Bharadwaj Varanasi; Manjira Sinha; Tirthankar Dasgupta; Charudatta Jadhav,,,loresmt2024.txt
+1,2024,paper,Low-Resource Cross-Lingual Summarization through Few-Shot Learning with Large Language Models,Gyutae Park; Seojin Hwang; Hwanhee Lee,,,loresmt2024.txt
+1,2024,paper,Enhancing Low-Resource NMT with a Multilingual Encoder and Knowledge Distillation: A Case Study,Aniruddha Roy; Pretam Ray; Ayush Maheshwari; Sudeshna Sarkar; Pawan Goyal,,,loresmt2024.txt
+1,2024,paper,Leveraging Mandarin as a Pivot Language for Low-Resource Machine Translation between Cantonese and English,King Yiu Suen; Rudolf Chow; Albert Y.S. Lam,,,loresmt2024.txt
+1,2024,paper,Enhancing Turkish Word Segmentation: A Focus on Borrowed Words and Invalid Morpheme,Soheila Behrooznia; Ebrahim Ansari; Zdenek Zabokrtsky,,,loresmt2024.txt
+1,2024,paper,Super donors and super recipients: Studying cross-lingual transfer between high-resource and low-resource languages,Vitaly Protasov; Elisei Stakovskii; Ekaterina Voloshina; Tatiana Shavrina; Alexander Panchenko,,,loresmt2024.txt
+1,2024,paper,Tokenisation in Machine Translation Does Matter: The impact of different tokenisation approaches for Maltese,Kurt Abela; Kurt Micallef; Marc Tanti; Claudia Borg,,,loresmt2024.txt
+1,2024,paper,Machine Translation Through Cultural Texts: Can Verses and Prose Help Low-Resource Indigenous Models?,Antoine Cadotte; Nathalie André; Fatiha Sadat,,,loresmt2024.txt
+1,2024,paper,"Rule-Based, Neural and LLM Back-Translation: Comparative Insights from a Variant of Ladin",Samuel Frontull; Georg Moser,,,loresmt2024.txt
+1,2024,paper,"AGE: Amharic, Ge’ez and English Parallel Dataset",Henok Biadglign Ademtew; Mikiyas Girma Birbo,,,loresmt2024.txt
+1,2024,paper,Learning-From-Mistakes Prompting for Indigenous Language Translation,You Cheng Liao; Chen-Jui Yu; Chi-Yi Lin; He-Feng Yun; Yen-Hsiang Wang; Hsiao-Min Li; Yao-Chung Fan,,,loresmt2024.txt
+1,2024,paper,Adopting Ensemble Learning for Cross-lingual Classification of Crisis-related Text On Social Media,Shareefa Al Amer; Mark Lee; Phillip Smith,,,loresmt2024.txt
+1,2024,paper,Finetuning End-to-End Models for Estonian Conversational Spoken Language Translation,Tiia Sildam; Andra Velve; Tanel Alumäe,,,loresmt2024.txt
+1,2024,paper,Benchmarking Low-Resource Machine Translation Systems,Ana Alexandra Morim da Silva; Nikit Srivastava; Tatiana Moteu Ngoli; Michael Röder; Diego Moussallem; Axel-Cyrille Ngonga Ngomo,,,loresmt2024.txt
+1,2024,paper,Rosetta Balcanica: Deriving a “Gold Standard” Neural Machine Translation (NMT) Parallel Dataset from High-Fidelity Resources for Western Balkan Languages,Edmon Begoli; Maria Mahbub; Sudarshan Srinivasan,,,loresmt2024.txt
+1,2024,paper,Irish-based Large Language Model with Extreme Low-Resource Settings in Machine Translation,Khanh-Tung Tran; Barry O’Sullivan; Hoang Nguyen,,,loresmt2024.txt
+1,2024,session,Organizers,,,,loresmt2024.txt
+1,2024,talk,Organizing committee,Atul Kr. Ojha (organizer); Chao-hong Liu (organizer); Ekaterina Vylomova (organizer); Flammie Pirinen (organizer); Jade Abbott (organizer); Jonathan Washington (organizer); Nathaniel Oco (organizer); Valentin Malykh (organizer); Varvara Logacheva (organizer); Xiaobing Zhao (organizer),Organizers,,loresmt2024.txt

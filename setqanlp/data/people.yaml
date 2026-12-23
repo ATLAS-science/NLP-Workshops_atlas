@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ana-mendes-dblpacxhbid, dblp: "02/7183"}
+  - {id: name:bob-carpenter-dblphaxefcg, dblp: "70/4526"}
+  - {id: name:clare-voss-dblpebxdhjc, dblp: "41/3792"}
+  - {id: name:david-hardcastle-dblpdfxebjg, dblp: "35/4196"}
+  - {id: name:dick-crouch-dblpjgxchge, dblp: "96/2764"}
+  - {id: name:dina-demner-fushman-dblpfjxcacj, dblp: "59/2029"}
+  - {id: name:elena-beisswanger-dblpfaxggbe, dblp: "50/6614"}
+  - {id: name:eric-breck-dblpbgxcedf, dblp: "16/2435"}
+  - {id: name:filipe-m-martins-dblphcxfcji, dblp: "72/5298"}
+  - {id: name:hieu-hoang-dblpegxdeeg, dblp: "46/3446"}
+  - {id: name:jeffrey-micher-dblpijxibgb, dblp: "89/8161"}
+  - {id: name:joana-paulo-pardal-dblppxjoanapaulopardal, dblp: "p/JoanaPauloPardal"}
+  - {id: name:joao-paulo-neto-dblpijxbagej, dblp: "89/10649"}
+  - {id: name:jun-ichi-tsujii-dblptxjunichitsujii, dblp: "t/JunichiTsujii"}
+  - {id: name:k-bretonnel-cohen-dblpcxkbretonnelcohen, dblp: "c/KBretonnelCohen"}
+  - {id: name:kenji-sagae-dblpbixbeb, dblp: "18/141"}
+  - {id: name:lawrence-hunter-dblphxlawrencehunter, dblp: "h/LawrenceHunter"}
+  - {id: name:macio-freitas-viveiros-dblpcbhxfehd, dblp: "217/5473"}
+  - {id: name:marc-light-dblpaixfjbc, dblp: "08/5912"}
+  - {id: name:michael-poprat-dblpbdxccai, dblp: "13/2208"}
+  - {id: name:nuno-j-mamede-dblpmxnunojmamede, dblp: "m/NunoJMamede"}
+  - {id: name:pedro-arez-dblpehxbbech, dblp: "47/11427"}
+  - {id: name:philipp-koehn-dblpiexefdi, dblp: "84/4538"}
+  - {id: name:qin-gao-dblpibxggca, dblp: "81/6620"}
+  - {id: name:richard-power-dblpbdxehdg, dblp: "13/4736"}
+  - {id: name:rune-saetre-dblpbibxjajf, dblp: "181/9095"}
+  - {id: name:stephan-vogel-dblpbbxeaib, dblp: "11/4081"}
+  - {id: name:terry-heinze-dblpcbhxfdej, dblp: "217/5349"}
+  - {id: name:tracy-holloway-king-dblpfjxghic, dblp: "59/6782"}
+  - {id: name:udo-hahn-dblphxudohahn, dblp: "h/UdoHahn"}
+  - {id: name:william-a-baumgartner-jr-dblpejxdddj, dblp: "49/3339"}
+  - {id: name:yusuke-miyao-dblpdexegh, dblp: "34/467"}

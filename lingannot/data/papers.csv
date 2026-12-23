@@ -1,0 +1,333 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,GrAF: A Graph-based Format for Linguistic Annotations,Nancy Ide; Keith Suderman,,,lingannot2007.txt
+1,2007,paper,Efficient Annotation with the Jena ANnotation Environment (JANE),Katrin Tomanek; Joachim Wermter; Udo Hahn,,,lingannot2007.txt
+1,2007,paper,Mining Syntactically Annotated Corpora with XQuery,Gosse Bouma; Geert Kloosterman,,,lingannot2007.txt
+1,2007,paper,Assocating Facial Displays with Syntactic Constituents for Generation,Mary Ellen Foster,,,lingannot2007.txt
+1,2007,paper,An Annotation Type System for a Data-Driven NLP Pipeline,Udo Hahn; Ekaterina Buyko; Katrin Tomanek; Scott Piao; John McNaught; Yoshimasa Tsuruoka; Sophia Ananiadou,,,lingannot2007.txt
+1,2007,paper,Discontinuity Revisited: An Improved Conversion to Context-Free Representations,Adriane Boyd,,,lingannot2007.txt
+1,2007,paper,Usage of XSL Stylesheets for the Annotation of the Sámi Language Corpora,Saara Huhmarniemi; Sjur N. Moshagen; Trond Trosterud,,,lingannot2007.txt
+1,2007,paper,Criteria for the Manual Grouping of Verb Senses,Cecily Jill Duffield; Jena D. Hwang; Susan Windisch Brown; Dmitriy Dligach; Sarah E. Vieweg; Jenny Davis; Martha Palmer,,,lingannot2007.txt
+1,2007,paper,Semi-Automated Named Entity Annotation,Kuzman Ganchev; Fernando Pereira; Mark Mandel; Steven Carroll; Peter White,,,lingannot2007.txt
+1,2007,paper,Querying Multimodal Annotation: A Concordancer for GeM,Martin Thomas,,,lingannot2007.txt
+1,2007,paper,Annotating Chinese Collocations with Multi Information,Ruifeng Xu; Qin Lu; Kam-Fai Wong; Wenjie Li,,,lingannot2007.txt
+1,2007,paper,Computing Translation Units and Quantifying Parallelism in Parallel Dependency Treebanks,Matthias Buch-Kromann,,,lingannot2007.txt
+1,2007,paper,Adding Semantic Role Annotation to a Corpus of Written Dutch,Paola Monachesi; Gerwert Stevens; Jantine Trapman,,,lingannot2007.txt
+1,2007,paper,A Search Tool for Parallel Treebanks,Martin Volk; Joakim Lundborg; Maël Mettler,,,lingannot2007.txt
+1,2007,paper,Annotating Expressions of Appraisal in English,Jonathon Read; David Hope; John Carroll,,,lingannot2007.txt
+1,2007,paper,Active Learning for Part-of-Speech Tagging: Accelerating Corpus Annotation,Eric Ringger; Peter McClanahan; Robbie Haertel; George Busby; Marc Carmen; James Carroll; Kevin Seppi; Deryle Lonsdale,,,lingannot2007.txt
+1,2007,paper,Combining Independent Syntactic and Semantic Annotation Schemes,Marc Verhagen; Amber Stubbs; James Pustejovsky,,,lingannot2007.txt
+1,2007,paper,XARA: An XML- and Rule-based Semantic Role Labeler,Gerwert Stevens,,,lingannot2007.txt
+1,2007,paper,ITU Treebank Annotation Tool,Gülşen Eryiǧit,,,lingannot2007.txt
+1,2007,paper,Two Tools for Creating and Visualizing Sub-sentential Alignments of Parallel Text,Ulrich Germann,,,lingannot2007.txt
+1,2007,paper,Building Chinese Sense Annotated Corpus with the Help of Software Tools,Yunfang Wu; Peng Jin; Tao Guo; Shiwen Yu,,,lingannot2007.txt
+1,2007,paper,Annotating a Japanese Text Corpus with Predicate-Argument and Coreference Relations,Ryu Iida; Mamoru Komachi; Kentaro Inui; Yuji Matsumoto,,,lingannot2007.txt
+1,2007,paper,Web-based Annotation of Anaphoric Relations and Lexical Chains,Maik Stührenberg; Daniela Goecke; Nils Diewald; Alexander Mehler; Irene Cramer,,,lingannot2007.txt
+1,2007,paper,Standoff Coordination for Multi-Tool Annotation in a Dialogue Corpus,Kepa Joseba Rodríguez; Stefanie Dipper; Michael Götze; Massimo Poesio; Giuseppe Riccardi; Christian Raymond; Joanna Rabiega-Wiśniewska,,,lingannot2007.txt
+1,2007,paper,PoCoS - Potsdam Coreference Scheme,Olga Krasavina; Christian Chiarcos,,,lingannot2007.txt
+1,2007,paper,Multiple-step Treebank Conversion: From Dependency to Penn Format,Cristina Bosco,,,lingannot2007.txt
+1,2007,paper,Experiments with an Annotation Scheme for a Knowledge-rich Noun Phrase Interpretation System,Roxana Girju,,,lingannot2007.txt
+1,2007,paper,IGT-XML: An XML Format for Interlinearized Glossed Text,Alexis Palmer; Katrin Erk,,,lingannot2007.txt
+1,2007,paper,Shared Corpora Working Group Report,Adam Meyers; Nancy Ide; Ludovic Denoyer; Yusuke Shinyama,,,lingannot2007.txt
+1,2007,session,Talks and panels,,,,lingannot2007.txt
+1,2007,panel,Panel Session: Discourse Annotation,Manfred Stede; Janyce Wiebe; Eva Hajičová; Brian Reese; Simone Teufel; Bonnie Webber; Theresa Wilson,Talks and panels,,lingannot2007.txt
+1,2007,session,Organizers,,,,lingannot2007.txt
+1,2007,talk,Organizing committee,Branimir Boguraev (organizer); Nancy Ide (organizer); Adam Meyers (organizer); Shigeko Nariyama (organizer); Manfred Stede (organizer); Janyce Wiebe (organizer); Graham Wilcock (organizer),Organizers,,lingannot2007.txt
+2,2009,paper,A Cognitive-based Annotation System for Emotion Computing,Ying Chen; Sophia Y. M. Lee; Chu-Ren Huang,,,lingannot2009.txt
+2,2009,paper,Complex Linguistic Annotation – No Easy Way Out! A Case from Bangla and Hindi POS Labeling Tasks,Sandipan Dandapat; Priyanka Biswas; Monojit Choudhury; Kalika Bali,,,lingannot2009.txt
+2,2009,paper,Assessing the benefits of partial automatic pre-labeling for frame-semantic annotation,Ines Rehbein; Josef Ruppenhofer; Caroline Sporleder,,,lingannot2009.txt
+2,2009,paper,"Bridging the Gaps: Interoperability for GrAF, GATE, and UIMA",Nancy Ide; Keith Suderman,,,lingannot2009.txt
+2,2009,paper,By all these lovely tokens... Merging Conflicting Tokenizations,Christian Chiarcos; Julia Ritz; Manfred Stede,,,lingannot2009.txt
+2,2009,paper,Annotating Subordinators in the Turkish Discourse Bank,Deniz Zeyrek; Umit Deniz Turan; Cem Bozsahin; Ruket Cakici; Ayisigi B. Sevdik-Calli; Isin Demirşahin; Berfin Aktas; İhsan Yalcinkaya; Hale Ögel Balaban,,,lingannot2009.txt
+2,2009,paper,Annotation of Events and Temporal Expressions in French Texts,André Bittar,,,lingannot2009.txt
+2,2009,paper,Designing a Language Game for Collecting Coreference Annotation,Barbora Hladká; Jiří Mírovský; Pavel Schlesinger,,,lingannot2009.txt
+2,2009,paper,Explorations in Automatic Image Annotation using Textual Features,Chee Wee Leong; Rada Mihalcea,,,lingannot2009.txt
+2,2009,paper,Human Evaluation of Article and Noun Number Usage: Influences of Context and Construction Variability,John Lee; Joel Tetreault; Martin Chodorow,,,lingannot2009.txt
+2,2009,paper,Stand-off TEI Annotation: the Case of the National Corpus of Polish,Piotr Bański; Adam Przepiórkowski,,,lingannot2009.txt
+2,2009,paper,Committed Belief Annotation and Tagging,Mona Diab; Lori Levin; Teruko Mitamura; Owen Rambow; Vinodkumar Prabhakaran; Weiwei Guo,,,lingannot2009.txt
+2,2009,paper,Annotation of Sentence Structure; Capturing the Relationship among Clauses in Czech Sentences,Markéta Lopatková; Natalia Klyueva; Petr Homola,,,lingannot2009.txt
+2,2009,paper,Schema and Variation: Digitizing Printed Dictionaries,Christian Schneiker; Dietmar Seipel; Werner Wegstein,,,lingannot2009.txt
+2,2009,paper,Syntactic annotation of spoken utterances: A case study on the Czech Academic Corpus,Barbora Hladká; Zdeňka Urešová,,,lingannot2009.txt
+2,2009,paper,High-Performance High-Volume Layered Corpora Annotation,Tiago Luís; David Martins de Matos,,,lingannot2009.txt
+2,2009,paper,The Coding Scheme for Annotating Extended Nominal Coreference and Bridging Anaphora in the Prague Dependency Treebank,Anna Nedoluzhko; Jiří Mírovský; Petr Pajas,,,lingannot2009.txt
+2,2009,paper,Timed Annotations — Enhancing MUC7 Metadata by the Time It Takes to Annotate Named Entities,Katrin Tomanek; Udo Hahn,,,lingannot2009.txt
+2,2009,paper,Transducing Logical Relations from Automatic and Manual GLARF,Adam Meyers; Michiko Kosaka; Heng Ji; Nianwen Xue; Mary Harper; Ang Sun; Wei Xu; Shasha Liao,,,lingannot2009.txt
+2,2009,paper,Using Parallel Propbanks to enhance Word-alignments,Jinho Choi; Martha Palmer; Nianwen Xue,,,lingannot2009.txt
+2,2009,paper,WordNet and FrameNet as Complementary Resources for Annotation,Collin F. Baker; Christiane Fellbaum,,,lingannot2009.txt
+2,2009,paper,Annotating language errors in texts: investigating argumentation and decision schemas,Camille Albert; Laurie Buscail; Marie Garnier; Arnaud Rykner; Patrick Saint-Dizier,,,lingannot2009.txt
+2,2009,paper,Developing Novel Multimodal and Linguistic Annotation Software,Alexey Podlasov; Kay O’Halloran; Sabine Tan; Bradley Smith; Arun Nagarajan,,,lingannot2009.txt
+2,2009,paper,Unsupervised Detection of Annotation Inconsistencies Using Apriori Algorithm,Václav Novák; Magda Razímová,,,lingannot2009.txt
+2,2009,paper,Towards a Methodology for Named Entities Annotation,Karën Fort; Maud Ehrmann; Adeline Nazarenko,,,lingannot2009.txt
+2,2009,paper,Online Search Interface for the Sejong Korean-Japanese Bilingual Corpus and Auto-interpolation of Phrase Alignment,Sanghoun Song; Francis Bond,,,lingannot2009.txt
+2,2009,paper,Annotating Semantic Relations Combining Facts and Opinions,Koji Murakami; Shouko Masuda; Suguru Matsuyoshi; Eric Nichols; Kentaro Inui; Yuji Matsumoto,,,lingannot2009.txt
+2,2009,paper,Ingesting the Auslan Corpus into the DADA Annotation Store,Steve Cassidy; Trevor Johnston,,,lingannot2009.txt
+2,2009,paper,The Hindi Discourse Relation Bank,Umangi Oza; Rashmi Prasad; Sudheer Kolachina; Dipti Misra Sharma; Aravind Joshi,,,lingannot2009.txt
+2,2009,paper,Simple Parser for Indian Languages in a Dependency Framework,Akshar Bharati; Mridul Gupta; Vineet Yadav; Karthik Gali; Dipti Misra Sharma,,,lingannot2009.txt
+2,2009,paper,Annotating Discourse Anaphora,Stefanie Dipper; Heike Zinsmeister,,,lingannot2009.txt
+2,2009,paper,Annotating Wall Street Journal Texts Using a Hand-Crafted Deep Linguistic Grammar,Valia Kordoni; Yi Zhang,,,lingannot2009.txt
+2,2009,paper,A general scheme for broad-coverage multimodal annotation,Philippe Blache,,,lingannot2009.txt
+2,2009,paper,The SILT and FlaReNet International Collaboration for Interoperability,Nancy Ide; James Pustejovsky; Nicoletta Calzolari; Claudia Soria,,,lingannot2009.txt
+2,2009,paper,Building a Large Syntactically-Annotated Corpus of Vietnamese,Phuong-Thai Nguyen; Xuan-Luong Vu; Thi-Minh-Huyen Nguyen; Van-Hiep Nguyen; Hong-Phuong Le,,,lingannot2009.txt
+2,2009,paper,A Multi-Representational and Multi-Layered Treebank for Hindi/Urdu,Rajesh Bhatt; Bhuvana Narasimhan; Martha Palmer; Owen Rambow; Dipti Misra Sharma; Fei Xia,,,lingannot2009.txt
+2,2009,session,Organizers,,,,lingannot2009.txt
+2,2009,talk,Organizing committee,Manfred Stede (organizer); Chu-Ren Huang (organizer); Nancy Ide (organizer); Adam Meyers (organizer),Organizers,,lingannot2009.txt
+3,2010,paper,EmotiBlog: A Finer-Grained and More Precise Learning of Subjectivity Expression Models,Ester Boldrini; Alexandra Balahur; Patricio Martínez-Barco; Andrés Montoyo,,,lingannot2010.txt
+3,2010,paper,Error-Tagged Learner Corpus of Czech,Jirka Hana; Alexandr Rosen; Svatava Škodová; Barbora Štindlová,,,lingannot2010.txt
+3,2010,paper,Annotation Scheme for Social Network Extraction from Text,Apoorv Agarwal; Owen Rambow; Rebecca J. Passonneau,,,lingannot2010.txt
+3,2010,paper,Agile Corpus Annotation in Practice: An Overview of Manual and Automatic Annotation of CVs,Bea Alex; Claire Grover; Rongzhou Shen; Mijail Kabadjov,,,lingannot2010.txt
+3,2010,paper,Consistency Checking for Treebank Alignment,Markus Dickinson; Yvonne Samuelsson,,,lingannot2010.txt
+3,2010,paper,Anveshan: A Framework for Analysis of Multiple Annotators’ Labeling Behavior,Vikas Bhardwaj; Rebecca J. Passonneau; Ansaf Salleb-Aouissi; Nancy Ide,,,lingannot2010.txt
+3,2010,paper,Influence of Pre-Annotation on POS-Tagged Corpus Development,Karën Fort; Benoît Sagot,,,lingannot2010.txt
+3,2010,paper,To Annotate More Accurately or to Annotate More,Dmitriy Dligach; Rodney Nielsen; Martha Palmer,,,lingannot2010.txt
+3,2010,paper,Annotating Underquantification,Aurelie Herbelot; Ann Copestake,,,lingannot2010.txt
+3,2010,paper,PropBank Annotation of Multilingual Light Verb Constructions,Jena D. Hwang; Archna Bhatia; Claire Bonial; Aous Mansouri; Ashwini Vaidya; Nianwen Xue; Martha Palmer,,,lingannot2010.txt
+3,2010,paper,Retrieving Correct Semantic Boundaries in Dependency Structure,Jinho Choi; Martha Palmer,,,lingannot2010.txt
+3,2010,paper,Complex Predicates Annotation in a Corpus of Portuguese,Iris Hendrickx; Amália Mendes; Sílvia Pereira; Anabela Gonçalves; Inês Duarte,,,lingannot2010.txt
+3,2010,paper,Using an Online Tool for the Documentation of Edo Language,Ota Ogie,,,lingannot2010.txt
+3,2010,paper,Cross-Lingual Validity of PropBank in the Manual Annotation of French,Lonneke van der Plas; Tanja Samardžić; Paola Merlo,,,lingannot2010.txt
+3,2010,paper,Characteristics of High Agreement Affect Annotation in Text,Cecilia Ovesdotter Alm,,,lingannot2010.txt
+3,2010,paper,The Deep Re-Annotation in a Chinese Scientific Treebank,Kun Yu; Xiangli Wang; Yusuke Miyao; Takuya Matsuzaki; Jun’ichi Tsujii,,,lingannot2010.txt
+3,2010,paper,The Unified Annotation of Syntax and Discourse in the Copenhagen Dependency Treebanks,Matthias Buch-Kromann; Iørn Korzen,,,lingannot2010.txt
+3,2010,paper,Identifying Sources of Inter-Annotator Variation: Evaluating Two Models of Argument Analysis,Barbara White,,,lingannot2010.txt
+3,2010,paper,Dependency-Based PropBanking of Clinical Finnish,Katri Haverinen; Filip Ginter; Timo Viljanen; Veronika Laippala; Tapio Salakoski,,,lingannot2010.txt
+3,2010,paper,Building the Syntactic Reference Corpus of Medieval French Using NotaBene RDF Annotation Tool,Nicolas Mazziotta,,,lingannot2010.txt
+3,2010,paper,Chunking German: An Unsolved Problem,Sandra Kübler; Kathrin Beck; Erhard Hinrichs; Heike Telljohann,,,lingannot2010.txt
+3,2010,paper,Proposal for MWE Annotation in Running Text,Iris Hendrickx; Amália Mendes; Sandra Antunes,,,lingannot2010.txt
+3,2010,paper,A Feature Type Classification for Therapeutic Purposes: A Preliminary Evaluation with Non-Expert Speakers,Gianluca E. Lebani; Emanuele Pianta,,,lingannot2010.txt
+3,2010,paper,Annotating Korean Demonstratives,Sun-Hee Lee; Jae-young Song,,,lingannot2010.txt
+3,2010,paper,Creating and Exploiting a Resource of Parallel Parses,Christian Chiarcos; Kerstin Eckart; Julia Ritz,,,lingannot2010.txt
+3,2010,paper,From Descriptive Annotation to Grammar Specification,Lars Hellan,,,lingannot2010.txt
+3,2010,paper,An Annotation Schema for Preposition Senses in German,Antje Müller; Olaf Hülscher; Claudia Roch; Katja Keßelmeier; Tobias Stadtfeld; Jan Strunk; Tibor Kiss,,,lingannot2010.txt
+3,2010,paper,OTTO: A Transcription and Management Tool for Historical Texts,Stefanie Dipper; Lara Kresse; Martin Schnurrenberger; Seong-Eun Cho,,,lingannot2010.txt
+3,2010,paper,Multimodal Annotation of Conversational Data,Philippe Blache; Roxane Bertrand; Emmanuel Bruno; Brigitte Bigi; Robert Espesser; Gaelle Ferré; Mathilde Guardiola; Daniel Hirst; Ning Tan; Edlira Cela; Jean-Claude Martin; Stéphane Rauzy; Mary-Annick Morel; Elisabeth Murisasco; Irina Nesterenko,,,lingannot2010.txt
+3,2010,paper,Combining Parallel Treebanks and Geo-Tagging,Martin Volk; Anne Goehring; Torsten Marek,,,lingannot2010.txt
+3,2010,paper,Challenges of Cheap Resource Creation,Jirka Hana; Anna Feldman,,,lingannot2010.txt
+3,2010,paper,Discourse Relation Configurations in Turkish and an Annotation Environment,Berfin Aktas; Cem Bozsahin; Deniz Zeyrek,,,lingannot2010.txt
+3,2010,paper,An Overview of the CRAFT Concept Annotation Guidelines,Michael Bada; Miriam Eckert; Martha Palmer; Lawrence Hunter,,,lingannot2010.txt
+3,2010,paper,Syntactic Tree Queries in Prolog,Gerlof Bouma,,,lingannot2010.txt
+3,2010,paper,An Integrated Tool for Annotating Historical Corpora,Pablo Picasso Feliciano de Faria; Fabio Natanael Kepler; Maria Clara Paixão de Sousa,,,lingannot2010.txt
+3,2010,paper,The Revised Arabic PropBank,Wajdi Zaghouani; Mona Diab; Aous Mansouri; Sameer Pradhan; Martha Palmer,,,lingannot2010.txt
+3,2010,paper,PackPlay: Mining Semantic Data in Collaborative Games,Nathan Green; Paul Breimyer; Vinay Kumar; Nagiza Samatova,,,lingannot2010.txt
+3,2010,paper,A Proposal for a Configurable Silver Standard,Udo Hahn; Katrin Tomanek; Elena Beisswanger; Erik Faessler,,,lingannot2010.txt
+3,2010,paper,A Hybrid Model for Annotating Named Entity Training Corpora,Robert Voyer; Valerie Nygaard; Will Fitzgerald; Hannah Copperman,,,lingannot2010.txt
+3,2010,paper,Anatomy of Annotation Schemes: Mapping to GrAF,Nancy Ide; Harry Bunt,,,lingannot2010.txt
+3,2010,paper,Annotating Participant Reference in English Spoken Conversation,John Niekrasz; Johanna D. Moore,,,lingannot2010.txt
+3,2010,paper,Design and Evaluation of Shared Prosodic Annotation for Spontaneous French Speech: From Expert Knowledge to Non-Expert Annotation,Anne Lacheret-Dujour; Nicolas Obin; Mathieu Avanzi,,,lingannot2010.txt
+3,2010,paper,Depends on What the French Say - Spoken Corpus Annotation with and beyond Syntactic Functions,José Deulofeu; Lucie Duffort; Kim Gerdes; Sylvain Kahane; Paola Pietrandrea,,,lingannot2010.txt
+3,2010,paper,The Annotation Scheme of the Turkish Discourse Bank and an Evaluation of Inconsistent Annotations,Deniz Zeyrek; Isin Demirşahin; Ayisigi B. Sevdik-Calli; Hale Ögel Balaban; İhsan Yalcinkaya; Umit Deniz Turan,,,lingannot2010.txt
+3,2010,session,Organizers,,,,lingannot2010.txt
+3,2010,talk,Organizing committee,Nianwen Xue (organizer); Massimo Poesio (organizer),Organizers,,lingannot2010.txt
+4,2011,paper,On the Development of the RST Spanish Treebank,Iria da Cunha; Juan-Manuel Torres-Moreno; Gerardo Sierra,,,lingannot2011.txt
+4,2011,paper,OWL/DL formalization of the MULTEXT-East morphosyntactic specifications,Christian Chiarcos; Tomaž Erjavec,,,lingannot2011.txt
+4,2011,paper,Analysis of the Hindi Proposition Bank using Dependency Structure,Ashwini Vaidya; Jinho Choi; Martha Palmer; Bhuvana Narasimhan,,,lingannot2011.txt
+4,2011,paper,How Good is the Crowd at “real” WSD?,Jisup Hong; Collin F. Baker,,,lingannot2011.txt
+4,2011,paper,Consistency Maintenance in Prosodic Labeling for Reliable Prediction of Prosodic Breaks,Youngim Jung; Hyuk-Chul Kwon,,,lingannot2011.txt
+4,2011,paper,An Annotation Scheme for Automated Bias Detection in Wikipedia,Livnat Herzig; Alex Nunes; Batia Snir,,,lingannot2011.txt
+4,2011,paper,A Collaborative Annotation between Human Annotators and a Statistical Parser,Shun’ya Iwasawa; Hiroki Hanaoka; Takuya Matsuzaki; Yusuke Miyao; Jun’ichi Tsujii,,,lingannot2011.txt
+4,2011,paper,Reducing the Need for Double Annotation,Dmitriy Dligach; Martha Palmer,,,lingannot2011.txt
+4,2011,paper,Crowdsourcing Word Sense Definition,Anna Rumshisky,,,lingannot2011.txt
+4,2011,paper,A scaleable automated quality assurance technique for semantic representations and proposition banks,K. Bretonnel Cohen; Lawrence Hunter; Martha Palmer,,,lingannot2011.txt
+4,2011,paper,"Proposal for an Extension of Traditional Named Entities: From Guidelines to Evaluation, an Overview",Cyril Grouin; Sophie Rosset; Pierre Zweigenbaum; Karën Fort; Olivier Galibert; Ludovic Quintard,,,lingannot2011.txt
+4,2011,paper,Assessing the practical usability of an automatically annotated corpus,Md. Faisal Mahbub Chowdhury; Alberto Lavelli,,,lingannot2011.txt
+4,2011,paper,Subjectivity and Sentiment Annotation of Modern Standard Arabic Newswire,Muhammad Abdul-Mageed; Mona Diab,,,lingannot2011.txt
+4,2011,paper,Creating an Annotated Tamil Corpus as a Discourse Resource,Ravi Teja Rachakonda; Dipti Misra Sharma,,,lingannot2011.txt
+4,2011,paper,A Gold Standard Corpus of Early Modern German,Silke Scheible; Richard J. Whitt; Martin Durrell; Paul Bennett,,,lingannot2011.txt
+4,2011,paper,MAE and MAI: Lightweight Annotation and Adjudication Tools,Amber Stubbs,,,lingannot2011.txt
+4,2011,paper,Empty Categories in Hindi Dependency Treebank: Analysis and Recovery,Chaitanya GSK; Samar Husain; Prashanth Mannem,,,lingannot2011.txt
+4,2011,paper,"Annotating Events, Temporal Expressions and Relations in Italian: the It-Timeml Experience for the Ita-TimeBank",Tommaso Caselli; Valentina Bartalesi Lenzi; Rachele Sprugnoli; Emanuele Pianta; Irina Prodanof,,,lingannot2011.txt
+4,2011,paper,Increasing Informativeness in Temporal Annotation,James Pustejovsky; Amber Stubbs,,,lingannot2011.txt
+4,2011,paper,Discourse-constrained Temporal Annotation,Yuping Zhou; Nianwen Xue,,,lingannot2011.txt
+4,2011,session,Organizers,,,,lingannot2011.txt
+4,2011,talk,Organizing committee,Nancy Ide (organizer); Adam Meyers (organizer); Sameer Pradhan (organizer); Katrin Tomanek (organizer),Organizers,,lingannot2011.txt
+5,2012,paper,The Role of Linguistic Models and Language Annotation in Feature Selection for Machine Learning,James Pustejovsky,,,lingannot2012.txt
+5,2012,paper,Who Did What to Whom? A Contrastive Study of Syntacto-Semantic Dependencies,Angelina Ivanova; Stephan Oepen; Lilja Øvrelid; Dan Flickinger,,,lingannot2012.txt
+5,2012,paper,Prague Markup Language Framework,Jirka Hana; Jan Štěpánek,,,lingannot2012.txt
+5,2012,paper,Exploiting naive vs expert discourse annotations: an experiment using lexical cohesion to predict Elaboration / Entity-Elaboration confusions,Clémentine Adam; Marianne Vergez-Couret,,,lingannot2012.txt
+5,2012,paper,Pair Annotation: Adaption of Pair Programming to Corpus Annotation,Isin Demirşahin; İhsan Yalcinkaya; Deniz Zeyrek,,,lingannot2012.txt
+5,2012,paper,Structured Named Entities in two distinct press corpora: Contemporary Broadcast News and Old Newspapers,Sophie Rosset; Cyril Grouin; Karën Fort; Olivier Galibert; Juliette Kahn; Pierre Zweigenbaum,,,lingannot2012.txt
+5,2012,paper,Intra-Chunk Dependency Annotation : Expanding Hindi Inter-Chunk Annotated Treebank,Prudhvi Kosaraju; Bharat Ram Ambati; Samar Husain; Dipti Misra Sharma; Rajeev Sangal,,,lingannot2012.txt
+5,2012,paper,A Model for Linguistic Resource Description,Nancy Ide; Keith Suderman,,,lingannot2012.txt
+5,2012,paper,A GrAF-compliant Indonesian Speech Recognition Web Service on the Language Grid for Transcription Crowdsourcing,Bayu Distiawan; Ruli Manurung,,,lingannot2012.txt
+5,2012,paper,Towards Adaptation of Linguistic Annotations to Scholarly Annotation Formalisms on the Semantic Web,Karin Verspoor; Kevin Livingston,,,lingannot2012.txt
+5,2012,paper,Intonosyntactic Data Structures: The Rhapsodie Treebank of Spoken French,Kim Gerdes; Sylvain Kahane; Anne Lacheret-Dujour; Paola Pietrandrea; Arthur Truong,,,lingannot2012.txt
+5,2012,paper,Annotation Schemes to Encode Domain Knowledge in Medical Narratives,Wilson McCoy; Cecilia Ovesdotter Alm; Cara Calvelli; Rui Li; Jeff B. Pelz; Pengcheng Shi; Anne Haake,,,lingannot2012.txt
+5,2012,paper,Usability Recommendations for Annotation Tools,Manuel Burghardt,,,lingannot2012.txt
+5,2012,paper,Search Result Diversification Methods to Assist Lexicographers,Lars Borin; Markus Forsberg; Karin Friberg Heppin; Richard Johansson; Annika Kjellandsson,,,lingannot2012.txt
+5,2012,paper,Simultaneous error detection at two levels of syntactic annotation,Adam Przepiórkowski; Michał Lenart,,,lingannot2012.txt
+5,2012,paper,Exploring Temporal Vagueness with Mechanical Turk,Yuping Zhou; Nianwen Xue,,,lingannot2012.txt
+5,2012,paper,Developing Learner Corpus Annotation for Korean Particle Errors,Sun-Hee Lee; Markus Dickinson; Ross Israel,,,lingannot2012.txt
+5,2012,paper,Annotating Archaeological Texts: An Example of Domain-Specific Annotation in the Humanities,Francesca Bonin; Fabio Cavulli; Aronne Noriller; Massimo Poesio; Egon W. Stemle,,,lingannot2012.txt
+5,2012,paper,Annotating Preferences in Chats for Strategic Games,Anaïs Cadilhac; Nicholas Asher; Farah Benamara,,,lingannot2012.txt
+5,2012,paper,Morpheme Segmentation in the METU-Sabancı Turkish Treebank,Ruket Cakici,,,lingannot2012.txt
+5,2012,paper,AlvisAE: a collaborative Web text annotation editor for knowledge acquisition,Frédéric Papazian; Robert Bossy; Claire Nédellec,,,lingannot2012.txt
+5,2012,paper,CSAF - a community-sourcing annotation framework,Jin-Dong Kim; Yue Wang,,,lingannot2012.txt
+5,2012,paper,Dependency Treebank of Urdu and its Evaluation,Riyaz Ahmad Bhat; Dipti Misra Sharma,,,lingannot2012.txt
+5,2012,paper,Annotating Coordination in the Penn Treebank,Wolfgang Maier; Sandra Kübler; Erhard Hinrichs; Julia Krivanek,,,lingannot2012.txt
+5,2012,paper,Annotating Particle Realization and Ellipsis in Korean,Sun-Hee Lee; Jae-young Song,,,lingannot2012.txt
+5,2012,paper,Annotation of Adversarial and Collegial Social Actions in Discourse,David Bracewell; Marc Tomlinson; Mary Brunson; Jesse Plymale; Jiajun Bracewell; Daniel Boerger,,,lingannot2012.txt
+5,2012,session,Organizers,,,,lingannot2012.txt
+5,2012,talk,Organizing committee,Nancy Ide (organizer); Fei Xia (organizer),Organizers,,lingannot2012.txt
+6,2013,paper,Automatic Correction and Extension of Morphological Annotations,Ramy Eskander; Nizar Habash; Ann Bies; Seth Kulick; Mohamed Maamouri,,,lingannot2013.txt
+6,2013,paper,POS Tagging for Historical Texts with Sparse Training Data,Marcel Bollmann,,,lingannot2013.txt
+6,2013,paper,Utilizing State-of-the-art Parsers to Diagnose Problems in Treebank Annotation for a Less Resourced Language,Quy Nguyen; Ngan L.T. Nguyen; Yusuke Miyao,,,lingannot2013.txt
+6,2013,paper,Influence of preprocessing on dependency syntax annotation: speed and agreement,Arne Skjærholt,,,lingannot2013.txt
+6,2013,paper,Continuous Measurement Scales in Human Evaluation of Machine Translation,Yvette Graham; Timothy Baldwin; Alistair Moffat; Justin Zobel,,,lingannot2013.txt
+6,2013,paper,Entailment: An Effective Metric for Comparing and Evaluating Hierarchical and Non-hierarchical Annotation Schemes,Rohan Ramanath; Monojit Choudhury; Kalika Bali,,,lingannot2013.txt
+6,2013,paper,A Framework for (Under)specifying Dependency Syntax without Overloading Annotators,Nathan Schneider; Brendan O’Connor; Naomi Saphra; David Bamman; Manaal Faruqui; Noah A. Smith; Chris Dyer; Jason Baldridge,,,lingannot2013.txt
+6,2013,paper,Converting Italian Treebanks: Towards an Italian Stanford Dependency Treebank,Cristina Bosco; Simonetta Montemagni; Maria Simi,,,lingannot2013.txt
+6,2013,paper,Analyses of the Association between Discourse Relation and Sentiment Polarity with a Chinese Human-Annotated Corpus,Hen-Hsen Huang; Chi-Hsin Yu; Tai-Wei Chang; Cong-Kai Lin; Hsin-Hsi Chen,,,lingannot2013.txt
+6,2013,paper,Towards a Better Understanding of Discourse: Integrating Multiple Discourse Annotation Perspectives Using UIMA,Claudiu Mihăilă; Georgios Kontonatsios; Riza Theresa Batista-Navarro; Paul Thompson; Ioannis Korkontzelos; Sophia Ananiadou,,,lingannot2013.txt
+6,2013,paper,Making UIMA Truly Interoperable with SPARQL,Rafal Rak; Sophia Ananiadou,,,lingannot2013.txt
+6,2013,paper,Importing MASC into the ANNIS linguistic database: A case study of mapping GrAF,Arne Neumann; Nancy Ide; Manfred Stede,,,lingannot2013.txt
+6,2013,paper,Generic noun phrases and annotation of coreference and bridging relations in the Prague Dependency Treebank,Anna Nedoluzhko,,,lingannot2013.txt
+6,2013,paper,Annotating Anaphoric Shell Nouns with their Antecedents,Varada Kolhatkar; Heike Zinsmeister; Graeme Hirst,,,lingannot2013.txt
+6,2013,paper,Applicative Structures and Immediate Discourse in the Turkish Discourse Bank,Isin Demirşahin; Adnan Öztürel; Cem Bozsahin; Deniz Zeyrek,,,lingannot2013.txt
+6,2013,paper,TURKSENT: A Sentiment Annotation Tool for Social Media,Gülşen Eryiǧit; Fatih Samet Çetin; Meltem Yanık; Tanel Temel; İlyas Çiçekli,,,lingannot2013.txt
+6,2013,paper,"Tweet Conversation Annotation Tool with a Focus on an Arabic Dialect, Moroccan Darija",Stephen Tratz; Douglas Briesch; Jamal Laoudi; Clare Voss,,,lingannot2013.txt
+6,2013,paper,Relation Annotation for Understanding Research Papers,Yuka Tateisi; Yo Shidahara; Yusuke Miyao; Akiko Aizawa,,,lingannot2013.txt
+6,2013,paper,Developing Parallel Sense-tagged Corpora with Wordnets,Francis Bond; Shan Wang; Eshley Huini Gao; Hazel Shuwen Mok; Jeanette Yiwen Tan,,,lingannot2013.txt
+6,2013,paper,Animacy Annotation in the Hindi Treebank,Itisree Jena; Riyaz Ahmad Bhat; Sambhav Jain; Dipti Misra Sharma,,,lingannot2013.txt
+6,2013,paper,Automatic Named Entity Pre-annotation for Out-of-domain Human Annotation,Sophie Rosset; Cyril Grouin; Thomas Lavergne; Mohamed Ben Jannet; Jérémy Leixa; Olivier Galibert; Pierre Zweigenbaum,,,lingannot2013.txt
+6,2013,paper,Abstract Meaning Representation for Sembanking,Laura Banarescu; Claire Bonial; Shu Cai; Madalina Georgescu; Kira Griffitt; Ulf Hermjakob; Kevin Knight; Philipp Koehn; Martha Palmer; Nathan Schneider,,,lingannot2013.txt
+6,2013,paper,The Benefits of a Model of Annotation,Rebecca J. Passonneau; Bob Carpenter,,,lingannot2013.txt
+6,2013,paper,Ranking the annotators: An agreement study on argumentation structure,Andreas Peldszus; Manfred Stede,,,lingannot2013.txt
+6,2013,paper,Leveraging Crowdsourcing for Paraphrase Recognition,Martin Tschirsich; Gerold Hintz,,,lingannot2013.txt
+6,2013,paper,Investigation of annotator’s behaviour using eye-tracking data,Ryu Iida; Koh Mitsuda; Takenobu Tokunaga,,,lingannot2013.txt
+6,2013,paper,Enunciative and modal variations in newswire texts in French: From guideline to automatic annotation,Marine Damiani; Delphine Battistelli,,,lingannot2013.txt
+6,2013,paper,Annotating the Interaction between Focus and Modality: the case of exclusive particles,Amália Mendes; Iris Hendrickx; Agostinho Salgueiro; Luciana Ávila,,,lingannot2013.txt
+6,2013,session,Organizers,,,,lingannot2013.txt
+6,2013,talk,Organizing committee,Antonio Pareja-Lora (organizer); Maria Liakata (organizer); Stefanie Dipper (organizer),Organizers,,lingannot2013.txt
+7,2016,paper,Building a Cross-document Event-Event Relation Corpus,Yu Hong; Tongtao Zhang; Tim O’Gorman; Sharone Horowit-Hendler; Heng Ji; Martha Palmer,,,lingannot2016.txt
+7,2016,paper,Annotating the Little Prince with Chinese AMRs,Bin Li; Yuan Wen; Weiguang Qu; Lijun Bu; Nianwen Xue,,,lingannot2016.txt
+7,2016,paper,Converting SynTagRus Dependency Treebank into Penn Treebank Style,Alex Luu; Sophia A. Malamud; Nianwen Xue,,,lingannot2016.txt
+7,2016,paper,A Discourse-Annotated Corpus of Conjoined VPs,Bonnie Webber; Rashmi Prasad; Alan Lee; Aravind Joshi,,,lingannot2016.txt
+7,2016,paper,Annotating Spelling Errors in German Texts Produced by Primary School Children,Ronja Laarmann-Quante; Lukas Knichel; Stefanie Dipper; Carina Betken,,,lingannot2016.txt
+7,2016,paper,Supersense tagging with inter-annotator disagreement,Héctor Martínez Alonso; Anders Johannsen; Barbara Plank,,,lingannot2016.txt
+7,2016,paper,"Filling in the Blanks in Understanding Discourse Adverbials: Consistency, Conflict, and Context-Dependence in a Crowdsourced Elicitation Task",Hannah Rohde; Anna Dickinson; Nathan Schneider; Christopher N. L. Clark; Annie Louis; Bonnie Webber,,,lingannot2016.txt
+7,2016,paper,Comparison of Annotating Methods for Named Entity Corpora,Kanako Komiya; Masaya Suzuki; Tomoya Iwakura; Minoru Sasaki; Hiroyuki Shinnou,,,lingannot2016.txt
+7,2016,paper,Different Flavors of GUM: Evaluating Genre and Sentence Type Effects on Multilayer Corpus Annotation Quality,Amir Zeldes; Dan Simonson,,,lingannot2016.txt
+7,2016,paper,Addressing Annotation Complexity: The Case of Annotating Ideological Perspective in Egyptian Social Media,Heba Elfardy; Mona Diab,,,lingannot2016.txt
+7,2016,paper,Evaluating Inter-Annotator Agreement on Historical Spelling Normalization,Marcel Bollmann; Stefanie Dipper; Florian Petran,,,lingannot2016.txt
+7,2016,paper,A Corpus of Preposition Supersenses,Nathan Schneider; Jena D. Hwang; Vivek Srikumar; Meredith Green; Abhijit Suresh; Kathryn Conger; Tim O’Gorman; Martha Palmer,,,lingannot2016.txt
+7,2016,paper,Focus Annotation of Task-based Data: Establishing the Quality of Crowd Annotation,Kordula De Kuthy; Ramon Ziai; Detmar Meurers,,,lingannot2016.txt
+7,2016,paper,Part of Speech Annotation of a Turkish-German Code-Switching Corpus,Özlem Çetinoğlu; Çağrı Çöltekin,,,lingannot2016.txt
+7,2016,paper,Dependency Annotation Choices: Assessing Theoretical and Practical Issues of Universal Dependencies,Kim Gerdes; Sylvain Kahane,,,lingannot2016.txt
+7,2016,paper,Conversion from Paninian Karakas to Universal Dependencies for Hindi Dependency Treebank,Juhi Tandon; Himani Chaudhary; Riyaz Ahmad Bhat; Dipti Misra Sharma,,,lingannot2016.txt
+7,2016,paper,Phrase Generalization: a Corpus Study in Multi-Document Abstracts and Original News Alignments,Ariani Di-Felippo; Ani Nenkova,,,lingannot2016.txt
+7,2016,paper,Generating Disambiguating Paraphrases for Structurally Ambiguous Sentences,Manjuan Duan; Ethan Hill; Michael White,,,lingannot2016.txt
+7,2016,paper,Applying Universal Dependency to the Arapaho Language,Irina Wagner; Andrew Cowell; Jena D. Hwang,,,lingannot2016.txt
+7,2016,paper,Annotating the discourse and dialogue structure of SMS message conversations,Nianwen Xue; Qishen Su; Sooyoung Jeong,,,lingannot2016.txt
+7,2016,paper,Creating a Novel Geolocation Corpus from Historical Texts,Grant DeLozier; Ben Wing; Jason Baldridge; Scott Nesbit,,,lingannot2016.txt
+7,2016,session,Organizers,,,,lingannot2016.txt
+7,2016,talk,Organizing committee,Annemarie Friedrich (organizer); Katrin Tomanek (organizer),Organizers,,lingannot2016.txt
+8,2019,paper,Crowdsourced Hedge Term Disambiguation,Morgan Ulinski; Julia Hirschberg,,,lingannot2019.txt
+8,2019,paper,WiRe57 : A Fine-Grained Benchmark for Open Information Extraction,William Lechelle; Fabrizio Gotti; Phillippe Langlais,,,lingannot2019.txt
+8,2019,paper,Crowdsourcing Discourse Relation Annotations by a Two-Step Connective Insertion Task,Frances Yung; Vera Demberg; Merel Scholman,,,lingannot2019.txt
+8,2019,paper,Annotating and analyzing the interactions between meaning relations,Darina Gold; Venelin Kovatchev; Torsten Zesch,,,lingannot2019.txt
+8,2019,paper,CCGweb: a New Annotation Tool and a First Quadrilingual CCG Treebank,Kilian Evang; Lasha Abzianidze; Johan Bos,,,lingannot2019.txt
+8,2019,paper,"The making of the Litkey Corpus, a richly annotated longitudinal corpus of German texts written by primary school children",Ronja Laarmann-Quante; Stefanie Dipper; Eva Belke,,,lingannot2019.txt
+8,2019,paper,The Materials Science Procedural Text Corpus: Annotating Materials Synthesis Procedures with Shallow Semantic Structures,Sheshera Mysore; Zachary Jensen; Edward Kim; Kevin Huang; Haw-Shiuan Chang; Emma Strubell; Jeffrey Flanigan; Andrew McCallum; Elsa Olivetti,,,lingannot2019.txt
+8,2019,paper,Tagging modality in Oceanic languages of Melanesia,Annika Tjuka; Lena Weißmann; Kilu von Prince,,,lingannot2019.txt
+8,2019,paper,Harmonizing Different Lemmatization Strategies for Building a Knowledge Base of Linguistic Resources for Latin,Francesco Mambrini; Marco Passarotti,,,lingannot2019.txt
+8,2019,paper,Assessing Back-Translation as a Corpus Generation Strategy for non-English Tasks: A Study in Reading Comprehension and Word Sense Disambiguation,Fabricio Monsalve; Kervy Rivas Rojas; Marco Antonio Sobrevilla Cabezudo; Arturo Oncevay,,,lingannot2019.txt
+8,2019,paper,A Framework for Annotating ‘Related Works’ to Support Feedback to Novice Writers,Arlene Casey; Bonnie Webber; Dorota Glowacka,,,lingannot2019.txt
+8,2019,paper,An Online Annotation Assistant for Argument Schemes,John Lawrence; Jacky Visser; Chris Reed,,,lingannot2019.txt
+8,2019,paper,"Annotating formulaic sequences in spoken Slovenian: structure, function and relevance",Kaja Dobrovoljc,,,lingannot2019.txt
+8,2019,paper,Annotating Information Structure in Italian: Characteristics and Cross-Linguistic Applicability of a QUD-Based Approach,Kordula De Kuthy; Lisa Brunetti; Marta Berardi,,,lingannot2019.txt
+8,2019,paper,DEFT: A corpus for definition extraction in free- and semi-structured text,Sasha Spala; Nicholas A. Miller; Yiming Yang; Franck Dernoncourt; Carl Dockhorn,,,lingannot2019.txt
+8,2019,paper,Explaining Simple Natural Language Inference,Aikaterini-Lida Kalouli; Annebeth Buis; Livy Real; Martha Palmer; Valeria de Paiva,,,lingannot2019.txt
+8,2019,paper,On the role of discourse relations in persuasive texts,Ines Rehbein,,,lingannot2019.txt
+8,2019,paper,One format to rule them all – The emtsv pipeline for Hungarian,Balázs Indig; Bálint Sass; Eszter Simon; Iván Mittelholcz; Noémi Vadász; Márton Makrai,,,lingannot2019.txt
+8,2019,paper,Turkish Treebanking: Unifying and Constructing Efforts,Utku Türk; Furkan Atmaca; Şaziye Betül Özateş; Abdullatif Köksal; Balkiz Ozturk Basaran; Tunga Gungor; Arzucan Özgür,,,lingannot2019.txt
+8,2019,paper,A Dataset for Semantic Role Labelling of Hindi-English Code-Mixed Tweets,Riya Pal; Dipti Sharma,,,lingannot2019.txt
+8,2019,paper,A Multi-Platform Annotation Ecosystem for Domain Adaptation,Richard Eckart de Castilho; Nancy Ide; Jin-Dong Kim; Jan-Christoph Klie; Keith Suderman,,,lingannot2019.txt
+8,2019,paper,A New Annotation Scheme for the Sejong Part-of-speech Tagged Corpus,Jungyeul Park; Francis Tyers,,,lingannot2019.txt
+8,2019,paper,A Turkish Dataset for Gender Identification of Twitter Users,Erhan Sezerer; Ozan Polatbilek; Selma Tekir,,,lingannot2019.txt
+8,2019,paper,Comparative judgments are more consistent than binary classification for labelling word complexity,Sian Gooding; Ekaterina Kochmar; Advait Sarkar; Alan Blackwell,,,lingannot2019.txt
+8,2019,paper,Continuous Quality Control and Advanced Text Segment Annotation with WAT-SL 2.0,Christina Lohr; Johannes Kiesel; Stephanie Luther; Johannes Hellrich; Tobias Kolditz; Benno Stein; Udo Hahn,,,lingannot2019.txt
+8,2019,paper,Creation of a corpus with semantic role labels for Hungarian,Attila Novák; László Laki; Borbála Novák; Andrea Dömötör; Noémi Ligeti-Nagy; Ágnes Kalivoda,,,lingannot2019.txt
+8,2019,paper,Toward Dialogue Modeling: A Semantic Annotation Scheme for Questions and Answers,María Andrea Cruz Blandón; Gosse Minnema; Aria Nourbakhsh; Maria Boritchev; Maxime Amblard,,,lingannot2019.txt
+8,2019,paper,Towards a General Abstract Meaning Representation Corpus for Brazilian Portuguese,Marco Antonio Sobrevilla Cabezudo; Thiago Alexandre Salgueiro Pardo,,,lingannot2019.txt
+8,2019,session,Organizers,,,,lingannot2019.txt
+8,2019,talk,Organizing committee,Annemarie Friedrich (organizer); Deniz Zeyrek (organizer); Jet Hoek (organizer),Organizers,,lingannot2019.txt
+9,2023,paper,Medieval Social Media: Manual and Automatic Annotation of Byzantine Greek Marginal Writing,Colin Swaelens; Ilse De Vos; Els Lefever,,,lingannot2023.txt
+9,2023,paper,“Orpheus Came to His End by Being Struck by a Thunderbolt”: Annotating Events in Mythological Sequences,Franziska Pannach,,,lingannot2023.txt
+9,2023,paper,Difficulties in Handling Mathematical Expressions in Universal Dependencies,Lauren Levine,,,lingannot2023.txt
+9,2023,paper,A Dataset for Physical and Abstract Plausibility and Sources of Human Disagreement,Annerose Eichel; Sabine Schulte im Walde,,,lingannot2023.txt
+9,2023,paper,Annotating and Disambiguating the Discourse Usage of the Enclitic dA in Turkish,Ebru Ersöyleyen; Deniz Zeyrek; Fırat Öter,,,lingannot2023.txt
+9,2023,paper,An Active Learning Pipeline for NLU Error Detection in Conversational Agents,Damian Pascual; Aritz Bercher; Akansha Bhardwaj; Mingbo Cui; Dominic Kohler; Liam Van Der Poel; Paolo Rosso,,,lingannot2023.txt
+9,2023,paper,Multi-layered Annotation of Conversation-like Narratives in German,Magdalena Repp; Petra B. Schumacher; Fahime Same,,,lingannot2023.txt
+9,2023,paper,Crowdsourcing on Sensitive Data with Privacy-Preserving Text Rewriting,Nina Mouhammad; Johannes Daxenberger; Benjamin Schiller; Ivan Habernal,,,lingannot2023.txt
+9,2023,paper,Extending an Event-type Ontology: Adding Verbs and Classes Using Fine-tuned LLMs Suggestions,Jana Straková; Eva Fučíková; Jan Hajič; Zdeňka Urešová,,,lingannot2023.txt
+9,2023,paper,Temporal and Second Language Influence on Intra-Annotator Agreement and Stability in Hate Speech Labelling,Gavin Abercrombie; Dirk Hovy; Vinodkumar Prabhakaran,,,lingannot2023.txt
+9,2023,paper,BenCoref: A Multi-Domain Dataset of Nominal Phrases and Pronominal Reference Annotations,Shadman Rohan; Mojammel Hossain; Mohammad Mamun Or Rashid; Nabeel Mohammed,,,lingannot2023.txt
+9,2023,paper,Annotators-in-the-loop: Testing a Novel Annotation Procedure on Italian Case Law,Emma Zanoli; Matilde Barbini; Davide Riva; Sergio Picascia; Emanuela Furiosi; Stefano D’Ancona; Cristiano Chesi,,,lingannot2023.txt
+9,2023,paper,Annotating Decomposition in Time: Three Approaches for Again,Martin Kopf; Remus Gergel,,,lingannot2023.txt
+9,2023,paper,How Good Is the Model in Model-in-the-loop Event Coreference Resolution Annotation?,Shafiuddin Rehan Ahmed; Abhijnan Nath; Michael Regan; Adam Pollins; Nikhil Krishnaswamy; James H. Martin,,,lingannot2023.txt
+9,2023,paper,Pragmatic Annotation of Articles Related to Police Brutality,Tess Feyen; Alda Mari; Paul Portner,,,lingannot2023.txt
+9,2023,paper,The RST Continuity Corpus,Debopam Das; Markus Egg,,,lingannot2023.txt
+9,2023,paper,GENTLE: A Genre-Diverse Multilayer Challenge Set for English NLP and Linguistic Evaluation,Tatsuya Aoyama; Shabnam Behzad; Luke Gessler; Lauren Levine; Jessica Lin; Yang Janet Liu; Siyao Peng; Yilun Zhu; Amir Zeldes,,,lingannot2023.txt
+9,2023,paper,A Study on Annotation Interfaces for Summary Comparison,Sian Gooding; Lucas Werner; Victor Cărbune,,,lingannot2023.txt
+9,2023,paper,A Question Answering Benchmark Database for Hungarian,Attila Novák; Borbála Novák; Tamás Zombori; Gergő Szabó; Zsolt Szántó; Richárd Farkas,,,lingannot2023.txt
+9,2023,paper,No Strong Feelings One Way or Another: Re-operationalizing Neutrality in Natural Language Inference,Animesh Nighojkar; Antonio Laverghetta Jr.; John Licato,,,lingannot2023.txt
+9,2023,paper,UMR-Writer 2.0: Incorporating a New Keyboard Interface and Workflow into UMR-Writer,Sijia Ge; Jin Zhao; Kristin Wright-Bettner; Skatje Myers; Nianwen Xue; Martha Palmer,,,lingannot2023.txt
+9,2023,paper,Unified Syntactic Annotation of English in the CGEL Framework,Brett Reynolds; Aryaman Arora; Nathan Schneider,,,lingannot2023.txt
+9,2023,paper,Annotating Discursive Roles of Sentences in Patent Descriptions,Lufei Liu; Xu Sun; François Veltz; Kim Gerdes,,,lingannot2023.txt
+9,2023,paper,The Effect of Alignment Correction on Cross-Lingual Annotation Projection,Shabnam Behzad; Seth Ebner; Marc Marone; Benjamin Van Durme; Mahsa Yarmohammadi,,,lingannot2023.txt
+9,2023,paper,When Do Annotator Demographics Matter? Measuring the Influence of Annotator Demographics with the POPQUORN Dataset,Jiaxin Pei; David Jurgens,,,lingannot2023.txt
+9,2023,paper,Enriching the NArabizi Treebank: A Multifaceted Approach to Supporting an Under-Resourced Language,Arij Riabi; Menel Mahamdi; Djamé Seddah,,,lingannot2023.txt
+9,2023,session,Organizers,,,,lingannot2023.txt
+9,2023,talk,Organizing committee,Jakob Prange (organizer); Annemarie Friedrich (organizer),Organizers,,lingannot2023.txt
+10,2025,paper,Understanding Disagreement: An Annotation Study of Sentiment and Emotional Language in Environmental Communication,Christina Barz; Melanie Siegel; Daniel Hanss; Michael Wiegand,,,lingannot2025.txt
+10,2025,paper,Measuring Label Ambiguity in Subjective Tasks using Predictive Uncertainty Estimation,Richard Alies; Elena Merdjanovska; Alan Akbik,,,lingannot2025.txt
+10,2025,paper,Disagreements in analyses of rhetorical text structure: A new dataset and first analyses,Freya Hewett; Manfred Stede,,,lingannot2025.txt
+10,2025,paper,Subjectivity in the Annotation of Bridging Anaphora,Lauren Levine; Amir Zeldes,,,lingannot2025.txt
+10,2025,paper,The revision of linguistic annotation in the Universal Dependencies framework: a look at the annotators’ behavior,Magali Sanches Duran; Lucelene Lopes; Thiago Alexandre Salgueiro Pardo,,,lingannot2025.txt
+10,2025,paper,Forbidden FRUIT is the Sweetest: An Annotated Tweets Corpus for French Unfrozen Idioms Identification,Julien Bezançon; Gaël Lejeune; Antoine Gautier; Marceau Hernandez; Félix Alié,,,lingannot2025.txt
+10,2025,paper,Another Approach to Agreement Measurement and Prediction with Emotion Annotations,Quanqi Du; Veronique Hoste,,,lingannot2025.txt
+10,2025,paper,Harmonizing Divergent Lemmatization and Part-of-Speech Tagging Practices for Latin Participles through the LiLa Knowledge Base,Marco Passarotti; Federica Iurescia; Paolo Ruffolo,,,lingannot2025.txt
+10,2025,paper,UD-KSL Treebank v1.3: A semi-automated framework for aligning XPOS-extracted units with UPOS tags,Hakyung Sung; Gyu-Ho Shin; Chanyoung Lee; You Kyung Sung; Boo Kyung Jung,,,lingannot2025.txt
+10,2025,paper,Bootstrapping UMRs from Universal Dependencies for Scalable Multilingual Annotation,Federica Gamba; Alexis Palmer; Daniel Zeman,,,lingannot2025.txt
+10,2025,paper,Classifying TEI Encoding for DutchDraCor with Transformer Models,Florian Debaene; Veronique Hoste,,,lingannot2025.txt
+10,2025,paper,Label Bias in Symbolic Representation of Meaning,Marie Mikulová; Jan Štěpánek; Jan Hajič,,,lingannot2025.txt
+10,2025,paper,An Annotation Protocol for Diachronic Evaluation of Semantic Drift in Disability Sources,Nitisha Jain; Chiara Di Bonaventura; Albert Merono Penuela; Barbara McGillivray,,,lingannot2025.txt
+10,2025,paper,Pre-annotation Matters: A Comparative Study on POS and Dependency Annotation for an Alsatian Dialect,Delphine Bernhard; Nathanaël Beiner; Barbara Hoff,,,lingannot2025.txt
+10,2025,paper,Where it’s at: Annotating Verb Placement Types in Learner Language,Josef Ruppenhofer; Annette Portmann; Matthias Schwendemann; Christine Renker; Katrin Wisniewski; Torsten Zesch,,,lingannot2025.txt
+10,2025,paper,ICLE-RC: International Corpus of Learner English for Relative Clauses,Debopam Das; Izabela Czerniak; Peter Bourgonje,,,lingannot2025.txt
+10,2025,paper,ExpLay: A new Corpus Resource for the Research on Expertise as an Influential Factor on Language Production,Carmen Schacht; Renate Delucchi Danhier,,,lingannot2025.txt
+10,2025,paper,"Towards Resource-Rich Mizo and Khasi in NLP: Resource Development, Synthetic Data Generation and Model Building",Soumyadip Ghosh; Henry Lalsiam; Dorothy Marbaniang; Gracious Mary Temsen; Rahul Mishra; Parameswari Krishnamurthy,,,lingannot2025.txt
+10,2025,paper,Creating Hierarchical Relations in a Multilingual Event-type Ontology,Zdeňka Urešová; Eva Fučíková; Jan Hajič,,,lingannot2025.txt
+10,2025,paper,Visual Representations of Temporal Relations between Events and Time Expressions in News Stories,Evelin Amorim; António Leal; Nana Yu; Purificação Moura Silvano; Alipio Mario Jorge,,,lingannot2025.txt
+10,2025,paper,Annotating candy speech in German YouTube comments,Yulia Clausen; Tatjana Scheffler,,,lingannot2025.txt
+10,2025,paper,Variety delights (sometimes) - Annotation differences in morphologically annotated corpora,Andrea Dömötör; Balázs Indig; Dávid Márk Nemeskey,,,lingannot2025.txt
+10,2025,paper,Addressing Variability in Interlinear Glossed Texts with Linguistic Linked Data,Maxim Ionov; Natalia Patiño Mazzotti,,,lingannot2025.txt
+10,2025,paper,Illuminating Logical Fallacies with the CAMPFIRE Corpus,Austin Blodgett; Claire Bonial; Taylor A. Pellegrin; Melissa Torgbi; Harish Tayyar Madabushi,,,lingannot2025.txt
+10,2025,paper,Cheap Annotation of Complex Information: A Study on the Annotation of Information Status in German TEDx Talks,Carmen Schacht; Tobias Nischk; Oleksandra Yazdanfar; Stefanie Dipper,,,lingannot2025.txt
+10,2025,paper,Annotating Spatial Descriptions in Literary and Non-Literary Text,Emilie Sitter; Omar Momen; Florian Steig; J. Berenike Herrmann; Sina Zarrieß,,,lingannot2025.txt
+10,2025,paper,A GitHub-based Workflow for Annotated Resource Development,Brandon Waldon; Nathan Schneider,,,lingannot2025.txt
+10,2025,paper,The Incremental Process of Building an Annotation Scheme for Clinical Narratives in Portuguese: the Contribution of Human Variation Analysis,Ana Luísa Fernandes; Purificação Moura Silvano; António Leal; Nuno Guimarães; Rita Rb-Silva; Luís Filipe Cunha; Alipio Mario Jorge,,,lingannot2025.txt
+10,2025,paper,Expanding the UNSC Conflicts Corpus by Incorporating Domain Expert Annotations and LLM Experiments,Karolina Zaczynska,,,lingannot2025.txt
+10,2025,paper,Guidelines for Fine-grained Sentence-level Arabic Readability Annotation,Nizar Habash; Hanada Taha-Thomure; Khalid N. Elmadani; Zeina Zeino; Abdallah Abushmaes,,,lingannot2025.txt
+10,2025,session,Organizers,,,,lingannot2025.txt
+10,2025,talk,Organizing committee,Siyao Peng (organizer); Ines Rehbein (organizer),Organizers,,lingannot2025.txt
+11,2026,paper,Annotating Clinical Risk and Variation in Haitian Creole Medical Translation,Ludovic Mompelat; David Tézil; Rose Flaure Accilien,,,lingannot2026.txt
+11,2026,paper,Parser agreement and disagreement in L2 Korean UD: Implications for human-in-the-loop annotation,Hakyung Sung; Gyu-Ho Shin,,,lingannot2026.txt
+11,2026,paper,Rules-based system for Czech legal text readability,Kateřina Motalík Hodková; Ivan Kraus; Barbora Hladká,,,lingannot2026.txt
+11,2026,paper,Human-AI Annotation Error Auditing for Hebrew Diacritization with Frontier LLMs,Hillel Gershuni; Avi Shmidman,,,lingannot2026.txt
+11,2026,paper,Beyond Annotator Disagreement: Guideline-Induced Errors in Arabic Hate Speech Annotation,Wajdi Zaghouani,,,lingannot2026.txt
+11,2026,paper,When LLMs Disagree with Human Experts: Understanding LLM Annotation Failures in Nutrition Misinformation through Hierarchical Error Analysis using Seed Oil Narratives,Vishwaa Shah; Indika Kahanda; Andrea Arikawa,,,lingannot2026.txt
+11,2026,paper,Math-DB: A Discourse Framework for Mathematical Word Problems to Enhance LLM Reasoning,Mustafa Erolcan Er,,,lingannot2026.txt
+11,2026,paper,Cross-Linguistic Situation Entity Segmentation for Discourse Analysis in Diachronic English and German Text,Hanna Schmück; Veronika Urban; Xaver Krückl; Sonja Zeman; Claudia Claridge; Annemarie Friedrich,,,lingannot2026.txt
+11,2026,paper,UD-CHILDES-BG: a dependency treebank of Bulgarian child and child-directed speech,Mila Marcheva-Nash; Yasena Chantova; Tsvetina Kirilova; Ivelina Pavlova; Tsvetelina Stefanova; Yoana Vasileva; Weiwei Sun,,,lingannot2026.txt
+11,2026,paper,IndiAnn: A Web-based Annotation Platform for Indic Languages,Bandaru Lavadeep; Ritwik Raghav; Abhik Jana,,,lingannot2026.txt
+11,2026,paper,Designing Annotation Guidelines for Trait-Based Arabic Automated Essay Scoring: A Systematic Methodology,Walid Massoud; Houda Bouamor; Abdelrahman Abdel Latif Hussein; Abdullah Mohamed Mohamed Zekri,,,lingannot2026.txt
+11,2026,paper,Revisiting Faithfulness Annotations for Long-form Summaries,Yang Zhong; Yang Janet Liu; Diane Litman,,,lingannot2026.txt
+11,2026,paper,Completing and Validating the Re-Aligned Switchboard Dialog Act Corpus,Run Chen; Zihao Tao; John Prado; Ignazio LaManna; Ryan Puterbaugh; Mim Datta; Julia Hirschberg,,,lingannot2026.txt
+11,2026,paper,Not Worth Mentioning? A Pilot Study on Salient Proposition Annotation,Amir Zeldes; Katherine Conhaim; Lauren Levine,,,lingannot2026.txt
+11,2026,paper,LLMs as annotators of credibility assessment in Danish asylum decisions: evaluating classification performance and errors beyond aggregated metrics,Galadrielle Humblot-Renaux; Mohammad N. S. Jahromi; Rohat Bakuri-Jørgensen; Marieke Anne Heyl; Asta S. Stage Jarlner; Maria Vlachou; Anna Murphy Høgenhaug; Desmond Elliott; Thomas Gammeltoft-Hansen; Thomas B. Moeslund,,,lingannot2026.txt
+11,2026,paper,Cracks in the Bridge—or A Bridge Too Far? Comparing Human and LLM Errors in the Annotation of Bridging Anaphora,Lauren Levine; Amir Zeldes,,,lingannot2026.txt
+11,2026,paper,Clustering Analysis for Error Detection in Named Entity Recognition Datasets,Matthew Flynn; Timothy Obiso; Sam Newman; Constantine Lignos,,,lingannot2026.txt
+11,2026,paper,When Ground Truth Disagrees: A Human-in-the-Loop Audit of Annotation Errors in High-Stakes Crash Narratives,Md Sajjad Hossain; Lin Li; Judy A. Perkins; John Clary; Joel Meyer,,,lingannot2026.txt
+11,2026,paper,Prompts in the Wild: A Large Analyzed Collection of Transactional Prompts in Code,Victoria Basmov; Yoav Goldberg; Reut Tsarfaty,,,lingannot2026.txt
+11,2026,paper,TalkTag: Fine-Grained Morphosyntactic Error Annotation for Transcribed Speech,Shamira Venturini; Oliver Hennhöfer; Steffen Kinkel; Jannik Strötgen,,,lingannot2026.txt
+11,2026,session,Organizers,,,,lingannot2026.txt
+11,2026,talk,Organizing committee,Yang Janet Liu (organizer); Luke Gessler (organizer),Organizers,,lingannot2026.txt

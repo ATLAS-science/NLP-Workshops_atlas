@@ -1,0 +1,55 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Use of NLP in the Context of Belief states of Ethnic Minorities in Latin America,Olga Kellert; Mahmud Zaman,,,americasnlp2023.txt
+1,2023,paper,Neural Machine Translation through Active Learning on low-resource languages: The case of Spanish to Mapudungun,María Begoña Pendas; Andrés Carvallo; Carlos Aspillaga,,,americasnlp2023.txt
+1,2023,paper,Understanding Native Language Identification for Brazilian Indigenous Languages,Paulo Cavalin; Pedro Domingues; Julio Nogima; Claudio Pinhanez,,,americasnlp2023.txt
+1,2023,paper,Codex to corpus: Exploring annotation and processing for an open and extensible machine-readable edition of the Florentine Codex,Francis Tyers; Robert Pugh; Valery Berthoud F.,,,americasnlp2023.txt
+1,2023,paper,Developing finite-state language technology for Maya,Robert Pugh; Francis Tyers; Quetzil Castañeda,,,americasnlp2023.txt
+1,2023,paper,Modelling the Reduplicating Lushootseed Morphology with an FST and LSTM,Jack Rueter; Mika Hämäläinen; Khalid Alnajjar,,,americasnlp2023.txt
+1,2023,paper,Fine-tuning Sentence-RoBERTa to Construct Word Embeddings for Low-resource Languages from Bilingual Dictionaries,Diego Bear; Paul Cook,,,americasnlp2023.txt
+1,2023,paper,Identification of Dialect for Eastern and Southwestern Ojibwe Words Using a Small Corpus,Kalvin Hartwig; Evan Lucas; Timothy Havens,,,americasnlp2023.txt
+1,2023,paper,Enriching Wayúunaiki-Spanish Neural Machine Translation with Linguistic Information,Nora Graichen; Josef van Genabith; Cristina España-bonet,,,americasnlp2023.txt
+1,2023,paper,Towards the First Named Entity Recognition of Inuktitut for an Improved Machine Translation,Ngoc Tan Le; Soumia Kasdi; Fatiha Sadat,,,americasnlp2023.txt
+1,2023,paper,Parallel Corpus for Indigenous Language Translation: Spanish-Mazatec and Spanish-Mixtec,Atnafu Lambebo Tonja; Christian Maldonado-sifuentes; David Alejandro Mendoza Castillo; Olga Kolesnikova; Noé Castro-Sánchez; Grigori Sidorov; Alexander Gelbukh,,,americasnlp2023.txt
+1,2023,paper,A finite-state morphological analyser for Highland Puebla Nahuatl,Robert Pugh; Francis Tyers,,,americasnlp2023.txt
+1,2023,paper,Neural Machine Translation for the Indigenous Languages of the Americas: An Introduction,Manuel Mager; Rajat Bhatnagar; Graham Neubig; Ngoc Thang Vu; Katharina Kann,,,americasnlp2023.txt
+1,2023,paper,Community consultation and the development of an online Akuzipik-English dictionary,Benjamin Hunt; Lane Schwartz; Sylvia Schreiner; Emily Chen,,,americasnlp2023.txt
+1,2023,paper,Finding words that aren’t there: Using word embeddings to improve dictionary search for low-resource languages,Antti Arppe; Andrew Neitsch; Daniel Dacanay; Jolene Poulin; Daniel Hieber; Atticus Harrigan,,,americasnlp2023.txt
+1,2023,paper,Enhancing Spanish-Quechua Machine Translation with Pre-Trained Models and Diverse Data Sources: LCT-EHU at AmericasNLP Shared Task,Nouman Ahmed; Natalia Flechas Manrique; Antonije Petrović,,,americasnlp2023.txt
+1,2023,paper,ChatGPT is not a good indigenous translator,David Stap; Ali Araabi,,,americasnlp2023.txt
+1,2023,paper,Few-shot Spanish-Aymara Machine Translation Using English-Aymara Lexicon,Nat Gillin; Brian Gummibaerhausen,,,americasnlp2023.txt
+1,2023,paper,PlayGround Low Resource Machine Translation System for the 2023 AmericasNLP Shared Task,Tianrui Gu; Kaie Chen; Siqi Ouyang; Lei Li,,,americasnlp2023.txt
+1,2023,paper,Four Approaches to Low-Resource Multilingual NMT: The Helsinki Submission to the AmericasNLP 2023 Shared Task,Ona De Gibert; Raúl Vázquez; Mikko Aulamo; Yves Scherrer; Sami Virpioja; Jörg Tiedemann,,,americasnlp2023.txt
+1,2023,paper,Sheffield’s Submission to the AmericasNLP Shared Task on Machine Translation into Indigenous Languages,Edward Gow-Smith; Danae Sánchez Villegas,,,americasnlp2023.txt
+1,2023,paper,Enhancing Translation for Indigenous Languages: Experiments with Multilingual Models,Atnafu Lambebo Tonja; Hellina Hailu Nigatu; Olga Kolesnikova; Grigori Sidorov; Alexander Gelbukh; Jugal Kalita,,,americasnlp2023.txt
+1,2023,paper,Findings of the AmericasNLP 2023 Shared Task on Machine Translation into Indigenous Languages,Abteen Ebrahimi; Manuel Mager; Shruti Rijhwani; Enora Rice; Arturo Oncevay; Claudia Baltazar; María Cortés; Cynthia Montaño; John E. Ortega; Rolando Coto Solano; Hilaria Cruz; Alexis Palmer; Katharina Kann,,,americasnlp2023.txt
+1,2023,session,Organizers,,,,americasnlp2023.txt
+1,2023,talk,Organizing committee,Manuel Mager (organizer); Abteen Ebrahimi (organizer); Arturo Oncevay (organizer); Enora Rice (organizer); Shruti Rijhwani (organizer); Alexis Palmer (organizer); Katharina Kann (organizer),Organizers,,americasnlp2023.txt
+2,2026,paper,Neural Text-to-Speech for Myaamia: Speech Synthesis for an Indigenous Algonquian Language,Anita Baral; John Femiani; Hunter Lockwood; Daniela Inclezan; Balaram Bhandari,,,americasnlp2026.txt
+2,2026,paper,Evaluating Frontier LLM Translation Capability for Lakota,Lance Robertson,,,americasnlp2026.txt
+2,2026,paper,Bridging Digital Tools for Linguistic Documentation and Revitalization,Christopher Haberland; Carly Crowther; Jingnong Qu; Anuk Centellas,,,americasnlp2026.txt
+2,2026,paper,A Systematic Comparison of Parameter-Efficient Fine-Tuning Techniques for Low-Resource Neural Machine Translation: Evidence from Indigenous Languages of the Americas,Drew Stackhouse; Justin Debenedetto,,,americasnlp2026.txt
+2,2026,paper,Linguistic Feature Tagging for Automatic Classification of 27 Closely-Related Quechua Varieties,Claire Benét Post; Alexis Palmer,,,americasnlp2026.txt
+2,2026,paper,What Resources Matter for Interlinear Glossing? Using LLMs and RAG for the Low-Resource Mapudungun Language,Anaís Almendra; Arianna Bisazza; Claudio Gutierrez; Felipe Hasler,,,americasnlp2026.txt
+2,2026,paper,"Deer, Deities, and Dancing: Culturally Biased LLM Hallucination in Low-Resource Wixárika Translation",Henry Gagnier; Ashwin Kirubakaran,,,americasnlp2026.txt
+2,2026,paper,IndigiEval: Evaluating LLMs in North American Indigenous Languages,Julia Mainzinger; Jacqueline Brixey,,,americasnlp2026.txt
+2,2026,paper,A data-centric approach to performance improvement in under-resourced ASR: The case of Dënë Sųłıné,Olga Kriukova; Olga Lovick; Antti Arppe,,,americasnlp2026.txt
+2,2026,paper,Towards a Community-accessible Cahuilla corpus: Developing HTR for J.P. Harrington’s handwritten fieldnotes on Mountain Cahuilla,Ray Huaute; Jacqueline Brixey,,,americasnlp2026.txt
+2,2026,paper,Corpora duplication for NLP in low-resource languages: A case study of Nahuatl,Juan Jose Guzman Landa; Juan-Manuel Torres-Moreno; Luis Moreno Jimenez; Elvys Linhares Pontes; Miguel Figueroa-Saavedra; Graham Ranger; Martha Lorena Avendaño Garrido,,,americasnlp2026.txt
+2,2026,paper,On the Robustness of Morphosyntactic Transformation with Large Language Models: The Case of Quechua Collao,Pool Pocco; Arturo Oncevay,,,americasnlp2026.txt
+2,2026,paper,Building Community-Centred NLP Resources for Puno Quechua,Elwin Huaman; Adrian Gamarra Lafuente; Johanna Cordova; Anna Korhonen,,,americasnlp2026.txt
+2,2026,paper,The Power of Simplicity: N-Grams and Transformers in Nahuatl Language Identification,Luis Armando Mercado-Campos; Robert Pugh; Alexis Palmer,,,americasnlp2026.txt
+2,2026,paper,RAN: Resource Abundance Notation for Languages in NLP,Jared Coleman; Tainã Coleman; Bhaskar Krishnmachari,,,americasnlp2026.txt
+2,2026,paper,Bringing Mapudungun into the Modern MT Ecosystem: Morphology-Aware Tokenization for NLLB-200 Fine-Tuning,Isaac M. Thompson; Brandon M. A. Rogers; Eric K. Ringger,,,americasnlp2026.txt
+2,2026,paper,QomL’aqtaqa: A Qom–Spanish Parallel Corpus for Natural Language Processing with Machine Translation Evaluation,Viviana Cotik; Aleksei Korablev; Paola Cúneo; Pablo Laciana,,,americasnlp2026.txt
+2,2026,paper,Toward a Coarse-Labeled Spoken Language Identification Dataset for Central Alaskan Yup’ik and Samoan from US Broadcast Archives,Yangyang Chen; Kyeongmin Rim; James Pustejovsky,,,americasnlp2026.txt
+2,2026,paper,Retrieval-Augmented Long-Context Translation for Cultural Image Captioning: Gators submission for AmericasNLP 2026 shared task,Aashish Dhawan; Christopher Driggers-Ellis; Dzmitry Kasinets; Christan Grant; Zhe Wang,,,americasnlp2026.txt
+2,2026,paper,From Machine Translation to Image Captioning: Training Vision-Language Models for Indigenous Languages of the Americas,Luis Lara; Param Raval,,,americasnlp2026.txt
+2,2026,paper,Culturally-Aware Image Captioning for Guaraní with Multimodal Prompting: IUHoosiers at AmericasNLP 2026,Wenchen Shi; Phakphum Artkaew; Luke Gessler,,,americasnlp2026.txt
+2,2026,paper,6fanle Submission to the AmericasNLP 2026 Shared Task on Wixarika Image Captioning,Ji Wang; Hanqi Yang,,,americasnlp2026.txt
+2,2026,paper,Culturally Grounded Image Captioning in Indigenous Languages with Vision-Language Models: Cascaded and Single-Stage Approaches,Mirelle Bueno; Sushil Garg,,,americasnlp2026.txt
+2,2026,paper,Schema-Constrained Image Captioning for Five Low-Resource Indigenous Languages,Diego Cuadros; Nicholas Leeds; Amanda Avalos; Azul Alpizar-Velazquez; Jared Coleman; Faezeh Dehghan Tarzjani; Bhaskar Krishnamachari,,,americasnlp2026.txt
+2,2026,paper,USP at AmericasNLP 2026 Shared Task: Culturally-Aware Image Captioning for Indigenous Languages via Vision-Language Models and Fine-Tuned Neural Machine Translation,Rafael M. Fernandes,,,americasnlp2026.txt
+2,2026,paper,Nearest-Neighbor Retrieval for Indigenous Image Captioning,Justin Vasselli; Arturo Martínez Peguero; Shintaro Ozaki; Frederikus Hudi; Haruki Sakajo; Taro Watanabe,,,americasnlp2026.txt
+2,2026,paper,Findings of the AmericasNLP 2026 Shared Task on Cultural Image Captioning for Indigenous Languages,Minh Duc Bui; David Guzmán; Abteen Ebrahimi; Franklin Morales; Marvin Agüero-Torales; Raquel Insfrán; Cecilia González; Ramón Araujo; Luca Cernuzzi; Carlos Raul Noh Chi; Carlos Eduardo Tec Cahun; Sindi Estrella Poot Cohuo; Daniel Ricardo Benítez Chi; Santos Natanael Palomo Arévalo; Jessica Elizabeth Canul Canche; Deysi Aracely Poot Poot; Wendy Marleny Dzib Dzib; Eduardo José Ake Pool; Reynaldo Alexander Couoh Martin; Silvia Fernandez Sabido; Luis Samuel Santiago Melchor; Sotero Silverio; Robert Pugh; Raúl Vázquez; John E. Ortega; Arturo Oncevay; Rubén Manrique; Luis Chiruzzo; Rolando Coto Solano; Elisabeth Mager; Shruti Rijhwani; David Ifeoluwa Adelani; Manuel Mager; Katharina von der Wense,,,americasnlp2026.txt
+2,2026,session,Organizers,,,,americasnlp2026.txt
+2,2026,talk,Organizing committee,Manuel Mager (organizer); Abteen Ebrahimi (organizer); Minh Duc Bui (organizer); Robert Pugh (organizer); Arturo Oncevay (organizer); Luis Chiruzzo (organizer); Rolando Coto Solano (organizer); Shruti Rijhwani (organizer); Katharina von der Wense (organizer),Organizers,,americasnlp2026.txt

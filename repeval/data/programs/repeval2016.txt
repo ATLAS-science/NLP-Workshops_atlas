@@ -1,0 +1,30 @@
+# RepEval 2016, held with ACL 2016
+# source: https://aclanthology.org/volumes/W16-25/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Intrinsic Evaluation of Word Vectors Fails to Predict Extrinsic Performance | Billy Chiu {Billy Chiu Dblpbeexbbea}; Anna Korhonen {Anna Korhonen Dblpbexgfdc}; Sampo Pyysalo {Sampo Pyysalo Dblpbjxcihh}
+A critique of word similarity as a method for evaluating distributional semantic models | Miroslav Batchkarov {Miroslav Batchkarov Dblpcagxbfjd}; Thomas Kober {Thomas Kober Dblpbifxahhjyb}; Jeremy Reffin {Jeremy Reffin Dblpbcexhfjf}; Julie Weeds {Julie Weeds Dblpfexjje}; David Weir {David Weir Dblpaexdicc}
+Issues in evaluating semantic spaces using word analogies | Tal Linzen {Tal Linzen Dblpbgjxdedi}
+Evaluating Word Embeddings Using a Representative Suite of Practical Tasks | Neha Nayak Kennard {Neha Nayak Kennard Dblpdaexcjjb}; Gabor Angeli {Gabor Angeli Dblpigxjabb}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+Story Cloze Evaluator: Vector Space Representation Evaluation by Predicting What Happens Next | Nasrin Mostafazadeh {Nasrin Mostafazadeh Dblpaaxjgih}; Lucy Vanderwende {Lucy Vanderwende Dblpejxgbjh}; Wen-tau Yih {Wen-tau Yih Dblpahxhbcj}; Pushmeet Kohli {Pushmeet Kohli Dblpjexcei}; James Allen {James Allen Dblpaxjfallen}
+Problems With Evaluation of Word Embeddings Using Word Similarity Tasks | Manaal Faruqui {Manaal Faruqui Dblpahxjhgj}; Yulia Tsvetkov {Yulia Tsvetkov Dblphfxibfh}; Pushpendre Rastogi {Pushpendre Rastogi Dblpbegxebga}; Chris Dyer {Chris Dyer Dblpebxgijf}
+Intrinsic Evaluations of Word Embeddings: What Can We Do Better? | Anna Gladkova {Anna Gladkova Dblpcadxjegc}; Aleksandr Drozd {Aleksandr Drozd Dblpagxbajfh}
+Find the word that does not belong: A Framework for an Intrinsic Evaluation of Word Vector Representations | José Camacho-Collados {José Camacho-Collados Dblpbgfxahja}; Roberto Navigli {Roberto Navigli Dblpnxrobertonavigli}
+Capturing Discriminative Attributes in a Distributional Space: Task Proposal | Alicia Krebs {Alicia Krebs Dblpbigxiffa}; Denis Paperno {Denis Paperno Dblpbeixijei}
+An Improved Crowdsourcing Based Evaluation Technique for Word Embedding Methods | Farhana Ferdousi Liza {Farhana Ferdousi Liza Dblpbiexfdhf}; Marek Grześ {Marek Grześ Dblpibxghfj}
+Evaluation of acoustic word embeddings | Sahar Ghannay {Sahar Ghannay Dblpbhbxbbaj}; Yannick Estève {Yannick Estève Dblpggxhbfj}; Nathalie Camelin {Nathalie Camelin Dblpaixbhbh}; Paul Deleglise {Paul Deleglise Dblpdjxghbb}
+Evaluating Embeddings using Syntax-based Classification Tasks as a Proxy for Parser Performance | Arne Köhn {Arne Köhn Dblpbeaxdeji}
+Evaluating vector space models using human semantic priming results | Allyson Ettinger {Allyson Ettinger Dblpbgfxahfi}; Tal Linzen {Tal Linzen Dblpbgjxdedi}
+Evaluating embeddings on dictionary-based similarity | Judit Ács {Judit Ács Dblpbegxeafg}; András Kornai {András Kornai Dblpjjxbagg}
+Evaluating multi-sense embeddings for semantic resolution monolingually and in word translation | Gábor Borbély {Gábor Borbély Dblpcagxbgdc}; Márton Makrai {Márton Makrai Dblpbiexigec}; Dávid Márk Nemeskey {Dávid Márk Nemeskey Dblpihxiecg}; András Kornai {András Kornai Dblpjjxbagg}
+Subsumption Preservation as a Comparative Measure for Evaluating Sense-Directed Embeddings | Ali Seyed {Ali Seyed Dblpcagxbfeh}
+Evaluating Informal-Domain Word Representations With UrbanDictionary | Naomi Saphra {Naomi Saphra Dblpbdbxgiid}; Adam Lopez {Adam Lopez Dblpgfxfche}
+Thematic fit evaluation: an aspect of selectional preferences | Asad Sayeed {Asad Sayeed Dblpgjxeajj}; Clayton Greenberg {Clayton Greenberg Dblpbeixeegh}; Vera Demberg {Vera Demberg Dblpiaxddae}
+Improving Reliability of Word Similarity Evaluation by Redesigning Annotation Task and Performance Measure | Oded Avraham {Oded Avraham Dblpbjaxhajb}; Yoav Goldberg {Yoav Goldberg Dblpgixfcjg}
+Correlation-based Intrinsic Evaluation of Word Vector Representations | Yulia Tsvetkov {Yulia Tsvetkov Dblphfxibfh}; Manaal Faruqui {Manaal Faruqui Dblpahxjhgj}; Chris Dyer {Chris Dyer Dblpebxgijf}
+Evaluating word embeddings with fMRI and eye-tracking | Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Defining Words with Words: Beyond the Distributional Hypothesis | Iuliana-Elena Parasca {Iuliana-Elena Parasca Dblpcagxbdhg}; Andreas Lukas Rauter {Andreas Lukas Rauter Dblpcagxbfgg}; Jack Roper {Jack Roper Dblpcagxbebb}; Aleksandar Rusinov {Aleksandar Rusinov Dblpcagxbdjc}; Guillaume Bouchard {Guillaume Bouchard Dblpiexbdig}; Sebastian Riedel {Sebastian Riedel Dblpbixddeiyb}; Pontus Stenetorp {Pontus Stenetorp Dblpeexidfi}
+A Proposal for Linguistic Similarity Datasets Based on Commonality Lists | Dmitrijs Milajevs {Dmitrijs Milajevs Dblpbdaxaehb}; Sascha Griffiths {Sascha Griffiths Dblpbhbxejej}
+Probing for semantic evidence of composition by means of simple classification tasks | Allyson Ettinger {Allyson Ettinger Dblpbgfxahfi}; Ahmed Elgohary {Ahmed Elgohary Dblpadxijhi}; Philip Resnik {Philip Resnik Dblppxphilipresnik}
+SLEDDED: A Proposed Dataset of Event Descriptions for Evaluating Phrase Representations | Laura Rimell {Laura Rimell Dblpcjxcaag}; Eva Maria Vecchi {Eva Maria Vecchi Dblpbbhxeajc}
+Sentence Embedding Evaluation Using Pyramid Annotation | Tal Baumel {Tal Baumel Dblpbeixefbf}; Raphael Cohen {Raphael Cohen Dblpegxjcfh}; Michael Elhadad {Michael Elhadad Dblpgjxbhee}

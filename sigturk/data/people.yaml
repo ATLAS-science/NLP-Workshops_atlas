@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abdullatif-koksal-dblpcefxjejd, dblp: "245/9493"}
+  - {id: name:akylbek-maxutov-dblpedbxefac, dblp: "431/4502"}
+  - {id: name:anh-duc-vu-dblpddfxbfga, dblp: "335/1560"}
+  - {id: name:anisia-katinskaia-dblpcaexbdgb, dblp: "204/1361"}
+  - {id: name:anna-feldman-dblphhxchig, dblp: "77/2786"}
+  - {id: name:berat-dogan-dblpibxigde, dblp: "81/8634"}
+  - {id: name:deniz-yuret-dblpiexebga, dblp: "84/4160"}
+  - {id: name:deniz-zeyrek-dblpbbxjhha, dblp: "11/9770"}
+  - {id: name:duygu-ataman-dblpbigxhcci, dblp: "186/7228"}
+  - {id: name:elvin-mammadov-dblpdicxffjg, dblp: "382/5596"}
+  - {id: name:fatih-karagoz-dblpdjhxdjhh, dblp: "397/3977"}
+  - {id: name:hasan-biyik-dblpdidxhhfa, dblp: "383/7750"}
+  - {id: name:jafar-isbarov-dblpdicxeibf, dblp: "382/4815"}
+  - {id: name:jonne-saleva-dblpciixcefd, dblp: "288/2453"}
+  - {id: name:jue-hou-dblpiexibbg, dblp: "84/8116"}
+  - {id: name:kavsar-huseynova-dblpdicxeeei, dblp: "382/4448"}
+  - {id: name:mammad-hajili-dblpdabxjeda, dblp: "301/9430"}
+  - {id: name:mehmet-oguz-derin-dblpdaixhgei, dblp: "308/7648"}
+  - {id: name:metehan-oguz-dblpdiaxdfeh, dblp: "380/3547"}
+  - {id: name:muge-kural-dblpcefxefeh, dblp: "245/4547"}
+  - {id: name:patrick-lee-dblphbxbajh, dblp: "71/1097"}
+  - {id: name:pavel-braslavski-dblpfjxeebg, dblp: "59/4416"}
+  - {id: name:roman-yangarber-dblpfgxefic, dblp: "56/4582"}
+  - {id: name:sardana-ivanova-dblpcfbxdjjh, dblp: "251/3997"}
+  - {id: name:saziye-betul-ozates-dblpbiexiihb, dblp: "184/8871"}
+  - {id: name:umit-atlamaz-dblpdgdxeddb, dblp: "363/4331"}
+  - {id: name:umut-ozge-dblpbbgxadia, dblp: "116/0380"}
+  - {id: name:yavuz-faruk-bakman-dblpdefxcbfb, dblp: "345/2151"}
+  - {id: name:yusuf-ciftci-dblpdhfxbcif, dblp: "375/1285"}

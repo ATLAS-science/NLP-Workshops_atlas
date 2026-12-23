@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,1993,paper,Robust Bilingual Word Alignment for Machine Aided Translation,Ido Dagan; Kenneth Church; Willian Gale,,,vlc1993.txt
+1,1993,paper,Robust Text Processing in Automated Information Retrieval,Tomek Strzalkowski,,,vlc1993.txt
+1,1993,paper,Document Filtering using Semantic Information from a Machine Readable Dictionary,Elizabeth D. Liddy; Woojin Paik,,,vlc1993.txt
+1,1993,paper,Toward a Cross-Linguistic Tagset,Jan Cloeren,,,vlc1993.txt
+1,1993,paper,HMM-Based Part-of-Speech Tagging for Chinese Corpora,Chao-Huang Chang; Cheng-der Chen,,,vlc1993.txt
+1,1993,paper,"NPtool, a Detector of English Noun Phrases",Atro Voutilainen,,,vlc1993.txt
+1,1993,paper,Structural Ambiguity and Conceptual Relations,Philip Resnik; Marti A. Hearst,,,vlc1993.txt
+1,1993,paper,Text Recognition and Collocations and Domain Codes,T.G. Rose; L.J. Evett,,,vlc1993.txt
+1,1993,paper,Extraction of V-N-Collocations from Text Corpora: A Feasibility Study for German,Elisabeth Breidt,,,vlc1993.txt
+1,1993,paper,Computation of Word Associations Based on Co-occurrences of Words in Large Corpora,Manfred Wettler; Reinhard Rapp,,,vlc1993.txt
+1,1993,paper,Corpus-Based Adaptation Mechanisms for Chinese Homophone Disambiguation,Chao-Huang Chang,,,vlc1993.txt
+1,1993,paper,Example-Based Sense Tagging of Running Chinese Text,Xiang Tong; Chang-ning Huang; Cheng-ming Guo,,,vlc1993.txt
+1,1993,paper,Experience about Compound Dictionary on Computer Networks,Kyoji Umemura; Akihiro Umemura; Etsuko Suzuki,,,vlc1993.txt
+2,1995,paper,Unsupervised Learning of Disambiguation Rules for Part of Speech Tagging,Eric Brill,,,vlc1995.txt
+2,1995,paper,"Lexical Heads, Phrase Structure and the Induction of Grammar",Carl de Marcken,,,vlc1995.txt
+2,1995,paper,Prepositional Phrase Attachment through a Backed-off Model,Michael Collins; James Brooks,,,vlc1995.txt
+2,1995,paper,A Bayesian Hybrid Method for Context-sensitive Spelling Correction,Andrew Golding,,,vlc1995.txt
+2,1995,paper,Disambiguating Noun Groupings with Respect to Wordnet Senses,Philip Resnik,,,vlc1995.txt
+2,1995,paper,Trainable Coarse Bilingual Grammars for Parallel Text Bracketing,Dekai Wu,,,vlc1995.txt
+2,1995,paper,Text Chunking using Transformation-Based Learning,Lance Ramshaw; Mitchell P. Marcus,,,vlc1995.txt
+2,1995,paper,Beyond Word N-Grams,Fernando Pereira; Yoram Singer; Naftali Tishby,,,vlc1995.txt
+2,1995,paper,Automatic Construction of a Chinese Electronic Dictionary,Jing-Shin Chang; Yi-Chung Lin; Keh-Yih Su,,,vlc1995.txt
+2,1995,paper,Inverse Document Frequency (IDF): A Measure of Deviations from Poisson,Kenneth Church; William Gale,,,vlc1995.txt
+2,1995,paper,Automatic Suggestion of Significant Terms for a Predefined Topic,Joe Zhou; Pete Dapkus,,,vlc1995.txt
+2,1995,paper,Automatically Acquiring Conceptual Patterns without an Annotated Corpus,Ellen Riloff; Jay Shoen,,,vlc1995.txt
+2,1995,paper,Development of a Partially Bracketed Corpus with Part-of-Speech Information Only,Hsin-Hsi Chen; Yue-Shi Lee,,,vlc1995.txt
+2,1995,paper,Compiling Bilingual Lexicon Entries From a Non-Parallel English-Chinese Corpus,Pascale Fung,,,vlc1995.txt
+2,1995,paper,Automatic Evaluation and Uniform Filter Cascades for Inducing N-Best Translation Lexicons,I. Dan Melamed,,,vlc1995.txt
+2,1995,session,Organizers,,,,vlc1995.txt
+2,1995,talk,Organizing committee,David Yarowsky (organizer); Kenneth Church (organizer),Organizers,,vlc1995.txt
+3,1998,paper,Bayesian Stratified Sampling to Assess Corpus Utility,Judith Hochberg; Clint Scovel; Timothy Thomas; Sam Hall,,,vlc1998.txt
+3,1998,paper,Encoding Linguistic Corpora,Nancy Ide,,,vlc1998.txt
+3,1998,paper,Using a Probabilistic Translation Model for Cross-Language Information Retrieval,Jian-Yun Nie; Pierre Isabelle; George Foster,,,vlc1998.txt
+3,1998,paper,Using Suffix Arrays to Compute Term Frequency and Document Frequency for All Substrings in a Corpus,Mikio Yamamoto; Kenneth Church,,,vlc1998.txt
+3,1998,paper,Semantic Tagging using a Probabilistic Context Free Grammar,Michael Collins; Scott Miller,,,vlc1998.txt
+3,1998,paper,An Empirical Approach to Conceptual Case Frame Acquisition,Ellen Riloff; Mark Schmelzenbach,,,vlc1998.txt
+3,1998,paper,Semantic Lexicon Acquisition for Learning Natural Language Interfaces,Cynthia A. Thompson; Raymond J. Mooney,,,vlc1998.txt
+3,1998,paper,The Effect of Topological Structure on Hierarchical Text Categorization,Stephen D’Alessio; Keitha Murray; Robert Schiaffino; Aaron Kershenbaum,,,vlc1998.txt
+3,1998,paper,Refining the Automatic Identification of Conceptual Relations in Large-scale Corpora,Alex Collier; Mike Pacey; Antoinette Renouf,,,vlc1998.txt
+3,1998,paper,Generalized unknown morpheme guessing for hybrid POS tagging of Korean,Jeongwon Cha; Geunbae Lee; Jong-Hyeok Lee,,,vlc1998.txt
+3,1998,paper,Language Identification With Confidence Limits,David Elworthy,,,vlc1998.txt
+3,1998,paper,Aligning tagged bitexts,Raquel Martinez; Joseba Abaitua; Arantza Casillas,,,vlc1998.txt
+3,1998,paper,Towards Unsupervised Extraction of Verb Paradigms from Large Corpora,Cornelia H. Parkes; Alexander M. Malek; Mitchell P. Marcus,,,vlc1998.txt
+3,1998,paper,Can Subcategorisation Probabilities Help a Statistical Parser,John Carroll; Guido Minnen; Ted Briscoe,,,vlc1998.txt
+3,1998,paper,Edge-Based Best-First Chart Parsing,Eugene Charniak; Sharon Goldwater; Mark Johnson,,,vlc1998.txt
+3,1998,paper,What grammars tell us about corpora: the case of reduced relative clauses,Paola Merlo; Suzanne Stevenson,,,vlc1998.txt
+3,1998,paper,A Maximum-Entropy Partial Parser for Unrestricted Text,Wojciech Skut; Thorsten Brants,,,vlc1998.txt
+3,1998,paper,Exploiting Diverse Knowledge Sources via Maximum Entropy in Named Entity Recognition,Andrew Borthwick; John Sterling; Eugene Agichtein; Ralph Grishman,,,vlc1998.txt
+3,1998,paper,A Statistical Approach to Anaphora Resolution,Niyu Ge; John Hale; Eugene Charniak,,,vlc1998.txt
+3,1998,paper,A Decision Tree Method for Finding and Classifying Names in Japanese Texts,Satoshi Sekine; Ralph Grishman; Hiroyuki Shinnou,,,vlc1998.txt
+3,1998,paper,POS Tagging versus Classes in Language Modeling,Peter A. Heeman,,,vlc1998.txt
+3,1998,paper,Automatic Acquisition of Phrase Grammars for Stochastic Language Modeling,Giuseppe Riccardi; Srinivas Bangalore,,,vlc1998.txt
+3,1998,paper,Linear Segmentation and Segment Significance,Min-Yen Kan; Judith L. Klavans; Kathleen R. McKeown,,,vlc1998.txt
+3,1998,paper,Improving summarization through rhetorical parsing tuning,Daniel Marcu,,,vlc1998.txt
+3,1998,paper,Discourse Parsing: A Decision Tree Approach,Tadashi Nomoto; Yuji Matsumoto,,,vlc1998.txt
+3,1998,paper,Mapping Collocational Properties into Machine Learning Features,Janyce M. Wiebe; Kenneth J. McKeever; Rebecca F. Bruce,,,vlc1998.txt
+3,1998,session,Organizers,,,,vlc1998.txt
+3,1998,talk,Organizing committee,Eugene Charniak (organizer),Organizers,,vlc1998.txt

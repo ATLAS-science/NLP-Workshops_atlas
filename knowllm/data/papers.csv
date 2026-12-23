@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,PhonologyBench: Evaluating Phonological Skills of Large Language Models,Ashima Suvarna; Harshita Khandelwal; Nanyun Peng,,,knowllm2024.txt
+1,2024,paper,Is Your Large Language Model Knowledgeable or a Choices-Only Cheater?,Nishant Balepur; Rachel Rudinger,,,knowllm2024.txt
+1,2024,paper,Reassess Summary Factual Inconsistency Detection with Large Language Model,Jiuding Yang; Hui Liu; Weidong Guo; Zhuwei Rao; Yu Xu; Di Niu,,,knowllm2024.txt
+1,2024,paper,Beyond Text: Unveiling Multimodal Proficiency of Large Language Models with MultiAPI Benchmark,Xiao Liu; Jianfeng Lin; Jiawei Zhang,,,knowllm2024.txt
+1,2024,paper,Retrieval-Augmented Knowledge Integration into Language Models: A Survey,Yuxuan Chen; Daniel Röder; Justus-Jonas Erker; Leonhard Hennig; Philippe Thomas; Sebastian Möller; Roland Roller,,,knowllm2024.txt
+1,2024,paper,ClinicalRAG: Enhancing Clinical Decision Support through Heterogeneous Knowledge Retrieval,Yuxing Lu; Xukai Zhao; Jinzhuo Wang,,,knowllm2024.txt
+1,2024,paper,Modeling Uncertainty and Using Post-fusion as Fallback Improves Retrieval Augmented Generation with LLMs,Ye Liu; Rui Meng; Meghana Moorthy Bhat; Shafiq Joty; Caiming Xiong; Yingbo Zhou; Semih Yavuz,,,knowllm2024.txt
+1,2024,paper,AcKnowledge: Acquired Knowledge Representation by Small Language Model Without Pre-training,Sourav Das; Sanjay Chatterji; Imon Mukherjee,,,knowllm2024.txt
+1,2024,paper,Knowledge Acquisition through Continued Pretraining is Difficult: A Case Study on r/AskHistorians,Jan Hoffbauer; Sylwester Sawicki; Marc Ulrich; Tolga Buz; Konstantin Dobler; Moritz Schneider; Gerard De Melo,,,knowllm2024.txt
+1,2024,paper,Beyond Probabilities: Unveiling the Misalignment in Evaluating Large Language Models,Chenyang Lyu; Minghao Wu; Alham Aji,,,knowllm2024.txt
+1,2024,paper,PromptRE: Weakly-Supervised Document-Level Relation Extraction via Prompting-Based Data Programming,Chufan Gao; Xulin Fan; Jimeng Sun; Xuan Wang,,,knowllm2024.txt
+1,2024,paper,Patent Response System Optimised for Faithfulness: Procedural Knowledge Embodiment with Knowledge Graph and Retrieval Augmented Generation,Jung-Mei Chu; Hao-Cheng Lo; Jieh Hsiang; Chun-Chieh Cho,,,knowllm2024.txt
+1,2024,paper,Safe-Embed: Unveiling the Safety-Critical Knowledge of Sentence Encoders,Jinseok Kim; Jaewon Jung; Sangyeop Kim; Sohhyung Park; Sungzoon Cho,,,knowllm2024.txt
+1,2024,paper,Measuring the Inconsistency of Large Language Models in Preferential Ranking,Xiutian Zhao; Ke Wang; Wei Peng,,,knowllm2024.txt
+1,2024,paper,Retrieval-augmented generation in multilingual settings,Nadezhda Chirkova; David Rau; Hervé Déjean; Thibault Formal; Stéphane Clinchant; Vassilina Nikoulina,,,knowllm2024.txt
+1,2024,paper,"Retrieve, Generate, Evaluate: A Case Study for Medical Paraphrases Generation with Small Language Models",Ioana Buhnila; Aman Sinha; Mathieu Constant,,,knowllm2024.txt
+1,2024,session,Organizers,,,,knowllm2024.txt
+1,2024,talk,Organizing committee,Sha Li (organizer); Manling Li (organizer); Michael JQ Zhang (organizer); Eunsol Choi (organizer); Mor Geva (organizer); Peter Hase (organizer); Heng Ji (organizer),Organizers,,knowllm2024.txt
+2,2025,paper,Temporal Information Retrieval via Time-Specifier Model Merging,SeungYoon Han; Taeho Hwang; Sukmin Cho; Soyeong Jeong; Hoyun Song; Huije Lee; Jong C. Park,,,knowllm2025.txt
+2,2025,paper,EdTec-ItemGen: Enhancing Retrieval-Augmented Item Generation Through Key Point Extraction,Alonso Palomino; David Buschhüter; Roland Roller; Niels Pinkwart; Benjamin Paassen,,,knowllm2025.txt
+2,2025,paper,Teaching Large Language Models to Express Knowledge Boundary from Their Own Signals,Lida Chen; Zujie Liang; Xintao Wang; Jiaqing Liang; Yanghua Xiao; Feng Wei; Jinglei Chen; Zhenghong Hao; Bing Han; Wei Wang,,,knowllm2025.txt
+2,2025,paper,Knowledge-Grounded Detection of Cryptocurrency Scams with Retrieval-Augmented LMs,Zichao Li,,,knowllm2025.txt
+2,2025,paper,Stress-Testing Multimodal Foundation Models for Crystallographic Reasoning,Can Polat; Hasan Kurban; Erchin Serpedin; Mustafa Kurban,,,knowllm2025.txt
+2,2025,paper,MLAN: Language-Based Instruction Tuning Preserves and Transfers Knowledge in Multimodal Language Models,Jianhong Tu; Zhuohao Ni; Nicholas Crispino; Zihao Yu; Michael Bendersky; Beliz Gunel; Ruoxi Jia; Xin Liu; Lingjuan Lyu; Dawn Song; Chenguang Wang,,,knowllm2025.txt
+2,2025,paper,ToolReAGt: Tool Retrieval for LLM-based Complex Task Solution via Retrieval Augmented Generation,Norbert Braunschweiler; Rama Doddipatla; Tudor-catalin Zorila,,,knowllm2025.txt
+2,2025,paper,Can LLMs Recognize Their Own Analogical Hallucinations? Evaluating Uncertainty Estimation for Analogical Reasoning,Zheng Chen; Zhaoxin Feng; Jianfei Ma; Jiexi Xu; Bo Li,,,knowllm2025.txt
+2,2025,paper,Meetalk: Retrieval-Augmented and Adaptively Personalized Meeting Summarization with Knowledge Learning from User Corrections,Zheng Chen; Jiang Futian; Yue Deng; Changyang He; Bo Li,,,knowllm2025.txt
+2,2025,paper,"Theorem-of-Thought: A Multi-Agent Framework for Abductive, Deductive, and Inductive Reasoning in Language Models",Samir Abdaljalil; Hasan Kurban; Khalid Qaraqe; Erchin Serpedin,,,knowllm2025.txt
+2,2025,paper,Reasoning or Memorization? Investigating LLMs’ Capability in Restoring Chinese Internet Homophones,Jianfei Ma; Zhaoxin Feng; Huacheng Song; Emmanuele Chersoni; Zheng Chen,,,knowllm2025.txt
+2,2025,paper,Superfluous Instruction: Vulnerabilities Stemming from Task-Specific Superficial Expressions in Instruction Templates,Toma Suzuki; Yusuke Sakai; Justin Vasselli; Hidetaka Kamigaito; Taro Watanabe,,,knowllm2025.txt
+2,2025,session,Organizers,,,,knowllm2025.txt
+2,2025,talk,Organizing committee,Yuji Zhang (organizer); Canyu Chen (organizer); Sha Li (organizer); Mor Geva (organizer); Chi Han (organizer); Xiaozhi Wang (organizer); Shangbin Feng (organizer); Silin Gao (organizer); Isabelle Augenstein (organizer); Mohit Bansal (organizer); Manling Li (organizer); Heng Ji (organizer),Organizers,,knowllm2025.txt
+3,2026,paper,Annotation Frameworks Shape Model Knowledge: Safety Alignment in Large Language Models,Wajdi Zaghouani,,,knowllm2026.txt
+3,2026,paper,Blind Single-Layer Activation Edits Show a Break/Fix Asymmetry in Factual Recall,Zacharie Bugaud,,,knowllm2026.txt
+3,2026,paper,What Does Alignment Cost? The Structural Brittleness of Chain-of-Thought Reasoning,Joanna Hao; Shanduojiao Jiang; Sai Asish Nakka,,,knowllm2026.txt
+3,2026,paper,bLLeQA: Benchmarking LLMs for Grounded Legal Question-Answering in French and Dutch,Nikolay Banar; Ehsan Lotfi; Jens Van Nooten; Marija Kliocaite; Walter Daelemans,,,knowllm2026.txt
+3,2026,paper,VLA-Forget: Vision-Language-Action Unlearning for Embodied Foundation Models,Ravi Ranjan; Agoritsa Polyzou,,,knowllm2026.txt
+3,2026,paper,Overcoming the Impedance Mismatch: A Theoretical Roadmap for Fusing Foundation Models and Knowledge Graphs,Sahil Rajesh Dhayalkar,,,knowllm2026.txt
+3,2026,paper,LLM-MemCluster: Empowering Large Language Models with Dynamic Memory for Text Clustering,Yuanjie Zhu; Liangwei Yang; Ke Xu; Weizhi Zhang; Zihe Song; Jindong Wang; Philip S. Yu,,,knowllm2026.txt
+3,2026,paper,Test-Time Training for Zero-Resource Dense Retrieval Reranking,Shiyan Liu; Yichen Li,,,knowllm2026.txt
+3,2026,paper,Multimodal Generative Engine Optimization: Rank Manipulation for Vision–Language Model Rankers,Yixuan Du; Chenxiao Yu; Haoyan Xu; Ziyi Wang; Yue Zhao; Xiyang Hu,,,knowllm2026.txt
+3,2026,paper,Beyond Retrieval: Bi-Temporal State Arbitration for Longitudinal Healthcare Agents,Jianing Zhao; Xiaoquan Zhi; Xinqiang Yu,,,knowllm2026.txt
+3,2026,paper,RSCE: Training-Free Residual Stream Encoding for Persistent Context Amortization,Adam Kamel; Eric Xu,,,knowllm2026.txt
+3,2026,paper,Tricking Open-World Object Recognition Models: Uncertainty in Out-of-Distribution Detection,Wout Teillers; Matias Valdenegro-Toro,,,knowllm2026.txt
+3,2026,paper,Knowledge Localization and Editability in Small Language Models: A Multi-Stage Experimental Study,Pranamya Nilesh Deshpande; Aiswarya Konavoor; Sreedath Panat,,,knowllm2026.txt
+3,2026,paper,One Retrieval to Cover Them All: Co-occurrence-Aware Knowledge Base Reorganization for Session-Level RAG,Shivam Ratnakar; Yixuan Zhu; Cecilia Cheng; Chaya Vijayakumar,,,knowllm2026.txt
+3,2026,session,Organizers,,,,knowllm2026.txt
+3,2026,talk,Organizing committee,Canyu Chen (organizer); Yuji Zhang (organizer); Zoey Sha Li (organizer); Zihan Wang (organizer); Qineng Wang (organizer); Jinyan Su (organizer); Priyanka Kargupta (organizer); Sara Vera Marjanović (organizer); Jeff Z. Pan (organizer); Mohit Bansal (organizer); Isabelle Augenstein (organizer); Jiawei Han (organizer); Heng Ji (organizer); Manling Li (organizer),Organizers,,knowllm2026.txt

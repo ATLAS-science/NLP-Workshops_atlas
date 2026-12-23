@@ -1,0 +1,36 @@
+# LAW 2007, held with ACL 2007
+# source: https://aclanthology.org/volumes/W07-15/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+GrAF: A Graph-based Format for Linguistic Annotations | Nancy Ide {Nancy Ide Dblpixnancyide}; Keith Suderman {Keith Suderman Dblpddxibfh}
+Efficient Annotation with the Jena ANnotation Environment (JANE) | Katrin Tomanek {Katrin Tomanek Dblphdxhagd}; Joachim Wermter {Joachim Wermter Dblpfexefee}; Udo Hahn {Udo Hahn Dblphxudohahn}
+Mining Syntactically Annotated Corpora with XQuery | Gosse Bouma {Gosse Bouma Dblpbxgossebouma}; Geert Kloosterman {Geert Kloosterman Dblpiexhadc}
+Assocating Facial Displays with Syntactic Constituents for Generation | Mary Ellen Foster {Mary Ellen Foster Dblpdjxebei}
+An Annotation Type System for a Data-Driven NLP Pipeline | Udo Hahn {Udo Hahn Dblphxudohahn}; Ekaterina Buyko {Ekaterina Buyko Dblphcxibfi}; Katrin Tomanek {Katrin Tomanek Dblphdxhagd}; Scott Piao {Scott Piao Dblpchxfae}; John McNaught {John McNaught Dblpaexgace}; Yoshimasa Tsuruoka {Yoshimasa Tsuruoka Dblpbixdhih}; Sophia Ananiadou {Sophia Ananiadou Dblpehxebec}
+Discontinuity Revisited: An Improved Conversion to Context-Free Representations | Adriane Boyd {Adriane Boyd Dblpedxibfi}
+Usage of XSL Stylesheets for the Annotation of the Sámi Language Corpora | Saara Huhmarniemi {Saara Huhmarniemi Dblpcbcxifjh}; Sjur N. Moshagen {Sjur N. Moshagen Dblpcdxcaje}; Trond Trosterud {Trond Trosterud Dblpbgxdeig}
+Criteria for the Manual Grouping of Verb Senses | Cecily Jill Duffield {Cecily Jill Duffield Dblpcbdxafbg}; Jena D. Hwang {Jena D. Hwang Dblpidxbajaf}; Susan Windisch Brown {Susan Windisch Brown Dblpegxibfg}; Dmitriy Dligach {Dmitriy Dligach Dblpidxdeeb}; Sarah E. Vieweg {Sarah E. Vieweg Dblpecxghda}; Jenny Davis {Jenny Davis Dblpcbdxafid}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+Semi-Automated Named Entity Annotation | Kuzman Ganchev {Kuzman Ganchev Dblpedxfddj}; Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}; Mark Mandel {Mark Mandel Dblpdhxhbge}; Steven Carroll {Steven Carroll Dblpdexfh}; Peter White {Peter White Dblpcfxfaad}
+Querying Multimodal Annotation: A Concordancer for GeM | Martin Thomas {Martin Thomas Dblpfdxbjgi}
+Annotating Chinese Collocations with Multi Information | Ruifeng Xu {Ruifeng Xu Dblpjdxfeahyb}; Qin Lu {Qin Lu Dblpcjxhggyb}; Kam-Fai Wong {Kam-Fai Wong Dblpwxkamfaiwong}; Wenjie Li {Wenjie Li Dblpddxdjjjyc}
+Computing Translation Units and Quantifying Parallelism in Parallel Dependency Treebanks | Matthias Buch-Kromann {Matthias Buch-Kromann Dblpcafxhgjb}
+Adding Semantic Role Annotation to a Corpus of Written Dutch | Paola Monachesi {Paola Monachesi Dblpdhxejaa}; Gerwert Stevens {Gerwert Stevens Dblpcbdxahje}; Jantine Trapman {Jantine Trapman Dblpifxceie}
+A Search Tool for Parallel Treebanks | Martin Volk {Martin Volk Dblpdixgegf}; Joakim Lundborg {Joakim Lundborg Dblpbfexgcdd}; Maël Mettler {Maël Mettler Dblpcbdxahgj}
+Annotating Expressions of Appraisal in English | Jonathon Read {Jonathon Read Dblpjhxbfa}; David Hope {David Hope Dblpcbdxahei}; John Carroll {John Carroll Dblpcxjohnacarroll}
+Active Learning for Part-of-Speech Tagging: Accelerating Corpus Annotation | Eric Ringger {Eric Ringger Dblpbjxfggg}; Peter McClanahan {Peter McClanahan Dblpgdxibff}; Robbie Haertel {Robbie Haertel Dblpicxibfe}; George Busby {George Busby Dblpcexjabd}; Marc Carmen {Marc Carmen Dblpbdxibfh}; James Carroll {James Carroll Dblpeaxhje}; Kevin Seppi {Kevin Seppi Dblpddxbiif}; Deryle Lonsdale {Deryle Lonsdale Dblpffxdhgd}
+Combining Independent Syntactic and Semantic Annotation Schemes | Marc Verhagen {Marc Verhagen Dblpabxggdf}; Amber Stubbs {Amber Stubbs Dblpcdxjhha}; James Pustejovsky {James Pustejovsky Dblphfxfde}
+XARA: An XML- and Rule-based Semantic Role Labeler | Gerwert Stevens {Gerwert Stevens Dblpcbdxahje}
+ITU Treebank Annotation Tool | Gülşen Eryiǧit {Gülşen Eryiǧit Dblpfhxbjca}
+Two Tools for Creating and Visualizing Sub-sentential Alignments of Parallel Text | Ulrich Germann {Ulrich Germann Dblphixecj}
+Building Chinese Sense Annotated Corpus with the Help of Software Tools | Yunfang Wu {Yunfang Wu Dblpidxdegd}; Peng Jin {Peng Jin Dblpidxgbfb}; Tao Guo {Tao Guo Dblpedxfg}; Shiwen Yu {Shiwen Yu Dblpbbxgfc}
+Annotating a Japanese Text Corpus with Predicate-Argument and Coreference Relations | Ryu Iida {Ryu Iida Dblpcgxfgfc}; Mamoru Komachi {Mamoru Komachi Dblpiixcedd}; Kentaro Inui {Kentaro Inui Dblpjaxddbf}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Web-based Annotation of Anaphoric Relations and Lexical Chains | Maik Stührenberg {Maik Stührenberg Dblpbjxfhac}; Daniela Goecke {Daniela Goecke Dblpeaxcbha}; Nils Diewald {Nils Diewald Dblpadxigef}; Alexander Mehler {Alexander Mehler Dblpmxalexandermehler}; Irene Cramer {Irene Cramer Dblpcbxeehf}
+Standoff Coordination for Multi-Tool Annotation in a Dialogue Corpus | Kepa Joseba Rodríguez {Kepa Joseba Rodríguez Dblpcdxceca}; Stefanie Dipper {Stefanie Dipper Dblphexchhj}; Michael Götze {Michael Götze Dblpihxicf}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}; Giuseppe Riccardi {Giuseppe Riccardi Dblpchxbdbd}; Christian Raymond {Christian Raymond Dblpigxfbfa}; Joanna Rabiega-Wiśniewska {Joanna Rabiega-Wiśniewska Dblpbcxhcgb}
+PoCoS - Potsdam Coreference Scheme | Olga Krasavina {Olga Krasavina Dblpbhgxccbd}; Christian Chiarcos {Christian Chiarcos Dblpjaxgabj}
+Multiple-step Treebank Conversion: From Dependency to Penn Format | Cristina Bosco {Cristina Bosco Dblpchxdgjh}
+Experiments with an Annotation Scheme for a Knowledge-rich Noun Phrase Interpretation System | Roxana Girju {Roxana Girju Dblphgxbagd}
+IGT-XML: An XML Format for Interlinearized Glossed Text | Alexis Palmer {Alexis Palmer Dblpbhxbeje}; Katrin Erk {Katrin Erk Dblpcdxffg}
+Shared Corpora Working Group Report | Adam Meyers {Adam Meyers Dblpjexhfba}; Nancy Ide {Nancy Ide Dblpixnancyide}; Ludovic Denoyer {Ludovic Denoyer Dblpfexfffb}; Yusuke Shinyama {Yusuke Shinyama Dblpchxcbfj}
+@session Talks and panels |
+@panel Panel Session: Discourse Annotation | Manfred Stede {Manfred Stede Dblpdaxfgff}; Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}; Eva Hajičová {Eva Hajičová Dblpgexdfed}; Brian Reese {Brian Reese Dblphgxdhib}; Simone Teufel {Simone Teufel Dblpgbxgece}; Bonnie Webber {Bonnie Webber Dblpjfxehdd}; Theresa Wilson {Theresa Wilson Dblpihxggdi}
+@session Organizers |
+@talk Organizing committee | Branimir Boguraev {Branimir Boguraev Dblpagxcibd} [organizer]; Nancy Ide {Nancy Ide Dblpixnancyide} [organizer]; Adam Meyers {Adam Meyers Dblpjexhfba} [organizer]; Shigeko Nariyama {Shigeko Nariyama Dblpefxgfde} [organizer]; Manfred Stede {Manfred Stede Dblpdaxfgff} [organizer]; Janyce Wiebe {Janyce Wiebe Dblpbgxeaab} [organizer]; Graham Wilcock {Graham Wilcock Dblpgaxcjgj} [organizer]

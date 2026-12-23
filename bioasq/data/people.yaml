@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adrian-carruana-dblpcbjxhcah, dblp: "219/7207"}
+  - {id: name:alexander-ernst-dblpbhcxhbhf, dblp: "172/7175"}
+  - {id: name:anastasia-krithara-dblpdcxgdfe, dblp: "32/6354"}
+  - {id: name:anastasios-nentidis-dblpcaexhcdh, dblp: "204/7237"}
+  - {id: name:cindy-perscheid-dblpbhexafcg, dblp: "174/0526"}
+  - {id: name:daniel-dummer-dblpbhjxicfd, dblp: "179/8253"}
+  - {id: name:dimitris-dimitriadis-dblpibxjcjf, dblp: "81/9295"}
+  - {id: name:dina-demner-fushman-dblpfjxcacj, dblp: "59/2029"}
+  - {id: name:eirini-papagiannopoulou-dblpbgcxhdag, dblp: "162/7306"}
+  - {id: name:eric-nyberg-dblpafxfjf, dblp: "05/595"}
+  - {id: name:frederik-schulze-dblpbhjxicaj, dblp: "179/8209"}
+  - {id: name:george-paliouras-dblpffxcadj, dblp: "55/2039"}
+  - {id: name:grigorios-tsoumakas-dblpdixgcfd, dblp: "38/6253"}
+  - {id: name:harksoo-kim-dblphfxchje, dblp: "75/2794"}
+  - {id: name:hyeon-gu-lee-dblpbicxjhda, dblp: "182/9730"}
+  - {id: name:ilya-zavorin-dblpjexechf, dblp: "94/4275"}
+  - {id: name:ioannis-a-kakadiaris-dblpcjxbaii, dblp: "29/1088"}
+  - {id: name:ioannis-vlahavas-dblpvxioannispvlahavas, dblp: "v/IoannisPVlahavas"}
+  - {id: name:isabel-segura-bedmar-dblphfxcejh, dblp: "75/2497"}
+  - {id: name:james-mork-dblphixdjci, dblp: "78/3928"}
+  - {id: name:juae-kim-dblpcccxjhgh, dblp: "222/9767"}
+  - {id: name:jung-kyu-choi-dblpbhaxjfaj, dblp: "170/9509"}
+  - {id: name:jungyun-seo-dblphaxejfi, dblp: "70/4958"}
+  - {id: name:manos-laliotis-dblpbdixaehf, dblp: "138/0475"}
+  - {id: name:mariana-neves-dblpjjxcghe, dblp: "99/2674"}
+  - {id: name:minkyoung-kim-dblpagxhbac, dblp: "06/7102"}
+  - {id: name:nikos-markantonatos-dblpbdixaehd, dblp: "138/0473"}
+  - {id: name:paloma-martinez-dblpmxpalomamartinez, dblp: "m/PalomaMartinez"}
+  - {id: name:pedro-flemming-dblpbgixdbfb, dblp: "168/3151"}
+  - {id: name:ricarda-schuler-dblpbddxgiff, dblp: "133/6855"}
+  - {id: name:sunjae-kwon-dblpcahxjjhg, dblp: "207/9976"}
+  - {id: name:yi-reun-kim-dblpdcgxcdce, dblp: "326/2324"}
+  - {id: name:zi-yang-dblpefxdbia, dblp: "45/3180"}

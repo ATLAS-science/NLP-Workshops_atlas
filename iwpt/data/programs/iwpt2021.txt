@@ -1,0 +1,29 @@
+# IWPT 2021, held with ACL 2021
+# source: https://aclanthology.org/volumes/2021.iwpt-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Generic Oracles for Structured Prediction | Christoph Teichmann {Christoph Teichmann Dblpbggxbhdi}; Antoine Venant {Antoine Venant Dblpbeixccfg}
+Proof Net Structure for Neural Lambek Categorial Parsing | Aditya Bhargava {Aditya Bhargava Dblpajxibfj}; Gerald Penn {Gerald Penn Dblpdhxbfdb}
+The Reading Machine: A Versatile Framework for Studying Incremental Parsing Strategies | Franck Dary {Franck Dary Dblpcecxecgg}; Alexis Nasr {Alexis Nasr Dblpfexdecb}
+Semi-Automatic Construction of Text-to-SQL Data for Domain Transfer | Tianyi Li {Tianyi Li Dblpifxbbbfe}; Sujian Li {Sujian Li Dblpafxecii}; Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+Levi Graph AMR Parser using Heterogeneous Attention | Han He {Han He Dblpbgexedje}; Jinho D. Choi {Jinho D. Choi Dblpbhxibfg}
+Translate, then Parse! A Strong Baseline for Cross-Lingual AMR Parsing | Sarah Uhrig {Sarah Uhrig Dblpcjexgaid}; Yoalli Garcia {Yoalli Garcia Dblpcjexgahi}; Juri Opitz {Juri Opitz Dblpbifxfgbg}; Anette Frank {Anette Frank Dblpicxgfhc}
+Great Service! Fine-grained Parsing of Implicit Arguments | Ruixiang Cui {Ruixiang Cui Dblpcggxbeed}; Daniel Hershcovich {Daniel Hershcovich Dblpbefxjdce}
+A Falta de Pan, Buenas Son Tortas: The Efficacy of Predicted UPOS Tags for Low Resource UD Parsing | Mark Anderson {Mark Anderson Dblpjjxggjcyf}; Mathieu Dehouck {Mathieu Dehouck Dblpcaexbddj}; Carlos Gómez-Rodríguez {Carlos Gómez-Rodríguez Dblpjfxddbj}
+Multilingual Dependency Parsing for Low-Resource African Languages: Case Studies on Bambara, Wolof, and Yoruba | Cheikh M. Bamba Dione {Cheikh M. Bamba Dione Dblpggxibfg}
+Bidirectional Domain Adaptation Using Weighted Multi-Task Learning | Daniel Dakota {Daniel Dakota Dblpbigxhbih}; Zeeshan Ali Sayyed {Zeeshan Ali Sayyed Dblpcbbxjhhg}; Sandra Kübler {Sandra Kübler Dblpbaxbgeb}
+Strength in Numbers: Averaging and Clustering Effects in Mixture of Experts for Graph-Based Dependency Parsing | Xudong Zhang {Xudong Zhang Dblpfixgcaf}; Joseph Le Roux {Joseph Le Roux Dblpcfxfjjd}; Thierry Charnois {Thierry Charnois Dblpcjxcggf}
+A Modest Pareto Optimisation Analysis of Dependency Parsers in 2021 | Mark Anderson {Mark Anderson Dblpjjxggjcyf}; Carlos Gómez-Rodríguez {Carlos Gómez-Rodríguez Dblpjfxddbj}
+Applying Occam’s Razor to Transformer-Based Dependency Parsing: What Works, What Doesn’t, and What is Really Necessary | Stefan Grünewald {Stefan Grünewald Dblpgcxghh}; Annemarie Friedrich {Annemarie Friedrich Dblpbcgxihef}; Jonas Kuhn {Jonas Kuhn Dblpdcxechb}
+Incorporating Compositionality and Morphology into End-to-End Models | Emily Pitler {Emily Pitler Dblpbgxbeid}
+From Raw Text to Enhanced Universal Dependencies: The Parsing Shared Task at IWPT 2021 | Gosse Bouma {Gosse Bouma Dblpbxgossebouma}; Djamé Seddah {Djamé Seddah Dblpbjxbegh}; Daniel Zeman {Daniel Zeman Dblpzxdanielzeman}
+COMBO: A New Module for EUD Parsing | Mateusz Klimaszewski {Mateusz Klimaszewski Dblpcecxehfb}; Alina Wróblewska {Alina Wróblewska Dblpgbxbafdh}
+Splitting EUD Graphs into Trees: A Quick and Clatty Approach | Mark Anderson {Mark Anderson Dblpjjxggjcyf}; Carlos Gómez-Rodríguez {Carlos Gómez-Rodríguez Dblpjfxddbj}
+Graph Rewriting for Enhanced Universal Dependencies | Bruno Guillaume {Bruno Guillaume Dblpggxdhc}; Guy Perrier {Guy Perrier Dblphaxdhjh}
+Biaffine Dependency and Semantic Graph Parsing for EnhancedUniversal Dependencies | Giuseppe Attardi {Giuseppe Attardi Dblpaxgattardi}; Daniele Sartiano {Daniele Sartiano Dblpbfaxfcgd}; Maria Simi {Maria Simi Dblpiixebfa}
+Enhanced Universal Dependency Parsing with Automated Concatenation of Embeddings | Xinyu Wang {Xinyu Wang Dblpgixbchhybd}; Zixia Jia {Zixia Jia Dblpcfhxbhce}; Yong Jiang {Yong Jiang Dblphexbffcyf}; Kewei Tu {Kewei Tu Dblpccxjbi}
+RobertNLP at the IWPT 2021 Shared Task: Simple Enhanced UD Parsing for 17 Languages | Stefan Grünewald {Stefan Grünewald Dblpgcxghh}; Frederik Tobias Oertel {Frederik Tobias Oertel Dblpedfxgbhb}; Annemarie Friedrich {Annemarie Friedrich Dblpbcgxihef}
+The DCU-EPFL Enhanced Dependency Parser at the IWPT 2021 Shared Task | James Barry {James Barry Dblphcxjg}; Alireza Mohammadshahi {Alireza Mohammadshahi Dblpcfaxcjjj}; Joachim Wagner {Joachim Wagner Dblpiaxfjbfyb}; Jennifer Foster {Jennifer Foster Dblpbexdaab}; James Henderson {James Henderson Dblphxjameshenderson}
+TGIF: Tree-Graph Integrated-Format Parser for Enhanced UD with Two-Stage Generic- to Individual-Language Finetuning | Tianze Shi {Tianze Shi Dblpbfexgffa}; Lillian Lee {Lillian Lee Dblplxlillianlee}
+End-to-end mBERT based Seq2seq Enhanced Dependency Parser with Linguistic Typology knowledge | Chinmay Choudhary {Chinmay Choudhary Dblpcbixibfj}; Colm O’riordan {Colm O’riordan Dblpdhxgibc}
+@session Organizers |
+@talk Organizing committee | Stephan Oepen {Stephan Oepen Dblpdgxfehh} [organizer]; Kenji Sagae {Kenji Sagae Dblpbixbeb} [organizer]; Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg} [organizer]; Gosse Bouma {Gosse Bouma Dblpbxgossebouma} [organizer]; Djamé Seddah {Djamé Seddah Dblpbjxbegh} [organizer]; Daniel Zeman {Daniel Zeman Dblpzxdanielzeman} [organizer]

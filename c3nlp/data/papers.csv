@@ -1,0 +1,30 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,CDEval: A Benchmark for Measuring the Cultural Dimensions of Large Language Models,Yuhang Wang; Yanxu Zhu; Chao Kong; Shuyu Wei; Xiaoyuan Yi; Xing Xie; Jitao Sang,,,c3nlp2024.txt
+1,2024,paper,"Conformity, Confabulation, and Impersonation: Persona Inconstancy in Multi-Agent LLM Collaboration",Razan Baltaji; Babak Hemmatian; Lav Varshney,,,c3nlp2024.txt
+1,2024,paper,Synchronizing Approach in Designing Annotation Guidelines for Multilingual Datasets: A COVID-19 Case Study Using English and Japanese Tweets,Kiki Ferawati; Wan Jou She; Shoko Wakamiya; Eiji Aramaki,,,c3nlp2024.txt
+1,2024,paper,CRAFT: Extracting and Tuning Cultural Instructions from the Wild,Bin Wang; Geyu Lin; Zhengyuan Liu; Chengwei Wei; Nancy Chen,,,c3nlp2024.txt
+1,2024,paper,Does Cross-Cultural Alignment Change the Commonsense Morality of Language Models?,Yuu Jinnai,,,c3nlp2024.txt
+1,2024,paper,Do Multilingual Large Language Models Mitigate Stereotype Bias?,Shangrui Nie; Michael Fromm; Charles Welch; Rebekka Görge; Akbar Karimi; Joan Plepi; Nazia Mowmita; Nicolas Flores-Herr; Mehdi Ali; Lucie Flek,,,c3nlp2024.txt
+1,2024,paper,Sociocultural Considerations in Monitoring Anti-LGBTQ+ Content on Social Media,Sidney Wong,,,c3nlp2024.txt
+1,2024,paper,Are Generative Language Models Multicultural? A Study on Hausa Culture and Emotions using ChatGPT,Ibrahim Ahmad; Shiran Dudy; Resmi Ramachandranpillai; Kenneth Church,,,c3nlp2024.txt
+1,2024,paper,Computational Language Documentation: Designing a Modular Annotation and Data Management Tool for Cross-cultural Applicability,Alexandra O’Neil; Daniel Swanson; Shobhana Chelliah,,,c3nlp2024.txt
+1,2024,session,Organizers,,,,c3nlp2024.txt
+1,2024,talk,Organizing committee,Vinodkumar Prabhakaran (organizer); Sunipa Dev (organizer); Luciana Benotti (organizer); Daniel Hershcovich (organizer); Laura Cabello (organizer); Yong Cao (organizer); Ife Adebara (organizer); Li Zhou (organizer),Organizers,,c3nlp2024.txt
+2,2026,paper,Annotation as Cultural Interpretation: Rethinking Data Labeling in NLP,Wajdi Zaghouani,,,c3nlp2026.txt
+2,2026,paper,"Somatic in the East, Psychological in the West?: A Clinically-Grounded Evaluation of Cross-Cultural Depression Symptoms in LLMs",Shintaro Sakai; Jisun An; Migyeong Kang; Haewoon Kwak,,,c3nlp2026.txt
+2,2026,paper,Modeling Cultural and Subcultural Variation in Code-Switched Discourse with Topic Annotation,Nemika Tyagi; Nelvin Licona-Guevara; Olga Kellert,,,c3nlp2026.txt
+2,2026,paper,GCCLA: Graph-Conditioned Cross-Lingual Adaptation of Large Language Models Under Extreme Data Scarcity (A Case Study in Tigrigna),Hagos Gebremedhin Gebremeskel; Chong Feng; Asefa Mebrahtu Abera,,,c3nlp2026.txt
+2,2026,paper,"LLM-Adapted Colombian Spanish Lexicography: Proficiency Control, Hallucination, and Cultural Distortion",Johnatan E. Bonilla,,,c3nlp2026.txt
+2,2026,paper,Soft Prompts for Adapting LLMs to Cultural Commonsense Knowledge,Gabrielle Le Bellier; Marine Carpuat; Benoît Sagot; Chloé Clavel,,,c3nlp2026.txt
+2,2026,paper,The Mirage of Diversity: Unmasking the Cultural Vocabulary Ceiling in LLMs,Soumedhik Bharati; Subhrajit Mukherjee; Shibam Mandal,,,c3nlp2026.txt
+2,2026,paper,The American Palimpsest: Quantifying South Asian English Dialect Erasure in LLMs,Soumedhik Bharati; Shibam Mandal; Swarup Kr Ghosh; Sayani Mondal,,,c3nlp2026.txt
+2,2026,paper,Toward Culturally Grounded Natural Language Processing,Sina Bagheri Nezhad,,,c3nlp2026.txt
+2,2026,paper,"TabletCraft: Bridging a 4,000-Year Cultural Gap with Bidirectional Akkadian NMT and Cuneiform Rendering",Zhaohui Geoffrey Wang,,,c3nlp2026.txt
+2,2026,paper,Lost in Translation? How Language Shapes Responsibility Attribution in Large Language Models,Pavithra P M Nair; Gilad Gressel; Krishnashree Achuthan,,,c3nlp2026.txt
+2,2026,paper,Ontology-oriented lexico-semantic modeling and neural classification of Chinese chéngyǔ: A culture-aware NLP approach,Lian Chen,,,c3nlp2026.txt
+2,2026,paper,"""Sorry, Can’t Help You"": How Large Language Models Judge Failures to Help Across Languages",Pavithra P M Nair; Gilad Gressel; Krishnashree Achuthan,,,c3nlp2026.txt
+2,2026,paper,Does Reasoning Kill the Joke? Long-Context Humor Understanding in Hindi,Kaveri Anuranjana; Navya Shrivastava; Atharv Johar; Rishabh Sabharwal; Gautam Ranka; Aryan Lunawat; Punit Rathore; Radhika Mamidi,,,c3nlp2026.txt
+2,2026,paper,One Style Fits All? Cultural Values Embedded in Conversational AI via a People-Pleasing Lens,Yi-Jun Chen; I-Tsen Hsieh; Li-Wun Chang,,,c3nlp2026.txt
+2,2026,paper,Beyond Monolithic Culture: Evaluating Understandability of Online Text Across Cultural Dimensions,Saurabh Kumar Pandey; Harshit Gupta; Sougata Saha; Monojit Choudhury,,,c3nlp2026.txt
+2,2026,session,Organizers,,,,c3nlp2026.txt
+2,2026,talk,Organizing committee,Vinodkumar Prabhakaran (organizer); Sunipa Dev (organizer); Luciana Benotti (organizer); Daniel Hershcovich (organizer); Yong Cao (organizer); Li Zhou (organizer); Bolei Ma (organizer); Ife Adebara (organizer),Organizers,,c3nlp2026.txt

@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,On Isotropy Calibration of Transformer Models,Yue Ding; Karolis Martinkus; Damian Pascual; Simon Clematide; Roger Wattenhofer,,,insightsnlp2022.txt
+1,2022,paper,Do Dependency Relations Help in the Task of Stance Detection?,Alessandra Teresa Cignarella; Cristina Bosco; Paolo Rosso,,,insightsnlp2022.txt
+1,2022,paper,Evaluating the Practical Utility of Confidence-score based Techniques for Unsupervised Open-world Classification,Sopan Khosla; Rashmi Gangadharaiah,,,insightsnlp2022.txt
+1,2022,paper,Extending the Scope of Out-of-Domain: Examining QA models in multiple subdomains,Chenyang Lyu; Jennifer Foster; Yvette Graham,,,insightsnlp2022.txt
+1,2022,paper,What Do You Get When You Cross Beam Search with Nucleus Sampling?,Uri Shaham; Omer Levy,,,insightsnlp2022.txt
+1,2022,paper,How Much Do Modifications to Transformer Language Models Affect Their Ability to Learn Linguistic Knowledge?,Simeng Sun; Brian Dillon; Mohit Iyyer,,,insightsnlp2022.txt
+1,2022,paper,Cross-lingual Inflection as a Data Augmentation Method for Parsing,Alberto Muñoz-Ortiz; Carlos Gómez-Rodríguez; David Vilares,,,insightsnlp2022.txt
+1,2022,paper,Is BERT Robust to Label Noise? A Study on Learning with Noisy Labels in Text Classification,Dawei Zhu; Michael A. Hedderich; Fangzhou Zhai; David Ifeoluwa Adelani; Dietrich Klakow,,,insightsnlp2022.txt
+1,2022,paper,Ancestor-to-Creole Transfer is Not a Walk in the Park,Heather Lent; Emanuele Bugliarello; Anders Søgaard,,,insightsnlp2022.txt
+1,2022,paper,What GPT Knows About Who is Who,Xiaohan Yang; Eduardo Peynetti; Vasco Meerman; Chris Tanner,,,insightsnlp2022.txt
+1,2022,paper,Evaluating Biomedical Word Embeddings for Vocabulary Alignment at Scale in the UMLS Metathesaurus Using Siamese Networks,Goonmeet Bajaj; Vinh Nguyen; Thilini Wijesiriwardene; Hong Yung Yip; Vishesh Javangula; Amit Sheth; Srinivasan Parthasarathy; Olivier Bodenreider,,,insightsnlp2022.txt
+1,2022,paper,On the Impact of Data Augmentation on Downstream Performance in Natural Language Processing,Itsuki Okimura; Machel Reid; Makoto Kawano; Yutaka Matsuo,,,insightsnlp2022.txt
+1,2022,paper,Can Question Rewriting Help Conversational Question Answering?,Etsuko Ishii; Yan Xu; Samuel Cahyawijaya; Bryan Wilie,,,insightsnlp2022.txt
+1,2022,paper,Clustering Examples in Multi-Dataset Benchmarks with Item Response Theory,Pedro Rodriguez; Phu Mon Htut; John Lalor; João Sedoc,,,insightsnlp2022.txt
+1,2022,paper,On the Limits of Evaluating Embodied Agent Model Generalization Using Validation Sets,Hyounghun Kim; Aishwarya Padmakumar; Di Jin; Mohit Bansal; Dilek Hakkani-Tur,,,insightsnlp2022.txt
+1,2022,paper,Do Data-based Curricula Work?,Maxim Surkov; Vladislav Mosin; Ivan P. Yamshchikov,,,insightsnlp2022.txt
+1,2022,paper,The Document Vectors Using Cosine Similarity Revisited,Zhang Bingyu; Nikolay Arefyev,,,insightsnlp2022.txt
+1,2022,paper,Challenges in including extra-linguistic context in pre-trained language models,Ionut Sorodoc; Laura Aina; Gemma Boleda,,,insightsnlp2022.txt
+1,2022,paper,Label Errors in BANKING77,Cecilia Ying; Stephen Thomas,,,insightsnlp2022.txt
+1,2022,paper,Pathologies of Pre-trained Language Models in Few-shot Fine-tuning,Hanjie Chen; Guoqing Zheng; Ahmed Awadallah; Yangfeng Ji,,,insightsnlp2022.txt
+1,2022,paper,An Empirical study to understand the Compositional Prowess of Neural Dialog Models,Vinayshekhar Kumar; Vaibhav Kumar; Mukul Bhutani; Alexander Rudnicky,,,insightsnlp2022.txt
+1,2022,paper,Combining Extraction and Generation for Constructing Belief-Consequence Causal Links,Maria Alexeeva; Allegra A. Beal Cohen; Mihai Surdeanu,,,insightsnlp2022.txt
+1,2022,paper,Replicability under Near-Perfect Conditions – A Case-Study from Automatic Summarization,Margot Mieskes,,,insightsnlp2022.txt
+1,2022,paper,BPE beyond Word Boundary: How NOT to use Multi Word Expressions in Neural Machine Translation,Dipesh Kumar; Avijit Thawani,,,insightsnlp2022.txt
+1,2022,paper,Pre-trained language models evaluating themselves - A comparative study,Philipp Koch; Matthias Aßenmacher; Christian Heumann,,,insightsnlp2022.txt
+1,2022,session,Organizers,,,,insightsnlp2022.txt
+1,2022,talk,Organizing committee,Shabnam Tafreshi (organizer); João Sedoc (organizer); Anna Rogers (organizer); Aleksandr Drozd (organizer); Anna Rumshisky (organizer); Arjun Akula (organizer),Organizers,,insightsnlp2022.txt

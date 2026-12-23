@@ -1,0 +1,44 @@
+# CoNLL 2005, held with ACL 2005
+# source: https://aclanthology.org/volumes/W05-6/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Effective use of WordNet Semantics via Kernel-Based Learning | Roberto Basili {Roberto Basili Dblphjxcaaa}; Marco Cammisa {Marco Cammisa Dblpjexjjf}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}
+A Statistical Semantic Parser that Integrates Syntax and Semantics | Ruifang Ge {Ruifang Ge Dblpcbxgbeg}; Raymond Mooney {Raymond Mooney Dblpmxraymondjmooney}
+Search Engine Statistics Beyond the n-Gram: Application to Noun Compound Bracketing | Preslav Nakov {Preslav Nakov Dblpbjxbjeh}; Marti Hearst {Marti Hearst Dblphxmartiahearst}
+New Experiments in Distributional Representations of Synonymy | Dayne Freitag {Dayne Freitag Dblpiaxcche}; Matthias Blume {Matthias Blume Dblpbxmatthiasblume}; John Byrnes {John Byrnes Dblpfbxfghc}; Edmond Chow {Edmond Chow Dblpjgxcfac}; Sadik Kapadia {Sadik Kapadia Dblpdfxibee}; Richard Rohwer {Richard Rohwer Dblpebxcjeb}; Zhiqiang Wang {Zhiqiang Wang Dblpghxbih}
+Word Independent Context Pair Classification Model for Word Sense Disambiguation | Cheng Niu {Cheng Niu Dblpeixcaac}; Wei Li {Wei Li Dblpgexgacfyd}; Rohini K. Srihari {Rohini K. Srihari Dblpfjxgihh}; Huifeng Li {Huifeng Li Dblpgfxcchd}
+Computing Word Similarity and Identifying Cognates with Pair Hidden Markov Models | Wesley Mackay {Wesley Mackay Dblpbfhxdbhf}; Grzegorz Kondrak {Grzegorz Kondrak Dblpeaxdhhe}
+A Bayesian Mixture Model for Term Re-occurrence and Burstiness | Avik Sarkar {Avik Sarkar Dblpbbgxacjc}; Paul H Garthwaite {Paul H Garthwaite Dblpedxjjfe}; Anne De Roeck {Anne De Roeck Dblprxannederoeck}
+Domain Kernels for Text Categorization | Alfio Gliozzo {Alfio Gliozzo Dblpfhxcdih}; Carlo Strapparava {Carlo Strapparava Dblpfbxccdh}
+Discriminative Training of Clustering Functions: Theory and Experiments with Entity Identification | Xin Li {Xin Li Dblpajxbdgfybi}; Dan Roth {Dan Roth Dblprxdanroth}
+Using Uneven Margins SVM and Perceptron for Information Extraction | Yaoyong Li {Yaoyong Li Dblpfcxcadd}; Kalina Bontcheva {Kalina Bontcheva Dblpbxkalinabontcheva}; Hamish Cunningham {Hamish Cunningham Dblpabxbbje}
+Improving Sequence Segmentation Learning by Predicting Trigrams | Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+An Expectation Maximization Approach to Pronoun Resolution | Colin Cherry {Colin Cherry Dblpjjxggab}; Shane Bergsma {Shane Bergsma Dblpfhxcfea}
+Probabilistic Head-Driven Parsing for Discourse Structure | Jason Baldridge {Jason Baldridge Dblpjaxggbh}; Alex Lascarides {Alex Lascarides Dblpbexbgdf}
+Intentional Context in Situated Natural Language Learning | Michael Fleischman {Michael Fleischman Dblpdexdfda}; Deb Roy {Deb Roy Dblpbgxbfcj}
+Representational Bias in Unsupervised Learning of Syllable Structure | Sharon Goldwater {Sharon Goldwater Dblphfxfhjj}; Mark Johnson {Mark Johnson Dblphfxggdcyb}
+An Analogical Learner for Morphological Analysis | Nicolas Stroppa {Nicolas Stroppa Dblpegxgjdg}; François Yvon {François Yvon Dblpafxchab}
+Morphology Induction from Term Clusters | Dayne Freitag {Dayne Freitag Dblpiaxcche}
+Beyond the Pipeline: Discrete Optimization in NLP | Tomasz Marciniak {Tomasz Marciniak Dblpbbxdigh}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Investigating the Effects of Selective Sampling on the Annotation Task | Ben Hachey {Ben Hachey Dblphdxcdhd}; Beatrice Alex {Beatrice Alex Dblpbhxcjec}; Markus Becker {Markus Becker Dblpgdxejdeyc}
+Introduction to the CoNLL-2005 Shared Task: Semantic Role Labeling | Xavier Carreras {Xavier Carreras Dblpegxebdb}; Lluís Màrquez {Lluís Màrquez Dblpgcxd}
+Inferring Semantic Roles Using Sub-Categorization Frames and Maximum Entropy Model | Akshar Bharati {Akshar Bharati Dblpiexfdcd}; Sriram Venkatapathy {Sriram Venkatapathy Dblpjbxbhfb}; Prashanth Reddy {Prashanth Reddy Dblpbfhxdccd}
+Semantic Role Labelling with Tree Conditional Random Fields | Trevor Cohn {Trevor Cohn Dblpggxegbd}; Philip Blunsom {Phil Blunsom Dblpjgxehaf}
+A Joint Model for Semantic Role Labeling | Aria Haghighi {Aria Haghighi Dblpbdxbhdj}; Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}; Christopher Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+Sparse Bayesian Classification of Predicate Arguments | Richard Johansson {Richard Johansson Dblpfgxdhgh}; Pierre Nugues {Pierre Nugues Dblpgdxcgef}
+Generalized Inference with Multiple Semantic Role Labeling Systems | Peter Koomen {Peter Koomen Dblpbfhxdcci}; Vasin Punyakanok {Vasin Punyakanok Dblpgcxgbca}; Dan Roth {Dan Roth Dblprxdanroth}; Wen-tau Yih {Wen-tau Yih Dblpahxhbcj}
+Semantic Role Labeling via Consensus in Pattern-Matching | Chi-San Lin {Chi-San Lin Dblpfaxicbi}; Tony C. Smith {Tony C. Smith Dblpefxbdcj}
+Semantic Role Labeling System Using Maximum Entropy Classifier | Ting Liu {Ting Liu Dblpfcxfbfayb}; Wanxiang Che {Wanxiang Che Dblpjixegea}; Sheng Li {Sheng Li Dblpcdxdedjyd}; Yuxuan Hu {Yuxuan Hu Dblpbfhxchihyb}; Huaijun Liu {Huaijun Liu Dblpbfhxdbjg}
+Semantic Role Labeling as Sequential Tagging | Lluís Màrquez {Lluís Màrquez Dblpgcxd}; Pere Comas {Pere Comas Dblphixddjc}; Jesús Giménez {Jesús Giménez Dblpcbxbche}; Neus Català {Neus Català Dblpfdxdigb}
+Semantic Role Labeling Using Support Vector Machines | Tomohiro Mitsumori {Tomohiro Mitsumori Dblpdcxcbgb}; Masaki Murata {Masaki Murata Dblpijxcbff}; Yasushi Fukuda {Yasushi Fukuda Dblpeexfcih}; Kouichi Doi {Kouichi Doi Dblphfxgced}; Hirohumi Doi {Hirohumi Doi Dblpbcxbhg}
+Hierarchical Semantic Role Labeling | Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}; Ana-Maria Giuglea {Ana-Maria Giuglea Dblpehxghgj}; Bonaventura Coppola {Bonaventura Coppola Dblphixgffe}; Roberto Basili {Roberto Basili Dblphjxcaaa}
+Semantic Role Labeling Using libSVM | Necati Ercan Ozgencil {Necati Ercan Ozgencil Dblpcdxgjgg}; Nancy McCracken {Nancy McCracken Dblpbgxfdib}
+Maximum Entropy Based Semantic Role Labeling | Kyung-Mi Park {Kyung-Mi Park Dblpbcxdcbd}; Hae-Chang Rim {Hae-Chang Rim Dblpgbxefid}
+Semantic Role Labeling Using Lexical Statistical Information | Simone Paolo Ponzetto {Simone Paolo Ponzetto Dblpaexcfdc}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Semantic Role Chunking Combining Complementary Syntactic Views | Sameer Pradhan {Sameer Pradhan Dblppxsameerpradhan}; Kadri Hacioglu {Kadri Hacioglu Dblpacxecif}; Wayne Ward {Wayne Ward Dblpjgxbjef}; James H. Martin {James H. Martin Dblpfgxdddb}; Daniel Jurafsky {Daniel Jurafsky Dblpdbxjif}
+Semantic Role Labeling Using Complete Syntactic Analysis | Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}; Jordi Turmo {Jordi Turmo Dblphgxdgf}
+Joint Parsing and Semantic Role Labeling | Charles Sutton {Charles Sutton Dblpfjxfihj}; Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+Applying Spelling Error Correction Techniques for Improving Semantic Role Labelling | Erik Tjong Kim Sang {Erik F. Tjong Kim Sang Dblpahxcdjj}; Sander Canisius {Sander Canisius Dblpcixeied}; Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}; Toine Bogers {Toine Bogers Dblpdixicg}
+Exploiting Full Parsing Information to Label Semantic Roles Using an Ensemble of ME and SVM via Integer Linear Programming | Tzong-Han Tsai {Tzong-Han Tsai Dblptxtzonghantsai}; Chia-Wei Wu {Chia-Wei Wu Dblphaxddii}; Yu-Chun Lin {Yu-Chun Lin Dblpjaxeigj}; Wen-Lian Hsu {Wen-Lian Hsu Dblpbaxehfh}
+The Integration of Syntactic Parsing and Semantic Role Labeling | Szu-ting Yi {Szu-ting Yi Dblpjixdddd}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+@session Organizers |
+@talk Organizing committee | Ido Dagan {Ido Dagan Dblpjfxcie} [organizer]; Daniel Gildea {Daniel Gildea Dblpfbxiee} [organizer]

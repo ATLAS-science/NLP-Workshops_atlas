@@ -1,0 +1,285 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,FINDINGS OF THE IWSLT 2020 EVALUATION CAMPAIGN,Ebrahim Ansari; Amittai Axelrod; Nguyen Bach; Ondřej Bojar; Roldano Cattoni; Fahim Dalvi; Nadir Durrani; Marcello Federico; Christian Federmann; Jiatao Gu; Fei Huang; Kevin Knight; Xutai Ma; Ajay Nagesh; Matteo Negri; Jan Niehues; Juan Pino; Elizabeth Salesky; Xing Shi; Sebastian Stüker; Marco Turchi; Alexander Waibel; Changhan Wang,,,iwslt2020.txt
+1,2020,paper,ON-TRAC Consortium for End-to-End and Simultaneous Speech Translation Challenge Tasks at IWSLT 2020,Maha Elbayad; Ha Nguyen; Fethi Bougares; Natalia Tomashenko; Antoine Caubrière; Benjamin Lecouteux; Yannick Estève; Laurent Besacier,,,iwslt2020.txt
+1,2020,paper,Start-Before-End and End-to-End: Neural Speech Translation by AppTek and RWTH Aachen University,Parnia Bahar; Patrick Wilken; Tamer Alkhouli; Andreas Guta; Pavel Golik; Evgeny Matusov; Christian Herold,,,iwslt2020.txt
+1,2020,paper,KIT’s IWSLT 2020 SLT Translation System,Ngoc-Quan Pham; Felix Schneider; Tuan Nam Nguyen; Thanh-Le Ha; Thai-Son Nguyen; Maximilian Awiszus; Sebastian Stüker; Alexander Waibel,,,iwslt2020.txt
+1,2020,paper,End-to-End Simultaneous Translation System for IWSLT2020 Using Modality Agnostic Meta-Learning,Hou Jeung Han; Mohd Abbas Zaidi; Sathish Reddy Indurthi; Nikhil Kumar Lakumarapu; Beomseok Lee; Sangha Kim,,,iwslt2020.txt
+1,2020,paper,DiDi Labs’ End-to-end System for the IWSLT 2020 Offline Speech TranslationTask,Arkady Arkhangorodsky; Yiqi Huang; Amittai Axelrod,,,iwslt2020.txt
+1,2020,paper,End-to-End Offline Speech Translation System for IWSLT 2020 using Modality Agnostic Meta-Learning,Nikhil Kumar Lakumarapu; Beomseok Lee; Sathish Reddy Indurthi; Hou Jeung Han; Mohd Abbas Zaidi; Sangha Kim,,,iwslt2020.txt
+1,2020,paper,End-to-End Speech-Translation with Knowledge Distillation: FBK@IWSLT2020,Marco Gaido; Mattia A. Di Gangi; Matteo Negri; Marco Turchi,,,iwslt2020.txt
+1,2020,paper,SRPOL’s System for the IWSLT 2020 End-to-End Speech Translation Task,Tomasz Potapczyk; Pawel Przybysz,,,iwslt2020.txt
+1,2020,paper,The University of Helsinki Submission to the IWSLT2020 Offline SpeechTranslation Task,Raúl Vázquez; Mikko Aulamo; Umut Sulubacak; Jörg Tiedemann,,,iwslt2020.txt
+1,2020,paper,The AFRL IWSLT 2020 Systems: Work-From-Home Edition,Brian Ore; Eric Hansen; Tim Anderson; Jeremy Gwinnup,,,iwslt2020.txt
+1,2020,paper,LIT Team’s System Description for Japanese-Chinese Machine Translation Task in IWSLT 2020,Yimeng Zhuang; Yuan Zhang; Lijie Wang,,,iwslt2020.txt
+1,2020,paper,OPPO’s Machine Translation System for the IWSLT 2020 Open Domain Translation Task,Qian Zhang; Xiaopu Li; Dawei Dang; Tingxun Shi; Di Ai; Zhengshan Xue; Jie Hao,,,iwslt2020.txt
+1,2020,paper,Character Mapping and Ad-hoc Adaptation: Edinburgh’s IWSLT 2020 Open Domain Translation System,Pinzhen Chen; Nikolay Bogoychev; Ulrich Germann,,,iwslt2020.txt
+1,2020,paper,CASIA’s System for IWSLT 2020 Open Domain Translation,Qian Wang; Yuchen Liu; Cong Ma; Yu Lu; Yining Wang; Long Zhou; Yang Zhao; Jiajun Zhang; Chengqing Zong,,,iwslt2020.txt
+1,2020,paper,Deep Blue Sonics’ Submission to IWSLT 2020 Open Domain Translation Task,Enmin Su; Yi Ren,,,iwslt2020.txt
+1,2020,paper,University of Tsukuba’s Machine Translation System for IWSLT20 Open Domain Translation Task,Hongyi Cui; Yizhen Wei; Shohei Iida; Takehito Utsuro; Masaaki Nagata,,,iwslt2020.txt
+1,2020,paper,Xiaomi’s Submissions for IWSLT 2020 Open Domain Translation Task,Yuhui Sun; Mengxue Guo; Xiang Li; Jianwei Cui; Bin Wang,,,iwslt2020.txt
+1,2020,paper,ISTIC’s Neural Machine Translation System for IWSLT’2020,Jiaze Wei; Wenbin Liu; Zhenfeng Wu; You Pan; Yanqing He,,,iwslt2020.txt
+1,2020,paper,Octanove Labs’ Japanese-Chinese Open Domain Translation System,Masato Hagiwara,,,iwslt2020.txt
+1,2020,paper,NAIST’s Machine Translation Systems for IWSLT 2020 Conversational Speech Translation Task,Ryo Fukuda; Katsuhito Sudoh; Satoshi Nakamura,,,iwslt2020.txt
+1,2020,paper,Generating Fluent Translations from Disfluent Text Without Access to Fluent References: IIT Bombay@IWSLT2020,Nikhil Saini; Jyotsana Khatri; Preethi Jyothi; Pushpak Bhattacharyya,,,iwslt2020.txt
+1,2020,paper,The HW-TSC Video Speech Translation System at IWSLT 2020,Minghan Wang; Hao Yang; Yao Deng; Ying Qin; Lizhi Lei; Daimeng Wei; Hengchao Shang; Ning Xie; Xiaochun Li; Jiaxian Guo,,,iwslt2020.txt
+1,2020,paper,CUNI Neural ASR with Phoneme-Level Intermediate Step for~Non-Native~SLT at IWSLT 2020,Peter Polák; Sangeet Sagar; Dominik Macháček; Ondřej Bojar,,,iwslt2020.txt
+1,2020,paper,ELITR Non-Native Speech Translation at IWSLT 2020,Dominik Macháček; Jonáš Kratochvíl; Sangeet Sagar; Matúš Žilinec; Ondřej Bojar; Thai-Son Nguyen; Felix Schneider; Philip Williams; Yuekun Yao,,,iwslt2020.txt
+1,2020,paper,Is 42 the Answer to Everything in Subtitling-oriented Speech Translation?,Alina Karakanta; Matteo Negri; Marco Turchi,,,iwslt2020.txt
+1,2020,paper,Re-translation versus Streaming for Simultaneous Translation,Naveen Arivazhagan; Colin Cherry; Wolfgang Macherey; George Foster,,,iwslt2020.txt
+1,2020,paper,Towards Stream Translation: Adaptive Computation Time for Simultaneous Machine Translation,Felix Schneider; Alexander Waibel,,,iwslt2020.txt
+1,2020,paper,Neural Simultaneous Speech Translation Using Alignment-Based Chunking,Patrick Wilken; Tamer Alkhouli; Evgeny Matusov; Pavel Golik,,,iwslt2020.txt
+1,2020,paper,Adapting End-to-End Speech Recognition for Readable Subtitles,Danni Liu; Jan Niehues; Gerasimos Spanakis,,,iwslt2020.txt
+1,2020,paper,From Speech-to-Speech Translation to Automatic Dubbing,Marcello Federico; Robert Enyedi; Roberto Barra-Chicote; Ritwik Giri; Umut Isik; Arvindh Krishnaswamy; Hassan Sawaf,,,iwslt2020.txt
+1,2020,paper,Joint Translation and Unit Conversion for End-to-end Localization,Georgiana Dinu; Prashant Mathur; Marcello Federico; Stanislas Lauly; Yaser Al-Onaizan,,,iwslt2020.txt
+1,2020,paper,Efficient Automatic Punctuation Restoration Using Bidirectional Transformers with Robust Inference,Maury Courtland; Adam Faulkner; Gayle McElvain,,,iwslt2020.txt
+1,2020,paper,How Human is Machine Translationese? Comparing Human and Machine Translations of Text and Speech,Yuri Bizzoni; Tom S Juzek; Cristina Espana-Bonet; Koel Dutta Chowdhury; Josef van Genabith; Elke Teich,,,iwslt2020.txt
+1,2020,session,Organizers,,,,iwslt2020.txt
+1,2020,talk,Organizing committee,Marcello Federico (organizer); Alexander Waibel (organizer); Kevin Knight (organizer); Satoshi Nakamura (organizer); Hermann Ney (organizer); Jan Niehues (organizer); Sebastian Stüker (organizer); Dekai Wu (organizer); Joseph Mariani (organizer); François Yvon (organizer),Organizers,,iwslt2020.txt
+2,2021,paper,FINDINGS OF THE IWSLT 2021 EVALUATION CAMPAIGN,Antonios Anastasopoulos; Ondřej Bojar; Jacob Bremerman; Roldano Cattoni; Maha Elbayad; Marcello Federico; Xutai Ma; Satoshi Nakamura; Matteo Negri; Jan Niehues; Juan Pino; Elizabeth Salesky; Sebastian Stüker; Katsuhito Sudoh; Marco Turchi; Alexander Waibel; Changhan Wang; Matthew Wiesner,,,iwslt2021.txt
+2,2021,paper,The USTC-NELSLIP Systems for Simultaneous Speech Translation Task at IWSLT 2021,Dan Liu; Mengge Du; Xiaoxi Li; Yuchen Hu; Lirong Dai,,,iwslt2021.txt
+2,2021,paper,NAIST English-to-Japanese Simultaneous Translation System for IWSLT 2021 Simultaneous Text-to-text Task,Ryo Fukuda; Yui Oka; Yasumasa Kano; Yuki Yano; Yuka Ko; Hirotaka Tokuyama; Kosuke Doi; Sakriani Sakti; Katsuhito Sudoh; Satoshi Nakamura,,,iwslt2021.txt
+2,2021,paper,The University of Edinburgh’s Submission to the IWSLT21 Simultaneous Translation Task,Sukanta Sen; Ulrich Germann; Barry Haddow,,,iwslt2021.txt
+2,2021,paper,Without Further Ado: Direct and Simultaneous Speech Translation by AppTek in 2021,Parnia Bahar; Patrick Wilken; Mattia A. Di Gangi; Evgeny Matusov,,,iwslt2021.txt
+2,2021,paper,The Volctrans Neural Speech Translation System for IWSLT 2021,Chengqi Zhao; Zhicheng Liu; Jian Tong; Tao Wang; Mingxuan Wang; Rong Ye; Qianqian Dong; Jun Cao; Lei Li,,,iwslt2021.txt
+2,2021,paper,THE IWSLT 2021 BUT SPEECH TRANSLATION SYSTEMS,hari Krishna Vydana; Martin Karafiat; Lukas Burget; Jan Černocký,,,iwslt2021.txt
+2,2021,paper,Dealing with training and test segmentation mismatch: FBK@IWSLT2021,Sara Papi; Marco Gaido; Matteo Negri; Marco Turchi,,,iwslt2021.txt
+2,2021,paper,The NiuTrans End-to-End Speech Translation System for IWSLT 2021 Offline Task,Chen Xu; Xiaoqian Liu; Xiaowen Liu; Tiger Wang; Canan Huang; Tong Xiao; Jingbo Zhu,,,iwslt2021.txt
+2,2021,paper,ESPnet-ST IWSLT 2021 Offline Speech Translation System,Hirofumi Inaguma; Brian Yan; Siddharth Dalmia; Pengcheng Guo; Jiatong Shi; Kevin Duh; Shinji Watanabe,,,iwslt2021.txt
+2,2021,paper,End-to-End Speech Translation with Pre-trained Models and Adapters: UPC at IWSLT 2021,Gerard I. Gállego; Ioannis Tsiamas; Carlos Escolano; José A. R. Fonollosa; Marta R. Costa-jussà,,,iwslt2021.txt
+2,2021,paper,VUS at IWSLT 2021: A Finetuned Pipeline for Offline Speech Translation,Yong Rae Jo; Youngki Moon; Minji Jung; Jungyoon Choi; Jihyung Moon; Won Ik Cho,,,iwslt2021.txt
+2,2021,paper,KIT’s IWSLT 2021 Offline Speech Translation System,Tuan Nam Nguyen; Thai-Son Nguyen; Christian Huber; Maximilian Awiszus; Ngoc-Quan Pham; Thanh-Le Ha; Felix Schneider; Sebastian Stüker; Alexander Waibel,,,iwslt2021.txt
+2,2021,paper,FST: the FAIR Speech Translation System for the IWSLT21 Multilingual Shared Task,Yun Tang; Hongyu Gong; Xian Li; Changhan Wang; Juan Pino; Holger Schwenk; Naman Goyal,,,iwslt2021.txt
+2,2021,paper,Maastricht University’s Multilingual Speech Translation System for IWSLT 2021,Danni Liu; Jan Niehues,,,iwslt2021.txt
+2,2021,paper,ZJU’s IWSLT 2021 Speech Translation System,Linlin Zhang,,,iwslt2021.txt
+2,2021,paper,Multilingual Speech Translation with Unified Transformer: Huawei Noah’s Ark Lab at IWSLT 2021,Xingshan Zeng; Liangyou Li; Qun Liu,,,iwslt2021.txt
+2,2021,paper,Multilingual Speech Translation KIT @ IWSLT2021,Ngoc-Quan Pham; Tuan Nam Nguyen; Thanh-Le Ha; Sebastian Stüker; Alexander Waibel; Dan He,,,iwslt2021.txt
+2,2021,paper,Edinburgh’s End-to-End Multilingual Speech Translation System for IWSLT 2021,Biao Zhang; Rico Sennrich,,,iwslt2021.txt
+2,2021,paper,ON-TRAC’ systems for the IWSLT 2021 low-resource speech translation and multilingual speech translation shared tasks,Hang Le; Florentin Barbier; Ha Nguyen; Natalia Tomashenko; Salima Mdhaffar; Souhir Gahbiche; Benjamin Lecouteux; Didier Schwab; Yannick Estève,,,iwslt2021.txt
+2,2021,paper,IMS’ Systems for the IWSLT 2021 Low-Resource Speech Translation Task,Pavel Denisov; Manuel Mager; Ngoc Thang Vu,,,iwslt2021.txt
+2,2021,paper,The USYD-JD Speech Translation System for IWSLT2021,Liang Ding; Dacheng Tao,,,iwslt2021.txt
+2,2021,paper,mixSeq: A Simple Data Augmentation Methodfor Neural Machine Translation,Xueqing Wu; Yingce Xia; Jinhua Zhu; Lijun Wu; Shufang Xie; Yang Fan; Tao Qin,,,iwslt2021.txt
+2,2021,paper,On Knowledge Distillation for Translating Erroneous Speech Transcriptions,Ryo Fukuda; Katsuhito Sudoh; Satoshi Nakamura,,,iwslt2021.txt
+2,2021,paper,Self-Guided Curriculum Learning for Neural Machine Translation,Lei Zhou; Liang Ding; Kevin Duh; Shinji Watanabe; Ryohei Sasano; Koichi Takeda,,,iwslt2021.txt
+2,2021,paper,Between Flexibility and Consistency: Joint Generation of Captions and Subtitles,Alina Karakanta; Marco Gaido; Matteo Negri; Marco Turchi,,,iwslt2021.txt
+2,2021,paper,Large-Scale English-Japanese Simultaneous Interpretation Corpus: Construction and Analyses with Sentence-Aligned Data,Kosuke Doi; Katsuhito Sudoh; Satoshi Nakamura,,,iwslt2021.txt
+2,2021,paper,Inverted Projection for Robust Speech Translation,Dirk Padfield; Colin Cherry,,,iwslt2021.txt
+2,2021,paper,Towards the evaluation of automatic simultaneous speech translation from a communicative perspective,Claudio Fantinuoli; Bianca Prandi,,,iwslt2021.txt
+2,2021,paper,Tag Assisted Neural Machine Translation of Film Subtitles,Aren Siekmeier; WonKee Lee; Hongseok Kwon; Jong-Hyeok Lee,,,iwslt2021.txt
+2,2021,paper,A Statistical Extension of Byte-Pair Encoding,David Vilar; Marcello Federico,,,iwslt2021.txt
+2,2021,paper,Integrated Training for Sequence-to-Sequence Models Using Non-Autoregressive Transformer,Evgeniia Tokarchuk; Jan Rosendahl; Weiyue Wang; Pavel Petrushkov; Tomer Lancewicki; Shahram Khadivi; Hermann Ney,,,iwslt2021.txt
+2,2021,paper,Data Augmentation by Concatenation for Low-Resource Translation: A Mystery and a Solution,Toan Q. Nguyen; Kenton Murray; David Chiang,,,iwslt2021.txt
+2,2021,session,Organizers,,,,iwslt2021.txt
+2,2021,talk,Organizing committee,Marcello Federico (organizer); Alexander Waibel (organizer); Marta R. Costa-jussà (organizer); Jan Niehues (organizer); Sebastian Stüker (organizer); Elizabeth Salesky (organizer),Organizers,,iwslt2021.txt
+3,2022,paper,SubER - A Metric for Automatic Evaluation of Subtitle Quality,Patrick Wilken; Panayota Georgakopoulou; Evgeny Matusov,,,iwslt2022.txt
+3,2022,paper,Improving Arabic Diacritization by Learning to Diacritize and Translate,Brian Thompson; Ali Alshehri,,,iwslt2022.txt
+3,2022,paper,Simultaneous Neural Machine Translation with Prefix Alignment,Yasumasa Kano; Katsuhito Sudoh; Satoshi Nakamura,,,iwslt2022.txt
+3,2022,paper,Locality-Sensitive Hashing for Long Context Neural Machine Translation,Frithjof Petrick; Jan Rosendahl; Christian Herold; Hermann Ney,,,iwslt2022.txt
+3,2022,paper,Anticipation-Free Training for Simultaneous Machine Translation,Chih-Chiang Chang; Shun-Po Chuang; Hung-yi Lee,,,iwslt2022.txt
+3,2022,paper,Who Are We Talking About? Handling Person Names in Speech Translation,Marco Gaido; Matteo Negri; Marco Turchi,,,iwslt2022.txt
+3,2022,paper,Joint Generation of Captions and Subtitles with Dual Decoding,Jitao Xu; François Buet; Josep Crego; Elise Bertin-Lemée; François Yvon,,,iwslt2022.txt
+3,2022,paper,MirrorAlign: A Super Lightweight Unsupervised Word Alignment Model via Cross-Lingual Contrastive Learning,Di Wu; Liang Ding; Shuo Yang; Mingyang Li,,,iwslt2022.txt
+3,2022,paper,On the Impact of Noises in Crowd-Sourced Data for Speech Translation,Siqi Ouyang; Rong Ye; Lei Li,,,iwslt2022.txt
+3,2022,paper,Findings of the IWSLT 2022 Evaluation Campaign,Antonios Anastasopoulos; Loïc Barrault; Luisa Bentivogli; Marcely Zanon Boito; Ondřej Bojar; Roldano Cattoni; Anna Currey; Georgiana Dinu; Kevin Duh; Maha Elbayad; Clara Emmanuel; Yannick Estève; Marcello Federico; Christian Federmann; Souhir Gahbiche; Hongyu Gong; Roman Grundkiewicz; Barry Haddow; Benjamin Hsu; Dávid Javorský; Vĕra Kloudová; Surafel Lakew; Xutai Ma; Prashant Mathur; Paul McNamee; Kenton Murray; Maria Nadejde; Satoshi Nakamura; Matteo Negri; Jan Niehues; Xing Niu; John Ortega; Juan Pino; Elizabeth Salesky; Jiatong Shi; Matthias Sperber; Sebastian Stüker; Katsuhito Sudoh; Marco Turchi; Yogesh Virkar; Alexander Waibel; Changhan Wang; Shinji Watanabe,,,iwslt2022.txt
+3,2022,paper,The YiTrans Speech Translation System for IWSLT 2022 Offline Shared Task,Ziqiang Zhang; Junyi Ao,,,iwslt2022.txt
+3,2022,paper,Amazon Alexa AI’s System for IWSLT 2022 Offline Speech Translation Shared Task,Akshaya Vishnu Kudlu Shanbhogue; Ran Xue; Ching-Yun Chang; Sarah Campbell,,,iwslt2022.txt
+3,2022,paper,Efficient yet Competitive Speech Translation: FBK@IWSLT2022,Marco Gaido; Sara Papi; Dennis Fucci; Giuseppe Fiameni; Matteo Negri; Marco Turchi,,,iwslt2022.txt
+3,2022,paper,Effective combination of pretrained models - KIT@IWSLT2022,Ngoc-Quan Pham; Tuan Nam Nguyen; Thai Binh Nguyen; Danni Liu; Carlos Mullov; Jan Niehues; Alexander Waibel,,,iwslt2022.txt
+3,2022,paper,The USTC-NELSLIP Offline Speech Translation Systems for IWSLT 2022,Weitai Zhang; Zhongyi Ye; Haitao Tang; Xiaoxi Li; Xinyuan Zhou; Jing Yang; Jianwei Cui; Pan Deng; Mohan Shi; Yifan Song; Dan Liu; Junhua Liu; Lirong Dai,,,iwslt2022.txt
+3,2022,paper,The AISP-SJTU Simultaneous Translation System for IWSLT 2022,Qinpei Zhu; Renshou Wu; Guangfeng Liu; Xinyu Zhu; Xingyu Chen; Yang Zhou; Qingliang Miao; Rui Wang; Kai Yu,,,iwslt2022.txt
+3,2022,paper,The Xiaomi Text-to-Text Simultaneous Speech Translation System for IWSLT 2022,Bao Guo; Mengge Liu; Wen Zhang; Hexuan Chen; Chang Mu; Xiang Li; Jianwei Cui; Bin Wang; Yuhang Guo,,,iwslt2022.txt
+3,2022,paper,NVIDIA NeMo Offline Speech Translation Systems for IWSLT 2022,Oleksii Hrinchuk; Vahid Noroozi; Abhinav Khattar; Anton Peganov; Sandeep Subramanian; Somshubra Majumdar; Oleksii Kuchaiev,,,iwslt2022.txt
+3,2022,paper,The NiuTrans’s Submission to the IWSLT22 English-to-Chinese Offline Speech Translation Task,Yuhao Zhang; Canan Huang; Chen Xu; Xiaoqian Liu; Bei Li; Anxiang Ma; Tong Xiao; Jingbo Zhu,,,iwslt2022.txt
+3,2022,paper,The HW-TSC’s Offline Speech Translation System for IWSLT 2022 Evaluation,Yinglu Li; Minghan Wang; Jiaxin Guo; Xiaosong Qiao; Yuxia Wang; Daimeng Wei; Chang Su; Yimeng Chen; Min Zhang; Shimin Tao; Hao Yang; Ying Qin,,,iwslt2022.txt
+3,2022,paper,The HW-TSC’s Simultaneous Speech Translation System for IWSLT 2022 Evaluation,Minghan Wang; Jiaxin Guo; Yinglu Li; Xiaosong Qiao; Yuxia Wang; Zongyao Li; Chang Su; Yimeng Chen; Min Zhang; Shimin Tao; Hao Yang; Ying Qin,,,iwslt2022.txt
+3,2022,paper,MLLP-VRAIN UPV systems for the IWSLT 2022 Simultaneous Speech Translation and Speech-to-Speech Translation tasks,Javier Iranzo-Sánchez; Javier Jorge Cano; Alejandro Pérez-González-de-Martos; Adrián Giménez Pastor; Gonçal V. Garcés Díaz-Munío; Pau Baquero-Arnal; Joan Albert Silvestre-Cerdà; Jorge Civera Saiz; Albert Sanchis; Alfons Juan,,,iwslt2022.txt
+3,2022,paper,Pretrained Speech Encoders and Efficient Fine-tuning Methods for Speech Translation: UPC at IWSLT 2022,Ioannis Tsiamas; Gerard I. Gállego; Carlos Escolano; José A. R. Fonollosa; Marta R. Costa-jussà,,,iwslt2022.txt
+3,2022,paper,CUNI-KIT System for Simultaneous Speech Translation Task at IWSLT 2022,Peter Polák; Ngoc-Quan Pham; Tuan Nam Nguyen; Danni Liu; Carlos Mullov; Jan Niehues; Ondřej Bojar; Alexander Waibel,,,iwslt2022.txt
+3,2022,paper,NAIST Simultaneous Speech-to-Text Translation System for IWSLT 2022,Ryo Fukuda; Yuka Ko; Yasumasa Kano; Kosuke Doi; Hirotaka Tokuyama; Sakriani Sakti; Katsuhito Sudoh; Satoshi Nakamura,,,iwslt2022.txt
+3,2022,paper,The HW-TSC’s Speech to Speech Translation System for IWSLT 2022 Evaluation,Jiaxin Guo; Yinglu Li; Minghan Wang; Xiaosong Qiao; Yuxia Wang; Hengchao Shang; Chang Su; Yimeng Chen; Min Zhang; Shimin Tao; Hao Yang; Ying Qin,,,iwslt2022.txt
+3,2022,paper,CMU’s IWSLT 2022 Dialect Speech Translation System,Brian Yan; Patrick Fernandes; Siddharth Dalmia; Jiatong Shi; Yifan Peng; Dan Berrebbi; Xinyi Wang; Graham Neubig; Shinji Watanabe,,,iwslt2022.txt
+3,2022,paper,ON-TRAC Consortium Systems for the IWSLT 2022 Dialect and Low-resource Speech Translation Tasks,Marcely Zanon Boito; John Ortega; Hugo Riguidel; Antoine Laurent; Loïc Barrault; Fethi Bougares; Firas Chaabani; Ha Nguyen; Florentin Barbier; Souhir Gahbiche; Yannick Estève,,,iwslt2022.txt
+3,2022,paper,JHU IWSLT 2022 Dialect Speech Translation System Description,Jinyi Yang; Amir Hussein; Matthew Wiesner; Sanjeev Khudanpur,,,iwslt2022.txt
+3,2022,paper,Controlling Translation Formality Using Pre-trained Multilingual Language Models,Elijah Rippeth; Sweta Agrawal; Marine Carpuat,,,iwslt2022.txt
+3,2022,paper,Controlling Formality in Low-Resource NMT with Domain Adaptation and Re-Ranking: SLT-CDT-UoS at IWSLT2022,Sebastian Vincent; Loïc Barrault; Carolina Scarton,,,iwslt2022.txt
+3,2022,paper,Improving Machine Translation Formality Control with Weakly-Labelled Data Augmentation and Post Editing Strategies,Daniel Zhang; Jiang Yu; Pragati Verma; Ashwinkumar Ganesan; Sarah Campbell,,,iwslt2022.txt
+3,2022,paper,HW-TSC’s Participation in the IWSLT 2022 Isometric Spoken Language Translation,Zongyao Li; Jiaxin Guo; Daimeng Wei; Hengchao Shang; Minghan Wang; Ting Zhu; Zhanglin Wu; Zhengzhe Yu; Xiaoyu Chen; Lizhi Lei; Hao Yang; Ying Qin,,,iwslt2022.txt
+3,2022,paper,AppTek’s Submission to the IWSLT 2022 Isometric Spoken Language Translation Task,Patrick Wilken; Evgeny Matusov,,,iwslt2022.txt
+3,2022,paper,Hierarchical Multi-task learning framework for Isometric-Speech Language Translation,Aakash Bhatnagar; Nidhir Bhavsar; Muskaan Singh; Petr Motlicek,,,iwslt2022.txt
+3,2022,session,Organizers,,,,iwslt2022.txt
+3,2022,talk,Organizing committee,Elizabeth Salesky (organizer); Marcello Federico (organizer); Marta R. Costa-jussà (organizer),Organizers,,iwslt2022.txt
+4,2023,paper,FINDINGS OF THE IWSLT 2023 EVALUATION CAMPAIGN,Milind Agarwal; Sweta Agrawal; Antonios Anastasopoulos; Luisa Bentivogli; Ondřej Bojar; Claudia Borg; Marine Carpuat; Roldano Cattoni; Mauro Cettolo; Mingda Chen; William Chen; Khalid Choukri; Alexandra Chronopoulou; Anna Currey; Thierry Declerck; Qianqian Dong; Kevin Duh; Yannick Estève; Marcello Federico; Souhir Gahbiche; Barry Haddow; Benjamin Hsu; Phu Mon Htut; Hirofumi Inaguma; Dávid Javorský; John Judge; Yasumasa Kano; Tom Ko; Rishu Kumar; Pengwei Li; Xutai Ma; Prashant Mathur; Evgeny Matusov; Paul McNamee; John P. McCrae; Kenton Murray; Maria Nadejde; Satoshi Nakamura; Matteo Negri; Ha Nguyen; Jan Niehues; Xing Niu; Atul Kr. Ojha; John E. Ortega; Proyag Pal; Juan Pino; Lonneke van der Plas; Peter Polák; Elijah Rippeth; Elizabeth Salesky; Jiatong Shi; Matthias Sperber; Sebastian Stüker; Katsuhito Sudoh; Yun Tang; Brian Thompson; Kevin Tran; Marco Turchi; Alexander Waibel; Mingxuan Wang; Shinji Watanabe; Rodolfo Joel Zevallos,,,iwslt2023.txt
+4,2023,paper,Evaluating Multilingual Speech Translation under Realistic Conditions with Resegmentation and Terminology,Elizabeth Salesky; Kareem Darwish; Mohamed Al-Badrashiny; Mona Diab; Jan Niehues,,,iwslt2023.txt
+4,2023,paper,The MineTrans Systems for IWSLT 2023 Offline Speech Translation and Speech-to-Speech Translation Tasks,Yichao Du; Guo Zhengsheng; Jinchuan Tian; Zhirui Zhang; Xing Wang; Jianwei Yu; Zhaopeng Tu; Tong Xu; Enhong Chen,,,iwslt2023.txt
+4,2023,paper,Improving End-to-End Speech Translation by Imitation-Based Knowledge Distillation with Synthetic Transcripts,Rebekka Hubert; Artem Sokolov; Stefan Riezler,,,iwslt2023.txt
+4,2023,paper,The USTC’s Dialect Speech Translation System for IWSLT 2023,Pan Deng; Shihao Chen; Weitai Zhang; Jie Zhang; Lirong Dai,,,iwslt2023.txt
+4,2023,paper,KIT’s Multilingual Speech Translation System for IWSLT 2023,Danni Liu; Thai Binh Nguyen; Sai Koneru; Enes Yavuz Ugan; Ngoc-Quan Pham; Tuan Nam Nguyen; Tu Anh Dinh; Carlos Mullov; Alexander Waibel; Jan Niehues,,,iwslt2023.txt
+4,2023,paper,The BIGAI Offline Speech Translation Systems for IWSLT 2023 Evaluation,Zhihang Xie,,,iwslt2023.txt
+4,2023,paper,Enhancing Video Translation Context with Object Labels,Jeremy Gwinnup; Tim Anderson; Brian Ore; Eric Hansen; Kevin Duh,,,iwslt2023.txt
+4,2023,paper,Length-Aware NMT and Adaptive Duration for Automatic Dubbing,Zhiqiang Rao; Hengchao Shang; Jinlong Yang; Daimeng Wei; Zongyao Li; Jiaxin Guo; Shaojun Li; Zhengzhe Yu; Zhanglin Wu; Yuhao Xie; Bin Wei; Jiawei Zheng; Lizhi Lei; Hao Yang,,,iwslt2023.txt
+4,2023,paper,NAVER LABS Europe’s Multilingual Speech Translation Systems for the IWSLT 2023 Low-Resource Track,Edward Gow-Smith; Alexandre Berard; Marcely Zanon Boito; Ioan Calapodescu,,,iwslt2023.txt
+4,2023,paper,Direct Models for Simultaneous Translation and Automatic Subtitling: FBK@IWSLT2023,Sara Papi; Marco Gaido; Matteo Negri,,,iwslt2023.txt
+4,2023,paper,MT Metrics Correlate with Human Ratings of Simultaneous Speech Translation,Dominik Macháček; Ondřej Bojar; Raj Dabre,,,iwslt2023.txt
+4,2023,paper,Improving Neural Machine Translation Formality Control with Domain Adaptation and Reranking-based Transductive Learning,Zhanglin Wu; Zongyao Li; Daimeng Wei; Hengchao Shang; Jiaxin Guo; Xiaoyu Chen; Zhiqiang Rao; Zhengzhe Yu; Jinlong Yang; Shaojun Li; Yuhao Xie; Bin Wei; Jiawei Zheng; Ming Zhu; Lizhi Lei; Hao Yang; Yanfei Jiang,,,iwslt2023.txt
+4,2023,paper,HW-TSC at IWSLT2023: Break the Quality Ceiling of Offline Track via Pre-Training and Domain Adaptation,Zongyao Li; Zhanglin Wu; Zhiqiang Rao; Yuhao Xie; Jiaxin Guo; Daimeng Wei; Hengchao Shang; Minghan Wang; Xiaoyu Chen; Zhengzhe Yu; Shaojun Li; Lizhi Lei; Hao Yang,,,iwslt2023.txt
+4,2023,paper,Submission of USTC’s System for the IWSLT 2023 - Offline Speech Translation Track,Xinyuan Zhou; Jianwei Cui; Zhongyi Ye; Yichi Wang; Luzhen Xu; Hanyi Zhang; Weitai Zhang; Lirong Dai,,,iwslt2023.txt
+4,2023,paper,I2R’s End-to-End Speech Translation System for IWSLT 2023 Offline Shared Task,Muhammad Huzaifah; Kye Min Tan; Richeng Duan,,,iwslt2023.txt
+4,2023,paper,The NiuTrans End-to-End Speech Translation System for IWSLT23 English-to-Chinese Offline Task,Yuchen Han; Xiaoqian Liu; Hao Chen; Yuhao Zhang; Chen Xu; Tong Xiao; Jingbo Zhu,,,iwslt2023.txt
+4,2023,paper,ON-TRAC Consortium Systems for the IWSLT 2023 Dialectal and Low-resource Speech Translation Tasks,Antoine Laurent; Souhir Gahbiche; Ha Nguyen; Haroun Elleuch; Fethi Bougares; Antoine Thiol; Hugo Riguidel; Salima Mdhaffar; Gaëlle Laperrière; Lucas Maison; Sameer Khurana; Yannick Estève,,,iwslt2023.txt
+4,2023,paper,BUT Systems for IWSLT 2023 Marathi - Hindi Low Resource Speech Translation Task,Santosh Kesiraju; Karel Beneš; Maksim Tikhonov; Jan Černocký,,,iwslt2023.txt
+4,2023,paper,CMU’s IWSLT 2023 Simultaneous Speech Translation System,Brian Yan; Jiatong Shi; Soumi Maiti; William Chen; Xinjian Li; Yifan Peng; Siddhant Arora; Shinji Watanabe,,,iwslt2023.txt
+4,2023,paper,Improving Low Resource Speech Translation with Data Augmentation and Ensemble Strategies,Akshaya Vishnu Kudlu Shanbhogue; Ran Xue; Soumya Saha; Daniel Zhang; Ashwinkumar Ganesan,,,iwslt2023.txt
+4,2023,paper,Speech Translation with Style: AppTek’s Submissions to the IWSLT Subtitling and Formality Tracks in 2023,Parnia Bahar; Patrick Wilken; Javier Iranzo-Sánchez; Mattia A. Di Gangi; Evgeny Matusov; Zoltán Tüske,,,iwslt2023.txt
+4,2023,paper,QUESPA Submission for the IWSLT 2023 Dialect and Low-resource Speech Translation Tasks,John E. Ortega; Rodolfo Joel Zevallos; William Chen,,,iwslt2023.txt
+4,2023,paper,GMU Systems for the IWSLT 2023 Dialect and Low-resource Speech Translation Tasks,Jonathan Mbuya; Antonios Anastasopoulos,,,iwslt2023.txt
+4,2023,paper,The HW-TSC’s Speech-to-Speech Translation System for IWSLT 2023,Minghan Wang; Yinglu Li; Jiaxin Guo; Zongyao Li; Hengchao Shang; Daimeng Wei; Min Zhang; Shimin Tao; Hao Yang,,,iwslt2023.txt
+4,2023,paper,JHU IWSLT 2023 Dialect Speech Translation System Description,Amir Hussein; Cihan Xiao; Neha Verma; Thomas Thebaud; Matthew Wiesner; Sanjeev Khudanpur,,,iwslt2023.txt
+4,2023,paper,Learning Nearest Neighbour Informed Latent Word Embeddings to Improve Zero-Shot Machine Translation,Nishant Kambhatla; Logan Born; Anoop Sarkar,,,iwslt2023.txt
+4,2023,paper,JHU IWSLT 2023 Multilingual Speech Translation System Description,Henry Li Xinyuan; Neha Verma; Bismarck Bamfo Odoom; Ujvala Pradeep; Matthew Wiesner; Sanjeev Khudanpur,,,iwslt2023.txt
+4,2023,paper,The NPU-MSXF Speech-to-Speech Translation System for IWSLT 2023 Speech-to-Speech Translation Task,Kun Song; Yi Lei; Peikun Chen; Yiqing Cao; Kun Wei; Yongmao Zhang; Lei Xie; Ning Jiang; Guoqing Zhao,,,iwslt2023.txt
+4,2023,paper,Low-Resource Formality Controlled NMT Using Pre-trained LM,Priyesh Vakharia; Shree Vignesh S; Pranjali Basmatkar,,,iwslt2023.txt
+4,2023,paper,NAIST Simultaneous Speech-to-speech Translation System for IWSLT 2023,Ryo Fukuda; Yuta Nishikawa; Yasumasa Kano; Yuka Ko; Tomoya Yanagita; Kosuke Doi; Mana Makinae; Sakriani Sakti; Katsuhito Sudoh; Satoshi Nakamura,,,iwslt2023.txt
+4,2023,paper,Language Model Based Target Token Importance Rescaling for Simultaneous Neural Machine Translation,Aditi Jain; Nishant Kambhatla; Anoop Sarkar,,,iwslt2023.txt
+4,2023,paper,The Kyoto Speech-to-Speech Translation System for IWSLT 2023,Zhengdong Yang; Shuichiro Shimizu; Wangjin Zhou; Sheng Li; Chenhui Chu,,,iwslt2023.txt
+4,2023,paper,Tagged End-to-End Simultaneous Speech Translation Training Using Simultaneous Interpretation Data,Yuka Ko; Ryo Fukuda; Yuta Nishikawa; Yasumasa Kano; Katsuhito Sudoh; Satoshi Nakamura,,,iwslt2023.txt
+4,2023,paper,The HW-TSC’s Simultaneous Speech-to-Text Translation System for IWSLT 2023 Evaluation,Jiaxin Guo; Daimeng Wei; Zhanglin Wu; Zongyao Li; Zhiqiang Rao; Minghan Wang; Hengchao Shang; Xiaoyu Chen; Zhengzhe Yu; Shaojun Li; Yuhao Xie; Lizhi Lei; Hao Yang,,,iwslt2023.txt
+4,2023,paper,The HW-TSC’s Simultaneous Speech-to-Speech Translation System for IWSLT 2023 Evaluation,Hengchao Shang; Zhiqiang Rao; Zongyao Li; Zhanglin Wu; Jiaxin Guo; Minghan Wang; Daimeng Wei; Shaojun Li; Zhengzhe Yu; Xiaoyu Chen; Lizhi Lei; Hao Yang,,,iwslt2023.txt
+4,2023,paper,Towards Efficient Simultaneous Speech Translation: CUNI-KIT System for Simultaneous Track at IWSLT 2023,Peter Polák; Danni Liu; Ngoc-Quan Pham; Jan Niehues; Alexander Waibel; Ondřej Bojar,,,iwslt2023.txt
+4,2023,paper,Speech Translation with Foundation Models and Optimal Transport: UPC at IWSLT23,Ioannis Tsiamas; Gerard I. Gállego; José A. R. Fonollosa; Marta R. Costa-jussà,,,iwslt2023.txt
+4,2023,paper,"The Xiaomi AI Lab’s Speech Translation Systems for IWSLT 2023 Offline Task, Simultaneous Task and Speech-to-Speech Task",Wuwei Huang; Mengge Liu; Xiang Li; Yanzhi Tian; Fengyu Yang; Wen Zhang; Jian Luan; Bin Wang; Yuhang Guo; Jinsong Su,,,iwslt2023.txt
+4,2023,paper,Improving Formality-Sensitive Machine Translation Using Data-Centric Approaches and Prompt Engineering,Seungjun Lee; Hyeonseok Moon; Chanjun Park; Heuiseok Lim,,,iwslt2023.txt
+4,2023,paper,UM-DFKI Maltese Speech Translation,Aiden Williams; Kurt Abela; Rishu Kumar; Martin Bär; Hannah Billinghurst; Kurt Micallef; Ahnaf Mozib Samin; Andrea De Marco; Lonneke van der Plas; Claudia Borg,,,iwslt2023.txt
+4,2023,paper,NVIDIA NeMo Offline Speech Translation Systems for IWSLT 2023,Oleksii Hrinchuk; Vladimir Bataev; Evelina Bakhturina; Boris Ginsburg,,,iwslt2023.txt
+4,2023,paper,SRI-B’s Systems for IWSLT 2023 Dialectal and Low-resource Track: Marathi-Hindi Speech Translation,Balaji Radhakrishnan; Saurabh Agrawal; Raj Prakash Gohil; Kiran Praveen; Advait Vinay Dhopeshwarkar; Abhishek Pandey,,,iwslt2023.txt
+4,2023,paper,BIT’s System for Multilingual Track,Zhipeng Wang; Yuhang Guo; Shuoying Chen,,,iwslt2023.txt
+4,2023,paper,Matesub: The Translated Subtitling Tool at the IWSLT2023 Subtitling Task,Simone Perone,,,iwslt2023.txt
+4,2023,paper,Augmentation Invariant Discrete Representation for Generative Spoken Language Modeling,Itai Gat; Felix Kreuk; Tu Anh Nguyen; Ann Lee; Jade Copet; Gabriel Synnaeve; Emmanuel Dupoux; Yossi Adi,,,iwslt2023.txt
+4,2023,paper,DePA: Improving Non-autoregressive Translation with Dependency-Aware Decoder,Jiaao Zhan; Qian Chen; Boxing Chen; Wen Wang; Yu Bai; Yang Gao,,,iwslt2023.txt
+4,2023,paper,On the Copying Problem of Unsupervised NMT: A Training Schedule with a Language Discriminator Loss,Yihong Liu; Alexandra Chronopoulou; Hinrich Schütze; Alexander Fraser,,,iwslt2023.txt
+4,2023,session,Organizers,,,,iwslt2023.txt
+4,2023,talk,Organizing committee,Elizabeth Salesky (organizer); Marcello Federico (organizer); Marine Carpuat (organizer),Organizers,,iwslt2023.txt
+5,2024,paper,FINDINGS OF THE IWSLT 2024 EVALUATION CAMPAIGN,Ibrahim Said Ahmad; Antonios Anastasopoulos; Ondřej Bojar; Claudia Borg; Marine Carpuat; Roldano Cattoni; Mauro Cettolo; William Chen; Qianqian Dong; Marcello Federico; Barry Haddow; Dávid Javorský; Mateusz Krubiński; Tsz Kin Lam; Xutai Ma; Prashant Mathur; Evgeny Matusov; Chandresh Kumar Maurya; John P. McCrae; Kenton Murray; Satoshi Nakamura; Matteo Negri; Jan Niehues; Xing Niu; Atul Kr. Ojha; John E. Ortega; Sara Papi; Peter Polák; Adam Pospíšil; Pavel Pecina; Elizabeth Salesky; Nivedita Sethiya; Balaram Sarkar; Jiatong Shi; Claytone Sikasote; Matthias Sperber; Sebastian Stüker; Katsuhito Sudoh; Brian Thompson; Alexander Waibel; Shinji Watanabe; Patrick Wilken; Petr Zemánek; Rodolfo Joel Zevallos,,,iwslt2024.txt
+5,2024,paper,Pause-Aware Automatic Dubbing using LLM and Voice Cloning,Yuang Li; Jiaxin Guo; Min Zhang; Ma Miaomiao; Zhiqiang Rao; Weidong Zhang; Xianghui He; Daimeng Wei; Hao Yang,,,iwslt2024.txt
+5,2024,paper,NICT’s Cascaded and End-To-End Speech Translation Systems using Whisper and IndicTrans2 for the Indic Task,Raj Dabre; Haiyue Song,,,iwslt2024.txt
+5,2024,paper,Transforming LLMs into Cross-modal and Cross-lingual Retrieval Systems,Frank Palma Gomez; Ramon Sanabria; Yun-hsuan Sung; Daniel Cer; Siddharth Dalmia; Gustavo Hernandez Abrego,,,iwslt2024.txt
+5,2024,paper,Conditioning LLMs with Emotion in Neural Machine Translation,Charles Brazier; Jean-Luc Rouas,,,iwslt2024.txt
+5,2024,paper,The NYA’s Offline Speech Translation System for IWSLT 2024,Yingxin Zhang; Guodong Ma; Binbin Du,,,iwslt2024.txt
+5,2024,paper,Improving the Quality of IWLST 2024 Cascade Offline Speech Translation and Speech-to-Speech Translation via Translation Hypothesis Ensembling with NMT models and Large Language Models,Zhanglin Wu; Jiaxin Guo; Daimeng Wei; Zhiqiang Rao; Zongyao Li; Hengchao Shang; Yuanchang Luo; Shaojun Li; Hao Yang,,,iwslt2024.txt
+5,2024,paper,HW-TSC’s Speech to Text Translation System for IWSLT 2024 in Indic track,Bin Wei; Zongyao Li; Jiaxin Guo; Daimeng Wei; Zhanglin Wu; Xiaoyu Chen; Zhiqiang Rao; Shaojun Li; Yuanchang Luo; Hengchao Shang; Hao Yang; Yanfei Jiang,,,iwslt2024.txt
+5,2024,paper,Multi-Model System for Effective Subtitling Compression,Carol-Luca Gasan; Vasile Păiș,,,iwslt2024.txt
+5,2024,paper,FBK@IWSLT Test Suites Task: Gender Bias evaluation with MuST-SHE,Beatrice Savoldi; Marco Gaido; Matteo Negri; Luisa Bentivogli,,,iwslt2024.txt
+5,2024,paper,SimulSeamless: FBK at IWSLT 2024 Simultaneous Speech Translation,Sara Papi; Marco Gaido; Matteo Negri; Luisa Bentivogli,,,iwslt2024.txt
+5,2024,paper,The SETU-DCU Submissions to IWSLT 2024 Low-Resource Speech-to-Text Translation Tasks,Maria Zafar; Antonio Castaldo; Prashanth Nayak; Rejwanul Haque; Neha Gajakos; Andy Way,,,iwslt2024.txt
+5,2024,paper,Automatic Subtitling and Subtitle Compression: FBK at the IWSLT 2024 Subtitling track,Marco Gaido; Sara Papi; Mauro Cettolo; Roldano Cattoni; Andrea Piergentili; Matteo Negri; Luisa Bentivogli,,,iwslt2024.txt
+5,2024,paper,UM IWSLT 2024 Low-Resource Speech Translation: Combining Maltese and North Levantine Arabic,Sara Nabhani; Aiden Williams; Miftahul Jannat; Kate Rebecca Belcher; Melanie Galea; Anna Taylor; Kurt Micallef; Claudia Borg,,,iwslt2024.txt
+5,2024,paper,UOM-Constrained IWSLT 2024 Shared Task Submission - Maltese Speech Translation,Kurt Abela; Md Abdur Razzaq Riyadh; Melanie Galea; Alana Busuttil; Roman Kovalev; Aiden Williams; Claudia Borg,,,iwslt2024.txt
+5,2024,paper,Compact Speech Translation Models via Discrete Speech Units Pretraining,Tsz Kin Lam; Alexandra Birch; Barry Haddow,,,iwslt2024.txt
+5,2024,paper,QUESPA Submission for the IWSLT 2024 Dialectal and Low-resource Speech Translation Task,John E. Ortega; Rodolfo Joel Zevallos; Ibrahim Said Ahmad; William Chen,,,iwslt2024.txt
+5,2024,paper,Speech Data from Radio Broadcasts for Low Resource Languages,Bismarck Bamfo Odoom; Paola Leibny Garcia; Prangthip Hansanti; Loïc Barrault; Christophe Ropers; Matthew Wiesner; Kenton Murray; Alex Mourachko; Philipp Koehn,,,iwslt2024.txt
+5,2024,paper,JHU IWSLT 2024 Dialectal and Low-resource System Description,Nathaniel Romney Robinson; Kaiser Sun; Cihan Xiao; Niyati Bafna; Weiting Tan; Haoran Xu; Henry Li Xinyuan; Ankur Kejriwal; Sanjeev Khudanpur; Kenton Murray; Paul McNamee,,,iwslt2024.txt
+5,2024,paper,CMU’s IWSLT 2024 Simultaneous Speech Translation System,Xi Xu; Siqi Ouyang; Brian Yan; Patrick Fernandes; William Chen; Lei Li; Graham Neubig; Shinji Watanabe,,,iwslt2024.txt
+5,2024,paper,HW-TSC’s Submissions To the IWSLT2024 Low-resource Speech Translation Tasks,Jiawei Zheng; Hengchao Shang; Zongyao Li; Zhanglin Wu; Daimeng Wei; Zhiqiang Rao; Shaojun Li; Jiaxin Guo; Bin Wei; Yuanchang Luo; Hao Yang,,,iwslt2024.txt
+5,2024,paper,CMU’s IWSLT 2024 Offline Speech Translation System: A Cascaded Approach For Long-Form Robustness,Brian Yan; Patrick Fernandes; Jinchuan Tian; Siqi Ouyang; William Chen; Karen Livescu; Lei Li; Graham Neubig; Shinji Watanabe,,,iwslt2024.txt
+5,2024,paper,NAIST Simultaneous Speech Translation System for IWSLT 2024,Yuka Ko; Ryo Fukuda; Yuta Nishikawa; Yasumasa Kano; Tomoya Yanagita; Kosuke Doi; Mana Makinae; Haotian Tan; Makoto Sakai; Sakriani Sakti; Katsuhito Sudoh; Satoshi Nakamura,,,iwslt2024.txt
+5,2024,paper,Blending LLMs into Cascaded Speech Translation: KIT’s Offline Speech Translation System for IWSLT 2024,Sai Koneru; Thai Binh Nguyen; Ngoc-Quan Pham; Danni Liu; Zhaolin Li; Alexander Waibel; Jan Niehues,,,iwslt2024.txt
+5,2024,paper,ALADAN at IWSLT24 Low-resource Arabic Dialectal Speech Translation Task,Waad Ben Kheder; Josef Jon; André Beyer; Abdel Messaoudi; Rabea Affan; Claude Barras; Maxim Tychonov; Jean-Luc Gauvain,,,iwslt2024.txt
+5,2024,paper,Enhancing Translation Accuracy of Large Language Models through Continual Pre-Training on Parallel Data,Minato Kondo; Takehito Utsuro; Masaaki Nagata,,,iwslt2024.txt
+5,2024,paper,The KIT Speech Translation Systems for IWSLT 2024 Dialectal and Low-resource Track,Zhaolin Li; Enes Yavuz Ugan; Danni Liu; Carlos Mullov; Tu Anh Dinh; Sai Koneru; Alexander Waibel; Jan Niehues,,,iwslt2024.txt
+5,2024,paper,Empowering Low-Resource Language Translation: Methodologies for Bhojpuri-Hindi and Marathi-Hindi ASR and MT,Harpreet Singh Anand; Amulya Ratna Dash; Yashvardhan Sharma,,,iwslt2024.txt
+5,2024,paper,Recent Highlights in Multilingual and Multimodal Speech Translation,Danni Liu; Jan Niehues,,,iwslt2024.txt
+5,2024,paper,Word Order in English-Japanese Simultaneous Interpretation: Analyses and Evaluation using Chunk-wise Monotonic Translation,Kosuke Doi; Yuka Ko; Mana Makinae; Katsuhito Sudoh; Satoshi Nakamura,,,iwslt2024.txt
+5,2024,paper,Leveraging Synthetic Audio Data for End-to-End Low-Resource Speech Translation,Yasmin Moslem,,,iwslt2024.txt
+5,2024,paper,HW-TSC’s Simultaneous Speech Translation System for IWSLT 2024,Shaojun Li; Zhiqiang Rao; Bin Wei; Yuanchang Luo; Zhanglin Wu; Zongyao Li; Hengchao Shang; Jiaxin Guo; Daimeng Wei; Hao Yang,,,iwslt2024.txt
+5,2024,paper,UoM-DFKI submission to the low resource shared task,Rishu Kumar; Aiden Williams; Claudia Borg; Simon Ostermann,,,iwslt2024.txt
+5,2024,paper,HW-TSC’s submission to the IWSLT 2024 Subtitling track,Yuhao Xie; Yuanchang Luo; Zongyao Li; Zhanglin Wu; Xiaoyu Chen; Zhiqiang Rao; Shaojun Li; Hengchao Shang; Jiaxin Guo; Daimeng Wei; Hao Yang,,,iwslt2024.txt
+5,2024,paper,"Charles Locock, Lowcock or Lockhart? Offline Speech Translation: Test Suite for Named Entities",Maximilian Awiszus; Jan Niehues; Marco Turchi; Sebastian Stüker; Alexander Waibel,,,iwslt2024.txt
+5,2024,paper,Fixed and Adaptive Simultaneous Machine Translation Strategies Using Adapters,Abderrahmane Issam; Yusuf Can Semerci; Jan Scholtes; Gerasimos Spanakis,,,iwslt2024.txt
+5,2024,paper,IWSLT 2024 Indic Track system description paper: Speech-to-Text Translation from English to multiple Low-Resource Indian Languages,Deepanjali Singh; Ayush Anand; Abhyuday Chaturvedi; Niyati Baliyan,,,iwslt2024.txt
+5,2024,session,Organizers,,,,iwslt2024.txt
+5,2024,talk,Organizing committee,Elizabeth Salesky (organizer); Marcello Federico (organizer); Marine Carpuat (organizer),Organizers,,iwslt2024.txt
+6,2025,paper,Streaming Sequence Transduction through Dynamic Compression,Weiting Tan; Yunmo Chen; Tongfei Chen; Guanghui Qin; Haoran Xu; Chenyu Zhang; Benjamin Van Durme; Philipp Koehn,,,iwslt2025.txt
+6,2025,paper,NUTSHELL: A Dataset for Abstract Generation from Scientific Talks,Maike Züfle; Sara Papi; Beatrice Savoldi; Marco Gaido; Luisa Bentivogli; Jan Niehues,,,iwslt2025.txt
+6,2025,paper,Quality-Aware Decoding: Unifying Quality Estimation and Decoding,Sai Koneru; Matthias Huck; Miriam Exel; Jan Niehues,,,iwslt2025.txt
+6,2025,paper,The Warmup Dilemma: How Learning Rate Strategies Impact Speech-to-Text Model Convergence,Marco Gaido; Sara Papi; Luisa Bentivogli; Alessio Brutti; Mauro Cettolo; Roberto Gretter; Marco Matassoni; Mohamed Nabih; Matteo Negri,,,iwslt2025.txt
+6,2025,paper,SSR: Alignment-Aware Modality Connector for Speech Language Models,Weiting Tan; Hirofumi Inaguma; Ning Dong; Paden D. Tomasello; Xutai Ma,,,iwslt2025.txt
+6,2025,paper,SparQLe: Speech Queries to Text Translation Through LLMs,Amirbek Djanibekov; Hanan Aldarmaki,,,iwslt2025.txt
+6,2025,paper,Effects of automatic alignment on speech translation metrics,Matt Post; Hieu Hoang,,,iwslt2025.txt
+6,2025,paper,Conversational SimulMT: Efficient Simultaneous Translation with Large Language Models,Minghan Wang; Thuy-Trang Vu; Yuxia Wang; Ehsan Shareghi; Gholamreza Haffari,,,iwslt2025.txt
+6,2025,paper,Kuvost: A Large-Scale Human-Annotated English to Central Kurdish Speech Translation Dataset Driven from English Common Voice,Mohammad Mohammadamini; Daban Jaff; Sara Jamal; Ibrahim Ahmed; Hawkar Omar; Darya Sabr; Marie Tahon; Antoine Laurent,,,iwslt2025.txt
+6,2025,paper,Literary Translations and Synthetic Data for Machine Translation of Low-resourced Middle Eastern Languages,Sina Ahmadi; Razhan Hameed; Rico Sennrich,,,iwslt2025.txt
+6,2025,paper,Prompting LLMs: Length Control for Isometric Machine Translation,Dávid Javorský; Ondřej Bojar; François Yvon,,,iwslt2025.txt
+6,2025,paper,Human-Evaluated Urdu-English Speech Corpus: Advancing Speech-to-Text for Low-Resource Languages,Humaira Mehmood; Sadaf Abdul Rauf,,,iwslt2025.txt
+6,2025,paper,FFSTC 2: Extending the Fongbe to French Speech Translation Corpus,D. Fortuné KPONOU; Salima Mdhaffar; Fréjus A. A. Laleye; Eugène Cokou Ezin; Yannick Estève,,,iwslt2025.txt
+6,2025,paper,HENT-SRT: Hierarchical Efficient Neural Transducer with Self-Distillation for Joint Speech Recognition and Translation,Amir Hussein; Cihan Xiao; Matthew Wiesner; Dan Povey; Leibny Paola Garcia; Sanjeev Khudanpur,,,iwslt2025.txt
+6,2025,paper,Swiss German Speech Translation and the Curse of Multidialectality,Martin Bär; Andrea De Marco; Gorka Labaka,,,iwslt2025.txt
+6,2025,paper,CDAC-SVNIT submission for IWSLT 2025 Indic track shared task,Mukund K. Roy; Karunesh Arora; Praveen Kumar Chandaliya; Rohit Kumar; Pruthwik Mishra,,,iwslt2025.txt
+6,2025,paper,NAVER LABS Europe Submission to the Instruction-following Track,Beomseok Lee; Marcely Zanon Boito; Laurent Besacier; Ioan Calapodescu,,,iwslt2025.txt
+6,2025,paper,JU-CSE-NLP’s Cascaded Speech to Text Translation Systems for IWSLT 2025 in Indic Track,Debjit Dhar; Soham Lahiri; Tapabrata Mondal; Sivaji Bandyopadhyay,,,iwslt2025.txt
+6,2025,paper,NYA’s Offline Speech Translation System for IWSLT 2025,Wenxuan Wang; Yingxin Zhang; Yifan Jin; Binbin Du; Yuke Li,,,iwslt2025.txt
+6,2025,paper,KIT’s Low-resource Speech Translation Systems for IWSLT2025: System Enhancement with Synthetic Data and Model Regularization,Zhaolin Li; Yining Liu; Danni Liu; Tuan Nam Nguyen; Enes Yavuz Ugan; Tu Anh Dinh; Carlos Mullov; Alexander Waibel; Jan Niehues,,,iwslt2025.txt
+6,2025,paper,AppTek’s Automatic Speech Translation: Generating Accurate and Well-Readable Subtitles,Frithjof Petrick; Patrick Wilken; Evgeny Matusov; Nahuel Unai Roselló Beneitez; Sarah Beranek,,,iwslt2025.txt
+6,2025,paper,KIT’s Offline Speech Translation and Instruction Following Submission for IWSLT 2025,Sai Koneru; Maike Züfle; Thai Binh Nguyen; Seymanur Akti; Jan Niehues; Alexander Waibel,,,iwslt2025.txt
+6,2025,paper,IWSLT 2025 Indic Track System Description Paper: Speech-to-Text Translation from Low-Resource Indian Languages (Bengali and Tamil) to English,Sayan Das; Soham Chaudhuri; Dipanjan Saha; Dipankar Das; Sivaji Bandyopadhyay,,,iwslt2025.txt
+6,2025,paper,ALADAN at IWSLT25 Low-resource Arabic Dialectal Speech Translation Task,Josef Jon; Waad Ben Kheder; André Beyer; Claude Barras; Jean-Luc Gauvain,,,iwslt2025.txt
+6,2025,paper,QUESPA Submission for the IWSLT 2025 Dialectal and Low-resource Speech Translation Task,John E. Ortega; Rodolfo Joel Zevallos; William Chen; Idris Abdulmumin,,,iwslt2025.txt
+6,2025,paper,BUINUS at IWSLT: Evaluating the Impact of Data Augmentation and QLoRA-based Fine-Tuning for Maltese to English Speech Translation,Filbert Aurelian Tjiaranata; Vallerie Alexandra Putra; Eryawan Presma Yulianrifat; Ikhlasul Akmal Hanif,,,iwslt2025.txt
+6,2025,paper,LIA and ELYADATA systems for the IWSLT 2025 low-resource speech translation shared task,Chaimae Chellaf; Haroun Elleuch; Othman Istaiteh; D. Fortuné KPONOU; Fethi Bougares; Yannick Estève; Salima Mdhaffar,,,iwslt2025.txt
+6,2025,paper,CUNI-NL@IWSLT 2025: End-to-end Offline Speech Translation and Instruction Following with LLMs,Nam Luu; Ondřej Bojar,,,iwslt2025.txt
+6,2025,paper,GMU Systems for the IWSLT 2025 Low-Resource Speech Translation Shared Task,Chutong Meng; Antonios Anastasopoulos,,,iwslt2025.txt
+6,2025,paper,BeaverTalk: Oregon State University’s IWSLT 2025 Simultaneous Speech Translation System,Matthew Raffel; Victor Agostinelli III; Lizhong Chen,,,iwslt2025.txt
+6,2025,paper,CMU’s IWSLT 2025 Simultaneous Speech Translation System,Siqi Ouyang; Xi Xu; Lei Li,,,iwslt2025.txt
+6,2025,paper,JHU IWSLT 2025 Low-resource System Description,Nathaniel Romney Robinson; Niyati Bafna; Xiluo He; Tom Lupicki; Lavanya Shankar; Cihan Xiao; Qi Sun; Kenton Murray; David Yarowsky,,,iwslt2025.txt
+6,2025,paper,SYSTRAN @ IWSLT 2025 Low-resource track,Marko Avila; Josep Crego,,,iwslt2025.txt
+6,2025,paper,IIITH-BUT system for IWSLT 2025 low-resource Bhojpuri to Hindi speech translation,Bhavana Akkiraju; Aishwarya Pothula; Santosh Kesiraju; Anil Vuppala,,,iwslt2025.txt
+6,2025,paper,MLLP-VRAIN UPV system for the IWSLT 2025 Simultaneous Speech Translation Translation task,Jorge Iranzo-Sánchez; Javier Iranzo-Sánchez; Adrián Giménez Pastor; Jorge Civera Saiz; Alfons Juan,,,iwslt2025.txt
+6,2025,paper,Instituto de Telecomunicações at IWSLT 2025: Aligning Small-Scale Speech and Language Models for Speech-to-Text Learning,Giuseppe Attanasio; Sonal Sannigrahi; Ben Peters; André F. T. Martins,,,iwslt2025.txt
+6,2025,paper,Bemba Speech Translation: Exploring a Low-Resource African Language,Muhammad Hazim Al Farouq; Aman Kassahun Wassie; Yasmin Moslem,,,iwslt2025.txt
+6,2025,paper,NAIST Offline Speech Translation System for IWSLT 2025,Ruhiyah Faradishi Widiaputri; Haotian Tan; Jan Meyer Saragih; Yuka Ko; Katsuhito Sudoh; Satoshi Nakamura; Sakriani Sakti,,,iwslt2025.txt
+6,2025,paper,NAIST Simultaneous Speech Translation System for IWSLT 2025,Haotian Tan; Ruhiyah Faradishi Widiaputri; Jan Meyer Saragih; Yuka Ko; Katsuhito Sudoh; Satoshi Nakamura; Sakriani Sakti,,,iwslt2025.txt
+6,2025,paper,Efficient Speech Translation through Model Compression and Knowledge Distillation,Yasmin Moslem,,,iwslt2025.txt
+6,2025,paper,Simultaneous Translation with Offline Speech and LLM Models in CUNI Submission to IWSLT 2025,Dominik Macháček; Peter Polák,,,iwslt2025.txt
+6,2025,paper,Effectively combining Phi-4 and NLLB for Spoken Language Translation: SPRING Lab IITM’s submission to Low Resource Multilingual Indic Track,Sankalpa Sarkar; Samriddhi Kashyap; Advait Joglekar; Srinivasan Umesh,,,iwslt2025.txt
+6,2025,paper,HITSZ’s End-To-End Speech Translation Systems Combining Sequence-to-Sequence Auto Speech Recognition Model and Indic Large Language Model for IWSLT 2025 in Indic Track,Xuchen Wei; Yangxin Wu; Yaoyin Zhang; Henglyu Liu; Kehai Chen; Xuefeng Bai; Min Zhang,,,iwslt2025.txt
+6,2025,paper,Findings of the IWSLT 2025 Evaluation Campaign,Idris Abdulmumin; Victor Agostinelli; Tanel Alumäe; Antonios Anastasopoulos; Luisa Bentivogli; Ondřej Bojar; Claudia Borg; Fethi Bougares; Roldano Cattoni; Mauro Cettolo; Lizhong Chen; William Chen; Raj Dabre; Yannick Estève; Marcello Federico; Mark Fishel; Marco Gaido; Dávid Javorský; Marek Kasztelnik; Fortuné Kponou; Mateusz Krubiński; Tsz Kin Lam; Danni Liu; Evgeny Matusov; Chandresh Kumar Maurya; John P. McCrae; Salima Mdhaffar; Yasmin Moslem; Kenton Murray; Satoshi Nakamura; Matteo Negri; Jan Niehues; Atul Kr. Ojha; John E. Ortega; Sara Papi; Pavel Pecina; Peter Polák; Piotr Połeć; Ashwin Sankar; Beatrice Savoldi; Nivedita Sethiya; Claytone Sikasote; Matthias Sperber; Sebastian Stüker; Katsuhito Sudoh; Brian Thompson; Marco Turchi; Alexander Waibel; Patrick Wilken; Rodolfo Joel Zevallos; Vilem Zouhar; Maike Züfle,,,iwslt2025.txt
+6,2025,session,Organizers,,,,iwslt2025.txt
+6,2025,talk,Organizing committee,Elizabeth Salesky (organizer); Marcello Federico (organizer); Antonios Anastasopoulos (organizer),Organizers,,iwslt2025.txt
+7,2026,paper,Towards Zero-Shot SLU: An Empirical Study of Competing Architectural Paradigms,Beomseok Lee; Marco Gaido; Ioan Calapodescu; Laurent Besacier; Matteo Negri,,,iwslt2026.txt
+7,2026,paper,Redefining Machine Simultaneous Interpretation: From Incremental Translation to Human-Like Strategies,Qianen Zhang; Zeyu Yang; Satoshi Nakamura,,,iwslt2026.txt
+7,2026,paper,A Practical Evaluation Method for Long-Form Simultaneous Speech-to-Speech Translation,Yulin Xue; Siqi Ouyang; Lei Li,,,iwslt2026.txt
+7,2026,paper,Selected-Layer Codec Compression for Compact Speech Translation Models: An IWSLT 2026 English-to-Chinese Submission,Alonso Palomino,,,iwslt2026.txt
+7,2026,paper,Team QUESPA System Submission for the IWSLT 2026 Dialectal and Low-resource Speech Translation Task,John E. Ortega; Rodolfo Joel Zevallos; Fabrício Carraro; Stephanny Gabriela Sánchez Bautista; Chad Howe,,,iwslt2026.txt
+7,2026,paper,ADAPT–MTU HAI at IWSLT2026: Robust Cascaded Speech Translation for Bhojpuri–Hindi and Irish–English,Pournima Sonawane; Haithem Afli,,,iwslt2026.txt
+7,2026,paper,The FBK Sentence-Aware Subtitling System at the IWSLT 2026 Subtitling Track,Mauro Cettolo; Roldano Cattoni; Matteo Negri; Luisa Bentivogli,,,iwslt2026.txt
+7,2026,paper,KIT’s Submission to Cross-Lingual Voice Cloning in IWSLT 2026,Seymanur Akti; Alexander Waibel,,,iwslt2026.txt
+7,2026,paper,HW-TSC’s Submissions to the IWSLT 2026 Offline Speech Translation Task,Boqi Huang; Daimeng Wei; Jiaxin Guo; Yuanchang Luo; Hengchao Shang; Zongyao Li; Zhiqiang Rao; Jinlong Yang; Zhanglin Wu; Yu He; Xiaoqing Lan,,,iwslt2026.txt
+7,2026,paper,HW-TSC’s Submission to the IWSLT 2026 Subtitling Track,Xiaoqing Lan; Daimeng Wei; Jiaxin GUO; Yuanchang Luo; Hengchao Shang; Zongyao Li; Zhiqiang Rao; Jinlong Yang; Zhanglin Wu; Boqi Huang; Yu He,,,iwslt2026.txt
+7,2026,paper,HW-TSC’s Submission to the IWSLT 2026 Cross-Lingual Voice Cloning Track,Yu He; Daimeng Wei; Jiaxin Guo; Yuanchang Luo; Hengchao Shang; Zongyao Li; Zhiqiang Rao; Jinlong Yang; Zhanglin Wu; Boqi Huang; Xiaoqing Lan,,,iwslt2026.txt
+7,2026,paper,Balancing Linguistic Intelligibility and Speaker Identity in Zero-Shot Cross-Lingual Voice Cloning,Mo Ahtasam; Jamal uddin; Mohammad Nadeem,,,iwslt2026.txt
+7,2026,paper,CUHKSZ Simultaneous Speech Translation System for IWSLT 2026,Zeyu Yang; Satoshi Nakamura,,,iwslt2026.txt
+7,2026,paper,Fleurs-Badini: Translation and Recording Fleurs Dataset for Badini Variant of Northern Kurdish,Mohammad Mohammadamini; Dilgash Mohammed Salih Tayib; Dezheen H. Abdulazeez; Barzan Hussein Mohammed; Imad Saeed Sadeeq; Aveen Jalal Mohammed; Amera Ismail Melhum; Abuobaida Abdullah Dheyab,,,iwslt2026.txt
+7,2026,paper,LIUM Submission for IWSLT 2026 Low-resource Speech Translation Track,Mohammad Mohammadamini; Marie Tahon,,,iwslt2026.txt
+7,2026,paper,Multilingual Long-Form Speech Instruction Following: KIT’s Submission to IWSLT 2026,Enes Yavuz Ugan; Maike Züfle; Yuka Ko; Supriti Sinhamahapatra; Fabian Retkowski; Seymanur Akti; Jan Niehues; Alexander Waibel,,,iwslt2026.txt
+7,2026,paper,NAVER LABS Europe Submission to the Instruction-following 2026 Short Track,Marcely Zanon Boito; Hemant Yadav; Jean-Luc Meunier; Ioan Calapodescu,,,iwslt2026.txt
+7,2026,paper,CATENG Submission for the IWSLT 2026: Dialectal and Low-resource Speech Translation Task,Rodolfo Joel Zevallos; Marc Casals; John E. Ortega; Fabrício Carraro; Pol Buitrago; Guillermo Cámbara,,,iwslt2026.txt
+7,2026,paper,BSC’s Submission to the Instruction Following Track of IWSLT 2026,Oriol Pareras; Joan Llado; Pol Buitrago; Marc Casals-Salvador; Federico Costa; Cristina Espana-Bonet,,,iwslt2026.txt
+7,2026,paper,Towards Dynamic Attention Masking for Simultaneous Speech Translation,Benjamin Pong,,,iwslt2026.txt
+7,2026,paper,Diet-KIT: Post-Training Quantization for Speech LLMs,Danni Liu; Sai Koneru; Jan Niehues,,,iwslt2026.txt
+7,2026,paper,A Pocket Offline Model for Simultaneous Speech Translation as CUNI Submission to IWSLT 2026,Aziz Sharipov Ortega; Dominik Macháček,,,iwslt2026.txt
+7,2026,paper,NeMo@IWSLT 2026: Cascaded System for Simultaneous Speech Translation,Lilit Grigoryan; Vladimir Bataev; Andrei Andrusenko; Oleksii Hrinchuk; Davit Karamyan; Enas Albasiri; Vitaly Lavrukhin; Nikolay Karpov; Boris Ginsburg,,,iwslt2026.txt
+7,2026,paper,MLLP-VRAIN UPV System for the IWSLT 2026 Simultaneous Speech Translation Task,Jorge Iranzo-Sánchez; Gerard Mas-Mollà; Adrià Gimenez; Jorge Civera Saiz; Albert Sanchis; Alfons Juan,,,iwslt2026.txt
+7,2026,paper,"One Voice, Many Tongues: Cross-Lingual Voice Cloning for Scientific Speech",Amanuel Gizachew Abebe; Yasmin Moslem,,,iwslt2026.txt
+7,2026,paper,Mapudungun-Spanish Speech Translation: A Low-Resource End-to-End System for the IWSLT 2026 Shared Task,Diego Alberto Barriga Martínez; Amilkar Gazque; Mikel Segura Elizalde; Carlos Daniel Hernandez Mena; Ximena Gutierrez-Vasques; Ivan Vladimir Meza Ruiz,,,iwslt2026.txt
+7,2026,paper,Test-Time Adaptation of an Offline Multimodal Foundation Model for Simultaneous Speech Translation,Yi Xing; Manli Yu; Pengfei Liu; Helen Meng,,,iwslt2026.txt
+7,2026,paper,AURA-ST: Acoustic-Unconstrained Residual Architecture for Speech Translation,Barathi Ganesh HB; Michal Ptaszynski; Jairam R; Reshma Unnikrishnan,,,iwslt2026.txt
+7,2026,paper,FBK’s Long-form SpeechLLMs for IWSLT 2026 Instruction Following,Zhihang Xie; Marco Gaido; Sara Papi; Matteo Negri; Luisa Bentivogli,,,iwslt2026.txt
+7,2026,paper,Pinch-AST: Robust Cascaded Speech Translation System for the IWSLT 2026 Simultaneous Speech Translation Task,Carlos Bentes; Christian Safka,,,iwslt2026.txt
+7,2026,paper,IIIT-BGP IWSLT 2026 Systems for Low-resource ST,Kaustuk Pratap Singh; Dipanshu; Vedant Singh; Kumar Rishu,,,iwslt2026.txt
+7,2026,paper,AlignAtt4LLM: Fast AlignAtt for Decoder-Only LLMs at IWSLT 2026 Simultaneous Speech Translation Task,Quentin Fuxa; Dominik Macháček,,,iwslt2026.txt
+7,2026,paper,The CUHKSZ System for the IWSLT 2026 Low-Resource Speech-to-Text Task,ruiyan SUN; Qingming Li; Satoshi Nakamura,,,iwslt2026.txt
+7,2026,paper,Hurdles of Automatic Metric for Speech Translation Evaluation,Victor Eugen Zarzu; Vilem Zouhar,,,iwslt2026.txt
+7,2026,paper,Optimization of Voice Translation Systems for Indigenous Languages: Retraining the NLLB-200 Model for the Quechua–Spanish Pair,Mitzuko Davis Quispe Callañaupa; Max Erixon Toledo Bernal; Ronil Nilo Torres Bautista; Patrick Michael Pumaccahua Huallpa,,,iwslt2026.txt
+7,2026,paper,Tie-Calibrated COMETKiwi for Speech Translation Quality Estimation: IWSLT2026 Metrics Track,Mubashir Hussain Shah; Aymen Fatima; Kiho Choi; Daehee Jang,,,iwslt2026.txt
+7,2026,paper,HydraQE: OSU’s Submission for the IWSLT 2026 Speech Translation Metrics Shared Task,Kevin Krahn; Eric Fosler-Lussier,,,iwslt2026.txt
+7,2026,paper,Lexilogic@IWSLT 2026: Pairwise Ranking Fine-tuning of CometKiwi for Speech Translation Quality Estimation,Pranav Gupta,,,iwslt2026.txt
+7,2026,paper,Speech Translation and Metrics in 2026: Findings of the IWSLT Campaign,David Ifeoluwa Adelani; Victor Agostinelli; Antonios Anastasopoulos; Luisa Bentivogli; Ondřej Bojar; Sébastien Bratières; Marine Carpuat; Fabrício Carraro; Roldano Cattoni; Mauro Cettolo; Lizhong Chen; Marcello Federico; Marco Gaido; Mahendra Gupta; HyoJung Han; Ali Hatami; Lewis C. Howe; Dávid Javorský; Yejin Jeon; Marek Kasztelnik; Antoine Laurent; Danni Liu; Nam Luu; Min Ma; Dominik Macháček; Marie Maltais; Evgeny Matusov; John P. McCrae; Chutong Meng; Chandresh Kumar Maurya; Mohammad Mohammadamini; Yasmin Moslem; Kenton Murray; Satoshi Nakamura; Matteo Negri; Jan Niehues; Atul Kr. Ojha; John E. Ortega; Siqi Ouyang; Sara Papi; Peter Polák; Fabian Retkowski; Stephanny Sánchez; Beatrice Savoldi; Claytone Sikasote; Matthias Sperber; Sebastian Stüker; Katsuhito Sudoh; Marie Tahon; Marco Turchi; Alexander Waibel; Patrick Wilken; Rodolfo Joel Zevallos; Vilem Zouhar; Maike Züfle,,,iwslt2026.txt
+7,2026,session,Organizers,,,,iwslt2026.txt
+7,2026,talk,Organizing committee,Elizabeth Salesky (organizer); Antonios Anastasopoulos (organizer); Matteo Negri (organizer); Marcello Federico (organizer),Organizers,,iwslt2026.txt

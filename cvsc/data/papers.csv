@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Vector Space Semantic Parsing: A Framework for Compositional Vector Space Models,Jayant Krishnamurthy; Tom Mitchell,,,cvsc2013.txt
+1,2013,paper,Learning from errors: Using vector-based compositional semantics for parse reranking,Phong Le; Willem Zuidema; Remko Scha,,,cvsc2013.txt
+1,2013,paper,A Structured Distributional Semantic Model : Integrating Structure with Semantics,Kartik Goyal; Sujay Kumar Jauhar; Huiying Li; Mrinmaya Sachan; Shashank Srivastava; Eduard Hovy,,,cvsc2013.txt
+1,2013,paper,Letter N-Gram-based Input Encoding for Continuous Space Language Models,Henning Sperr; Jan Niehues; Alex Waibel,,,cvsc2013.txt
+1,2013,paper,Transducing Sentences to Syntactic Feature Vectors: an Alternative Way to “Parse”?,Fabio Massimo Zanzotto; Lorenzo Dell’Arciprete,,,cvsc2013.txt
+1,2013,paper,General estimation and evaluation of compositional distributional semantic models,Georgiana Dinu; Nghia The Pham; Marco Baroni,,,cvsc2013.txt
+1,2013,paper,Applicative structure in vector space models,Márton Makrai; David Mark Nemeskey; András Kornai,,,cvsc2013.txt
+1,2013,paper,Determining Compositionality of Expresssions Using Various Word Space Models and Methods,Lubomír Krčmář; Karel Ježek; Pavel Pecina,,,cvsc2013.txt
+1,2013,paper,“Not not bad” is not “bad”: A distributional account of negation,Karl Moritz Hermann; Edward Grefenstette; Phil Blunsom,,,cvsc2013.txt
+1,2013,paper,Towards Dynamic Word Sense Discrimination with Random Indexing,Hans Moen; Erwin Marsi; Björn Gambäck,,,cvsc2013.txt
+1,2013,paper,A Generative Model of Vector Space Semantics,Jacob Andreas; Zoubin Ghahramani,,,cvsc2013.txt
+1,2013,paper,Aggregating Continuous Word Embeddings for Information Retrieval,Stéphane Clinchant; Florent Perronnin,,,cvsc2013.txt
+1,2013,paper,Answer Extraction by Recursive Parse Tree Descent,Christopher Malon; Bing Bai,,,cvsc2013.txt
+1,2013,paper,Recurrent Convolutional Neural Networks for Discourse Compositionality,Nal Kalchbrenner; Phil Blunsom,,,cvsc2013.txt
+1,2013,session,Organizers,,,,cvsc2013.txt
+1,2013,talk,Organizing committee,Alexandre Allauzen (organizer); Hugo Larochelle (organizer); Christopher D. Manning (organizer); Richard Socher (organizer),Organizers,,cvsc2013.txt
+2,2015,paper,Learning Embeddings for Transitive Verb Disambiguation by Implicit Tensor Factorization,Kazuma Hashimoto; Yoshimasa Tsuruoka,,,cvsc2015.txt
+2,2015,paper,Recursive Neural Networks Can Learn Logical Semantics,Samuel R. Bowman; Christopher Potts; Christopher D. Manning,,,cvsc2015.txt
+2,2015,paper,Concept Extensions as the Basis for Vector-Space Semantics: Combining Distributional and Ontological Information about Entities,Jackie Chi Kit Cheung,,,cvsc2015.txt
+2,2015,paper,Joint Semantic Relevance Learning with Text Data and Graph Knowledge,Dongxu Zhang; Bin Yuan; Dong Wang; Rong Liu,,,cvsc2015.txt
+2,2015,paper,Exploring the effect of semantic similarity for Phrase-based Machine Translation,Kunal Sachdeva; Dipti Sharma,,,cvsc2015.txt
+2,2015,paper,Incremental Adaptation Strategies for Neural Network Language Models,Alex Ter-Sarkisov; Holger Schwenk; Fethi Bougares; Loïc Barrault,,,cvsc2015.txt
+2,2015,paper,Observed versus latent features for knowledge base and text inference,Kristina Toutanova; Danqi Chen,,,cvsc2015.txt
+2,2015,session,Organizers,,,,cvsc2015.txt
+2,2015,talk,Organizing committee,Alexandre Allauzen (organizer); Edward Grefenstette (organizer); Karl Moritz Hermann (organizer); Hugo Larochelle (organizer); Scott Wen-tau Yih (organizer),Organizers,,cvsc2015.txt

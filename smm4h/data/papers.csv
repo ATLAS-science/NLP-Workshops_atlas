@@ -1,0 +1,125 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Extracting Kinship from Obituary to Enhance Electronic Health Records for Genetic Research,Kai He; Jialun Wu; Xiaoyong Ma; Chong Zhang; Ming Huang; Chen Li; Lixia Yao,,,smm4h2019.txt
+1,2019,paper,Lexical Normalization of User-Generated Medical Text,Anne Dirkson; Suzan Verberne; Wessel Kraaij,,,smm4h2019.txt
+1,2019,paper,Overview of the Fourth Social Media Mining for Health (SMM4H) Shared Tasks at ACL 2019,Davy Weissenbacher; Abeed Sarker; Arjun Magge; Ashlynn Daughton; Karen O’Connor; Michael J. Paul; Graciela Gonzalez-Hernandez,,,smm4h2019.txt
+1,2019,paper,MedNorm: A Corpus and Embeddings for Cross-terminology Medical Concept Normalisation,Maksim Belousov; William G. Dixon; Goran Nenadic,,,smm4h2019.txt
+1,2019,paper,Passive Diagnosis Incorporating the PHQ-4 for Depression and Anxiety,Fionn Delahunty; Robert Johansson; Mihael Arcan,,,smm4h2019.txt
+1,2019,paper,HITSZ-ICRC: A Report for SMM4H Shared Task 2019-Automatic Classification and Extraction of Adverse Effect Mentions in Tweets,Shuai Chen; Yuanhang Huang; Xiaowei Huang; Haoming Qin; Jun Yan; Buzhou Tang,,,smm4h2019.txt
+1,2019,paper,KFU NLP Team at SMM4H 2019 Tasks: Want to Extract Adverse Drugs Reactions from Tweets? BERT to The Rescue,Zulfat Miftahutdinov; Ilseyar Alimova; Elena Tutubalina,,,smm4h2019.txt
+1,2019,paper,Approaching SMM4H with Merged Models and Multi-task Learning,Tilia Ellendorff; Lenz Furrer; Nicola Colic; Noëmi Aepli; Fabio Rinaldi,,,smm4h2019.txt
+1,2019,paper,"Identifying Adverse Drug Events Mentions in Tweets Using Attentive, Collocated, and Aggregated Medical Representation",Xinyan Zhao; Deahan Yu; V.G.Vinod Vydiswaran,,,smm4h2019.txt
+1,2019,paper,Correlating Twitter Language with Community-Level Health Outcomes,Arno Schneuwly; Ralf Grubenmann; Séverine Rion Logean; Mark Cieliebak; Martin Jaggi,,,smm4h2019.txt
+1,2019,paper,Affective Behaviour Analysis of On-line User Interactions: Are On-line Support Groups More Therapeutic than Twitter?,Giuliano Tortoreto; Evgeny Stepanov; Alessandra Cervone; Mateusz Dubiel; Giuseppe Riccardi,,,smm4h2019.txt
+1,2019,paper,Transfer Learning for Health-related Twitter Data,Anne Dirkson; Suzan Verberne,,,smm4h2019.txt
+1,2019,paper,NLP@UNED at SMM4H 2019: Neural Networks Applied to Automatic Classifications of Adverse Effects Mentions in Tweets,Javier Cortes-Tejada; Juan Martinez-Romo; Lourdes Araujo,,,smm4h2019.txt
+1,2019,paper,Detecting and Extracting of Adverse Drug Reaction Mentioning Tweets with Multi-Head Self Attention,Suyu Ge; Tao Qi; Chuhan Wu; Yongfeng Huang,,,smm4h2019.txt
+1,2019,paper,Deep Learning for Identification of Adverse Effect Mentions In Twitter Data,Paul Barry; Ozlem Uzuner,,,smm4h2019.txt
+1,2019,paper,Using Machine Learning and Deep Learning Methods to Find Mentions of Adverse Drug Reactions in Social Media,Pilar López Úbeda; Manuel Carlos Diaz-Galiano; María-Teresa Martín-Valdivia; L. Alfonso Urena Lopez,,,smm4h2019.txt
+1,2019,paper,Towards Text Processing Pipelines to Identify Adverse Drug Events-related Tweets: University of Michigan @ SMM4H 2019 Task 1,V.G.Vinod Vydiswaran; Grace Ganzel; Bryan Romas; Deahan Yu; Amy Austin; Neha Bhomia; Socheatha Chan; Stephanie Hall; Van Le; Aaron Miller; Olawunmi Oduyebo; Aulia Song; Radhika Sondhi; Danny Teng; Hao Tseng; Kim Vuong; Stephanie Zimmerman,,,smm4h2019.txt
+1,2019,paper,Neural Network to Identify Personal Health Experience Mention in Tweets Using BioBERT Embeddings,Shubham Gondane,,,smm4h2019.txt
+1,2019,paper,Give It a Shot: Few-shot Learning to Normalize ADR Mentions in Social Media Posts,Emmanouil Manousogiannis; Sepideh Mesbah; Alessandro Bozzon; Selene Baez Santamaria; Robert Jan Sips,,,smm4h2019.txt
+1,2019,paper,BIGODM System in the Social Media Mining for Health Applications Shared Task 2019,Chen-Kai Wang; Hong-Jie Dai; Bo-Hung Wang,,,smm4h2019.txt
+1,2019,paper,Detection of Adverse Drug Reaction Mentions in Tweets Using ELMo,Sarah Sarabadani,,,smm4h2019.txt
+1,2019,paper,"Adverse Drug Effect and Personalized Health Mentions, CLaC at SMM4H 2019, Tasks 1 and 4",Parsa Bagherzadeh; Nadia Sheikh; Sabine Bergler,,,smm4h2019.txt
+1,2019,paper,MIDAS@SMM4H-2019: Identifying Adverse Drug Reactions and Personal Health Experience Mentions from Twitter,Debanjan Mahata; Sarthak Anand; Haimin Zhang; Simra Shahid; Laiba Mehnaz; Yaman Kumar; Rajiv Ratn Shah,,,smm4h2019.txt
+1,2019,paper,Detection of Adverse Drug Reaction in Tweets Using a Combination of Heterogeneous Word Embeddings,Segun Taofeek Aroyehun; Alexander Gelbukh,,,smm4h2019.txt
+1,2019,paper,Identification of Adverse Drug Reaction Mentions in Tweets – SMM4H Shared Task 2019,Samarth Rawal; Siddharth Rawal; Saadat Anwar; Chitta Baral,,,smm4h2019.txt
+1,2019,session,Organizers,,,,smm4h2019.txt
+1,2019,talk,Organizing committee,Davy Weissenbacher (organizer); Graciela Gonzalez-Hernandez (organizer),Organizers,,smm4h2019.txt
+2,2024,paper,ThangDLU at #SMM4H 2024: Encoder-decoder models for classifying text data on social disorders in children and adolescents,Thang Ta; Abu Rahman; Lotfollah Najjar; Alexander Gelbukh,,,smm4h2024.txt
+2,2024,paper,CTYUN-AI@SMM4H-2024: Knowledge Extension Makes Expert Models,Yuming Fan; Dongming Yang; Lina Cao,,,smm4h2024.txt
+2,2024,paper,DILAB at #SMM4H 2024: RoBERTa Ensemble for Identifying Children’s Medical Disorders in English Tweets,Azmine Toushik Wasi; Sheikh Rahman,,,smm4h2024.txt
+2,2024,paper,DILAB at #SMM4H 2024: Analyzing Social Anxiety Effects through Context-Aware Transfer Learning on Reddit Data,Sheikh Rahman; Azmine Toushik Wasi,,,smm4h2024.txt
+2,2024,paper,Dolomites@#SMM4H 2024: Helping LLMs “Know The Drill” in Low-Resource Settings - A Study on Social Media Posts,Giuliano Tortoreto; Seyed Mahed Mousavi,,,smm4h2024.txt
+2,2024,paper,RIGA at SMM4H-2024 Task 1: Enhancing ADE discovery with GPT-4,Eduards Mukans; Guntis Barzdins,,,smm4h2024.txt
+2,2024,paper,Golden_Duck at #SMM4H 2024: A Transformer-based Approach to Social Media Text Classification,Md Ayon Mia; Mahshar Yahan; Hasan Murad; Muhammad Khan,,,smm4h2024.txt
+2,2024,paper,SRCB at #SMM4H 2024: Making Full Use of LLM-based Data Augmentation in Adverse Drug Event Extraction and Normalization,Hongyu Li; Yuming Zhang; Yongwei Zhang; Shanshan Jiang; Bin Dong,,,smm4h2024.txt
+2,2024,paper,LT4SG@SMM4H’24: Tweets Classification for Digital Epidemiology of Childhood Health Outcomes Using Pre-Trained Language Models,Dasun Athukoralage; Thushari Atapattu; Menasha Thilakaratne; Katrina Falkner,,,smm4h2024.txt
+2,2024,paper,UTRad-NLP at #SMM4H 2024: Why LLM-Generated Texts Fail to Improve Text Classification Models,Yosuke Yamagishi; Yuta Nakamura,,,smm4h2024.txt
+2,2024,paper,HBUT at #SMM4H 2024 Task1: Extraction and Normalization of Adverse Drug Events with a Large Language Model,Yuanzhi Ke; Hanbo Jin; Xinyun Wu; Caiquan Xiong,,,smm4h2024.txt
+2,2024,paper,SMM4H 2024: 5 Fold Cross Validation for Classification of tweets reporting children’s disorders,Lipika Dey; B Naik; Oppangi Poojita; Kovidh Pothireddi,,,smm4h2024.txt
+2,2024,paper,HBUT at #SMM4H 2024 Task2: Cross-lingual Few-shot Medical Entity Extraction using a Large Language Model,Yuanzhi Ke; Zhangju Yin; Xinyun Wu; Caiquan Xiong,,,smm4h2024.txt
+2,2024,paper,PCIC at SMM4H 2024: Enhancing Reddit Post Classification on Social Anxiety Using Transformer Models and Advanced Loss Functions,Leon Hecht; Victor Pozos; Helena Gomez Adorno; Gibran Fuentes-Pineda; Gerardo Sierra; Gemma Bel-Enguix,,,smm4h2024.txt
+2,2024,paper,Transformers at #SMM4H 2024: Identification of Tweets Reporting Children’s Medical Disorders And Effects of Outdoor Spaces on Social Anxiety Symptoms on Reddit Using RoBERTa,Kriti Singhal; Jatin Bedi,,,smm4h2024.txt
+2,2024,paper,Enhancing Social Media Health Prediction Certainty by Integrating Large Language Models with Transformer Classifiers,Sedigh Khademi; Christopher Palmer; Muhammad Javed; Jim Buttery; Gerardo Dimaguila,,,smm4h2024.txt
+2,2024,paper,PolyuCBS at SMM4H 2024: LLM-based Medical Disorder and Adverse Drug Event Detection with Low-rank Adaptation,Zhai Yu; Xiaoyi Bao; Emmanuele Chersoni; Beatrice Portelli; Sophia Lee; Jinghang Gu; Chu-Ren Huang,,,smm4h2024.txt
+2,2024,paper,Deloitte at #SMM4H 2024: Can GPT-4 Detect COVID-19 Tweets Annotated by Itself?,Harika Abburi; Nirmala Pudota; Balaji Veeramani; Edward Bowen; Sanmitra Bhattacharya,,,smm4h2024.txt
+2,2024,paper,IMS_medicALY at #SMM4H 2024: Detecting Impacts of Outdoor Spaces on Social Anxiety with Data Augmented Ensembling,Amelie Wuehrl; Lynn Greschner; Yarik Menchaca Resendiz; Roman Klinger,,,smm4h2024.txt
+2,2024,paper,"1024m at SMM4H 2024: Tasks 3, 5 & 6 - Self Reported Health Text Classification through Ensembles",Ram Kadiyala; M.V.P. Rao,,,smm4h2024.txt
+2,2024,paper,Experimenting with Transformer-based and Large Language Models for Classifying Effects of Outdoor Spaces on Social Anxiety in Social Media Data,Falwah Alhamed; Julia Ive; Lucia Specia,,,smm4h2024.txt
+2,2024,paper,interrupt-driven@SMM4H’24: Relevance-weighted Sentiment Analysis of Reddit Posts,Jessica Elliott; Roland Elliott,,,smm4h2024.txt
+2,2024,paper,IITRoorkee@SMM4H 2024 Cross-Platform Age Detection in Twitter and Reddit Using Transformer-Based Model,Thadavarthi Sankar; Dudekula Suraj; Mallamgari Reddy; Durga Toshniwal; Amit Agarwal,,,smm4h2024.txt
+2,2024,paper,SMM4H’24 Task6 : Extracting Self-Reported Age with LLM and BERTweet: Fine-Grained Approaches for Social Media Text,Jaskaran Singh; Jatin Bedi; Maninder Kaur,,,smm4h2024.txt
+2,2024,paper,AAST-NLP@#SMM4H’24: Finetuning Language Models for Exact Age Classification and Effect of Outdoor Spaces on Social Anxiety,Ahmed El-Sayed; Omar Nasr; Noha Tawfik,,,smm4h2024.txt
+2,2024,paper,CogAI@SMM4H 2024: Leveraging BERT-based Ensemble Models for Classifying Tweets on Developmental Disorders,Liza Dahiya; Rachit Bagga,,,smm4h2024.txt
+2,2024,paper,ADE Oracle at #SMM4H 2024: A Two-Stage NLP System for Extracting and Normalizing Adverse Drug Events from Tweets,Andrew S. Davis; Billy Dickson; Sandra Kübler,,,smm4h2024.txt
+2,2024,paper,BrainStorm @ iREL at #SMM4H 2024: Leveraging Translation and Topical Embeddings for Annotation Detection in Tweets,Manav Chaudhary; Harshit Gupta; Vasudeva Varma,,,smm4h2024.txt
+2,2024,paper,UKYNLP@SMM4H2024: Language Model Methods for Health Entity Tagging and Classification on Social Media (Tasks 4 & 5),Motasem Obeidat; Vinu Ekanayake; Md Sultan Al Nahian; Ramakanth Kavuluru,,,smm4h2024.txt
+2,2024,paper,LHS712_ADENotGood at #SMM4H 2024 Task 1: Deep-LLMADEminer: A deep learning and LLM pharmacovigilance pipeline for extraction and normalization of adverse drug event mentions on Twitter,Yifan Zheng; Jun Gong; Shushun Ren; Dalton Simancek; V.G.Vinod Vydiswaran,,,smm4h2024.txt
+2,2024,paper,HaleLab_NITK@SMM4H’24: Binary classification of English tweets reporting children’s medical disorders,Ritik Mahajan; Sowmya S.,,,smm4h2024.txt
+2,2024,paper,Team Yseop at #SMM4H 2024: Multilingual Pharmacovigilance Named Entity Recognition and Relation Extraction,Anubhav Gupta,,,smm4h2024.txt
+2,2024,paper,KUL@SMM4H2024: Optimizing Text Classification with Quality-Assured Augmentation Strategies,Sumam Francis; Marie-Francine Moens,,,smm4h2024.txt
+2,2024,paper,LHS712NV at #SMM4H 2024 Task 4: Using BERT to classify Reddit posts on non-medical substance use,Valeria Fraga; Neha Nair; Dalton Simancek; V.G.Vinod Vydiswaran,,,smm4h2024.txt
+2,2024,paper,712forTask7 at #SMM4H 2024 Task 7: Classifying Spanish Tweets Annotated by Humans versus Machines with BETO Models,Hafizh Yusuf; David Belmonte; Dalton Simancek; V.G.Vinod Vydiswaran,,,smm4h2024.txt
+2,2024,paper,TLab at #SMM4H 2024: Retrieval-Augmented Generation for ADE Extraction and Normalization,Jacob Berkowitz; Apoorva Srinivasan; Jose Miguel Acitores Cortina; Nicholas P Tatonetti,,,smm4h2024.txt
+2,2024,paper,BIT@UA at #SMM4H 2024 Tasks 1 and 5: finding adverse drug events and children’s medical disorders in English tweets,Luís Carlos Afonso; João Rafael Almeida; Rui Antunes; José Luís Oliveira,,,smm4h2024.txt
+2,2024,paper,FORCE: A Benchmark Dataset for Foodborne Disease Outbreak and Recall Event Extraction from News,Sudeshna Jana; Manjira Sinha; Tirthankar Dasgupta,,,smm4h2024.txt
+2,2024,paper,"Overview of #SMM4H 2024 – Task 2: Cross-Lingual Few-Shot Relation Extraction for Pharmacovigilance in French, German, and Japanese",Lisa Raithel; Philippe Thomas; Bhuvanesh Verma; Roland Roller; Hui-Syuan Yeh; Shuntaro Yada; Cyril Grouin; Shoko Wakamiya; Eiji Aramaki; Sebastian Möller; Pierre Zweigenbaum,,,smm4h2024.txt
+2,2024,paper,Overview of the 9th Social Media Mining for Health Applications (#SMM4H) Shared Tasks at ACL 2024 – Large Language Models and Generalizability for Social Media NLP,Dongfang Xu; Guillermo Garcia; Lisa Raithel; Philippe Thomas; Roland Roller; Eiji Aramaki; Shoko Wakamiya; Shuntaro Yada; Pierre Zweigenbaum; Karen O’Connor; Sai Samineni; Sophia Hernandez; Yao Ge; Swati Rajwal; Sudeshna Das; Abeed Sarker; Ari Z. Klein; Ana Schmidt; Vishakha Sharma; Raul Rodriguez-Esteban; Juan Banda; Ivan Flores Amaro; Davy Weissenbacher; Graciela Gonzalez-Hernandez,,,smm4h2024.txt
+2,2024,session,Organizers,,,,smm4h2024.txt
+2,2024,talk,Organizing committee,Dongfang Xu (organizer); Graciela Gonzalez-Hernandez (organizer),Organizers,,smm4h2024.txt
+3,2026,paper,A3S@C-DAC at #SMM4H-HeaRD 2026: Reasoning Meets Evidence: LLMs for Interpretable Insomnia Detection with Evidence Extraction in Clinical Notes,Abhishek Maity; Amol Shinde; Abhishek Suresh Kushare; Swapnil Pawar,,,smm4h2026.txt
+3,2026,paper,Gladiators at #SMM4H–HeaRD 2026: Multi-Seed XLM-RoBERTa Ensemble with Focal Loss and Per-Language Threshold Optimization for Multilingual Adverse Drug Event Detection,Ankit Kumar Singh,,,smm4h2026.txt
+3,2026,paper,LSI_UNED at #SMM4H–HeaRD 2026: Grid-Based Biomedical Named Entity Recognition Across Languages and Entity Types,Alicia Ramirez-Arrabe; Juan Martinez-Romo; Andres Duque,,,smm4h2026.txt
+3,2026,paper,SINAI at #SMM4H–HeaRD 2026: Multilingual Clinical NER with MrBERT-biomed and Optuna Hyperparameter Optimization,Lucas Molino Piñar; Manuel Carlos Diaz-Galiano; María-Teresa Martín-Valdivia,,,smm4h2026.txt
+3,2026,paper,Prestige at #SMM4H-HeaRD 2026: Binary Insomnia Classification from Clinical Notes Using LLMs with Chain-of-Thought Reasoning,Oyindolapo O. Komolafe,,,smm4h2026.txt
+3,2026,paper,Team Gazoo! at #SMM4H-HeaRD 2026: Zero-Training NER via Iterative LLM Prompt Self-Optimization for Opioid Impact Span Detection,Diego Estuar,,,smm4h2026.txt
+3,2026,paper,DNT at #SMM4H–HeaRD 2026: Leveraging BERT-based Encoders and LLMs for Medical Information Extraction,Doan Nhat Tien; Thìn Đặng Văn,,,smm4h2026.txt
+3,2026,paper,BIT.UA at #SMM4H–HeaRD 2026: Towards Multi-Class Multilingual Clinical Entity Recognition with Multi-Head CRF Ensembles,Richard A. A. Jonker; Sérgio Matos,,,smm4h2026.txt
+3,2026,paper,Bhramastra at #SMM4H-HeaRD 2026: A Multi-Stage Hunter-Judge Pipeline using DSPy-Optimized LLMs for Multilingual ADE Detection,Bhaarat Pachori,,,smm4h2026.txt
+3,2026,paper,LLATMU at #SMM4H-HeaRD 2026: Clinical Text Structuring with QLoRA-based Generation and Partial-Label TNM Classification,Eric Hsiao; Min-Hsuan Ku; Hsuan-Lei Shao,,,smm4h2026.txt
+3,2026,paper,Patient2Paper at #SMM4H-HeaRD 2026: Retrieval-Augmented Few-Shot Generation for Clinical Note Synthesis,Ioan-Tudor-Alexandru Anghel; Timotei Andrei; Comârdici Marian Bogdan; Carina Sâicu,,,smm4h2026.txt
+3,2026,paper,In2Lab-TNT at #SMM4H-HeaRD 2026: An Application of QTT’s Terminological Entanglement to Leverage Insomnia Detection in Clinical Notes,Antonio Tamayo-Herrera; Giovanny Díaz-Laínes; Carlos Mario Pérez-Pérez; Diego A. Burgos,,,smm4h2026.txt
+3,2026,paper,blue at SMM4H-HeaRD 2026: Class-Weighted Transformer Ensembles with Structured Decoding and Chain-of-Thought Blending across Six Health NLP Shared Tasks,Krish Sharma; Rhea Singhal; Jatin Bedi,,,smm4h2026.txt
+3,2026,paper,DT4H.nl at #SMM4H-HeaRD 2026: Multilingual Clinical NER with multilingual and monolingual models,Bram van Es,,,smm4h2026.txt
+3,2026,paper,SMMTech at #SMM4H-HeaRD 2026: Detection of Insomnia in Clinical Notes,Emilia-Ioana Cristea,,,smm4h2026.txt
+3,2026,paper,Beyond Lexical Similarity: Evaluating Faithfulness in LLM-Based Medical Question Reformulation,Md Rabiul Hasan; Aleka Melese Ayalew; Mourad Oussalah,,,smm4h2026.txt
+3,2026,paper,NU_DeepHealthNLP at #SMM4H-HeaRD 2026: Entity-Conditioned Generation and a Four-Stage Pipeline for Automated SOAP Note Generation,Thanya Mysore Santhosh; Deahan Yu,,,smm4h2026.txt
+3,2026,paper,GoBlueInformatics at #SMM4H-HeaRD 2026: Long-Context Encoders and Generative Biomedical LLMs for Pathological TNM Stage Prediction,Shangqing Wei,,,smm4h2026.txt
+3,2026,paper,Enigma at #SMM4H–HeaRD 2026: Leveraging Multilingual Pre-trained Models for Clinical Named Entity Recognition,Sylvia Vassileva; Plamena Ilieva; Teodor Svetoslavov Kostadinov; Monika Peteva Petkova; Daniel Manchevski; Vitosh Doynov; Ivan Koychev; Svetla Boytcheva,,,smm4h2026.txt
+3,2026,paper,RACAI at #SMM4H-HeaRD: Named Entity Recognition for Detecting the Impacts of Drug Abuse in Social Media Posts: Zero-Shot and Fine-Tuning Approaches,Tiberiu Boros; Radu-Gabriel Chivereanu,,,smm4h2026.txt
+3,2026,paper,"ICB-UMA at #SMM4H–HeaRD 2026: Hybrid Clinical Entity Projection for MultiClinAI: Adaptive Candidate Windows, XGBoost, and LLM Refinement",Alvaro Rey-Blanes; Sara Giménez-Gómez; Francisco J. Veredas; Francisco J. Moreno-Barea,,,smm4h2026.txt
+3,2026,paper,URJC-Team at #SMM4H-HeaRD 2026: TNM Stage Extraction with a Regex-LLM Workflow,Natalia Madrueño; Jose Walter Hernández Pérez; Rubén R. Fernández; Soto Montalvo,,,smm4h2026.txt
+3,2026,paper,LotusOrchid at #SMM4H–HeaRD 2026: Fitting pretrained encoders for Dutch medical data,Sophie Arnoult; Shutao Chen; Piek Vossen,,,smm4h2026.txt
+3,2026,paper,PEI at #SMM4H-HeaRD 2026: Enhancing Patient Metadata Detection via Hypothesis-Conditioned Classification and Paraphrase-Based Data Augmentation,Farnaz Zeidi; Roman Christof; Farnoush Zeidi; Renate König; Liam Childs,,,smm4h2026.txt
+3,2026,paper,Dr-BERT-NL at #SMM4H–HeaRD 2026: DOKTERBERT – Ontology-Grounded Contextual Representations for Dutch Clinical NLP,Gijs Danoe; Andreas Voss; Axel Hamprecht; Matthijs S. Berends,,,smm4h2026.txt
+3,2026,paper,Vasudev Awatramani at #SMM4H-HeaRD 2026: A Two-Pass LLM Pipeline with Deterministic Rule Derivation for Interpretable Insomnia Detection in Clinical Notes,Vasudev Awatramani,,,smm4h2026.txt
+3,2026,paper,Parallia at #SMM4H-HeaRD 2026: ClinicalAligner26AM: A Cross-Lingual Aligner for Dataset Translation; Evidences from the MultiClinCorpus Shared Task,François Remy,,,smm4h2026.txt
+3,2026,paper,Discovery@FI at #SMM4H–HeaRD 2026: Ensemble Character Classifier for Multilingual Clinical NER,Petr Zelina; Vit Novacek,,,smm4h2026.txt
+3,2026,paper,"IITPatna_ADE at #SMM4H-HeaRD 2026: Multilingual Adverse Drug Event Detection with LoRA-XLM-RoBERTa, Cross-Fold Ensembles, and Post-hoc Calibration",Sofia Jamil; Manish Singh; Harshal Dharpure; Sriparna Saha; Rajiv Misra,,,smm4h2026.txt
+3,2026,paper,CUET_DiagNLP at #SMM4H-HeaRD 2026: Per-Axis TNM Staging from Pathology Reports and Opioid Impact Span Detection from Social Media,Shuva Dey; Priyangshu Barua; Mohammad Ashfak Habib,,,smm4h2026.txt
+3,2026,paper,MedMind AI at #SMM4H-HeaRD 2026: Data Extraction and Generation Using Prompt Engineering and Structured Outputs (Tasks 1–6),Aatish Pradhan; Brian M. Habersberger,,,smm4h2026.txt
+3,2026,paper,CaresAI at SMM4H-HeaRD 2026: Predicting TNM Staging,Joseph Itopa Abubakar; Jorge Jarme; Favour Igwezeke; Mary Adewunmi,,,smm4h2026.txt
+3,2026,paper,Vinland_Vector at #SMM4H-HeaRD 2026: Multilingual ADE Detection and Query-Augmented Clinical NER for English,Nirjhar Das; Rathijit Aich; Mahfuzulhoq Chowdhury,,,smm4h2026.txt
+3,2026,paper,SIEMENS at #SMM4H–HeaRD 2026: The Impact of Training Strategy and Backbone Selection on BERT-based Multilingual Clinical NER,Manuela Daniela Danu,,,smm4h2026.txt
+3,2026,paper,HALELab-NITK at #SMM4H-HeaRD2026: Inclusion of Feature Engineering for Detection of Patient Metadata in SARS-CoV2 Sequencing Articles,Aakarsh Bansal; Abhishek Srinivas; Sowmya Kamath S.,,,smm4h2026.txt
+3,2026,paper,Cuet_Data_Wizards at #SMM4H-HeaRD 2026: Multilingual ADE Detection and Influenza Vaccine Effectiveness Estimation from Social Media,Abir Dey; Mohammed Omar Faiaz; Muhammad Ibrahim Khan,,,smm4h2026.txt
+3,2026,paper,Limics at #SMM4H-HeaRD 2026: Uncertainty-Driven Prediction for ADE Detection in Social Media,Nour Allam,,,smm4h2026.txt
+3,2026,paper,FU-HU-P5 at #SMM4H-HeaRD 2026: MedSynth Dialogue-to-Note Generation,Jessica Ying En Wong,,,smm4h2026.txt
+3,2026,paper,ACSS-PSL at #SMM4H-HeaRD 2026: An LLM-Driven Autoresearch Loop for Opioid-Impact NER,Olivier Caron; Bruno Chaves Ferreira; Christophe Benavent,,,smm4h2026.txt
+3,2026,paper,Creative Catalysts at #SMM4H-HeaRD 2026: XLM-RoBERTa for Task 1 Binary Classification of Social Media Posts Containing Adverse Drug Events,Radja Afren; Hichem Rahab; Imane Guellil,,,smm4h2026.txt
+3,2026,paper,BioNLP at #SMM4H-HeaRD 2026 Task 3 Estimating Flu Vaccine Effectiveness: A Temporal-Aware Fine-Tuning and Similarity-Based Few-Shot Prompting Approach,Irina Patularu,,,smm4h2026.txt
+3,2026,paper,Infimobius at #SMM4H-HeaRD 2026: Multi-Seed DeBERTa Ensemble for Flu Vaccination and Testing Status Classification,Pradyumn Kejriwal; Suhani Singh Charan; Raksha Sharma; Rudra V. Murthy,,,smm4h2026.txt
+3,2026,paper,Thunderbolts at #SMM4H-HeaRD 2026: Detection of Insomnia in Clinical Notes using Transformers,Guddanti Venkata Sree Charan; Nama Sri Shashank; Raksha Sharma; Rudra V. Murthy,,,smm4h2026.txt
+3,2026,paper,Team TIET at #SMM4H-HeaRD 2026: Fine-tuned Biomedical Transformers with Language-Balanced Sampling for Patient Metadata and Multilingual ADE Detection,Divrose Kaur; Jatin Bedi; Jasmeet Singh,,,smm4h2026.txt
+3,2026,paper,MetaMiners at SMM4H-HeaRD 2026: A Semantic-Structural Knowledge-Enriched Ensemble for SARS-CoV-2 Metadata Identification,Claudia-Alexandra Ursu; Alecsandru-Florin Soare,,,smm4h2026.txt
+3,2026,paper,No_gmail at #SMM4H-HeaRD 2026: Detecting Patient Metadata in COVID-19 Scientific Literature: A Comparative Study of Encoder-Only and Autoregressive Language Models,Stefanescu Anastasia,,,smm4h2026.txt
+3,2026,paper,Understanding the Sociocultural Dimensions of Mental Health Discourse in Arabic X Communities,Amal Abdullah Alqahtani; Rana Aref Salama; Mona T. Diab,,,smm4h2026.txt
+3,2026,paper,Team Paradise at #SMM4H-HeaRD 2026: Multi-Task Approaches for Social Media Health Mining,Dhruv Goyal; Ishita Gupta; Jatin Bedi,,,smm4h2026.txt
+3,2026,paper,"The MultiClinAI Shared Task on Multilingual Clinical Corpus Construction and Concept Extraction: Systems, Evaluation, and Datasets",Fernando Gallego Donoso; Salvador Lima-Lopez; Judith Rosell; Eulàlia Farré-Maduel; Martin Krallinger,,,smm4h2026.txt
+3,2026,paper,Overview of #SMM4H-HeaRD 2026 – Task 6: Predicting TNM staging from pathology reports,Jose Miguel Acitores Cortina; Jacob Berkowitz; Nadine A. Friedrich; Nicholas P Tatonetti,,,smm4h2026.txt
+3,2026,paper,NoviceTrio in #SMM4H-HeaRD 2026: Hybrid Clinical Transformer Ensembles for Insomnia Detection and Evidence Extraction from Clinical Notes,Abir Naskar; Mike Conway,,,smm4h2026.txt
+3,2026,paper,Overview of #SMM4H-HeaRD 2026 - Task 2: Detection of Insomnia in Clinical Notes,Joey Chan; Lauren D. Gryboski; Guillermo Lopez-Garcia; Graciela Gonzalez-Hernandez,,,smm4h2026.txt
+3,2026,paper,Overview of the 11th Social Media Mining for Health (#SMM4H) and Health Real-World Data (HeaRD) Shared Tasks at ACL 2026,Guillermo Lopez-Garcia; Jose Miguel Acitores Cortina; Jacob Berkowitz; Joey Chan; Sumon Kanti Dey; Ivan Flores Amaro; Fernando Gallego; Lauren D. Gryboski; Ari Z. Klein; Farnoush Zeidi Kolehparcheh; Martin Krallinger; Salvador Lima-Lopez; Yujun Ma; Tomohiro Nishiyama; Ahmad Rezaie Mianroodi; Amirali Rezaie Mianroodi; Lisa Raithel; Roland Roller; Judith Rosell; Frank Rudzicz; Abeed Sarker; Nicholas P Tatonetti; Philippe Thomas; Elena Tutubalina; Dongfang Xu; Farnaz Zeidi; Yu Zhai; Pierre Zweigenbaum; Graciela Gonzalez-Hernandez,,,smm4h2026.txt
+3,2026,session,Organizers,,,,smm4h2026.txt
+3,2026,talk,Organizing committee,Guillermo Lopez-Garcia (organizer); Graciela Gonzalez-Hernandez (organizer),Organizers,,smm4h2026.txt

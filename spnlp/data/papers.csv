@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,RewardsOfSum: Exploring Reinforcement Learning Rewards for Summarisation,Jacob Parnell; Inigo Jauregi Unanue; Massimo Piccardi,,,spnlp2021.txt
+1,2021,paper,SmBoP: Semi-autoregressive Bottom-up Semantic Parsing,Ohad Rubin; Jonathan Berant,,,spnlp2021.txt
+1,2021,paper,Learning compositional structures for semantic graph parsing,Jonas Groschwitz; Meaghan Fowlie; Alexander Koller,,,spnlp2021.txt
+1,2021,paper,Offline Reinforcement Learning from Human Feedback in Real-World Sequence-to-Sequence Tasks,Julia Kreutzer; Stefan Riezler; Carolin Lawrence,,,spnlp2021.txt
+1,2021,paper,Mode recovery in neural autoregressive sequence modeling,Ilia Kulikov; Sean Welleck; Kyunghyun Cho,,,spnlp2021.txt
+1,2021,paper,Using Hierarchical Class Structure to Improve Fine-Grained Claim Classification,Erenay Dayanik; Andre Blessing; Nico Blokker; Sebastian Haunss; Jonas Kuhn; Gabriella Lapesa; Sebastian Padó,,,spnlp2021.txt
+1,2021,paper,A Globally Normalized Neural Model for Semantic Parsing,Chenyang Huang; Wei Yang; Yanshuai Cao; Osmar Zaïane; Lili Mou,,,spnlp2021.txt
+1,2021,paper,Comparing Span Extraction Methods for Semantic Role Labeling,Zhisong Zhang; Emma Strubell; Eduard Hovy,,,spnlp2021.txt
+1,2021,session,Organizers,,,,spnlp2021.txt
+1,2021,talk,Organizing committee,Zornitsa Kozareva (organizer); Sujith Ravi (organizer); Andreas Vlachos (organizer); Priyanka Agrawal (organizer); André Martins (organizer),Organizers,,spnlp2021.txt
+2,2022,paper,Multilingual Syntax-aware Language Modeling through Dependency Tree Conversion,Shunsuke Kando; Hiroshi Noji; Yusuke Miyao,,,spnlp2022.txt
+2,2022,paper,Joint Entity and Relation Extraction Based on Table Labeling Using Convolutional Neural Networks,Youmi Ma; Tatsuya Hiraoka; Naoaki Okazaki,,,spnlp2022.txt
+2,2022,paper,TempCaps: A Capsule Network-based Embedding Model for Temporal Knowledge Graph Completion,Guirong Fu; Zhao Meng; Zhen Han; Zifeng Ding; Yunpu Ma; Matthias Schubert; Volker Tresp; Roger Wattenhofer,,,spnlp2022.txt
+2,2022,paper,SlotGAN: Detecting Mentions in Text via Adversarial Distant Learning,Daniel Daza; Michael Cochez; Paul Groth,,,spnlp2022.txt
+2,2022,paper,A Joint Learning Approach for Semi-supervised Neural Topic Modeling,Jeffrey Chiu; Rajat Mittal; Neehal Tumma; Abhishek Sharma; Finale Doshi-Velez,,,spnlp2022.txt
+2,2022,paper,Neural String Edit Distance,Jindřich Libovický; Alexander Fraser,,,spnlp2022.txt
+2,2022,paper,Predicting Attention Sparsity in Transformers,Marcos Treviso; António Góis; Patrick Fernandes; Erick Fonseca; André Martins,,,spnlp2022.txt
+2,2022,session,Organizers,,,,spnlp2022.txt
+2,2022,talk,Organizing committee,Andreas Vlachos (organizer); Priyanka Agrawal (organizer); André Martins (organizer); Gerasimos Lampouras (organizer); Chunchuan Lyu (organizer),Organizers,,spnlp2022.txt

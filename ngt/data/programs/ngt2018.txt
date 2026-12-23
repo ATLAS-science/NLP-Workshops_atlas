@@ -1,0 +1,21 @@
+# NGT 2018, held with ACL 2018
+# source: https://aclanthology.org/volumes/W18-27/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Findings of the Second Workshop on Neural Machine Translation and Generation | Alexandra Birch {Alexandra Birch Dblpcexghea}; Andrew Finch {Andrew Finch Dblpacxcdfe}; Minh-Thang Luong {Minh-Thang Luong Dblpbcxicbd}; Graham Neubig {Graham Neubig Dblpadxibff}; Yusuke Oda {Yusuke Oda Dblpbeixefaf}
+A Shared Attention Mechanism for Interpretation of Neural Automatic Post-Editing Systems | Inigo Jauregi Unanue {Inigo Jauregi Unanue Dblpcacxcddb}; Ehsan Zare Borzeshi {Ehsan Zare Borzeshi Dblpaaxbabag}; Massimo Piccardi {Massimo Piccardi Dblppxmassimopiccardi}
+Iterative Back-Translation for Neural Machine Translation | Vu Cong Duy Hoang {Vu Cong Duy Hoang Dblpbeixeegi}; Philipp Koehn {Philipp Koehn Dblpiexefdi}; Gholamreza Haffari {Gholamreza Haffari Dblpfhxfbcj}; Trevor Cohn {Trevor Cohn Dblpggxegbd}
+Inducing Grammars with and for Neural Machine Translation | Yonatan Bisk {Yonatan Bisk Dblpdixjcic}; Ke Tran {Ke Tran Dblpbigxidia}
+Regularized Training Objective for Continued Training for Domain Adaptation in Neural Machine Translation | Huda Khayrallah {Huda Khayrallah Dblpbdcxigei}; Brian Thompson {Brian Thompson Dblpaixdhcdyb}; Kevin Duh {Kevin Duh Dblpfixdcbh}; Philipp Koehn {Philipp Koehn Dblpiexefdi}
+Controllable Abstractive Summarization | Angela Fan {Angela Fan Dblpbjcxbihc}; David Grangier {David Grangier Dblpfhxbbjc}; Michael Auli {Michael Auli Dblpbbxjhgi}
+Enhancement of Encoder and Attention Using Target Monolingual Corpora in Neural Machine Translation | Kenji Imamura {Kenji Imamura Dblpbcxebbd}; Atsushi Fujita {Atsushi Fujita Dblpeexcich}; Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+Document-Level Adaptation for Neural Machine Translation | Sachith Sri Ram Kothur {Sachith Sri Ram Kothur Dblpccdxaafa}; Rebecca Knowles {Rebecca Knowles Dblpbdgxjcde}; Philipp Koehn {Philipp Koehn Dblpiexefdi}
+On the Impact of Various Types of Noise on Neural Machine Translation | Huda Khayrallah {Huda Khayrallah Dblpbdcxigei}; Philipp Koehn {Philipp Koehn Dblpiexefdi}
+Bi-Directional Neural Machine Translation with Synthetic Parallel Data | Xing Niu {Xing Niu Dblpihxjfff}; Michael Denkowski {Michael Denkowski Dblpgcxicga}; Marine Carpuat {Marine Carpuat Dblphbxbich}
+Multi-Source Neural Machine Translation with Missing Data | Yuta Nishimura {Yuta Nishimura Dblpbhhxigjd}; Katsuhito Sudoh {Katsuhito Sudoh Dblpggxcdia}; Graham Neubig {Graham Neubig Dblpadxibff}; Satoshi Nakamura {Satoshi Nakamura Dblpfhxbfeiyb}
+Towards one-shot learning for rare-word translation with external experts | Ngoc-Quan Pham {Ngoc-Quan Pham Dblpbfbxihcd}; Jan Niehues {Jan Niehues Dblpbcaxadgf}; Alexander Waibel {Alex Waibel Dblpaixcefg}
+NICT Self-Training Approach to Neural Machine Translation at NMT-2018 | Kenji Imamura {Kenji Imamura Dblpbcxebbd}; Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+Fast Neural Machine Translation Implementation | Hieu Hoang {Hieu Hoang Dblpegxdeeg}; Tomasz Dwojak {Tomasz Dwojak Dblpbiaxffga}; Rihards Krislauks {Rihards Krislauks Dblpbfgxjaej}; Daniel Torregrosa {Daniel Torregrosa Dblpbfixjcjb}; Kenneth Heafield {Kenneth Heafield Dblpibxdfea}
+OpenNMT System Description for WNMT 2018: 800 words/sec on a single-core CPU | Jean Senellart {Jean Senellart Dblpcfxcejh}; Dakun Zhang {Dakun Zhang Dblpgexeehi}; Bo Wang {Bo Wang Dblphcxgibb}; Guillaume Klein {Guillaume Klein Dblpbgdxbedi}; Jean-Pierre Ramatchandirin {Jean-Pierre Ramatchandirin Dblpcccxjjhi}; Josep Crego {Josep Crego Dblpjexdgb}; Alexander Rush {Alexander Rush Dblpghxjabc}
+Marian: Cost-effective High-Quality Neural Machine Translation in C++ | Marcin Junczys-Dowmunt {Marcin Junczys-Dowmunt Dblphjxhjch}; Kenneth Heafield {Kenneth Heafield Dblpibxdfea}; Hieu Hoang {Hieu Hoang Dblpegxdeeg}; Roman Grundkiewicz {Roman Grundkiewicz Dblpbddxbccf}; Anthony Aue {Anthony Aue Dblpaxanthonyaue}
+@session Organizers |
+@talk Organizing committee | Alexandra Birch {Alexandra Birch Dblpcexghea} [organizer]; Andrew Finch {Andrew Finch Dblpacxcdfe} [organizer]; Thang Luong {Minh-Thang Luong Dblpbcxicbd} [organizer]; Graham Neubig {Graham Neubig Dblpadxibff} [organizer]; Yusuke Oda {Yusuke Oda Dblpbeixefaf} [organizer]

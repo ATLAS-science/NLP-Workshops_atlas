@@ -1,0 +1,30 @@
+# W-NUT 2015, held with ACL 2015
+# source: https://aclanthology.org/volumes/W15-43/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Minority Language Twitter: Part-of-Speech Tagging and Analysis of Irish Tweets | Teresa Lynn {Teresa Lynn Dblpbcgxigba}; Kevin Scannell {Kevin Scannell Dblpiixedaj}; Eimear Maguire {Eimear Maguire Dblpcagxbgfd}
+Challenges of studying and processing dialects in social media | Anna Jørgensen {Anna Jørgensen Dblpbhixdffc}; Dirk Hovy {Dirk Hovy Dblpicxibfj}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Toward Tweets Normalization Using Maximum Entropy | Mohammad Arshi Saloot {Mohammad Arshi Saloot Dblpbegxijgi}; Norisma Idris {Norisma Idris Dblpjjxddhd}; Liyana Shuib {Liyana Shuib Dblphhxibib}; Ram Gopal Raj {Ram Gopal Raj Dblpihxbbadf}; AiTi Aw {AiTi Aw Dblpeaxdfh}
+Five Shades of Noise: Analyzing Machine Translation Errors in User-Generated Text | Marlies van der Wees {Marlies van der Wees Dblpbggxbhfd}; Arianna Bisazza {Arianna Bisazza Dblpdcxbajde}; Christof Monz {Christof Monz Dblpmxchristofmonz}
+A Normalizer for UGC in Brazilian Portuguese | Magali Sanches Duran {Magali Sanches Duran Dblpfjxibff}; Maria das Graças Volpe Nunes {Maria das Graças Volpe Nunes Dblpfjxbjcd}; Lucas Avanço {Lucas Avanço Dblpbegxdjeh}
+USFD: Twitter NER with Drift Compensation and Linked Data | Leon Derczynski {Leon Derczynski Dblpggxibfh}; Isabelle Augenstein {Isabelle Augenstein Dblpjdxbbece}; Kalina Bontcheva {Kalina Bontcheva Dblpbxkalinabontcheva}
+NRC: Infused Phrase Vectors for Named Entity Recognition in Twitter | Colin Cherry {Colin Cherry Dblpjjxggab}; Hongyu Guo {Hongyu Guo Dblpaixdhcc}; Chengbi Dai {Chengbi Dai Dblpcagxbfcg}
+IITP: Multiobjective Differential Evolution based Twitter Named Entity Recognition | Md Shad Akhtar {Md Shad Akhtar Dblpbiexifhj}; Utpal Kumar Sikdar {Utpal Kumar Sikdar Dblpaixiihg}; Asif Ekbal {Asif Ekbal Dblpbbxdfja}
+Data Adaptation for Named Entity Recognition on Tweets with Features-Rich CRF | Tian Tian {Tian Tian Dblpgcxffabyf}; Marco Dinarelli {Marco Dinarelli Dblpjgxcgdb}; Isabelle Tellier {Isabelle Tellier Dblpibxgecj}
+Hallym: Named Entity Recognition on Twitter with Word Representation | Eun-Suk Yang {Eun-Suk Yang Dblpbeaxhiba}; Yu-Seop Kim {Yu-Seop Kim Dblpbaxfhdj}
+IHS_RD: Lexical Normalization for English Tweets | Dmitry Supranovich {Dmitry Supranovich Dblpcagxbfgd}; Viachaslau Patsepnia {Viachaslau Patsepnia Dblpcagxbefc}
+Bekli:A Simple Approach to Twitter Text Normalization | Russell Beckley {Russell Beckley Dblphbxcadf}
+NCSU-SAS-Ning: Candidate Generation and Feature Engineering for Supervised Lexical Normalization | Ning Jin {Ning Jin Dblpdaxbfhb}
+DCU-ADAPT: Learning Edit Operations for Microblog Normalisation with the Generalised Perceptron | Joachim Wagner {Joachim Wagner Dblpiaxfjbfyb}; Jennifer Foster {Jennifer Foster Dblpbexdaab}
+LYSGROUP: Adapting a Spanish microtext normalization system to English | Yerai Doval Mosquera {Yerai Doval Mosquera Dblpdecxfadc}; Jesús Vilares {Jesús Vilares Dblpvxjesusvilares}; Carlos Gómez-Rodríguez {Carlos Gómez-Rodríguez Dblpjfxddbj}
+IITP: Hybrid Approach for Text Normalization in Twitter | Md Shad Akhtar {Md Shad Akhtar Dblpbiexifhj}; Utpal Kumar Sikdar {Utpal Kumar Sikdar Dblpaixiihg}; Asif Ekbal {Asif Ekbal Dblpbbxdfja}
+NCSU_SAS_WOOKHEE: A Deep Contextual Long-Short Term Memory Model for Text Normalization | Wookhee Min {Wookhee Min Dblpbdbxciid}; Bradford Mott {Bradford Mott Dblpgaxjbh}
+USZEGED: Correction Type-sensitive Normalization of English Tweets Using Efficiently Indexed n-gram Statistics | Gábor Berend {Gábor Berend Dblpfhxidjd}; Ervin Tasnádi {Ervin Tasnádi Dblpbgcxjadj}
+Shared Tasks of the 2015 Workshop on Noisy User-generated Text: Twitter Lexical Normalization and Named Entity Recognition | Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Marie Catherine de Marneffe {Marie Catherine de Marneffe Dblpdgxgfhi}; Bo Han {Bo Han Dblpaaxdfahyc}; Young-Bum Kim {Young-Bum Kim Dblpehxefaa}; Alan Ritter {Alan Ritter Dblpehxdbdd}; Wei Xu {Wei Xu Dblpdcxbcbdye}
+Enhancing Named Entity Recognition in Twitter Messages Using Entity Linking | Ikuya Yamada {Ikuya Yamada Dblpbfaxbifd}; Hideaki Takeda {Hideaki Takeda Dblpchxeadeyb}; Yoshiyasu Takefuji {Yoshiyasu Takefuji Dblpcgxeeei}
+Improving Twitter Named Entity Recognition using Word Representations | Zhiqiang Toh {Zhiqiang Toh Dblpbcexdbdj}; Bin Chen {Bin Chen Dblpccxffcdych}; Jian Su {Jian Su Dblpjbxbdiiyc}
+Multimedia Lab @ ACL WNUT NER Shared Task: Named Entity Recognition for Twitter Microposts using Distributed Word Representations | Fréderic Godin {Fréderic Godin Dblpbcjxceaf}; Baptist Vandersmissen {Baptist Vandersmissen Dblpbdixaifa}; Wesley De Neve {Wesley De Neve Dblpgcxbdjd}; Rik Van de Walle {Rik Van de Walle Dblpigxehai}
+NCSU_SAS_SAM: Deep Encoding and Reconstruction for Normalization of Noisy Text | Samuel Leeman-Munk {Samuel Leeman-Munk Dblpbedxdfij}; James Lester {James Lester Dblpiixejcc}; James Cox {James Cox Dblpbbxdejd}
+Learning finite state word representations for unsupervised Twitter adaptation of POS taggers | Julie Wulff {Julie Wulff Dblpbchxacei}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Towards POS Tagging for Arabic Tweets | Fahad Albogamy {Fahad Albogamy Dblpbhexhcdb}; Allan Ramasy {Allan Ramasy Dblpcagxbdgi}
+@session Organizers |
+@talk Organizing committee | Wei Xu [organizer]; Bo Han [organizer]; Alan Ritter {Alan Ritter Dblpehxdbdd} [organizer]

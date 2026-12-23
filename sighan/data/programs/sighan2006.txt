@@ -1,0 +1,46 @@
+# SIGHAN 2006, held with ACL 2006
+# source: https://aclanthology.org/volumes/W06-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Improving Context Vector Models by Feature Clustering for Automatic Thesaurus Construction | Jia-Ming You {Jia-Ming You Dblpbfxibhi}; Keh-Jiann Chen {Keh-Jiann Chen Dblpehxfjef}
+Regional Variation of Domain-Specific Lexical Items: Toward a Pan-Chinese Lexical Resource | Oi Yee Kwong {Oi Yee Kwong Dblpfbxfbj}; Benjamin K. Tsou {Benjamin K. Tsou Dblptxbenjamenyayintsou}
+Mining Atomic Chinese Abbreviation Pairs: A Probabilistic Model for Single Character Word Recovery | Jing-Shin Chang {Jing-Shin Chang Dblpfaxcabf}; Wei-Lun Teng {Wei-Lun Teng Dblpaexdghj}
+Features, Bagging, and System Combination for the Chinese POS Tagging Task | Fei Xia {Fei Xia Dblphjxbaib}; Lap Cheung {Lap Cheung Dblpcbdxdeda}
+Semantic Analysis of Chinese Garden-Path Sentences | Yaohong Jin {Yaohong Jin Dblpeixbaiig}
+A Clustering Approach for Unsupervised Chinese Coreference Resolution | Chi-shing Wang {Chi-shing Wang Dblpcbdxdfai}; Grace Ngai {Grace Ngai Dblpaaxbiid}
+Latent Features in Automatic Tense Translation between Chinese and English | Yang Ye {Yang Ye Dblpebhxbfgi}; Victoria Li Fossum {Victoria Li Fossum Dblpgcxedig}; Steven Abney {Steven Abney Dblpjixfhfg}
+Cluster-Based Language Model for Sentence Retrieval in Chinese Question Answering | Youzheng Wu {Youzheng Wu Dblpabxdgca}; Jun Zhao {Jun Zhao Dblpehxcacgyb}; Bo Xu {Bo Xu Dblpcgxbbjeyc}
+The Role of Lexical Resources in CJK Natural Language Processing | Jack Halpern {Jack Halpern Dblphxjackhalpern}
+Hybrid Models for Chinese Named Entity Recognition | Lishuang Li {Lishuang Li Dblpffxbcjj}; Tingting Mao {Tingting Mao Dblpbaxfdcb}; Degen Huang {Degen Huang Dblpghxffeh}; Yuansheng Yang {Yuansheng Yang Dblpyxyuanshengyang}
+Realization of the Chinese BA-construction in an English-Chinese Machine Translation System | Xiaohong Wu {Xiaohong Wu Dblpaixfggd}; Sylviane Cardey {Sylviane Cardey Dblpcdxfaeb}; Peter Greenfield {Peter Greenfield Dblpifxfhdi}
+A Hybrid Approach to Chinese Base Noun Phrase Chunking | Fang Xu {Fang Xu Dblpadxfbih}; Chengqing Zong {Chengqing Zong Dblpdixgajd}; Jun Zhao {Jun Zhao Dblpehxcacg}
+A SVM-Based Model for Chinese Functional Chunk Parsing | Yingze Zhao {Yingze Zhao Dblpcbdxdeij}; Qiang Zhou {Qiang Zhou Dblpedxdbic}
+Broadcast Audio and Video Bimodal Corpus Exploitation and Application | Yu Zou {Yu Zou Dblpigxgddb}; Min Hou {Min Hou Dblpbfxgdab}; Yudong Chen {Yudong Chen Dblpbfxbjhf}; Fengguo Hu {Fengguo Hu Dblpebxhghh}; Li Fu {Li Fu Dblpbexfjag}
+The Third International Chinese Language Processing Bakeoff: Word Segmentation and Named Entity Recognition | Gina-Anne Levow {Gina-Anne Levow Dblphexbbij}
+Chinese Named Entity Recognition with Conditional Random Fields | Wenliang Chen {Wenliang Chen Dblpedxcdhg}; Yujie Zhang {Yujie Zhang Dblpddxbgif}; Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}
+France Telecom R&D Beijing Word Segmenter for Sighan Bakeoff 2006 | Wu Liu {Wu Liu Dblpdbxebbc}; Heng Li {Heng Li Dblpacxdghc}; Yuan Dong {Yuan Dong Dblpggxihf}; Nan He {Nan He Dblpjhxcgcc}; Haitao Luo {Haitao Luo Dblpggxbabhh}; Haila Wang {Haila Wang Dblpfcxjbf}
+Voting between Dictionary-Based and Subword Tagging Models for Chinese Word Segmentation | Dong Song {Dong Song Dblpjfxbfjh}; Anoop Sarkar {Anoop Sarkar Dblpsxanoopsarkar}
+BMM-Based Chinese Word Segmentor with Word Support Model for the SIGHAN Bakeoff 2006 | Jia-Lin Tsai {Jia-Lin Tsai Dblpfexjjh}
+On Closed Task of Chinese Word Segmentation: An Improved CRF Model Coupled with Character Clustering and Automatically Generated Template Matching | Richard Tzong-Han Tsai {Richard Tzong-Han Tsai Dblptxtzonghantsai}; Hsieh-Chuan Hung {Hsieh-Chuan Hung Dblphdxfjfi}; Cheng-Lung Sung {Cheng-Lung Sung Dblpafxddgc}; Hong-Jie Dai {Hong-Jie Dai Dblpjbxgahi}; Wen-Lian Hsu {Wen-Lian Hsu Dblpbaxehfh}
+Chinese Word Segmentation with Maximum Entropy and N-gram Language Model | Xinhao Wang {Xinhao Wang Dblpdgxdfga}; Xiaojun Lin {Xiaojun Lin Dblpdixfjfhyc}; Dianhai Yu {Dianhai Yu Dblpbbixhbfh}; Hao Tian {Hao Tian Dblpcjxbdhe}; Xihong Wu {Xihong Wu Dblpejxgaei}
+On Using Ensemble Methods for Chinese Named Entity Recognition | Chia-Wei Wu {Chia-Wei Wu Dblphaxddii}; Shyh-Yi Jan {Shyh-Yi Jan Dblpcbdxdfdg}; Richard Tzong-Han Tsai {Richard Tzong-Han Tsai Dblptxtzonghantsai}; Wen-Lian Hsu {Wen-Lian Hsu Dblpbaxehfh}
+Chinese Word Segmentation and Named Entity Recognition by Character Tagging | Kun Yu {Kun Yu Dblpfbxeeig}; Sadao Kurohashi {Sadao Kurohashi Dblpecxcbej}; Hao Liu {Hao Liu Dblpajxdcbe}; Toshiaki Nakazawa {Toshiaki Nakazawa Dblpeaxbgef}
+Boosting for Chinese Named Entity Recognition | Xiaofeng Yu {Xiaofeng Yu Dblpehxgdjj}; Marine Carpuat {Marine Carpuat Dblphbxbich}; Dekai Wu {Dekai Wu Dblpgixdeif}
+Chinese Word Segmentation and Named Entity Recognition Based on a Context-Dependent Mutual Information Independence Model | Min Zhang {Min Zhang Dblpidxfdecyf}; GuoDong Zhou {GuoDong Zhou Dblpecxggcayb}; LingPeng Yang {Lingpeng Yang Dblpfixbfji}; DongHong Ji {DongHong Ji Dblpedxec}
+Word Segmentation and Named Entity Recognition for SIGHAN Bakeoff3 | Suxiang Zhang {Suxiang Zhang Dblpdixdgje}; Ying Qin {Ying Qin Dblpejxfdha}; Juan Wen {Juan Wen Dblpbaxhaa}; Xiaojie Wang {Xiaojie Wang Dblpjjxhaddyg}
+An Improved Chinese Word Segmentation System with Conditional Random Field | Hai Zhao {Hai Zhao Dblpcfxbbefyb}; Chang-Ning Huang {Chang-Ning Huang Dblpfdxeaib}; Mu Li {Mu Li Dblpdgxefcgyb}
+Chinese Word Segmentation Using Various Dictionaries | Guo-Wei Bian {Guo-Wei Bian Dblpeixdbab}
+Character Language Models for Chinese Word Segmentation and Named Entity Recognition | Bob Carpenter {Bob Carpenter Dblphaxefcg}
+Chinese Named Entity Recognition with Conditional Probabilistic Models | Aitao Chen {Aitao Chen Dblphcxbjec}; Fuchun Peng {Fuchun Peng Dblpgaxedhh}; Roy Shan {Roy Shan Dblpcbdxdegh}; Gordon Sun {Gordon Sun Dblpabxcagb}
+POC-NLW Template for Chinese Word Segmentation | Bo Chen {Bo Chen Dblpijxfgbf}; Weiran Xu {Weiran Xu Dblpebxfeei}; Tao Peng {Tao Peng Dblpijxggaj}; Jun Guo {Jun Guo Dblpcaexgcdb}
+Chinese Word Segmentation and Named Entity Recognition Based on Conditional Random Fields Models | Yuanyong Feng {Yuanyong Feng Dblpfhxedgi}; Le Sun {Le Sun Dblphixfijhyb}; Yuanhua Lv {Yuanhua Lv Dblpeixfade}
+Maximum Entropy Word Segmentation of Chinese Text | Aaron J. Jacobs {Aaron J. Jacobs Dblpcbdxdeje}; Yuk Wah Wong {Yuk Wah Wong Dblpcjxeaid}
+A Pragmatic Chinese Word Segmentation System | Wei Jiang {Wei Jiang Dblpcbxdidjydg}; Yi Guan {Yi Guan Dblpgjxfhcc}; Xiao-Long Wang {Xiao-Long Wang Dblpjbxjfcyb}
+NetEase Automatic Chinese Word Segmentation | Xin Li {Xin Li Dblpajxbdgf}; Shuaixiang Dai {Shuaixiang Dai Dblpbeixbfgc}
+N-gram Based Two-Step Algorithm for Word Segmentation | Dong-Hee Lim {Dong-Hee Lim Dblpcbdxdbah}; Kyu-Baek Hwang {Kyu-Baek Hwang Dblpfbxbcbb}; Seung-Shik Kang {Seung-Shik Kang Dblpcfxchhj}
+Chinese Word Segmentation Based on an Approach of Maximum Entropy Modeling | Yan Song {Yan Song Dblpajxbdji}; Jiaqing Guo {Jiaqing Guo Dblpcbdxdfbb}; Dongfeng Cai {Dongfeng Cai Dblphfxefea}
+Using Part-of-Speech Reranking to Improve Chinese Word Segmentation | Mengqiu Wang {Mengqiu Wang Dblpabxbagg}; Yanxin Shi {Yanxin Shi Dblpjcxcigf}
+Description of the NCU Chinese Word Segmentation and Named Entity Recognition System for SIGHAN Bakeoff 2006 | Yu-Chieh Wu {Yu-Chieh Wu Dblpeixdjga}; Jie-Chi Yang {Jie-Chi Yang Dblpyxjiechiyang}; Qian-Xiang Lin {Qian-Xiang Lin Dblpbchxeaii}
+Chinese Named Entity Recognition with a Multi-Phase Model | Junsheng Zhou {Junsheng Zhou Dblpbexejbc}; Liang He {Liang He Dblpecxjgdyj}; Xinyu Dai {Xinyu Dai Dblpdjxfibf}; Jiajun Chen {Jiajun Chen Dblpecxedbfyb}
+Designing Special Post-Processing Rules for SVM-Based Chinese Word Segmentation | Muhua Zhu {Muhua Zhu Dblpcexcehh}; Yilin Wang {Yilin Wang Dblpehxdege}; Zhenxing Wang {Zhenxing Wang Dblpbexggbc}; Huizhen Wang {Huizhen Wang Dblphexhei}; Jingbo Zhu {Jingbo Zhu Dblphdxcbcj}
+@session Organizers |
+@talk Organizing committee | Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh} [organizer]; Olivia O.Y. Kwong {Oi Yee Kwong Dblpfbxfbj} [organizer]

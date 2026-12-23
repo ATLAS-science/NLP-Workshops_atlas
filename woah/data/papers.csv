@@ -1,0 +1,126 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Dimensions of Abusive Language on Twitter,Isobelle Clarke; Jack Grieve,,,woah2017.txt
+1,2017,paper,Constructive Language in News Comments,Varada Kolhatkar; Maite Taboada,,,woah2017.txt
+1,2017,paper,Rephrasing Profanity in Chinese Text,Hui-Po Su; Zhen-Jie Huang; Hao-Tsung Chang; Chuan-Jie Lin,,,woah2017.txt
+1,2017,paper,Deep Learning for User Comment Moderation,John Pavlopoulos; Prodromos Malakasiotis; Ion Androutsopoulos,,,woah2017.txt
+1,2017,paper,Class-based Prediction Errors to Detect Hate Speech with Out-of-vocabulary Words,Joan Serrà; Ilias Leontiadis; Dimitris Spathis; Gianluca Stringhini; Jeremy Blackburn; Athena Vakali,,,woah2017.txt
+1,2017,paper,One-step and Two-step Classification for Abusive Language Detection on Twitter,Ji Ho Park; Pascale Fung,,,woah2017.txt
+1,2017,paper,"Legal Framework, Dataset and Annotation Schema for Socially Unacceptable Online Discourse Practices in Slovene",Darja Fišer; Tomaž Erjavec; Nikola Ljubešić,,,woah2017.txt
+1,2017,paper,Abusive Language Detection on Arabic Social Media,Hamdy Mubarak; Kareem Darwish; Walid Magdy,,,woah2017.txt
+1,2017,paper,Vectors for Counterspeech on Twitter,Lucas Wright; Derek Ruths; Kelly P Dillon; Haji Mohammad Saleem; Susan Benesch,,,woah2017.txt
+1,2017,paper,Detecting Nastiness in Social Media,Niloofar Safi Samghabadi; Suraj Maharjan; Alan Sprague; Raquel Diaz-Sprague; Thamar Solorio,,,woah2017.txt
+1,2017,paper,Technology Solutions to Combat Online Harassment,George Kennedy; Andrew McCollough; Edward Dixon; Alexei Bastidas; John Ryan; Chris Loo; Saurav Sahay,,,woah2017.txt
+1,2017,paper,Understanding Abuse: A Typology of Abusive Language Detection Subtasks,Zeerak Waseem; Thomas Davidson; Dana Warmsley; Ingmar Weber,,,woah2017.txt
+1,2017,paper,Using Convolutional Neural Networks to Classify Hate-Speech,Björn Gambäck; Utpal Kumar Sikdar,,,woah2017.txt
+1,2017,paper,Illegal is not a Noun: Linguistic Form for Detection of Pejorative Nominalizations,Alexis Palmer; Melissa Robinson; Kristy K. Phillips,,,woah2017.txt
+1,2017,session,Organizers,,,,woah2017.txt
+1,2017,talk,Organizing committee,Zeerak Waseem (organizer); Wendy Hui Kyong Chung (organizer); Dirk Hovy (organizer); Joel Tetreault (organizer),Organizers,,woah2017.txt
+2,2019,paper,Subversive Toxicity Detection using Sentiment Information,Eloi Brassard-Gourdeau; Richard Khoury,,,woah2019.txt
+2,2019,paper,Exploring Deep Multimodal Fusion of Text and Photo for Hate Speech Classification,Fan Yang; Xiaochang Peng; Gargi Ghosh; Reshef Shilon; Hao Ma; Eider Moore; Goran Predovic,,,woah2019.txt
+2,2019,paper,Detecting harassment in real-time as conversations develop,Wessel Stoop; Florian Kunneman; Antal van den Bosch; Ben Miller,,,woah2019.txt
+2,2019,paper,Racial Bias in Hate Speech and Abusive Language Detection Datasets,Thomas Davidson; Debasmita Bhattacharya; Ingmar Weber,,,woah2019.txt
+2,2019,paper,Automated Identification of Verbally Abusive Behaviors in Online Discussions,Srecko Joksimovic; Ryan S. Baker; Jaclyn Ocumpaugh; Juan Miguel L. Andres; Ivan Tot; Elle Yuan Wang; Shane Dawson,,,woah2019.txt
+2,2019,paper,Multi-label Hate Speech and Abusive Language Detection in Indonesian Twitter,Muhammad Okky Ibrohim; Indra Budi,,,woah2019.txt
+2,2019,paper,The Discourse of Online Content Moderation: Investigating Polarized User Responses to Changes in Reddit’s Quarantine Policy,Qinlan Shen; Carolyn Rose,,,woah2019.txt
+2,2019,paper,Pay “Attention” to your Context when Classifying Abusive Language,Tuhin Chakrabarty; Kilol Gupta; Smaranda Muresan,,,woah2019.txt
+2,2019,paper,Challenges and frontiers in abusive content detection,Bertie Vidgen; Alex Harris; Dong Nguyen; Rebekah Tromble; Scott Hale; Helen Margetts,,,woah2019.txt
+2,2019,paper,A Hierarchically-Labeled Portuguese Hate Speech Dataset,Paula Fortuna; João Rocha da Silva; Juan Soler-Company; Leo Wanner; Sérgio Nunes,,,woah2019.txt
+2,2019,paper,A System to Monitor Cyberbullying based on Message Classification and Social Network Analysis,Stefano Menini; Giovanni Moretti; Michele Corazza; Elena Cabrio; Sara Tonelli; Serena Villata,,,woah2019.txt
+2,2019,paper,L-HSAB: A Levantine Twitter Dataset for Hate Speech and Abusive Language,Hala Mulki; Hatem Haddad; Chedi Bechikh Ali; Halima Alshabani,,,woah2019.txt
+2,2019,paper,At the Lower End of Language—Exploring the Vulgar and Obscene Side of German,Elisabeth Eder; Ulrike Krieg-Holz; Udo Hahn,,,woah2019.txt
+2,2019,paper,Preemptive Toxic Language Detection in Wikipedia Comments Using Thread-Level Context,Vanja Mladen Karan; Jan Šnajder,,,woah2019.txt
+2,2019,paper,Neural Word Decomposition Models for Abusive Language Detection,Sravan Bodapati; Spandana Gella; Kasturi Bhattacharjee; Yaser Al-Onaizan,,,woah2019.txt
+2,2019,paper,A Platform Agnostic Dual-Strand Hate Speech Detector,Johannes Skjeggestad Meyer; Björn Gambäck,,,woah2019.txt
+2,2019,paper,Detecting Aggression and Toxicity using a Multi Dimension Capsule Network,Saurabh Srivastava; Prerna Khurana,,,woah2019.txt
+2,2019,paper,An Impossible Dialogue! Nominal Utterances and Populist Rhetoric in an Italian Twitter Corpus of Hate Speech against Immigrants,Gloria Comandini; Viviana Patti,,,woah2019.txt
+2,2019,paper,"“Condescending, Rude, Assholes”: Framing gender and hostility on Stack Overflow",Sian Brooke,,,woah2019.txt
+2,2019,paper,Online aggression from a sociological perspective: An integrative view on determinants and possible countermeasures,Sebastian Weingartner; Lea Stahel,,,woah2019.txt
+2,2019,session,Organizers,,,,woah2019.txt
+2,2019,talk,Organizing committee,Sarah T. Roberts (organizer); Joel Tetreault (organizer); Vinodkumar Prabhakaran (organizer); Zeerak Waseem (organizer),Organizers,,woah2019.txt
+3,2021,paper,Exploiting Auxiliary Data for Offensive Language Detection with Bidirectional Transformers,Sumer Singh; Sheng Li,,,woah2021.txt
+3,2021,paper,Modeling Profanity and Hate Speech in Social Media with Semantic Subspaces,Vanessa Hahn; Dana Ruiter; Thomas Kleinbauer; Dietrich Klakow,,,woah2021.txt
+3,2021,paper,HateBERT: Retraining BERT for Abusive Language Detection in English,Tommaso Caselli; Valerio Basile; Jelena Mitrović; Michael Granitzer,,,woah2021.txt
+3,2021,paper,Memes in the Wild: Assessing the Generalizability of the Hateful Memes Challenge Dataset,Hannah Kirk; Yennie Jun; Paulius Rauba; Gal Wachtel; Ruining Li; Xingjian Bai; Noah Broestl; Martin Doff-Sotta; Aleksandar Shtedritski; Yuki M Asano,,,woah2021.txt
+3,2021,paper,Measuring and Improving Model-Moderator Collaboration using Uncertainty Estimation,Ian Kivlichan; Zi Lin; Jeremiah Liu; Lucy Vasserman,,,woah2021.txt
+3,2021,paper,DALC: the Dutch Abusive Language Corpus,Tommaso Caselli; Arjan Schelhaas; Marieke Weultjes; Folkert Leistra; Hylke Van Der Veen; Gerben Timmerman; Malvina Nissim,,,woah2021.txt
+3,2021,paper,Offensive Language Detection in Nepali Social Media,Nobal B. Niraula; Saurab Dulal; Diwa Koirala,,,woah2021.txt
+3,2021,paper,MIN_PT: An European Portuguese Lexicon for Minorities Related Terms,Paula Fortuna; Vanessa Cortez; Miguel Sozinho Ramalho; Laura Pérez-Mayos,,,woah2021.txt
+3,2021,paper,Fine-Grained Fairness Analysis of Abusive Language Detection Systems with CheckList,Marta Marchiori Manerba; Sara Tonelli,,,woah2021.txt
+3,2021,paper,Improving Counterfactual Generation for Fair Hate Speech Detection,Aida Mostafazadeh Davani; Ali Omrani; Brendan Kennedy; Mohammad Atari; Xiang Ren; Morteza Dehghani,,,woah2021.txt
+3,2021,paper,Hell Hath No Fury? Correcting Bias in the NRC Emotion Lexicon,Samira Zad; Joshuan Jimenez; Mark Finlayson,,,woah2021.txt
+3,2021,paper,Mitigating Biases in Toxic Language Detection through Invariant Rationalization,Yung-Sung Chuang; Mingye Gao; Hongyin Luo; James Glass; Hung-yi Lee; Yun-Nung Chen; Shang-Wen Li,,,woah2021.txt
+3,2021,paper,Fine-grained Classification of Political Bias in German News: A Data Set and Initial Experiments,Dmitrii Aksenov; Peter Bourgonje; Karolina Zaczynska; Malte Ostendorff; Julian Moreno-Schneider; Georg Rehm,,,woah2021.txt
+3,2021,paper,Jibes & Delights: A Dataset of Targeted Insults and Compliments to Tackle Online Abuse,Ravsimar Sodhi; Kartikey Pant; Radhika Mamidi,,,woah2021.txt
+3,2021,paper,Context Sensitivity Estimation in Toxicity Detection,Alexandros Xenos; John Pavlopoulos; Ion Androutsopoulos,,,woah2021.txt
+3,2021,paper,A Large-Scale English Multi-Label Twitter Dataset for Cyberbullying and Online Abuse Detection,Semiu Salawu; Jo Lumsden; Yulan He,,,woah2021.txt
+3,2021,paper,Data Integration for Toxic Comment Classification: Making More Than 40 Datasets Easily Accessible in One Unified Format,Julian Risch; Philipp Schmidt; Ralf Krestel,,,woah2021.txt
+3,2021,paper,When the Echo Chamber Shatters: Examining the Use of Community-Specific Language Post-Subreddit Ban,Milo Trujillo; Sam Rosenblatt; Guillermo de Anda Jáuregui; Emily Moog; Briane Paul V. Samson; Laurent Hébert-Dufresne; Allison M. Roth,,,woah2021.txt
+3,2021,paper,Targets and Aspects in Social Media Hate Speech,Alexander Shvets; Paula Fortuna; Juan Soler; Leo Wanner,,,woah2021.txt
+3,2021,paper,Abusive Language on Social Media Through the Legal Looking Glass,Thales Bertaglia; Andreea Grigoriu; Michel Dumontier; Gijs van Dijck,,,woah2021.txt
+3,2021,paper,Findings of the WOAH 5 Shared Task on Fine Grained Hateful Memes Detection,Lambert Mathias; Shaoliang Nie; Aida Mostafazadeh Davani; Douwe Kiela; Vinodkumar Prabhakaran; Bertie Vidgen; Zeerak Waseem,,,woah2021.txt
+3,2021,paper,VL-BERT+: Detecting Protected Groups in Hateful Multimodal Memes,Piush Aggarwal; Michelle Espranita Liman; Darina Gold; Torsten Zesch,,,woah2021.txt
+3,2021,paper,Racist or Sexist Meme? Classifying Memes beyond Hateful,Haris Bin Zia; Ignacio Castro; Gareth Tyson,,,woah2021.txt
+3,2021,paper,Multimodal or Text? Retrieval or BERT? Benchmarking Classifiers for the Shared Task on Hateful Memes,Vasiliki Kougia; John Pavlopoulos,,,woah2021.txt
+3,2021,session,Organizers,,,,woah2021.txt
+3,2021,talk,Organizing committee,Aida Mostafazadeh Davani (organizer); Douwe Kiela (organizer); Mathias Lambert (organizer); Bertie Vidgen (organizer); Vinodkumar Prabhakaran (organizer); Zeerak Waseem (organizer),Organizers,,woah2021.txt
+4,2023,paper,Identity Construction in a Misogynist Incels Forum,Michael Yoder; Chloe Perry; David Brown; Kathleen Carley; Meredith Pruden,,,woah2023.txt
+4,2023,paper,DeTexD: A Benchmark Dataset for Delicate Text Detection,Serhii Yavnyi; Oleksii Sliusarenko; Jade Razzaghi; Olena Nahorna; Yichen Mo; Knar Hovakimyan; Artem Chernodub,,,woah2023.txt
+4,2023,paper,Towards Safer Communities: Detecting Aggression and Offensive Language in Code-Mixed Tweets to Combat Cyberbullying,Nazia Nafis; Diptesh Kanojia; Naveen Saini; Rudra Murthy,,,woah2023.txt
+4,2023,paper,Towards Weakly-Supervised Hate Speech Classification Across Datasets,Yiping Jin; Leo Wanner; Vishakha Kadam; Alexander Shvets,,,woah2023.txt
+4,2023,paper,Respectful or Toxic? Using Zero-Shot Learning with Language Models to Detect Hate Speech,Flor Miriam Plaza-del-Arco; Debora Nozza; Dirk Hovy,,,woah2023.txt
+4,2023,paper,Benchmarking Offensive and Abusive Language in Dutch Tweets,Tommaso Caselli; Hylke Van Der Veen,,,woah2023.txt
+4,2023,paper,Relationality and Offensive Speech: A Research Agenda,Razvan Amironesei; Mark Diaz,,,woah2023.txt
+4,2023,paper,Cross-Platform and Cross-Domain Abusive Language Detection with Supervised Contrastive Learning,Md Tawkat Islam Khondaker; Muhammad Abdul-mageed; Laks V.S. Lakshmanan,,,woah2023.txt
+4,2023,paper,Aporophobia: An Overlooked Type of Toxic Language Targeting the Poor,Svetlana Kiritchenko; Georgina Curto Rex; Isar Nejadgholi; Kathleen C. Fraser,,,woah2023.txt
+4,2023,paper,"Problematic Webpage Identification: A Trilogy of Hatespeech, Search Engines and GPT",Ojasvin Sood; Sandipan Dandapat,,,woah2023.txt
+4,2023,paper,Concept-Based Explanations to Test for False Causal Relationships Learned by Abusive Language Classifiers,Isar Nejadgholi; Svetlana Kiritchenko; Kathleen C. Fraser; Esma Balkir,,,woah2023.txt
+4,2023,paper,“Female Astronaut: Because sandwiches won’t make themselves up there”: Towards Multimodal misogyny detection in memes,Smriti Singh; Amritha Haridasan; Raymond Mooney,,,woah2023.txt
+4,2023,paper,Conversation Derailment Forecasting with Graph Convolutional Networks,Enas Altarawneh; Ameeta Agrawal; Michael Jenkin; Manos Papagelis,,,woah2023.txt
+4,2023,paper,Resources for Automated Identification of Online Gender-Based Violence: A Systematic Review,Gavin Abercrombie; Aiqi Jiang; Poppy Gerrard-abbott; Ioannis Konstas; Verena Rieser,,,woah2023.txt
+4,2023,paper,Evaluating the Effectiveness of Natural Language Inference for Hate Speech Detection in Languages with Limited Labeled Data,Janis Goldzycher; Moritz Preisig; Chantal Amrhein; Gerold Schneider,,,woah2023.txt
+4,2023,paper,HOMO-MEX: A Mexican Spanish Annotated Corpus for LGBT+phobia Detection on Twitter,Juan Vásquez; Scott Andersen; Gemma Bel-enguix; Helena Gómez-adorno; Sergio-luis Ojeda-trueba,,,woah2023.txt
+4,2023,paper,Factoring Hate Speech: A New Annotation Framework to Study Hate Speech in Social Media,Gal Ron; Effi Levi; Odelia Oshri; Shaul R. Shenhav,,,woah2023.txt
+4,2023,paper,Harmful Language Datasets: An Assessment of Robustness,Katerina Korre; John Pavlopoulos; Jeffrey Sorensen; Léo Laugier; Ion Androutsopoulos; Lucas Dixon; Alberto Barrón-cedeño,,,woah2023.txt
+4,2023,paper,Robust Hate Speech Detection in Social Media: A Cross-Dataset Empirical Evaluation,Dimosthenis Antypas; Jose Camacho-Collados,,,woah2023.txt
+4,2023,session,Organizers,,,,woah2023.txt
+4,2023,talk,Organizing committee,Yi-Ling Chung (organizer); Paul Röttger (organizer); Debora Nozza (organizer); Zeerak Waseem (organizer); Aida Mostafazadeh Davani (organizer),Organizers,,woah2023.txt
+5,2025,paper,A Comprehensive Taxonomy of Bias Mitigation Methods for Hate Speech Detection,Jan Fillies; Marius Wawerek; Adrian Paschke,,,woah2025.txt
+5,2025,paper,Sensitive Content Classification in Social Media: A Holistic Resource and Evaluation,Dimosthenis Antypas; Indira Sen; Carla Perez Almendros; Jose Camacho-Collados; Francesco Barbieri,,,woah2025.txt
+5,2025,paper,From civility to parity: Marxist-feminist ethics for context-aware algorithmic content moderation,Dayei Oh,,,woah2025.txt
+5,2025,paper,A Novel Dataset for Classifying German Hate Speech Comments with Criminal Relevance,Vincent Kums; Florian Meyer; Luisa Pivit; Uliana Vedenina; Jonas Wortmann; Melanie Siegel; Dirk Labudde,,,woah2025.txt
+5,2025,paper,Learning from Disagreement: Entropy-Guided Few-Shot Selection for Toxic Language Detection,Tommaso Caselli; Flor Miriam Plaza-del-Arco,,,woah2025.txt
+5,2025,paper,Debiasing Static Embeddings for Hate Speech Detection,Ling Sun; Soyoung Kim; Xiao Dong; Sandra Kübler,,,woah2025.txt
+5,2025,paper,Web(er) of Hate: A Survey on How Hate Speech Is Typed,Luna Wang; Andrew Caines; Alice Hutchings,,,woah2025.txt
+5,2025,paper,Think Like a Person Before Responding: A Multi-Faceted Evaluation of Persona-Guided LLMs for Countering Hate Speech,Mikel Ngueajio; Flor Miriam Plaza-del-Arco; Yi-Ling Chung; Danda Rawat; Amanda Cercas Curry,,,woah2025.txt
+5,2025,paper,HODIAT: A Dataset for Detecting Homotransphobic Hate Speech in Italian with Aggressiveness and Target Annotation,Greta Damo; Alessandra Teresa Cignarella; Tommaso Caselli; Viviana Patti; Debora Nozza,,,woah2025.txt
+5,2025,paper,Beyond the Binary: Analysing Transphobic Hate and Harassment Online,Anna Talas; Alice Hutchings,,,woah2025.txt
+5,2025,paper,Evading Toxicity Detection with ASCII-art: A Benchmark of Spatial Attacks on Moderation Systems,Sergey Berezin; Reza Farahbakhsh; Noel Crespi,,,woah2025.txt
+5,2025,paper,Debunking with Dialogue? Exploring AI-Generated Counterspeech to Challenge Conspiracy Theories,Mareike Lisker; Christina Gottschalk; Helena Mihaljević,,,woah2025.txt
+5,2025,paper,MisinfoTeleGraph: Network-driven Misinformation Detection for German Telegram Messages,Lu Kalkbrenner; Veronika Solopova; Steffen Zeiler; Robert Nickel; Dorothea Kolossa,,,woah2025.txt
+5,2025,paper,"Catching Stray Balls: Football, fandom, and the impact on digital discourse",Mark Hill,,,woah2025.txt
+5,2025,paper,Exploring Hate Speech Detection Models for Lithuanian Language,Justina Mandravickaitė; Eglė Rimkienė; Mindaugas Petkevičius; Milita Songailaitė; Eimantas Zaranka; Tomas Krilavičius,,,woah2025.txt
+5,2025,paper,RAG and Recall: Multilingual Hate Speech Detection with Semantic Memory,Khouloud Mnassri; Reza Farahbakhsh; Noel Crespi,,,woah2025.txt
+5,2025,paper,Implicit Hate Target Span Detection in Zero- and Few-Shot Settings with Selective Sub-Billion Parameter Models,Hossam Boudraa; Benoit Favre; Raquel Urena,,,woah2025.txt
+5,2025,paper,Hate Speech in Times of Crises: a Cross-Disciplinary Analysis of Online Xenophobia in Greece,Maria Pontiki; Vasiliki Georgiadou; Lamprini Rori; Maria Gavriilidou,,,woah2025.txt
+5,2025,paper,Hostility Detection in UK Politics: A Dataset on Online Abuse Targeting MPs,Mugdha Pandya; Mali Jin; Kalina Bontcheva; Diana Maynard,,,woah2025.txt
+5,2025,paper,Detoxify-IT: An Italian Parallel Dataset for Text Detoxification,Viola De Ruvo; Arianna Muti; Daryna Dementieva; Debora Nozza,,,woah2025.txt
+5,2025,paper,Pathways to Radicalisation: On Research for Online Radicalisation in Natural Language Processing and Machine Learning,Zeerak Waseem; Michael Sejr Schlichtkrull; Pranava Madhyastha; Christine De Kock,,,woah2025.txt
+5,2025,paper,Social Hatred: Efficient Multimodal Detection of Hatemongers,Tom Marzea; Abraham Israeli; Oren Tsur,,,woah2025.txt
+5,2025,paper,"Blue-haired, misandriche, rabiata: Tracing the Connotation of ‘Feminist(s)’ Across Time, Languages and Domains",Arianna Muti; Sara Gemelli; Emanuele Moscato; Emilie Francis; Amanda Cercas Curry; Flor Miriam Plaza-del-Arco; Debora Nozza,,,woah2025.txt
+5,2025,paper,Towards Fairness Assessment of Dutch Hate Speech Detection,Julie Bauer; Rishabh Kaushal; Thales Bertaglia; Adriana Iamnitchi,,,woah2025.txt
+5,2025,paper,"Between Hetero-Fatalism and Dark Femininity: Discussions of Relationships, Sex, and Men in the Femosphere",Emilie Francis,,,woah2025.txt
+5,2025,paper,Can LLMs Rank the Harmfulness of Smaller LLMs? We are Not There Yet,Berk Atil; Vipul Gupta; Sarkar Snigdha Sarathi Das; Rebecca Passonneau,,,woah2025.txt
+5,2025,paper,Are You Trying to Convince Me or Are You Trying to Deceive Me? Using Argumentation Types to Identify Deceptive News,Ricardo Muñoz Sánchez; Emilie Francis; Anna Lindahl,,,woah2025.txt
+5,2025,paper,QGuard:Question-based Zero-shot Guard for Multi-modal LLM Safety,Taegyeong Lee; Jeonghwa Yoo; Hyoungseo Cho; Soo Yong Kim; Yunho Maeng,,,woah2025.txt
+5,2025,paper,Who leads? Who follows? Temporal dynamics of political dogwhistles in Swedish online communities,Max Boholm; Gregor Rettenegger; Ellen Breitholtz; Robin Cooper; Elina Lindgren; Björn Rönnerstrand; Asad Sayeed,,,woah2025.txt
+5,2025,paper,Detecting Child Objectification on Social Media: Challenges in Language Modeling,Miriam Schirmer; Angelina Voggenreiter; Juergen Pfeffer; Agnes Horvat,,,woah2025.txt
+5,2025,paper,Can Prompting LLMs Unlock Hate Speech Detection across Languages? A Zero-shot and Few-shot Study,Faeze Ghorbanpour; Daryna Dementieva; Alexander Fraser,,,woah2025.txt
+5,2025,paper,Multilingual Analysis of Narrative Properties in Conspiracist vs Mainstream Telegram Channels,Katarina Laken; Matteo Melis; Sara Tonelli; Marcos Garcia,,,woah2025.txt
+5,2025,paper,Hate Explained: Evaluating NER-Enriched Text in Human and Machine Moderation of Hate Speech,Andrés Carvallo; Marcelo Mendoza; Miguel Fernández; Maximiliano Ojeda; Lilly Guevara; Diego Varela; Martín Bórquez; Nicolás Buzeta; Felipe Ayala,,,woah2025.txt
+5,2025,paper,Personas with Attitudes: Controlling LLMs for Diverse Data Annotation,Leon Fröhling; Gianluca Demartini; Dennis Assenmacher,,,woah2025.txt
+5,2025,paper,Graph of Attacks with Pruning: Optimizing Stealthy Jailbreak Prompt. Generation for Enhanced LLM Content Moderation,Daniel Schwarz; Dmitriy Bespalov; Zhe Wang; Ninad Kulkarni; Yanjun Qi,,,woah2025.txt
+5,2025,paper,A Modular Taxonomy for Hate Speech Definitions and Its Impact on Zero-Shot LLM Classification Performance,Matteo Melis; Gabriella Lapesa; Dennis Assenmacher,,,woah2025.txt
+5,2025,paper,Red-Teaming for Uncovering Societal Bias in Large Language Models,Chu Fei Luo; Ahmad Ghawanmeh; Kashyap Coimbatore Murali; Bhimshetty Bharat Kumar; Murli Jadhav; Xiaodan Zhu; Faiza Khan Khattak,,,woah2025.txt
+5,2025,paper,Using LLMs and Preference Optimization for Agreement-Aware HateWiC Classification,Sebastian Loftus; Adrian Mülthaler; Sanne Hoeken; Sina Zarrieß; Ozge Alacam,,,woah2025.txt
+5,2025,session,Organizers,,,,woah2025.txt
+5,2025,talk,Organizing committee,Agostina Calabrese (organizer); Christine De Kock (organizer); Debora Nozza (organizer); Flor Miriam Plaza-del-Arco (organizer); Zeerak Waseem (organizer); Francielle Vargas (organizer),Organizers,,woah2025.txt

@@ -1,0 +1,18 @@
+# NEWS 2016, held with ACL 2016
+# source: https://aclanthology.org/volumes/W16-27/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Leveraging Entity Linking and Related Language Projection to Improve Name Transliteration | Ying Lin {Ying Lin Dblpcexddjc}; Xiaoman Pan {Xiaoman Pan Dblpbeixjcba}; Aliya Deri {Aliya Deri Dblpbgfxahfe}; Heng Ji {Heng Ji Dblpgbxceaiyb}; Kevin Knight {Kevin Knight Dblphhxbgba}
+Multi-source named entity typing for social media | Reuth Vexler {Reuth Vexler Dblpcafxjafe}; Einat Minkov {Einat Minkov Dblpcfxffj}
+Evaluating and Combining Name Entity Recognition Systems | Ridong Jiang {Ridong Jiang Dblpegxfacg}; Rafael E. Banchs {Rafael E. Banchs Dblpdaxcfaa}; Haizhou Li {Haizhou Li Dblpdgxebbi}
+German NER with a Multilingual Rule Based Information Extraction System: Analysis and Issues | Anna Druzhkina {Anna Druzhkina Dblpcafxijgh}; Alexey Leontyev {Alexey Leontyev Dblpcafxijii}; Maria Stepanova {Maria Stepanova Dblpcixfgfj}
+Spanish NER with Word Representations and Conditional Random Fields | Jenny Linet Copara Zea; Jose Eduardo Ochoa Luna {Jose Eduardo Ochoa Luna Dblpfdxghgd}; Camilo Thorne {Camilo Thorne Dblpegxeaeg}; Goran Glavaš {Goran Glavaš Dblpfaxbbafj}
+Constructing a Japanese Basic Named Entity Corpus of Various Genres | Tomoya Iwakura {Tomoya Iwakura Dblpabxdf}; Kanako Komiya {Kanako Komiya Dblpjcxdjad}; Ryuichi Tachibana {Ryuichi Tachibana Dblpbehxhecg}
+Linguistic Issues in the Machine Transliteration of Chinese, Japanese and Arabic Names | Jack Halpern {Jack Halpern Dblphxjackhalpern}
+Whitepaper of NEWS 2016 Shared Task on Machine Transliteration | Xiangyu Duan {Xiangyu Duan Dblpajxfebc}; Min Zhang {Min Zhang Dblpidxfdecyf}; Haizhou Li {Haizhou Li Dblpdgxebbi}; Rafael Banchs {Rafael E. Banchs Dblpdaxcfaa}; A Kumaran {A Kumaran Dblpcbxfiib}
+Report of NEWS 2016 Machine Transliteration Shared Task | Xiangyu Duan {Xiangyu Duan Dblpajxfebc}; Rafael Banchs {Rafael E. Banchs Dblpdaxcfaa}; Min Zhang {Min Zhang Dblpidxfdecyec}; Haizhou Li {Haizhou Li Dblpdgxebbi}; A. Kumaran {A Kumaran Dblpcbxfiib}
+Applying Neural Networks to English-Chinese Named Entity Transliteration | Yan Shao {Yan Shao Dblphaxiehg}; Joakim Nivre {Joakim Nivre Dblpnxjoakimnivre}
+Target-Bidirectional Neural Models for Machine Transliteration | Andrew Finch {Andrew Finch Dblpacxcdfe}; Lemao Liu {Lemao Liu Dblpebxbaiih}; Xiaolin Wang {Xiaolin Wang Dblpcjxecebyc}; Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+Regulating Orthography-Phonology Relationship for English to Thai Transliteration | Binh Minh Nguyen {Binh Minh Nguyen Dblpdixbacce}; Hoang Gia Ngo {Gia H. Ngo Dblpbeixjgji}; Nancy F. Chen {Nancy Chen Dblpiexihgb}
+Moses-based official baseline for NEWS 2016 | Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}
+@session Organizers |
+@talk Organizing committee | Xiangyu Duan {Xiangyu Duan Dblpajxfebc} [organizer]; Rafael E. Banchs {Rafael E. Banchs Dblpdaxcfaa} [organizer]; Min Zhang [organizer]; Haizhou Li {Haizhou Li Dblpdgxebbi} [organizer]; A Kumaran {A Kumaran Dblpcbxfiib} [organizer]

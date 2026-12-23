@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandro-mazzei-dblpeaxbijj, dblp: "40/1899"}
+  - {id: name:andreas-madsack-dblpbixjcdi, dblp: "18/9238"}
+  - {id: name:anja-belz-dblpcbcxgaie, dblp: "212/6084"}
+  - {id: name:avi-chawla-dblpcdjxejdd, dblp: "239/4933"}
+  - {id: name:ayush-sharma-dblpbcbxdfae, dblp: "121/3504"}
+  - {id: name:bernd-bohnet-dblpfjxedjb, dblp: "59/4391"}
+  - {id: name:chris-hokamp-dblpbdexjbcg, dblp: "134/9126"}
+  - {id: name:david-king-dblphjxbiej, dblp: "79/1849"}
+  - {id: name:emiel-krahmer-dblpgbxdcdg, dblp: "61/3236"}
+  - {id: name:emily-pitler-dblpbgxbeid, dblp: "16/1483"}
+  - {id: name:henry-elder-dblpccaxebdi, dblp: "220/4138"}
+  - {id: name:iryna-gurevych-dblpifxgcab, dblp: "85/6201"}
+  - {id: name:johanna-heininger-dblpccixgaic, dblp: "228/6082"}
+  - {id: name:leo-wanner-dblpgdxdjcc, dblp: "63/3922"}
+  - {id: name:marco-antonio-sobrevilla-cabezudo-dblpbhdxjcec, dblp: "173/9242"}
+  - {id: name:michael-kaufl-dblpccjxcfaf, dblp: "229/2505"}
+  - {id: name:michael-white-dblphgxghgdyb, dblp: "76/6763-1"}
+  - {id: name:nyamsuren-davaasambuu-dblpccjxcfbi, dblp: "229/2518"}
+  - {id: name:robert-weissgraeber-dblpcbcxdagj, dblp: "212/3069"}
+  - {id: name:sander-wubben-dblpijxjabj, dblp: "89/9019"}
+  - {id: name:shreyansh-singh-dblpcdjxejbf, dblp: "239/4915"}
+  - {id: name:simon-mille-dblphfxhbgi, dblp: "75/7168"}
+  - {id: name:thiago-castro-ferreira-dblpbeexgiab, dblp: "144/6801"}
+  - {id: name:thiago-pardo-dblpdbxebbi, dblp: "31/4118"}
+  - {id: name:valerio-basile-dblpigxbbecf, dblp: "86/11425"}
+  - {id: name:vitaliia-voronik-dblpccjxcfaa, dblp: "229/2500"}
+  - {id: name:yevgeniy-puzikov-dblpbifxffie, dblp: "185/5584"}
+  - {id: name:yvette-graham-dblpafxibfa, dblp: "05/8150"}

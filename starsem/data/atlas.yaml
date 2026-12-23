@@ -1,0 +1,24 @@
+# Settings of the *SEM atlas. It has no repository of its own: it lives in
+# the folder starsem/ of the atlas of natural language processing workshops, and its page is docs/starsem/
+# (build: ATLAS_SUB=starsem). Made by tools/import_workshops.py.
+id: starsem
+short: "*SEM"
+name: "Joint Conference on Lexical and Computational Semantics"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NLP-Workshops_atlas
+site: https://atlas-science.github.io/NLP-Workshops_atlas/starsem/
+intro: >-
+  Every circle is a person who took part in *SEM (Joint Conference on Lexical and Computational Semantics).
+  It is about the meaning of words and sentences, studied with a computer.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2016-2017, 2021, 2023, 2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops held with other conferences than ACL.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.
