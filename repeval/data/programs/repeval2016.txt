@@ -1,7 +1,6 @@
 # RepEval 2016, held with ACL 2016
 # source: https://aclanthology.org/volumes/W16-25/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Intrinsic Evaluation of Word Vectors Fails to Predict Extrinsic Performance | Billy Chiu {Billy Chiu Dblpbeexbbea}; Anna Korhonen {Anna Korhonen Dblpbexgfdc}; Sampo Pyysalo {Sampo Pyysalo Dblpbjxcihh}
 A critique of word similarity as a method for evaluating distributional semantic models | Miroslav Batchkarov {Miroslav Batchkarov Dblpcagxbfjd}; Thomas Kober {Thomas Kober Dblpbifxahhjyb}; Jeremy Reffin {Jeremy Reffin Dblpbcexhfjf}; Julie Weeds {Julie Weeds Dblpfexjje}; David Weir {David Weir Dblpaexdicc}
 Issues in evaluating semantic spaces using word analogies | Tal Linzen {Tal Linzen Dblpbgjxdedi}
@@ -28,3 +27,5 @@ A Proposal for Linguistic Similarity Datasets Based on Commonality Lists | Dmitr
 Probing for semantic evidence of composition by means of simple classification tasks | Allyson Ettinger {Allyson Ettinger Dblpbgfxahfi}; Ahmed Elgohary {Ahmed Elgohary Dblpadxijhi}; Philip Resnik {Philip Resnik Dblppxphilipresnik}
 SLEDDED: A Proposed Dataset of Event Descriptions for Evaluating Phrase Representations | Laura Rimell {Laura Rimell Dblpcjxcaag}; Eva Maria Vecchi {Eva Maria Vecchi Dblpbbhxeajc}
 Sentence Embedding Evaluation Using Pyramid Annotation | Tal Baumel {Tal Baumel Dblpbeixefbf}; Raphael Cohen {Raphael Cohen Dblpegxjcfh}; Michael Elhadad {Michael Elhadad Dblpgjxbhee}
+@session Organizers |
+@talk Organizing committee | Omer Levy {Omer Levy Dblpbbhxeigg} [organizer]; Felix Hill {Felix Hill Dblpbbgxafaj} [organizer]; Anna Korhonen {Anna Korhonen Dblpbexgfdc} [organizer]; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg} [organizer]; Roi Reichart {Roi Reichart Dblpjgxfecj} [organizer]; Yoav Goldberg {Yoav Goldberg Dblpgixfcjg} [organizer]

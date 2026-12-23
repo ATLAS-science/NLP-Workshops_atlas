@@ -10,8 +10,8 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2007, dates: "June 23-30, 2007", place: "Prague, Czech Republic", web: "https://aclanthology.org/volumes/W07-7/", program: "wmt2007.txt", checked: true, host: acl}
-- {n: 2, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-3/", program: "wmt2008.txt", checked: true, host: acl}
+- {n: 1, year: 2007, dates: "June 23-30, 2007", place: "Prague, Czech Republic", web: "https://aclanthology.org/volumes/W07-07/", program: "wmt2007.txt", checked: true, host: acl}
+- {n: 2, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-03/", program: "wmt2008.txt", checked: true, host: acl}
 - {n: 3, year: 2010, dates: "July 11-16, 2010", place: "Uppsala, Sweden", web: "https://aclanthology.org/volumes/W10-17/", program: "wmt2010.txt", checked: true, host: acl}
 - {n: 4, year: 2013, dates: "August 4-9, 2013", place: "Sofia, Bulgaria", web: "https://aclanthology.org/volumes/W13-22/", program: "wmt2013.txt", checked: true, host: acl}
 - {n: 5, year: 2014, dates: "June 22-27, 2014", place: "Baltimore, MD, USA", web: "https://aclanthology.org/volumes/W14-33/", program: "wmt2014.txt", checked: true, host: acl}

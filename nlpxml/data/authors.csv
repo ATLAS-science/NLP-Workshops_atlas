@@ -1,4 +1,5 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:laurent-romary-dblpcbxecci,Laurent Romary,,1,0,0,0,0,1,0,2004,2004,2004,2,3,high,one spelling of the name
 name:andrew-zschorn-dblpbiixijhb,Andrew Zschorn,,1,0,0,0,0,0,0,2004,2004,2004,2,2,high,one spelling of the name
 name:ashwani-kumar-dblpkxashwanikumaryc,Ashwani Kumar,,1,0,0,0,0,0,0,2004,2004,2004,2,3,high,one spelling of the name
 name:brian-fitzsimons-dblpcbexbebd,Brian Fitzsimons,,1,0,0,0,0,0,0,2004,2004,2004,5,0,high,one spelling of the name
@@ -11,7 +12,6 @@ name:elena-paslaru-bontas-dblppxelenapaslarubontassimperl,Elena Paslaru Bontas,,
 name:erica-meena-dblpcbexbdia,Erica Meena,,1,0,0,0,0,0,0,2004,2004,2004,2,3,high,one spelling of the name
 name:gary-simons-dblpdexdhda,Gary Simons,,1,0,0,0,0,0,0,2004,2004,2004,5,0,high,one spelling of the name
 name:hector-gonzalez-dblpfgxfdce,Hector Gonzalez,,1,0,0,0,0,0,0,2004,2004,2004,5,0,high,one spelling of the name
-name:laurent-romary-dblpcbxecci,Laurent Romary,,1,0,0,0,0,0,0,2004,2004,2004,2,3,high,one spelling of the name
 name:manfred-stede-dblpdaxfgff,Manfred Stede,,1,0,0,0,0,0,0,2004,2004,2004,2,4,high,one spelling of the name
 name:mark-chaudhary-dblpfexega,Mark Chaudhary,,1,0,0,0,0,0,0,2004,2004,2004,4,1,high,one spelling of the name
 name:mary-ellen-foster-dblpdjxebei,Mary Ellen Foster,,1,0,0,0,0,0,0,2004,2004,2004,1,7,high,one spelling of the name
@@ -28,3 +28,5 @@ name:venkatesan-subramanian-dblpjixifgayd,Venkatesan Subramanian,,1,0,0,0,0,0,0,
 name:william-lewis-dblpigxecei,William Lewis,,1,0,0,0,0,0,0,2004,2004,2004,5,0,high,one spelling of the name
 name:xi-guo-dblpgjxdice,Xi Guo,,1,0,0,0,0,0,0,2004,2004,2004,4,1,high,one spelling of the name
 name:yogi-arumainayagam-dblpejxfccd,Yogi Arumainayagam,,1,0,0,0,0,0,0,2004,2004,2004,4,1,high,one spelling of the name
+name:graham-wilcock-dblpgaxcjgj,Graham Wilcock,,0,0,0,0,0,1,0,2004,2004,2004,0,-1,medium,"speaker or session chair only, known by name"
+name:nancy-ide-dblpixnancyide,Nancy Ide,,0,0,0,0,0,1,0,2004,2004,2004,0,-1,medium,"speaker or session chair only, known by name"

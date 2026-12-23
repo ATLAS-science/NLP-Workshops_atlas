@@ -701,6 +701,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:georgios-petasis-dblpdbxdcfa",
+   "name": "Georgios Petasis",
+   "aliases": [],
+   "dblp": [
+    "31/3250"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1189,6 +1201,35 @@
     {
      "id": "name:mark-last-dblpiexcgad",
      "as_printed": "Mark Last"
+    }
+   ]
+  },
+  {
+   "id": "multiling2013:011",
+   "edition": 2,
+   "year": 2013,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "multiling2013:012",
+   "edition": 2,
+   "year": 2013,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:george-giannakopoulos-dblphfxgjcg",
+     "as_printed": "George Giannakopoulos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:georgios-petasis-dblpdbxdcfa",
+     "as_printed": "Georgios Petasis",
+     "role": "organizer"
     }
    ]
   }

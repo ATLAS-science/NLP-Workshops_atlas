@@ -11,8 +11,8 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2000, dates: "October 1-8, 2000", place: "Hong Kong", web: "https://aclanthology.org/volumes/W00-10/", program: "sigdial2000.txt", checked: true, host: acl}
-- {n: 2, year: 2002, dates: "July 6-12, 2002", place: "Philadelphia, PA, USA", web: "https://aclanthology.org/volumes/W02-2/", program: "sigdial2002.txt", checked: true, host: acl}
+- {n: 2, year: 2002, dates: "July 6-12, 2002", place: "Philadelphia, PA, USA", web: "https://aclanthology.org/volumes/W02-02/", program: "sigdial2002.txt", checked: true, host: acl}
 - {n: 3, year: 2003, dates: "July 7-12, 2003", place: "Sapporo, Japan", web: "https://aclanthology.org/volumes/W03-21/", program: "sigdial2003.txt", checked: true, host: acl}
 - {n: 4, year: 2006, dates: "July 17-21, 2006", place: "Sydney, Australia", web: "https://aclanthology.org/volumes/W06-13/", program: "sigdial2006.txt", checked: true, host: acl}
-- {n: 5, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-1/", program: "sigdial2008.txt", checked: true, host: acl}
+- {n: 5, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-01/", program: "sigdial2008.txt", checked: true, host: acl}
 - {n: 6, year: 2011, dates: "June 19-24, 2011", place: "Portland, OR, USA", web: "https://aclanthology.org/volumes/W11-20/", program: "sigdial2011.txt", checked: true, host: acl}

@@ -22,6 +22,18 @@
  ],
  "people": [
   {
+   "id": "name:kentaro-inui-dblpjaxddbf",
+   "name": "Kentaro Inui",
+   "aliases": [],
+   "dblp": [
+    "90/3315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ali-ibrahim-dblpacxbjcj",
    "name": "Ali Ibrahim",
    "aliases": [],
@@ -286,18 +298,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:kentaro-inui-dblpjaxddbf",
-   "name": "Kentaro Inui",
-   "aliases": [],
-   "dblp": [
-    "90/3315"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:masao-utiyama-dblphgxfhef",
    "name": "Masao Utiyama",
    "aliases": [],
@@ -452,6 +452,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ulf-hermjakob-dblpiaxfdbh",
+   "name": "Ulf Hermjakob",
+   "aliases": [],
+   "dblp": [
+    "80/5317"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -726,6 +738,35 @@
     {
      "id": "name:yingying-wen-dblpghxeafh",
      "as_printed": "Yingying Wen"
+    }
+   ]
+  },
+  {
+   "id": "iwp2003:013",
+   "edition": 1,
+   "year": 2003,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "iwp2003:014",
+   "edition": 1,
+   "year": 2003,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kentaro-inui-dblpjaxddbf",
+     "as_printed": "Kentaro Inui",
+     "role": "organizer"
+    },
+    {
+     "id": "name:ulf-hermjakob-dblpiaxfdbh",
+     "as_printed": "Ulf Hermjakob",
+     "role": "organizer"
     }
    ]
   }

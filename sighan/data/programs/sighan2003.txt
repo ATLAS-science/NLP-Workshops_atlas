@@ -1,7 +1,6 @@
 # SIGHAN 2003, held with ACL 2003
 # source: https://aclanthology.org/volumes/W03-17/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Unsupervised Training for Overlapping Ambiguity Resolution in Chinese Word Segmentation | Mu Li {Mu Li Dblpdgxefcgyb}; Jianfeng Gao {Jianfeng Gao Dblpjcxfddj}; Chang-Ning Huang {Chang-Ning Huang Dblpfdxeaib}; Jianfeng Li {Jianfeng Li Dblpbaxdiee}
 Class Based Sense Definition Model for Word Sense Tagging and Disambiguation | Tracy Lin {Tracy Lin Dblpaixchga}; Jason S. Chang {Jason S. Chang Dblpjdxgeb}
 Utterance Segmentation Using Combined Approach Based on Bi-directional N-gram and Maximum Entropy | Ding Liu {Ding Liu Dblpcgxfcaa}; Chengqing Zong {Chengqing Zong Dblpdixgajd}
@@ -33,3 +32,5 @@ Chinese Word Segmentation as LMR Tagging | Nianwen Xue {Nianwen Xue Dblpabxcjdd}
 SYSTRAN’s Chinese Word Segmentation | Jin Yang {Jin Yang Dblpfbxcija}; Jean Senellart {Jean Senellart Dblpcfxcejh}; Remi Zajac {Remi Zajac Dblpeexefbc}
 HHMM-based Chinese Lexical Analyzer ICTCLAS | Hua-Ping Zhang {Hua-Ping Zhang Dblpihxejdd}; Hong-Kui Yu {Hong-Kui Yu Dblpcaxejdg}; De-Yi Xiong {De-Yi Xiong Dblpffxgfei}; Qun Liu {Qun Liu Dblphfxeeacyb}
 Chunking-based Chinese Word Tokenization | GuoDong Zhou {GuoDong Zhou Dblpecxggcayb}
+@session Organizers |
+@talk Organizing committee | Qing Ma {Qing Ma Dblpdaxeffg} [organizer]; Fei Xia {Fei Xia Dblphjxbaibye} [organizer]

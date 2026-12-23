@@ -15,7 +15,7 @@
    "year": 1993,
    "dates": "June 22-26, 1993",
    "place": "Columbus, OH, USA",
-   "web": "https://aclanthology.org/volumes/W93-3/",
+   "web": "https://aclanthology.org/volumes/W93-03/",
    "programme": true,
    "host": "acl"
   },
@@ -24,7 +24,7 @@
    "year": 1995,
    "dates": "June 26-30, 1995",
    "place": "Cambridge, MA, USA",
-   "web": "https://aclanthology.org/volumes/W95-1/",
+   "web": "https://aclanthology.org/volumes/W95-01/",
    "programme": true,
    "host": "acl"
   },
@@ -43,6 +43,7 @@
    "id": "name:kenneth-church-dblpcxkennethwardchurch",
    "name": "Kenneth Church",
    "aliases": [
+    "Kenneth Ward Church",
     "Kenneth W. Church"
    ],
    "dblp": [
@@ -1540,6 +1541,30 @@
     {
      "id": "name:etsuko-suzuki-dblpbbjxbaic",
      "as_printed": "Etsuko Suzuki"
+    }
+   ]
+  },
+  {
+   "id": "vlc1993:013",
+   "edition": 1,
+   "year": 1993,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "vlc1993:014",
+   "edition": 1,
+   "year": 1993,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kenneth-church-dblpcxkennethwardchurch",
+     "as_printed": "Kenneth Ward Church",
+     "role": "organizer"
     }
    ]
   },

@@ -7,6 +7,8 @@ edition,year,kind,title,people,session,track,programme
 1,1994,paper,Parsing Using Linearly Ordered Phonological Rules,Michael Maxwell,,,sigmorphon1994.txt
 1,1994,paper,Qualitative and Quantitative Dynamics of Vowels,Thomas C. Bourgeois; Richard T. Oehrle,,,sigmorphon1994.txt
 1,1994,paper,Segmenting Speech Without a Lexicon: The Roles of Phonotactics and Speech Source,Timothy A. Cartwright; Michael R. Brent,,,sigmorphon1994.txt
+1,1994,session,Organizers,,,,sigmorphon1994.txt
+1,1994,talk,Organizing committee,Steven Bird (organizer),Organizers,,sigmorphon1994.txt
 2,1997,paper,A Complexity Measure for Diachronic Chinese Phonology,Anand Raman; John Newman; Jon Patrick,,,sigmorphon1997.txt
 2,1997,paper,Measuring Dialect Distance Phonetically,John Nerbonne; Wilbert Heeringa,,,sigmorphon1997.txt
 2,1997,paper,Self Organisation in Vowel Systems through Imitation,Bart de Boer,,,sigmorphon1997.txt
@@ -29,10 +31,12 @@ edition,year,kind,title,people,session,track,programme
 4,2002,paper,Unsupervised Learning of Morphology Using a Novel Directed Search Algorithm: Taking the First Step,Matthew G. Snover; Gaja E. Jarosz; Michael R. Brent,,,sigmorphon2002.txt
 4,2002,paper,Unsupervised Discovery of Morphemes,Mathias Creutz; Krista Lagus,,,sigmorphon2002.txt
 4,2002,paper,Unsupervised Learning of Morphology Without Morphemes,Sylvain Neuvel; Sean A. Fulop,,,sigmorphon2002.txt
-4,2002,paper,Using eigenvectors of the bigram graph to infer morpheme identity,Mikhail Belkin; John Goldsmith,,,sigmorphon2002.txt
+4,2002,paper,Using eigenvectors of the bigram graph to infer morpheme identity,Mikhail Belkin; John A. Goldsmith,,,sigmorphon2002.txt
 4,2002,paper,Unsupervised discovery of morphologically related words based on orthographic and semantic similarity,Marco Baroni; Johannes Matiasek; Harald Trost,,,sigmorphon2002.txt
 4,2002,paper,Modeling English Past Tense Intuitions with Minimal Generalization,Adam Albright; Bruce Hayes,,,sigmorphon2002.txt
 4,2002,paper,Probabilistic Context-Free Grammars for Phonology,Karin Müller,,,sigmorphon2002.txt
+4,2002,session,Organizers,,,,sigmorphon2002.txt
+4,2002,talk,Organizing committee,Mike Maxwell (organizer),Organizers,,sigmorphon2002.txt
 5,2004,paper,Category competition drives contrast maintenance within an exemplar-based production/perception loop,Andrew Wedel,,,sigmorphon2004.txt
 5,2004,paper,Non-locality all the way through: Emergent Global Constraints in the Italian Morphological Lexicon,Vito Pirrelli; Basilio Calderone; Ivan Herreros; Michele Virgilio,,,sigmorphon2004.txt
 5,2004,paper,A Diachronic Approach for Schwa Deletion in Indo Aryan Languages,Monojit Choudhury; Anupam Basu; Sudeshna Sarkar,,,sigmorphon2004.txt
@@ -44,6 +48,8 @@ edition,year,kind,title,people,session,track,programme
 5,2004,paper,Multilingual Noise-Robust Supervised Morphological Analysis using the WordFrame Model,Richard Wicentowski,,,sigmorphon2004.txt
 5,2004,paper,Segment Predictability as a Cue in Word Segmentation: Application to Modern Greek,C. Anton Rytting,,,sigmorphon2004.txt
 5,2004,paper,Vi-xfst: A Visual Regular Expression Development Environment for Xerox Finite State Tool,Kemal Oflazer; Yasin Yılmaz,,,sigmorphon2004.txt
+5,2004,session,Organizers,,,,sigmorphon2004.txt
+5,2004,talk,Organizing committee,John A. Goldsmith (organizer); Richard Wicentowski (organizer),Organizers,,sigmorphon2004.txt
 6,2007,paper,Computing and Historical Phonology,John Nerbonne; T. Mark Ellison; Grzegorz Kondrak,,,sigmorphon2007.txt
 6,2007,paper,Word Similarity Metrics and Multilateral Comparison,Brett Kessler,,,sigmorphon2007.txt
 6,2007,paper,Bayesian Identification of Cognates and Correspondences,T. Mark Ellison,,,sigmorphon2007.txt

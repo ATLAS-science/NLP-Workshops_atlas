@@ -94,6 +94,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:anna-korhonen-dblpbexgfdc",
+   "name": "Anna Korhonen",
+   "aliases": [],
+   "dblp": [
+    "14/6532"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoav-goldberg-dblpgixfcjg",
+   "name": "Yoav Goldberg",
+   "aliases": [],
+   "dblp": [
+    "68/5296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:adam-lopez-dblpgfxfche",
    "name": "Adam Lopez",
    "aliases": [],
@@ -195,18 +219,6 @@
    "aliases": [],
    "dblp": [
     "203/9462"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:anna-korhonen-dblpbexgfdc",
-   "name": "Anna Korhonen",
-   "aliases": [],
-   "dblp": [
-    "14/6532"
    ],
    "orcid": "",
    "affiliations": [],
@@ -790,16 +802,52 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yoav-goldberg-dblpgixfcjg",
-   "name": "Yoav Goldberg",
+   "id": "name:felix-hill-dblpbbgxafaj",
+   "name": "Felix Hill",
    "aliases": [],
    "dblp": [
-    "68/5296"
+    "116/0509"
    ],
    "orcid": "",
    "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kyunghyun-cho-dblpebxjhdg",
+   "name": "Kyunghyun Cho",
+   "aliases": [],
+   "dblp": [
+    "41/9736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:omer-levy-dblpbbhxeigg",
+   "name": "Omer Levy",
+   "aliases": [],
+   "dblp": [
+    "117/4866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:roi-reichart-dblpjgxfecj",
+   "name": "Roi Reichart",
+   "aliases": [],
+   "dblp": [
+    "96/5429"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1344,6 +1392,55 @@
     {
      "id": "name:michael-elhadad-dblpgjxbhee",
      "as_printed": "Michael Elhadad"
+    }
+   ]
+  },
+  {
+   "id": "repeval2016:026",
+   "edition": 1,
+   "year": 2016,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "repeval2016:027",
+   "edition": 1,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:omer-levy-dblpbbhxeigg",
+     "as_printed": "Omer Levy",
+     "role": "organizer"
+    },
+    {
+     "id": "name:felix-hill-dblpbbgxafaj",
+     "as_printed": "Felix Hill",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anna-korhonen-dblpbexgfdc",
+     "as_printed": "Anna Korhonen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kyunghyun-cho-dblpebxjhdg",
+     "as_printed": "Kyunghyun Cho",
+     "role": "organizer"
+    },
+    {
+     "id": "name:roi-reichart-dblpjgxfecj",
+     "as_printed": "Roi Reichart",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yoav-goldberg-dblpgixfcjg",
+     "as_printed": "Yoav Goldberg",
+     "role": "organizer"
     }
    ]
   }

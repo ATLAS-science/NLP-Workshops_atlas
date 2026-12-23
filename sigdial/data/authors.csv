@@ -1,5 +1,5 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:david-traum-dblpeixcjdc,David Traum,David R. Traum,7,0,0,0,0,2,0,2000,2011,2000 2006 2008 2011,13,2,high,one spelling of the name
+name:david-traum-dblpeixcjdc,David Traum,David R. Traum,7,0,0,0,0,3,0,2000,2011,2000 2003 2006 2008 2011,13,2,high,one spelling of the name
 name:oliver-lemon-dblpdgxgdfc,Oliver Lemon,,6,0,0,0,0,0,0,2002,2011,2002 2003 2011,24,0,high,one spelling of the name
 name:alex-lascarides-dblpbexbgdf,Alex Lascarides,,4,0,0,0,0,0,0,2003,2011,2003 2008 2011,4,7,high,one spelling of the name
 name:jason-d-williams-dblpcixfbch,Jason D. Williams,Jason Williams,4,0,0,0,0,0,0,2003,2011,2003 2011,16,0,high,one spelling of the name
@@ -387,6 +387,9 @@ name:yuji-hasegawa-dblpabxbjbd,Yuji Hasegawa,,1,0,0,0,0,0,0,2008,2008,2008,3,1,h
 name:yukiko-kawaguchi-dblpbiixijgb,Yukiko Kawaguchi,,1,0,0,0,0,0,0,2003,2003,2003,0,91,high,one spelling of the name
 name:yukiko-yamaguchi-dblpajxddid,Yukiko Yamaguchi,,1,0,0,0,0,0,0,2003,2003,2003,4,23,high,one spelling of the name
 name:zhifei-li-dblplxzhifeiliyb,Zhifei Li,,1,0,0,0,0,0,0,2008,2008,2008,2,15,high,one spelling of the name
+name:laila-dybkjaer-dblpgjxcejb,Laila Dybkjær,,0,0,0,0,0,2,0,2000,2003,2000 2003,0,-1,medium,"speaker or session chair only, known by name"
+name:akira-kurematsu-dblpfixghff,Akira Kurematsu,,0,0,0,0,0,1,0,2003,2003,2003,0,-1,medium,"speaker or session chair only, known by name"
+name:alexander-i-rudnicky-dblpcjxfeab,Alexander I. Rudnicky,,0,0,0,0,0,1,0,2003,2003,2003,0,-1,medium,"speaker or session chair only, known by name"
 name:koiti-hasida-dblphhxfiic,Kôiti Hasida,,0,0,0,0,0,1,0,2000,2000,2000,0,-1,medium,"speaker or session chair only, known by name"
-name:laila-dybkjaer-dblpgjxcejb,Laila Dybkjær,,0,0,0,0,0,1,0,2000,2000,2000,0,-1,medium,"speaker or session chair only, known by name"
 name:susan-mcroy-dblpmxsusanmcroy,Susan McRoy,,0,0,0,0,0,1,0,2002,2002,2002,0,-1,medium,"speaker or session chair only, known by name"
+name:syun-tutiya-dblpiexcded,Syun Tutiya,,0,0,0,0,0,1,0,2003,2003,2003,0,-1,medium,"speaker or session chair only, known by name"

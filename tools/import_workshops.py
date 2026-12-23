@@ -84,9 +84,9 @@ def text(s):
 
 
 def anthology_book(link):
-    """the page of the book a paper of the ACL Anthology is printed in: .../W98-0203/ -> .../volumes/W98-2/ """
+    """the page of the book a paper of the ACL Anthology is printed in: .../W98-0203/ -> .../volumes/W98-02/ """
     m = re.match(r"https://aclanthology\.org/(?:(\d{4}\.[\w-]+)\.\d+|(W\d\d)-(\d\d)\d\d|([A-Z]\d\d-\d)\d{3})/$", link)
-    return f"https://aclanthology.org/volumes/{m[1] or m[4] or f'{m[2]}-{int(m[3])}'}/" if m else ""
+    return f"https://aclanthology.org/volumes/{m[1] or m[4] or f'{m[2]}-{m[3]}'}/" if m else ""
 
 
 def spans(years):

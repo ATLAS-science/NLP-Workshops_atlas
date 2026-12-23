@@ -15,7 +15,7 @@
    "year": 2004,
    "dates": "July 21-26, 2004",
    "place": "Barcelona, Spain",
-   "web": "https://aclanthology.org/volumes/W04-5/",
+   "web": "https://aclanthology.org/volumes/W04-05/",
    "programme": true,
    "host": "acl"
   }
@@ -318,6 +318,30 @@
    "affiliations": [],
    "confidence": "medium",
    "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:diego-molla-aliod-dblpmxdiegomolla",
+   "name": "Diego Mollá Aliod",
+   "aliases": [],
+   "dblp": [
+    "m/DiegoMolla"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jose-luis-vicedo-gonzalez-dblpvxjoseluisvicedogonzalez",
+   "name": "José Luis Vicedo González",
+   "aliases": [],
+   "dblp": [
+    "v/JoseLuisVicedoGonzalez"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -517,6 +541,35 @@
     {
      "id": "name:daniel-marcu-dblpafxfdcg",
      "as_printed": "Daniel Marcu"
+    }
+   ]
+  },
+  {
+   "id": "qard2004:010",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "qard2004:011",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:diego-molla-aliod-dblpmxdiegomolla",
+     "as_printed": "Diego Mollá Aliod",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jose-luis-vicedo-gonzalez-dblpvxjoseluisvicedogonzalez",
+     "as_printed": "José Luis Vicedo González",
+     "role": "organizer"
     }
    ]
   }

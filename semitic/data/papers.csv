@@ -11,9 +11,11 @@ edition,year,kind,title,people,session,track,programme
 1,1998,paper,A Morphological Analyzer for Akkadian Verbal Forms with a Model of Phonetic Transformations,Francois Barthelemy,,,semitic1998.txt
 1,1998,paper,Towards a linguistically motivated computational grammar for Hebrew,Shuly Wintner,,,semitic1998.txt
 1,1998,paper,Generating Determiners and Quantifiers in Hebrew,Yael Dahan Netzer; Michael Elhadad,,,semitic1998.txt
-1,1998,paper,Maltilex: A Computational Lexicon for Maltese,M. Rosner; J. Caruana; R. Fabri,,,semitic1998.txt
+1,1998,paper,Maltilex: A Computational Lexicon for Maltese,Michael Rosner; J. Caruana; R. Fabri,,,semitic1998.txt
 1,1998,paper,Rule Based Lexical Analysis of Maltese,Paul Micallef,,,semitic1998.txt
 1,1998,paper,A New Pattern Matching Approach to the Recognition of Printed Arabic,Ali M. Obaid,,,semitic1998.txt
+1,1998,session,Organizers,,,,semitic1998.txt
+1,1998,talk,Organizing committee,Michael Rosner (organizer),Organizers,,semitic1998.txt
 2,2002,paper,Parsing Akkadian Verbs with Prolog,Aaron Macks,,,semitic2002.txt
 2,2002,paper,Generating Hebrew Verb Morphology by Default Inheritance Hierarchies,Raphael Finkel; Gregory Stump,,,semitic2002.txt
 2,2002,paper,Acquisition System for Arabic Noun Morphology,Saleem Abuleil; Khalid Alsamara; Martha Evens,,,semitic2002.txt
@@ -23,6 +25,8 @@ edition,year,kind,title,people,session,track,programme
 2,2002,paper,QARAB: A: Question Answering System to Support the Arabic Language,Bassam Hammo; Hani Abu-Salem; Steven Lytinen; Martha Evens,,,semitic2002.txt
 2,2002,paper,"A Morphological, Syntactic and Semantic Search Engine for Hebrew Texts",Uzzi Ornan,,,semitic2002.txt
 2,2002,paper,A Comprehensive NLP System for Modern Standard Arabic and Modern Hebrew,Dror Kamir; Naama Soreq; Yoni Neeman,,,semitic2002.txt
+2,2002,session,Organizers,,,,semitic2002.txt
+2,2002,talk,Organizing committee,Michael Rosner (organizer); Shuly Wintner (organizer),Organizers,,semitic2002.txt
 3,2005,paper,Memory-Based Morphological Analysis Generation and Part-of-Speech Tagging of Arabic,Erwin Marsi; Antal van den Bosch; Abdelhadi Soudi,,,semitic2005.txt
 3,2005,paper,A Finite-State Morphological Grammar of Hebrew,Shlomo Yona; Shuly Wintner,,,semitic2005.txt
 3,2005,paper,Morphological Analysis and Generation for Arabic Dialects,Nizar Habash; Owen Rambow; George Kiraz,,,semitic2005.txt

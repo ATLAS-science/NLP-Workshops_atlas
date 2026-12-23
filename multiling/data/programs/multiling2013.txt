@@ -1,7 +1,6 @@
 # MultiLing 2013, held with ACL 2013
 # source: https://aclanthology.org/volumes/W13-31/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Multi-document multilingual summarization corpus preparation, Part 1: Arabic, English, Greek, Chinese, Romanian | Lei Li; Corina Forascu {Corina Forascu Dblphjxcahb}; Mahmoud El-Haj {Mahmoud El-Haj Dblphixjdfi}; George Giannakopoulos {George Giannakopoulos Dblphfxgjcg}
 Multi-document multilingual summarization corpus preparation, Part 2: Czech, Hebrew and Spanish | Michael Elhadad {Michael Elhadad Dblpgjxbhee}; Sabino Miranda-Jiménez {Sabino Miranda-Jiménez Dblpfexbhgg}; Josef Steinberger {Josef Steinberger Dblpgdxfibe}; George Giannakopoulos {George Giannakopoulos Dblphfxgjcg}
 Multi-document multilingual summarization and evaluation tracks in ACL 2013 MultiLing Workshop | George Giannakopoulos {George Giannakopoulos Dblphfxgjcg}
@@ -13,3 +12,5 @@ Multilingual Summarization: Dimensionality Reduction and a Step Towards Optimal 
 Using a Keyness Metric for Single and Multi Document Summarisation | Mahmoud El-Haj {Mahmoud El-Haj Dblphixjdfi}; Paul Rayson {Paul Rayson Dblpjgxfhdg}
 Multilingual summarization system based on analyzing the discourse structure at MultiLing 2013 | Daniel Anechitei {Daniel Anechitei Dblpbchxbfcj}; Eugen Ignat {Eugen Ignat Dblpbfaxfchg}
 Multilingual Single-Document Summarization with MUSE | Marina Litvak {Marina Litvak Dblpejxegff}; Mark Last {Mark Last Dblpiexcgad}
+@session Organizers |
+@talk Organizing committee | George Giannakopoulos {George Giannakopoulos Dblphfxgjcg} [organizer]; Georgios Petasis {Georgios Petasis Dblpdbxdcfa} [organizer]

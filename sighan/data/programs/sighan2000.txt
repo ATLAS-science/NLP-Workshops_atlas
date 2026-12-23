@@ -1,7 +1,6 @@
 # SIGHAN 2000, held with ACL 2000
 # source: https://aclanthology.org/volumes/W00-12/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Two Statistical Parsing Models Applied to the Chinese Treebank | Daniel M. Bikel {Daniel M. Bikel Dblpbcaxhefa}; David Chiang
 Sense-Tagging Chinese Corpus | Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda}; Chi-Ching Lin {Chi-Ching Lin Dblpdjxdfde}
 Knowledge Extraction for Identification of Chinese Organization Names | Keh-Jiann Chen {Keh-Jiann Chen Dblpehxfjef}; Chao-jan Chert
@@ -23,3 +22,5 @@ A Clustering Algorithm for Chinese Adjectives and Nouns | Yang Wen {Yang Wen Dbl
 Extraction of Chinese Compound Words - An Experimental Study on a Very Large Corpus | Jian Zhang; Jianfeng Gao; Ming Zhou
 An Algorithm for Situation Classification of Chinese Verbs | Xiaodan Zhu; Chunfa Yuan {Chunfa Yuan Dblpgdxbcdj}; K.F. Wong {Kam-Fai Wong Dblpwxkamfaiwong}; Wenjie Li {Wenjie Li Dblpddxdjjjyc}
 Zero Anaphors in Chinese Discourse Processing | Chin-Chuan Cheng {Chin-Chuan Cheng Dblpbidxideh}
+@session Organizers |
+@talk Organizing committee | Martha Palmer {Martha Palmer Dblppxmarthastonepalmer} [organizer]; Mitchell P. Marcus {Mitchell P. Marcus Dblpijxciab} [organizer]; Aravind K. Joshi {Aravind Joshi Dblpjxaravindkjoshi} [organizer]; Fei Xia {Fei Xia Dblphjxbaibye} [organizer]

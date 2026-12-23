@@ -10,13 +10,13 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 1994, dates: "June 27-30, 1994", place: "Las Cruces, NM, USA", web: "https://aclanthology.org/volumes/W94-2/", program: "sigmorphon1994.txt", checked: true, host: acl}
+- {n: 1, year: 1994, dates: "June 27-30, 1994", place: "Las Cruces, NM, USA", web: "https://aclanthology.org/volumes/W94-02/", program: "sigmorphon1994.txt", checked: true, host: acl}
 - {n: 2, year: 1997, dates: "July 7-12, 1997", place: "Madrid, Spain", web: "https://aclanthology.org/volumes/W97-11/", program: "sigmorphon1997.txt", checked: true, host: acl}
-- {n: 3, year: 1998, dates: "August 10-14, 1998", place: "Montreal, Canada", web: "https://aclanthology.org/volumes/W98-9/", program: "sigmorphon1998.txt", checked: true, host: acl}
-- {n: 4, year: 2002, dates: "July 6-12, 2002", place: "Philadelphia, PA, USA", web: "https://aclanthology.org/volumes/W02-6/", program: "sigmorphon2002.txt", checked: true, host: acl}
-- {n: 5, year: 2004, dates: "July 21-26, 2004", place: "Barcelona, Spain", web: "https://aclanthology.org/volumes/W04-1/", program: "sigmorphon2004.txt", checked: true, host: acl}
+- {n: 3, year: 1998, dates: "August 10-14, 1998", place: "Montreal, Canada", web: "https://aclanthology.org/volumes/W98-09/", program: "sigmorphon1998.txt", checked: true, host: acl}
+- {n: 4, year: 2002, dates: "July 6-12, 2002", place: "Philadelphia, PA, USA", web: "https://aclanthology.org/volumes/W02-06/", program: "sigmorphon2002.txt", checked: true, host: acl}
+- {n: 5, year: 2004, dates: "July 21-26, 2004", place: "Barcelona, Spain", web: "https://aclanthology.org/volumes/W04-01/", program: "sigmorphon2004.txt", checked: true, host: acl}
 - {n: 6, year: 2007, dates: "June 23-30, 2007", place: "Prague, Czech Republic", web: "https://aclanthology.org/volumes/W07-13/", program: "sigmorphon2007.txt", checked: true, host: acl}
-- {n: 7, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-7/", program: "sigmorphon2008.txt", checked: true, host: acl}
+- {n: 7, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-07/", program: "sigmorphon2008.txt", checked: true, host: acl}
 - {n: 8, year: 2010, dates: "July 11-16, 2010", place: "Uppsala, Sweden", web: "https://aclanthology.org/volumes/W10-22/", program: "sigmorphon2010.txt", checked: true, host: acl}
 - {n: 9, year: 2014, dates: "June 22-27, 2014", place: "Baltimore, MD, USA", web: "https://aclanthology.org/volumes/W14-28/", program: "sigmorphon2014.txt", checked: true, host: acl}
 - {n: 10, year: 2016, dates: "August 7-12, 2016", place: "Berlin, Germany", web: "https://aclanthology.org/volumes/W16-20/", program: "sigmorphon2016.txt", checked: true, host: acl}

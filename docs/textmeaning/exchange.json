@@ -15,18 +15,18 @@
    "year": 2004,
    "dates": "July 21-26, 2004",
    "place": "Barcelona, Spain",
-   "web": "https://aclanthology.org/volumes/W04-9/",
+   "web": "https://aclanthology.org/volumes/W04-09/",
    "programme": true,
    "host": "acl"
   }
  ],
  "people": [
   {
-   "id": "name:marjorie-mcshane-dblpagxcbca",
-   "name": "Marjorie McShane",
+   "id": "name:sergei-nirenburg-dblpcixfegf",
+   "name": "Sergei Nirenburg",
    "aliases": [],
    "dblp": [
-    "06/2120"
+    "28/5465"
    ],
    "orcid": "",
    "affiliations": [],
@@ -34,11 +34,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sergei-nirenburg-dblpcixfegf",
-   "name": "Sergei Nirenburg",
+   "id": "name:marjorie-mcshane-dblpagxcbca",
+   "name": "Marjorie McShane",
    "aliases": [],
    "dblp": [
-    "28/5465"
+    "06/2120"
    ],
    "orcid": "",
    "affiliations": [],
@@ -390,6 +390,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:graeme-hirst-dblphxgraemehirst",
+   "name": "Graeme Hirst",
+   "aliases": [],
+   "dblp": [
+    "h/GraemeHirst"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -688,6 +700,35 @@
     {
      "id": "name:aurelien-max-dblpejxficc",
      "as_printed": "Aurélien Max"
+    }
+   ]
+  },
+  {
+   "id": "textmeaning2004:015",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "textmeaning2004:016",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:graeme-hirst-dblphxgraemehirst",
+     "as_printed": "Graeme Hirst",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sergei-nirenburg-dblpcixfegf",
+     "as_printed": "Sergei Nirenburg",
+     "role": "organizer"
     }
    ]
   }

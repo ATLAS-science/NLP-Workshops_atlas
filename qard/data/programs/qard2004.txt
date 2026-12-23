@@ -1,7 +1,6 @@
 # QA in Restricted Domains 2004, held with ACL 2004
-# source: https://aclanthology.org/volumes/W04-5/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W04-05/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Evaluation of Restricted Domain Question-Answering Systems | Anne R. Diekema {Anne R. Diekema Dblpccxdhhh}; Ozgur Yilmazel {Ozgur Yilmazel Dblpeexchfa}; Elizabeth D. Liddy {Elizabeth D. Liddy Dblplxelizabethdliddy}
 The Problem of Precision in Restricted-Domain Question Answering. Some Proposed Methods of Improvement | Hai Doan-Nguyen {Hai Doan-Nguyen Dblpehxeagi}; Leila Kosseim {Leila Kosseim Dblpkxleilakosseim}
 A Qualitative Comparison of Scientific and Journalistic Texts from the Perspective of Extracting Definitions | Igal Gabbay {Igal Gabbay Dblpfdxdjfg}; Richard F.E. Sutcliffe {Richard F.E. Sutcliffe Dblpfaxgehh}
@@ -12,3 +11,5 @@ Answering Questions in the Genomics Domain | Fabio Rinaldi {Fabio Rinaldi Dblpei
 Analysis of Semantic Classes in Medical Text for Question Answering | Yun Niu {Yun Niu Dblpajxcji}; Graeme Hirst {Graeme Hirst Dblphxgraemehirst}
 @session Talks and panels |
 @invited (Invited presentation) The Perils and Rewards of Developing Restricted Domain Applications | Daniel Marcu {Daniel Marcu Dblpafxfdcg}
+@session Organizers |
+@talk Organizing committee | Diego Mollá Aliod {Diego Mollá Aliod Dblpmxdiegomolla} [organizer]; José Luis Vicedo González {José Luis Vicedo González Dblpvxjoseluisvicedogonzalez} [organizer]

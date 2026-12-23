@@ -1,7 +1,6 @@
 # IWP 2003, held with ACL 2003
 # source: https://aclanthology.org/volumes/W03-16/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Generation of Single-sentence Paraphrases from Predicate/Argument Structure using Lexico-grammatical Resources | Raymond Kozlowski {Raymond Kozlowski Dblpcbdxedjb}; Kathleen F. McCoy {Kathleen F. McCoy Dblpbebxdjcg}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}
 Text Simplification for Reading Assistance: A Project Note | Kentaro Inui {Kentaro Inui Dblpjaxddbf}; Atsushi Fujita {Atsushi Fujita Dblpeexcich}; Tetsuro Takahashi {Tetsuro Takahashi Dblpgaxceee}; Ryu Iida {Ryu Iida Dblpcgxfgfc}; Tomoya Iwakura {Tomoya Iwakura Dblpabxdf}
 Preferential Presentation of Japanese Near-synonyms using Definition Statements | Hiroyuki Okamoto {Hiroyuki Okamoto Dblphixfadj}; Kengo Sato {Kengo Sato Dblpeixdcaf}; Hiroaki Saito {Hiroaki Saito Dblpsxhiroakisaito}
@@ -15,3 +14,5 @@ Optimizing Synonym Extraction Using Monolingual and Bilingual Resources | Hua Wu
 Paraphrasing Japanese Noun Phrases using Character-based Indexing | Takenobu Tokunaga {Takenobu Tokunaga Dblpdfxegbe}; Hozumi Tanaka {Hozumi Tanaka Dblpgixhaah}; Kenji Kimura {Kenji Kimura Dblpjdxcfbd}
 Paraphrasing Rules for Automatic Evaluation of Translation into Japanese | Hiroshi Kanayama {Hiroshi Kanayama Dblpejxeijg}
 Lexical Paraphrasing for Document Retrieval and Node Identification | Ingrid Zukerman {Ingrid Zukerman Dblpzxingridzukerman}; Sarah George {Sarah George Dblpgxsarahgeorge}; Yingying Wen {Yingying Wen Dblpghxeafh}
+@session Organizers |
+@talk Organizing committee | Kentaro Inui {Kentaro Inui Dblpjaxddbf} [organizer]; Ulf Hermjakob {Ulf Hermjakob Dblpiaxfdbh} [organizer]

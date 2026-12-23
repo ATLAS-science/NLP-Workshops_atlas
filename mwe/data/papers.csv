@@ -12,6 +12,8 @@ edition,year,kind,title,people,session,track,programme
 1,2003,paper,A Disambiguation Method for Japanese Compound Verbs,Kiyoko Uchiyama; Shun Ishizaki,,,mwe2003.txt
 1,2003,paper,An Empirical Model of Multiword Expression Decomposability,Timothy Baldwin; Colin Bannard; Takaaki Tanaka; Dominic Widdows,,,mwe2003.txt
 1,2003,paper,Licensing Complex Prepositions via Lexical Constraints,Beata Trawinski,,,mwe2003.txt
+1,2003,session,Organizers,,,,mwe2003.txt
+1,2003,talk,Organizing committee,Francis Bond (organizer); Anna Korhonen (organizer); Diana McCarthy (organizer); Aline Villavicencio (organizer),Organizers,,mwe2003.txt
 2,2004,paper,Statistical Measures of the Semi-Productivity of Light Verb Constructions,Suzanne Stevenson; Afsaneh Fazly; Ryan North,,,mwe2004.txt
 2,2004,paper,Paraphrasing of Japanese Light-verb Constructions Based on Lexical Conceptual Structure,Atsushi Fujita; Kentaro Furihata; Kentaro Inui; Yuji Matsumoto; Koichi Takeuchi,,,mwe2004.txt
 2,2004,paper,What is at Stake: a Case Study of Russian Expressions Starting with a Preposition,Serge Sharoff,,,mwe2004.txt
@@ -25,6 +27,8 @@ edition,year,kind,title,people,session,track,programme
 2,2004,paper,Lexical Encoding of MWEs,Aline Villavicencio; Ann Copestake; Benjamin Waldron; Fabre Lambeau,,,mwe2004.txt
 2,2004,paper,Non-Contiguous Word Sequences for Information Retrieval,Antoine Doucet; Helana Ahonen-Myka,,,mwe2004.txt
 2,2004,paper,NP-External Arguments: A Study of Argument Sharing in English,Adam Meyers; Ruth Reeves; Catherine Macleod,,,mwe2004.txt
+2,2004,session,Organizers,,,,mwe2004.txt
+2,2004,talk,Organizing committee,Takaaki Tanaka (organizer); Aline Villavicencio (organizer); Francis Bond (organizer); Anna Korhonen (organizer),Organizers,,mwe2004.txt
 3,2006,paper,"Compositionality and Multiword Expressions: Six of One, Half a Dozen of the Other?",Timothy Baldwin,,,mwe2006.txt
 3,2006,paper,Measuring MWE Compositionality Using Semantic Annotation,Scott S. L. Piao; Paul Rayson; Olga Mudraya; Andrew Wilson; Roger Garside,,,mwe2006.txt
 3,2006,paper,Automatic Identification of Non-Compositional Multi-Word Expressions using Latent Semantic Analysis,Graham Katz; Eugenie Giesbrecht,,,mwe2006.txt
