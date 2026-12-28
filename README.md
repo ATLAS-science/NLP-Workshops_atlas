@@ -2,7 +2,7 @@
 
 **Open the list: https://atlas-science.github.io/NLP-Workshops_atlas/**
 
-Maps of the people of 139 workshops on computers and human language: translation, dialogue, questions and answers,
+Maps of the people of 143 workshops on computers and human language: translation, dialogue, questions and answers,
 grammar, medicine and more. These workshops travel: one year they meet with ACL, another year with EMNLP, NAACL, EACL,
 COLING or another conference. Each workshop has its own organizers, so each has a map of its own.
 
@@ -15,18 +15,18 @@ The list of the workshops is in [WORKSHOPS.md](WORKSHOPS.md). Workshops that wer
 
 ## What is inside
 
-The editions held together with ACL, and two held with AAAI (2021, 2026): papers, invited talks with a printed abstract, and organizers.
+The editions held together with ACL, two held with AAAI (2021, 2026), and those held with IJCAI (2001-2024): papers, invited talks with a printed abstract, and organizers.
 
 ## Where the data come from
 
 - [ACL Anthology](https://aclanthology.org/), the open library of the Association for Computational Linguistics
   ([its data](https://github.com/acl-org/acl-anthology), read 2026-12-23).
-- [dblp](https://dblp.org/), the computer science bibliography (dump of 2026-12-22, licence CC0). It gives every author an id of
+- [dblp](https://dblp.org/), the computer science bibliography (dumps of 2026-12-22 and 2026-12-28, licence CC0). It gives every author an id of
   their own, so two people with the same name stay two circles.
 
 ## What is missing
 
-- The editions held with other conferences than ACL and AAAI.
+- The editions held with other conferences than ACL, AAAI and IJCAI.
 - The organizers of some old editions (the page of the workshop says which years).
 - Some names fit no single person in dblp and are written as printed.
 

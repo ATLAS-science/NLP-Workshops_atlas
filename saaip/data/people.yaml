@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anupam-mondal-dblpbhdxgghb, dblp: "173/6671"}
+  - {id: name:arkaitz-zubiaga-dblpdexhdhe, dblp: "34/7374"}
+  - {id: name:bernard-andrei-l-pollo-dblpbiexccca, dblp: "184/2220"}
+  - {id: name:bo-wang-dblphcxgibbyde, dblp: "72/6811-34"}
+  - {id: name:braja-gopal-patra-dblpbchxaage, dblp: "127/0064"}
+  - {id: name:charibeth-k-cheng-dblpjhxiagd, dblp: "97/8063"}
+  - {id: name:dipankar-das-dblpeixdbiayb, dblp: "48/3180-1"}
+  - {id: name:edward-p-tighe-dblpbiexccej, dblp: "184/2249"}
+  - {id: name:eric-jensen-dblpfhxfffa, dblp: "57/5550"}
+  - {id: name:erik-cambria-dblpiaxhecb, dblp: "80/7421"}
+  - {id: name:eswar-sai-akhil-akkireddy-dblpbiexccei, dblp: "184/2248"}
+  - {id: name:harika-abburi-dblpbiexcbfa, dblp: "184/2150"}
+  - {id: name:howard-r-turtle-dblpjhxeijd, dblp: "97/4893"}
+  - {id: name:jasy-suet-yan-liew-dblphdxjfjh, dblp: "73/9597"}
+  - {id: name:jennifer-c-ureta-dblpbiexcbcg, dblp: "184/2126"}
+  - {id: name:kenji-araki-dblpacxceed, dblp: "02/2443"}
+  - {id: name:kohei-matsumoto-dblpbcxhcgj, dblp: "12/7269"}
+  - {id: name:maria-liakata-dblpgfxgcge, dblp: "65/6264"}
+  - {id: name:melissa-sturge-apple-dblpbcxjghg, dblp: "12/9676"}
+  - {id: name:nurendra-choudhary-dblpbfhxbdfb, dblp: "157/1351"}
+  - {id: name:radhika-mamidi-dblpbdexghhj, dblp: "134/6779"}
+  - {id: name:rafal-rzepka-dblpbhxdejd, dblp: "17/3493"}
+  - {id: name:ranjan-satapathy-dblpbiexcbib, dblp: "184/2181"}
+  - {id: name:remedios-de-dios-bulos-dblpaexgjfe, dblp: "04/6954"}
+  - {id: name:rob-procter-dblpghxgfda, dblp: "67/6530"}
+  - {id: name:sandeep-sricharan-mukku-dblpbiexcbif, dblp: "184/2185"}
+  - {id: name:sefik-emre-eskimez-dblpbhaxaaij, dblp: "170/0089"}
+  - {id: name:sivaji-bandyopadhyay-dblpaexcijh, dblp: "04/2897"}
+  - {id: name:suryakanth-gangashetti-dblpbiexcbbh, dblp: "184/2117"}
+  - {id: name:wendi-b-heinzelman-dblphxwendirabinerheinzelman, dblp: "h/WendiRabinerHeinzelman"}
+  - {id: name:zhiyao-duan-dblpaexghbg, dblp: "04/6716"}

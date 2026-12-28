@@ -1,0 +1,21 @@
+# FinNLP 2020, held with IJCAI 2020
+# source: https://aclanthology.org/volumes/2020.finnlp-1/ (read 2026-12-28)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Financial News Annotation by Weakly-Supervised Hierarchical Multi-label Learning | Hang Jiang {Hang Jiang Dblphexbaigb}; Zhongchen Miao {Zhongchen Miao Dblpbgaxfjhg}; Yuefeng Lin {Yuefeng Lin Dblpcdxbbbei}; Chenyu Wang {Chenyu Wang Dblpjixbacbcyg}; Mengjun Ni {Mengjun Ni Dblpcahxeiei}; Jian Gao; Jidong Lu; Guangwei Shi {Guangwei Shi Dblpcbhxbbai}
+Variations in Word Usage for the Financial Domain | Syrielle Montariol {Syrielle Montariol Dblpcefxcgbi}; Alexandre Allauzen {Alexandre Allauzen Dblpfexibgd}; Asanobu Kitamoto {Asanobu Kitamoto Dblpijxfcbh}
+Detecting Omissions of Risk Factors in Company Annual Reports | Corentin Masson {Corentin Masson Dblpcggxaica}; Syrielle Montariol {Syrielle Montariol Dblpcefxcgbi}
+A Semantic Approach to Financial Fundamentals | Jiafeng Chen; Suproteem Sarkar {Suproteem Sarkar Dblpeehxjfaa}
+Learning Company Embeddings from Annual Reports for Fine-grained Industry Characterization | Tomoki Ito {Tomoki Ito Dblpbjaxcgha}; Jose Camacho Collados {Jose Camacho Collados Dblpbgfxahja}; Hiroki Sakaji {Hiroki Sakaji Dblpggxidf}; Steven Schockaert {Steven Schockaert Dblpcjxdjhc}
+Unsupervised Discovery of Firm-Level Variables in Earnings Call Transcript Embeddings | Daniel Edmiston {Daniel Edmiston Dblpcchxchgg}; Ziho Park {Ziho Park Dblpdijxjgbi}
+Using Extractive Lexicon-based Sentiment Analysis to Enhance Understanding ofthe Impact of Non-GAAP Measures in Financial Reporting | Stacey Taylor {Stacey Taylor Dblpdagxjdid}; Vlado Keselj {Vlado Keselj Dblpdcxfjjf}
+FinSBD-2020: The 2nd Shared Task on Sentence Boundary Detection in Unstructured Text in the Financial Domain | Willy Au {Willy Au Dblpcjexbefd}; Bianca Chong; Abderrahim Ait Azzi {Abderrahim Ait Azzi Dblpcjexbbba}; Dialekti Valsamou-Stanislawski {Dialekti Valsamou-Stanislawski Dblpchexjafh}
+PublishInCovid19 at the FinSBD-2 Task: Sentence and List Extraction in Noisy PDF Text Using a Hybrid Deep Learning and Rule-Based Approach | Janvijay Singh {Janvijay Singh Dblpcfdxihbi}
+aiai at the FinSBD-2 Task: Sentence, list and Item Boundary Detection and Items classification of Financial Texts Using Data Augmentation and Attention | Ke Tian {Ke Tian Dblphbxgadh}; Hua Chen; Jie Yang
+Subtl.ai at the FinSBD-2 task: Document Structure Identification by Paying Attention | Abhishek Arora; Aman Khullar {Aman Khullar Dblpchgxgjib}; Sarath Chandra Pakala; Vishnu Ramesh {Vishnu Ramesh Dblpcbaxgefc}; Manish Shrivastava {Manish Shrivastava Dblpgfxdiib}
+The FinSim 2020 Shared Task: Learning Semantic Representations for the Financial Domain | Ismail El Maarouf {Ismail El Maarouf Dblpbcgxifji}; Youness Mansar {Youness Mansar Dblpbjjxccjc}; Virginie Mouilleron {Virginie Mouilleron Dblpbchxaahg}; Dialekti Valsamou-Stanislawski {Dialekti Valsamou-Stanislawski Dblpchexjafh}
+IITK at the FinSim Task: Hypernym Detection in Financial Domain via Context-Free and Contextualized Word Embeddings | Vishal Keswani {Vishal Keswani Dblpchaxiigi}; Sakshi Singh {Sakshi Singh Dblpbhexjaad}; Ashutosh Modi {Ashutosh Modi Dblpbdjxaihd}
+Anuj at the FinSim Task: Anuj@FINSIM\textexclamdownVLearning Semantic Representation of Financial Domain with Investopedia | Anuj Saini {Anuj Saini Dblpbjaxbhee}
+ProsperAMnet at the FinSim Task: Detecting hypernyms of financial concepts via measuring the information stored in sparse word representations | Gábor Berend {Gábor Berend Dblpfhxidjd}; Norbert Kis-Szabó {Norbert Kis-Szabó Dblpdbjxjjic}; Zsolt Szántó {Zsolt Szántó Dblpbeixeejj}
+FINSIM20 at the FinSim Task: Making Sense of Text in Financial Domain | Vivek Anand {Vivek Anand Dblpbcdxbefi}; Yash Agrawal {Yash Agrawal Dblpcacxdbjb}; Aarti Pol; Vasudeva Varma {Vasudeva Varma Dblpadxeaef}
+@session Organizers |
+@talk Organizing committee | Chung-Chi Chen {Chung-Chi Chen Dblpbhhxggac} [organizer]; Hen-Hsen Huang {Hen-Hsen Huang Dblpcdxbaeij} [organizer]; Hiroya Takamura {Hiroya Takamura Dblphfxdgbc} [organizer]; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda} [organizer]

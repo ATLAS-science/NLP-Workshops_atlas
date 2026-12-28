@@ -50,6 +50,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [FEVER](https://atlas-science.github.io/NLP-Workshops_atlas/fever/) | Workshop on Fact Extraction and VERification | 2020, 2022, 2025 | 37 |
 | [Field Matters](https://atlas-science.github.io/NLP-Workshops_atlas/fieldmatters/) | Workshop on NLP Applications to Field Linguistics | 2024-2025 | 17 |
 | [FigLang (Metaphor)](https://atlas-science.github.io/NLP-Workshops_atlas/figlang/) | Workshop on Figurative Language Processing (Workshop on Metaphor in NLP) | 2014, 2020 | 45 |
+| [FinNLP](https://atlas-science.github.io/NLP-Workshops_atlas/finnlp/) | Workshop on Financial Technology and Natural Language Processing | 2019-2021, 2023-2024 | 83 |
 | [Frontiers in Corpus Annotation](https://atlas-science.github.io/NLP-Workshops_atlas/corpusfront/) | Workshop on Frontiers in Linguistically Annotated Corpora | 2005-2006 | 24 |
 | [GEAF](https://atlas-science.github.io/NLP-Workshops_atlas/geaf/) | Grammar Engineering Across Frameworks Workshop | 2009, 2015 | 18 |
 | [GeBNLP](https://atlas-science.github.io/NLP-Workshops_atlas/gebnlp/) | Workshop on Gender Bias in Natural Language Processing | 2019, 2021, 2024-2025 | 97 |
@@ -68,7 +69,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [KnowledgeNLP](https://atlas-science.github.io/NLP-Workshops_atlas/knowledgenlp/) | Workshop on Knowledge Augmented Methods for NLP | 2024 | 7 |
 | [KnowLLM (KnowFM)](https://atlas-science.github.io/NLP-Workshops_atlas/knowllm/) | Workshop on Towards Knowledgeable Language Models (Foundation Models) | 2024-2026 | 42 |
 | [KRAQ](https://atlas-science.github.io/NLP-Workshops_atlas/kraq/) | Workshop on Knowledge and Reasoning for Answering Questions | 2009 | 5 |
-| [LaCATODA](https://atlas-science.github.io/NLP-Workshops_atlas/lacatoda/) | Workshop on Linguistic and Cognitive Approaches to Dialog Agents | 2026 | 13 |
+| [LaCATODA](https://atlas-science.github.io/NLP-Workshops_atlas/lacatoda/) | Workshop on Linguistic and Cognitive Approaches to Dialog Agents | 2017-2019, 2021, 2026 | 36 |
 | [LaTeCH](https://atlas-science.github.io/NLP-Workshops_atlas/latech/) | Workshop on Language Technology for Cultural Heritage, Social Sciences, and Humanities | 2007, 2011, 2013, 2015-2017 | 94 |
 | [LAW](https://atlas-science.github.io/NLP-Workshops_atlas/lingannot/) | Linguistic Annotation Workshop | 2007, 2009-2013, 2016, 2019, 2023, 2025-2026 | 308 |
 | [LChange](https://atlas-science.github.io/NLP-Workshops_atlas/lchange/) | International Workshop on Computational Approaches to Historical Language Change | 2019, 2021-2022, 2024 | 83 |
@@ -93,6 +94,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [NLPMC](https://atlas-science.github.io/NLP-Workshops_atlas/nlpmc/) | Workshop on Natural Language Processing for Medical Conversations | 2020 | 9 |
 | [NLPXML](https://atlas-science.github.io/NLP-Workshops_atlas/nlpxml/) | Workshop on NLP and XML | 2004 | 9 |
 | [OLP](https://atlas-science.github.io/NLP-Workshops_atlas/olp/) | Workshop on Ontology Learning and Population | 2006 | 8 |
+| [Ontology Learning](https://atlas-science.github.io/NLP-Workshops_atlas/ontolearn/) | Workshop on Ontology Learning | 2001 | 12 |
 | [Parallel Texts](https://atlas-science.github.io/NLP-Workshops_atlas/paralleltexts/) | Workshop on Building and Using Parallel Texts | 2005 | 36 |
 | [People's Web](https://atlas-science.github.io/NLP-Workshops_atlas/peoplesweb/) | Workshop on the People's Web Meets NLP: Collaboratively Constructed Semantic Resources | 2009, 2012 | 15 |
 | [PITR](https://atlas-science.github.io/NLP-Workshops_atlas/pitr/) | Workshop on Predicting and Improving Text Readability for Target Reader Populations | 2013 | 9 |
@@ -103,8 +105,10 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [REALM](https://atlas-science.github.io/NLP-Workshops_atlas/realmagents/) | Workshop for Research on Agent Language Models | 2025 | 34 |
 | [RepEval](https://atlas-science.github.io/NLP-Workshops_atlas/repeval/) | Workshop on Evaluating Vector-Space Representations for NLP | 2016 | 26 |
 | [RepL4NLP](https://atlas-science.github.io/NLP-Workshops_atlas/repl4nlp/) | Workshop on Representation Learning for NLP | 2016-2024 | 248 |
+| [SAAIP](https://atlas-science.github.io/NLP-Workshops_atlas/saaip/) | Workshop on Sentiment Analysis where AI meets Psychology | 2016 | 8 |
 | [SCiL](https://atlas-science.github.io/NLP-Workshops_atlas/scil/) | Society for Computation in Linguistics | 2026 | 51 |
 | [SDP](https://atlas-science.github.io/NLP-Workshops_atlas/sdproc/) | Workshop on Scholarly Document Processing | 2024-2025 | 65 |
+| [SemDeep](https://atlas-science.github.io/NLP-Workshops_atlas/semdeep/) | Workshop on Semantic Deep Learning | 2019-2020 | 13 |
 | [SemEval (Senseval)](https://atlas-science.github.io/NLP-Workshops_atlas/semeval/) | International Workshop on Semantic Evaluation | 2001, 2004, 2007, 2010, 2017, 2021, 2023, 2025-2026 | 1782 |
 | [Semitic Languages](https://atlas-science.github.io/NLP-Workshops_atlas/semitic/) | Workshop on Computational Approaches to Semitic Languages | 1998, 2002, 2005, 2007 | 50 |
 | [SETQA-NLP](https://atlas-science.github.io/NLP-Workshops_atlas/setqanlp/) | Workshop on Software Engineering, Testing, and Quality Assurance for Natural Language Processing | 2008 | 12 |
@@ -117,7 +121,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [Slavic NLP (BSNLP)](https://atlas-science.github.io/NLP-Workshops_atlas/bsnlp/) | Workshop on Slavic Natural Language Processing (Balto-Slavic Natural Language Processing) | 2007, 2013, 2019, 2025 | 73 |
 | [SLPAT](https://atlas-science.github.io/NLP-Workshops_atlas/slpat/) | Workshop on Speech and Language Processing for Assistive Technologies | 2014, 2022 | 16 |
 | [SMM4H](https://atlas-science.github.io/NLP-Workshops_atlas/smm4h/) | Social Media Mining for Health Workshop | 2019, 2024, 2026 | 118 |
-| [SocialNLP](https://atlas-science.github.io/NLP-Workshops_atlas/socialnlp/) | International Workshop on Natural Language Processing for Social Media | 2018, 2020 | 21 |
+| [SocialNLP](https://atlas-science.github.io/NLP-Workshops_atlas/socialnlp/) | International Workshop on Natural Language Processing for Social Media | 2016, 2018, 2020 | 21 |
 | [SpLU-RoboNLP](https://atlas-science.github.io/NLP-Workshops_atlas/robonlp/) | Workshop on Spatial Language Understanding and Grounded Communication for Robotics (Language Grounding for Robotics) | 2017, 2021, 2024 | 24 |
 | [SPMRL](https://atlas-science.github.io/NLP-Workshops_atlas/spmrl/) | Workshop on Statistical Parsing of Morphologically Rich Languages | 2012 | 12 |
 | [SPNLP](https://atlas-science.github.io/NLP-Workshops_atlas/spnlp/) | Workshop on Structured Prediction for NLP | 2021-2022 | 15 |

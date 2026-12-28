@@ -10,4 +10,8 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2026, dates: "January 20-27, 2026", place: "Singapore", web: "https://ceur-ws.org/Vol-4178", program: "lacatoda2026.txt", checked: true, host: aaai}
+- {n: 1, year: 2017, dates: "August 19-25, 2017", place: "Melbourne, Australia", web: "https://ceur-ws.org/Vol-1926", program: "lacatoda2017.txt", checked: true, host: ijcai}
+- {n: 2, year: 2018, dates: "July 13-19, 2018", place: "Stockholm, Sweden", web: "https://ceur-ws.org/Vol-2202", program: "lacatoda2018.txt", checked: true, host: ijcai}
+- {n: 3, year: 2019, dates: "August 10-16, 2019", place: "Macao, China", web: "https://ceur-ws.org/Vol-2452", program: "lacatoda2019.txt", checked: true, host: ijcai}
+- {n: 4, year: 2021, dates: "August 19-27, 2021", place: "online (Montreal, Canada)", web: "https://ijcai-21.org", program: "lacatoda2021.txt", checked: true, host: ijcai}
+- {n: 5, year: 2026, dates: "January 20-27, 2026", place: "Singapore", web: "https://ceur-ws.org/Vol-4178", program: "lacatoda2026.txt", checked: true, host: aaai}
