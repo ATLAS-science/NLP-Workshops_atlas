@@ -7,7 +7,7 @@ folder of this repository, for example mlsb/ for MLSB, with its data in mlsb/dat
 
 The same tool works in several repositories:
 - NeurIPS_atlas, ICLR_atlas, ICML_atlas, ACL_atlas ...: the workshops held only together with this one conference;
-- ML-Workshops_atlas: the workshops held with more than one of them (NeurIPS, ICLR, ICML ...);
+- ML-Workshops_atlas: the workshops held with more than one of them (NeurIPS, ICLR, ICML, AAAI, IJCAI ...);
 - NLP-Workshops_atlas: the workshops held with more than one conference on language (ACL, EMNLP, NAACL, EACL, COLING ...).
 
 It reads these tables of data/sources/ (TAB-separated; the first lines of every table explain it):
@@ -33,12 +33,12 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 SRC = REPO / "data" / "sources"
 MARK = "# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)"
 CONTACT = "ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20="
-READ = {"neurips": "2026-12-22", "aaai": "2026-12-28"}         # the day the pages of a conference were read
+READ = {"neurips": "2026-12-22", "aaai": "2026-12-28", "ijcai": "2026-12-28"}         # the day the pages of a conference were read
 READ_ELSE = "2026-12-23"
 TITLES_ONLY = {("neurips", y) for y in range(2006, 2020)} | {("icml", y) for y in range(2017, 2020)}   # pages without the people of the talks
 PAPER_LINK = re.compile(r"proceedings\.mlr\.press/v\d+/\w|openreview\.net|aclanthology\.org/(?!volumes/)|doi\.org|arxiv\.org|/hash/|ceur-ws\.org/.*pdf|\.pdf$")
 # the repositories of the workshops held with several conferences: field, its name for the titles, the conferences
-COMMON = {"ML-Workshops_atlas": ("machine learning", "Machine Learning", "NeurIPS, ICML, ICLR"),
+COMMON = {"ML-Workshops_atlas": ("machine learning", "Machine Learning", "NeurIPS, ICML, ICLR, AAAI, IJCAI"),
           "NLP-Workshops_atlas": ("natural language processing", "Natural Language Processing", "ACL, EMNLP, NAACL, EACL, COLING")}
 SUFFIX = re.compile(r"\s+\d{4}$")          # dblp homonym number: "Wei Zhang 0015"
 FRONT = re.compile(r"^(foreword|preface|front ?matter|message from|editorial|organizing committee|program committee|"

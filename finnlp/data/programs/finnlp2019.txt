@@ -1,0 +1,27 @@
+# FinNLP 2019, held with IJCAI 2019
+# source: https://aclanthology.org/volumes/W19-55/ (read 2026-12-28)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Business Taxonomy Construction Using Concept-Level Hierarchical Clustering | Haodong Bai {Haodong Bai Dblpcedxfhec}; Frank Xing {Frank Xing Dblpbjbxceeg}; Erik Cambria {Erik Cambria Dblpiaxhecb}; Win-Bin Huang {Win-Bin Huang Dblpiexefji}
+Towards Disambiguating Contracts for their Successful Execution - A Case from Finance Domain | Preethu Rose Anish {Preethu Rose Anish Dblpbcbxdjdi}; Abhishek Sainani {Abhishek Sainani Dblphixhjdh}; Nitin Ramrakhiyani {Nitin Ramrakhiyani Dblpbdjxfeda}; Sachin Pawar {Sachin Pawar Dblpbdaxgebh}; Girish K Palshikar {Girish K Palshikar Dblpacxdbfh}; Smita Ghaisas {Smita Ghaisas Dblpedxiafj}
+Rationale Classification for Educational Trading Platforms | Annie Ying; Pablo Duboue
+CoFiF: A Corpus of Financial Reports in French Language | Tobias Daudert {Tobias Daudert Dblpbigxhdid}; Sina Ahmadi {Sina Ahmadi Dblpcbdxbadb}
+Step-wise Refinement Classification Approach for Enterprise Legal Litigation | Ying Mao; Xian Wang; Jianbo Tang {Jianbo Tang Dblpgdxbahhh}; Changliang Li {Changliang Li Dblpbeexgiac}
+CoSACT: A Collaborative Tool for Fine-Grained Sentiment Annotation and Consolidation of Text | Tobias Daudert {Tobias Daudert Dblpbigxhdid}; Manel Zarrouk {Manel Zarrouk Dblpbbgxciei}; Brian Davis
+Financial Text Data Analytics Framework for Business Confidence Indices and Inter-Industry Relations | Hiroki Sakaji {Hiroki Sakaji Dblpggxidf}; Ryota Kuramoto; Hiroyasu Matsushima {Hiroyasu Matsushima Dblpbhxhfjf}; Kiyoshi Izumi {Kiyoshi Izumi Dblpbaxdhgf}; Takashi Shimada {Takashi Shimada Dblpjixjhgb}; Keita Sunakawa
+Learning to Learn Sales Prediction with Social Media Sentiment | Zhaojiang Lin {Zhaojiang Lin Dblpccixjcbh}; Andrea Madotto {Andrea Madotto Dblpbhexcjaf}; Genta Indra Winata {Genta Indra Winata Dblpcbcxgdbi}; Zihan Liu {Zihan Liu Dblpegxjcdb}; Yan Xu {Yan Xu Dblpadxehacyj}; Cong Gao; Pascale Fung {Pascale Fung Dblpcjxebih}
+Leveraging BERT to Improve the FEARS Index for Stock Forecasting | Linyi Yang {Linyi Yang Dblpcbixiaah}; Ruihai Dong {Ruihai Dong Dblpjexbbaic}; Tin Lok James Ng {Tin Lok James Ng Dblpcbixhjhj}; Yang Xu
+Economic Causal-Chain Search using Text Mining Technology | Kiyoshi Izumi {Kiyoshi Izumi Dblpbaxdhgf}; Hiroki Sakaji {Hiroki Sakaji Dblpggxidf}
+Transformer-Based Capsule Network For Stock Movement Prediction | Jintao Liu {Jintao Liu Dblpgixbbccb}; Hongfei Lin {Hongfei Lin Dblpahxbgee}; Xikai Liu {Xikai Liu Dblpcbgxbeba}; Bo Xu; Yuqi Ren {Yuqi Ren Dblpccexffjg}; Yufeng Diao {Yufeng Diao Dblpabxbabhj}; Liang Yang {Liang Yang Dblpafxdjddyd}
+The FinSBD-2019 Shared Task: Sentence Boundary Detection in PDF Noisy Text in the Financial Domain | Abderrahim Ait Azzi {Abderrahim Ait Azzi Dblpcjexbbba}; Houda Bouamor {Houda Bouamor Dblpdixhbdf}; Sira Ferradans {Sira Ferradans Dblpehxejhb}
+AIG Investments.AI at the FinSBD Task: Sentence Boundary Detection through Sequence Labelling and BERT Fine-tuning | Jinhua Du {Jinhua Du Dblpgbxcbbc}; Yan Huang; Karo Moilanen {Karo Moilanen Dblpfdxibga}
+aiai at FinSBD task: Sentence Boundary Detection in Noisy Texts From Financial Documents Using Deep Attention Model | Ke Tian {Ke Tian Dblphbxgadh}; Zi Jun Peng
+Pluto: A Deep Learning Based Watchdog for Anti Money Laundering | Hao-Yuan Chen; Shang-Xuan Zou {Shang-Xuan Zou Dblpcagxgefi}; Cheng-Lung Sung {Cheng-Lung Sung Dblpafxddgc}
+From Creditworthiness to Trustworthiness with Alternative NLP/NLU Approaches | Charles Crouspeyre; Eleonore Alesi; Karine Lespinasse {Karine Lespinasse Dblpddxdjcb}
+On a Chatbot Conducting a Virtual Dialogue in Financial Domain | Boris Galitsky {Boris Galitsky Dblpbdhxdgbb}; Dmitry Ilvovsky {Dmitry Ilvovsky Dblpbeaxdacc}
+mhirano at the FinSBD Task: Pointwise Prediction Based on Multi-layer Perceptron for Sentence Boundary Detection | Masanori Hirano; Hiroki Sakaji {Hiroki Sakaji Dblpggxidf}; Kiyoshi Izumi {Kiyoshi Izumi Dblpbaxdhgf}; Hiroyasu Matsushima {Hiroyasu Matsushima Dblpbhxhfjf}
+NUIG at the FinSBD Task: Sentence Boundary Detection for Noisy Financial PDFs in English and French | Tobias Daudert {Tobias Daudert Dblpbigxhdid}; Sina Ahmadi {Sina Ahmadi Dblpcbdxbadb}
+HITS-SBD at the FinSBD Task: Machine Learning vs. Rule-based Sentence Boundary Detection | Mehwish Fatima {Mehwish Fatima Dblpbhexcchj}; Mark-Christoph Mueller
+PolyU\_CBS-CFA at the FinSBD Task: Sentence Boundary Detection of Financial Data with Domain Knowledge Enhancement and Bilingual Training | Mingyu Wan {Mingyu Wan Dblpcffxjejg}; Rong Xiang {Rong Xiang Dblpafxhiai}; Emmanuele Chersoni {Emmanuele Chersoni Dblpbidxggba}; Natalia Klyueva {Natalia Klyueva Dblpbcxjhha}; Kathleen Ahrens {Kathleen Ahrens Dblpeexdcfe}; Bin Miao {Bin Miao Dblpifxbbeeg}; David Broadstock; Jian Kang; Amos Yung; Chu-Ren Huang {Chu-Ren Huang Dblpejxbgbj}
+AI\_Blues at FinSBD Shared Task: CRF-based Sentence Boundary Detection in PDF Noisy Text in the Financial Domain | Ditty Mathew {Ditty Mathew Dblpbifxhgfd}; Chinnappa Guggilla {Chinnappa Guggilla Dblpbjbxgaje}
+@session Organizers |
+@talk Organizing committee | Chung-Chi Chen {Chung-Chi Chen Dblpbhhxggac} [organizer]; Hen-Hsen Huang {Hen-Hsen Huang Dblpcdxbaeij} [organizer]; Hiroya Takamura {Hiroya Takamura Dblphfxdgbc} [organizer]; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda} [organizer]

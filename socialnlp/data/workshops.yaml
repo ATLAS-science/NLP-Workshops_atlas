@@ -10,5 +10,6 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2018, dates: "July 15-20, 2018", place: "Melbourne, Australia", web: "https://aclanthology.org/volumes/W18-35/", program: "socialnlp2018.txt", checked: true, host: acl}
-- {n: 2, year: 2020, dates: "July 5-10, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.socialnlp-1/", program: "socialnlp2020.txt", checked: true, host: acl}
+- {n: 1, year: 2016, dates: "July 9-15, 2016", place: "New York, NY, USA", web: "http://ijcai-16.org", program: "socialnlp2016.txt", checked: true, host: ijcai}
+- {n: 2, year: 2018, dates: "July 15-20, 2018", place: "Melbourne, Australia", web: "https://aclanthology.org/volumes/W18-35/", program: "socialnlp2018.txt", checked: true, host: acl}
+- {n: 3, year: 2020, dates: "July 5-10, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.socialnlp-1/", program: "socialnlp2020.txt", checked: true, host: acl}

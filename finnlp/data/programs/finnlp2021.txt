@@ -1,0 +1,15 @@
+# FinNLP 2021, held with IJCAI 2021
+# source: https://aclanthology.org/volumes/2021.finnlp-1/ (read 2026-12-28)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+An Exploration of Automatic Text Summarization of Financial Reports | Samir Abdaljalil {Samir Abdaljalil Dblpdegxhjjc}; Houda Bouamor {Houda Bouamor Dblpdixhbdf}
+Using Deep Learning to Correlate Reddit Posts with Economic Time Series During the COVID-19 Pandemic | Philip Hossu {Philip Hossu Dblpciaxiicb}; Natalie Parde {Natalie Parde Dblpbddxefha}
+Topic Embedding Regression Model and its Application to Financial Texts | Weiran Xu {Weiran Xu Dblpebxfeei}; Koji Eguchi {Koji Eguchi Dblpdaxbdgh}
+Predicting \$GME Stock Price Movement Using Sentiment from Reddit r/wallstreetbets | Charlie Wang; Ben Luo {Ben Luo Dblpdfbxfidg}
+FinSim-3: The 3rd Shared Task on Learning Semantic Similarities for the Financial Domain | Juyeon Kang {Juyeon Kang Dblpgaxgigd}; Ismail El Maarouf {Ismail El Maarouf Dblpbcgxifji}; Sandra Bellato {Sandra Bellato Dblpchjxjddb}; Mei Gan {Mei Gan Dblpcggxbabj}
+MXX@FinSim3 - An LSTM--based approach with custom word embeddings for hypernym detection in financial texts | Nadine Kroher {Nadine Kroher Dblpbffxhjdj}; Aggelos Pikrakis {Aggelos Pikrakis Dblpahxbhdh}; Simon White {Simon White Dblpghxdahb}; Joe Lyske
+DICoE@FinSim-3: Financial Hypernym Detection using Augmented Terms and Distance-based Features | Lefteris Loukas {Lefteris Loukas Dblpdadxadje}; Konstantinos Bougiatiotis {Konstantinos Bougiatiotis Dblpbhjxgfbb}; Manos Fergadiotis {Manos Fergadiotis Dblpcebxjedh}; Dimitris Mavroeidis {Dimitris Mavroeidis Dblpbcgxihif}; Elias Zavitsanos {Elias Zavitsanos Dblphexcggg}
+Term Expansion and FinBERT fine-tuning for Hypernym and Synonym Ranking of Financial Terms | Ankush Chopra {Ankush Chopra Dblpcidxecii}; Sohom Ghosh {Sohom Ghosh Dblpbiexdgde}
+Yseop at FinSim-3 Shared Task 2021: Specializing Financial Domain Learning with Phrase Representations | Hanna Abi Akl {Hanna Abi Akl Dblpcgfxfieg}; Dominique Mariko {Dominique Mariko Dblpcgfxgcdb}; Hugues de Mazancourt {Hugues de Mazancourt Dblpcjxjehc}
+Exploiting Network Structures to Improve Semantic Representation for the Financial Domain | Chao Feng {Chao Feng Dblpjhxbge}; Shijie Wei {Shijie Wei Dblpchcxahjd}
+@session Organizers |
+@talk Organizing committee | Chung-Chi Chen {Chung-Chi Chen Dblpbhhxggac} [organizer]; Hen-Hsen Huang {Hen-Hsen Huang Dblpcdxbaeij} [organizer]; Hiroya Takamura {Hiroya Takamura Dblphfxdgbc} [organizer]; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda} [organizer]

@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,LIAAD at SemDeep-5 Challenge: Word-in-Context (WiC),Daniel Loureiro; Alípio Jorge,,,semdeep2019.txt
+1,2019,paper,LIMSI-MULTISEM at the IJCAI SemDeep-5 WiC Challenge: Context Representations for Word Usage Similarity Estimation,Aina Garí Soler; Marianna Apidianaki; Alexandre Allauzen,,,semdeep2019.txt
+1,2019,paper,Bridging the Gap: Improve Part-of-speech Tagging for Chinese Social Media Texts with Foreign Words,Dingmin Wang; Meng Fang; Yan Song; Juntao Li,,,semdeep2019.txt
+1,2019,paper,An ELMo-inspired approach to SemDeep-5's Word-in-Context task,Alan Ansell; Felipe Bravo-Marquez; Bernhard Pfahringer,,,semdeep2019.txt
+1,2019,paper,Using hyperbolic large-margin classifiers for biological link prediction,Asan Agibetov; Georg Dorffner; Matthias Samwald,,,semdeep2019.txt
+1,2019,paper,Extending Neural Question Answering with Linguistic Input Features,Fabian Hommel; Philipp Cimiano; Matthias Orlikowski; Matthias Hartung,,,semdeep2019.txt
+1,2019,paper,How to Use Gazetteers for Entity Recognition with Neural Models,Simone Magnolini; Valerio Piccioni; Vevake Balaraman; Marco Guerini; Bernardo Magnini,,,semdeep2019.txt
+1,2019,paper,Learning Household Task Knowledge from WikiHow Descriptions,Yilun Zhou; Julie Shah; Steven Schockaert,,,semdeep2019.txt
+1,2019,paper,A Sequence Modeling Approach for Structured Data Extraction from Unstructured Text,Jayati Deshmukh; K. M. Annervaz; Shubhashis Sengupta,,,semdeep2019.txt
+1,2019,session,Organizers,,,,semdeep2019.txt
+1,2019,talk,Organizing committee,Luis Espinosa Anke (organizer); Thierry Declerck (organizer); Dagmar Gromann (organizer); José Camacho-Collados (organizer); Mohammad Taher Pilehvar (organizer),Organizers,,semdeep2019.txt
+2,2020,paper,CTLR@WiC-TSV: Target Sense Verification using Marked Inputs andPre-trained Models,José G. Moreno; Elvys Linhares Pontes; Gaël Dias,,,semdeep2020.txt
+2,2020,paper,Word Sense Disambiguation with Transformer Models,Pierre-Yves Vandenbussche; Tony Scerri; Ron Daniel Jr.,,,semdeep2020.txt
+2,2020,paper,Embeddings for the Lexicon: Modelling and Representation,Christian Chiarcos; Thierry Declerck; Maxim Ionov,,,semdeep2020.txt
+2,2020,paper,Relation Classification via Relation Validation,José G. Moreno; Antoine Doucet; Brigitte Grau,,,semdeep2020.txt
+2,2020,session,Organizers,,,,semdeep2020.txt
+2,2020,talk,Organizing committee,Luis Espinosa Anke (organizer); Dagmar Gromann (organizer); Thierry Declerck (organizer); Anna Breit (organizer); José Camacho-Collados (organizer); Mohammad Taher Pilehvar (organizer); Artem Revenko (organizer),Organizers,,semdeep2020.txt

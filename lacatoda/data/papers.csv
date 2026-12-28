@@ -1,16 +1,47 @@
 edition,year,kind,title,people,session,track,programme
-1,2026,paper,Personality Expression Across Contexts: Linguistic and Behavioral Variation in LLM Agents,Bin Han; Deuksin Kwon; Jonathan Gratch,,,lacatoda2026.txt
-1,2026,paper,Rethinking Dialogue Disentanglement for LLMs via Dialogue-Level Assignment and Subsequent Context,Naoki Takada; Tatsunori Mori,,,lacatoda2026.txt
-1,2026,paper,Adaptive Multi-Agent Response Refinement in Conversational Systems,Soyeong Jeong; Aparna Elangovan; Emine Yilmaz; Oleg Rokhlenko,,,lacatoda2026.txt
-1,2026,paper,PhishLLM: Generating Japanese Phishing Emails to Test Cross-Lingual Generalization in English-Trained Models,René Meléndez; Michal Ptaszynski; Fumito Masui,,,lacatoda2026.txt
-1,2026,paper,End-to-End Assessment of Product Review Helpfulness Using Subjective and Objective Information,Yuta Nakajima; Michal Ptaszynski; Fumito Masui,,,lacatoda2026.txt
-1,2026,paper,Evaluating LLM Alignment under Big Five Personality Prompting,Hsien-Te Kao; Svitlana Volkova,,,lacatoda2026.txt
-1,2026,paper,Partial Reasoning in Language Models: Search and Refinement Guided by Uncertainty,Murilo Lopes da Luz; Bruno Brandão; Luana G. B. Martins; Gustavo Oliveira; Bryan L. M. de Oliveira; Luckeciano Carvalho Melo; Telma W. L. Soares,,,lacatoda2026.txt
-1,2026,paper,Can LLMs Mediate Synchronous Dispute Dialogues?,James Hale; HanMoe Kim; Ahyoung Choi; Peter H. Kim; Jonathan Gratch,,,lacatoda2026.txt
-1,2026,paper,Evaluating Lightweight Embedding Guardrails for Cost-Effective Misalignment Mitigation in Export Control Dialog System,Rafal Rzepka; Shinji Muraji; Akihiko Obayashi,,,lacatoda2026.txt
-1,2026,paper,Evaluation of Emotion-Conditioned Response Generation for Role-Playing Agents Using Large Language Models: A Case Study with Facial Expression Labels from Visual Novel Data,Shinji Muraji; Rafal Rzepka; Toshihiko Itoh,,,lacatoda2026.txt
-1,2026,paper,iCARE: Ontology-Guided Intent Routing for Multi-Agent LLM-Based Dialogue Systems,Nirmalie Wiratunga; Vihanga Ashinsana Wijayasekara; Ikechukwu Nkisi-Orji; Pedram Salimi; Kyle Martin; Cristina Bolaños,,,lacatoda2026.txt
-1,2026,paper,A Novel Neuro-symbolic Approach to Irony Detection Based on Structural Components of Ironic Statements,Hiroshi Shigenobu; Michal Ptaszynski; Shunsuke Dan; Fumito Masui; Yuzu Uchida; Rafal Rzepka,,,lacatoda2026.txt
-1,2026,paper,Invited Talk: Metaphorical Cognition and Its Computational Practices,Rui Mao,,,lacatoda2026.txt
-1,2026,session,Organizers,,,,lacatoda2026.txt
-1,2026,talk,Organizing committee,Rafal Rzepka (organizer); Michal Ptaszynski (organizer); Pawel Dybala (organizer),Organizers,,lacatoda2026.txt
+1,2017,paper,Experimental Semiotics and Representation by Dialogue Systems,T. Mark Ellison,,,lacatoda2017.txt
+1,2017,paper,Learning Deep on Cyberbullying is Always Better Than Brute Force,Michal Ptaszynski; Juuso Kalevi Kristian Eronen; Fumito Masui,,,lacatoda2017.txt
+1,2017,paper,Asystent - a Prototype of a Motivating Electronic Assistant,Patrycja Swieczkowska; Jolanta Bachan; Rafal Rzepka; Kenji Araki,,,lacatoda2017.txt
+1,2017,paper,Towards a Response Selection System for Spoken Requests in a Physical Domain,Andisheh Partovi; Ingrid Zukerman; Quan Hung Tran,,,lacatoda2017.txt
+1,2017,paper,Criteria for Human-Compatible AI in Two-Player Vision-Language Tasks,Cheolho Han; Sang-Woo Lee; Yu-Jung Heo; Woo-Young Kang; Jaehyun Jun; Byoung-Tak Zhang,,,lacatoda2017.txt
+1,2017,session,Organizers,,,,lacatoda2017.txt
+1,2017,talk,Organizing committee,Rafal Rzepka (organizer); Jordi Vallverdú (organizer); Andre Wlodarczyk (organizer),Organizers,,lacatoda2017.txt
+2,2018,paper,Improving Goal-Oriented Visual Dialog Agents via Advanced Recurrent Nets with Tempered Policy Gradient,Rui Zhao; Volker Tresp,,,lacatoda2018.txt
+2,2018,paper,Detecting Location-Indicating Phrases in User Utterances for Chat-Oriented Dialogue Systems,Hiromi Narimatsu; Hiroaki Sugiyama; Masahiro Mizukami,,,lacatoda2018.txt
+2,2018,paper,Efficient Purely Convolutional Text Encoding,Szymon Malik; Adrian Lancucki; Jan Chorowski,,,lacatoda2018.txt
+2,2018,paper,Dialogue Modeling Via Hash Functions,Sahil Garg; Guillermo A. Cecchi; Irina Rish; Shuyang Gao; Greg Ver Steeg; Sarik Ghazarian; Palash Goyal; Aram Galstyan,,,lacatoda2018.txt
+2,2018,paper,Towards a Structured Evaluation of Improv-bots: Improvisational Theatre as a Non-goal-driven Dialogue System,Maria Skeppstedt; Magnus Ahltorp,,,lacatoda2018.txt
+2,2018,paper,Refinement of Utterance Database and Concatenation of Utterances for Enhancing System Utterances in Chat-oriented Dialogue System,Yuiko Tsunomori; Ryuichiro Higashinaka; Takeshi Yoshimura,,,lacatoda2018.txt
+2,2018,paper,Event Data Collection for Recent Personal Questions,Masahiro Mizukami; Hiroaki Sugiyama; Hiromi Narimatsu,,,lacatoda2018.txt
+2,2018,paper,Conversational Control Interface to Facilitate Situational Understanding in a City Surveillance Setting,Daniel Harborne; Dave Braines; Alun D. Preece; Rafal Rzepka,,,lacatoda2018.txt
+2,2018,session,Organizers,,,,lacatoda2018.txt
+2,2018,talk,Organizing committee,Rafal Rzepka (organizer); Jordi Vallverdú (organizer); Andre Wlodarczyk (organizer),Organizers,,lacatoda2018.txt
+3,2019,paper,A Personalized Affect Response Model for Online News Articles,Kyohei Atarashi; Akimi Moriyama; Satoshi Oyama; Masahito Kurihara,,,lacatoda2019.txt
+3,2019,paper,Emoji-Aware Attention-based Bi-directional GRU Network Model for Chinese Sentiment Analysis,Da Li; Rafal Rzepka; Michal Ptaszynski; Kenji Araki,,,lacatoda2019.txt
+3,2019,paper,Influence of Classifiers and Encoders on Argument Classification in Japanese Assembly Minutes,Yasutomo Kimura; Hideyuki Shibuki; Hokuto Ototake; Yuzu Uchida; Keiichi Takamaru; Kotaro Sakamoto; Madoka Ishioroshi; Teruko Mitamura; Noriko Kando,,,lacatoda2019.txt
+3,2019,paper,Debate Outcome Prediction using Automatic Persuasiveness Evaluation and Counterargument Relations,Daiki Shirafuji; Rafal Rzepka; Kenji Araki,,,lacatoda2019.txt
+3,2019,paper,Extracting Dialog Structure and Latent Beliefs from Dialog Corpus,Aishwarya Chhabra; Pratik Saini; Chandrasekhar Anantaram,,,lacatoda2019.txt
+3,2019,paper,A Convolutional Neural Network For Ranking Advice Quality In Texts For A Motivational Dialogue System,Patrycja Swieczkowska; Rafal Rzepka; Kenji Araki,,,lacatoda2019.txt
+3,2019,paper,New Approach to Computational Cognition and Predicative Competence,Rodolfo A. Fiorini,,,lacatoda2019.txt
+3,2019,paper,Cognitive Biases Undermine Consensus on Definitions of Intelligence and Limit Understanding,Dagmar Monett; Luisa Hoge; Colin W. P. Lewis,,,lacatoda2019.txt
+3,2019,paper,Implicit Knowledge Completion Using Relevance Calculation of Distributed Word Representations,Sho Takishita; Rafal Rzepka; Kenji Araki,,,lacatoda2019.txt
+3,2019,paper,Dialogues with Socially Aware Robot Agents - Knowledge and Reasoning Using Natural Language,Kristiina Jokinen,,,lacatoda2019.txt
+3,2019,session,Organizers,,,,lacatoda2019.txt
+3,2019,talk,Organizing committee,Rafal Rzepka (organizer); Jordi Vallverdú (organizer); Andre Wlodarczyk (organizer),Organizers,,lacatoda2019.txt
+4,2021,session,Organizers,,,,lacatoda2021.txt
+4,2021,talk,Organizing committee,Rafal Rzepka (organizer); Jordi Vallverdú (organizer); Andre Wlodarczyk (organizer); Michal Ptaszynski (organizer); Pawel Dybala (organizer),Organizers,,lacatoda2021.txt
+5,2026,paper,Personality Expression Across Contexts: Linguistic and Behavioral Variation in LLM Agents,Bin Han; Deuksin Kwon; Jonathan Gratch,,,lacatoda2026.txt
+5,2026,paper,Rethinking Dialogue Disentanglement for LLMs via Dialogue-Level Assignment and Subsequent Context,Naoki Takada; Tatsunori Mori,,,lacatoda2026.txt
+5,2026,paper,Adaptive Multi-Agent Response Refinement in Conversational Systems,Soyeong Jeong; Aparna Elangovan; Emine Yilmaz; Oleg Rokhlenko,,,lacatoda2026.txt
+5,2026,paper,PhishLLM: Generating Japanese Phishing Emails to Test Cross-Lingual Generalization in English-Trained Models,René Meléndez; Michal Ptaszynski; Fumito Masui,,,lacatoda2026.txt
+5,2026,paper,End-to-End Assessment of Product Review Helpfulness Using Subjective and Objective Information,Yuta Nakajima; Michal Ptaszynski; Fumito Masui,,,lacatoda2026.txt
+5,2026,paper,Evaluating LLM Alignment under Big Five Personality Prompting,Hsien-Te Kao; Svitlana Volkova,,,lacatoda2026.txt
+5,2026,paper,Partial Reasoning in Language Models: Search and Refinement Guided by Uncertainty,Murilo Lopes da Luz; Bruno Brandão; Luana G. B. Martins; Gustavo Oliveira; Bryan L. M. de Oliveira; Luckeciano Carvalho Melo; Telma W. L. Soares,,,lacatoda2026.txt
+5,2026,paper,Can LLMs Mediate Synchronous Dispute Dialogues?,James Hale; HanMoe Kim; Ahyoung Choi; Peter H. Kim; Jonathan Gratch,,,lacatoda2026.txt
+5,2026,paper,Evaluating Lightweight Embedding Guardrails for Cost-Effective Misalignment Mitigation in Export Control Dialog System,Rafal Rzepka; Shinji Muraji; Akihiko Obayashi,,,lacatoda2026.txt
+5,2026,paper,Evaluation of Emotion-Conditioned Response Generation for Role-Playing Agents Using Large Language Models: A Case Study with Facial Expression Labels from Visual Novel Data,Shinji Muraji; Rafal Rzepka; Toshihiko Itoh,,,lacatoda2026.txt
+5,2026,paper,iCARE: Ontology-Guided Intent Routing for Multi-Agent LLM-Based Dialogue Systems,Nirmalie Wiratunga; Vihanga Ashinsana Wijayasekara; Ikechukwu Nkisi-Orji; Pedram Salimi; Kyle Martin; Cristina Bolaños,,,lacatoda2026.txt
+5,2026,paper,A Novel Neuro-symbolic Approach to Irony Detection Based on Structural Components of Ironic Statements,Hiroshi Shigenobu; Michal Ptaszynski; Shunsuke Dan; Fumito Masui; Yuzu Uchida; Rafal Rzepka,,,lacatoda2026.txt
+5,2026,paper,Invited Talk: Metaphorical Cognition and Its Computational Practices,Rui Mao,,,lacatoda2026.txt
+5,2026,session,Organizers,,,,lacatoda2026.txt
+5,2026,talk,Organizing committee,Rafal Rzepka (organizer); Michal Ptaszynski (organizer); Pawel Dybala (organizer),Organizers,,lacatoda2026.txt
