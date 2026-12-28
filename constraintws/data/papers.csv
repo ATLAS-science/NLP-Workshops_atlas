@@ -1,14 +1,39 @@
 edition,year,kind,title,people,session,track,programme
-1,2022,paper,"Findings of the CONSTRAINT 2022 Shared Task on Detecting the Hero, the Villain, and the Victim in Memes",Shivam Sharma; Tharun Suresh; Atharva Kulkarni; Himanshi Mathur; Preslav Nakov; Md. Shad Akhtar; Tanmoy Chakraborty,,,constraintws2022.txt
-1,2022,paper,DD-TIG at Constraint@ACL2022: Multimodal Understanding and Reasoning for Role Labeling of Entities in Hateful Memes,Ziming Zhou; Han Zhao; Jingjing Dong; Jun Gao; Xiaolong Liu,,,constraintws2022.txt
-1,2022,paper,Are you a hero or a villain? A semantic role labelling approach for detecting harmful memes,Shaik Fharook; Syed Sufyan Ahmed; Gurram Rithika; Sumith Sai Budde; Sunil Saumya; Shankar Biradar,,,constraintws2022.txt
-1,2022,paper,Logically at the Constraint 2022: Multimodal role labelling,Ludovic Kun; Jayesh Bankoti; David Kiskovski,,,constraintws2022.txt
-1,2022,paper,Combining Language Models and Linguistic Information to Label Entities in Memes,Pranaydeep Singh; Aaron Maladry; Els Lefever,,,constraintws2022.txt
-1,2022,paper,Detecting the Role of an Entity in Harmful Memes: Techniques and their Limitations,Rabindra Nath Nandi; Firoj Alam; Preslav Nakov,,,constraintws2022.txt
-1,2022,paper,Fine-tuning and Sampling Strategies for Multimodal Role Labeling of Entities under Class Imbalance,Syrielle Montariol; Étienne Simon; Arij Riabi; Djamé Seddah,,,constraintws2022.txt
-1,2022,paper,Document Retrieval and Claim Verification to Mitigate COVID-19 Misinformation,Megha Sundriyal; Ganeshan Malhotra; Md. Shad Akhtar; Shubhashis Sengupta; Andrew Fano; Tanmoy Chakraborty,,,constraintws2022.txt
-1,2022,paper,M-BAD: A Multilabel Dataset for Detecting Aggressive Texts and Their Targets,Omar Sharif; Eftekhar Hossain; Mohammed Moshiul Hoque,,,constraintws2022.txt
-1,2022,paper,How does fake news use a thumbnail? CLIP-based Multimodal Detection on the Unrepresentative News Image,Hyewon Choi; Yejun Yoon; Seunghyun Yoon; Kunwoo Park,,,constraintws2022.txt
-1,2022,paper,Detecting False Claims in Low-Resource Regions: A Case Study of Caribbean Islands,Jason Lucas; Limeng Cui; Thai Le; Dongwon Lee,,,constraintws2022.txt
-1,2022,session,Organizers,,,,constraintws2022.txt
-1,2022,talk,Organizing committee,Tanmoy Chakraborty (organizer); Md. Shad Akhtar (organizer); Kai Shu (organizer); H. Russell Bernard (organizer); Maria Liakata (organizer); Preslav Nakov (organizer); Aseem Srivastava (organizer),Organizers,,constraintws2022.txt
+1,2021,paper,Identifying Offensive Content in Social Media Posts,Ashwin Singh; Rudraroop Ray,,,constraintws2021.txt
+1,2021,paper,Identification and Classification of Textual Aggression in Social Media: Resource Creation and Evaluation,Omar Sharif; Mohammed Moshiul Hoque,,,constraintws2021.txt
+1,2021,paper,Fighting an Infodemic: COVID-19 Fake News Dataset,Parth Patwa; Shivam Sharma; Srinivas PYKL; Vineeth Guptha; Gitanjali Kumari; Md. Shad Akhtar; Asif Ekbal; Amitava Das; Tanmoy Chakraborty,,,constraintws2021.txt
+1,2021,paper,Revealing the Blackmarket Retweet Game: A Hybrid Approach,Shreyash Arya; Hridoy Sankar Dutta,,,constraintws2021.txt
+1,2021,paper,Overview of CONSTRAINT 2021 Shared Tasks: Detecting English COVID-19 Fake News and Hindi Hostile Posts,Parth Patwa; Mohit Bhardwaj; Vineeth Guptha; Gitanjali Kumari; Shivam Sharma; Srinivas PYKL; Amitava Das; Asif Ekbal; Md. Shad Akhtar; Tanmoy Chakraborty,,,constraintws2021.txt
+1,2021,paper,LaDiff ULMFiT: A Layer Differentiated Training Approach for ULMFiT,Mohammed Azhan; Mohammad Ahmad,,,constraintws2021.txt
+1,2021,paper,Extracting Latent Information from Datasets in CONSTRAINT 2021 Shared Task,Renyuan Liu; Xiaobing Zhou,,,constraintws2021.txt
+1,2021,paper,Fake News and Hostile Posts Detection Using an Ensemble Learning Model,Siyao Zhou; Jie Li; Haiyan Ding,,,constraintws2021.txt
+1,2021,paper,Transformer-Based Language Model Fine-Tuning Methods for COVID-19 Fake News Detection,Ben Chen; Bin Chen; Dehong Gao; Qijin Chen; Chengfu Huo; Xiaonan Meng; Weijun Ren; Yang Zhou,,,constraintws2021.txt
+1,2021,paper,Tackling the Infodemic: Analysis Using Transformer Based Models,Anand Zutshi; Aman Raj,,,constraintws2021.txt
+1,2021,paper,Exploring Text-Transformers in AAAI 2021 Shared Task: COVID-19 Fake News Detection in English,Xiangyang Li; Yu Xia; Xiang Long; Zheng Li; Sujian Li,,,constraintws2021.txt
+1,2021,paper,g2tmn at Constraint@AAAI2021: Exploiting CT-BERT and Ensembling Learning for COVID-19 Fake News Detection,Anna V. Glazkova; Maksim Glazkov; Timofey Trifonov,,,constraintws2021.txt
+1,2021,paper,Model Generalization on COVID-19 Fake News Detection,Yejin Bang; Etsuko Ishii; Samuel Cahyawijaya; Ziwei Ji; Pascale Fung,,,constraintws2021.txt
+1,2021,paper,"ECOL: Early Detection of COVID Lies Using Content, Prior Knowledge and Source Information",Ipek Baris; Zeyd Boukhers,,,constraintws2021.txt
+1,2021,paper,Evaluating Deep Learning Approaches for Covid19 Fake News Detection,Apurva Dinesh Wani; Isha Joshi; Snehal Ishwar Khandve; Vedangi Wagh; Raviraj Joshi,,,constraintws2021.txt
+1,2021,paper,A Heuristic-Driven Ensemble Framework for COVID-19 Fake News Detection,Sourya Dipta Das; Ayan Basak; Saikat Dutta,,,constraintws2021.txt
+1,2021,paper,Identification of COVID-19 Related Fake News via Neural Stacking,Boshko Koloski; Timen Stepisnik Perdih; Senja Pollak; Blaz Skrlj,,,constraintws2021.txt
+1,2021,paper,Fake News Detection System Using XLNet Model with Topic Distributions: CONSTRAINT@AAAI2021 Shared Task,Akansha Gautam; Venktesh V; Sarah Masud,,,constraintws2021.txt
+1,2021,paper,Coarse and Fine-Grained Hostility Detection in Hindi Posts Using Fine Tuned Multilingual Embeddings,Arkadipta De; Venkatesh Elangovan; Kaushal Kumar Maurya; Maunendra Sankar Desarkar,,,constraintws2021.txt
+1,2021,paper,Hostility Detection in Hindi Leveraging Pre-trained Language Models,Ojasv Kamal; Adarsh Kumar; Tejas Vaidhya,,,constraintws2021.txt
+1,2021,paper,Stacked Embeddings and Multiple Fine-Tuned XLM-RoBERTa Models for Enhanced Hostility Identification,Siva Sai; Alfred W. Jacob; Sakshi Kalra; Yashvardhan Sharma,,,constraintws2021.txt
+1,2021,paper,Task Adaptive Pretraining of Transformers for Hostility Detection,Tathagata Raha; Sayar Ghosh Roy; Ujwal Narayan; Zubair Abid; Vasudeva Varma,,,constraintws2021.txt
+1,2021,paper,Divide and Conquer: An Ensemble Approach for Hostile Post Detection in Hindi,Varad Bhatnagar; Prince Kumar; Sairam Moghili; Pushpak Bhattacharyya,,,constraintws2021.txt
+1,2021,session,Organizers,,,,constraintws2021.txt
+1,2021,talk,Organizing committee,Tanmoy Chakraborty (organizer); Kai Shu (organizer); H. Russell Bernard (organizer); Huan Liu (organizer); Md. Shad Akhtar (organizer),Organizers,,constraintws2021.txt
+2,2022,paper,"Findings of the CONSTRAINT 2022 Shared Task on Detecting the Hero, the Villain, and the Victim in Memes",Shivam Sharma; Tharun Suresh; Atharva Kulkarni; Himanshi Mathur; Preslav Nakov; Md. Shad Akhtar; Tanmoy Chakraborty,,,constraintws2022.txt
+2,2022,paper,DD-TIG at Constraint@ACL2022: Multimodal Understanding and Reasoning for Role Labeling of Entities in Hateful Memes,Ziming Zhou; Han Zhao; Jingjing Dong; Jun Gao; Xiaolong Liu,,,constraintws2022.txt
+2,2022,paper,Are you a hero or a villain? A semantic role labelling approach for detecting harmful memes,Shaik Fharook; Syed Sufyan Ahmed; Gurram Rithika; Sumith Sai Budde; Sunil Saumya; Shankar Biradar,,,constraintws2022.txt
+2,2022,paper,Logically at the Constraint 2022: Multimodal role labelling,Ludovic Kun; Jayesh Bankoti; David Kiskovski,,,constraintws2022.txt
+2,2022,paper,Combining Language Models and Linguistic Information to Label Entities in Memes,Pranaydeep Singh; Aaron Maladry; Els Lefever,,,constraintws2022.txt
+2,2022,paper,Detecting the Role of an Entity in Harmful Memes: Techniques and their Limitations,Rabindra Nath Nandi; Firoj Alam; Preslav Nakov,,,constraintws2022.txt
+2,2022,paper,Fine-tuning and Sampling Strategies for Multimodal Role Labeling of Entities under Class Imbalance,Syrielle Montariol; Étienne Simon; Arij Riabi; Djamé Seddah,,,constraintws2022.txt
+2,2022,paper,Document Retrieval and Claim Verification to Mitigate COVID-19 Misinformation,Megha Sundriyal; Ganeshan Malhotra; Md. Shad Akhtar; Shubhashis Sengupta; Andrew Fano; Tanmoy Chakraborty,,,constraintws2022.txt
+2,2022,paper,M-BAD: A Multilabel Dataset for Detecting Aggressive Texts and Their Targets,Omar Sharif; Eftekhar Hossain; Mohammed Moshiul Hoque,,,constraintws2022.txt
+2,2022,paper,How does fake news use a thumbnail? CLIP-based Multimodal Detection on the Unrepresentative News Image,Hyewon Choi; Yejun Yoon; Seunghyun Yoon; Kunwoo Park,,,constraintws2022.txt
+2,2022,paper,Detecting False Claims in Low-Resource Regions: A Case Study of Caribbean Islands,Jason Lucas; Limeng Cui; Thai Le; Dongwon Lee,,,constraintws2022.txt
+2,2022,session,Organizers,,,,constraintws2022.txt
+2,2022,talk,Organizing committee,Tanmoy Chakraborty (organizer); Md. Shad Akhtar (organizer); Kai Shu (organizer); H. Russell Bernard (organizer); Maria Liakata (organizer); Preslav Nakov (organizer); Aseem Srivastava (organizer),Organizers,,constraintws2022.txt

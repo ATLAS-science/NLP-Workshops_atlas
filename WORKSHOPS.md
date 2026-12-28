@@ -32,7 +32,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [CogACLL](https://atlas-science.github.io/NLP-Workshops_atlas/cogacll/) | Workshop on Cognitive Aspects of Computational Language Learning | 2007, 2016, 2018 | 32 |
 | [ComputEL](https://atlas-science.github.io/NLP-Workshops_atlas/computel/) | Workshop on the Use of Computational Methods in the Study of Endangered Languages | 2014, 2022, 2026 | 56 |
 | [CoNLL](https://atlas-science.github.io/NLP-Workshops_atlas/conll/) | Conference on Computational Natural Language Learning | 1997, 2001, 2005, 2010-2011, 2013-2017, 2025-2026 | 512 |
-| [CONSTRAINT](https://atlas-science.github.io/NLP-Workshops_atlas/constraintws/) | Workshop on Combating Online Hostile Posts in Regional Languages during Emergency Situations | 2022 | 11 |
+| [CONSTRAINT](https://atlas-science.github.io/NLP-Workshops_atlas/constraintws/) | Workshop on Combating Online Hostile Posts in Regional Languages during Emergency Situations | 2021-2022 | 34 |
 | [CSLP](https://atlas-science.github.io/NLP-Workshops_atlas/cslp/) | Workshop on Constraints and Language Processing | 2006 | 6 |
 | [CustomNLP4U](https://atlas-science.github.io/NLP-Workshops_atlas/customnlp4u/) | Workshop on Customizable NLP | 2026 | 17 |
 | [CVSC](https://atlas-science.github.io/NLP-Workshops_atlas/cvsc/) | Workshop on Continuous Vector Space Models and their Compositionality | 2013, 2015 | 21 |
@@ -68,6 +68,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [KnowledgeNLP](https://atlas-science.github.io/NLP-Workshops_atlas/knowledgenlp/) | Workshop on Knowledge Augmented Methods for NLP | 2024 | 7 |
 | [KnowLLM (KnowFM)](https://atlas-science.github.io/NLP-Workshops_atlas/knowllm/) | Workshop on Towards Knowledgeable Language Models (Foundation Models) | 2024-2026 | 42 |
 | [KRAQ](https://atlas-science.github.io/NLP-Workshops_atlas/kraq/) | Workshop on Knowledge and Reasoning for Answering Questions | 2009 | 5 |
+| [LaCATODA](https://atlas-science.github.io/NLP-Workshops_atlas/lacatoda/) | Workshop on Linguistic and Cognitive Approaches to Dialog Agents | 2026 | 13 |
 | [LaTeCH](https://atlas-science.github.io/NLP-Workshops_atlas/latech/) | Workshop on Language Technology for Cultural Heritage, Social Sciences, and Humanities | 2007, 2011, 2013, 2015-2017 | 94 |
 | [LAW](https://atlas-science.github.io/NLP-Workshops_atlas/lingannot/) | Linguistic Annotation Workshop | 2007, 2009-2013, 2016, 2019, 2023, 2025-2026 | 308 |
 | [LChange](https://atlas-science.github.io/NLP-Workshops_atlas/lchange/) | International Workshop on Computational Approaches to Historical Language Change | 2019, 2021-2022, 2024 | 83 |
