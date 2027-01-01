@@ -15,19 +15,21 @@ The list of the workshops is in [WORKSHOPS.md](WORKSHOPS.md). Workshops that wer
 
 ## What is inside
 
-The editions held together with ACL and EMNLP (1993-2026), two held with AAAI (2021, 2026), and those held with IJCAI (2001-2024): papers, invited talks and organizers.
+The editions held together with ACL and EMNLP (1993-2026), two held with AAAI (2021, 2026), those held with IJCAI (2001-2024), and those of SIGDIAL,
+IWSLT and SLPAT held with INTERSPEECH (2004-2019): papers, invited talks and organizers.
 The invited talks are those with a printed abstract; for the editions held with EMNLP since 2018 also those named on the first pages of the book.
 
 ## Where the data come from
 
 - [ACL Anthology](https://aclanthology.org/), the open library of the Association for Computational Linguistics
   ([its data](https://github.com/acl-org/acl-anthology), read 2026-12-23 and 2027-01-01).
+- [ISCA Archive](https://www.isca-archive.org/), the library of the International Speech Communication Association: SLPAT 2016 (read 2027-01-01).
 - [dblp](https://dblp.org/), the computer science bibliography (dumps of 2026-12-22 and 2026-12-28, licence CC0). It gives every author an id of
   their own, so two people with the same name stay two circles.
 
 ## What is missing
 
-- The editions held with other conferences than ACL, EMNLP, AAAI and IJCAI.
+- The editions held with other conferences than ACL, EMNLP, AAAI, IJCAI and INTERSPEECH.
 - The organizers of some old editions (the page of the workshop says which years).
 - Some names fit no single person in dblp and are written as printed.
 

@@ -5,7 +5,7 @@ edition,year,kind,title,people,session,track,programme
 1,2011,paper,Trap Hunting: Finding Personal Data Management Issues in Next Generation AAC Devices,Joseph Reddington; Lizzie Coles-Kemp,,,slpat2011.txt
 1,2011,paper,Asynchronous fixed-grid scanning with dynamic codes,Russ Beckley; Brian Roark,,,slpat2011.txt
 1,2011,paper,Improving the Accessibility of Line Graphs in Multimodal Documents,Charles F. Greenbacker; Peng Wu; Sandra Carberry; Kathleen F. McCoy; Stephanie Elzer; David D. McDonald; Daniel Chester; Seniz Demir,,,slpat2011.txt
-1,2011,paper,Indian Language Screen Readers and Syllable Based Festival Text-to-Speech Synthesis System,Anila Susan Kurian; Badri Narayan; Nagarajan Madasamy; Ashwin Bellur; Raghava Krishnan; Kasthuri G.; Vinodh M. Vishwanath; Kishore Prahallad; Hema A. Murthy,,,slpat2011.txt
+1,2011,paper,Indian Language Screen Readers and Syllable Based Festival Text-to-Speech Synthesis System,Anila Susan Kurian; Badri Narayan; Nagarajan Madasamy; Ashwin Bellur; Raghava Krishnan; Kasthuri G.; Vinodh M. Vishwanath; Kishore Prahallad; Hema A Murthy,,,slpat2011.txt
 1,2011,paper,READ–IT: Assessing Readability of Italian Texts with a View to Text Simplification,Felice Dell’Orletta; Simonetta Montemagni; Giulia Venturi,,,slpat2011.txt
 1,2011,paper,Source Language Categorization for improving a Speech into Sign Language Translation System,Verónica López-Ludeña; Rubén San-Segundo; Syaheerah Lufti; Juan Manuel Lucas-Cuesta; Julián David Echevarry; Beatriz Martínez-González,,,slpat2011.txt
 1,2011,paper,What does it mean to communicate (not) emotionally?,Jan-Oliver Wülfing; Lisa Hoffmann,,,slpat2011.txt
@@ -16,23 +16,90 @@ edition,year,kind,title,people,session,track,programme
 1,2011,paper,Towards an on-demand Simple Portuguese Wikipedia,Arnaldo Candido Jr; Ann Copestake; Lucia Specia; Sandra Maria Aluísio,,,slpat2011.txt
 1,2011,session,Organizers,,,,slpat2011.txt
 1,2011,talk,Organizing committee,Norman Alm (organizer),Organizers,,slpat2011.txt
-2,2014,paper,Standing on the shoulders of giants: attacking the meta-problems of technical AAC research,Joseph Reddington,,,slpat2014.txt
-2,2014,paper,Graphical Modification of Text. An Approach To Dyslexic Users,Tereza Pařilová,,,slpat2014.txt
-2,2014,paper,Dialogue Strategy Learning in Healthcare: A Systematic Approach for Learning Dialogue Models from Data,Hamidreza Chinaei; Brahim Chaib-draa,,,slpat2014.txt
-2,2014,paper,Speech recognition in Alzheimer’s disease with personal assistive robots,Frank Rudzicz; Rosalie Wang; Momotaz Begum; Alex Mihailidis,,,slpat2014.txt
-2,2014,paper,Individuality-preserving Voice Conversion for Articulation Disorders Using Dictionary Selective Non-negative Matrix Factorization,Ryo Aihara; Tetsuya Takiguchi; Yasuo Ariki,,,slpat2014.txt
-2,2014,paper,"Preliminary Test of a Real-Time, Interactive Silent Speech Interface Based on Electromagnetic Articulograph",Jun Wang; Ashok Samal; Jordan Green,,,slpat2014.txt
-2,2014,session,Organizers,,,,slpat2014.txt
-2,2014,talk,Organizing committee,Jan Alexandersson (organizer); Dimitra Anastasiou (organizer); Cui Jian (organizer); Ani Nenkova (organizer); Rupal Patel (organizer); Frank Rudzicz (organizer); Annalu Waller (organizer); Desislava Zhekova (organizer),Organizers,,slpat2014.txt
-3,2022,paper,Design principles of an open-source language modeling microservice package for AAC text-entry applications,Brian Roark; Alexander Gutkin,,,slpat2022.txt
-3,2022,paper,ColorCode: A Bayesian Approach to Augmentative and Alternative Communication with Two Buttons,Matthew Daly,,,slpat2022.txt
-3,2022,paper,A glimpse of assistive technology in daily life,Preethi Vaidyanathan; Angela Wislon; Doug Sawyer; Amy Diego; Augustine Webster; Katerina Fassov; James Brinton; Jenn Rubenstein,,,slpat2022.txt
-3,2022,paper,A comparison study on patient-psychologist voice diarization,Rachid Riad; Hadrien Titeux; Laurie Lemoine; Justine Montillot; Agnes Sliwinski; Jennifer Bagnou; Xuan Cao; Anne-Catherine Bachoud-Levi; Emmanuel Dupoux,,,slpat2022.txt
-3,2022,paper,Producing Standard German Subtitles for Swiss German TV Content,Johanna Gerlach; Jonathan Mutal; Pierrette Bouillon,,,slpat2022.txt
-3,2022,paper,Investigating the Medical Coverage of a Translation System into Pictographs for Patients with an Intellectual Disability,Magali Norré; Vincent Vandeghinste; Thomas François; Pierrette Bouillon,,,slpat2022.txt
-3,2022,paper,On the Ethical Considerations of Text Simplification,Sian Gooding,,,slpat2022.txt
-3,2022,paper,Applying the Stereotype Content Model to assess disability bias in popular pre-trained NLP models underlying AI-based assistive technologies,Brienna Herold; James Waller; Raja Kushalnagar,,,slpat2022.txt
-3,2022,paper,CueBot: Cue-Controlled Response Generation for Assistive Interaction Usages,Shachi H. Kumar; Hsuan Su; Ramesh Manuvinakurike; Max Pinaroc; Sai Prasad; Saurav Sahay; Lama Nachman,,,slpat2022.txt
-3,2022,paper,Challenges in assistive technology development for an endangered language: an Irish (Gaelic) perspective,Ailbhe Ni Chasaide; Emily Barnes; Neasa Ní Chiaráin; Ronan McGuirk; Oisín Morrin; Muireann Nic Corcráin; Julia Cummins,,,slpat2022.txt
-3,2022,session,Organizers,,,,slpat2022.txt
-3,2022,talk,Organizing committee,Sarah Ebling (organizer); Emily Prud’hommeaux (organizer); Preethi Vaidyanathan (organizer),Organizers,,slpat2022.txt
+2,2013,paper,SLPAT in practice: lessons from translational research,Mark Hawley,,,slpat2013.txt
+2,2013,paper,Individuality-Preserving Voice Conversion for Articulation Disorders Using Locality-Constrained NMF,Ryo Aihara; Tetsuya Takiguchi; Yasuo Ariki,,,slpat2013.txt
+2,2013,paper,Analyzing the Performance of Automatic Speech Recognition for Ageing Voice: Does it Correlate with Dependency Level?,Frédéric Aman; Michel Vacher; Solange Rossato; François Portet,,,slpat2013.txt
+2,2013,paper,Visual Subtitles for Internet Videos,Chitralekha Bhat; Imran Ahmed; Vikram Saxena; Sunil Kumar Kopparapu,,,slpat2013.txt
+2,2013,paper,Comparing and combining classifiers for self-taught vocal interfaces,Lize Broekx; Katrien Dreesen; Jort Florent Gemmeke; Hugo Van hamme,,,slpat2013.txt
+2,2013,paper,homeService: Voice-enabled assistive technology in the home using cloud-based automatic speech recognition,Heidi Christensen; Iñigo Casanueva; Stuart Cunningham; Phil Green; Thomas Hain,,,slpat2013.txt
+2,2013,paper,Automating speech reception threshold measurements using automatic speech recognition,Hanne Deprez; Emre Yilmaz; Stefan Lievens; Hugo Van hamme,,,slpat2013.txt
+2,2013,paper,Improving Continuous Sign Language Recognition: Speech Recognition Techniques and System Design,Jens Forster; Oscar Koller; Christian Oberdörfer; Yannick Gweth; Hermann Ney,,,slpat2013.txt
+2,2013,paper,Automatic speech recognition in the diagnosis of primary progressive aphasia,Kathleen Fraser; Frank Rudzicz; Naida Graham; Elizabeth Rochon,,,slpat2013.txt
+2,2013,paper,Automatic Speech Recognition: A Shifted Role in Early Speech Intervention?,Foad Hamidi; Melanie Baljko,,,slpat2013.txt
+2,2013,paper,Making Speech-Based Assistive Technology Work for a Real User,William Li; Don Fredette; Alexander Burnham; Bob Lamoureux; Marva Serotkin; Seth Teller,,,slpat2013.txt
+2,2013,paper,Probabilistic Dialogue Modeling for Speech-Enabled Assistive Technology,William Li; Jim Glass; Nicholas Roy; Seth Teller,,,slpat2013.txt
+2,2013,paper,A Self Learning Vocal Interface for Speech-impaired Users,Bart Ons; Netsanet Tessema; Janneke van de Loo; Jort Florent Gemmeke; Guy De Pauw; Walter Daelemans; Hugo Van hamme,,,slpat2013.txt
+2,2013,paper,The dramatic piece reader for the blind and visually impaired,Milan Rusko; Marian Trnka; Sakhia Darjaa; Juraj Hamar,,,slpat2013.txt
+2,2013,paper,Sub-lexical Dialogue Act Classification in a Spoken Dialogue System Support for the Elderly with Cognitive Disabilities,Ken Sadohara; Hiroaki Kojima; Takuya Narita; Misato Nihei; Minoru Kamata; Shinichi Onaka; Yoshihiro Fujita; Takenobu Inoue,,,slpat2013.txt
+2,2013,paper,Experimental Evaluation of Speech Recognition Technologies for Voice-based Home Automation Control in a Smart Home,Michel Vacher; Benjamin Lecouteux; Dan Istrate; Thierry Joubert; François Portet; Mohamed Sehili; Pedro Chahuara,,,slpat2013.txt
+2,2013,paper,Towards Personalised Synthesised Voices for Individuals with Vocal Disabilities: Voice Banking and Reconstruction,Christophe Veaux; Junichi Yamagishi; Simon King,,,slpat2013.txt
+2,2013,paper,Automatic Monitoring of Activities of Daily Living based on Real-life Acoustic Sensor Data: a preliminary study,Lode Vuegen; Bert Van Den Broeck; Peter Karsmakers; Hugo Van hamme; Bart Vanrumste,,,slpat2013.txt
+2,2013,paper,Word Recognition from Continuous Articulatory Movement Time-series Data using Symbolic Representations,Jun Wang; Arvind Balasubramanian; Luis Mojica de la Vega; Jordan R. Green; Ashok Samal; Balakrishnan Prabhakaran,,,slpat2013.txt
+2,2013,paper,Robust Feature Extraction to Utterance Fluctuation of Articulation Disorders Based on Random Projection,Toshiya Yoshioka; Tetsuya Takiguchi; Yasuo Ariki,,,slpat2013.txt
+2,2013,session,Organizers,,,,slpat2013.txt
+2,2013,talk,Organizing committee,Jan Alexandersson (organizer); Peter Ljunglöf (organizer); Kathleen F. McCoy (organizer); François Portet (organizer); Brian Roark (organizer); Frank Rudzicz (organizer); Michel Vacher (organizer),Organizers,,slpat2013.txt
+3,2014,paper,Standing on the shoulders of giants: attacking the meta-problems of technical AAC research,Joseph Reddington,,,slpat2014.txt
+3,2014,paper,Graphical Modification of Text. An Approach To Dyslexic Users,Tereza Pařilová,,,slpat2014.txt
+3,2014,paper,Dialogue Strategy Learning in Healthcare: A Systematic Approach for Learning Dialogue Models from Data,Hamidreza Chinaei; Brahim Chaib-draa,,,slpat2014.txt
+3,2014,paper,Speech recognition in Alzheimer’s disease with personal assistive robots,Frank Rudzicz; Rosalie Wang; Momotaz Begum; Alex Mihailidis,,,slpat2014.txt
+3,2014,paper,Individuality-preserving Voice Conversion for Articulation Disorders Using Dictionary Selective Non-negative Matrix Factorization,Ryo Aihara; Tetsuya Takiguchi; Yasuo Ariki,,,slpat2014.txt
+3,2014,paper,"Preliminary Test of a Real-Time, Interactive Silent Speech Interface Based on Electromagnetic Articulograph",Jun Wang; Ashok Samal; Jordan R. Green,,,slpat2014.txt
+3,2014,session,Organizers,,,,slpat2014.txt
+3,2014,talk,Organizing committee,Jan Alexandersson (organizer); Dimitra Anastasiou (organizer); Cui Jian (organizer); Ani Nenkova (organizer); Rupal Patel (organizer); Frank Rudzicz (organizer); Annalu Waller (organizer); Desislava Zhekova (organizer),Organizers,,slpat2014.txt
+4,2015,paper,"Talking Heads, Signing Avatars and Social Robots",Jonas Beskow,,,slpat2015.txt
+4,2015,paper,Bridging the gap between sign language machine translation and sign language animation using sequence classification,Sarah Ebling; Matt Huenerfauth,,,slpat2015.txt
+4,2015,paper,Synthesizing the finger alphabet of Swiss German Sign Language and evaluating the comprehensibility of the resulting animations,Sarah Ebling; Rosalee Wolfe; Jerry Schnepp; Souad Baowidan; John McDonald; Robyn Moncrief; Sandra Sidler-Miserez; Katja Tissi,,,slpat2015.txt
+4,2015,paper,Contour-based Hand Pose Recognition for Sign Language Recognition,Mika Hatano; Shinji Sako; Tadashi Kitamura,,,slpat2015.txt
+4,2015,paper,Synthesizing and Evaluating Animations of American Sign Language Verbs Modeled from Motion-Capture Data,Matt Huenerfauth; Pengfei Lu; Hernisa Kacorri,,,slpat2015.txt
+4,2015,paper,Evaluating a Dynamic Time Warping Based Scoring Algorithm for Facial Expressions in ASL Animations,Hernisa Kacorri; Matt Huenerfauth,,,slpat2015.txt
+4,2015,paper,Qualitative investigation of the display of speech recognition results for communication with deaf people,Agnès Piquard-Kipffer; Odile Mella; Jérémy Miranda; Denis Jouvet; Luiza Orosanu,,,slpat2015.txt
+4,2015,paper,Predicting disordered speech comprehensibility from Goodness of Pronunciation scores,Lionel Fontan; Thomas Pellegrini; Julia Olcoz; Alberto Abad,,,slpat2015.txt
+4,2015,paper,Recognizing Dysarthric Speech due to Amyotrophic Lateral Sclerosis with Across-Speaker Articulatory Normalization,Seongjun Hahm; Daragh Heitzman; Jun Wang,,,slpat2015.txt
+4,2015,paper,Vowel Enhancement in Early Stage Spanish Esophageal Speech Using Natural Glottal Flow Pulse and Vocal Tract Frequency Warping,Rizwan Ishaq; Dhanananjaya Gowda; Paavo Alku; Begonya Garcia Zapirain,,,slpat2015.txt
+4,2015,paper,Automatic dysfluency detection in dysarthric speech using deep belief networks,Stacey Oue; Ricard Marxer; Frank Rudzicz,,,slpat2015.txt
+4,2015,paper,Model adaptation and adaptive training for the recognition of dysarthric speech,Siddharth Sehgal; Stuart Cunningham,,,slpat2015.txt
+4,2015,paper,Pronunciation Adaptation For Disordered Speech Recognition Using State-Specific Vectors of Phone-Cluster Adaptive Training,R Sriranjani; S. Umesh; M. Ramasubba Reddy,,,slpat2015.txt
+4,2015,paper,"Determining an Optimal Set of Flesh Points on Tongue, Lips, and Jaw for Continuous Silent Speech Recognition",Jun Wang; Seongjun Hahm; Ted Mau,,,slpat2015.txt
+4,2015,paper,Analysis of Dysarthric Speech using Distinctive Feature Recognition,Ka Ho Wong; Yu Ting Yeung; Patrick C. M. Wong; Gina-Anne Levow; Helen Meng,,,slpat2015.txt
+4,2015,paper,Generating acceptable Arabic Core Vocabularies and Symbols for AAC users,E.A. Draffan; Mike Wald; Nawar Halabi; Ouadie Sabia; Wajdi Zaghouani; Amatullah Kadous; Amal Idris; Nadine Zeinoun; David Banes; Dana Lawand,,,slpat2015.txt
+4,2015,paper,Remote Speech Technology for Speech Professionals - the CloudCAST initiative,Phil Green; Ricard Marxer; Stuart Cunningham; Heidi Christensen; Frank Rudzicz; Maria Yancheva; André Coy; Massimuliano Malavasi; Lorenzo Desideri,,,slpat2015.txt
+4,2015,paper,Speech and language technologies for the automatic monitoring and training of cognitive functions,Anna Pompili; Cristiana Amorim; Alberto Abad; Isabel Trancoso,,,slpat2015.txt
+4,2015,paper,Extending a Dutch Text-to-Pictograph Converter to English and Spanish,Leen Sevens; Vincent Vandeghinste; Ineke Schuurman; Frank Van Eynde,,,slpat2015.txt
+4,2015,paper,Individuality-Preserving Spectrum Modification for Articulation Disorders Using Phone Selective Synthesis,Reina Ueda; Ryo Aihara; Tetsuya Takiguchi; Yasuo Ariki,,,slpat2015.txt
+4,2015,paper,Recognition of Distress Calls in Distant Speech Setting: a Preliminary Experiment in a Smart Home,Michel Vacher; Benjamin Lecouteux; Frédéric Aman; Solange Rossato; François Portet,,,slpat2015.txt
+4,2015,paper,A Comparison of Manual and Automatic Voice Repair for Individual with Vocal Disabilities,Christophe Veaux; Junichi Yamagishi; Simon King,,,slpat2015.txt
+4,2015,paper,Using linguistic features longitudinally to predict clinical scores for Alzheimer’s disease and related dementias,Maria Yancheva; Kathleen Fraser; Frank Rudzicz,,,slpat2015.txt
+4,2015,paper,From European Portuguese to Portuguese Sign Language,Inês Almeida; Luísa Coheur; Sara Candeias,,,slpat2015.txt
+4,2015,session,Organizers,,,,slpat2015.txt
+4,2015,talk,Organizing committee,Jan Alexandersson (organizer); Ercan Altinsoy (organizer); Heidi Christensen (organizer); Peter Ljunglöf (organizer); François Portet (organizer); Frank Rudzicz (organizer),Organizers,,slpat2015.txt
+5,2016,paper,Tag Thunder: Web Page Skimming in Non Visual Environment Using Concurrent Speech,Jean-Marc Lecarpentier; Elena Manishina; Fabrice Maurel Stéphane Ferrari; Emmanuel Giguet; Gael Dias; Maxence Busson,,,slpat2016.txt
+5,2016,paper,Navigating the Spoken Wikipedia,Marcel Rohde; Timo Baumann,,,slpat2016.txt
+5,2016,paper,Selecting Exemplar Recordings of American Sign Language Non-Manual Expressions for Animation Synthesis Based on Manual Sign Timing,Hernisa Kacorri; Matt Huenerfauth,,,slpat2016.txt
+5,2016,paper,Effect of Speech Recognition Errors on Text Understandability for People who are Deaf or Hard of Hearing,Sushant Kafle; Matt Huenerfauth,,,slpat2016.txt
+5,2016,paper,Towards graceful turn management in human-agent interaction for people with cognitive impairments,Ramin Yaghoubzadeh; Stefan Kopp,,,slpat2016.txt
+5,2016,paper,Simple and robust audio-based detection of biomarkers for Alzheimer's disease,Sabah Al-Hameed; Mohammed Benaissa; Heidi Christensen,,,slpat2016.txt
+5,2016,paper,Discriminating the Infant Cry Sounds Due to Pain vs. Discomfort Towards Assisted Clinical Diagnosis,Vinay Kumar Mittal,,,slpat2016.txt
+5,2016,paper,Improvement of Continuous Dysarthric Speech Quality,Anusha Prakash; M. Ramasubba Reddy; Hema A Murthy,,,slpat2016.txt
+5,2016,paper,PAoS Markers: Trajectory Analysis of Selective Phonological Posteriors for Assessment of Progressive Apraxia of Speech,Afsaneh Asaei; Milos Cernak; Marina Laganaro,,,slpat2016.txt
+5,2016,paper,The Effect of Semantic Difference on Non-expert Judgments of Simplified Sentences,Sven Anderson; S. Rebecca Thomas; Ki Won Kwon; Wayne Zhang,,,slpat2016.txt
+5,2016,paper,An ASR-Based Interactive Game for Speech Therapy,Mario Ganzeboom; Emre Yilmaz; Catia Cucchiarini; Helmer Strik,,,slpat2016.txt
+5,2016,paper,An Impulse Sequence Representation of the Excitation Source Characteristics of Nonverbal Speech Sounds,Vinay Kumar Mittal; B. Yegnanarayana,,,slpat2016.txt
+5,2016,paper,Dysarthric Speech Modification Using Parallel Utterance Based on Non-negative Temporal Decomposition,Ryo Aihara; Tetsuya Takiguchi; Yasuo Ariki,,,slpat2016.txt
+5,2016,paper,Recognizing Whispered Speech Produced by an Individual with Surgically Reconstructed Larynx Using Articulatory Movement Data,Beiming Cao; Myungjong Kim; Ted Mau; Jun Wang,,,slpat2016.txt
+5,2016,demo,"flexdiam - flexible dialogue management for problem-aware, incremental spoken interaction for all user groups (Demo paper)",Ramin Yaghoubzadeh; Stefan Kopp,,,slpat2016.txt
+5,2016,paper,Predicting Intelligible Speaking Rate in Individuals with Amyotrophic Lateral Sclerosis from a Small Number of Speech Acoustic and Articulatory Samples,Jun Wang; Prasanna V. Kothalkar; Myungjong Kim; Yana Yunusova; Thomas F. Campbell; Daragh Heitzman; Jordan R. Green,,,slpat2016.txt
+5,2016,paper,Combining word prediction and r-ary Huffman coding for text entry,Seung Wook Kim; Frank Rudzicz,,,slpat2016.txt
+5,2016,session,Organizers,,,,slpat2016.txt
+5,2016,talk,Organizing committee,Heidi Christensen (organizer); François Portet (organizer); Thomas Quatieri (organizer); Frank Rudzicz (organizer); Keith Vertanen (organizer),Organizers,,slpat2016.txt
+6,2022,paper,Design principles of an open-source language modeling microservice package for AAC text-entry applications,Brian Roark; Alexander Gutkin,,,slpat2022.txt
+6,2022,paper,ColorCode: A Bayesian Approach to Augmentative and Alternative Communication with Two Buttons,Matthew Daly,,,slpat2022.txt
+6,2022,paper,A glimpse of assistive technology in daily life,Preethi Vaidyanathan; Angela Wislon; Doug Sawyer; Amy Diego; Augustine Webster; Katerina Fassov; James Brinton; Jenn Rubenstein,,,slpat2022.txt
+6,2022,paper,A comparison study on patient-psychologist voice diarization,Rachid Riad; Hadrien Titeux; Laurie Lemoine; Justine Montillot; Agnes Sliwinski; Jennifer Bagnou; Xuan Cao; Anne-Catherine Bachoud-Levi; Emmanuel Dupoux,,,slpat2022.txt
+6,2022,paper,Producing Standard German Subtitles for Swiss German TV Content,Johanna Gerlach; Jonathan Mutal; Pierrette Bouillon,,,slpat2022.txt
+6,2022,paper,Investigating the Medical Coverage of a Translation System into Pictographs for Patients with an Intellectual Disability,Magali Norré; Vincent Vandeghinste; Thomas François; Pierrette Bouillon,,,slpat2022.txt
+6,2022,paper,On the Ethical Considerations of Text Simplification,Sian Gooding,,,slpat2022.txt
+6,2022,paper,Applying the Stereotype Content Model to assess disability bias in popular pre-trained NLP models underlying AI-based assistive technologies,Brienna Herold; James Waller; Raja Kushalnagar,,,slpat2022.txt
+6,2022,paper,CueBot: Cue-Controlled Response Generation for Assistive Interaction Usages,Shachi H. Kumar; Hsuan Su; Ramesh Manuvinakurike; Max Pinaroc; Sai Prasad; Saurav Sahay; Lama Nachman,,,slpat2022.txt
+6,2022,paper,Challenges in assistive technology development for an endangered language: an Irish (Gaelic) perspective,Ailbhe Ni Chasaide; Emily Barnes; Neasa Ní Chiaráin; Ronan McGuirk; Oisín Morrin; Muireann Nic Corcráin; Julia Cummins,,,slpat2022.txt
+6,2022,session,Organizers,,,,slpat2022.txt
+6,2022,talk,Organizing committee,Sarah Ebling (organizer); Emily Prud’hommeaux (organizer); Preethi Vaidyanathan (organizer),Organizers,,slpat2022.txt

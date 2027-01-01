@@ -69,7 +69,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [IRAL](https://atlas-science.github.io/NLP-Workshops_atlas/iral/) | International Workshop on Information Retrieval with Asian Languages | 2003 | 22 |
 | [IWP](https://atlas-science.github.io/NLP-Workshops_atlas/iwp/) | International Workshop on Paraphrasing | 2003 | 13 |
 | [IWPT](https://atlas-science.github.io/NLP-Workshops_atlas/iwpt/) | International Conference on Parsing Technologies | 2005, 2007, 2020-2021 | 99 |
-| [IWSLT](https://atlas-science.github.io/NLP-Workshops_atlas/iwslt/) | International Conference on Spoken Language Translation | 2008, 2018, 2020-2026 | 326 |
+| [IWSLT](https://atlas-science.github.io/NLP-Workshops_atlas/iwslt/) | International Conference on Spoken Language Translation | 2004, 2008, 2018, 2020-2026 | 349 |
 | [KaLLM](https://atlas-science.github.io/NLP-Workshops_atlas/kallm/) | Workshop on Knowledge Graphs and Large Language Models | 2024 | 13 |
 | [KnowledgeNLP](https://atlas-science.github.io/NLP-Workshops_atlas/knowledgenlp/) | Workshop on Knowledge Augmented Methods for NLP | 2024 | 7 |
 | [KnowLLM (KnowFM)](https://atlas-science.github.io/NLP-Workshops_atlas/knowllm/) | Workshop on Towards Knowledgeable Language Models (Foundation Models) | 2024-2026 | 42 |
@@ -133,13 +133,13 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [Semitic Languages](https://atlas-science.github.io/NLP-Workshops_atlas/semitic/) | Workshop on Computational Approaches to Semitic Languages | 1998, 2002, 2005, 2007 | 50 |
 | [SETQA-NLP](https://atlas-science.github.io/NLP-Workshops_atlas/setqanlp/) | Workshop on Software Engineering, Testing, and Quality Assurance for Natural Language Processing | 2008 | 12 |
 | [SICon](https://atlas-science.github.io/NLP-Workshops_atlas/sicon/) | Workshop on Social Influence in Conversations | 2023-2025 | 30 |
-| [SIGDIAL](https://atlas-science.github.io/NLP-Workshops_atlas/sigdial/) | Annual Meeting of the Special Interest Group on Discourse and Dialogue | 2000, 2002-2003, 2006, 2008, 2011 | 171 |
+| [SIGDIAL](https://atlas-science.github.io/NLP-Workshops_atlas/sigdial/) | Annual Meeting of the Special Interest Group on Discourse and Dialogue | 2000, 2002-2003, 2005-2011, 2013, 2015-2017, 2019 | 631 |
 | [SIGHAN (Chinese Language Processing)](https://atlas-science.github.io/NLP-Workshops_atlas/sighan/) | SIGHAN Workshop on Chinese Language Processing | 2000, 2003-2004, 2006, 2015, 2024 | 163 |
 | [SIGMORPHON (SIGPHON)](https://atlas-science.github.io/NLP-Workshops_atlas/sigmorphon/) | SIGMORPHON Workshop on Computational Research in Phonetics, Phonology, and Morphology | 1994, 1997-1998, 2002, 2004, 2007-2008, 2010, 2014, 2016, 2018-2021, 2023 | 234 |
 | [SIGTURK](https://atlas-science.github.io/NLP-Workshops_atlas/sigturk/) | Workshop on Natural Language Processing for Turkic Languages | 2024 | 9 |
 | [SIGTYP](https://atlas-science.github.io/NLP-Workshops_atlas/sigtyp/) | Workshop on Computational Typology and Multilingual NLP | 2019-2020, 2025 | 21 |
 | [Slavic NLP (BSNLP)](https://atlas-science.github.io/NLP-Workshops_atlas/bsnlp/) | Workshop on Slavic Natural Language Processing (Balto-Slavic Natural Language Processing) | 2007, 2013, 2019, 2025 | 73 |
-| [SLPAT](https://atlas-science.github.io/NLP-Workshops_atlas/slpat/) | Workshop on Speech and Language Processing for Assistive Technologies | 2011, 2014, 2022 | 31 |
+| [SLPAT](https://atlas-science.github.io/NLP-Workshops_atlas/slpat/) | Workshop on Speech and Language Processing for Assistive Technologies | 2011, 2013-2016, 2022 | 92 |
 | [SMM4H](https://atlas-science.github.io/NLP-Workshops_atlas/smm4h/) | Social Media Mining for Health Workshop | 2018-2019, 2024, 2026 | 138 |
 | [SocialNLP](https://atlas-science.github.io/NLP-Workshops_atlas/socialnlp/) | International Workshop on Natural Language Processing for Social Media | 2016, 2018, 2020 | 34 |
 | [SpLU-RoboNLP](https://atlas-science.github.io/NLP-Workshops_atlas/robonlp/) | Workshop on Spatial Language Understanding and Grounded Communication for Robotics (Language Grounding for Robotics) | 2017, 2020-2021, 2023-2024 | 32 |
