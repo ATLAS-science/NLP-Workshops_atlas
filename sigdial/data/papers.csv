@@ -9,7 +9,7 @@ edition,year,kind,title,people,session,track,programme
 1,2000,paper,Using decision trees to select the grammatical relation of a noun phrase,Simon Corston-Oliver,,,sigdial2000.txt
 1,2000,paper,A Common Theory of Information Fusion from Multiple Text Sources Step One: Cross-Document Structure,Dragomir Radev,,,sigdial2000.txt
 1,2000,paper,Social Goals in Conversational Cooperation,Guido Boella; Rossana Damiano; Leonardo Lesmo,,,sigdial2000.txt
-1,2000,paper,Dynamic User Level and Utility Measurement for Adaptive Dialog in a Help-Desk System,Preetam Maloor; Joyce Y. Chai,,,sigdial2000.txt
+1,2000,paper,Dynamic User Level and Utility Measurement for Adaptive Dialog in a Help-Desk System,Preetam Maloor; Joyce Chai,,,sigdial2000.txt
 1,2000,paper,Dialogue Management in the Agreement Negotiation Process: A Model that Involves Natural Reasoning,Mare Koit; Haldur Oim,,,sigdial2000.txt
 1,2000,paper,Document Transformations and Information States,Staffan Larsson; Annie Zaenen,,,sigdial2000.txt
 1,2000,paper,Dialogue and Domain Knowledge Management in Dialogue Systems,Annika Flycht-Eriksson; Arne Jönsson,,,sigdial2000.txt
@@ -21,12 +21,12 @@ edition,year,kind,title,people,session,track,programme
 1,2000,talk,Organizing committee,Laila Dybkjær (organizer); Kôiti Hasida (organizer); David Traum (organizer),Organizers,,sigdial2000.txt
 2,2002,paper,Synchronization in an Asynchronous Agent-based architecture for Dialogue Systems,Nate Blaylock; James Allen; George Ferguson,,,sigdial2002.txt
 2,2002,paper,"The Prosodic Transcription of a Corpus of Hong Kong English - Collection Criteria,Transcription System and Preliminary Findings",Shiao Ying; Sharon Chu,,,sigdial2002.txt
-2,2002,paper,Non-Sentential Utterances in Dialogue: A: Corpus-Based Study,Raquel Fernandez; Jonathan Ginzburg,,,sigdial2002.txt
+2,2002,paper,Non-Sentential Utterances in Dialogue: A: Corpus-Based Study,Raquel Fernández; Jonathan Ginzburg,,,sigdial2002.txt
 2,2002,paper,A Semantic Account of Adverbials as Discourse Connectives,Kate Forbes-Riley; Bonnie Webber,,,sigdial2002.txt
 2,2002,paper,MUP - The UIC Standoff Markup Tool,Michael Glass; Barbara Di Eugenio,,,sigdial2002.txt
 2,2002,paper,An Experiment to evaluate the effectiveness of cross-media cues in computer media,Nancy Green,,,sigdial2002.txt
 2,2002,paper,Annotating the Semantic Consistency of Speech Recognition Hypotheses,Iryna Gurevych; Robert Porzel; Michael Strube,,,sigdial2002.txt
-2,2002,paper,DialogueView - An Annotation Tool for Dialogue,Peter A. Heeman; Fan Yang; Susan E. Strayer,,,sigdial2002.txt
+2,2002,paper,DialogueView - An Annotation Tool for Dialogue,Peter Heeman; Fan Yang; Susan E. Strayer,,,sigdial2002.txt
 2,2002,paper,A Flexible Framework for Developing Mixed-Initiative Dialog Systems,Judith Hochberg; Nanda Kambhatla; Salim Roukos,,,sigdial2002.txt
 2,2002,paper,Adaptive Dialogue Systems - Interaction with Interact,Kristiina Jokinen; Antti Kerminen; Tommi Lagus; Jukka Kuusisto; Graham Wilcock; Markku Turunen; Jaakko Hakulinen; Krista Jauhiainen,,,sigdial2002.txt
 2,2002,paper,Discourse Processing for Explanatory Essays in Tutorial Applications,Pamela W. Jordan; Kurt VanLehn,,,sigdial2002.txt
@@ -50,7 +50,7 @@ edition,year,kind,title,people,session,track,programme
 2,2002,talk,Organizing committee,Kristiina Jokinen (organizer); Susan McRoy (organizer),Organizers,,sigdial2002.txt
 3,2003,paper,Understanding Information Graphics: A Discourse-Level Problem,Sandra Carberry; Stephanie Elzer; Nancy Green; Kathleen McCoy; Daniel Chester,,,sigdial2003.txt
 3,2003,paper,Annotating Opinions in the World Press,Theresa Wilson; Janyce Wiebe,,,sigdial2003.txt
-3,2003,paper,Answering Clarification Questions,Matthew Purver; Pat Healey; James King; Jonathan Ginzburg; Greg J. Mills,,,sigdial2003.txt
+3,2003,paper,Answering Clarification Questions,Matthew Purver; Patrick G.T. Healey; James King; Jonathan Ginzburg; Greg J. Mills,,,sigdial2003.txt
 3,2003,paper,An Information-theoretic Approach for Argument Interpretation,Sarah George; Ingrid Zukerman,,,sigdial2003.txt
 3,2003,paper,Conversational inferences: the hard way and the easy way,Yukiko Kawaguchi,,,sigdial2003.txt
 3,2003,paper,The interpretation of non-sentential utterances in dialogue,David Schlangen; Alex Lascarides,,,sigdial2003.txt
@@ -77,108 +77,586 @@ edition,year,kind,title,people,session,track,programme
 3,2003,paper,Annotating emotion in dialogue,Richard Craggs; Mary McGee Wood,,,sigdial2003.txt
 3,2003,paper,Developing a Typology of Dialogue Acts: Some Boundary Problems,Tiit Hennoste; Mare Koit; Andriela Rääbis; Krista Strandson; Maret Valdisoo; Evely Vutt,,,sigdial2003.txt
 3,2003,session,Organizers,,,,sigdial2003.txt
-3,2003,talk,Organizing committee,Akira Kurematsu (organizer); Alexander I. Rudnicky (organizer); Syun Tutiya (organizer); Laila Dybkjær (organizer); David Traum (organizer),Organizers,,sigdial2003.txt
-4,2006,paper,Adaptive Help for Speech Dialogue Systems Based on Learning and Forgetting of Speech Commands,Alexander Hof; Eli Hagen; Alexander Huber,,,sigdial2006.txt
-4,2006,paper,Multi-Domain Spoken Dialogue System with Extensibility and Robustness against Speech Recognition Errors,Kazunori Komatani; Naoyuki Kanda; Mikio Nakano; Kazuhiro Nakadai; Hiroshi Tsujino; Tetsuya Ogata; Hiroshi G. Okuno,,,sigdial2006.txt
-4,2006,paper,Building Effective Question Answering Characters,Anton Leuski; Ronakkumar Patel; David Traum; Brandon Kennedy,,,sigdial2006.txt
-4,2006,paper,Interactive Question Answering and Constraint Relaxation in Spoken Dialogue Systems,Sebastian Varges; Fuliang Weng; Heather Pon-Barry,,,sigdial2006.txt
-4,2006,paper,Content Recognition in Dialogue,Jonathan Ginzburg,,,sigdial2006.txt
-4,2006,paper,Multidimensional Dialogue Management,Simon Keizer; Harry Bunt,,,sigdial2006.txt
-4,2006,paper,DRT Representation of Degrees of Belief,Yafa Al-Raheb,,,sigdial2006.txt
-4,2006,paper,Resolution of Referents Groupings in Practical Dialogues,Alexandre Denis; Guillaume Pitel; Matthieu Quignard,,,sigdial2006.txt
-4,2006,paper,Tracing Actions Helps in Understanding Interactions,Bernd Ludwig,,,sigdial2006.txt
-4,2006,paper,Semantic and Pragmatic Presupposition in Discourse Representation Theory,Yafa Al-Raheb,,,sigdial2006.txt
-4,2006,paper,Semantic tagging for resolution of indirect anaphora,R. Vieira; E. Bick; J. Coelho; V. Muller; S. Collovini; J. Souza; L. Rino,,,sigdial2006.txt
-4,2006,paper,An annotation scheme for citation function,Simone Teufel; Advaith Siddharthan; Dan Tidhar,,,sigdial2006.txt
-4,2006,paper,An Information State-Based Dialogue Manager for Call for Fire Dialogues,Antonio Roque; David Traum,,,sigdial2006.txt
-4,2006,paper,Automatically Detecting Action Items in Audio Meeting Recordings,William Morgan; Pi-Chuan Chang; Surabhi Gupta; Jason M. Brenier,,,sigdial2006.txt
-4,2006,paper,Empirical Verification of Adjacency Pairs Using Dialogue Segmentation,T. Daniel Midgley; Shelly Harrison; Cara MacNish,,,sigdial2006.txt
-4,2006,paper,Multimodal Dialog Description Language for Rapid System Development,Masahiro Araki; Kenji Tachibana,,,sigdial2006.txt
-4,2006,paper,Classification of Discourse Coherence Relations: An Exploratory Study using Multiple Knowledge Sources,Ben Wellner; James Pustejovsky; Catherine Havasi; Anna Rumshisky; Roser Saurí,,,sigdial2006.txt
-4,2006,paper,Measuring annotator agreement in a complex hierarchical dialogue act annotation scheme,Jeroen Geertzen; Harry Bunt,,,sigdial2006.txt
-4,2006,paper,Balancing Conflicting Factors in Argument Interpretation,Ingrid Zukerman; Michael Niemann; Sarah George,,,sigdial2006.txt
-4,2006,paper,An Analysis of Quantitative Aspects in the Evaluation of Thematic Segmentation Algorithms,Maria Georgescul; Alexander Clark; Susan Armstrong,,,sigdial2006.txt
-4,2006,paper,Discourse and Dialogue Processing in Spoken Intelligent Tutoring Systems,Diane Litman,,,sigdial2006.txt
-4,2006,paper,A computational model of multi-modal grounding for human robot interaction,Shuyin Li; Britta Wrede; Gerhard Sagerer,,,sigdial2006.txt
-4,2006,paper,Relationship between Utterances and “Enthusiasm” in Non-task-oriented Conversational Dialogue,Ryoko Tokuhisa; Ryuta Terashima,,,sigdial2006.txt
-4,2006,session,Organizers,,,,sigdial2006.txt
-4,2006,talk,Organizing committee,Jan Alexandersson (organizer); Alistair Knott (organizer),Organizers,,sigdial2006.txt
-5,2008,paper,Optimizing Endpointing Thresholds using Dialogue Features in a Spoken Dialogue System,Antoine Raux; Maxine Eskenazi,,,sigdial2008.txt
-5,2008,paper,Response-Based Confidence Annotation for Spoken Dialogue Systems,Alexander Gruenstein,,,sigdial2008.txt
-5,2008,paper,Learning N-Best Correction Models from Implicit User Feedback in a Multi-Modal Local Search Application,Dan Bohus; Xiao Li; Patrick Nguyen; Geoffrey Zweig,,,sigdial2008.txt
-5,2008,paper,Agreement and Disputes in Dialogue,Alex Lascarides; Nicholas Asher,,,sigdial2008.txt
-5,2008,paper,Reactive Redundancy and Listener Comprehension in Direction-Giving,Rachel Baker; Alastair Gill; Justine Cassell,,,sigdial2008.txt
-5,2008,paper,Semantic negotiation in dialogue: the mechanisms of alignment,Gregory Mills; Pat Healey,,,sigdial2008.txt
-5,2008,paper,Degrees of Grounding Based on Evidence of Understanding,Antonio Roque; David Traum,,,sigdial2008.txt
-5,2008,paper,Rapidly Deploying Grammar-Based Speech Applications with Active Learning and Back-off Grammars,Tim Paek; Sudeep Gandhe; Max Chickering,,,sigdial2008.txt
-5,2008,paper,Persistent Information State in a Data-Centric Architecture,Sebastian Varges; Giuseppe Riccardi; Silvia Quarteroni,,,sigdial2008.txt
-5,2008,paper,Speaking without knowing what to say... or when to end,Anna Hjalmarsson,,,sigdial2008.txt
-5,2008,paper,Learning Contrastive Connectives in Sentence Realization Ranking,Crystal Nakatsu,,,sigdial2008.txt
-5,2008,paper,What Are Meeting Summaries? An Analysis of Human Extractive Summaries in Meeting Corpus,Fei Liu; Yang Liu,,,sigdial2008.txt
-5,2008,paper,A Simple Method for Resolution of Definite Reference in a Shared Visual Context,Alexander Siebert; David Schlangen,,,sigdial2008.txt
-5,2008,paper,A Framework for Building Conversational Agents Based on a Multi-Expert Model,Mikio Nakano; Kotaro Funakoshi; Yuji Hasegawa; Hiroshi Tsujino,,,sigdial2008.txt
-5,2008,paper,From GEMINI to DiaGen: Improving Development of Speech Dialogues for Embedded Systems,Stefan Hamerich,,,sigdial2008.txt
-5,2008,paper,Quantifying Ellipsis in Dialogue: an index of mutual understanding,Marcus Colman; Arash Eshghi; Pat Healey,,,sigdial2008.txt
-5,2008,paper,Implicit Proposal Filtering in Multi-Party Consensus-Building Conversations,Yasuhiro Katagiri; Yosuke Matsusaka; Yasuharu Den; Mika Enomoto; Masato Ishizaki; Katsuya Takanashi,,,sigdial2008.txt
-5,2008,paper,Optimal Dialog in Consumer-Rating Systems using POMDP Framework,Zhifei Li; Patrick Nguyen; Geoffrey Zweig,,,sigdial2008.txt
-5,2008,paper,Training and Evaluation of the HIS POMDP Dialogue System in Noise,Milica Gašić; Simon Keizer; Francois Mairesse; Jost Schatzmann; Blaise Thomson; Kai Yu; Steve Young,,,sigdial2008.txt
-5,2008,paper,A Frame-Based Probabilistic Framework for Spoken Dialog Management Using Dialog Examples,Kyungduk Kim; Cheongjae Lee; Sangkeun Jung; Gary Geunbae Lee,,,sigdial2008.txt
-5,2008,paper,"Speaking More Like You: Lexical, Acoustic/Prosodic, and Discourse Entrainment in Spoken Dialogue Systems",Julia Hirschberg,,,sigdial2008.txt
-5,2008,paper,Discourse Level Opinion Relations: An Annotation Study,Swapna Somasundaran; Josef Ruppenhofer; Janyce Wiebe,,,sigdial2008.txt
-5,2008,paper,Argumentative Human Computer Dialogue for Automated Persuasion,Pierre Andrews; Suresh Manandhar; Marco De Boni,,,sigdial2008.txt
-5,2008,paper,Modeling Vocal Interaction for Text-Independent Participant Characterization in Multi-Party Conversation,Kornel Laskowski; Mari Ostendorf; Tanja Schultz,,,sigdial2008.txt
-5,2008,paper,Modelling and Detecting Decisions in Multi-party Dialogue,Raquel Fernandez; Matthew Frampton; Patrick Ehlen; Matthew Purver; Stanley Peters,,,sigdial2008.txt
-5,2008,paper,User Simulation as Testing for Spoken Dialog Systems,Hua Ai; Fuliang Weng,,,sigdial2008.txt
-5,2008,paper,Evaluation Understudy for Dialogue Coherence Models,Sudeep Gandhe; David Traum,,,sigdial2008.txt
-5,2008,paper,A Framework for Model-based Evaluation of Spoken Dialog Systems,Sebastian Möller; Nigel Ward,,,sigdial2008.txt
-5,2008,paper,The Effect of Dialogue System Output Style Variation on Users’ Evaluation Judgments and Input Style,Ivana Kruijff-Korbayova; Olga Kukina,,,sigdial2008.txt
-5,2008,paper,Making Grammar-Based Generation Easier to Deploy in Dialogue Systems,David DeVault; David Traum; Ron Artstein,,,sigdial2008.txt
-5,2008,session,Organizers,,,,sigdial2008.txt
-5,2008,talk,Organizing committee,David Schlangen (organizer); Beth Ann Hockey (organizer),Organizers,,sigdial2008.txt
-6,2011,paper,Strategic Conversation,Alex Lascarides,,,sigdial2011.txt
-6,2011,paper,Spoken Dialog Challenge 2010: Comparison of Live and Control Test Results,Alan W Black; Susanne Burger; Alistair Conkie; Helen Hastie; Simon Keizer; Oliver Lemon; Nicolas Merigaud; Gabriel Parent; Gabriel Schubiner; Blaise Thomson; Jason D. Williams; Kai Yu; Steve Young; Maxine Eskenazi,,,sigdial2011.txt
-6,2011,paper,Which System Differences Matter? Using L1/L2 Regularization to Compare Dialogue Systems,José González-Brenes; Jack Mostow,,,sigdial2011.txt
-6,2011,paper,A Two-Stage Domain Selection Framework for Extensible Multi-Domain Spoken Dialogue Systems,Mikio Nakano; Shun Sato; Kazunori Komatani; Kyoko Matsuyama; Kotaro Funakoshi; Hiroshi G. Okuno,,,sigdial2011.txt
-6,2011,paper,A Comparison of Latent Variable Models For Conversation Analysis,Sourish Chaudhuri; Bhiksha Raj,,,sigdial2011.txt
-6,2011,paper,Toward Learning and Evaluation of Dialogue Policies with Text Examples,David DeVault; Anton Leuski; Kenji Sagae,,,sigdial2011.txt
-6,2011,paper,The Impact of Task-Oriented Feature Sets on HMMs for Dialogue Modeling,Kristy Boyer; Eun Young Ha; Robert Phillips; James Lester,,,sigdial2011.txt
-6,2011,paper,Spoken Dialogue System based on Information Extraction using Similarity of Predicate Argument Structures,Koichiro Yoshino; Shinsuke Mori; Tatsuya Kawahara,,,sigdial2011.txt
-6,2011,paper,Common Ground and Perspective-taking in Real-time Language Processing,Michael K. Tanenhaus,,,sigdial2011.txt
-6,2011,paper,Giving instructions in virtual environments by corpus based selection,Luciana Benotti; Alexandre Denis,,,sigdial2011.txt
-6,2011,paper,Optimising Natural Language Generation Decision Making For Situated Dialogue,Nina Dethlefs; Heriberto Cuayáhuitl; Jette Viethen,,,sigdial2011.txt
-6,2011,paper,Regulating Dialogue with Gestures - Towards an Empirically Grounded Simulation with Conversational Agents,Kirsten Bergmann; Hannes Rieser; Stefan Kopp,,,sigdial2011.txt
-6,2011,paper,"Multiparty Turn Taking in Situated Dialog: Study, Lessons, and Directions",Dan Bohus; Eric Horvitz,,,sigdial2011.txt
-6,2011,paper,Stability and Accuracy in Incremental Speech Recognition,Ethan Selfridge; Iker Arizmendi; Peter A. Heeman; Jason D. Williams,,,sigdial2011.txt
-6,2011,paper,Predicting the Micro-Timing of User Input for an Incremental Spoken Dialogue System that Completes a User’s Ongoing Turn,Timo Baumann; David Schlangen,,,sigdial2011.txt
-6,2011,paper,An Empirical Evaluation of a Statistical Dialog System in Public Use,Jason D. Williams,,,sigdial2011.txt
-6,2011,paper,“The day after the day after tomorrow?” A machine learning approach to adaptive temporal expression generation: training and evaluation with real users,Srinivasan Janarthanam; Helen Hastie; Oliver Lemon; Xingkun Liu,,,sigdial2011.txt
-6,2011,paper,Detecting Levels of Interest from Spoken Dialog with Multistream Prediction Feedback and Similarity Based Hierarchical Fusion Learning,William Yang Wang; Julia Hirschberg,,,sigdial2011.txt
-6,2011,paper,Exploring User Satisfaction in a Tutorial Dialogue System,Myroslava O. Dzikovska; Johanna D. Moore; Natalie Steinhauser; Gwendolyn Campbell,,,sigdial2011.txt
-6,2011,paper,Modeling and Predicting Quality in Spoken Human-Computer Interaction,Alexander Schmitt; Benjamin Schatz; Wolfgang Minker,,,sigdial2011.txt
-6,2011,paper,Topics as Contextual Indicators for Word Choice in SMS Conversations,Ute Winter; Roni Ben-Aharon; Daniel Chernobrov; Ron Hecht,,,sigdial2011.txt
-6,2011,paper,Multilingual Annotation and Disambiguation of Discourse Connectives for Machine Translation,Thomas Meyer; Andrei Popescu-Belis; Sandrine Zufferey; Bruno Cartoni,,,sigdial2011.txt
-6,2011,paper,Commitments to Preferences in Dialogue,Anais Cadilhac; Nicholas Asher; Farah Benamara; Alex Lascarides,,,sigdial2011.txt
-6,2011,paper,Using Performance Trajectories to Analyze the Immediate Impact of User State Misclassification in an Adaptive Spoken Dialogue System,Kate Forbes-Riley; Diane Litman,,,sigdial2011.txt
-6,2011,paper,Comparing Triggering Policies for Social Behaviors,Rohit Kumar; Carolyn Rosé,,,sigdial2011.txt
-6,2011,paper,Facilitating Mental Modeling in Collaborative Human-Robot Interaction through Adverbial Cues,Gordon Briggs; Matthias Scheutz,,,sigdial2011.txt
-6,2011,paper,Embedded Wizardry,Rebecca J. Passonneau; Susan L. Epstein; Tiziana Ligorio; Joshua Gordon,,,sigdial2011.txt
-6,2011,paper,Toward Construction of Spoken Dialogue System that Evokes Users’ Spontaneous Backchannels,Teruhisa Misu; Etsuo Mizukami; Yoshinori Shiga; Shinichi Kawamoto; Hisashi Kawai; Satoshi Nakamura,,,sigdial2011.txt
-6,2011,paper,Learning to Balance Grounding Rationales for Dialogue Systems,Joshua Gordon; Rebecca J. Passonneau; Susan L. Epstein,,,sigdial2011.txt
-6,2011,paper,An Annotation Scheme for Cross-Cultural Argumentation and Persuasion Dialogues,Kallirroi Georgila; Ron Artstein; Angela Nazarian; Michael Rushforth; David Traum; Katia Sycara,,,sigdial2011.txt
-6,2011,paper,An Approach to the Automated Evaluation of Pipeline Architectures in Natural Language Dialogue Systems,Eliza Margaretha; David DeVault,,,sigdial2011.txt
-6,2011,paper,Perception of Personality and Naturalness through Dialogues by Native Speakers of American English and Arabic,Maxim Makatchev; Reid Simmons,,,sigdial2011.txt
-6,2011,paper,Multi-Policy Dialogue Management,Pierre Lison,,,sigdial2011.txt
-6,2011,paper,A Robotic World Model Framework Designed to Facilitate Human-robot Communication,Meghann Lomas; Ernest Cross; Jonathan Darvill; Robert Garrett; Michael Kopack; Kenneth Whitebread,,,sigdial2011.txt
-6,2011,paper,Improving Pronominal and Deictic Co-Reference Resolution with Multi-Modal Features,Lin Chen; Anruo Wang; Barbara Di Eugenio,,,sigdial2011.txt
-6,2011,paper,Examining the Impacts of Dialogue Content and System Automation on Affect Models in a Spoken Tutorial Dialogue System,Joanna Drummond; Diane Litman,,,sigdial2011.txt
-6,2011,paper,Error Return Plots,Ron Artstein,,,sigdial2011.txt
-6,2011,paper,PARADISE-style Evaluation of a Human-Human Library Corpus,Rebecca J. Passonneau; Irene Alvarado; Phil Crone; Simon Jerome,,,sigdial2011.txt
-6,2011,paper,An Incremental Architecture for the Semantic Annotation of Dialogue Corpora with High-Level Structures. A case of study for the MEDIA corpus,Lina Maria Rojas-Barahona; Matthieu Quignard,,,sigdial2011.txt
-6,2011,paper,The CODA System for Monologue-to-Dialogue Generation,Svetlana Stoyanchev; Paul Piwek,,,sigdial2011.txt
-6,2011,paper,Beetle II: an adaptable tutorial dialogue system,Myroslava O. Dzikovska; Amy Isard; Peter Bell; Johanna D. Moore; Natalie Steinhauser; Gwendolyn Campbell,,,sigdial2011.txt
-6,2011,paper,Engagement-based Multi-party Dialog with a Humanoid Robot,David Klotz; Johannes Wienke; Julia Peltason; Britta Wrede; Sebastian Wrede; Vasil Khalidov; Jean-Marc Odobez,,,sigdial2011.txt
-6,2011,paper,POMY: A Conversational Virtual Environment for Language Learning in POSTECH,Hyungjong Noh; Kyusong Lee; Sungjin Lee; Gary Geunbae Lee,,,sigdial2011.txt
-6,2011,paper,Rapid Development of Advanced Question-Answering Characters by Non-experts,Sudeep Gandhe; Alysa Taylor; Jillian Gerten; David Traum,,,sigdial2011.txt
-6,2011,paper,A Just-in-Time Document Retrieval System for Dialogues or Monologues,Andrei Popescu-Belis; Majid Yazdani; Alexandre Nanchen; Philip N. Garner,,,sigdial2011.txt
-6,2011,session,Organizers,,,,sigdial2011.txt
-6,2011,talk,Organizing committee,Joyce Y. Chai (organizer); Johanna D. Moore (organizer); Rebecca J. Passonneau (organizer); David Traum (organizer),Organizers,,sigdial2011.txt
+3,2003,talk,Organizing committee,Akira Kurematsu (organizer); Alexander Rudnicky (organizer); Syun Tutiya (organizer); Laila Dybkjær (organizer); David Traum (organizer),Organizers,,sigdial2003.txt
+4,2005,paper,Where do we go from here? Research and Commercial Spoken Dialog Systems,Roberto Pieraccini; Juan Huerta,,,sigdial2005.txt
+4,2005,paper,Early Preparation of Experimentally Elicited Minimal Responses,Wieneke Wesseling; R. J. J. H. van Son,,,sigdial2005.txt
+4,2005,paper,Accenting Deaccenting and Information Structure in Italian Dialogue,Cinzia Avesani; Mario Vayra,,,sigdial2005.txt
+4,2005,paper,Partially Observable Markov Decision Processes with Continuous Observations for Dialogue Management,Jason D. Williams; Pascal Poupart; Steve Young,,,sigdial2005.txt
+4,2005,paper,The Markov Assumption in Spoken Dialogue Management,Tim Paek; David Maxwell Chickering,,,sigdial2005.txt
+4,2005,paper,Quantitative Evaluation of User Simulation Techniques for Spoken Dialogue Systems,Jost Schatzmann; Kallirroi Georgila; Steve Young,,,sigdial2005.txt
+4,2005,paper,Automatic Induction of Language Model Data for A Spoken Dialogue System,Grace Chung; Stephanie Seneff; Chao Wang,,,sigdial2005.txt
+4,2005,paper,Does this Answer your Question? Towards Dialogue Management for Restricted Domain Question Answering Systems,Matthias Denecke; Norihito Yasuda,,,sigdial2005.txt
+4,2005,paper,Using Machine Learning for Non-Sentential Utterance Classification,Raquel Fernández; Jonathan Ginzburg; Shalom Lappin,,,sigdial2005.txt
+4,2005,paper,Using Bigrams to Identify Relationships Between Student Certainness States and Tutor Responses in a Spoken Dialogue Corpus,Kate Forbes-Riley; Diane Litman,,,sigdial2005.txt
+4,2005,paper,A Corpus Collection and Annotation Framework for Learning Multimodal Clarification Strategies,Verena Rieser; Ivana Kruijff-Korbayova; Oliver Lemon,,,sigdial2005.txt
+4,2005,paper,A Corpus for Studying Addressing Behavior in Multi-Party Dialogues,Natasa Jovanovic; Rieks op den Akker; Anton Nijholt,,,sigdial2005.txt
+4,2005,paper,Meeting Structure Annotation: Data and Tools,Alexander Gruenstein; John Niekrasz; Matthew Purver,,,sigdial2005.txt
+4,2005,paper,Sorry and I Didn’t Catch That! - An Investigation of Non-understanding Errors and Recovery Strategies,Dan Bohus; Alexander Rudnicky,,,sigdial2005.txt
+4,2005,paper,Developing City Name Acquisition Strategies in Spoken Dialogue Systems Via User Simulation,Ed Filisko; Stephanie Seneff,,,sigdial2005.txt
+4,2005,paper,Evaluation of a Dialogue System in an Automotive Environment,Liza Hassel; Eli Hagen,,,sigdial2005.txt
+4,2005,paper,Parameters for Quantifying the Interaction with Spoken Dialogue Telephone Services,Sebastian Möller,,,sigdial2005.txt
+4,2005,paper,GALATEA: A Discourse Modeller Supporting Concept-Level Error Handling in Spoken Dialogue Systems,Gabriel Skantze,,,sigdial2005.txt
+4,2005,paper,A Hybrid Model for Tutorial Dialogs,Helmut Horacek; Magdalena Wolska,,,sigdial2005.txt
+4,2005,paper,A Collaborative Problem-Solving Model of Dialogue,Nate Blaylock; James Allen,,,sigdial2005.txt
+4,2005,paper,Using Language Modelling to Integrate Speech Recognition with a Flat Semantic Analysis,Dirk Büler; Wolfgang Minker; Artha Elciyanti,,,sigdial2005.txt
+4,2005,paper,Speech-Controlled Media File Selection on Embedded Systems,Yu-Fang H. Wang; Stefan W. Hamerich; Marcus E. Hennecke; Volker M. Schubert,,,sigdial2005.txt
+4,2005,paper,Adaptation of an Automotive Dialogue System to Users’ Expertise,Lisa Hassel; Eli Hagen,,,sigdial2005.txt
+4,2005,paper,DialogDesigner - A Tool for Rapid System Design and Evaluation,Hans Dybkjær; Laila Dybkjær,,,sigdial2005.txt
+4,2005,paper,Dealing with Doctors: A Virtual Human for Non-team Interaction,David Traum; William Swartout; Jonathan Gratch; Stacy Marsella; Patrick Kenny; Eduard Hovy; Shri Narayanan; Ed Fast; Bilyana Martinovski; Rahul Baghat; Susan Robinson; Andrew Marshall; Dagen Wang; Sudeep Gandhe; Anton Leuski,,,sigdial2005.txt
+4,2005,paper,Meet Hans Christian Andersen,Niels Ole Bernsen; Laila Dybkjær,,,sigdial2005.txt
+4,2005,paper,How to do Dialogue in a Fairy-tale World,Johan Boye; Joakim Gustafson,,,sigdial2005.txt
+4,2005,session,Organizers,,,,sigdial2005.txt
+4,2005,talk,Organizing committee,Laila Dybkjær (organizer); Wolfgang Minker (organizer),Organizers,,sigdial2005.txt
+5,2006,paper,Adaptive Help for Speech Dialogue Systems Based on Learning and Forgetting of Speech Commands,Alexander Hof; Eli Hagen; Alexander Huber,,,sigdial2006.txt
+5,2006,paper,Multi-Domain Spoken Dialogue System with Extensibility and Robustness against Speech Recognition Errors,Kazunori Komatani; Naoyuki Kanda; Mikio Nakano; Kazuhiro Nakadai; Hiroshi Tsujino; Tetsuya Ogata; Hiroshi G. Okuno,,,sigdial2006.txt
+5,2006,paper,Building Effective Question Answering Characters,Anton Leuski; Ronakkumar Patel; David Traum; Brandon Kennedy,,,sigdial2006.txt
+5,2006,paper,Interactive Question Answering and Constraint Relaxation in Spoken Dialogue Systems,Sebastian Varges; Fuliang Weng; Heather Pon-Barry,,,sigdial2006.txt
+5,2006,paper,Content Recognition in Dialogue,Jonathan Ginzburg,,,sigdial2006.txt
+5,2006,paper,Multidimensional Dialogue Management,Simon Keizer; Harry Bunt,,,sigdial2006.txt
+5,2006,paper,DRT Representation of Degrees of Belief,Yafa Al-Raheb,,,sigdial2006.txt
+5,2006,paper,Resolution of Referents Groupings in Practical Dialogues,Alexandre Denis; Guillaume Pitel; Matthieu Quignard,,,sigdial2006.txt
+5,2006,paper,Tracing Actions Helps in Understanding Interactions,Bernd Ludwig,,,sigdial2006.txt
+5,2006,paper,Semantic and Pragmatic Presupposition in Discourse Representation Theory,Yafa Al-Raheb,,,sigdial2006.txt
+5,2006,paper,Semantic tagging for resolution of indirect anaphora,R. Vieira; E. Bick; J. Coelho; V. Muller; S. Collovini; J. Souza; L. Rino,,,sigdial2006.txt
+5,2006,paper,An annotation scheme for citation function,Simone Teufel; Advaith Siddharthan; Dan Tidhar,,,sigdial2006.txt
+5,2006,paper,An Information State-Based Dialogue Manager for Call for Fire Dialogues,Antonio Roque; David Traum,,,sigdial2006.txt
+5,2006,paper,Automatically Detecting Action Items in Audio Meeting Recordings,William Morgan; Pi-Chuan Chang; Surabhi Gupta; Jason M. Brenier,,,sigdial2006.txt
+5,2006,paper,Empirical Verification of Adjacency Pairs Using Dialogue Segmentation,T. Daniel Midgley; Shelly Harrison; Cara MacNish,,,sigdial2006.txt
+5,2006,paper,Multimodal Dialog Description Language for Rapid System Development,Masahiro Araki; Kenji Tachibana,,,sigdial2006.txt
+5,2006,paper,Classification of Discourse Coherence Relations: An Exploratory Study using Multiple Knowledge Sources,Ben Wellner; James Pustejovsky; Catherine Havasi; Anna Rumshisky; Roser Saurí,,,sigdial2006.txt
+5,2006,paper,Measuring annotator agreement in a complex hierarchical dialogue act annotation scheme,Jeroen Geertzen; Harry Bunt,,,sigdial2006.txt
+5,2006,paper,Balancing Conflicting Factors in Argument Interpretation,Ingrid Zukerman; Michael Niemann; Sarah George,,,sigdial2006.txt
+5,2006,paper,An Analysis of Quantitative Aspects in the Evaluation of Thematic Segmentation Algorithms,Maria Georgescul; Alexander Clark; Susan Armstrong,,,sigdial2006.txt
+5,2006,paper,Discourse and Dialogue Processing in Spoken Intelligent Tutoring Systems,Diane Litman,,,sigdial2006.txt
+5,2006,paper,A computational model of multi-modal grounding for human robot interaction,Shuyin Li; Britta Wrede; Gerhard Sagerer,,,sigdial2006.txt
+5,2006,paper,Relationship between Utterances and “Enthusiasm” in Non-task-oriented Conversational Dialogue,Ryoko Tokuhisa; Ryuta Terashima,,,sigdial2006.txt
+5,2006,session,Organizers,,,,sigdial2006.txt
+5,2006,talk,Organizing committee,Jan Alexandersson (organizer); Alistair Knott (organizer),Organizers,,sigdial2006.txt
+6,2007,paper,Collective States of Understanding,Arash Eshghi; Patrick G.T. Healey,,,sigdial2007.txt
+6,2007,paper,Contrasting the Automatic Identification of Two Discourse Markers in Multiparty Dialogues,Andrei Popescu-Belis; Sandrine Zufferey,,,sigdial2007.txt
+6,2007,paper,Detecting and Summarizing Action Items in Multi-Party Dialogue,Matthew Purver; John Dowding; John Niekrasz; Patrick Ehlen; Sharareh Noorbaloochi; Stanley Peters,,,sigdial2007.txt
+6,2007,paper,Detecting Arguing and Sentiment in Meetings,Swapna Somasundaran; Josef Ruppenhofer; Janyce Wiebe,,,sigdial2007.txt
+6,2007,paper,A Model of Compliance and Emotion for Potentially Adversarial Dialogue Agents,Antonio Roque; David Traum,,,sigdial2007.txt
+6,2007,paper,Acquiring and Evaluating a Dialog Corpus through a Dialog Simulation Technique,David Griol; Lluis F. Hurtado; Emilio Sanchis; Encarna Segarra,,,sigdial2007.txt
+6,2007,paper,An Empirical View on IQA Follow-up Questions,Manuel Kirschner; Raffaella Bernardi,,,sigdial2007.txt
+6,2007,paper,An Implemented Method for Distributed Collection and Assessment of Speech Data,Alexander Siebert; David Schlangen; Raquel Fernández,,,sigdial2007.txt
+6,2007,paper,Beyond Repair – Testing the Limits of the Conversational Repair System,David Schlangen; Raquel Fernández,,,sigdial2007.txt
+6,2007,paper,Dialogue Policy Learning for Combinations of Noise and User Simulation: Transfer Results,Oliver Lemon; Xingkun Liu,,,sigdial2007.txt
+6,2007,paper,Dynamic n-best Selection and Its Application in Dialog Act Detection,Junling Hu; Fabrizio Morbini; Fuliang Weng; Xue Liu,,,sigdial2007.txt
+6,2007,paper,Emergent Conversational Recommendations: A Dialogue Behavior Approach,Pontus Wärnestal; Lars Degerstedt; Arne Jönsson,,,sigdial2007.txt
+6,2007,paper,Exploiting Semantic and Pragmatic Information for the Automatic Resolution of Spatial Linguistic Expressions,Andrea Corradini,,,sigdial2007.txt
+6,2007,paper,Hassan: A Virtual Human for Tactical Questioning,David Traum; Antonio Roque; Anton Leuski; Panayiotis Georgiou; Jillian Gerten; Bilyana Martinovski; Shri Narayanan; Susan Robinson; Ashish Vaswani,,,sigdial2007.txt
+6,2007,paper,Identifying Formal and Functional Zones in Film Reviews,Heike Bieler; Stefanie Dipper; Manfred Stede,,,sigdial2007.txt
+6,2007,paper,CHAT to Your Destination,Fuliang Weng; Baoshi Yan; Zhe Feng; Florin Ratiu; Madhuri Raya; Brian Lathrop; Annie Lien; Sebastian Varges; Rohit Mishra; Feng Lin; Matthew Purver; Harry Bratt; Yao Meng; Stanley Peters; Tobias Scheideck; Badri Raghunathan; Zhaoxia Zhang,,,sigdial2007.txt
+6,2007,paper,Commute UX: Telephone Dialog System for Location-based Services,Ivan Tashev; Michael Seltzer; Yun-Cheng Ju; Dong Yu; Alex Acero,,,sigdial2007.txt
+6,2007,paper,Corpus-Based Training of Action-Specific Language Models,Lars Schillingmann; Sven Wachsmuth; Britta Wrede,,,sigdial2007.txt
+6,2007,paper,Negotiating Spatial Goals with a Wheelchair,Thora Tenbrink; Hui Shi,,,sigdial2007.txt
+6,2007,paper,Releasing a Multimodal Dialogue System into the Wild: User Support Mechanisms,Alexander Gruenstein; Stephanie Seneff,,,sigdial2007.txt
+6,2007,paper,Analysis of User Reactions to Turn-Taking Failures in Spoken Dialogue Systems,Mikio Nakano; Yuka Nagano; Kotaro Funakoshi; Toshihiko Ito; Kenji Araki; Yuji Hasegawa; Hiroshi Tsujino,,,sigdial2007.txt
+6,2007,paper,Comparing Spoken Dialog Corpora Collected with Recruited Subjects versus Real Users,Hua Ai; Antoine Raux; Dan Bohus; Maxine Eskenazi; Diane Litman,,,sigdial2007.txt
+6,2007,paper,Dealing with DEAL: A Dialogue System for Conversation Training,Anna Hjalmarsson; Preben Wik; Jenny Brusk,,,sigdial2007.txt
+6,2007,paper,Referring under Restricted Interactivity Conditions,Raquel Fernández; Tatjana Lucht; David Schlangen,,,sigdial2007.txt
+6,2007,paper,A Multidimensional Approach to Utterance Segmentation and Dialogue Act Classification,Jeroen Geertzen; Volha Petukhova; Harry Bunt,,,sigdial2007.txt
+6,2007,paper,Accented Pronouns and Unusual Antecedents: A Corpus Study,Anubha Kothari,,,sigdial2007.txt
+6,2007,paper,Evaluating Combinations of Dialogue Acts for Generation,Simon Keizer; Harry Bunt,,,sigdial2007.txt
+6,2007,paper,Measuring Adaptation Between Dialogs,Svetlana Stenchikova; Amanda Stent,,,sigdial2007.txt
+6,2007,paper,Token-based Chunking of Turn-internal Dialogue Act Sequences,Piroska Lendvai; Jeroen Geertzen,,,sigdial2007.txt
+6,2007,paper,A Comprehensive Disfluency Model for Multi-Party Interaction,Jana Besser; Jan Alexandersson,,,sigdial2007.txt
+6,2007,paper,Experimental Modeling of Human-human Multi-threaded Dialogues in the Presence of a Manual-visual Task,Alexander Shyrokov; Andrew Kun; Peter Heeman,,,sigdial2007.txt
+6,2007,paper,Modeling Vocal Interaction for Text-Independent Classification of Conversation Type,Kornel Laskowski; Mari Ostendorf; Tanja Schultz,,,sigdial2007.txt
+6,2007,paper,Introducing Utterance Verification in Spoken Dialogue System to Improve Dynamic Help Generation for Novice Users,Kazunori Komatani; Yuichiro Fukubayashi; Tetsuya Ogata; Hiroshi G. Okuno,,,sigdial2007.txt
+6,2007,paper,Making Grounding Decisions: Data-driven Estimation of Dialogue Costs and Confidence Thresholds,Gabriel Skantze,,,sigdial2007.txt
+6,2007,paper,On the Training Data Requirements for an Automatic Dialogue Annotation Technique,Carlos D. Martínez-Hinarejos,,,sigdial2007.txt
+6,2007,paper,Practical Dialogue Manager Development using POMDPs,Trung H. Bui; Boris van Schooten; Dennis Hofs,,,sigdial2007.txt
+6,2007,paper,Problem-Sensitive Response Generation in Human-Robot Dialogs,Petra Gieselmann; Mari Ostendorf,,,sigdial2007.txt
+6,2007,paper,Rapid Development of Dialogue Systems by Grammar Compilation,Björn Bringert,,,sigdial2007.txt
+6,2007,paper,Resolving “You” in Multi-Party Dialog,Surabhi Gupta; John Niekrasz; Matthew Purver; Dan Jurafsky,,,sigdial2007.txt
+6,2007,paper,SIDGRID: A Framework for Distributed and Integrated Multimodal Annotation and Archiving and and Analysis,Gina-Anne Levow; Bennett Bertenthal; Mark Hereld; Sarah Kenny; David McNeill; Michael Papka; Sonjia Waxmonsky,,,sigdial2007.txt
+6,2007,paper,ScIML: Model-based Design of Voice User Interfaces,Jörn Kreutel,,,sigdial2007.txt
+6,2007,paper,Tutoring in a Spoken Language Dialogue System,Jaakko Hakulinen; Markku Turunen; Kari-Jouko Räihä,,,sigdial2007.txt
+6,2007,paper,Using Speech Acts in Logic-Based Rhetorical Structuring for Natural Language Generation in Human-Computer Dialogue,Vladimir Popescu; Jean Caelen; Corneliu Burileanu,,,sigdial2007.txt
+6,2007,paper,Dialogue Management for Automatic Troubleshooting and other Problem-solving Applications,Johan Boye,,,sigdial2007.txt
+6,2007,paper,Implicitly-supervised Learning in Spoken Language Interfaces: an Application to the Confidence Annotation Problem,Dan Bohus; Alexander Rudnicky,,,sigdial2007.txt
+6,2007,paper,Planning Dialog Actions,Mark Steedman; Ronald Petrick,,,sigdial2007.txt
+6,2007,paper,Statistical User Simulation with a Hidden Agenda,Jost Schatzmann; Blaise Thomson; Steve Young,,,sigdial2007.txt
+6,2007,paper,An Empirically Based Computational Model of Grounding in Dialogue,Harry Bunt; Roser Morante; Simon Keizer,,,sigdial2007.txt
+6,2007,paper,Pragmatic Usage of Linear Regression Models for the Prediction of User Judgments,Klaus-Peter Engelbrecht; Sebastian Möller,,,sigdial2007.txt
+6,2007,session,Organizers,,,,sigdial2007.txt
+6,2007,talk,Organizing committee,Harry Bunt (organizer); Simon Keizer (organizer); Tim Paek (organizer),Organizers,,sigdial2007.txt
+7,2008,paper,Optimizing Endpointing Thresholds using Dialogue Features in a Spoken Dialogue System,Antoine Raux; Maxine Eskenazi,,,sigdial2008.txt
+7,2008,paper,Response-Based Confidence Annotation for Spoken Dialogue Systems,Alexander Gruenstein,,,sigdial2008.txt
+7,2008,paper,Learning N-Best Correction Models from Implicit User Feedback in a Multi-Modal Local Search Application,Dan Bohus; Xiao Li; Patrick Nguyen; Geoffrey Zweig,,,sigdial2008.txt
+7,2008,paper,Agreement and Disputes in Dialogue,Alex Lascarides; Nicholas Asher,,,sigdial2008.txt
+7,2008,paper,Reactive Redundancy and Listener Comprehension in Direction-Giving,Rachel Baker; Alastair Gill; Justine Cassell,,,sigdial2008.txt
+7,2008,paper,Semantic negotiation in dialogue: the mechanisms of alignment,Gregory Mills; Patrick G.T. Healey,,,sigdial2008.txt
+7,2008,paper,Degrees of Grounding Based on Evidence of Understanding,Antonio Roque; David Traum,,,sigdial2008.txt
+7,2008,paper,Rapidly Deploying Grammar-Based Speech Applications with Active Learning and Back-off Grammars,Tim Paek; Sudeep Gandhe; David Maxwell Chickering,,,sigdial2008.txt
+7,2008,paper,Persistent Information State in a Data-Centric Architecture,Sebastian Varges; Giuseppe Riccardi; Silvia Quarteroni,,,sigdial2008.txt
+7,2008,paper,Speaking without knowing what to say... or when to end,Anna Hjalmarsson,,,sigdial2008.txt
+7,2008,paper,Learning Contrastive Connectives in Sentence Realization Ranking,Crystal Nakatsu,,,sigdial2008.txt
+7,2008,paper,What Are Meeting Summaries? An Analysis of Human Extractive Summaries in Meeting Corpus,Fei Liu; Yang Liu,,,sigdial2008.txt
+7,2008,paper,A Simple Method for Resolution of Definite Reference in a Shared Visual Context,Alexander Siebert; David Schlangen,,,sigdial2008.txt
+7,2008,paper,A Framework for Building Conversational Agents Based on a Multi-Expert Model,Mikio Nakano; Kotaro Funakoshi; Yuji Hasegawa; Hiroshi Tsujino,,,sigdial2008.txt
+7,2008,paper,From GEMINI to DiaGen: Improving Development of Speech Dialogues for Embedded Systems,Stefan W. Hamerich,,,sigdial2008.txt
+7,2008,paper,Quantifying Ellipsis in Dialogue: an index of mutual understanding,Marcus Colman; Arash Eshghi; Patrick G.T. Healey,,,sigdial2008.txt
+7,2008,paper,Implicit Proposal Filtering in Multi-Party Consensus-Building Conversations,Yasuhiro Katagiri; Yosuke Matsusaka; Yasuharu Den; Mika Enomoto; Masato Ishizaki; Katsuya Takanashi,,,sigdial2008.txt
+7,2008,paper,Optimal Dialog in Consumer-Rating Systems using POMDP Framework,Zhifei Li; Patrick Nguyen; Geoffrey Zweig,,,sigdial2008.txt
+7,2008,paper,Training and Evaluation of the HIS POMDP Dialogue System in Noise,Milica Gašić; Simon Keizer; Francois Mairesse; Jost Schatzmann; Blaise Thomson; Kai Yu; Steve Young,,,sigdial2008.txt
+7,2008,paper,A Frame-Based Probabilistic Framework for Spoken Dialog Management Using Dialog Examples,Kyungduk Kim; Cheongjae Lee; Sangkeun Jung; Gary Geunbae Lee,,,sigdial2008.txt
+7,2008,paper,"Speaking More Like You: Lexical, Acoustic/Prosodic, and Discourse Entrainment in Spoken Dialogue Systems",Julia Hirschberg,,,sigdial2008.txt
+7,2008,paper,Discourse Level Opinion Relations: An Annotation Study,Swapna Somasundaran; Josef Ruppenhofer; Janyce Wiebe,,,sigdial2008.txt
+7,2008,paper,Argumentative Human Computer Dialogue for Automated Persuasion,Pierre Andrews; Suresh Manandhar; Marco De Boni,,,sigdial2008.txt
+7,2008,paper,Modeling Vocal Interaction for Text-Independent Participant Characterization in Multi-Party Conversation,Kornel Laskowski; Mari Ostendorf; Tanja Schultz,,,sigdial2008.txt
+7,2008,paper,Modelling and Detecting Decisions in Multi-party Dialogue,Raquel Fernández; Matthew Frampton; Patrick Ehlen; Matthew Purver; Stanley Peters,,,sigdial2008.txt
+7,2008,paper,User Simulation as Testing for Spoken Dialog Systems,Hua Ai; Fuliang Weng,,,sigdial2008.txt
+7,2008,paper,Evaluation Understudy for Dialogue Coherence Models,Sudeep Gandhe; David Traum,,,sigdial2008.txt
+7,2008,paper,A Framework for Model-based Evaluation of Spoken Dialog Systems,Sebastian Möller; Nigel Ward,,,sigdial2008.txt
+7,2008,paper,The Effect of Dialogue System Output Style Variation on Users’ Evaluation Judgments and Input Style,Ivana Kruijff-Korbayova; Olga Kukina,,,sigdial2008.txt
+7,2008,paper,Making Grammar-Based Generation Easier to Deploy in Dialogue Systems,David DeVault; David Traum; Ron Artstein,,,sigdial2008.txt
+7,2008,session,Organizers,,,,sigdial2008.txt
+7,2008,talk,Organizing committee,David Schlangen (organizer); Beth Ann Hockey (organizer),Organizers,,sigdial2008.txt
+8,2009,paper,Evaluating the Effectiveness of Information Presentation in a Full End-To-End Dialogue System,Taghi Paksima; Kallirroi Georgila; Johanna Moore,,,sigdial2009.txt
+8,2009,paper,Can I Finish? Learning When to Respond to Incremental Interpretation Results in Interactive Dialogue,David DeVault; Kenji Sagae; David Traum,,,sigdial2009.txt
+8,2009,paper,Are You Being Addressed? - Real-Time Addressee Detection to Support Remote Participants in Hybrid Meetings,Harm op den Akker; Rieks op den Akker,,,sigdial2009.txt
+8,2009,paper,"Incremental Reference Resolution: The Task, Metrics for Evaluation, and a Bayesian Filtering Model that is Sensitive to Disfluencies",David Schlangen; Timo Baumann; Michaela Atterer,,,sigdial2009.txt
+8,2009,paper,Dealing with Interpretation Errors in Tutorial Dialogue,Myroslava Dzikovska; Charles Callaway; Elaine Farrow; Johanna Moore; Natalie Steinhauser; Gwendolyn Campbell,,,sigdial2009.txt
+8,2009,paper,Towards the Interpretation of Utterance Sequences in a Dialogue System,Ingrid Zukerman; Patrick Ye; Kapil Kumar Gupta; Enes Makalic,,,sigdial2009.txt
+8,2009,paper,Participant Subjectivity and Involvement as a Basis for Discourse Segmentation,John Niekrasz; Johanna Moore,,,sigdial2009.txt
+8,2009,paper,Genre-Based Paragraph Classification for Sentiment Analysis,Maite Taboada; Julian Brooke; Manfred Stede,,,sigdial2009.txt
+8,2009,paper,Detecting the Noteworthiness of Utterances in Human Meetings,Satanjeev Banerjee; Alexander Rudnicky,,,sigdial2009.txt
+8,2009,paper,A: An Experimental Investigation into... B: ...Split Utterances,Christine Howes; Patrick G.T. Healey; Gregory Mills,,,sigdial2009.txt
+8,2009,paper,Interactive Gesture in Dialogue: a PTT Model,Hannes Rieser; Massimo Poesio,,,sigdial2009.txt
+8,2009,paper,"Tense, Temporal Expressions and Demonstrative Licensing in Natural Discourse",Iker Zulaica-Hernández; Javier Gutiérrez-Rexach,,,sigdial2009.txt
+8,2009,paper,Prosodic Turn-Yielding Cues With and Without Optical Feedback,Caroline Clemens; Christoph Diekhaus,,,sigdial2009.txt
+8,2009,paper,Exploring Miscommunication and Collaborative Behaviour in Human-Robot Interaction,Theodora Koulouri; Stanislao Lauria,,,sigdial2009.txt
+8,2009,paper,A Two-Tier User Simulation Model for Reinforcement Learning of Adaptive Referring Expression Generation Policies,Srinivasan Janarthanam; Oliver Lemon,,,sigdial2009.txt
+8,2009,paper,Analysis of Listening-Oriented Dialogue for Building Listening Agents,Toyomi Meguro; Ryuichiro Higashinaka; Kohji Dohsaka; Yasuhiro Minami; Hideki Isozaki,,,sigdial2009.txt
+8,2009,paper,"On NoMatchs, NoInputs and BargeIns: Do Non-Acoustic Features Support Anger Detection?",Alexander Schmitt; Tobias Heinroth; Jackson Liscombe,,,sigdial2009.txt
+8,2009,paper,Estimating Probability of Correctness for ASR N-Best Lists,Jason D. Williams; Suhrid Balakrishnan,,,sigdial2009.txt
+8,2009,paper,Not a Simple Yes or No: Uncertainty in Indirect Answers,Marie-Catherine de Marneffe; Scott Grimm; Christopher Potts,,,sigdial2009.txt
+8,2009,paper,Concept Form Adaptation in Human-Computer Dialog,Svetlana Stoyanchev; Amanda Stent,,,sigdial2009.txt
+8,2009,paper,"Automatic Generation of Information State Update Dialogue Systems that Dynamically Create Voice XML, as Demonstrated on the iPhone",Helen Hastie; Xingkun Liu; Oliver Lemon,,,sigdial2009.txt
+8,2009,paper,Dialog System for Mixed Initiative One-Turn Address Entry and Error Recovery,Rajesh Balchandran; Leonid Rachevsky; Larry Sansone; Roberto Sicconi,,,sigdial2009.txt
+8,2009,paper,Leveraging POMDPs Trained with User Simulations and Rule-based Dialogue Management in a Spoken Dialogue System,Sebastian Varges; Silvia Quarteroni; Giuseppe Riccardi; Alexei V. Ivanov; Pierluigi Roberti,,,sigdial2009.txt
+8,2009,paper,Speeding Up the Design of Dialogue Applications by Using Database Contents and Structure Information,L. F. D’Haro; R. Cordoba; J. M. Lucas; R. Barra-Chicote; R. San-Segundo,,,sigdial2009.txt
+8,2009,paper,Modeling User Satisfaction with Hidden Markov Models,Klaus-Peter Engelbrecht; Florian Gödde; Felix Hartard; Hamed Ketabdar; Sebastian Möller,,,sigdial2009.txt
+8,2009,paper,Discourse Structure and Performance Analysis: Beyond the Correlation,Mihai Rotaru; Diane Litman,,,sigdial2009.txt
+8,2009,paper,The Role of Interactivity in Human-Machine Conversation for Automatic Word Acquisition,Shaolin Qu; Joyce Chai,,,sigdial2009.txt
+8,2009,paper,Clarification Potential of Instructions,Luciana Benotti,,,sigdial2009.txt
+8,2009,paper,What do We Know about Conversation Participants: Experiments on Conversation Entailment,Chen Zhang; Joyce Chai,,,sigdial2009.txt
+8,2009,paper,Effects of Conversational Agents on Human Communication in Thought-Evoking Multi-Party Dialogues,Kohji Dohsaka; Ryota Asai; Ryuichiro Higashinaka; Yasuhiro Minami; Eisaku Maeda,,,sigdial2009.txt
+8,2009,paper,Models for Multiparty Engagement in Open-World Dialog,Dan Bohus; Eric Horvitz,,,sigdial2009.txt
+8,2009,paper,Extracting Decisions from Multi-Party Dialogue Using Directed Graphical Models and Semantic Similarity,Trung H. Bui; Matthew Frampton; John Dowding; Stanley Peters,,,sigdial2009.txt
+8,2009,paper,Learning to Predict Engagement with a Spoken Dialog System in Open-World Settings,Dan Bohus; Eric Horvitz,,,sigdial2009.txt
+8,2009,paper,Turn-Yielding Cues in Task-Oriented Dialogue,Agustín Gravano; Julia Hirschberg,,,sigdial2009.txt
+8,2009,paper,Split Utterances in Dialogue: a Corpus Study,Matthew Purver; Christine Howes; Eleni Gregoromichelaki; Patrick G.T. Healey,,,sigdial2009.txt
+8,2009,paper,k-Nearest Neighbor Monte-Carlo Control Algorithm for POMDP-Based Dialogue Systems,Fabrice Lefèvre; Milica Gašić; Filip Jurčíček; Simon Keizer; Francois Mairesse; Blaise Thomson; Kai Yu; Steve Young,,,sigdial2009.txt
+8,2009,paper,Comparison of Classification and Ranking Approaches to Pronominal Anaphora Resolution in Czech,Giang Linh Ngụy; Václav Novák; Zdeněk Žabokrtský,,,sigdial2009.txt
+8,2009,paper,Spoken Tutorial Dialogue and the Feeling of Another’s Knowing,Diane Litman; Kate Forbes-Riley,,,sigdial2009.txt
+8,2009,paper,Evaluating Automatic Extraction of Rules for Sentence Plan Construction,Amanda Stent; Martin Molina,,,sigdial2009.txt
+8,2009,paper,Eliciting Interactional Phenomena in Human-Human Dialogues,Joakim Gustafson; Miray Merkes,,,sigdial2009.txt
+8,2009,paper,TELIDA: A Package for Manipulation and Visualization of Timed Linguistic Data,Titus von der Malsburg; Timo Baumann; David Schlangen,,,sigdial2009.txt
+8,2009,paper,Cascaded Lexicalised Classifiers for Second-Person Reference Resolution,Matthew Purver; Raquel Fernández; Matthew Frampton; Stanley Peters,,,sigdial2009.txt
+8,2009,paper,Attention and Interaction Control in a Human-Human-Computer Dialogue Setting,Gabriel Skantze; Joakim Gustafson,,,sigdial2009.txt
+8,2009,paper,Ranking Help Message Candidates Based on Robust Grammar Verification Results and Utterance History in Spoken Dialogue Systems,Kazunori Komatani; Satoshi Ikeda; Yuichiro Fukubayashi; Tetsuya Ogata; Hiroshi G. Okuno,,,sigdial2009.txt
+8,2009,paper,Dialogue Behaviour under High Cognitive Load,Jessica Villing,,,sigdial2009.txt
+8,2009,paper,A Comparison between Dialog Corpora Acquired with Real and Simulated Users,David Griol; Zoraida Callejas; Ramón López-Cózar,,,sigdial2009.txt
+8,2009,paper,Simultaneous Dialogue Act Segmentation and Labelling using Lexical and Syntactic Features,Ramon Granell; Stephen Pulman; Carlos D. Martínez-Hinarejos,,,sigdial2009.txt
+8,2009,paper,The Spoken Dialogue Challenge,Alan W Black; Maxine Eskenazi,,,sigdial2009.txt
+8,2009,paper,Unsupervised Classification of Dialogue Acts using a Dirichlet Process Mixture Model,Nigel Crook; Ramon Granell; Stephen Pulman,,,sigdial2009.txt
+8,2009,paper,A Handsome Set of Metrics to Measure Utterance Classification Performance in Spoken Dialog Systems,David Suendermann-Oeft; Jackson Liscombe; Krishna Dayanidhi; Roberto Pieraccini,,,sigdial2009.txt
+8,2009,paper,Contrasting the Interaction Structure of an Email and a Telephone Corpus: A Machine Learning Approach to Annotation of Dialogue Function Units,Jun Hu; Rebecca J. Passonneau; Owen Rambow,,,sigdial2009.txt
+8,2009,session,Organizers,,,,sigdial2009.txt
+8,2009,talk,Organizing committee,Patrick Healey (organizer); Roberto Pieraccini (organizer); Donna Byron (organizer); Steve Young (organizer); Matthew Purver (organizer),Organizers,,sigdial2009.txt
+9,2010,paper,Towards Incremental Speech Generation in Dialogue Systems,Gabriel Skantze; Anna Hjalmarsson,,,sigdial2010.txt
+9,2010,paper,Comparing Local and Sequential Models for Statistical Incremental Natural Language Understanding,Silvan Heintze; Timo Baumann; David Schlangen,,,sigdial2010.txt
+9,2010,paper,Modeling User Satisfaction Transitions in Dialogues from Overall Ratings,Ryuichiro Higashinaka; Yasuhiro Minami; Kohji Dohsaka; Toyomi Meguro,,,sigdial2010.txt
+9,2010,paper,Evaluation Metrics For End-to-End Coreference Resolution Systems,Jie Cai; Michael Strube,,,sigdial2010.txt
+9,2010,paper,Probabilistic Ontology Trees for Belief Tracking in Dialog Systems,Neville Mehta; Rakesh Gupta; Antoine Raux; Deepak Ramachandran; Stefan Krawczyk,,,sigdial2010.txt
+9,2010,paper,‘How was your day?’ An architecture for multimodal ECA systems,Raúl Santos de la Cámara; Markku Turunen; Jaakko Hakulinen; Debora Field,,,sigdial2010.txt
+9,2010,paper,Middleware for Incremental Processing in Conversational Agents,David Schlangen; Timo Baumann; Hendrik Buschmeier; Okko Buß; Stefan Kopp; Gabriel Skantze; Ramin Yaghoubzadeh,,,sigdial2010.txt
+9,2010,paper,Towards Semi-Supervised Classification of Discourse Relations using Feature Correlations,Hugo Hernault; Danushka Bollegala; Mitsuru Ishizuka,,,sigdial2010.txt
+9,2010,paper,Using entity features to classify implicit discourse relations,Annie Louis; Aravind Joshi; Rashmi Prasad; Ani Nenkova,,,sigdial2010.txt
+9,2010,paper,Same and Elaboration Relations in the Discourse Graphbank,Irina Borisova; Gisela Redeker,,,sigdial2010.txt
+9,2010,paper,Negotiating causal implicatures,Luciana Benotti; Patrick Blackburn,,,sigdial2010.txt
+9,2010,paper,Presupposition Accommodation as Exception Handling,Philippe de Groote; Ekaterina Lebedeva,,,sigdial2010.txt
+9,2010,paper,Exploring the Effectiveness of Lexical Ontologies for Modeling Temporal Relations with Markov Logic,Eun Y. Ha; Alok Baikadi; Carlyle Licata; Bradford Mott; James Lester,,,sigdial2010.txt
+9,2010,paper,Reference reversibility with Reference Domain Theory,Alexandre Denis,,,sigdial2010.txt
+9,2010,paper,Utilizing Review Summarization in a Spoken Recommendation System,Jingjing Liu; Stephanie Seneff; Victor Zue,,,sigdial2010.txt
+9,2010,paper,Dialogue Management Based on Entities and Constraints,Yushi Xu; Stephanie Seneff,,,sigdial2010.txt
+9,2010,paper,Towards Improving the Naturalness of Social Conversations with Dialogue Systems,Matthew Marge; João Miranda; Alan W Black; Alexander Rudnicky,,,sigdial2010.txt
+9,2010,paper,Route Communication in Dialogue: a Matter of Principles,Theodora Koulouri; Stanislao Lauria,,,sigdial2010.txt
+9,2010,paper,The Impact of Dimensionality on Natural Language Route Directions in Unconstrained Dialogue,Vivien Mast; Jan Smeddinck; Anna Strotseva; Thora Tenbrink,,,sigdial2010.txt
+9,2010,paper,Learning Dialogue Strategies from Older and Younger Simulated Users,Kallirroi Georgila; Maria Wolters; Johanna Moore,,,sigdial2010.txt
+9,2010,paper,Sparse Approximate Dynamic Programming for Dialog Management,Senthilkumar Chandramohan; Matthieu Geist; Olivier Pietquin,,,sigdial2010.txt
+9,2010,paper,Parameter estimation for agenda-based user simulation,Simon Keizer; Milica Gašić; Filip Jurčíček; Francois Mairesse; Blaise Thomson; Kai Yu; Steve Young,,,sigdial2010.txt
+9,2010,paper,Adaptive Referring Expression Generation in Spoken Dialogue Systems: Evaluation with Real Users,Srinivasan Janarthanam; Oliver Lemon,,,sigdial2010.txt
+9,2010,paper,A unified account of the semantics of discourse particles,Markus Egg,,,sigdial2010.txt
+9,2010,paper,The Effects of Discourse Connectives Prediction on Implicit Discourse Relation Recognition,Zhi Min Zhou; Man Lan; Zheng Yu Niu; Yu Xu; Jian Su,,,sigdial2010.txt
+9,2010,paper,Discourse indicators for content selection in summarization,Annie Louis; Aravind Joshi; Ani Nenkova,,,sigdial2010.txt
+9,2010,paper,Comparing Spoken Language Route Instructions for Robots across Environment Representations,Matthew Marge; Alexander Rudnicky,,,sigdial2010.txt
+9,2010,paper,The Dynamics of Action Corrections in Situated Interaction,Antoine Raux; Mikio Nakano,,,sigdial2010.txt
+9,2010,paper,Non-humanlike Spoken Dialogue: A Design Perspective,Kotaro Funakoshi; Mikio Nakano; Kazuki Kobayashi; Takanori Komatsu; Seiji Yamada,,,sigdial2010.txt
+9,2010,paper,Enhanced Monitoring Tools and Online Dialogue Optimisation Merged into a New Spoken Dialogue System Design Experience,Ghislain Putois; Romain Laroche; Philippe Bretier,,,sigdial2010.txt
+9,2010,paper,Don’t tell anyone! Two Experiments on Gossip Conversations,Jenny Brusk; Ron Artstein; David Traum,,,sigdial2010.txt
+9,2010,paper,Gaussian Processes for Fast Policy Optimisation of POMDP-based Dialogue Managers,Milica Gašić; Filip Jurčíček; Simon Keizer; Francois Mairesse; Blaise Thomson; Kai Yu; Steve Young,,,sigdial2010.txt
+9,2010,paper,Coherent Back-Channel Feedback Tagging of In-Car Spoken Dialogue Corpus,Yuki Kamiya; Tomohiro Ohno; Shigeki Matsubara,,,sigdial2010.txt
+9,2010,paper,Representing Uncertainty about Complex User Goals in Statistical Dialogue Systems,Paul A. Crook; Oliver Lemon,,,sigdial2010.txt
+9,2010,paper,Investigating Clarification Strategies in a Hybrid POMDP Dialog Manager,Sebastian Varges; Silvia Quarteroni; Giuseppe Riccardi; Alexei V. Ivanov,,,sigdial2010.txt
+9,2010,paper,Cooperative User Models in Statistical Dialog Simulators,Meritxell González; Silvia Quarteroni; Giuseppe Riccardi; Sebastian Varges,,,sigdial2010.txt
+9,2010,paper,Modeling Spoken Decision Making Dialogue and Optimization of its Dialogue Strategy,Teruhisa Misu; Komei Sugiura; Kiyonori Ohtake; Chiori Hori; Hideki Kashioka; Hisashi Kawai; Satoshi Nakamura,,,sigdial2010.txt
+9,2010,paper,The vocal intensity of turn-initial cue phrases in dialogue,Anna Hjalmarsson,,,sigdial2010.txt
+9,2010,paper,Pamini: A framework for assembling mixed-initiative human-robot interaction from generic interaction patterns,Julia Peltason; Britta Wrede,,,sigdial2010.txt
+9,2010,paper,Collaborating on Utterances with a Spoken Dialogue System Using an ISU-based Approach to Incremental Dialogue Management,Okko Buß; Timo Baumann; David Schlangen,,,sigdial2010.txt
+9,2010,paper,Cross-Domain Speech Disfluency Detection,Kallirroi Georgila; Ning Wang; Jonathan Gratch,,,sigdial2010.txt
+9,2010,paper,Validation of a Dialog System for Language Learners,Alicia Sagae; W. Lewis Johnson; Stephen Bodnar,,,sigdial2010.txt
+9,2010,paper,"I’ve said it before, and I’ll say it again: An empirical investigation of the upper bound of the selection approach to dialogue",Sudeep Gandhe; David Traum,,,sigdial2010.txt
+9,2010,paper,Autism and Interactional Aspects of Dialogue,Peter Heeman; Rebecca Lunsford; Ethan Selfridge; Lois Black; Jan van Santen,,,sigdial2010.txt
+9,2010,paper,Detection of time-pressure induced stress in speech via acoustic indicators,Matthew Frampton; Sandeep Sripada; Ricardo Augusto Hoffmann Bion; Stanley Peters,,,sigdial2010.txt
+9,2010,paper,How to Drink from a Fire Hose: One Person Can Annoscribe One Million Utterances in One Month,David Suendermann-Oeft; Jackson Liscombe; Roberto Pieraccini,,,sigdial2010.txt
+9,2010,paper,Advances in the Witchcraft Workbench Project,Alexander Schmitt; Wolfgang Minker; Nada Sharaf,,,sigdial2010.txt
+9,2010,paper,MPOWERS: a Multi Points Of VieW Evaluation Refine Studio,Marianne Laurent; Philippe Bretier,,,sigdial2010.txt
+9,2010,paper,Statistical Dialog Management Methodologies for Real Applications,David Griol; Zoraida Callejas; Ramón López-Cózar,,,sigdial2010.txt
+9,2010,paper,YouBot: A Simple Framework for Building Virtual Networking Agents,Seiji Takegata; Kumiko Tanaka-Ishii,,,sigdial2010.txt
+9,2010,paper,‘How was your day?’ An affective companion ECA prototype,Marc Cavazza; Raúl Santos de la Cámara; Markku Turunen; José Relaño Gil; Jaakko Hakulinen; Nigel Crook; Debora Field,,,sigdial2010.txt
+9,2010,paper,F^2 - New Technique for Recognition of User Emotional States in Spoken Dialogue Systems,Ramón López-Cózar; Jan Silovsky; David Griol,,,sigdial2010.txt
+9,2010,paper,Online Error Detection of Barge-In Utterances by Using Individual Users’ Utterance Histories in Spoken Dialogue System,Kazunori Komatani; Hiroshi G. Okuno,,,sigdial2010.txt
+9,2010,paper,Dialogue Act Modeling in a Complex Task-Oriented Domain,Kristy Boyer; Eun Y. Ha; Robert Phillips; Michael Wallis; Mladen Vouk; James Lester,,,sigdial2010.txt
+9,2010,paper,Hand Gestures in Disambiguating Types of You Expressions in Multiparty Meetings,Tyler Baldwin; Joyce Chai; Katrin Kirchhoff,,,sigdial2010.txt
+9,2010,paper,User-adaptive Coordination of Agent Communicative Behavior in Spoken Dialogue,Kohji Dohsaka; Atsushi Kanemoto; Ryuichiro Higashinaka; Yasuhiro Minami; Eisaku Maeda,,,sigdial2010.txt
+9,2010,paper,Towards an Empirically Motivated Typology of Follow-Up Questions: The Role of Dialogue Context,Manuel Kirschner; Raffaella Bernardi,,,sigdial2010.txt
+9,2010,paper,Assessing the effectiveness of conversational features for dialogue segmentation in medical team meetings and in the AMI corpus,Saturnino Luz; Jing Su,,,sigdial2010.txt
+9,2010,session,Organizers,,,,sigdial2010.txt
+9,2010,talk,Organizing committee,Yasuhiro Katagiri (organizer); Mikio Nakano (organizer),Organizers,,sigdial2010.txt
+10,2011,paper,Strategic Conversation,Alex Lascarides,,,sigdial2011.txt
+10,2011,paper,Spoken Dialog Challenge 2010: Comparison of Live and Control Test Results,Alan W Black; Susanne Burger; Alistair Conkie; Helen Hastie; Simon Keizer; Oliver Lemon; Nicolas Merigaud; Gabriel Parent; Gabriel Schubiner; Blaise Thomson; Jason D. Williams; Kai Yu; Steve Young; Maxine Eskenazi,,,sigdial2011.txt
+10,2011,paper,Which System Differences Matter? Using L1/L2 Regularization to Compare Dialogue Systems,José González-Brenes; Jack Mostow,,,sigdial2011.txt
+10,2011,paper,A Two-Stage Domain Selection Framework for Extensible Multi-Domain Spoken Dialogue Systems,Mikio Nakano; Shun Sato; Kazunori Komatani; Kyoko Matsuyama; Kotaro Funakoshi; Hiroshi G. Okuno,,,sigdial2011.txt
+10,2011,paper,A Comparison of Latent Variable Models For Conversation Analysis,Sourish Chaudhuri; Bhiksha Raj,,,sigdial2011.txt
+10,2011,paper,Toward Learning and Evaluation of Dialogue Policies with Text Examples,David DeVault; Anton Leuski; Kenji Sagae,,,sigdial2011.txt
+10,2011,paper,The Impact of Task-Oriented Feature Sets on HMMs for Dialogue Modeling,Kristy Boyer; Eun Y. Ha; Robert Phillips; James Lester,,,sigdial2011.txt
+10,2011,paper,Spoken Dialogue System based on Information Extraction using Similarity of Predicate Argument Structures,Koichiro Yoshino; Shinsuke Mori; Tatsuya Kawahara,,,sigdial2011.txt
+10,2011,paper,Common Ground and Perspective-taking in Real-time Language Processing,Michael K. Tanenhaus,,,sigdial2011.txt
+10,2011,paper,Giving instructions in virtual environments by corpus based selection,Luciana Benotti; Alexandre Denis,,,sigdial2011.txt
+10,2011,paper,Optimising Natural Language Generation Decision Making For Situated Dialogue,Nina Dethlefs; Heriberto Cuayáhuitl; Jette Viethen,,,sigdial2011.txt
+10,2011,paper,Regulating Dialogue with Gestures - Towards an Empirically Grounded Simulation with Conversational Agents,Kirsten Bergmann; Hannes Rieser; Stefan Kopp,,,sigdial2011.txt
+10,2011,paper,"Multiparty Turn Taking in Situated Dialog: Study, Lessons, and Directions",Dan Bohus; Eric Horvitz,,,sigdial2011.txt
+10,2011,paper,Stability and Accuracy in Incremental Speech Recognition,Ethan Selfridge; Iker Arizmendi; Peter Heeman; Jason D. Williams,,,sigdial2011.txt
+10,2011,paper,Predicting the Micro-Timing of User Input for an Incremental Spoken Dialogue System that Completes a User’s Ongoing Turn,Timo Baumann; David Schlangen,,,sigdial2011.txt
+10,2011,paper,An Empirical Evaluation of a Statistical Dialog System in Public Use,Jason D. Williams,,,sigdial2011.txt
+10,2011,paper,“The day after the day after tomorrow?” A machine learning approach to adaptive temporal expression generation: training and evaluation with real users,Srinivasan Janarthanam; Helen Hastie; Oliver Lemon; Xingkun Liu,,,sigdial2011.txt
+10,2011,paper,Detecting Levels of Interest from Spoken Dialog with Multistream Prediction Feedback and Similarity Based Hierarchical Fusion Learning,William Yang Wang; Julia Hirschberg,,,sigdial2011.txt
+10,2011,paper,Exploring User Satisfaction in a Tutorial Dialogue System,Myroslava Dzikovska; Johanna Moore; Natalie Steinhauser; Gwendolyn Campbell,,,sigdial2011.txt
+10,2011,paper,Modeling and Predicting Quality in Spoken Human-Computer Interaction,Alexander Schmitt; Benjamin Schatz; Wolfgang Minker,,,sigdial2011.txt
+10,2011,paper,Topics as Contextual Indicators for Word Choice in SMS Conversations,Ute Winter; Roni Ben-Aharon; Daniel Chernobrov; Ron Hecht,,,sigdial2011.txt
+10,2011,paper,Multilingual Annotation and Disambiguation of Discourse Connectives for Machine Translation,Thomas Meyer; Andrei Popescu-Belis; Sandrine Zufferey; Bruno Cartoni,,,sigdial2011.txt
+10,2011,paper,Commitments to Preferences in Dialogue,Anais Cadilhac; Nicholas Asher; Farah Benamara; Alex Lascarides,,,sigdial2011.txt
+10,2011,paper,Using Performance Trajectories to Analyze the Immediate Impact of User State Misclassification in an Adaptive Spoken Dialogue System,Kate Forbes-Riley; Diane Litman,,,sigdial2011.txt
+10,2011,paper,Comparing Triggering Policies for Social Behaviors,Rohit Kumar; Carolyn Rosé,,,sigdial2011.txt
+10,2011,paper,Facilitating Mental Modeling in Collaborative Human-Robot Interaction through Adverbial Cues,Gordon Briggs; Matthias Scheutz,,,sigdial2011.txt
+10,2011,paper,Embedded Wizardry,Rebecca J. Passonneau; Susan L. Epstein; Tiziana Ligorio; Joshua Gordon,,,sigdial2011.txt
+10,2011,paper,Toward Construction of Spoken Dialogue System that Evokes Users’ Spontaneous Backchannels,Teruhisa Misu; Etsuo Mizukami; Yoshinori Shiga; Shinichi Kawamoto; Hisashi Kawai; Satoshi Nakamura,,,sigdial2011.txt
+10,2011,paper,Learning to Balance Grounding Rationales for Dialogue Systems,Joshua Gordon; Rebecca J. Passonneau; Susan L. Epstein,,,sigdial2011.txt
+10,2011,paper,An Annotation Scheme for Cross-Cultural Argumentation and Persuasion Dialogues,Kallirroi Georgila; Ron Artstein; Angela Nazarian; Michael Rushforth; David Traum; Katia Sycara,,,sigdial2011.txt
+10,2011,paper,An Approach to the Automated Evaluation of Pipeline Architectures in Natural Language Dialogue Systems,Eliza Margaretha; David DeVault,,,sigdial2011.txt
+10,2011,paper,Perception of Personality and Naturalness through Dialogues by Native Speakers of American English and Arabic,Maxim Makatchev; Reid Simmons,,,sigdial2011.txt
+10,2011,paper,Multi-Policy Dialogue Management,Pierre Lison,,,sigdial2011.txt
+10,2011,paper,A Robotic World Model Framework Designed to Facilitate Human-robot Communication,Meghann Lomas; Ernest Cross; Jonathan Darvill; Robert Garrett; Michael Kopack; Kenneth Whitebread,,,sigdial2011.txt
+10,2011,paper,Improving Pronominal and Deictic Co-Reference Resolution with Multi-Modal Features,Lin Chen; Anruo Wang; Barbara Di Eugenio,,,sigdial2011.txt
+10,2011,paper,Examining the Impacts of Dialogue Content and System Automation on Affect Models in a Spoken Tutorial Dialogue System,Joanna Drummond; Diane Litman,,,sigdial2011.txt
+10,2011,paper,Error Return Plots,Ron Artstein,,,sigdial2011.txt
+10,2011,paper,PARADISE-style Evaluation of a Human-Human Library Corpus,Rebecca J. Passonneau; Irene Alvarado; Phil Crone; Simon Jerome,,,sigdial2011.txt
+10,2011,paper,An Incremental Architecture for the Semantic Annotation of Dialogue Corpora with High-Level Structures. A case of study for the MEDIA corpus,Lina M. Rojas-Barahona; Matthieu Quignard,,,sigdial2011.txt
+10,2011,paper,The CODA System for Monologue-to-Dialogue Generation,Svetlana Stoyanchev; Paul Piwek,,,sigdial2011.txt
+10,2011,paper,Beetle II: an adaptable tutorial dialogue system,Myroslava Dzikovska; Amy Isard; Peter Bell; Johanna Moore; Natalie Steinhauser; Gwendolyn Campbell,,,sigdial2011.txt
+10,2011,paper,Engagement-based Multi-party Dialog with a Humanoid Robot,David Klotz; Johannes Wienke; Julia Peltason; Britta Wrede; Sebastian Wrede; Vasil Khalidov; Jean-Marc Odobez,,,sigdial2011.txt
+10,2011,paper,POMY: A Conversational Virtual Environment for Language Learning in POSTECH,Hyungjong Noh; Kyusong Lee; Sungjin Lee; Gary Geunbae Lee,,,sigdial2011.txt
+10,2011,paper,Rapid Development of Advanced Question-Answering Characters by Non-experts,Sudeep Gandhe; Alysa Taylor; Jillian Gerten; David Traum,,,sigdial2011.txt
+10,2011,paper,A Just-in-Time Document Retrieval System for Dialogues or Monologues,Andrei Popescu-Belis; Majid Yazdani; Alexandre Nanchen; Philip N. Garner,,,sigdial2011.txt
+10,2011,session,Organizers,,,,sigdial2011.txt
+10,2011,talk,Organizing committee,Joyce Chai (organizer); Johanna Moore (organizer); Rebecca J. Passonneau (organizer); David Traum (organizer),Organizers,,sigdial2011.txt
+11,2013,paper,Expressivity and comparison of models of discourse structure,Antoine Venant; Nicholas Asher; Philippe Muller; Pascal Denis; Stergos Afantenos,,,sigdial2013.txt
+11,2013,paper,Unsupervised structured semantic inference for spoken dialog reservation tasks,Alejandra Lorenzo; Lina M. Rojas-Barahona; Christophe Cerisara,,,sigdial2013.txt
+11,2013,paper,Toward a Better Understanding of Causality between Verbal Events: Extraction and Analysis of the Causal Power of Verb-Verb Associations,Mehwish Riaz; Roxana Girju,,,sigdial2013.txt
+11,2013,paper,Training an integrated sentence planner on user dialogue,Brian McMahan; Matthew Stone,,,sigdial2013.txt
+11,2013,paper,Topic Independent Identification of Agreement and Disagreement in Social Media Dialogue,Amita Misra; Marilyn Walker,,,sigdial2013.txt
+11,2013,paper,Automatic Prediction of Friendship via Multi-model Dyadic Features,Zhou Yu; David Gerritsen; Amy Ogan; Alan W Black; Justine Cassell,,,sigdial2013.txt
+11,2013,paper,Stance Classification in Online Debates by Recognizing Users’ Intentions,Sarvesh Ranade; Rajeev Sangal; Radhika Mamidi,,,sigdial2013.txt
+11,2013,paper,Generating More Specific Questions for Acquiring Attributes of Unknown Concepts from Users,Tsugumi Otsuka; Kazunori Komatani; Satoshi Sato; Mikio Nakano,,,sigdial2013.txt
+11,2013,paper,Modeling Collaborative Referring for Situated Referential Grounding,Changsong Liu; Rui Fang; Lanbo She; Joyce Chai,,,sigdial2013.txt
+11,2013,paper,A quantitative view of feedback lexical markers in conversational French,Laurent Prévot; Brigitte Bigi; Roxane Bertrand,,,sigdial2013.txt
+11,2013,paper,On the contribution of discourse structure to topic segmentation,Paula Cardoso; Maite Taboada; Thiago Pardo,,,sigdial2013.txt
+11,2013,paper,Will my Spoken Dialogue System be a Slow Learner ?,Layla El Asri; Romain Laroche,,,sigdial2013.txt
+11,2013,paper,Model-free POMDP optimisation of tutoring systems with echo-state networks,Lucie Daubigney; Matthieu Geist; Olivier Pietquin,,,sigdial2013.txt
+11,2013,paper,Patterns of Importance Variation in Spoken Dialog,Nigel Ward; Karen Richart-Ruiz,,,sigdial2013.txt
+11,2013,paper,Reinforcement Learning of Two-Issue Negotiation Dialogue Policies,Kallirroi Georgila,,,sigdial2013.txt
+11,2013,paper,Dialogue Act Recognition in Synchronous and Asynchronous Conversations,Maryam Tavafi; Yashar Mehdad; Shafiq Joty; Giuseppe Carenini; Raymond Ng,,,sigdial2013.txt
+11,2013,paper,Improving Interaction Quality Recognition Using Error Correction,Stefan Ultes; Wolfgang Minker,,,sigdial2013.txt
+11,2013,paper,A Prolog Datamodel for State Chart XML,Stefan Radomski; Dirk Schnelle-Walka; Stephan Radeck-Arneth,,,sigdial2013.txt
+11,2013,paper,Exploring Features For Localized Detection of Speech Recognition Errors,Eli Pincus; Svetlana Stoyanchev; Julia Hirschberg,,,sigdial2013.txt
+11,2013,paper,Modelling Human Clarification Strategies,Svetlana Stoyanchev; Alex Liu; Julia Hirschberg,,,sigdial2013.txt
+11,2013,paper,Interactive Error Resolution Strategies for Speech-to-Speech Translation Systems,Rohit Kumar; Matthew Roy; Sankaranarayanan Ananthakrishnan; Sanjika Hewavitharana; Frederick Choi,,,sigdial2013.txt
+11,2013,paper,AIDA: Artificial Intelligent Dialogue Agent,Rafael E. Banchs; Ridong Jiang; Seokhwan Kim; Arthur Niswar; Kheng Hui Yeo,,,sigdial2013.txt
+11,2013,paper,Demonstration of an Always-On Companion for Isolated Older Adults,Candace Sidner; Timothy Bickmore; Charles Rich; Barbara Barry; Lazlo Ring; Morteza Behrooz; Mohammad Shayganfar,,,sigdial2013.txt
+11,2013,paper,A Multithreaded Conversational Interface for Pedestrian Navigation and Question Answering,Srinivasan Janarthanam; Oliver Lemon; Xingkun Liu; Phil Bartie; William Mackaness; Tiphaine Dalmas,,,sigdial2013.txt
+11,2013,paper,"Demonstration of the PARLANCE system: a data-driven incremental, spoken dialogue system for interactive search",Helen Hastie; Marie-Aude Aufaure; Panos Alexopoulos; Heriberto Cuayáhuitl; Nina Dethlefs; Milica Gašić; James Henderson; Oliver Lemon; Xingkun Liu; Peter Mika; Nesrine Ben Mustapha; Verena Rieser; Blaise Thomson; Pirros Tsiakoulis; Yves Vanrompay,,,sigdial2013.txt
+11,2013,paper,Multi-step Natural Language Understanding,Pierrick Milhorat; Stephan Schlögl; Gérard Chollet; Jérôme Boudy,,,sigdial2013.txt
+11,2013,paper,WebWOZ: A Platform for Designing and Conducting Web-based Wizard of Oz Experiments,Stephan Schlögl; Saturnino Luz; Gavin Doherty,,,sigdial2013.txt
+11,2013,paper,Exploring the effects of gaze and pauses in situated human-robot interaction,Gabriel Skantze; Anna Hjalmarsson; Catharine Oertel,,,sigdial2013.txt
+11,2013,paper,"Interpreting Situated Dialogue Utterances: an Update Model that Uses Speech, Gaze, and Gesture Information",Casey Kennington; Spyros Kousidis; David Schlangen,,,sigdial2013.txt
+11,2013,paper,Multimodality and Dialogue Act Classification in the RoboHelper Project,Lin Chen; Barbara Di Eugenio,,,sigdial2013.txt
+11,2013,paper,Verbal indicators of psychological distress in interactive dialogue with a virtual human,David DeVault; Kallirroi Georgila; Ron Artstein; Fabrizio Morbini; David Traum; Stefan Scherer; Albert Skip Rizzo; Louis-Philippe Morency,,,sigdial2013.txt
+11,2013,paper,Learning Dialogue Management Models for Task-Oriented Dialogue with Parallel Dialogue and Task Streams,Eun Ha; Christopher Mitchell; Kristy Boyer; James Lester,,,sigdial2013.txt
+11,2013,paper,POMDP-based dialogue manager adaptation to extended domains,Milica Gašić; Catherine Breslin; Matthew Henderson; Dongho Kim; Martin Szummer; Blaise Thomson; Pirros Tsiakoulis; Steve Young,,,sigdial2013.txt
+11,2013,paper,Training and evaluation of an MDP model for social multi-user human-robot interaction,Simon Keizer; Mary Ellen Foster; Oliver Lemon; Andre Gaschler; Manuel Giuliani,,,sigdial2013.txt
+11,2013,paper,Evaluation of Speech Dialog Strategies for Internet Applications in the Car,Hansjörg Hofmann; Ute Ehrlich; André Berton; Angela Mahr; Rafael Math; Christian Müller,,,sigdial2013.txt
+11,2013,paper,Predicting Tasks in Goal-Oriented Spoken Dialog Systems using Semantic Knowledge Bases,Aasish Pappu; Alexander Rudnicky,,,sigdial2013.txt
+11,2013,paper,Surface Text based Dialogue Models for Virtual Humans,Sudeep Gandhe; David Traum,,,sigdial2013.txt
+11,2013,paper,"Speech Reduction, Intensity, and F0 Shape are Cues to Turn-Taking",Oliver Niebuhr; Karin Görs; Evelin Graupe,,,sigdial2013.txt
+11,2013,paper,Gesture Semantics Reconstruction Based on Motion Capturing and Complex Event Processing: a Circular Shape Example,Thies Pfeiffer; Florian Hofmann; Florian Hahn; Hannes Rieser; Insa Röpke,,,sigdial2013.txt
+11,2013,paper,"Open-ended, Extensible System Utterances Are Preferred, Even If They Require Filled Pauses",Timo Baumann; David Schlangen,,,sigdial2013.txt
+11,2013,paper,A Four-Participant Group Facilitation Framework for Conversational Robots,Yoichi Matsuyama; Iwao Akiba; Akihiro Saito; Tetsunori Kobayashi,,,sigdial2013.txt
+11,2013,paper,Tacit Social Contracts for Wheelchairs,Daniel Couto Vale; Vivien Mast,,,sigdial2013.txt
+11,2013,paper,Laugher and Topic Transition in Multiparty Conversation,Emer Gilmartin; Francesca Bonin; Carl Vogel; Nick Campbell,,,sigdial2013.txt
+11,2013,paper,IMHO: An Exploratory Study of Hedging in Web Forums,Liliana Mamani Sanchez; Carl Vogel,,,sigdial2013.txt
+11,2013,paper,Impact of ASR N-Best Information on Bayesian Dialogue Act Recognition,Heriberto Cuayáhuitl; Nina Dethlefs; Helen Hastie; Oliver Lemon,,,sigdial2013.txt
+11,2013,paper,Investigating speaker gaze and pointing behaviour in human-computer interaction with the mint.tools collection,Spyros Kousidis; Casey Kennington; David Schlangen,,,sigdial2013.txt
+11,2013,paper,In-Context Evaluation of Unsupervised Dialogue Act Models for Tutorial Dialogue,Aysu Ezen-Can; Kristy Boyer,,,sigdial2013.txt
+11,2013,paper,Spoken Dialog Systems for Automated Survey Interviewing,Michael Johnston; Patrick Ehlen; Frederick G. Conrad; Michael F. Schober; Christopher Antoun; Stefanie Fail; Andrew Hupp; Lucas Vickers; Huiying Yan; Chan Zhang,,,sigdial2013.txt
+11,2013,paper,Open-domain Utterance Generation for Conversational Dialogue Systems using Web-scale Dependency Structures,Hiroaki Sugiyama; Toyomi Meguro; Ryuichiro Higashinaka; Yasuhiro Minami,,,sigdial2013.txt
+11,2013,paper,Evaluating State Representations for Reinforcement Learning of Turn-Taking Policies in Tutorial Dialogue,Christopher Mitchell; Kristy Boyer; James Lester,,,sigdial2013.txt
+11,2013,paper,A Semi-supervised Approach for Natural Language Call Routing,Tatiana Gasanova; Eugene Zhukov; Roman Sergienko; Eugene Semenkin; Wolfgang Minker,,,sigdial2013.txt
+11,2013,paper,Counseling Dialog System with 5W1H Extraction,Sangdo Han; Kyusong Lee; Donghyeon Lee; Gary Geunbae Lee,,,sigdial2013.txt
+11,2013,paper,Integration and test environment for an in-vehicle dialogue system in the SIMSI project,Staffan Larsson; Sebastian Berlin; Anders Eliasson; Fredrik Kronlid,,,sigdial2013.txt
+11,2013,paper,Weakly and Strongly Constrained Dialogues for Language Learning,Claire Gardent; Alejandra Lorenzo; Laura Perez-Beltrachini; Lina M. Rojas-Barahona,,,sigdial2013.txt
+11,2013,paper,Open-Domain Information Access with Talking Robots,Kristiina Jokinen; Graham Wilcock,,,sigdial2013.txt
+11,2013,paper,Demonstration of the EmoteWizard of Oz Interface for Empathic Robotic Tutors,Shweta Bhargava; Srinivasan Janarthanam; Helen Hastie; Amol Deshmukh; Ruth Aylett; Lee Corrigan; Ginevra Castellano,,,sigdial2013.txt
+11,2013,paper,The Map Task Dialogue System: A Test-bed for Modelling Human-Like Dialogue,Raveesh Meena; Gabriel Skantze; Joakim Gustafson,,,sigdial2013.txt
+11,2013,paper,A Robotic Agent in a Virtual Environment that Performs Situated Incremental Understanding of Navigational Utterances,Takashi Yamauchi; Mikio Nakano; Kotaro Funakoshi,,,sigdial2013.txt
+11,2013,paper,Roundtable: An Online Framework for Building Web-based Conversational Agents,Eric Forbell; Nicolai Kalisch; Fabrizio Morbini; Kelly Christoffersen; Kenji Sagae; David Traum; Albert Skip Rizzo,,,sigdial2013.txt
+11,2013,paper,A Data-driven Model for Timing Feedback in a Map Task Dialogue System,Raveesh Meena; Gabriel Skantze; Joakim Gustafson,,,sigdial2013.txt
+11,2013,paper,Continuously Predicting and Processing Barge-in During a Live Spoken Dialogue Task,Ethan Selfridge; Iker Arizmendi; Peter Heeman; Jason D. Williams,,,sigdial2013.txt
+11,2013,paper,Which ASR should I choose for my dialogue system?,Fabrizio Morbini; Kartik Audhkhasi; Kenji Sagae; Ron Artstein; Doğan Can; Panayiotis Georgiou; Shri Narayanan; Anton Leuski; David Traum,,,sigdial2013.txt
+11,2013,paper,The Dialog State Tracking Challenge,Jason D. Williams; Antoine Raux; Deepak Ramachandran; Alan W Black,,,sigdial2013.txt
+11,2013,paper,Recipe For Building Robust Spoken Dialog State Trackers: Dialog State Tracking Challenge System Description,Sungjin Lee; Maxine Eskenazi,,,sigdial2013.txt
+11,2013,paper,A Simple and Generic Belief Tracking Mechanism for the Dialog State Tracking Challenge: On the believability of observed information,Zhuoran Wang; Oliver Lemon,,,sigdial2013.txt
+11,2013,paper,Multi-domain learning and generalization in dialog state tracking,Jason D. Williams,,,sigdial2013.txt
+11,2013,paper,Structured Discriminative Model For Dialog State Tracking,Sungjin Lee,,,sigdial2013.txt
+11,2013,paper,Comparison of Bayesian Discriminative and Generative Models for Dialogue State Tracking,Lukáš Žilka; David Marek; Matěj Korvas; Filip Jurčíček,,,sigdial2013.txt
+11,2013,paper,Dialog State Tracking using Conditional Random Fields,Hang Ren; Weiqun Xu; Yan Zhang; Yonghong Yan,,,sigdial2013.txt
+11,2013,paper,Engineering Statistical Dialog State Trackers: A Case Study on DSTC,Daejoong Kim; Jaedeug Choi Choi; Kee-Eung Kim; Jungsu Lee; Jinho Sohn,,,sigdial2013.txt
+11,2013,paper,Deep Neural Network Approach for the Dialog State Tracking Challenge,Matthew Henderson; Blaise Thomson; Steve Young,,,sigdial2013.txt
+11,2013,session,Organizers,,,,sigdial2013.txt
+11,2013,talk,Organizing committee,Maxine Eskenazi (organizer); Michael Strube (organizer); Barbara Di Eugenio (organizer); Jason D. Williams (organizer),Organizers,,sigdial2013.txt
+12,2015,paper,Human-Machine Dialogue as a Stochastic Game,Merwan Barlier; Julien Perolat; Romain Laroche; Olivier Pietquin,,,sigdial2015.txt
+12,2015,paper,Knowledge transfer between speakers for personalised dialogue management,Iñigo Casanueva; Thomas Hain; Heidi Christensen; Ricard Marxer; Phil Green,,,sigdial2015.txt
+12,2015,paper,Miscommunication Recovery in Physically Situated Dialogue,Matthew Marge; Alexander Rudnicky,,,sigdial2015.txt
+12,2015,paper,Reinforcement Learning in Multi-Party Trading Dialog,Takuya Hiraoka; Kallirroi Georgila; Elnaz Nouri; David Traum; Satoshi Nakamura,,,sigdial2015.txt
+12,2015,paper,An Incremental Turn-Taking Model with Active System Barge-in for Spoken Dialog Systems,Tiancheng Zhao; Alan W Black; Maxine Eskenazi,,,sigdial2015.txt
+12,2015,paper,Exploring the Effects of Redundancy within a Tutorial Dialogue System: Restating Students’ Responses,Pamela W. Jordan; Patricia Albacete; Sandra Katz,,,sigdial2015.txt
+12,2015,paper,A Discursive Grid Approach to Model Local Coherence in Multi-document Summaries,Márcio Dias; Thiago Pardo,,,sigdial2015.txt
+12,2015,paper,Belief Tracking with Stacked Relational Trees,Deepak Ramachandran; Adwait Ratnaparkhi,,,sigdial2015.txt
+12,2015,paper,"“So, which one is it?” The effect of alternative incremental architectures in a high-performance game-playing agent",Maike Paetzel; Ramesh Manuvinakurike; David DeVault,,,sigdial2015.txt
+12,2015,paper,Towards Taxonomy of Errors in Chat-oriented Dialogue Systems,Ryuichiro Higashinaka; Kotaro Funakoshi; Masahiro Araki; Hiroshi Tsukahara; Yuka Kobayashi; Masahiro Mizukami,,,sigdial2015.txt
+12,2015,paper,PDTB Discourse Parsing as a Tagging Task: The Two Taggers Approach,Or Biran; Kathleen McKeown,,,sigdial2015.txt
+12,2015,paper,Which Synthetic Voice Should I Choose for an Evocative Task?,Eli Pincus; Kallirroi Georgila; David Traum,,,sigdial2015.txt
+12,2015,paper,Dialog Act Annotation for Twitter Conversations,Elina Zarisheva; Tatjana Scheffler,,,sigdial2015.txt
+12,2015,paper,Towards Improving Dialogue Topic Tracking Performances with Wikification of Concept Mentions,Seokhwan Kim; Rafael E. Banchs; Haizhou Li,,,sigdial2015.txt
+12,2015,paper,Exploiting knowledge base to generate responses for natural language dialog listening agents,Sangdo Han; Jeesoo Bang; Seonghan Ryu; Gary Geunbae Lee,,,sigdial2015.txt
+12,2015,paper,Automated Speech Recognition Technology for Dialogue Interaction with Non-Native Interlocutors,Alexei V. Ivanov; Vikram Ramanarayanan; David Suendermann-Oeft; Melissa Lopez; Keelan Evanini; Jidong Tao,,,sigdial2015.txt
+12,2015,paper,Conversational Knowledge Teaching Agent that uses a Knowledge Base,Kyusong Lee; Paul Hongsuck Seo; Junhwi Choi; Sangjun Koo; Gary Geunbae Lee,,,sigdial2015.txt
+12,2015,paper,Information Theoretical and Statistical Features for Intrinsic Plagiarism Detection,Rashedur Rahman,,,sigdial2015.txt
+12,2015,paper,A SIP of CoFee : A Sample of Interesting Productions of Conversational Feedback,Laurent Prévot; Jan Gorisch; Roxane Bertrand; Emilien Gorène; Brigitte Bigi,,,sigdial2015.txt
+12,2015,paper,Reinforcement Learning of Multi-Issue Negotiation Dialogue Policies,Alexandros Papangelis; Kallirroi Georgila,,,sigdial2015.txt
+12,2015,paper,Fast and easy language understanding for dialog systems with Microsoft Language Understanding Intelligent Service (LUIS),Jason D. Williams; Eslam Kamal; Mokhtar Ashour; Hani Amr; Jessica Miller; Geoffrey Zweig,,,sigdial2015.txt
+12,2015,paper,Multilingual WikiTalk: Wikipedia-based talking robots that switch languages,Graham Wilcock; Kristiina Jokinen,,,sigdial2015.txt
+12,2015,paper,Modelling situated human-robot interaction using IrisTK,Gabriel Skantze; Martin Johansson,,,sigdial2015.txt
+12,2015,paper,I Couldn’t Agree More: The Role of Conversational Structure in Agreement and Disagreement Detection in Online Discussions,Sara Rosenthal; Kathleen McKeown,,,sigdial2015.txt
+12,2015,paper,Memory-Based Acquisition of Argument Structures and its Application to Implicit Role Detection,Christian Chiarcos; Niko Schenk,,,sigdial2015.txt
+12,2015,paper,Generating Sentence Planning Variations for Story Telling,Stephanie Lukin; Lena Reed; Marilyn Walker,,,sigdial2015.txt
+12,2015,paper,Evaluating Spoken Dialogue Processing for Time-Offset Interaction,David Traum; Kallirroi Georgila; Ron Artstein; Anton Leuski,,,sigdial2015.txt
+12,2015,paper,The Real Challenge 2014: Progress and Prospects,Maxine Eskenazi; Alan W Black; Sungjin Lee; David Traum,,,sigdial2015.txt
+12,2015,paper,Argument Mining: Extracting Arguments from Online Dialogue,Reid Swanson; Brian Ecker; Marilyn Walker,,,sigdial2015.txt
+12,2015,paper,Multilingual Summarization with Polytope Model,Natalia Vanetik; Marina Litvak,,,sigdial2015.txt
+12,2015,paper,Call Centre Conversation Summarization: A Pilot Task at Multiling 2015,Benoit Favre; Evgeny Stepanov; Jérémy Trione; Frederic Bechet; Giuseppe Riccardi,,,sigdial2015.txt
+12,2015,paper,AllSummarizer system at MultiLing 2015: Multilingual single and multi-document summarization,Abdelkrime Aries; Djamel Eddine Zegour; Khaled Walid Hidouci,,,sigdial2015.txt
+12,2015,paper,Comment-to-Article Linking in the Online News Domain,Ahmet Aker; Emina Kurtic; Mark Hepple; Robert Gaizauskas; Giuseppe Di Fabbrizio,,,sigdial2015.txt
+12,2015,paper,"The University of Alicante at MultiLing 2015: approach, results and further insights",Marta Vicente; Óscar Alcón; Elena Lloret,,,sigdial2015.txt
+12,2015,paper,ExB Text Summarizer,Stefan Thomas; Christian Beutenmüller; Xose de la Puente; Robert Remus; Stefan Bordag,,,sigdial2015.txt
+12,2015,paper,"MultiLing 2015: Multilingual Summarization of Single and Multi-Documents, On-line Fora, and Call-center Conversations",George Giannakopoulos; Jeff Kubina; John Conroy; Josef Steinberger; Benoit Favre; Mijail Kabadjov; Udo Kruschwitz; Massimo Poesio,,,sigdial2015.txt
+12,2015,paper,Stochastic Language Generation in Dialogue using Recurrent Neural Networks with Convolutional Sentence Reranking,Tsung-Hsien Wen; Milica Gašić; Dongho Kim; Nikola Mrkšić; Pei-Hao Su; David Vandyke; Steve Young,,,sigdial2015.txt
+12,2015,paper,The Ubuntu Dialogue Corpus: A Large Dataset for Research in Unstructured Multi-Turn Dialogue Systems,Ryan Lowe; Nissan Pow; Iulian Vlad Serban; Joelle Pineau,,,sigdial2015.txt
+12,2015,paper,Recurrent Polynomial Network for Dialogue State Tracking with Mismatched Semantic Parsers,Qizhe Xie; Kai Sun; Su Zhu; Lu Chen; Kai Yu,,,sigdial2015.txt
+12,2015,paper,Opportunities and Obligations to Take Turns in Collaborative Multi-Party Human-Robot Interaction,Martin Johansson; Gabriel Skantze,,,sigdial2015.txt
+12,2015,paper,Optimising Turn-Taking Strategies With Reinforcement Learning,Hatim Khouzaimi; Romain Laroche; Fabrice Lefèvre,,,sigdial2015.txt
+12,2015,paper,"Acoustic-prosodic entrainment in Slovak, Spanish, English and Chinese: A cross-linguistic comparison",Rivka Levitan; Štefan Beňuš; Agustín Gravano; Julia Hirschberg,,,sigdial2015.txt
+12,2015,paper,A statistical approach for Non-Sentential Utterance Resolution for Interactive QA System,Dinesh Raghu; Sathish Indurthi; Jitendra Ajmera; Sachindra Joshi,,,sigdial2015.txt
+12,2015,paper,The Interplay of User-Centered Dialog Systems and AI Planning,Florian Nothdurft; Gregor Behnke; Pascal Bercher; Susanne Biundo; Wolfgang Minker,,,sigdial2015.txt
+12,2015,paper,Automatic Detection of Miscommunication in Spoken Dialogue Systems,Raveesh Meena; José Lopes; Gabriel Skantze; Joakim Gustafson,,,sigdial2015.txt
+12,2015,paper,Dialogue Management based on Multi-domain Corpus,Wendong Ge; Bo Xu,,,sigdial2015.txt
+12,2015,paper,Quality-adaptive Spoken Dialogue Initiative Selection And Implications On Reward Modelling,Stefan Ultes; Matthias Kraus; Alexander Schmitt; Wolfgang Minker,,,sigdial2015.txt
+12,2015,paper,Metaphor Detection in Discourse,Hyeju Jang; Seungwhan Moon; Yohan Jo; Carolyn Rosé,,,sigdial2015.txt
+12,2015,paper,User Adaptive Restoration for Incorrectly-Segmented Utterances in Spoken Dialogue Systems,Kazunori Komatani; Naoki Hotta; Satoshi Sato; Mikio Nakano,,,sigdial2015.txt
+12,2015,paper,Incremental Coordination: Attention-Centric Speech Production in a Physically Situated Conversational Agent,Zhou Yu; Dan Bohus; Eric Horvitz,,,sigdial2015.txt
+12,2015,paper,Hyper-parameter Optimisation of Gaussian Process Reinforcement Learning for Statistical Dialogue Management,Lu Chen; Pei-Hao Su; Milica Gašić,,,sigdial2015.txt
+12,2015,paper,Learning Domain-Independent Dialogue Policies via Ontology Parameterisation,Zhuoran Wang; Tsung-Hsien Wen; Pei-Hao Su; Yannis Stylianou,,,sigdial2015.txt
+12,2015,paper,Reward Shaping with Recurrent Neural Networks for Speeding up On-Line Policy Learning in Spoken Dialogue Systems,Pei-Hao Su; David Vandyke; Milica Gašić; Nikola Mrkšić; Tsung-Hsien Wen; Steve Young,,,sigdial2015.txt
+12,2015,paper,Effects of Game on User Engagement with Spoken Dialogue System,Hayato Kobayashi; Kaori Tanio; Manabu Sassano,,,sigdial2015.txt
+12,2015,paper,Evaluation of Crowdsourced User Input Data for Spoken Dialog Systems,Maria Schmidt; Markus Müller; Martin Wagner; Sebastian Stüker; Alex Waibel; Hansjörg Hofmann; Steffen Werner,,,sigdial2015.txt
+12,2015,paper,A distributed cloud-based dialog system for conversational application development,Vikram Ramanarayanan; David Suendermann-Oeft; Alexei V. Ivanov; Keelan Evanini,,,sigdial2015.txt
+12,2015,paper,A TV Program Discovery Dialog System using recommendations,Deepak Ramachandran; Mark Fanty; Ronald Provine; Peter Yeh; William Jarrold; Adwait Ratnaparkhi; Benjamin Douglas,,,sigdial2015.txt
+12,2015,paper,Description of the PatientGenesys Dialogue System,Leonardo Campillos Llanos; Dhouha Bouamor; Éric Bilinski; Anne-Laure Ligozat; Pierre Zweigenbaum; Sophie Rosset,,,sigdial2015.txt
+12,2015,paper,The Cohort and Speechify Libraries for Rapid Construction of Speech Enabled Applications for Android,Tejaswi Kasturi; Haojian Jin; Aasish Pappu; Sungjin Lee; Beverley Harrison; Ramana Murthy; Amanda Stent,,,sigdial2015.txt
+12,2015,session,Organizers,,,,sigdial2015.txt
+12,2015,talk,Organizing committee,Alexander Koller (organizer); Gabriel Skantze (organizer); Filip Jurčíček (organizer); Masahiro Araki (organizer); Carolyn Rosé (organizer),Organizers,,sigdial2015.txt
+13,2016,paper,Towards End-to-End Learning for Dialog State Tracking and Management using Deep Reinforcement Learning,Tiancheng Zhao; Maxine Eskenazi,,,sigdial2016.txt
+13,2016,paper,Task Lineages: Dialog State Tracking for Flexible Interaction,Sungjin Lee; Amanda Stent,,,sigdial2016.txt
+13,2016,paper,Joint Online Spoken Language Understanding and Language Modeling With Recurrent Neural Networks,Bing Liu; Ian Lane,,,sigdial2016.txt
+13,2016,paper,Creating and Characterizing a Diverse Corpus of Sarcasm in Dialogue,Shereen Oraby; Vrindavan Harrison; Lena Reed; Ernesto Hernandez; Ellen Riloff; Marilyn Walker,,,sigdial2016.txt
+13,2016,paper,The SENSEI Annotated Corpus: Human Summaries of Reader Comment Conversations in On-line News,Emma Barker; Monica Lestari Paramita; Ahmet Aker; Emina Kurtic; Mark Hepple; Robert Gaizauskas,,,sigdial2016.txt
+13,2016,paper,Special Session - The Future Directions of Dialogue-Based Intelligent Personal Assistants,Yoichi Matsuyama; Alexandros Papangelis,,,sigdial2016.txt
+13,2016,paper,A Wizard-of-Oz Study on A Non-Task-Oriented Dialog Systems That Reacts to User Engagement,Zhou Yu; Leah Nicolich-Henkin; Alan W Black; Alexander Rudnicky,,,sigdial2016.txt
+13,2016,paper,Classifying Emotions in Customer Support Dialogues in Social Media,Jonathan Herzig; Guy Feigenblat; Michal Shmueli-Scheuer; David Konopnicki; Anat Rafaeli; Daniel Altman; David Spivak,,,sigdial2016.txt
+13,2016,paper,Cultural Communication Idiosyncrasies in Human-Computer Interaction,Juliana Miehle; Koichiro Yoshino; Louisa Pragst; Stefan Ultes; Satoshi Nakamura; Wolfgang Minker,,,sigdial2016.txt
+13,2016,paper,Using phone features to improve dialogue state tracking generalisation to unseen states,Iñigo Casanueva; Thomas Hain; Mauro Nicolao; Phil Green,,,sigdial2016.txt
+13,2016,paper,Character Identification on Multiparty Conversation: Identifying Mentions of Characters in TV Shows,Yu-Hsin Chen; Jinho D. Choi,,,sigdial2016.txt
+13,2016,paper,Policy Networks with Two-Stage Training for Dialogue Systems,Mehdi Fatemi; Layla El Asri; Hannes Schulz; Jing He; Kaheer Suleman,,,sigdial2016.txt
+13,2016,paper,Language Portability for Dialogue Systems: Translating a Question-Answering System from English into Tamil,Satheesh Ravi; Ron Artstein,,,sigdial2016.txt
+13,2016,paper,Extracting PDTB Discourse Relations from Student Essays,Kate Forbes-Riley; Fan Zhang; Diane Litman,,,sigdial2016.txt
+13,2016,paper,Empirical comparison of dependency conversions for RST discourse trees,Katsuhiko Hayashi; Tsutomu Hirao; Masaaki Nagata,,,sigdial2016.txt
+13,2016,paper,The Role of Discourse Units in Near-Extractive Summarization,Junyi Jessy Li; Kapil Thadani; Amanda Stent,,,sigdial2016.txt
+13,2016,paper,Initiations and Interruptions in a Spoken Dialog System,Leah Nicolich-Henkin; Carolyn Rosé; Alan W Black,,,sigdial2016.txt
+13,2016,paper,Analyzing Post-dialogue Comments by Speakers – How Do Humans Personalize Their Utterances in Dialogue? –,Toru Hirano; Ryuichiro Higashinaka; Yoshihiro Matsuo,,,sigdial2016.txt
+13,2016,paper,On the Contribution of Discourse Structure on Text Complexity Assessment,Elnaz Davoodi; Leila Kosseim,,,sigdial2016.txt
+13,2016,paper,Syntactic parsing of chat language in contact center conversation corpus,Alexis Nasr; Geraldine Damnati; Aleksandra Guerraz; Frederic Bechet,,,sigdial2016.txt
+13,2016,paper,A Context-aware Natural Language Generator for Dialogue Systems,Ondřej Dušek; Filip Jurčíček,,,sigdial2016.txt
+13,2016,paper,Identifying Teacher Questions Using Automatic Speech Recognition in Classrooms,Nathaniel Blanchard; Patrick Donnelly; Andrew M. Olney; Borhan Samei; Brooke Ward; Xiaoyi Sun; Sean Kelly; Martin Nystrand; Sidney K. D’Mello,,,sigdial2016.txt
+13,2016,paper,A framework for the automatic inference of stochastic turn-taking styles,Kornel Laskowski,,,sigdial2016.txt
+13,2016,paper,"Talking with ERICA, an autonomous android",Koji Inoue; Pierrick Milhorat; Divesh Lala; Tianyu Zhao; Tatsuya Kawahara,,,sigdial2016.txt
+13,2016,paper,Rapid Prototyping of Form-driven Dialogue Systems Using an Open-source Framework,Svetlana Stoyanchev; Pierre Lison; Srinivas Bangalore,,,sigdial2016.txt
+13,2016,paper,LVCSR System on a Hybrid GPU-CPU Embedded Platform for Real-Time Dialog Applications,Alexei V. Ivanov; Patrick L. Lange; David Suendermann-Oeft,,,sigdial2016.txt
+13,2016,paper,Socially-Aware Animated Intelligent Personal Assistant Agent,Yoichi Matsuyama; Arjun Bhardwaj; Ran Zhao; Oscar Romeo; Sushma Akoju; Justine Cassell,,,sigdial2016.txt
+13,2016,paper,Selection method of an appropriate response in chat-oriented dialogue systems,Hideaki Mori; Masahiro Araki,,,sigdial2016.txt
+13,2016,paper,Real-Time Understanding of Complex Discriminative Scene Descriptions,Ramesh Manuvinakurike; Casey Kennington; David DeVault; David Schlangen,,,sigdial2016.txt
+13,2016,paper,Supporting Spoken Assistant Systems with a Graphical User Interface that Signals Incremental Understanding and Prediction State,Casey Kennington; David Schlangen,,,sigdial2016.txt
+13,2016,paper,Toward incremental dialogue act segmentation in fast-paced interactive dialogue systems,Ramesh Manuvinakurike; Maike Paetzel; Cheng Qu; David Schlangen; David DeVault,,,sigdial2016.txt
+13,2016,paper,On the Evaluation of Dialogue Systems with Next Utterance Classification,Ryan Lowe; Iulian Vlad Serban; Michael Noseworthy; Laurent Charlin; Joelle Pineau,,,sigdial2016.txt
+13,2016,paper,Towards Using Conversations with Spoken Dialogue Systems in the Automated Assessment of Non-Native Speakers of English,Diane Litman; Steve Young; Mark Gales; Kate Knill; Karen Ottewell; Rogier van Dalen; David Vandyke,,,sigdial2016.txt
+13,2016,paper,Measuring the Similarity of Sentential Arguments in Dialogue,Amita Misra; Brian Ecker; Marilyn Walker,,,sigdial2016.txt
+13,2016,paper,"Investigating Fluidity for Human-Robot Interaction with Real-time, Real-world Grounding Strategies",Julian Hough; David Schlangen,,,sigdial2016.txt
+13,2016,paper,Do Characters Abuse More Than Words?,Yashar Mehdad; Joel Tetreault,,,sigdial2016.txt
+13,2016,paper,Towards a dialogue system that supports rich visualizations of data,Abhinav Kumar; Jillian Aurisano; Barbara Di Eugenio; Andrew Johnson; Alberto Gonzalez; Jason Leigh,,,sigdial2016.txt
+13,2016,paper,Analyzing the Effect of Entrainment on Dialogue Acts,Masahiro Mizukami; Koichiro Yoshino; Graham Neubig; David Traum; Satoshi Nakamura,,,sigdial2016.txt
+13,2016,paper,Towards an Entertaining Natural Language Generation System: Linguistic Peculiarities of Japanese Fictional Characters,Chiaki Miyazaki; Toru Hirano; Ryuichiro Higashinaka; Yoshihiro Matsuo,,,sigdial2016.txt
+13,2016,paper,Reference Resolution in Situated Dialogue with Learned Semantics,Xiaolong Li; Kristy Boyer,,,sigdial2016.txt
+13,2016,paper,Training an adaptive dialogue policy for interactive learning of visually grounded word meanings,Yanchao Yu; Arash Eshghi; Oliver Lemon,,,sigdial2016.txt
+13,2016,paper,Learning Fine-Grained Knowledge about Contingent Relations between Everyday Events,Elahe Rahimtoroghi; Ernesto Hernandez; Marilyn Walker,,,sigdial2016.txt
+13,2016,paper,When do we laugh?,Ye Tian; Chiara Mazzocconi; Jonathan Ginzburg,,,sigdial2016.txt
+13,2016,paper,Small Talk Improves User Impressions of Interview Dialogue Systems,Takahiro Kobori; Mikio Nakano; Tomoaki Nakamura,,,sigdial2016.txt
+13,2016,paper,Automatic Recognition of Conversational Strategies in the Service of a Socially-Aware Dialog System,Ran Zhao; Tanmay Sinha; Alan W Black; Justine Cassell,,,sigdial2016.txt
+13,2016,paper,Neural Utterance Ranking Model for Conversational Dialogue Systems,Michimasa Inaba; Kenichi Takahashi,,,sigdial2016.txt
+13,2016,paper,Strategy and Policy Learning for Non-Task-Oriented Conversational Systems,Zhou Yu; Ziyu Xu; Alan W Black; Alexander Rudnicky,,,sigdial2016.txt
+13,2016,session,Organizers,,,,sigdial2016.txt
+13,2016,talk,Organizing committee,Raquel Fernández (organizer); Wolfgang Minker (organizer); Giuseppe Carenini (organizer); Ryuichiro Higashinaka (organizer); Ron Artstein (organizer); Alesia Gainer (organizer),Organizers,,sigdial2016.txt
+14,2017,paper,Automatic Mapping of French Discourse Connectives to PDTB Discourse Relations,Majid Laali; Leila Kosseim,,,sigdial2017.txt
+14,2017,paper,Towards Full Text Shallow Discourse Relation Annotation: Experiments with Cross-Paragraph Implicit Relations in the PDTB,Rashmi Prasad; Kate Forbes-Riley; Alan Lee,,,sigdial2017.txt
+14,2017,paper,User-initiated Sub-dialogues in State-of-the-art Dialogue Systems,Staffan Larsson,,,sigdial2017.txt
+14,2017,paper,A Multimodal Dialogue System for Medical Decision Support inside Virtual Reality,Alexander Prange; Margarita Chikobava; Peter Poller; Michael Barz; Daniel Sonntag,,,sigdial2017.txt
+14,2017,paper,Generative Encoder-Decoder Models for Task-Oriented Spoken Dialog Systems with Chatting Capability,Tiancheng Zhao; Allen Lu; Kyusong Lee; Maxine Eskenazi,,,sigdial2017.txt
+14,2017,paper,Key-Value Retrieval Networks for Task-Oriented Dialogue,Mihail Eric; Lakshmi Krishnan; Francois Charette; Christopher D. Manning,,,sigdial2017.txt
+14,2017,paper,Lexical Acquisition through Implicit Confirmations over Multiple Dialogues,Kohei Ono; Ryu Takeda; Eric Nichols; Mikio Nakano; Kazunori Komatani,,,sigdial2017.txt
+14,2017,paper,Utterance Intent Classification of a Spoken Dialogue System with Efficiently Untied Recursive Autoencoders,Tsuneo Kato; Atsushi Nagai; Naoki Noda; Ryosuke Sumitomo; Jianming Wu; Seiichi Yamamoto,,,sigdial2017.txt
+14,2017,paper,Reward-Balancing for Statistical Spoken Dialogue Systems using Multi-objective Reinforcement Learning,Stefan Ultes; Paweł Budzianowski; Iñigo Casanueva; Nikola Mrkšić; Lina M. Rojas-Barahona; Pei-Hao Su; Tsung-Hsien Wen; Milica Gašić; Steve Young,,,sigdial2017.txt
+14,2017,paper,Automatic Measures to Characterise Verbal Alignment in Human-Agent Interaction,Guillaume Dubuisson Duplessis; Chloé Clavel; Frédéric Landragin,,,sigdial2017.txt
+14,2017,paper,Demonstration of interactive teaching for end-to-end dialog control with hybrid code networks,Jason D. Williams; Lars Liden,,,sigdial2017.txt
+14,2017,paper,Sub-domain Modelling for Dialogue Management with Hierarchical Reinforcement Learning,Paweł Budzianowski; Stefan Ultes; Pei-Hao Su; Nikola Mrkšić; Tsung-Hsien Wen; Iñigo Casanueva; Lina M. Rojas-Barahona; Milica Gašić,,,sigdial2017.txt
+14,2017,paper,MACA: A Modular Architecture for Conversational Agents,Hoai Phuoc Truong; Prasanna Parthasarathi; Joelle Pineau,,,sigdial2017.txt
+14,2017,paper,Sequential Dialogue Context Modeling for Spoken Language Understanding,Ankur Bapna; Gokhan Tur; Dilek Hakkani-Tur; Larry Heck,,,sigdial2017.txt
+14,2017,paper,Redundancy Localization for the Conversationalization of Unstructured Responses,Sebastian Krause; Mikhail Kozhevnikov; Eric Malmi; Daniele Pighin,,,sigdial2017.txt
+14,2017,paper,"Attentive listening system with backchanneling, response generation and flexible turn-taking",Divesh Lala; Pierrick Milhorat; Koji Inoue; Masanari Ishida; Katsuya Takanashi; Tatsuya Kawahara,,,sigdial2017.txt
+14,2017,paper,Natural Language Input for In-Car Spoken Dialog Systems: How Natural is Natural?,Patricia Braunger; Wolfgang Maier,,,sigdial2017.txt
+14,2017,paper,Sample-efficient Actor-Critic Reinforcement Learning with Supervised Data for Dialogue Management,Pei-Hao Su; Paweł Budzianowski; Stefan Ultes; Milica Gašić; Steve Young,,,sigdial2017.txt
+14,2017,paper,A surprisingly effective out-of-the-box char2char model on the E2E NLG Challenge dataset,Shubham Agarwal; Marc Dymetman,,,sigdial2017.txt
+14,2017,paper,Interaction Quality Estimation Using Long Short-Term Memories,Niklas Rach; Wolfgang Minker; Stefan Ultes,,,sigdial2017.txt
+14,2017,paper,"DialPort, Gone Live: An Update After A Year of Development",Kyusong Lee; Tiancheng Zhao; Yulun Du; Edward Cai; Allen Lu; Eli Pincus; David Traum; Stefan Ultes; Lina M. Rojas-Barahona; Milica Gašić; Steve Young; Maxine Eskenazi,,,sigdial2017.txt
+14,2017,paper,Evaluating Natural Language Understanding Services for Conversational Question Answering Systems,Daniel Braun; Adrian Hernandez Mendez; Florian Matthes; Manfred Langen,,,sigdial2017.txt
+14,2017,paper,The Role of Conversation Context for Sarcasm Detection in Online Interactions,Debanjan Ghosh; Alexander Richard Fabbri; Smaranda Muresan,,,sigdial2017.txt
+14,2017,paper,VOILA: An Optimised Dialogue System for Interactively Learning Visually-Grounded Word Meanings (Demonstration System),Yanchao Yu; Arash Eshghi; Oliver Lemon,,,sigdial2017.txt
+14,2017,paper,The E2E Dataset: New Challenges For End-to-End Generation,Jekaterina Novikova; Ondřej Dušek; Verena Rieser,,,sigdial2017.txt
+14,2017,paper,Frames: a corpus for adding memory to goal-oriented dialogue systems,Layla El Asri; Hannes Schulz; Shikhar Sharma; Jeremie Zumer; Justin Harris; Emery Fine; Rahul Mehrotra; Kaheer Suleman,,,sigdial2017.txt
+14,2017,paper,"Towards a General, Continuous Model of Turn-taking in Spoken Dialogue using LSTM Recurrent Neural Networks",Gabriel Skantze,,,sigdial2017.txt
+14,2017,paper,Neural-based Natural Language Generation in Dialogue using RNN Encoder-Decoder with Semantic Aggregation,Van-Khanh Tran; Le-Minh Nguyen; Satoshi Tojo,,,sigdial2017.txt
+14,2017,paper,Beyond On-hold Messages: Conversational Time-buying in Task-oriented Dialogue,Soledad López Gambino; Sina Zarrieß; David Schlangen,,,sigdial2017.txt
+14,2017,paper,Neural-based Context Representation Learning for Dialog Act Classification,Daniel Ortega; Ngoc Thang Vu,,,sigdial2017.txt
+14,2017,paper,Predicting Success in Goal-Driven Human-Human Dialogues,Michael Noseworthy; Jackie Chi Kit Cheung; Joelle Pineau,,,sigdial2017.txt
+14,2017,paper,Generating and Evaluating Summaries for Partial Email Threads: Conversational Bayesian Surprise and Silver Standards,Jordon Johnson; Vaden Masrani; Giuseppe Carenini; Raymond Ng,,,sigdial2017.txt
+14,2017,paper,Enabling robust and fluid spoken dialogue with cognitively impaired users,Ramin Yaghoubzadeh; Stefan Kopp,,,sigdial2017.txt
+14,2017,paper,Adversarial evaluation for open-domain dialogue generation,Elia Bruni; Raquel Fernández,,,sigdial2017.txt
+14,2017,paper,Exploring Joint Neural Model for Sentence Level Discourse Parsing and Sentiment Analysis,Bita Nejat; Giuseppe Carenini; Raymond Ng,,,sigdial2017.txt
+14,2017,paper,Predicting Causes of Reformulation in Intelligent Assistants,Shumpei Sano; Nobuhiro Kaji; Manabu Sassano,,,sigdial2017.txt
+14,2017,paper,Are you serious?: Rhetorical Questions and Sarcasm in Social Media Dialog,Shereen Oraby; Vrindavan Harrison; Amita Misra; Ellen Riloff; Marilyn Walker,,,sigdial2017.txt
+14,2017,paper,Finding Structure in Figurative Language: Metaphor Detection with Topic-based Frames,Hyeju Jang; Keith Maki; Eduard Hovy; Carolyn Rosé,,,sigdial2017.txt
+14,2017,paper,Using Reinforcement Learning to Model Incrementality in a Fast-Paced Dialogue Game,Ramesh Manuvinakurike; David DeVault; Kallirroi Georgila,,,sigdial2017.txt
+14,2017,paper,Inferring Narrative Causality between Event Pairs in Films,Zhichao Hu; Marilyn Walker,,,sigdial2017.txt
+14,2017,paper,Lessons in Dialogue System Deployment,Anton Leuski; Ron Artstein,,,sigdial2017.txt
+14,2017,paper,Information Navigation System with Discovering User Interests,Koichiro Yoshino; Yu Suzuki; Satoshi Nakamura,,,sigdial2017.txt
+14,2017,paper,Modelling Protagonist Goals and Desires in First-Person Narrative,Elahe Rahimtoroghi; Jiaqi Wu; Ruimin Wang; Pranav Anand; Marilyn Walker,,,sigdial2017.txt
+14,2017,paper,SHIHbot: A Facebook chatbot for Sexual Health Information on HIV/AIDS,Jacqueline Brixey; Rens Hoegen; Wei Lan; Joshua Rusow; Karan Singla; Xusen Yin; Ron Artstein; Anton Leuski,,,sigdial2017.txt
+14,2017,paper,How Would You Say It? Eliciting Lexically Diverse Dialogue for Supervised Semantic Parsing,Abhilasha Ravichander; Thomas Manzini; Matthias Grabmair; Graham Neubig; Jonathan Francis; Eric Nyberg,,,sigdial2017.txt
+14,2017,paper,Not All Dialogues are Created Equal: Instance Weighting for Neural Conversational Models,Pierre Lison; Serge Bibauw,,,sigdial2017.txt
+14,2017,paper,A data-driven model of explanations for a chatbot that helps to practice conversation in a foreign language,Sviatlana Höhn,,,sigdial2017.txt
+14,2017,session,Organizers,,,,sigdial2017.txt
+14,2017,talk,Organizing committee,Kristiina Jokinen (organizer); Manfred Stede (organizer); David DeVault (organizer); Annie Louis (organizer),Organizers,,sigdial2017.txt
+15,2019,paper,Deep Reinforcement Learning For Modeling Chit-Chat Dialog With Discrete Attributes,Chinnadhurai Sankar; Sujith Ravi,,,sigdial2019.txt
+15,2019,paper,Improving Interaction Quality Estimation with BiLSTMs and the Impact on Dialogue Policy Learning,Stefan Ultes,,,sigdial2019.txt
+15,2019,paper,Lifelong and Interactive Learning of Factual Knowledge in Dialogues,Sahisnu Mazumder; Bing Liu; Shuai Wang; Nianzu Ma,,,sigdial2019.txt
+15,2019,paper,Few-Shot Dialogue Generation Without Annotated Data: A Transfer Learning Approach,Igor Shalyminov; Sungjin Lee; Arash Eshghi; Oliver Lemon,,,sigdial2019.txt
+15,2019,paper,SIM: A Slot-Independent Neural Model for Dialogue State Tracking,Chenguang Zhu; Michael Zeng; Xuedong Huang,,,sigdial2019.txt
+15,2019,paper,"Simple, Fast, Accurate Intent Classification and Slot Labeling for Goal-Oriented Dialogue Systems",Arshit Gupta; John Hewitt; Katrin Kirchhoff,,,sigdial2019.txt
+15,2019,paper,Time Masking: Leveraging Temporal Information in Spoken Dialogue Systems,Rylan Conway; Lambert Mathias,,,sigdial2019.txt
+15,2019,paper,To Combine or Not To Combine? A Rainbow Deep Reinforcement Learning Agent for Dialog Policies,Dirk Väth; Ngoc Thang Vu,,,sigdial2019.txt
+15,2019,paper,Contextualized Representations for Low-resource Utterance Tagging,Bhargavi Paranjape; Graham Neubig,,,sigdial2019.txt
+15,2019,paper,Capturing Dialogue State Variable Dependencies with an Energy-based Neural Dialogue State Tracker,Anh Duong Trinh; Robert J. Ross; John D. Kelleher,,,sigdial2019.txt
+15,2019,paper,Leveraging Non-Conversational Tasks for Low Resource Slot Filling: Does it help?,Samuel Louvan; Bernardo Magnini,,,sigdial2019.txt
+15,2019,paper,Collaborative Multi-Agent Dialogue Model Training Via Reinforcement Learning,Alexandros Papangelis; Yi-Chia Wang; Piero Molino; Gokhan Tur,,,sigdial2019.txt
+15,2019,paper,Scoring Interactional Aspects of Human-Machine Dialog for Language Learning and Assessment using Text Features,Vikram Ramanarayanan; Matthew Mulholland; Yao Qian,,,sigdial2019.txt
+15,2019,paper,Spoken Conversational Search for General Knowledge,Lina M. Rojas-Barahona; Pascal Bellec; Benoit Besset; Martinho Dos-Santos; Johannes Heinecke; Munshi Asadullah; Olivier Le-Blouch; Jean Y. Lancien; Geraldine Damnati; Emmanuel Mory; Frédéric Herledan,,,sigdial2019.txt
+15,2019,paper,"Graph2Bots, Unsupervised Assistance for Designing Chatbots",Jean-Leon Bouraoui; Sonia Le Meitour; Romain Carbou; Lina M. Rojas-Barahona; Vincent Lemaire,,,sigdial2019.txt
+15,2019,paper,On a Chatbot Conducting Dialogue-in-Dialogue,Boris Galitsky; Dmitry Ilvovsky; Elizaveta Goncharova,,,sigdial2019.txt
+15,2019,paper,DeepCopy: Grounded Response Generation with Hierarchical Pointer Networks,Semih Yavuz; Abhinav Rastogi; Guan-Lin Chao; Dilek Hakkani-Tur,,,sigdial2019.txt
+15,2019,paper,Towards End-to-End Learning for Efficient Dialogue Agent by Modeling Looking-ahead Ability,Zhuoxuan Jiang; Xian-Ling Mao; Ziming Huang; Jie Ma; Shaochun Li,,,sigdial2019.txt
+15,2019,paper,Unsupervised Dialogue Spectrum Generation for Log Dialogue Ranking,Xinnuo Xu; Yizhe Zhang; Lars Liden; Sungjin Lee,,,sigdial2019.txt
+15,2019,paper,Tree-Structured Semantic Encoder with Knowledge Sharing for Domain Adaptation in Natural Language Generation,Bo-Hsiang Tseng; Paweł Budzianowski; Yen-chen Wu; Milica Gašić,,,sigdial2019.txt
+15,2019,paper,Structured Fusion Networks for Dialog,Shikib Mehri; Tejas Srinivasan; Maxine Eskenazi,,,sigdial2019.txt
+15,2019,paper,Flexibly-Structured Model for Task-Oriented Dialogues,Lei Shu; Piero Molino; Mahdi Namazifar; Hu Xu; Bing Liu; Huaixiu Zheng; Gokhan Tur,,,sigdial2019.txt
+15,2019,paper,FriendsQA: Open-Domain Question Answering on TV Show Transcripts,Zhengzhe Yang; Jinho D. Choi,,,sigdial2019.txt
+15,2019,paper,Foundations of Collaborative Task-Oriented Dialogue: What’s in a Slot?,Philip Cohen,,,sigdial2019.txt
+15,2019,paper,Speaker-adapted neural-network-based fusion for multimodal reference resolution,Diana Kleingarn; Nima Nabizadeh; Martin Heckmann; Dorothea Kolossa,,,sigdial2019.txt
+15,2019,paper,Learning Question-Guided Video Representation for Multi-Turn Video Question Answering,Guan-Lin Chao; Abhinav Rastogi; Semih Yavuz; Dilek Hakkani-Tur; Jindong Chen; Ian Lane,,,sigdial2019.txt
+15,2019,paper,Zero-shot transfer for implicit discourse relation classification,Murathan Kurfalı; Robert Östling,,,sigdial2019.txt
+15,2019,paper,A Quantitative Analysis of Patients’ Narratives of Heart Failure,Sabita Acharya; Barbara Di Eugenio; Andrew Boyd; Richard Cameron; Karen Dunn Lopez; Pamela Martyn-Nemeth; Debaleena Chattopadhyay; Pantea Habibi; Carolyn Dickens; Haleh Vatani; Amer Ardati,,,sigdial2019.txt
+15,2019,paper,TDDiscourse: A Dataset for Discourse-Level Temporal Ordering of Events,Aakanksha Naik; Luke Breitfeller; Carolyn Rosé,,,sigdial2019.txt
+15,2019,paper,Real Life Application of a Question Answering System Using BERT Language Model,Francesca Alloatti; Luigi Di Caro; Gianpiero Sportelli,,,sigdial2019.txt
+15,2019,paper,Hierarchical Multi-Task Natural Language Understanding for Cross-domain Conversational AI: HERMIT NLU,Andrea Vanzo; Emanuele Bastianelli; Oliver Lemon,,,sigdial2019.txt
+15,2019,paper,Dialog State Tracking: A Neural Reading Comprehension Approach,Shuyang Gao; Abhishek Sethi; Sanchit Agarwal; Tagyoung Chung; Dilek Hakkani-Tur,,,sigdial2019.txt
+15,2019,paper,Cross-Corpus Data Augmentation for Acoustic Addressee Detection,Oleg Akhtiamov; Ingo Siegert; Alexey Karpov; Wolfgang Minker,,,sigdial2019.txt
+15,2019,paper,A Scalable Method for Quantifying the Role of Pitch in Conversational Turn-Taking,Kornel Laskowski; Marcin Wlodarczak; Mattias Heldner,,,sigdial2019.txt
+15,2019,paper,A Large-Scale User Study of an Alexa Prize Chatbot: Effect of TTS Dynamism on Perceived Quality of Social Dialog,Michelle Cohn; Chun-Yen Chen; Zhou Yu,,,sigdial2019.txt
+15,2019,paper,Influence of Time and Risk on Response Acceptability in a Simple Spoken Dialogue System,Andisheh Partovi; Ingrid Zukerman,,,sigdial2019.txt
+15,2019,paper,Characterizing the Response Space of Questions: a Corpus Study for English and Polish,Jonathan Ginzburg; Zulipiye Yusupujiang; Chuyuan Li; Kexin Ren; Paweł Łupkowski,,,sigdial2019.txt
+15,2019,paper,From Explainability to Explanation: Using a Dialogue Setting to Elicit Annotations with Justifications,Nazia Attari; Martin Heckmann; David Schlangen,,,sigdial2019.txt
+15,2019,paper,Prediction of User Emotion and Dialogue Success Using Audio Spectrograms and Convolutional Neural Networks,Athanasios Lykartsis; Margarita Kotti,,,sigdial2019.txt
+15,2019,paper,Modelling Adaptive Presentations in Human-Robot Interaction using Behaviour Trees,Nils Axelsson; Gabriel Skantze,,,sigdial2019.txt
+15,2019,paper,Coached Conversational Preference Elicitation: A Case Study in Understanding Movie Preferences,Filip Radlinski; Krisztian Balog; Bill Byrne; Karthik Krishnamoorthi,,,sigdial2019.txt
+15,2019,paper,A Crowd-based Evaluation of Abuse Response Strategies in Conversational Agents,Amanda Cercas Curry; Verena Rieser,,,sigdial2019.txt
+15,2019,paper,A Dynamic Strategy Coach for Effective Negotiation,Yiheng Zhou; He He; Alan W Black; Yulia Tsvetkov,,,sigdial2019.txt
+15,2019,paper,Investigating Evaluation of Open-Domain Dialogue Systems With Human Generated Multiple References,Prakhar Gupta; Shikib Mehri; Tiancheng Zhao; Amy Pavel; Maxine Eskenazi; Jeffrey Bigham,,,sigdial2019.txt
+15,2019,paper,User Evaluation of a Multi-dimensional Statistical Dialogue System,Simon Keizer; Ondřej Dušek; Xingkun Liu; Verena Rieser,,,sigdial2019.txt
+15,2019,paper,Dialogue Act Classification in Team Communication for Robot Assisted Disaster Response,Tatiana Anikina; Ivana Kruijff-Korbayova,,,sigdial2019.txt
+15,2019,paper,Multi-Task Learning of System Dialogue Act Selection for Supervised Pretraining of Goal-Oriented Dialogue Policies,Sarah McLeod; Ivana Kruijff-Korbayova; Bernd Kiefer,,,sigdial2019.txt
+15,2019,paper,B. Rex: a dialogue agent for book recommendations,Mitchell Abrams; Luke Gessler; Matthew Marge,,,sigdial2019.txt
+15,2019,paper,SpaceRefNet: a neural approach to spatial reference resolution in a real city environment,Dmytro Kalpakchi; Johan Boye,,,sigdial2019.txt
+15,2019,paper,Which aspects of discourse relations are hard to learn? Primitive decomposition for discourse relation classification,Charlotte Roze; Chloé Braud; Philippe Muller,,,sigdial2019.txt
+15,2019,paper,Discourse Relation Prediction: Revisiting Word Pairs with Convolutional Networks,Siddharth Varia; Christopher Hidey; Tuhin Chakrabarty,,,sigdial2019.txt
+15,2019,session,Organizers,,,,sigdial2019.txt
+15,2019,talk,Organizing committee,Satoshi Nakamura (organizer); Milica Gašić (organizer); Ingrid Zukerman (organizer); Gabriel Skantze (organizer); Mikio Nakano (organizer); Alexandros Papangelis (organizer); Stefan Ultes (organizer); Koichiro Yoshino (organizer),Organizers,,sigdial2019.txt
