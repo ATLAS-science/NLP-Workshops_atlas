@@ -1,0 +1,16 @@
+# RepEval 2017, held with EMNLP 2017
+# source: https://aclanthology.org/volumes/W17-53/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+The RepEval 2017 Shared Task: Multi-Genre Natural Language Inference with Sentence Representations | Nikita Nangia {Nikita Nangia Dblpbjjxcdjh}; Adina Williams {Adina Williams Dblpbjjxcbae}; Angeliki Lazaridou {Angeliki Lazaridou Dblphjxjgfg}; Samuel R. Bowman {Samuel R. Bowman Dblpbbgxafac}
+Traversal-Free Word Vector Evaluation in Analogy Space | Xiaoyin Che {Xiaoyin Che Dblpicxhjei}; Nico Ring {Nico Ring Dblpbiixbgea}; Willi Raschkowski {Willi Raschkowski Dblpcafxjeba}; Haojin Yang {Haojin Yang Dblpjexbahgc}; Christoph Meinel {Christoph Meinel Dblpmxcmeinel}
+Hypothesis Testing based Intrinsic Evaluation of Word Embeddings | Nishant Gurnani {Nishant Gurnani Dblpcafxjdee}
+Evaluation of word embeddings against cognitive processes: primed reaction times in lexical decision and naming tasks | Jeremy Auguste {Jeremy Auguste Dblpcafxjchb}; Arnaud Rey {Arnaud Rey Dblpfbxihac}; Benoit Favre {Benoit Favre Dblpjbxbeec}
+Playing with Embeddings : Evaluating embeddings for Robot Language Learning through MUD Games | Anmol Gulati {Anmol Gulati Dblpcafxjcfg}; Kumar Krishna Agrawal {Kumar Krishna Agrawal Dblpbjaxhbbb}
+Recognizing Textual Entailment in Twitter Using Word Embeddings | Octavia-Maria Şulea {Octavia-Maria Şulea Dblpajxbaeij}
+Recurrent Neural Network-Based Sentence Encoder with Gated Attention for Natural Language Inference | Qian Chen {Qian Chen Dblpbbxbdjeyd}; Xiaodan Zhu {Xiaodan Zhu Dblpjdxdba}; Zhen-Hua Ling {Zhen-Hua Ling Dblphaxfcba}; Si Wei {Si Wei Dblpagxhhca}; Hui Jiang {Hui Jiang Dblpgexdcegyb}; Diana Inkpen {Diana Inkpen Dblpixdianainkpen}
+Shortcut-Stacked Sentence Encoders for Multi-Domain Inference | Yixin Nie {Yixin Nie Dblpcafxchcf}; Mohit Bansal {Mohit Bansal Dblpdcxfced}
+Character-level Intra Attention Network for Natural Language Inference | Han Yang {Han Yang Dblpecxbcccyg}; Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}; José A. R. Fonollosa {José A. R. Fonollosa Dblpgixbdcg}
+Refining Raw Sentence Representations for Textual Entailment Recognition via Attention | Jorge Balazs {Jorge Balazs Dblpbggxhdbb}; Edison Marrese-Taylor {Edison Marrese-Taylor Dblpbdhxgijj}; Pablo Loyola {Pablo Loyola Dblpgixbahbi}; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}
+LCT-MALTA’s Submission to RepEval 2017 Shared Task | Hoa Trong Vu {Hoa Trong Vu Dblpbbhxejij}; Thuong-Hai Pham {Thuong-Hai Pham Dblpcfbxfefa}; Xiaoyu Bai {Xiaoyu Bai Dblpbcdxecfa}; Marc Tanti {Marc Tanti Dblpbjixbegi}; Lonneke van der Plas {Lonneke van der Plas Dblpjexbag}; Albert Gatt {Albert Gatt Dblpdixddja}
+@session Organizers |
+@talk Organizing committee | Samuel R. Bowman {Samuel R. Bowman Dblpbbgxafac} [organizer]; Yoav Goldberg {Yoav Goldberg Dblpgixfcjg} [organizer]; Felix Hill {Felix Hill Dblpbbgxafaj} [organizer]; Angeliki Lazaridou {Angeliki Lazaridou Dblphjxjgfg} [organizer]; Omer Levy {Omer Levy Dblpbbhxeigg} [organizer]; Roi Reichart {Roi Reichart Dblpjgxfecj} [organizer]; Anders Søgaard {Anders Søgaard Dblpdaxchfg} [organizer]

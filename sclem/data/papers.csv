@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,paper,Character and Subword-Based Word Representation for Neural Language Modeling Prediction,Matthieu Labeau; Alexandre Allauzen,,,sclem2017.txt
+1,2017,paper,Learning variable length units for SMT between related languages via Byte Pair Encoding,Anoop Kunchukuttan; Pushpak Bhattacharyya,,,sclem2017.txt
+1,2017,paper,Character Based Pattern Mining for Neology Detection,Gaël Lejeune; Emmanuel Cartier,,,sclem2017.txt
+1,2017,paper,Automated Word Stress Detection in Russian,Maria Ponomareva; Kirill Milintsevich; Ekaterina Chernyak; Anatoly Starostin,,,sclem2017.txt
+1,2017,paper,A Syllable-based Technique for Word Embeddings of Korean Words,Sanghyuk Choi; Taeuk Kim; Jinseok Seol; Sang-goo Lee,,,sclem2017.txt
+1,2017,paper,"Supersense Tagging with a Combination of Character, Subword, and Word-level Representations",Youhyun Shin; Sang-goo Lee,,,sclem2017.txt
+1,2017,paper,Weakly supervised learning of allomorphy,Miikka Silfverberg; Mans Hulden,,,sclem2017.txt
+1,2017,paper,Character-based recurrent neural networks for morphological relational reasoning,Olof Mogren; Richard Johansson,,,sclem2017.txt
+1,2017,paper,Glyph-aware Embedding of Chinese Characters,Falcon Z. Dai; Zheng Cai,,,sclem2017.txt
+1,2017,paper,Exploring Cross-Lingual Transfer of Morphological Knowledge In Sequence-to-Sequence Models,Huiming Jin; Katharina Kann,,,sclem2017.txt
+1,2017,paper,Unlabeled Data for Morphological Generation With Character-Based Sequence-to-Sequence Models,Katharina Kann; Hinrich Schuetze,,,sclem2017.txt
+1,2017,paper,Vowel and Consonant Classification through Spectral Decomposition,Patricia Thaine; Gerald Penn,,,sclem2017.txt
+1,2017,paper,Syllable-level Neural Language Model for Agglutinative Language,Seunghak Yu; Nilesh Kulkarni; Haejun Lee; Jihie Kim,,,sclem2017.txt
+1,2017,paper,Character-based Bidirectional LSTM-CRF with words and characters for Japanese Named Entity Recognition,Shotaro Misawa; Motoki Taniguchi; Yasuhide Miura; Tomoko Ohkuma,,,sclem2017.txt
+1,2017,paper,Word Representation Models for Morphologically Rich Languages in Neural Machine Translation,Ekaterina Vylomova; Trevor Cohn; Xuanli He; Gholamreza Haffari,,,sclem2017.txt
+1,2017,paper,Spell-Checking based on Syllabification and Character-level Graphs for a Peruvian Agglutinative Language,Carlo Alva; Arturo Oncevay,,,sclem2017.txt
+1,2017,paper,What do we need to know about an unknown word when parsing German,Bich-Ngoc Do; Ines Rehbein; Anette Frank,,,sclem2017.txt
+1,2017,paper,A General-Purpose Tagger with Convolutional Neural Networks,Xiang Yu; Agnieszka Falenska; Ngoc Thang Vu,,,sclem2017.txt
+1,2017,paper,Reconstruction of Word Embeddings from Sub-Word Parameters,Karl Stratos,,,sclem2017.txt
+1,2017,paper,Inflection Generation for Spanish Verbs using Supervised Learning,Cristina Barros; Dimitra Gkatzia; Elena Lloret,,,sclem2017.txt
+1,2017,paper,Neural Paraphrase Identification of Questions with Noisy Pretraining,Gaurav Singh Tomar; Thyago Duque; Oscar Täckström; Jakob Uszkoreit; Dipanjan Das,,,sclem2017.txt
+1,2017,paper,Sub-character Neural Language Modelling in Japanese,Viet Nguyen; Julian Brooke; Timothy Baldwin,,,sclem2017.txt
+1,2017,paper,Byte-based Neural Machine Translation,Marta R. Costa-jussà; Carlos Escolano; José A. R. Fonollosa,,,sclem2017.txt
+1,2017,paper,Improving Opinion-Target Extraction with Character-Level Word Embeddings,Soufian Jebbara; Philipp Cimiano,,,sclem2017.txt
+1,2017,session,Organizers,,,,sclem2017.txt
+1,2017,talk,Organizing committee,Manaal Faruqui (organizer); Hinrich Schuetze (organizer); Isabel Trancoso (organizer); Yadollah Yaghoobzadeh (organizer),Organizers,,sclem2017.txt

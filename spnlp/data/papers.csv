@@ -1,20 +1,60 @@
 edition,year,kind,title,people,session,track,programme
-1,2021,paper,RewardsOfSum: Exploring Reinforcement Learning Rewards for Summarisation,Jacob Parnell; Inigo Jauregi Unanue; Massimo Piccardi,,,spnlp2021.txt
-1,2021,paper,SmBoP: Semi-autoregressive Bottom-up Semantic Parsing,Ohad Rubin; Jonathan Berant,,,spnlp2021.txt
-1,2021,paper,Learning compositional structures for semantic graph parsing,Jonas Groschwitz; Meaghan Fowlie; Alexander Koller,,,spnlp2021.txt
-1,2021,paper,Offline Reinforcement Learning from Human Feedback in Real-World Sequence-to-Sequence Tasks,Julia Kreutzer; Stefan Riezler; Carolin Lawrence,,,spnlp2021.txt
-1,2021,paper,Mode recovery in neural autoregressive sequence modeling,Ilia Kulikov; Sean Welleck; Kyunghyun Cho,,,spnlp2021.txt
-1,2021,paper,Using Hierarchical Class Structure to Improve Fine-Grained Claim Classification,Erenay Dayanik; Andre Blessing; Nico Blokker; Sebastian Haunss; Jonas Kuhn; Gabriella Lapesa; Sebastian Padó,,,spnlp2021.txt
-1,2021,paper,A Globally Normalized Neural Model for Semantic Parsing,Chenyang Huang; Wei Yang; Yanshuai Cao; Osmar Zaïane; Lili Mou,,,spnlp2021.txt
-1,2021,paper,Comparing Span Extraction Methods for Semantic Role Labeling,Zhisong Zhang; Emma Strubell; Eduard Hovy,,,spnlp2021.txt
-1,2021,session,Organizers,,,,spnlp2021.txt
-1,2021,talk,Organizing committee,Zornitsa Kozareva (organizer); Sujith Ravi (organizer); Andreas Vlachos (organizer); Priyanka Agrawal (organizer); André Martins (organizer),Organizers,,spnlp2021.txt
-2,2022,paper,Multilingual Syntax-aware Language Modeling through Dependency Tree Conversion,Shunsuke Kando; Hiroshi Noji; Yusuke Miyao,,,spnlp2022.txt
-2,2022,paper,Joint Entity and Relation Extraction Based on Table Labeling Using Convolutional Neural Networks,Youmi Ma; Tatsuya Hiraoka; Naoaki Okazaki,,,spnlp2022.txt
-2,2022,paper,TempCaps: A Capsule Network-based Embedding Model for Temporal Knowledge Graph Completion,Guirong Fu; Zhao Meng; Zhen Han; Zifeng Ding; Yunpu Ma; Matthias Schubert; Volker Tresp; Roger Wattenhofer,,,spnlp2022.txt
-2,2022,paper,SlotGAN: Detecting Mentions in Text via Adversarial Distant Learning,Daniel Daza; Michael Cochez; Paul Groth,,,spnlp2022.txt
-2,2022,paper,A Joint Learning Approach for Semi-supervised Neural Topic Modeling,Jeffrey Chiu; Rajat Mittal; Neehal Tumma; Abhishek Sharma; Finale Doshi-Velez,,,spnlp2022.txt
-2,2022,paper,Neural String Edit Distance,Jindřich Libovický; Alexander Fraser,,,spnlp2022.txt
-2,2022,paper,Predicting Attention Sparsity in Transformers,Marcos Treviso; António Góis; Patrick Fernandes; Erick Fonseca; André Martins,,,spnlp2022.txt
-2,2022,session,Organizers,,,,spnlp2022.txt
-2,2022,talk,Organizing committee,Andreas Vlachos (organizer); Priyanka Agrawal (organizer); André Martins (organizer); Gerasimos Lampouras (organizer); Chunchuan Lyu (organizer),Organizers,,spnlp2022.txt
+1,2016,paper,Inside-Outside and Forward-Backward Algorithms Are Just Backprop (tutorial paper),Jason Eisner,,,spnlp2016.txt
+1,2016,paper,Research on attention memory networks as a model for learning natural language inference,Zhuang Liu; Degen Huang; Jing Zhang; Kaiyu Huang,,,spnlp2016.txt
+1,2016,paper,A Joint Model of Rhetorical Discourse Structure and Summarization,Naman Goyal; Jacob Eisenstein,,,spnlp2016.txt
+1,2016,paper,Posterior regularization for Joint Modeling of Multiple Structured Prediction Tasks with Soft Constraints,Kartik Goyal; Chris Dyer,,,spnlp2016.txt
+1,2016,paper,A Study of Imitation Learning Methods for Semantic Role Labeling,Travis Wolfe; Mark Dredze; Benjamin Van Durme,,,spnlp2016.txt
+1,2016,paper,Introducing DRAIL – a Step Towards Declarative Deep Relational Learning,Xiao Zhang; Maria Leonor Pacheco; Chang Li; Dan Goldwasser,,,spnlp2016.txt
+1,2016,paper,Unsupervised Neural Hidden Markov Models,Ke M. Tran; Yonatan Bisk; Ashish Vaswani; Daniel Marcu; Kevin Knight,,,spnlp2016.txt
+1,2016,session,Organizers,,,,spnlp2016.txt
+1,2016,talk,Organizing committee,Kai-Wei Chang (organizer); Ming-Wei Chang (organizer); Alexander Rush (organizer); Vivek Srikumar (organizer),Organizers,,spnlp2016.txt
+2,2017,paper,Dependency Parsing with Dilated Iterated Graph CNNs,Emma Strubell; Andrew McCallum,,,spnlp2017.txt
+2,2017,paper,Entity Identification as Multitasking,Karl Stratos,,,spnlp2017.txt
+2,2017,paper,Towards Neural Machine Translation with Latent Tree Attention,James Bradbury; Richard Socher,,,spnlp2017.txt
+2,2017,paper,Structured Prediction via Learning to Search under Bandit Feedback,Amr Sharaf; Hal Daumé III,,,spnlp2017.txt
+2,2017,paper,Syntax Aware LSTM model for Semantic Role Labeling,Feng Qian; Lei Sha; Baobao Chang; Lu-chen Liu; Ming Zhang,,,spnlp2017.txt
+2,2017,paper,Spatial Language Understanding with Multimodal Graphs using Declarative Learning based Programming,Parisa Kordjamshidi; Taher Rahgooy; Umar Manzoor,,,spnlp2017.txt
+2,2017,paper,Boosting Information Extraction Systems with Character-level Neural Networks and Free Noisy Supervision,Philipp Meerkamp; Zhengyi Zhou,,,spnlp2017.txt
+2,2017,paper,Piecewise Latent Variables for Neural Variational Text Processing,Iulian Vlad Serban; Alexander Ororbia II; Joelle Pineau; Aaron Courville,,,spnlp2017.txt
+2,2017,session,Organizers,,,,spnlp2017.txt
+2,2017,talk,Organizing committee,Kai-Wei Chang (organizer); Ming-Wei Chang (organizer); Vivek Srikumar (organizer); Alexander Rush (organizer),Organizers,,spnlp2017.txt
+3,2020,paper,Syntax-driven Iterative Expansion Language Models for Controllable Text Generation,Noe Casas; José A. R. Fonollosa; Marta R. Costa-jussà,,,spnlp2020.txt
+3,2020,paper,CopyNext: Explicit Span Copying and Alignment in Sequence to Sequence Models,Abhinav Singh; Patrick Xia; Guanghui Qin; Mahsa Yarmohammadi; Benjamin Van Durme,,,spnlp2020.txt
+3,2020,paper,Generating Synthetic Data for Task-Oriented Semantic Parsing with Hierarchical Representations,Ke Tran; Ming Tan,,,spnlp2020.txt
+3,2020,paper,Structured Prediction for Joint Class Cardinality and Entity Property Inference in Model-Complete Text Comprehension,Hendrik ter Horst; Philipp Cimiano,,,spnlp2020.txt
+3,2020,paper,Energy-based Neural Modelling for Large-Scale Multiple Domain Dialogue State Tracking,Anh Duong Trinh; Robert J. Ross; John D. Kelleher,,,spnlp2020.txt
+3,2020,paper,End-to-End Extraction of Structured Information from Business Documents with Pointer-Generator Networks,Clément Sage; Alex Aussem; Véronique Eglin; Haytham Elghazel; Jérémy Espinas,,,spnlp2020.txt
+3,2020,paper,Layer-wise Guided Training for BERT: Learning Incrementally Refined Document Representations,Nikolaos Manginas; Ilias Chalkidis; Prodromos Malakasiotis,,,spnlp2020.txt
+3,2020,paper,Improving Joint Training of Inference Networks and Structured Prediction Energy Networks,Lifu Tu; Richard Yuanzhe Pang; Kevin Gimpel,,,spnlp2020.txt
+3,2020,paper,Reading the Manual: Event Extraction as Definition Comprehension,Yunmo Chen; Tongfei Chen; Seth Ebner; Aaron Steven White; Benjamin Van Durme,,,spnlp2020.txt
+3,2020,paper,On the Discrepancy between Density Estimation and Sequence Generation,Jason Lee; Dustin Tran; Orhan Firat; Kyunghyun Cho,,,spnlp2020.txt
+3,2020,paper,Log-Linear Reformulation of the Noisy Channel Model for Document-Level Neural Machine Translation,Sébastien Jean; Kyunghyun Cho,,,spnlp2020.txt
+3,2020,paper,Deeply Embedded Knowledge Representation & Reasoning For Natural Language Question Answering: A Practitioner’s Perspective,Arindam Mitra; Sanjay Narayana; Chitta Baral,,,spnlp2020.txt
+3,2020,session,Talks and panels,,,,spnlp2020.txt
+3,2020,invited,Invited talk,Isabelle Augenstein,Talks and panels,,spnlp2020.txt
+3,2020,invited,Invited talk,Jonathan Berant,Talks and panels,,spnlp2020.txt
+3,2020,invited,Invited talk,Mark Johnson,Talks and panels,,spnlp2020.txt
+3,2020,invited,Invited talk,Sunita Sarawagi,Talks and panels,,spnlp2020.txt
+3,2020,invited,Invited talk,Ivan Titov,Talks and panels,,spnlp2020.txt
+3,2020,invited,Invited talk,Alexander Rush,Talks and panels,,spnlp2020.txt
+3,2020,session,Organizers,,,,spnlp2020.txt
+3,2020,talk,Organizing committee,Priyanka Agrawal (organizer); Zornitsa Kozareva (organizer); Julia Kreutzer (organizer); Gerasimos Lampouras (organizer); André Martins (organizer); Sujith Ravi (organizer); Andreas Vlachos (organizer),Organizers,,spnlp2020.txt
+4,2021,paper,RewardsOfSum: Exploring Reinforcement Learning Rewards for Summarisation,Jacob Parnell; Inigo Jauregi Unanue; Massimo Piccardi,,,spnlp2021.txt
+4,2021,paper,SmBoP: Semi-autoregressive Bottom-up Semantic Parsing,Ohad Rubin; Jonathan Berant,,,spnlp2021.txt
+4,2021,paper,Learning compositional structures for semantic graph parsing,Jonas Groschwitz; Meaghan Fowlie; Alexander Koller,,,spnlp2021.txt
+4,2021,paper,Offline Reinforcement Learning from Human Feedback in Real-World Sequence-to-Sequence Tasks,Julia Kreutzer; Stefan Riezler; Carolin Lawrence,,,spnlp2021.txt
+4,2021,paper,Mode recovery in neural autoregressive sequence modeling,Ilia Kulikov; Sean Welleck; Kyunghyun Cho,,,spnlp2021.txt
+4,2021,paper,Using Hierarchical Class Structure to Improve Fine-Grained Claim Classification,Erenay Dayanik; Andre Blessing; Nico Blokker; Sebastian Haunss; Jonas Kuhn; Gabriella Lapesa; Sebastian Padó,,,spnlp2021.txt
+4,2021,paper,A Globally Normalized Neural Model for Semantic Parsing,Chenyang Huang; Wei Yang; Yanshuai Cao; Osmar Zaïane; Lili Mou,,,spnlp2021.txt
+4,2021,paper,Comparing Span Extraction Methods for Semantic Role Labeling,Zhisong Zhang; Emma Strubell; Eduard Hovy,,,spnlp2021.txt
+4,2021,session,Organizers,,,,spnlp2021.txt
+4,2021,talk,Organizing committee,Zornitsa Kozareva (organizer); Sujith Ravi (organizer); Andreas Vlachos (organizer); Priyanka Agrawal (organizer); André Martins (organizer),Organizers,,spnlp2021.txt
+5,2022,paper,Multilingual Syntax-aware Language Modeling through Dependency Tree Conversion,Shunsuke Kando; Hiroshi Noji; Yusuke Miyao,,,spnlp2022.txt
+5,2022,paper,Joint Entity and Relation Extraction Based on Table Labeling Using Convolutional Neural Networks,Youmi Ma; Tatsuya Hiraoka; Naoaki Okazaki,,,spnlp2022.txt
+5,2022,paper,TempCaps: A Capsule Network-based Embedding Model for Temporal Knowledge Graph Completion,Guirong Fu; Zhao Meng; Zhen Han; Zifeng Ding; Yunpu Ma; Matthias Schubert; Volker Tresp; Roger Wattenhofer,,,spnlp2022.txt
+5,2022,paper,SlotGAN: Detecting Mentions in Text via Adversarial Distant Learning,Daniel Daza; Michael Cochez; Paul Groth,,,spnlp2022.txt
+5,2022,paper,A Joint Learning Approach for Semi-supervised Neural Topic Modeling,Jeffrey Chiu; Rajat Mittal; Neehal Tumma; Abhishek Sharma; Finale Doshi-Velez,,,spnlp2022.txt
+5,2022,paper,Neural String Edit Distance,Jindřich Libovický; Alexander Fraser,,,spnlp2022.txt
+5,2022,paper,Predicting Attention Sparsity in Transformers,Marcos Treviso; António Góis; Patrick Fernandes; Erick Fonseca; André Martins,,,spnlp2022.txt
+5,2022,session,Organizers,,,,spnlp2022.txt
+5,2022,talk,Organizing committee,Andreas Vlachos (organizer); Priyanka Agrawal (organizer); André Martins (organizer); Gerasimos Lampouras (organizer); Chunchuan Lyu (organizer),Organizers,,spnlp2022.txt

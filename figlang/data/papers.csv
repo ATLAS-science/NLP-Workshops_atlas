@@ -48,3 +48,35 @@ edition,year,kind,title,people,session,track,programme
 2,2020,paper,Transformer-based Context-aware Sarcasm Detection in Conversation Threads from Social Media,Xiangjue Dong; Changmao Li; Jinho D. Choi,,,figlang2020.txt
 2,2020,session,Organizers,,,,figlang2020.txt
 2,2020,talk,Organizing committee,Beata Beigman Klebanov (organizer); Ekaterina Shutova (organizer); Patricia Lichtenstein (organizer); Smaranda Muresan (organizer); Chee Wee (organizer); Anna Feldman (organizer); Debanjan Ghosh (organizer),Organizers,,figlang2020.txt
+3,2022,paper,TEDB System Description to a Shared Task on Euphemism Detection 2022,Peratham Wiriyathammabhum,,,figlang2022.txt
+3,2022,paper,A Prompt Based Approach for Euphemism Detection,Abulimiti Maimaitituoheti; Yang Yong; Fan Xiaochao,,,figlang2022.txt
+3,2022,paper,Transfer Learning Parallel Metaphor using Bilingual Embeddings,Maria Berger,,,figlang2022.txt
+3,2022,paper,Ring That Bell: A Corpus and Method for Multimodal Metaphor Detection in Videos,Khalid Alnajjar; Mika Hämäläinen; Shuo Zhang,,,figlang2022.txt
+3,2022,paper,Picard understanding Darmok: A Dataset and Model for Metaphor-Rich Translation in a Constructed Language,Peter A. Jansen; Jordan Boyd-Graber,,,figlang2022.txt
+3,2022,paper,The Secret of Metaphor on Expressing Stronger Emotion,Yucheng Li; Frank Guerin; Chenghua Lin,,,figlang2022.txt
+3,2022,paper,Drum Up SUPPORT: Systematic Analysis of Image-Schematic Conceptual Metaphors,Lennart Wachowiak; Dagmar Gromann; Chao Xu,,,figlang2022.txt
+3,2022,paper,Effective Cross-Task Transfer Learning for Explainable Natural Language Inference with T5,Irina Bigoulaeva; Rachneet Singh Sachdeva; Harish Tayyar Madabushi; Aline Villavicencio; Iryna Gurevych,,,figlang2022.txt
+3,2022,paper,Detecting Euphemisms with Literal Descriptions and Visual Imagery,Ilker Kesen; Aykut Erdem; Erkut Erdem; Iacer Calixto,,,figlang2022.txt
+3,2022,paper,Distribution-Based Measures of Surprise for Creative Language: Experiments with Humor and Metaphor,Razvan C. Bunescu; Oseremen O. Uduehi,,,figlang2022.txt
+3,2022,paper,Euphemism Detection by Transformers and Relational Graph Attention Network,Yuting Wang; Yiyi Liu; Ruqing Zhang; Yixing Fan; Jiafeng Guo,,,figlang2022.txt
+3,2022,paper,Just-DREAM-about-it: Figurative Language Understanding with DREAM-FLUTE,Yuling Gu; Yao Fu; Valentina Pyatkin; Ian Magnusson; Bhavana Dalvi Mishra; Peter Clark,,,figlang2022.txt
+3,2022,paper,Bayes at FigLang 2022 Euphemism Detection shared task: Cost-Sensitive Bayesian Fine-tuning and Venn-Abers Predictors for Robust Training under Class Skewed Distributions,Paul Trust; Kadusabe Provia; Kizito Omala,,,figlang2022.txt
+3,2022,paper,Food for Thought: How can we exploit contextual embeddings in the translation of idiomatic expressions?,Lukas Santing; Ryan Sijstermans; Giacomo Anerdi; Pedro Jeuris; Marijn ten Thij; Riza Batista-Navarro,,,figlang2022.txt
+3,2022,paper,EUREKA: EUphemism Recognition Enhanced through Knn-based methods and Augmentation,Sedrick Scott Keh; Rohit Bharadwaj; Emmy Liu; Simone Tedeschi; Varun Gangal; Roberto Navigli,,,figlang2022.txt
+3,2022,paper,An insulin pump? Identifying figurative links in the construction of the drug lexicon,Antonio Reyes; Rafael Saldivar,,,figlang2022.txt
+3,2022,paper,Can Yes-No Question-Answering Models be Useful for Few-Shot Metaphor Detection?,Lena Dankin; Kfir Bar; Nachum Dershowitz,,,figlang2022.txt
+3,2022,paper,An Exploration of Linguistically-Driven and Transfer Learning Methods for Euphemism Detection,Devika Tiwari; Natalie Parde,,,figlang2022.txt
+3,2022,paper,Back to the Roots: Predicting the Source Domain of Metaphors using Contrastive Learning,Meghdut Sengupta; Milad Alshomary; Henning Wachsmuth,,,figlang2022.txt
+3,2022,paper,SBU Figures It Out: Models Explain Figurative Language,Yash Kumar Lal; Mohaddeseh Bastan,,,figlang2022.txt
+3,2022,paper,NLP@UIT at FigLang-EMNLP 2022: A Divide-and-Conquer System For Shared Task On Understanding Figurative Language,Khoa Thi-Kim Phan; Duc-Vu Nguyen; Ngan Luu-Thuy Nguyen,,,figlang2022.txt
+3,2022,paper,Adversarial Perturbations Augmented Language Models for Euphemism Identification,Guneet Kohli; Prabsimran Kaur; Jatin Bedi,,,figlang2022.txt
+3,2022,paper,FigurativeQA: A Test Benchmark for Figurativeness Comprehension for Question Answering,Geetanjali Rakshit; Jeffrey Flanigan,,,figlang2022.txt
+3,2022,paper,Exploring Euphemism Detection in Few-Shot and Zero-Shot Settings,Sedrick Scott Keh,,,figlang2022.txt
+3,2022,paper,On the Cusp of Comprehensibility: Can Language Models Distinguish Between Metaphors and Nonsense?,Bernadeta Griciūtė; Marc Tanti; Lucia Donatelli,,,figlang2022.txt
+3,2022,paper,A Report on the FigLang 2022 Shared Task on Understanding Figurative Language,Arkadiy Saakyan; Tuhin Chakrabarty; Debanjan Ghosh; Smaranda Muresan,,,figlang2022.txt
+3,2022,paper,A Report on the Euphemisms Detection Shared Task,Patrick Lee; Anna Feldman; Jing Peng,,,figlang2022.txt
+3,2022,session,Talks and panels,,,,figlang2022.txt
+3,2022,invited,Irony Acquisition: How Children Learn to Detect Sarcasm,Penny M. Pexman,Talks and panels,,figlang2022.txt
+3,2022,invited,Modelling Multiword Expressions and Idiomaticity: an Acid Test for Understanding,Aline Villavicencio,Talks and panels,,figlang2022.txt
+3,2022,session,Organizers,,,,figlang2022.txt
+3,2022,talk,Organizing committee,Debanjan Ghosh (organizer); Beata Beigman Klebanov (organizer); Smaranda Muresan (organizer); Anna Feldman (organizer); Soujanya Poria (organizer); Tuhin Chakrabarty (organizer),Organizers,,figlang2022.txt

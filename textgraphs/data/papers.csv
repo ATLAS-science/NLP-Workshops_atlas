@@ -53,32 +53,82 @@ edition,year,kind,title,people,session,track,programme
 4,2012,paper,Bringing the Associative Ability to Social Tag Recommendation,Miao Fan; Yingnan Xiao; Qiang Zhou,,,textgraphs2012.txt
 4,2012,session,Organizers,,,,textgraphs2012.txt
 4,2012,talk,Organizing committee,Irina Matveeva (organizer); Ahmed Hassan (organizer); Gael Dias (organizer),Organizers,,textgraphs2012.txt
-5,2017,paper,On the “Calligraphy” of Books,Vanessa Queiroz Marinho; Henrique Ferraz de Arruda; Thales Sinelli; Luciano da Fontoura Costa; Diego Raphael Amancio,,,textgraphs2017.txt
-5,2017,paper,Adapting predominant and novel sense discovery algorithms for identifying corpus-specific sense differences,Binny Mathew; Suman Kalyan Maity; Pratip Sarkar; Animesh Mukherjee; Pawan Goyal,,,textgraphs2017.txt
-5,2017,paper,Merging knowledge bases in different languages,Jerónimo Hernández-González; Estevam R. Hruschka Jr.; Tom M. Mitchell,,,textgraphs2017.txt
-5,2017,paper,Parameter Free Hierarchical Graph-Based Clustering for Analyzing Continuous Word Embeddings,Thomas Alexander Trost; Dietrich Klakow,,,textgraphs2017.txt
-5,2017,paper,Spectral Graph-Based Method of Multimodal Word Embedding,Kazuki Fukui; Takamasa Oshikiri; Hidetoshi Shimodaira,,,textgraphs2017.txt
-5,2017,paper,Graph Methods for Multilingual FrameNets,Collin F. Baker; Michael Ellsworth,,,textgraphs2017.txt
-5,2017,paper,Extract with Order for Coherent Multi-Document Summarization,Mir Tafseer Nayeem; Yllias Chali,,,textgraphs2017.txt
-5,2017,paper,"Work Hard, Play Hard: Email Classification on the Avocado and Enron Corpora",Sakhar Alkhereyf; Owen Rambow,,,textgraphs2017.txt
-5,2017,paper,A Graph Based Semi-Supervised Approach for Analysis of Derivational Nouns in Sanskrit,Amrith Krishna; Pavankumar Satuluri; Harshavardhan Ponnada; Muneeb Ahmed; Gulab Arora; Kaustubh Hiware; Pawan Goyal,,,textgraphs2017.txt
-5,2017,paper,Evaluating text coherence based on semantic similarity graph,Jan Wira Gotama Putra; Takenobu Tokunaga,,,textgraphs2017.txt
-5,2017,session,Organizers,,,,textgraphs2017.txt
-5,2017,talk,Organizing committee,Martin Riedl (organizer); Swapna Somasundaran (organizer); Goran Glavaš (organizer); Eduard Hovy (organizer),Organizers,,textgraphs2017.txt
-6,2024,paper,Learning Human Action Representations from Temporal Context in Lifestyle Vlogs,Oana Ignat; Santiago Castro; Weiji Li; Rada Mihalcea,,,textgraphs2024.txt
-6,2024,paper,ConGraT: Self-Supervised Contrastive Pretraining for Joint Graph and Text Embeddings,William Brannon; Wonjune Kang; Suyash Fulay; Hang Jiang; Brandon Roy; Deb Roy; Jad Kabbara,,,textgraphs2024.txt
-6,2024,paper,Uniform Meaning Representation Parsing as a Pipelined Approach,Jayeol Chun; Nianwen Xue,,,textgraphs2024.txt
-6,2024,paper,Financial Product Ontology Population with Large Language Models,Chanatip Saetia; Jiratha Phruetthiset; Tawunrat Chalothorn; Monchai Lertsutthiwong; Supawat Taerungruang; Pakpoom Buabthong,,,textgraphs2024.txt
-6,2024,paper,Prompt Me One More Time: A Two-Step Knowledge Extraction Pipeline with Ontology-Based Verification,Alla Chepurova; Yuri Kuratov; Aydar Bulatov; Mikhail Burtsev,,,textgraphs2024.txt
-6,2024,paper,Towards Understanding Attention-based Reasoning through Graph Structures in Medical Codes Classification,Noon Pokaratsiri Goldstein; Saadullah Amin; Günter Neumann,,,textgraphs2024.txt
-6,2024,paper,Leveraging Graph Structures to Detect Hallucinations in Large Language Models,Noa Nonkes; Sergei Agaronian; Evangelos Kanoulas; Roxana Petcu,,,textgraphs2024.txt
-6,2024,paper,Semantic Graphs for Syntactic Simplification: A Revisit from the Age of LLM,Peiran Yao; Kostyantyn Guzhva; Denilson Barbosa,,,textgraphs2024.txt
-6,2024,paper,TextGraphs 2024 Shared Task on Text-Graph Representations for Knowledge Graph Question Answering,Andrey Sakhovskiy; Mikhail Salnikov; Irina Nikishina; Aida Usmanova; Angelie Kraft; Cedric Möller; Debayan Banerjee; Junbo Huang; Longquan Jiang; Rana Abdullah; Xi Yan; Dmitry Ustalov; Elena Tutubalina; Ricardo Usbeck; Alexander Panchenko,,,textgraphs2024.txt
-6,2024,paper,nlp_enjoyers at TextGraphs-17 Shared Task: Text-Graph Representations for Knowledge Graph Question Answering using all-MPNet,Nikita Kurdiukov; Viktoriia Zinkovich; Sergey Karpukhin; Pavel Tikhomirov,,,textgraphs2024.txt
-6,2024,paper,HW-TSC at TextGraphs-17 Shared Task: Enhancing Inference Capabilities of LLMs with Knowledge Graphs,Wei Tang; Xiaosong Qiao; Xiaofeng Zhao; Min Zhang; Chang Su; Yuang Li; Yinglu Li; Yilun Liu; Feiyu Yao; Shimin Tao; Hao Yang; He Xianghui,,,textgraphs2024.txt
-6,2024,paper,TIGFORMER at TextGraphs-17 Shared Task: A Late Interaction Method for text and Graph Representations in KBQA Classification Task,Mayank Rakesh; Parikshit Saikia; Saket Shrivastava,,,textgraphs2024.txt
-6,2024,paper,NLPeople at TextGraphs-17 Shared Task: Chain of Thought Questioning to Elicit Decompositional Reasoning,Movina Moses; Vishnudev Kuruvanthodi; Mohab Elkaref; Shinnosuke Tanaka; James Barry; Geeth De Mel; Campbell D Watson,,,textgraphs2024.txt
-6,2024,paper,Skoltech at TextGraphs-17 Shared Task: Finding GPT-4 Prompting Strategies for Multiple Choice Questions,Maria Lysyuk; Pavel Braslavski,,,textgraphs2024.txt
-6,2024,paper,JellyBell at TextGraphs-17 Shared Task: Fusing Large Language Models with External Knowledge for Enhanced Question Answering,Julia Belikova; Evegeniy Beliakin; Vasily Konovalov,,,textgraphs2024.txt
-6,2024,session,Organizers,,,,textgraphs2024.txt
-6,2024,talk,Organizing committee,Dmitry Ustalov (organizer); Yanjun Gao (organizer); Alexander Panchenko (organizer); Elena Tutubalina (organizer); Irina Nikishina (organizer); Arti Ramesh (organizer); Andrey Sakhovskiy (organizer); Ricardo Usbeck (organizer); Gerald Penn (organizer); Marco Valentino (organizer),Organizers,,textgraphs2024.txt
+5,2013,paper,Event-Centered Information Retrieval Using Kernels on Event Graphs,Goran Glavaš; Jan Šnajder,,,textgraphs2013.txt
+5,2013,paper,JoBimText Visualizer: A Graph-based Approach to Contextualizing Distributional Similarity,Chris Biemann; Bonaventura Coppola; Michael R. Glass; Alfio Gliozzo; Matthew Hatem; Martin Riedl,,,textgraphs2013.txt
+5,2013,paper,Merging Word Senses,Sumit Bhagwani; Shrutiranjan Satapathy; Harish Karnick,,,textgraphs2013.txt
+5,2013,paper,Reconstructing Big Semantic Similarity Networks,Ai He; Shefali Sharma; Chun-Nan Hsu,,,textgraphs2013.txt
+5,2013,paper,Graph-Based Unsupervised Learning of Word Similarities Using Heterogeneous Feature Types,Avneesh Saluja; Jiří Navrátil,,,textgraphs2013.txt
+5,2013,paper,From Global to Local Similarities: A Graph-Based Contextualization Method using Distributional Thesauri,Martin Riedl; Chris Biemann,,,textgraphs2013.txt
+5,2013,paper,Understanding seed selection in bootstrapping,Yo Ehara; Issei Sato; Hidekazu Oiwa; Hiroshi Nakagawa,,,textgraphs2013.txt
+5,2013,paper,Graph-Structures Matching for Review Relevance Identification,Lakshmi Ramachandran; Edward Gehringer,,,textgraphs2013.txt
+5,2013,paper,Automatic Extraction of Reasoning Chains from Textual Reports,Gleb Sizov; Pinar Öztürk,,,textgraphs2013.txt
+5,2013,paper,Graph-based Approaches for Organization Entity Resolution in MapReduce,Hakan Kardes; Deepak Konidena; Siddharth Agrawal; Micah Huff; Ang Sun,,,textgraphs2013.txt
+5,2013,paper,A Graph-Based Approach to Skill Extraction from Text,Ilkka Kivimäki; Alexander Panchenko; Adrien Dessy; Dries Verdegem; Pascal Francq; Hugues Bersini; Marco Saerens,,,textgraphs2013.txt
+5,2013,session,Organizers,,,,textgraphs2013.txt
+5,2013,talk,Organizing committee,Zornitsa Kozareva (organizer); Irina Matveeva (organizer); Gabor Melli (organizer); Vivi Nastase (organizer),Organizers,,textgraphs2013.txt
+6,2014,paper,Normalized Entity Graph for Computing Local Coherence,Mohsen Mesgar; Michael Strube,,,textgraphs2014.txt
+6,2014,paper,Exploiting Timegraphs in Temporal Relation Classification,Natsuda Laokulrat; Makoto Miwa; Yoshimasa Tsuruoka,,,textgraphs2014.txt
+6,2014,paper,Multi-document Summarization Using Bipartite Graphs,Daraksha Parveen; Michael Strube,,,textgraphs2014.txt
+6,2014,paper,A Novel Two-stage Framework for Extracting Opinionated Sentences from News Articles,Pujari Rajkumar; Swara Desai; Niloy Ganguly; Pawan Goyal,,,textgraphs2014.txt
+6,2014,paper,Constructing Coherent Event Hierarchies from News Stories,Goran Glavaš; Jan Šnajder,,,textgraphs2014.txt
+6,2014,paper,Semi-supervised Graph-based Genre Classification for Web Pages,Noushin Rezapour Asheghi; Katja Markert; Serge Sharoff,,,textgraphs2014.txt
+6,2014,paper,The Modular Community Structure of Linguistic Predication Networks,Aaron Gerow; James Evans,,,textgraphs2014.txt
+6,2014,paper,From Visualisation to Hypothesis Construction for Second Language Acquisition,Shervin Malmasi; Mark Dras,,,textgraphs2014.txt
+6,2014,session,Organizers,,,,textgraphs2014.txt
+6,2014,talk,Organizing committee,V.G.Vinod Vydiswaran (organizer); Amarnag Subramanya (organizer); Gabor Melli (organizer); Irina Matveeva (organizer),Organizers,,textgraphs2014.txt
+7,2017,paper,On the “Calligraphy” of Books,Vanessa Queiroz Marinho; Henrique Ferraz de Arruda; Thales Sinelli; Luciano da Fontoura Costa; Diego Raphael Amancio,,,textgraphs2017.txt
+7,2017,paper,Adapting predominant and novel sense discovery algorithms for identifying corpus-specific sense differences,Binny Mathew; Suman Kalyan Maity; Pratip Sarkar; Animesh Mukherjee; Pawan Goyal,,,textgraphs2017.txt
+7,2017,paper,Merging knowledge bases in different languages,Jerónimo Hernández-González; Estevam R. Hruschka Jr.; Tom M. Mitchell,,,textgraphs2017.txt
+7,2017,paper,Parameter Free Hierarchical Graph-Based Clustering for Analyzing Continuous Word Embeddings,Thomas Alexander Trost; Dietrich Klakow,,,textgraphs2017.txt
+7,2017,paper,Spectral Graph-Based Method of Multimodal Word Embedding,Kazuki Fukui; Takamasa Oshikiri; Hidetoshi Shimodaira,,,textgraphs2017.txt
+7,2017,paper,Graph Methods for Multilingual FrameNets,Collin F. Baker; Michael Ellsworth,,,textgraphs2017.txt
+7,2017,paper,Extract with Order for Coherent Multi-Document Summarization,Mir Tafseer Nayeem; Yllias Chali,,,textgraphs2017.txt
+7,2017,paper,"Work Hard, Play Hard: Email Classification on the Avocado and Enron Corpora",Sakhar Alkhereyf; Owen Rambow,,,textgraphs2017.txt
+7,2017,paper,A Graph Based Semi-Supervised Approach for Analysis of Derivational Nouns in Sanskrit,Amrith Krishna; Pavankumar Satuluri; Harshavardhan Ponnada; Muneeb Ahmed; Gulab Arora; Kaustubh Hiware; Pawan Goyal,,,textgraphs2017.txt
+7,2017,paper,Evaluating text coherence based on semantic similarity graph,Jan Wira Gotama Putra; Takenobu Tokunaga,,,textgraphs2017.txt
+7,2017,session,Organizers,,,,textgraphs2017.txt
+7,2017,talk,Organizing committee,Martin Riedl (organizer); Swapna Somasundaran (organizer); Goran Glavaš (organizer); Eduard Hovy (organizer),Organizers,,textgraphs2017.txt
+8,2019,paper,Transfer in Deep Reinforcement Learning Using Knowledge Graphs,Prithviraj Ammanabrolu; Mark Riedl,,,textgraphs2019.txt
+8,2019,paper,Relation Prediction for Unseen-Entities Using Entity-Word Graphs,Yuki Tagawa; Motoki Taniguchi; Yasuhide Miura; Tomoki Taniguchi; Tomoko Ohkuma; Takayuki Yamamoto; Keiichi Nemoto,,,textgraphs2019.txt
+8,2019,paper,Scalable graph-based method for individual named entity identification,Sammy Khalife; Michalis Vazirgiannis,,,textgraphs2019.txt
+8,2019,paper,Neural Speech Translation using Lattice Transformations and Graph Networks,Daniel Beck; Trevor Cohn; Gholamreza Haffari,,,textgraphs2019.txt
+8,2019,paper,Using Graphs for Word Embedding with Enhanced Semantic Relations,Matan Zuckerman; Mark Last,,,textgraphs2019.txt
+8,2019,paper,Identifying Supporting Facts for Multi-hop Question Answering with Document Graph Networks,Mokanarangan Thayaparan; Marco Valentino; Viktor Schlegel; André Freitas,,,textgraphs2019.txt
+8,2019,paper,Essentia: Mining Domain-specific Paraphrases with Word-Alignment Graphs,Danni Ma; Chen Chen; Behzad Golshan; Wang-Chiew Tan,,,textgraphs2019.txt
+8,2019,paper,Layerwise Relevance Visualization in Convolutional Text Graph Classifiers,Robert Schwarzenberg; Marc Hübner; David Harbecke; Christoph Alt; Leonhard Hennig,,,textgraphs2019.txt
+8,2019,paper,TextGraphs 2019 Shared Task on Multi-Hop Inference for Explanation Regeneration,Peter Jansen; Dmitry Ustalov,,,textgraphs2019.txt
+8,2019,paper,ASU at TextGraphs 2019 Shared Task: Explanation ReGeneration using Language Models and Iterative Re-Ranking,Pratyay Banerjee,,,textgraphs2019.txt
+8,2019,paper,Red Dragon AI at TextGraphs 2019 Shared Task: Language Model Assisted Explanation Generation,Yew Ken Chia; Sam Witteveen; Martin Andrews,,,textgraphs2019.txt
+8,2019,paper,Team SVMrank: Leveraging Feature-rich Support Vector Machines for Ranking Explanations to Elementary Science Questions,Jennifer D’Souza; Isaiah Onando Mulang’; Sören Auer,,,textgraphs2019.txt
+8,2019,paper,Chains-of-Reasoning at TextGraphs 2019 Shared Task: Reasoning over Chains of Facts for Explainable Multi-hop Inference,Rajarshi Das; Ameya Godbole; Manzil Zaheer; Shehzaad Dhuliawala; Andrew McCallum,,,textgraphs2019.txt
+8,2019,paper,Joint Semantic and Distributional Word Representations with Multi-Graph Embeddings,Pierre Daix-Moreux; Matthias Gallé,,,textgraphs2019.txt
+8,2019,paper,Evaluating Research Novelty Detection: Counterfactual Approaches,Reinald Kim Amplayo; Seung-won Hwang; Min Song,,,textgraphs2019.txt
+8,2019,paper,Do Sentence Interactions Matter? Leveraging Sentence Level Representations for Fake News Classification,Vaibhav; Raghuram Mandyam Annasamy; Eduard Hovy,,,textgraphs2019.txt
+8,2019,paper,Faceted Hierarchy: A New Graph Type to Organize Scientific Concepts and a Construction Method,Qingkai Zeng; Mengxia Yu; Wenhao Yu; JinJun Xiong; Yiyu Shi; Meng Jiang,,,textgraphs2019.txt
+8,2019,paper,Graph-Based Semi-Supervised Learning for Natural Language Understanding,Zimeng Qiu; Eunah Cho; Xiaochun Ma; William Campbell,,,textgraphs2019.txt
+8,2019,paper,Graph Enhanced Cross-Domain Text-to-SQL Generation,Siyu Huo; Tengfei Ma; Jie Chen; Maria Chang; Lingfei Wu; Michael Witbrock,,,textgraphs2019.txt
+8,2019,paper,Reasoning Over Paths via Knowledge Base Completion,Saatviga Sudhahar; Andrea Pierleoni; Ian Roberts,,,textgraphs2019.txt
+8,2019,paper,Node Embeddings for Graph Merging: Case of Knowledge Graph Construction,Ida Szubert; Mark Steedman,,,textgraphs2019.txt
+8,2019,paper,DBee: A Database for Creating and Managing Knowledge Graphs and Embeddings,Viktor Schlegel; André Freitas,,,textgraphs2019.txt
+8,2019,paper,A Constituency Parsing Tree based Method for Relation Extraction from Abstracts of Scholarly Publications,Ming Jiang; Jana Diesner,,,textgraphs2019.txt
+8,2019,session,Talks and panels,,,,textgraphs2019.txt
+8,2019,invited,Invited talk,Minlie Huang,Talks and panels,,textgraphs2019.txt
+8,2019,session,Organizers,,,,textgraphs2019.txt
+8,2019,talk,Organizing committee,Dmitry Ustalov (organizer); Swapna Somasundaran (organizer); Peter Jansen (organizer); Goran Glavaš (organizer); Martin Riedl (organizer); Mihai Surdeanu (organizer); Michalis Vazirgiannis (organizer),Organizers,,textgraphs2019.txt
+9,2024,paper,Learning Human Action Representations from Temporal Context in Lifestyle Vlogs,Oana Ignat; Santiago Castro; Weiji Li; Rada Mihalcea,,,textgraphs2024.txt
+9,2024,paper,ConGraT: Self-Supervised Contrastive Pretraining for Joint Graph and Text Embeddings,William Brannon; Wonjune Kang; Suyash Fulay; Hang Jiang; Brandon Roy; Deb Roy; Jad Kabbara,,,textgraphs2024.txt
+9,2024,paper,Uniform Meaning Representation Parsing as a Pipelined Approach,Jayeol Chun; Nianwen Xue,,,textgraphs2024.txt
+9,2024,paper,Financial Product Ontology Population with Large Language Models,Chanatip Saetia; Jiratha Phruetthiset; Tawunrat Chalothorn; Monchai Lertsutthiwong; Supawat Taerungruang; Pakpoom Buabthong,,,textgraphs2024.txt
+9,2024,paper,Prompt Me One More Time: A Two-Step Knowledge Extraction Pipeline with Ontology-Based Verification,Alla Chepurova; Yuri Kuratov; Aydar Bulatov; Mikhail Burtsev,,,textgraphs2024.txt
+9,2024,paper,Towards Understanding Attention-based Reasoning through Graph Structures in Medical Codes Classification,Noon Pokaratsiri Goldstein; Saadullah Amin; Günter Neumann,,,textgraphs2024.txt
+9,2024,paper,Leveraging Graph Structures to Detect Hallucinations in Large Language Models,Noa Nonkes; Sergei Agaronian; Evangelos Kanoulas; Roxana Petcu,,,textgraphs2024.txt
+9,2024,paper,Semantic Graphs for Syntactic Simplification: A Revisit from the Age of LLM,Peiran Yao; Kostyantyn Guzhva; Denilson Barbosa,,,textgraphs2024.txt
+9,2024,paper,TextGraphs 2024 Shared Task on Text-Graph Representations for Knowledge Graph Question Answering,Andrey Sakhovskiy; Mikhail Salnikov; Irina Nikishina; Aida Usmanova; Angelie Kraft; Cedric Möller; Debayan Banerjee; Junbo Huang; Longquan Jiang; Rana Abdullah; Xi Yan; Dmitry Ustalov; Elena Tutubalina; Ricardo Usbeck; Alexander Panchenko,,,textgraphs2024.txt
+9,2024,paper,nlp_enjoyers at TextGraphs-17 Shared Task: Text-Graph Representations for Knowledge Graph Question Answering using all-MPNet,Nikita Kurdiukov; Viktoriia Zinkovich; Sergey Karpukhin; Pavel Tikhomirov,,,textgraphs2024.txt
+9,2024,paper,HW-TSC at TextGraphs-17 Shared Task: Enhancing Inference Capabilities of LLMs with Knowledge Graphs,Wei Tang; Xiaosong Qiao; Xiaofeng Zhao; Min Zhang; Chang Su; Yuang Li; Yinglu Li; Yilun Liu; Feiyu Yao; Shimin Tao; Hao Yang; He Xianghui,,,textgraphs2024.txt
+9,2024,paper,TIGFORMER at TextGraphs-17 Shared Task: A Late Interaction Method for text and Graph Representations in KBQA Classification Task,Mayank Rakesh; Parikshit Saikia; Saket Shrivastava,,,textgraphs2024.txt
+9,2024,paper,NLPeople at TextGraphs-17 Shared Task: Chain of Thought Questioning to Elicit Decompositional Reasoning,Movina Moses; Vishnudev Kuruvanthodi; Mohab Elkaref; Shinnosuke Tanaka; James Barry; Geeth De Mel; Campbell D Watson,,,textgraphs2024.txt
+9,2024,paper,Skoltech at TextGraphs-17 Shared Task: Finding GPT-4 Prompting Strategies for Multiple Choice Questions,Maria Lysyuk; Pavel Braslavski,,,textgraphs2024.txt
+9,2024,paper,JellyBell at TextGraphs-17 Shared Task: Fusing Large Language Models with External Knowledge for Enhanced Question Answering,Julia Belikova; Evegeniy Beliakin; Vasily Konovalov,,,textgraphs2024.txt
+9,2024,session,Organizers,,,,textgraphs2024.txt
+9,2024,talk,Organizing committee,Dmitry Ustalov (organizer); Yanjun Gao (organizer); Alexander Panchenko (organizer); Elena Tutubalina (organizer); Irina Nikishina (organizer); Arti Ramesh (organizer); Andrey Sakhovskiy (organizer); Ricardo Usbeck (organizer); Gerald Penn (organizer); Marco Valentino (organizer),Organizers,,textgraphs2024.txt

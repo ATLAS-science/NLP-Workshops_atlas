@@ -10,15 +10,16 @@ site: https://atlas-science.github.io/NLP-Workshops_atlas/winlp/
 intro: >-
   Every circle is a person who took part in WiNLP (Widening Natural Language Processing Workshop).
   It is about first works of women and of researchers from countries seldom seen at conferences.
-  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2019-2020), and has its own organizers and programme committee.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2019-2020) and EMNLP, the Conference on Empirical Methods in Natural Language Processing (2021-2026), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
-  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
-  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+  The papers of the workshops held with conferences on language (ACL, EMNLP) come from the ACL Anthology.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the workshops held with other conferences than ACL.
+  Not complete yet: the papers of 2021-2024 (the page of the workshop does not name them or their authors), and the workshops held with other conferences than ACL and EMNLP.
 talks_note: >-
   Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

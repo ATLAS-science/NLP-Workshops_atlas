@@ -9,3 +9,51 @@ edition,year,kind,title,people,session,track,programme
 1,2013,paper,Feature Weight Optimization for Discourse-Level SMT,Sara Stymne; Christian Hardmeier; Jörg Tiedemann; Joakim Nivre,,,discomt2013.txt
 1,2013,session,Organizers,,,,discomt2013.txt
 1,2013,talk,Organizing committee,Bonnie Webber (organizer); Andrei Popescu-Belis (organizer); Katja Markert (organizer); Jörg Tiedemann (organizer),Organizers,,discomt2013.txt
+2,2015,paper,Pronoun-Focused MT and Cross-Lingual Pronoun Prediction: Findings of the 2015 DiscoMT Shared Task on Pronoun Translation,Christian Hardmeier; Preslav Nakov; Sara Stymne; Jörg Tiedemann; Yannick Versley; Mauro Cettolo,,,discomt2015.txt
+2,2015,paper,Comparison of Coreference Resolvers for Deep Syntax Translation,Michal Novák; Dieke Oele; Gertjan van Noord,,,discomt2015.txt
+2,2015,paper,Analysing ParCor and its Translations by State-of-the-art SMT Systems,Liane Guillou; Bonnie Webber,,,discomt2015.txt
+2,2015,paper,Document-Level Machine Translation Evaluation with Gist Consistency and Text Cohesion,Zhengxian Gong; Min Zhang; Guodong Zhou,,,discomt2015.txt
+2,2015,paper,The Role of Expectedness in the Implicitation and Explicitation of Discourse Relations,Jet Hoek; Jacqueline Evers-Vermeul; Ted J.M. Sanders,,,discomt2015.txt
+2,2015,paper,Detecting Document-level Context Triggers to Resolve Translation Ambiguity,Laura Mascarell; Mark Fishel; Martin Volk,,,discomt2015.txt
+2,2015,paper,A Proposal for a Coherence Corpus in Machine Translation,Karin Sim Smith; Wilker Aziz; Lucia Specia,,,discomt2015.txt
+2,2015,paper,Part-of-Speech Driven Cross-Lingual Pronoun Prediction with Feed-Forward Neural Networks,Jimmy Callin; Christian Hardmeier; Jörg Tiedemann,,,discomt2015.txt
+2,2015,paper,Automatic Post-Editing for the DiscoMT Pronoun Translation Task,Liane Guillou,,,discomt2015.txt
+2,2015,paper,A Document-Level SMT System with Integrated Pronoun Prediction,Christian Hardmeier,,,discomt2015.txt
+2,2015,paper,"Predicting Pronoun Translation Using Syntactic, Morphological and Contextual Features from Parallel Data",Sharid Loáiciga,,,discomt2015.txt
+2,2015,paper,Rule-Based Pronominal Anaphora Treatment for Machine Translation,Sharid Loáiciga; Éric Wehrli,,,discomt2015.txt
+2,2015,paper,Pronoun Translation and Prediction with or without Coreference Links,Ngoc Quang Luong; Lesly Miculicich Werlen; Andrei Popescu-Belis,,,discomt2015.txt
+2,2015,paper,Predicting Pronouns across Languages with Continuous Word Spaces,Ngoc-Quan Pham; Lonneke van der Plas,,,discomt2015.txt
+2,2015,paper,Baseline Models for Pronoun Prediction and Pronoun-Aware Translation,Jörg Tiedemann,,,discomt2015.txt
+2,2015,paper,A Maximum Entropy Classifier for Cross-Lingual Pronoun Prediction,Dominikus Wetzel; Adam Lopez; Bonnie Webber,,,discomt2015.txt
+2,2015,paper,Measuring ‘Registerness’ in Human and Machine Translation: A Text Classification Approach,Ekaterina Lapshinova-Koltunski; Mihaela Vela,,,discomt2015.txt
+2,2015,paper,Translation Model Adaptation Using Genre-Revealing Text Features,Marlies van der Wees; Arianna Bisazza; Christof Monz,,,discomt2015.txt
+2,2015,paper,Crosslingual Annotation and Analysis of Implicit Discourse Connectives for Machine Translation,Frances Yung; Kevin Duh; Yuji Matsumoto,,,discomt2015.txt
+2,2015,paper,Novel Document Level Features for Statistical Machine Translation,Rong Zhang; Abraham Ittycheriah,,,discomt2015.txt
+2,2015,paper,Exploration of Inter- and Intralingual Variation of Discourse Phenomena,Ekaterina Lapshinova-Koltunski,,,discomt2015.txt
+2,2015,paper,On Statistical Machine Translation and Translation Theory,Christian Hardmeier,,,discomt2015.txt
+2,2015,session,Organizers,,,,discomt2015.txt
+2,2015,talk,Organizing committee,Bonnie Webber (organizer); Marine Carpuat (organizer); Andrei Popescu-Belis (organizer); Christian Hardmeier (organizer),Organizers,,discomt2015.txt
+3,2017,paper,Findings of the 2017 DiscoMT Shared Task on Cross-lingual Pronoun Prediction,Sharid Loáiciga; Sara Stymne; Preslav Nakov; Christian Hardmeier; Jörg Tiedemann; Mauro Cettolo; Yannick Versley,,,discomt2017.txt
+3,2017,paper,Validation of an Automatic Metric for the Accuracy of Pronoun Translation (APT),Lesly Miculicich Werlen; Andrei Popescu-Belis,,,discomt2017.txt
+3,2017,paper,Using a Graph-based Coherence Model in Document-Level Machine Translation,Leo Born; Mohsen Mesgar; Michael Strube,,,discomt2017.txt
+3,2017,paper,Treatment of Markup in Statistical Machine Translation,Mathias Müller,,,discomt2017.txt
+3,2017,paper,A BiLSTM-based System for Cross-lingual Pronoun Prediction,Sara Stymne; Sharid Loáiciga; Fabienne Cap,,,discomt2017.txt
+3,2017,paper,Neural Machine Translation for Cross-Lingual Pronoun Prediction,Sebastien Jean; Stanislas Lauly; Orhan Firat; Kyunghyun Cho,,,discomt2017.txt
+3,2017,paper,Predicting Pronouns with a Convolutional Network and an N-gram Model,Christian Hardmeier,,,discomt2017.txt
+3,2017,paper,Cross-Lingual Pronoun Prediction with Deep Recurrent Neural Networks v2.0,Juhani Luotolahti; Jenna Kanerva; Filip Ginter,,,discomt2017.txt
+3,2017,paper,Combining the output of two coreference resolution systems for two source languages to improve annotation projection,Yulia Grishina,,,discomt2017.txt
+3,2017,paper,Discovery of Discourse-Related Language Contrasts through Alignment Discrepancies in English-German Translation,Ekaterina Lapshinova-Koltunski; Christian Hardmeier,,,discomt2017.txt
+3,2017,paper,Neural Machine Translation with Extended Context,Jörg Tiedemann; Yves Scherrer,,,discomt2017.txt
+3,2017,paper,Translating Implicit Discourse Connectives Based on Cross-lingual Annotation and Alignment,Hongzheng Li; Philippe Langlais; Yaohong Jin,,,discomt2017.txt
+3,2017,paper,Lexical Chains meet Word Embeddings in Document-level Statistical Machine Translation,Laura Mascarell,,,discomt2017.txt
+3,2017,paper,On Integrating Discourse in Machine Translation,Karin Sim Smith,,,discomt2017.txt
+3,2017,session,Organizers,,,,discomt2017.txt
+3,2017,talk,Organizing committee,Bonnie Webber (organizer); Andrei Popescu-Belis (organizer); Jörg Tiedemann (organizer),Organizers,,discomt2017.txt
+4,2019,paper,Analysing Coreference in Transformer Outputs,Ekaterina Lapshinova-Koltunski; Cristina España-Bonet; Josef van Genabith,,,discomt2019.txt
+4,2019,paper,Context-Aware Neural Machine Translation Decoding,Eva Martínez Garcia; Carles Creus; Cristina España-Bonet,,,discomt2019.txt
+4,2019,paper,When and Why is Document-level Context Useful in Neural Machine Translation?,Yunsu Kim; Duc Thanh Tran; Hermann Ney,,,discomt2019.txt
+4,2019,paper,Data augmentation using back-translation for context-aware neural machine translation,Amane Sugiyama; Naoki Yoshinaga,,,discomt2019.txt
+4,2019,paper,Context-aware Neural Machine Translation with Coreference Information,Takumi Ohtani; Hidetaka Kamigaito; Masaaki Nagata; Manabu Okumura,,,discomt2019.txt
+4,2019,paper,Analysing concatenation approaches to document-level NMT in two different domains,Yves Scherrer; Jörg Tiedemann; Sharid Loáiciga,,,discomt2019.txt
+4,2019,session,Organizers,,,,discomt2019.txt
+4,2019,talk,Organizing committee,Andrei Popescu-Belis (organizer); Sharid Loáiciga (organizer); Christian Hardmeier (organizer); Deyi Xiong (organizer),Organizers,,discomt2019.txt

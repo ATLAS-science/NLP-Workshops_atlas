@@ -1,0 +1,23 @@
+# CRAC 2021, held with EMNLP 2021
+# source: https://aclanthology.org/volumes/2021.crac-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+A Brief Survey and Comparative Study of Recent Development of Pronoun Coreference Resolution in English | Hongming Zhang {Hongming Zhang Dblpeixifjyj}; Xinran Zhao {Xinran Zhao Dblpbffxafgc}; Yangqiu Song {Yangqiu Song Dblpigxcbfj}
+Coreference Resolution for the Biomedical Domain: A Survey | Pengcheng Lu {Pengcheng Lu Dblpccexiacf}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+FantasyCoref: Coreference Resolution on Fantasy Literature Through Omniscient Writer’s Point of View | Sooyoun Han; Sumin Seo {Sumin Seo Dblpcixgg}; Minji Kang {Minji Kang Dblpcebxecjc}; Jongin Kim {Jongin Kim Dblpjjxgged}; Nayoung Choi {Nayoung Choi Dblpbhgxgccc}; Min Song {Min Song Dblpjjxfhcbyb}; Jinho D. Choi {Jinho D. Choi Dblpbhxibfg}
+DramaCoref: A Hybrid Coreference Resolution System for German Theater Plays | Janis Pagel {Janis Pagel Dblpcecxhijb}; Nils Reiter {Nils Reiter Dblpiixibfg}
+A Hybrid Rule-Based and Neural Coreference Resolution System with an Evaluation on Dutch Literature | Andreas van Cranenburgh {Andreas van Cranenburgh Dblphixbbece}; Esther Ploeger {Esther Ploeger Dblpdcfxdgcf}; Frank van den Berg {Frank van den Berg Dblpdcfxdgjb}; Remi Thüss
+Lazy Low-Resource Coreference Resolution: a Study on Leveraging Black-Box Translation Tools | Semere Kiros Bitew {Semere Kiros Bitew Dblpddbxcecf}; Johannes Deleu {Johannes Deleu Dblpiexhgcj}; Chris Develder {Chris Develder Dblphexbieg}; Thomas Demeester {Thomas Demeester Dblpdjxbaahh}
+Resources and Evaluations for Danish Entity Resolution | Maria Barrett {Maria Barrett Dblpbgbxaafj}; Hieu Lam; Martin Wu {Martin Wu Dblpbexcgfe}; Ophélie Lacroix {Ophélie Lacroix Dblpbegxdjed}; Barbara Plank {Barbara Plank Dblpegxfcb}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+CoreLM: Coreference-aware Language Model Fine-Tuning | Nikolaos Stylianou {Nikolaos Stylianou Dblpcccxgdbb}; Ioannis Vlahavas {Ioannis Vlahavas Dblpvxioannispvlahavas}
+Data Augmentation Methods for Anaphoric Zero Pronouns | Abdulrahman Aloraini {Abdulrahman Aloraini Dblpcggxaffe}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+Exploring Pre-Trained Transformers and Bilingual Transfer Learning for Arabic Coreference Resolution | Bonan Min {Bonan Min Dblpgjxfcdi}
+Event and Entity Coreference using Trees to Encode Uncertainty in Joint Decisions | Nishant Yadav {Nishant Yadav Dblpcdaxebff}; Nicholas Monath {Nicholas Monath Dblpbdbxedaj}; Rico Angell {Rico Angell Dblpbiexjhbg}; Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+On Generalization in Coreference Resolution | Shubham Toshniwal {Shubham Toshniwal Dblpbgaxedac}; Patrick Xia {Patrick Xia Dblpbcixeijhyc}; Sam Wiseman {Sam Wiseman Dblpbejxbcga}; Karen Livescu {Karen Livescu Dblpfbxcege}; Kevin Gimpel {Kevin Gimpel Dblpehxbcfc}
+Improving Span Representation for Domain-adapted Coreference Resolution | Nupoor Gandhi {Nupoor Gandhi Dblpcdexcjih}; Anjalie Field {Anjalie Field Dblpcajxjghi}; Yulia Tsvetkov {Yulia Tsvetkov Dblphfxibfh}
+Coreference by Appearance: Visually Grounded Event Coreference Resolution | Liming Wang {Liming Wang Dblpfbxiyd}; Shengyu Feng {Shengyu Feng Dblpehxcbcb}; Xudong Lin {Xudong Lin Dblpcdxhhcdyd}; Manling Li {Manling Li Dblpbhixdgca}; Heng Ji {Heng Ji Dblpgbxceaiyb}; Shih-Fu Chang {Shih-Fu Chang Dblpcxshihfuchang}
+Anatomy of OntoGUM—Adapting GUM to the OntoNotes Scheme to Evaluate Robustness of SOTA Coreference Algorithms | Yilun Zhu {Yilun Zhu Dblpcdcxdaffyb}; Sameer Pradhan {Sameer Pradhan Dblppxsameerpradhan}; Amir Zeldes {Amir Zeldes Dblpdhxjjhc}
+Understanding Mention Detector-Linker Interaction in Neural Coreference Resolution | Zhaofeng Wu {Zhaofeng Wu Dblpbgixhjje}; Matt Gardner {Matt Gardner Dblpaaxiaeg}
+@session Talks and panels |
+@invited Invited talk | Ido Dagan {Ido Dagan Dblpjfxcie}
+@session Organizers |
+@talk Organizing committee | Maciej Ogrodniczuk {Maciej Ogrodniczuk Dblpbbgxejgb} [organizer]; Sameer Pradhan {Sameer Pradhan Dblppxsameerpradhan} [organizer]; Massimo Poesio {Massimo Poesio Dblpgaxgdde} [organizer]; Yulia Grishina {Yulia Grishina Dblpbifxfgab} [organizer]; Vincent Ng [organizer]

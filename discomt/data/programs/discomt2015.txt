@@ -1,0 +1,27 @@
+# DiscoMT 2015, held with EMNLP 2015
+# source: https://aclanthology.org/volumes/W15-25/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Pronoun-Focused MT and Cross-Lingual Pronoun Prediction: Findings of the 2015 DiscoMT Shared Task on Pronoun Translation | Christian Hardmeier {Christian Hardmeier Dblpbjxbbeda}; Preslav Nakov {Preslav Nakov Dblpbjxbjeh}; Sara Stymne {Sara Stymne Dblpaexfajg}; Jörg Tiedemann {Jörg Tiedemann Dblpbfxgha}; Yannick Versley {Yannick Versley Dblphaxibfa}; Mauro Cettolo {Mauro Cettolo Dblpghxfahf}
+Comparison of Coreference Resolvers for Deep Syntax Translation | Michal Novák {Michal Novák Dblpahxbageayb}; Dieke Oele {Dieke Oele Dblpbifxffgh}; Gertjan van Noord {Gertjan van Noord Dblpajxebed}
+Analysing ParCor and its Translations by State-of-the-art SMT Systems | Liane Guillou {Liane Guillou Dblphjxbbecf}; Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+Document-Level Machine Translation Evaluation with Gist Consistency and Text Cohesion | Zhengxian Gong {Zhengxian Gong Dblpbgxcddf}; Min Zhang {Min Zhang Dblpidxfdecyf}; Guodong Zhou {Guodong Zhou Dblpecxggcayb}
+The Role of Expectedness in the Implicitation and Explicitation of Discourse Relations | Jet Hoek {Jet Hoek Dblpcabxedig}; Jacqueline Evers-Vermeul {Jacqueline Evers-Vermeul Dblpbhgxface}; Ted J.M. Sanders {Ted J.M. Sanders Dblpbdbxdged}
+Detecting Document-level Context Triggers to Resolve Translation Ambiguity | Laura Mascarell {Laura Mascarell Dblpbdgxihca}; Mark Fishel {Mark Fishel Dblpbixibfh}; Martin Volk {Martin Volk Dblpdixgegf}
+A Proposal for a Coherence Corpus in Machine Translation | Karin Sim Smith {Karin Sim Smith Dblpbiexijdi}; Wilker Aziz {Wilker Aziz Dblpfbxbaeij}; Lucia Specia {Lucia Specia Dblpcdxcjaa}
+Part-of-Speech Driven Cross-Lingual Pronoun Prediction with Feed-Forward Neural Networks | Jimmy Callin {Jimmy Callin Dblpbghxdfda}; Christian Hardmeier {Christian Hardmeier Dblpbjxbbeda}; Jörg Tiedemann {Jörg Tiedemann Dblpbfxgha}
+Automatic Post-Editing for the DiscoMT Pronoun Translation Task | Liane Guillou {Liane Guillou Dblphjxbbecf}
+A Document-Level SMT System with Integrated Pronoun Prediction | Christian Hardmeier {Christian Hardmeier Dblpbjxbbeda}
+Predicting Pronoun Translation Using Syntactic, Morphological and Contextual Features from Parallel Data | Sharid Loáiciga {Sharid Loáiciga Dblpadxbbecg}
+Rule-Based Pronominal Anaphora Treatment for Machine Translation | Sharid Loáiciga {Sharid Loáiciga Dblpadxbbecg}; Éric Wehrli {Éric Wehrli Dblphexeibg}
+Pronoun Translation and Prediction with or without Coreference Links | Ngoc Quang Luong {Ngoc Quang Luong Dblpbdjxaaeb}; Lesly Miculicich Werlen {Lesly Miculicich Werlen Dblpbghxegga}; Andrei Popescu-Belis {Andrei Popescu-Belis Dblpfhxbhf}
+Predicting Pronouns across Languages with Continuous Word Spaces | Ngoc-Quan Pham {Ngoc-Quan Pham Dblpbfbxihcd}; Lonneke van der Plas {Lonneke van der Plas Dblpjexbag}
+Baseline Models for Pronoun Prediction and Pronoun-Aware Translation | Jörg Tiedemann {Jörg Tiedemann Dblpbfxgha}
+A Maximum Entropy Classifier for Cross-Lingual Pronoun Prediction | Dominikus Wetzel {Dominikus Wetzel Dblpicxbaeij}; Adam Lopez {Adam Lopez Dblpgfxfche}; Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+Measuring ‘Registerness’ in Human and Machine Translation: A Text Classification Approach | Ekaterina Lapshinova-Koltunski {Ekaterina Lapshinova-Koltunski Dblphgxibgc}; Mihaela Vela {Mihaela Vela Dblpfhxdfjb}
+Translation Model Adaptation Using Genre-Revealing Text Features | Marlies van der Wees {Marlies van der Wees Dblpbggxbhfd}; Arianna Bisazza {Arianna Bisazza Dblpdcxbajde}; Christof Monz {Christof Monz Dblpmxchristofmonz}
+Crosslingual Annotation and Analysis of Implicit Discourse Connectives for Machine Translation | Frances Yung {Frances Yung Dblpbeixeejf}; Kevin Duh {Kevin Duh Dblpfixdcbh}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Novel Document Level Features for Statistical Machine Translation | Rong Zhang {Rong Zhang Dblpbdxfdgg}; Abraham Ittycheriah {Abraham Ittycheriah Dblphcxdhjc}
+Exploration of Inter- and Intralingual Variation of Discourse Phenomena | Ekaterina Lapshinova-Koltunski {Ekaterina Lapshinova-Koltunski Dblphgxibgc}
+On Statistical Machine Translation and Translation Theory | Christian Hardmeier {Christian Hardmeier Dblpbjxbbeda}
+@session Organizers |
+@talk Organizing committee | Bonnie Webber {Bonnie Webber Dblpjfxehdd} [organizer]; Marine Carpuat {Marine Carpuat Dblphbxbich} [organizer]; Andrei Popescu-Belis {Andrei Popescu-Belis Dblpfhxbhf} [organizer]; Christian Hardmeier {Christian Hardmeier Dblpbjxbbeda} [organizer]

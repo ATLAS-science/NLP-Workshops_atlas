@@ -1,0 +1,24 @@
+# Settings of the UDW atlas. It has no repository of its own: it lives in
+# the folder udw/ of the atlas of natural language processing workshops, and its page is docs/udw/
+# (build: ATLAS_SUB=udw). Made by tools/import_workshops.py.
+id: udw
+short: "UDW"
+name: "Workshop on Universal Dependencies"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NLP-Workshops_atlas
+site: https://atlas-science.github.io/NLP-Workshops_atlas/udw/
+intro: >-
+  Every circle is a person who took part in UDW (Workshop on Universal Dependencies).
+  It is about one common way to draw the grammar of sentences in all languages.
+  It was held together with EMNLP, the Conference on Empirical Methods in Natural Language Processing (2018), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops held with other conferences than EMNLP.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

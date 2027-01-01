@@ -1,0 +1,32 @@
+# WOAH 2020, held with EMNLP 2020
+# source: https://aclanthology.org/volumes/2020.alw-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Online Abuse and Human Rights: WOAH Satellite Session at RightsCon 2020 | Vinodkumar Prabhakaran {Vinodkumar Prabhakaran Dblpgexjcib}; Zeerak Waseem {Zeerak Waseem Dblpdafxhebe}; Seyi Akiwowo {Seyi Akiwowo Dblpcigxdhhf}; Bertie Vidgen {Bertie Vidgen Dblpbhfxbfbh}
+A Novel Methodology for Developing Automatic Harassment Classifiers for Twitter | Ishaan Arora {Ishaan Arora Dblpcbhxeidd}; Julia Guo {Julia Guo Dblpcigxdjdi}; Sarah Ita Levitan {Sarah Ita Levitan Dblpbdhxbgja}; Susan McGregor {Susan McGregor Dblpbcbxeagg}; Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}
+Using Transfer-based Language Models to Detect Hateful and Offensive Language Online | Vebjørn Isaksen {Vebjørn Isaksen Dblpcigxdjfg}; Björn Gambäck {Björn Gambäck Dblpffxfadc}
+Fine-tuning for multi-domain and multi-label uncivil language detection | Kadir Bulut Ozler {Kadir Bulut Ozler Dblpcdhxjgia}; Kate Kenski {Kate Kenski Dblpbfjxdjgc}; Steve Rains {Steve Rains Dblpeexiidc}; Yotam Shmargad {Yotam Shmargad Dblpbgaxfbje}; Kevin Coe {Kevin Coe Dblpbjgxicdd}; Steven Bethard {Steven Bethard Dblpfcxfceg}
+HurtBERT: Incorporating Lexical Features with BERT for the Detection of Abusive Language | Anna Koufakou {Anna Koufakou Dblpegxehcg}; Endang Wahyu Pamungkas {Endang Wahyu Pamungkas Dblpcbfxjgja}; Valerio Basile {Valerio Basile Dblpigxbbecf}; Viviana Patti {Viviana Patti Dblppxvivianapatti}
+Abusive Language Detection using Syntactic Dependency Graphs | Kanika Narang {Kanika Narang Dblpbchxbcac}; Chris Brew {Chris Brew Dblpidxgghd}
+Impact of Politically Biased Data on Hate Speech Classification | Maximilian Wich {Maximilian Wich Dblpbgaxjefj}; Jan Bauer {Jan Bauer Dblpdcxbafcc}; Georg Groh {Georg Groh Dblpajxfddf}
+Reducing Unintended Identity Bias in Russian Hate Speech Detection | Nadezhda Zueva {Nadezhda Zueva Dblpchhxbebd}; Madina Kabirova {Madina Kabirova Dblpchhxbeig}; Pavel Kalaidin {Pavel Kalaidin Dblpcdexigdh}
+Investigating Sampling Bias in Abusive Language Detection | Dante Razo {Dante Razo Dblpcigxdhff}; Sandra Kübler {Sandra Kübler Dblpbaxbgeb}
+Attending the Emotions to Detect Online Abusive Language | Niloofar Safi Samghabadi {Niloofar Safi Samghabadi Dblpccexabgb}; Afsheen Hatami {Afsheen Hatami Dblpceixicdb}; Mahsa Shafaei {Mahsa Shafaei Dblpbfaxbied}; Sudipta Kar {Sudipta Kar Dblpbigxhcca}; Thamar Solorio {Thamar Solorio Dblphjxdfda}
+Enhancing the Identification of Cyberbullying through Participant Roles | Gathika Rathnayake; Thushari Atapattu {Thushari Atapattu Dblpidxhdcd}; Mahen Herath {Mahen Herath Dblpcbexccdd}; Georgia Zhang {Georgia Zhang Dblpchgxfjge}; Katrina Falkner {Katrina Falkner Dblpfxkatrinafalkner}
+Developing a New Classifier for Automated Identification of Incivility in Social Media | Sam Davidson {Sam Davidson Dblpceixicjc}; Qiusi Sun {Qiusi Sun Dblpcdaxaddd}; Magdalena Wojcieszak {Magdalena Wojcieszak Dblpbbfxiibd}
+Countering hate on social media: Large scale classification of hate and counter speech | Joshua Garland {Joshua Garland Dblpedxbadbg}; Keyan Ghazi-Zahedi {Keyan Ghazi-Zahedi Dblphhxgjcj}; Jean-Gabriel Young {Jean-Gabriel Young Dblpbccxdbdh}; Laurent Hébert-Dufresne {Laurent Hébert-Dufresne Dblpfhxjccc}; Mirta Galesic {Mirta Galesic Dblpbdfxgebj}
+Moderating Our (Dis)Content: Renewing the Regulatory Approach | Claire Pershan {Claire Pershan Dblpcigxdibd}
+Six Attributes of Unhealthy Conversations | Ilan Price {Ilan Price Dblpcdexjjhf}; Jordan Gifford-Moore {Jordan Gifford-Moore Dblpchgxgahd}; Jory Flemming {Jory Flemming Dblpchgxfcgg}; Saul Musker {Saul Musker Dblpchgxffce}; Maayan Roichman {Maayan Roichman Dblpchgxfjjg}; Guillaume Sylvain {Guillaume Sylvain Dblpchgxfifg}; Nithum Thain {Nithum Thain Dblpjjxhgbb}; Lucas Dixon {Lucas Dixon Dblpdjxgifd}; Jeffrey Sorensen {Jeffrey Sorensen Dblpffxfddb}
+A Unified Taxonomy of Harmful Content | Michele Banko {Michele Banko Dblpdexfaba}; Brendon MacKeen {Brendon MacKeen Dblpcigxeaah}; Laurie Ray {Laurie Ray Dblpcigxeadf}
+Towards a Comprehensive Taxonomy and Large-Scale Annotated Corpus for Online Slur Usage | Jana Kurrek {Jana Kurrek Dblpcigxdibj}; Haji Mohammad Saleem {Haji Mohammad Saleem Dblpbiaxbfca}; Derek Ruths {Derek Ruths Dblphaxbagij}
+In Data We Trust: A Critical Analysis of Hate Speech Detection Datasets | Kosisochukwu Madukwe {Kosisochukwu Madukwe Dblpcfdxgjeg}; Xiaoying Gao {Xiaoying Gao Dblphjxig}; Bing Xue {Bing Xue Dblpeaxgedeyb}
+Detecting East Asian Prejudice on Social Media | Bertie Vidgen {Bertie Vidgen Dblpbhfxbfbh}; Scott A. Hale {Scott A. Hale Dblpdcxbaiea}; Ella Guest {Ella Guest Dblpcdcxbcbc}; Helen Margetts {Helen Margetts Dblpggxed}; David Broniatowski {David Broniatowski Dblpadxiihi}; Zeerak Waseem {Zeerak Waseem Dblpdafxhebe}; Austin Botelho {Austin Botelho Dblpcgexjhcd}; Matthew Hall {Matthew Hall Dblpadxghih}; Rebekah Tromble {Rebekah Tromble Dblpcbhxhfab}
+On Cross-Dataset Generalization in Automatic Detection of Online Abuse | Isar Nejadgholi {Isar Nejadgholi Dblpfaxhgae}; Svetlana Kiritchenko {Svetlana Kiritchenko Dblphdxfj}
+Identifying and Measuring Annotator Bias Based on Annotators’ Demographic Characteristics | Hala Al Kuwatly {Hala Al Kuwatly Dblpcigxdjge}; Maximilian Wich {Maximilian Wich Dblpbgaxjefj}; Georg Groh {Georg Groh Dblpajxfddf}
+Investigating Annotator Bias with a Graph-Based Approach | Maximilian Wich {Maximilian Wich Dblpbgaxjefj}; Hala Al Kuwatly {Hala Al Kuwatly Dblpcigxdjge}; Georg Groh {Georg Groh Dblpajxfddf}
+@session Talks and panels |
+@invited Invited talk | André Brock {André Brock Dblpfcxiidc}
+@invited Invited talk | Maliha Ahmed
+@invited Invited talk | Maria Y. Rodriguez {Maria Y. Rodriguez Dblpcfdxfgcc}
+@invited Invited talk | Alex Hanna {Alex Hanna Dblpcffxeiag}
+@session Organizers |
+@talk Organizing committee | Seyi Akiwowo {Seyi Akiwowo Dblpcigxdhhf} [organizer]; Bertie Vidgen {Bertie Vidgen Dblpbhfxbfbh} [organizer]; Vinodkumar Prabhakaran {Vinodkumar Prabhakaran Dblpgexjcib} [organizer]; Zeerak Waseem {Zeerak Waseem Dblpdafxhebe} [organizer]

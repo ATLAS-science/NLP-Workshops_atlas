@@ -1,0 +1,38 @@
+# W-NUT 2018, held with EMNLP 2018
+# source: https://aclanthology.org/volumes/W18-61/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Inducing a lexicon of sociolinguistic variables from code-mixed text | Philippa Shoemark {Philippa Shoemark Dblpbebxfjib}; James Kirby {James Kirby Dblpddxfaag}; Sharon Goldwater {Sharon Goldwater Dblphfxfhjj}
+Twitter Geolocation using Knowledge-Based Methods | Taro Miyazaki {Taro Miyazaki Dblpbjxcbgayb}; Afshin Rahimi {Afshin Rahimi Dblphexeaiyb}; Trevor Cohn {Trevor Cohn Dblpggxegbd}; Timothy Baldwin {Tim Baldwin Dblpgfxeigd}
+Geocoding Without Geotags: A Text-based Approach for reddit | Keith Harrigian {Keith Harrigian Dblpcchxdcef}
+Assigning people to tasks identified in email: The EPA dataset for addressee tagging for detected task intent | Revanth Rameshkumar {Revanth Rameshkumar Dblpcdexfbcc}; Peter Bailey {Peter Bailey Dblpfcxeidh}; Abhishek Jha {Abhishek Jha Dblpbgixghbf}; Chris Quirk {Chris Quirk Dblpgdxhbid}
+How do you correct run-on sentences it’s not as easy as it seems | Junchao Zheng {Junchao Zheng Dblpcchxdbcj}; Courtney Napoles {Courtney Napoles Dblpfexbaeij}; Joel Tetreault {Joel Tetreault Dblpeaxefbi}; Kostiantyn Omelianchuk {Kostiantyn Omelianchuk Dblpcchxceig}
+A POS Tagging Model Adapted to Learner English | Ryo Nagata {Ryo Nagata Dblpadxceha}; Tomoya Mizumoto {Tomoya Mizumoto Dblpghxjcfe}; Yuta Kikuchi {Yuta Kikuchi Dblpbeexgjdh}; Yoshifumi Kawasaki {Yoshifumi Kawasaki Dblpbiexifea}; Kotaro Funakoshi {Kotaro Funakoshi Dblpcbxdhaf}
+Normalization of Transliterated Words in Code-Mixed Data Using Seq2Seq Model & Levenshtein Distance | Soumil Mandal {Soumil Mandal Dblpcbdxhedd}; Karthick Nanmaran {Karthick Nanmaran Dblpbgixgcaf}
+Robust Word Vectors: Context-Informed Embeddings for Noisy Texts | Valentin Malykh {Valentin Malykh Dblpbigxgfaf}; Varvara Logacheva {Varvara Logacheva Dblpibxbadii}; Taras Khakhulin {Taras Khakhulin Dblpcccxjefa}
+Paraphrase Detection on Noisy Subtitles in Six Languages | Eetu Sjöblom {Eetu Sjöblom Dblpcchxceej}; Mathias Creutz {Mathias Creutz Dblpfbxbbej}; Mikko Aulamo {Mikko Aulamo Dblpcchxcajb}
+Distantly Supervised Attribute Detection from Reviews | Lisheng Fu {Lisheng Fu Dblpbfexibgb}; Pablo Barrio {Pablo Barrio Dblpbfxbbbjjyc}
+Using Wikipedia Edits in Low Resource Grammatical Error Correction | Adriane Boyd {Adriane Boyd Dblpedxibfi}
+Empirical Evaluation of Character-Based Model on Neural Named-Entity Recognition in Indonesian Conversational Texts | Kemal Kurniawan {Kemal Kurniawan Dblpccaxfggj}; Samuel Louvan {Samuel Louvan Dblpbccxfiab}
+Orthogonal Matching Pursuit for Text Classification | Konstantinos Skianis {Konstantinos Skianis Dblpbhbxcchj}; Nikolaos Tziortziotis {Nikolaos Tziortziotis Dblpdexjjcc}; Michalis Vazirgiannis {Michalis Vazirgiannis Dblpvxmvazirgiannis}
+Training and Prediction Data Discrepancies: Challenges of Text Classification with Noisy, Historical Data | R. Andrew Kreek {R. Andrew Kreek Dblpcchxcgjc}; Emilia Apostolova {Emilia Apostolova Dblphcxhdfc}
+Detecting Code-Switching between Turkish-English Language Pair | Zeynep Yirmibeşoğlu {Zeynep Yirmibeşoğlu Dblpcdexfafg}; Gülşen Eryiğit {Gülşen Eryiğit Dblpfhxbjca}
+Language Identification in Code-Mixed Data using Multichannel Neural Networks and Context Capture | Soumil Mandal {Soumil Mandal Dblpcbdxhedd}; Anil Kumar Singh {Anil Kumar Singh Dblpdfxbdfeyb}
+Modeling Student Response Times: Towards Efficient One-on-one Tutoring Dialogues | Luciana Benotti {Luciana Benotti Dblpccxbead}; Jayadev Bhaskaran {Jayadev Bhaskaran Dblpcdexejjh}; Sigtryggur Kjartansson {Sigtryggur Kjartansson Dblpcdexehia}; David Lang {David Lang Dblpbefxcdac}
+Content Extraction and Lexical Analysis from Customer-Agent Interactions | Sergiu Nisioi {Sergiu Nisioi Dblpbchxabca}; Anca Bucur {Anca Bucur Dblpbjixahdi}; Liviu P. Dinu {Liviu P. Dinu Dblpfaxdgee}
+Preferred Answer Selection in Stack Overflow: Better Text Representations ... and Metadata, Metadata, Metadata | Steven Xu {Steven Xu Dblpbigxhchd}; Andrew Bennett {Andrew Bennett Dblpfhxgdia}; Doris Hoogeveen {Doris Hoogeveen Dblpbhexaabd}; Jey Han Lau {Jey Han Lau Dblpdcxjabe}; Timothy Baldwin {Tim Baldwin Dblpgfxeigd}
+Word-like character n-gram embedding | Geewook Kim {Geewook Kim Dblpcchxcbhb}; Kazuki Fukui {Kazuki Fukui Dblpbhgxhhaj}; Hidetoshi Shimodaira {Hidetoshi Shimodaira Dblpbjxddjd}
+Classification of Tweets about Reported Events using Neural Networks | Kiminobu Makino {Kiminobu Makino Dblpcbfxgehh}; Yuka Takei {Yuka Takei Dblpcbfxgegj}; Taro Miyazaki {Taro Miyazaki Dblpbjxcbgayb}; Jun Goto {Jun Goto Dblpecxddif}
+Learning to Define Terms in the Software Domain | Vidhisha Balachandran {Vidhisha Balachandran Dblpcdexeigh}; Dheeraj Rajagopal {Dheeraj Rajagopal Dblpbchxabjd}; Rose Catherine Kanjirathinkal {Rose Catherine Kanjirathinkal Dblpaaxidcb}; William Cohen {William Cohen Dblpcxwwcohen}
+FrameIt: Ontology Discovery for Noisy User-Generated Text | Dan Iter {Dan Iter Dblpgdxbagij}; Alon Halevy {Alon Halevy Dblphxalonyhalevy}; Wang-Chiew Tan {Wang-Chiew Tan Dblptxwangchiewtan}
+Using Author Embeddings to Improve Tweet Stance Classification | Adrian Benton {Adrian Benton Dblpcbxjahg}; Mark Dredze {Mark Dredze Dblpdbxfegi}
+Low-resource named entity recognition via multi-source projection: Not quite there yet? | Jan Vium Enghoff {Jan Vium Enghoff Dblpcdexfage}; Søren Harrison {Søren Harrison Dblpcdexejcb}; Željko Agić {Željko Agić Dblphjxhbfj}
+A Case Study on Learning a Unified Encoder of Relations | Lisheng Fu {Lisheng Fu Dblpbfexibgb}; Bonan Min {Bonan Min Dblpgjxfcdi}; Thien Huu Nguyen {Thien Huu Nguyen Dblpbhxjeah}; Ralph Grishman {Ralph Grishman Dblpdcxdbhf}
+Convolutions Are All You Need (For Classifying Character Sequences) | Zach Wood-Doughty {Zach Wood-Doughty Dblpcbexbdci}; Nicholas Andrews {Nicholas Andrews Dblpafxbbeh}; Mark Dredze {Mark Dredze Dblpdbxfegi}
+Step or Not: Discriminator for The Real Instructions in User-generated Recipes | Shintaro Inuzuka {Shintaro Inuzuka Dblpcdexfaab}; Takahiko Ito {Takahiko Ito Dblpaexdfaa}; Jun Harashima {Jun Harashima Dblpbchxacie}
+Combining Human and Machine Transcriptions on the Zooniverse Platform | Daniel Hanson {Daniel Hanson Dblpcdexfahc}; Andrea Simenstad {Andrea Simenstad Dblpcdexfacj}
+@session Talks and panels |
+@invited Invited talk | Leon Derczynski {Leon Derczynski Dblpggxibfh}
+@invited Invited talk | Daniel Preoţiuc-Pietro {Daniel Preoţiuc-Pietro Dblpbcgxiggi}
+@invited Invited talk | Diyi Yang {Diyi Yang Dblphaxbbbef}
+@session Organizers |
+@talk Organizing committee | Wei Xu [organizer]; Alan Ritter {Alan Ritter Dblpehxdbdd} [organizer]; Tim Baldwin {Tim Baldwin Dblpgfxeigd} [organizer]; Afshin Rahimi {Afshin Rahimi Dblphexeaiyb} [organizer]

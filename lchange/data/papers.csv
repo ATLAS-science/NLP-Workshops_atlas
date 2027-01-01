@@ -56,7 +56,7 @@ edition,year,kind,title,people,session,track,programme
 3,2022,paper,Using Cross-Lingual Part of Speech Tagging for Partially Reconstructing the Classic Language Family Tree Model,Anat Samohi; Daniel Weisberg Mitelman; Kfir Bar,,,lchange2022.txt
 3,2022,paper,A New Framework for Fast Automated Phonological Reconstruction Using Trimmed Alignments and Sound Correspondence Patterns,Johann-Mattis List; Robert Forkel; Nathan Hill,,,lchange2022.txt
 3,2022,paper,Caveats of Measuring Semantic Change of Cognates and Borrowings using Multilingual Word Embeddings,Clémentine Fourrier; Syrielle Montariol,,,lchange2022.txt
-3,2022,paper,Lexicon of Changes: Towards the Evaluation of Diachronic Semantic Shift in Chinese,Jing Chen; Emmanuele Chersoni; Chu-ren Huang,,,lchange2022.txt
+3,2022,paper,Lexicon of Changes: Towards the Evaluation of Diachronic Semantic Shift in Chinese,Jing Chen; Emmanuele Chersoni; Chu-Ren Huang,,,lchange2022.txt
 3,2022,paper,Low Saxon dialect distances at the orthographic and syntactic level,Janine Siewert; Yves Scherrer; Martijn Wieling,,,lchange2022.txt
 3,2022,paper,"“Vaderland”, “Volk” and “Natie”: Semantic Change Related to Nationalism in Dutch Literature Between 1700 and 1880 Captured with Dynamic Bernoulli Word Embeddings",Marije Timmermans; Eva Vanmassenhove; Dimitar Shterionov,,,lchange2022.txt
 3,2022,paper,Using neural topic models to track context shifts of words: a case study of COVID-related terms before and after the lockdown in April 2020,Olga Kellert; Md Mahmud Uz Zaman,,,lchange2022.txt
@@ -70,23 +70,44 @@ edition,year,kind,title,people,session,track,programme
 3,2022,paper,GlossReader at LSCDiscovery: Train to Select a Proper Gloss in English – Discover Lexical Semantic Change in Spanish,Maxim Rachinskiy; Nikolay Arefyev,,,lchange2022.txt
 3,2022,session,Organizers,,,,lchange2022.txt
 3,2022,talk,Organizing committee,Nina Tahmasebi (organizer); Syrielle Montariol (organizer); Andrey Kutuzov (organizer); Simon Hengchen (organizer); Haim Dubossarsky (organizer); Lars Borin (organizer),Organizers,,lchange2022.txt
-4,2024,paper,Invited paper: Computer-Assisted Language Comparison with EDICTOR 3,Johann-Mattis List; Kellen van Dam,,,lchange2024.txt
-4,2024,paper,"Exploring Diachronic and Diatopic Changes in Dialect Continua: Tasks, Datasets and Challenges",Melis Çelikkol; Lydia Körber; Wei Zhao,,,lchange2024.txt
-4,2024,paper,Similarity-Based Cluster Merging for Semantic Change Modeling,Christopher Brückner; Leixin Zhang; Pavel Pecina,,,lchange2024.txt
-4,2024,paper,Historical Ink: Semantic Shift Detection for 19th Century Spanish,Tony Montes; Laura Manrique-Gómez; Rubén Manrique,,,lchange2024.txt
-4,2024,paper,Presence or Absence: Are Unknown Word Usages in Dictionaries?,Xianghe Ma; Dominik Schlechtweg; Wei Zhao,,,lchange2024.txt
-4,2024,paper,Towards a GoldenHymns Dataset for Studying Diachronic Trends in 19th Century Danish Religious Hymns,Ea Lindhardt Overgaard; Pascale Feldkamp; Yuri Bizzoni,,,lchange2024.txt
-4,2024,paper,A Feature-Based Approach to Annotate the Syntax of Ancient Chinese,Chenrong Zhao,,,lchange2024.txt
-4,2024,paper,AXOLOTL’24 Shared Task on Multilingual Explainable Semantic Change Modeling,Mariia Fedorova; Timothee Mickus; Niko Partanen; Janine Siewert; Elena Spaziani; Andrey Kutuzov,,,lchange2024.txt
-4,2024,paper,Improving Word Usage Graphs with Edge Induction,Bill Noble; Francesco Periti; Nina Tahmasebi,,,lchange2024.txt
-4,2024,paper,Towards a Complete Solution to Lexical Semantic Change: an Extension to Multiple Time Periods and Diachronic Word Sense Induction,Francesco Periti; Nina Tahmasebi,,,lchange2024.txt
-4,2024,paper,TartuNLP @ AXOLOTL-24: Leveraging Classifier Output for New Sense Detection in Lexical Semantics,Aleksei Dorkin; Kairit Sirts,,,lchange2024.txt
-4,2024,paper,EtymoLink: A Structured English Etymology Dataset,Yuan Gao; Weiwei Sun,,,lchange2024.txt
-4,2024,paper,Complexity and Indecision: A Proof-of-Concept Exploration of Lexical Complexity and Lexical Semantic Change,David Alfter,,,lchange2024.txt
-4,2024,paper,Can political dogwhistles be predicted by distributional methods for analysis of lexical semantic change?,Max Boholm; Björn Rönnerstrand; Ellen Breitholtz; Robin Cooper; Elina Lindgren; Gregor Rettenegger; Asad Sayeed,,,lchange2024.txt
-4,2024,paper,Towards an Onomasiological Study of Lexical Semantic Change Through the Induction of Concepts,Bastien Liétard; Mikaela Keller; Pascal Denis,,,lchange2024.txt
-4,2024,paper,Deep-change at AXOLOTL-24: Orchestrating WSD and WSI Models for Semantic Change Modeling,Denis Kokosinskii; Mikhail Kuklin; Nikolay Arefyev,,,lchange2024.txt
-4,2024,paper,Exploring Sound Change Over Time: A Review of Computational and Human Perception,Siqi He; Wei Zhao,,,lchange2024.txt
-4,2024,paper,A Few-shot Learning Approach for Lexical Semantic Change Detection Using GPT-4,Zhengfei Ren; Annalina Caputo; Gareth Jones,,,lchange2024.txt
-4,2024,session,Organizers,,,,lchange2024.txt
-4,2024,talk,Organizing committee,Nina Tahmasebi (organizer); Syrielle Montariol (organizer); Andrey Kutuzov (organizer); David Alfter (organizer); Francesco Periti (organizer); Pierluigi Cassotti (organizer); Netta Huebscher (organizer),Organizers,,lchange2024.txt
+4,2023,paper,Literary Intertextual Semantic Change Detection: Application and Motivation for Evaluating Models on Small Corpora,Jackson Ehrenworth; Katherine A. Keith,,,lchange2023.txt
+4,2023,paper,"Domain-Adapting BERT for Attributing Manuscript, Century and Region in Pre-Modern Slavic Texts",Piroska Lendvai; Uwe Reichel; Anna Jouravel; Achim Rabus; Elena Renje,,,lchange2023.txt
+4,2023,paper,Representing and Computing Uncertainty in Phonological Reconstruction,Johann-Mattis List; Nathan Hill; Robert Forkel; Frederic Blum,,,lchange2023.txt
+4,2023,paper,GHisBERT – Training BERT from scratch for lexical semantic investigations across historical German language stages,Christin Beck; Marisa Köllner,,,lchange2023.txt
+4,2023,paper,A longitudinal study about gradual changes in the Iranian Online Public Sphere pre and post of ‘Mahsa Moment’: Focusing on Twitter,Sadegh Jafari; Amin Fathi; Abolfazl Hajizadegan; Amirmohammad Kazemeini; Sauleh Eetemadi,,,lchange2023.txt
+4,2023,paper,Political dogwhistles and community divergence in semantic change,Max Boholm; Asad Sayeed,,,lchange2023.txt
+4,2023,paper,EvoSem: A database of polysemous cognate sets,Mathieu Dehouck; Alex François; Siva Kalyan; Martial Pastor; David Kletz,,,lchange2023.txt
+4,2023,paper,Multi-lect automatic detection of Swadesh list items from raw corpus data in East Slavic languages,Ilia Afanasev,,,lchange2023.txt
+4,2023,paper,Anchors in Embedding Space: A Simple Concept Tracking Approach to Support Conceptual History Research,Jetske Adams; Martha Larson; Jaap Verheul; Michael Boyden,,,lchange2023.txt
+4,2023,paper,ChiWUG: A Graph-based Evaluation Dataset for Chinese Lexical Semantic Change Detection,Jing Chen; Emmanuele Chersoni; Dominik Schlechtweg; Jelena Prokic; Chu-Ren Huang,,,lchange2023.txt
+4,2023,paper,Towards Detecting Lexical Change of Hate Speech in Historical Data,Sanne Hoeken; Sophie Spliethoff; Silke Schwandt; Sina Zarrieß; Özge Alacam,,,lchange2023.txt
+4,2023,paper,Changing usage of Low Saxon auxiliary and modal verbs,Janine Siewert; Martijn Wieling; Yves Scherrer,,,lchange2023.txt
+4,2023,paper,Semantic Shifts in Mental Health-Related Concepts,Naomi Baes; Nicholas Haslam; Ekaterina Vylomova,,,lchange2023.txt
+4,2023,paper,Automating Sound Change Prediction for Phylogenetic Inference: A Tukanoan Case Study,Kalvin Chang; Nathaniel Robinson; Anna Cai; Ting Chen; Annie Zhang; David Mortensen,,,lchange2023.txt
+4,2023,paper,Scent and Sensibility: Perception Shifts in the Olfactory Domain,Teresa Paccosi; Stefano Menini; Elisa Leonardelli; Ilaria Barzon; Sara Tonelli,,,lchange2023.txt
+4,2023,paper,From Diachronic to Contextual Lexical Semantic Change: Introducing Semantic Difference Keywords (SDKs) for Discourse Studies,Isabelle Gribomont,,,lchange2023.txt
+4,2023,session,Talks and panels,,,,lchange2023.txt
+4,2023,invited,What does semantic change have to do with Hello Kitty? Referring as the source of change,Gemma Boleda,Talks and panels,,lchange2023.txt
+4,2023,invited,Word usage representations from neural language models,Mario Giulianelli,Talks and panels,,lchange2023.txt
+4,2023,session,Organizers,,,,lchange2023.txt
+4,2023,talk,Organizing committee,Nina Tahmasebi (organizer); Syrielle Montariol (organizer); Haim Dubossarsky (organizer); Andrey Kutuzov (organizer); Simon Hengchen (organizer); David Alfter (organizer); Francesco Periti (organizer); Pierluigi Cassotti (organizer),Organizers,,lchange2023.txt
+5,2024,paper,Invited paper: Computer-Assisted Language Comparison with EDICTOR 3,Johann-Mattis List; Kellen van Dam,,,lchange2024.txt
+5,2024,paper,"Exploring Diachronic and Diatopic Changes in Dialect Continua: Tasks, Datasets and Challenges",Melis Çelikkol; Lydia Körber; Wei Zhao,,,lchange2024.txt
+5,2024,paper,Similarity-Based Cluster Merging for Semantic Change Modeling,Christopher Brückner; Leixin Zhang; Pavel Pecina,,,lchange2024.txt
+5,2024,paper,Historical Ink: Semantic Shift Detection for 19th Century Spanish,Tony Montes; Laura Manrique-Gómez; Rubén Manrique,,,lchange2024.txt
+5,2024,paper,Presence or Absence: Are Unknown Word Usages in Dictionaries?,Xianghe Ma; Dominik Schlechtweg; Wei Zhao,,,lchange2024.txt
+5,2024,paper,Towards a GoldenHymns Dataset for Studying Diachronic Trends in 19th Century Danish Religious Hymns,Ea Lindhardt Overgaard; Pascale Feldkamp; Yuri Bizzoni,,,lchange2024.txt
+5,2024,paper,A Feature-Based Approach to Annotate the Syntax of Ancient Chinese,Chenrong Zhao,,,lchange2024.txt
+5,2024,paper,AXOLOTL’24 Shared Task on Multilingual Explainable Semantic Change Modeling,Mariia Fedorova; Timothee Mickus; Niko Partanen; Janine Siewert; Elena Spaziani; Andrey Kutuzov,,,lchange2024.txt
+5,2024,paper,Improving Word Usage Graphs with Edge Induction,Bill Noble; Francesco Periti; Nina Tahmasebi,,,lchange2024.txt
+5,2024,paper,Towards a Complete Solution to Lexical Semantic Change: an Extension to Multiple Time Periods and Diachronic Word Sense Induction,Francesco Periti; Nina Tahmasebi,,,lchange2024.txt
+5,2024,paper,TartuNLP @ AXOLOTL-24: Leveraging Classifier Output for New Sense Detection in Lexical Semantics,Aleksei Dorkin; Kairit Sirts,,,lchange2024.txt
+5,2024,paper,EtymoLink: A Structured English Etymology Dataset,Yuan Gao; Weiwei Sun,,,lchange2024.txt
+5,2024,paper,Complexity and Indecision: A Proof-of-Concept Exploration of Lexical Complexity and Lexical Semantic Change,David Alfter,,,lchange2024.txt
+5,2024,paper,Can political dogwhistles be predicted by distributional methods for analysis of lexical semantic change?,Max Boholm; Björn Rönnerstrand; Ellen Breitholtz; Robin Cooper; Elina Lindgren; Gregor Rettenegger; Asad Sayeed,,,lchange2024.txt
+5,2024,paper,Towards an Onomasiological Study of Lexical Semantic Change Through the Induction of Concepts,Bastien Liétard; Mikaela Keller; Pascal Denis,,,lchange2024.txt
+5,2024,paper,Deep-change at AXOLOTL-24: Orchestrating WSD and WSI Models for Semantic Change Modeling,Denis Kokosinskii; Mikhail Kuklin; Nikolay Arefyev,,,lchange2024.txt
+5,2024,paper,Exploring Sound Change Over Time: A Review of Computational and Human Perception,Siqi He; Wei Zhao,,,lchange2024.txt
+5,2024,paper,A Few-shot Learning Approach for Lexical Semantic Change Detection Using GPT-4,Zhengfei Ren; Annalina Caputo; Gareth Jones,,,lchange2024.txt
+5,2024,session,Organizers,,,,lchange2024.txt
+5,2024,talk,Organizing committee,Nina Tahmasebi (organizer); Syrielle Montariol (organizer); Andrey Kutuzov (organizer); David Alfter (organizer); Francesco Periti (organizer); Pierluigi Cassotti (organizer); Netta Huebscher (organizer),Organizers,,lchange2024.txt

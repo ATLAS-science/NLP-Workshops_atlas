@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Neural Response Ranking for Social Conversation: A Data-Efficient Approach,Igor Shalyminov; Ondřej Dušek; Oliver Lemon,,,scaiws2018.txt
+1,2018,paper,Autonomous Sub-domain Modeling for Dialogue Policy with Hierarchical Deep Reinforcement Learning,Giovanni Yoko Kristianto; Huiwen Zhang; Bin Tong; Makoto Iwayama; Yoshiyuki Kobayashi,,,scaiws2018.txt
+1,2018,paper,Building Dialogue Structure from Discourse Tree of a Question,Boris Galitsky; Dmitry Ilvovsky,,,scaiws2018.txt
+1,2018,paper,A Methodology for Evaluating Interaction Strategies of Task-Oriented Conversational Agents,Marco Guerini; Sara Falcone; Bernardo Magnini,,,scaiws2018.txt
+1,2018,paper,A Reinforcement Learning-driven Translation Model for Search-Oriented Conversational Systems,Wafa Aissa; Laure Soulier; Ludovic Denoyer,,,scaiws2018.txt
+1,2018,paper,Research Challenges in Building a Voice-based Artificial Personal Shopper - Position Paper,Nut Limsopatham; Oleg Rokhlenko; David Carmel,,,scaiws2018.txt
+1,2018,paper,Curriculum Learning Based on Reward Sparseness for Deep Reinforcement Learning of Task Completion Dialogue Management,Atsushi Saito,,,scaiws2018.txt
+1,2018,paper,Data Augmentation for Neural Online Chats Response Selection,Wenchao Du; Alan Black,,,scaiws2018.txt
+1,2018,paper,A Knowledge-Grounded Multimodal Search-Based Conversational Agent,Shubham Agarwal; Ondřej Dušek; Ioannis Konstas; Verena Rieser,,,scaiws2018.txt
+1,2018,paper,Embedding Individual Table Columns for Resilient SQL Chatbots,Bojan Petrovski; Ignacio Aguado; Andreea Hossmann; Michael Baeriswyl; Claudiu Musat,,,scaiws2018.txt
+1,2018,paper,Exploring Named Entity Recognition As an Auxiliary Task for Slot Filling in Conversational Language Understanding,Samuel Louvan; Bernardo Magnini,,,scaiws2018.txt
+1,2018,paper,Why are Sequence-to-Sequence Models So Dull? Understanding the Low-Diversity Problem of Chatbots,Shaojie Jiang; Maarten de Rijke,,,scaiws2018.txt
+1,2018,paper,Retrieve and Refine: Improved Sequence Generation Models For Dialogue,Jason Weston; Emily Dinan; Alexander Miller,,,scaiws2018.txt
+1,2018,session,Talks and panels,,,,scaiws2018.txt
+1,2018,invited,Invited talk,Milica Gašić,Talks and panels,,scaiws2018.txt
+1,2018,invited,Invited talk,Mari Ostendorf,Talks and panels,,scaiws2018.txt
+1,2018,invited,Invited talk,Antoine Bordes,Talks and panels,,scaiws2018.txt
+1,2018,invited,Invited talk,Yun-Nung Chen,Talks and panels,,scaiws2018.txt
+1,2018,session,Organizers,,,,scaiws2018.txt
+1,2018,talk,Organizing committee,Aleksandr Chuklin (organizer); Jeff Dalton (organizer); Julia Kiseleva (organizer); Alexey Borisov (organizer); Mikhail Burtsev (organizer),Organizers,,scaiws2018.txt
+2,2020,paper,Slice-Aware Neural Ranking,Gustavo Penha; Claudia Hauff,,,scaiws2020.txt
+2,2020,paper,A Wrong Answer or a Wrong Question? An Intricate Relationship between Question Reformulation and Answer Selection in Conversational Question Answering,Svitlana Vakulenko; Shayne Longpre; Zhucheng Tu; Raviteja Anantha,,,scaiws2020.txt
+2,2020,paper,Multi-Task Learning using Dynamic Task Weighting for Conversational Question Answering,Sarawoot Kongyoung; Craig Macdonald; Iadh Ounis,,,scaiws2020.txt
+2,2020,session,Talks and panels,,,,scaiws2020.txt
+2,2020,invited,Invited talk,Y-Lan Boureau,Talks and panels,,scaiws2020.txt
+2,2020,invited,Invited talk,Thomas Wolf,Talks and panels,,scaiws2020.txt
+2,2020,invited,Invited talk,Verena Rieser,Talks and panels,,scaiws2020.txt
+2,2020,invited,Invited talk,Ivan Vulić,Talks and panels,,scaiws2020.txt
+2,2020,invited,Invited talk,Sungjin Lee,Talks and panels,,scaiws2020.txt
+2,2020,invited,Invited talk,Jason Weston,Talks and panels,,scaiws2020.txt
+2,2020,invited,Invited talk,Jian-Yun Nie,Talks and panels,,scaiws2020.txt
+2,2020,session,Organizers,,,,scaiws2020.txt
+2,2020,talk,Organizing committee,Jeff Dalton (organizer); Aleksandr Chuklin (organizer); Julia Kiseleva (organizer); Mikhail Burtsev (organizer),Organizers,,scaiws2020.txt

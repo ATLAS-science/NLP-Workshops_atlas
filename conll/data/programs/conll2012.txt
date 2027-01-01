@@ -1,0 +1,21 @@
+# CoNLL 2012, held with EMNLP 2012
+# source: https://aclanthology.org/volumes/W12-45/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+CoNLL-2012 Shared Task: Modeling Multilingual Unrestricted Coreference in OntoNotes | Sameer Pradhan {Sameer Pradhan Dblppxsameerpradhan}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}; Nianwen Xue {Nianwen Xue Dblpabxcjdd}; Olga Uryupina {Olga Uryupina Dblpcjxibfg}; Yuchen Zhang {Yuchen Zhang Dblpajxfggb}
+Latent Structure Perceptron with Feature Induction for Unrestricted Coreference Resolution | Eraldo Fernandes {Eraldo Fernandes Dblpcfxhjda}; Cícero dos Santos {Cícero dos Santos Dblpbexfchi}; Ruy Milidiú {Ruy Milidiú Dblphixfahj}
+Data-driven Multilingual Coreference Resolution using Resolver Stacking | Anders Björkelund {Anders Björkelund Dblpcexjcic}; Richárd Farkas {Richárd Farkas Dblpdbxbej}
+Combining the Best of Two Worlds: A Hybrid Approach to Multilingual Coreference Resolution | Chen Chen {Chen Chen Dblpgfxeecdye}; Vincent Ng {Vincent Ng Dblpghxdbec}
+Using Syntactic Dependencies to Solve Coreferences | Marcus Stamborg {Marcus Stamborg Dblpbfhxcbdf}; Dennis Medved {Dennis Medved Dblpbfbxahjg}; Peter Exner {Peter Exner Dblpbcgxifie}; Pierre Nugues {Pierre Nugues Dblpgdxcgef}
+ICT: System Description for CoNLL-2012 | Hao Xiong {Hao Xiong Dblpegxfadg}; Qun Liu {Qun Liu Dblphfxeeacyb}
+A Mixed Deterministic Model for Coreference Resolution | Bo Yuan {Bo Yuan Dblpebxbggc}; Qingcai Chen {Qingcai Chen Dblpbfxbafc}; Yang Xiang {Yang Xiang Dblpfaxcbjcyd}; Xiaolong Wang {Xiaolong Wang Dblpjbxjfcyb}; Liping Ge {Liping Ge Dblpbfhxcbgh}; Zengjian Liu {Zengjian Liu Dblpbfhxcbab}; Meng Liao {Meng Liao Dblpbfhxcbgj}; Xianbo Si {Xianbo Si Dblpbfhxcbag}
+Simple Maximum Entropy Models for Multilingual Coreference Resolution | Xinxin Li {Xinxin Li Dblpbdxcigh}; Xuan Wang {Xuan Wang Dblpdexehjj}; Xingwei Liao {Xingwei Liao Dblpbfhxccab}
+UBIU for Multilingual Coreference Resolution in OntoNotes | Desislava Zhekova {Desislava Zhekova Dblpcgxidgb}; Sandra Kübler {Sandra Kübler Dblpbaxbgeb}; Joshua Bonner {Joshua Bonner Dblpbfhxcbci}; Marwa Ragheb {Marwa Ragheb Dblpbchxabig}; Yu-Yin Hsu {Yu-Yin Hsu Dblpbfhxcbhh}
+Chinese Coreference Resolution via Ordered Filtering | Xiaotian Zhang {Xiaotian Zhang Dblpbcfxcige}; Chunyang Wu {Chunyang Wu Dblpbbhxdecg}; Hai Zhao {Hai Zhao Dblpcfxbbef}
+A Multigraph Model for Coreference Resolution | Sebastian Martschat {Sebastian Martschat Dblpbdgxihbd}; Jie Cai {Jie Cai Dblpjfxdjbg}; Samuel Broscheit {Samuel Broscheit Dblpdgxibfd}; Éva Mújdricza-Maydt {Éva Mújdricza-Maydt Dblpbdbxaaca}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Incorporating Rule-based and Statistic-based Techniques for Coreference Resolution | Ruifeng Xu {Ruifeng Xu Dblpjdxfeahyb}; Jun Xu {Jun Xu Dblpjaxfbeyh}; Jie Liu {Jie Liu Dblpadxcbde}; Chengxiang Liu {Chengxiang Liu Dblpifxbabid}; Chengtian Zou {Chengtian Zou Dblpbeexghci}; Lin Gui {Lin Gui Dblpdexigafyd}; Yanzhen Zheng {Yanzhen Zheng Dblpbchxbccf}; Peng Qu {Peng Qu Dblpcaxdaai}
+Illinois-Coref: The UI System in the CoNLL-2012 Shared Task | Kai-Wei Chang {Kai-Wei Chang Dblpbixceciyb}; Rajhans Samdani {Rajhans Samdani Dblpfgxhcfb}; Alla Rozovskaya {Alla Rozovskaya Dblpabxcaea}; Mark Sammons {Mark Sammons Dblpafxeic}; Dan Roth {Dan Roth Dblprxdanroth}
+System paper for CoNLL-2012 shared task: Hybrid Rule-based Algorithm for Coreference Resolution | Heming Shou {Heming Shou Dblpbfhxcbge}; Hai Zhao {Hai Zhao Dblpcfxbbef}
+BART goes multilingual: The UniTN / Essex submission to the CoNLL-2012 Shared Task | Olga Uryupina {Olga Uryupina Dblpcjxibfg}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+Learning to Model Multilingual Unrestricted Coreference in OntoNotes | Baoli Li {Baoli Li Dblplxbaolili}
+@session Organizers |
+@talk Organizing committee | Sameer Pradhan {Sameer Pradhan Dblppxsameerpradhan} [organizer]; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea} [organizer]; Nianwen Xue {Nianwen Xue Dblpabxcjdd} [organizer]

@@ -1,0 +1,82 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,The Fewer Splits are Better: Deconstructing Readability in Sentence Splitting,Tadashi Nomoto,,,tsar2022.txt
+1,2022,paper,Parallel Corpus Filtering for Japanese Text Simplification,Koki Hatagaki; Tomoyuki Kajiwara; Takashi Ninomiya,,,tsar2022.txt
+1,2022,paper,Patient-friendly Clinical Notes: Towards a new Text Simplification Dataset,Jan Trienes; Jörg Schlötterer; Hans-Ulrich Schildhaus; Christin Seifert,,,tsar2022.txt
+1,2022,paper,Target-Level Sentence Simplification as Controlled Paraphrasing,Tannon Kew; Sarah Ebling,,,tsar2022.txt
+1,2022,paper,Conciseness: An Overlooked Language Task,Felix Stahlberg; Aashish Kumar; Chris Alberti; Shankar Kumar,,,tsar2022.txt
+1,2022,paper,Revision for Concision: A Constrained Paraphrase Generation Task,Wenchuan Mu; Kwan Hui Lim,,,tsar2022.txt
+1,2022,paper,Controlling Japanese Machine Translation Output by Using JLPT Vocabulary Levels,Alberto Poncelas; Ohnmar Htun,,,tsar2022.txt
+1,2022,paper,IrekiaLFes: a New Open Benchmark and Baseline Systems for Spanish Automatic Text Simplification,Itziar Gonzalez-Dios; Iker Gutiérrez-Fandiño; Oscar M. Cumbicus-Pineda; Aitor Soroa,,,tsar2022.txt
+1,2022,paper,Lexical Simplification in Foreign Language Learning: Creating Pedagogically Suitable Simplified Example Sentences,Jasper Degraeuwe; Horacio Saggion,,,tsar2022.txt
+1,2022,paper,Eye-tracking based classification of Mandarin Chinese readers with and without dyslexia using neural sequence models,Patrick Haller; Andreas Säuberli; Sarah Kiener; Jinger Pan; Ming Yan; Lena Jäger,,,tsar2022.txt
+1,2022,paper,A Dataset of Word-Complexity Judgements from Deaf and Hard-of-Hearing Adults for Text Simplification,Oliver Alonzo; Sooyeon Lee; Mounica Maddela; Wei Xu; Matt Huenerfauth,,,tsar2022.txt
+1,2022,paper,(Psycho-)Linguistic Features Meet Transformer Models for Improved Explainable and Controllable Text Simplification,Yu Qiao; Xiaofei Li; Daniel Wiechmann; Elma Kerz,,,tsar2022.txt
+1,2022,paper,Lexically Constrained Decoding with Edit Operation Prediction for Controllable Text Simplification,Tatsuya Zetsu; Tomoyuki Kajiwara; Yuki Arase,,,tsar2022.txt
+1,2022,paper,An Investigation into the Effect of Control Tokens on Text Simplification,Zihao Li; Matthew Shardlow; Saeed Hassan,,,tsar2022.txt
+1,2022,paper,Divide-and-Conquer Text Simplification by Scalable Data Enhancement,Sanqiang Zhao; Rui Meng; Hui Su; Daqing He,,,tsar2022.txt
+1,2022,paper,Improving Text Simplification with Factuality Error Detection,Yuan Ma; Sandaru Seneviratne; Elena Daskalaki,,,tsar2022.txt
+1,2022,paper,JADES: New Text Simplification Dataset in Japanese Targeted at Non-Native Speakers,Akio Hayakawa; Tomoyuki Kajiwara; Hiroki Ouchi; Taro Watanabe,,,tsar2022.txt
+1,2022,paper,A Benchmark for Neural Readability Assessment of Texts in Spanish,Laura Vásquez-Rodríguez; Pedro-Manuel Cuenca-Jiménez; Sergio Morales-Esquivel; Fernando Alva-Manchego,,,tsar2022.txt
+1,2022,paper,Controllable Lexical Simplification for English,Kim Cheng Sheang; Daniel Ferrés; Horacio Saggion,,,tsar2022.txt
+1,2022,paper,CILS at TSAR-2022 Shared Task: Investigating the Applicability of Lexical Substitution Methods for Lexical Simplification,Sandaru Seneviratne; Elena Daskalaki; Hanna Suominen,,,tsar2022.txt
+1,2022,paper,PresiUniv at TSAR-2022 Shared Task: Generation and Ranking of Simplification Substitutes of Complex Words in Multiple Languages,Peniel Whistely; Sandeep Mathias; Galiveeti Poornima,,,tsar2022.txt
+1,2022,paper,UoM&MMU at TSAR-2022 Shared Task: Prompt Learning for Lexical Simplification,Laura Vásquez-Rodríguez; Nhung T. H. Nguyen; Matthew Shardlow; Sophia Ananiadou,,,tsar2022.txt
+1,2022,paper,"PolyU-CBS at TSAR-2022 Shared Task: A Simple, Rank-Based Method for Complex Word Substitution in Two Steps",Emmanuele Chersoni; Yu-Yin Hsu,,,tsar2022.txt
+1,2022,paper,CENTAL at TSAR-2022 Shared Task: How Does Context Impact BERT-Generated Substitutions for Lexical Simplification?,Rodrigo Wilkens; David Alfter; Rémi Cardon; Isabelle Gribomont; Adrien Bibal; Watrin Patrick; Marie-Catherine De marneffe; Thomas François,,,tsar2022.txt
+1,2022,paper,teamPN at TSAR-2022 Shared Task: Lexical Simplification using Multi-Level and Modular Approach,Nikita Katyal; Pawan Kumar Rajpoot,,,tsar2022.txt
+1,2022,paper,MANTIS at TSAR-2022 Shared Task: Improved Unsupervised Lexical Simplification with Pretrained Encoders,Xiaofei Li; Daniel Wiechmann; Yu Qiao; Elma Kerz,,,tsar2022.txt
+1,2022,paper,UniHD at TSAR-2022 Shared Task: Is Compute All We Need for Lexical Simplification?,Dennis Aumiller; Michael Gertz,,,tsar2022.txt
+1,2022,paper,RCML at TSAR-2022 Shared Task: Lexical Simplification With Modular Substitution Candidate Ranking,Desislava Aleksandrova; Olivier Brochu Dufour,,,tsar2022.txt
+1,2022,paper,GMU-WLV at TSAR-2022 Shared Task: Evaluating Lexical Simplification Models,Kai North; Alphaeus Dmonte; Tharindu Ranasinghe; Marcos Zampieri,,,tsar2022.txt
+1,2022,paper,Findings of the TSAR-2022 Shared Task on Multilingual Lexical Simplification,Horacio Saggion; Sanja Štajner; Daniel Ferrés; Kim Cheng Sheang; Matthew Shardlow; Kai North; Marcos Zampieri,,,tsar2022.txt
+1,2022,session,Talks and panels,,,,tsar2022.txt
+1,2022,invited,Human-Computer Interaction and Automatic Text Simplification: Understanding the Perspective of Deaf and Hard of Hearing Users,Matt Huenerfauth,Talks and panels,,tsar2022.txt
+1,2022,invited,"Beyond the state-of-the-art models: What is complex text, and what are we simplifying?",Sowmya Vajjala,Talks and panels,,tsar2022.txt
+1,2022,session,Organizers,,,,tsar2022.txt
+1,2022,talk,Organizing committee,Sanja Štajner (organizer); Horacio Saggion (organizer); Daniel Ferrés (organizer); Matthew Shardlow (organizer); Kim Cheng Sheang (organizer); Kai North (organizer); Marcos Zampieri (organizer); Wei Xu (organizer),Organizers,,tsar2022.txt
+2,2024,paper,MultiLS: An End-to-End Lexical Simplification Framework,Kai North; Tharindu Ranasinghe; Matthew Shardlow; Marcos Zampieri,,,tsar2024.txt
+2,2024,paper,OtoBERT: Identifying Suffixed Verbal Forms in Modern Hebrew Literature,Avi Shmidman; Shaltiel Shmidman,,,tsar2024.txt
+2,2024,paper,CompLex-ZH: A New Dataset for Lexical Complexity Prediction in Mandarin and Cantonese,Le Qiu; Shanyue Guo; Tak-Sum Wong; Emmanuele Chersoni; John Lee; Chu-Ren Huang,,,tsar2024.txt
+2,2024,paper,Images Speak Volumes: User-Centric Assessment of Image Generation for Accessible Communication,Miriam Anschütz; Tringa Sylaj; Georg Groh,,,tsar2024.txt
+2,2024,paper,Cochrane-auto: An Aligned Dataset for the Simplification of Biomedical Abstracts,Jan Bakker; Jaap Kamps,,,tsar2024.txt
+2,2024,paper,Considering Human Interaction and Variability in Automatic Text Simplification,Jenia Kim; Stefan Leijnen; Lisa Beinborn,,,tsar2024.txt
+2,2024,paper,Society of Medical Simplifiers,Chen Lyu; Gabriele Pergola,,,tsar2024.txt
+2,2024,paper,Difficult for Whom? A Study of Japanese Lexical Complexity,Adam Nohejl; Akio Hayakawa; Yusuke Ide; Taro Watanabe,,,tsar2024.txt
+2,2024,paper,"Lexical Complexity Prediction and Lexical Simplification for Catalan and Spanish: Resource Creation, Quality Assessment, and Ethical Considerations",Horacio Saggion; Stefan Bott; Sandra Szasz; Nelson Pérez; Saúl Calderón; Martín Solís,,,tsar2024.txt
+2,2024,paper,SciGisPy: a Novel Metric for Biomedical Text Simplification via Gist Inference Score,Chen Lyu; Gabriele Pergola,,,tsar2024.txt
+2,2024,paper,EASSE-DE & EASSE-multi: Easier Automatic Sentence Simplification Evaluation for German & Multiple Languages,Regina Stodden,,,tsar2024.txt
+2,2024,paper,Evaluating the Simplification of Brazilian Legal Rulings in LLMs Using Readability Scores as a Target,Antonio Flavio Paula; Celso Camilo-Junior,,,tsar2024.txt
+2,2024,paper,Measuring and Modifying the Readability of English Texts with GPT-4,Sean Trott; Pamela Rivière,,,tsar2024.txt
+2,2024,session,Talks and panels,,,,tsar2024.txt
+2,2024,invited,Artificial Intelligence and Plain Language,Iria da Cunha,Talks and panels,,tsar2024.txt
+2,2024,invited,Easy-to-Understand Writing with AI Assistance,Walburga Fröhlich,Talks and panels,,tsar2024.txt
+2,2024,session,Organizers,,,,tsar2024.txt
+2,2024,talk,Organizing committee,Matthew Shardlow (organizer); Horacio Saggion (organizer); Fernando Alva-Manchego (organizer); Marcos Zampieri (organizer); Kai North (organizer); Sanja Štajner (organizer); Regina Stodden (organizer),Organizers,,tsar2024.txt
+3,2025,paper,Template-Based Text-to-Image Alignment for Language Accessibility A Study on Visualizing Text Simplifications,Belkiss Souayed; Sarah Ebling; Yingqiang Gao,,,tsar2025.txt
+3,2025,paper,Document-level Simplification and Illustration Generation Multimodal Coherence,Yuhang Liu; Mo Zhang; Zhaoyi Cheng; Sarah Ebling,,,tsar2025.txt
+3,2025,paper,Medical Text Simplification From Jargon Detection to Jargon-Aware Prompting,Taiki Papandreou; Jan Bakker; Jaap Kamps,,,tsar2025.txt
+3,2025,paper,Readability Reconsidered A Cross-Dataset Analysis of Reference-Free Metrics,Catarina Belem; Parker Glenn; Alfy Samuel; Anoop Kumar; Daben Liu,,,tsar2025.txt
+3,2025,paper,Evaluating Health Question Answering Under Readability-Controlled Style Perturbations,Md Mushfiqur Rahman; Kevin Lybarger,,,tsar2025.txt
+3,2025,paper,A Multi-Agent Framework with Diagnostic Feedback for Iterative Plain Language Summary Generation from Cochrane Medical Abstracts,Felipe Arias Russi; Carolina Salazar Lara; Ruben Manrique,,,tsar2025.txt
+3,2025,paper,Efficient On-Device Text Simplification for Firefox with Synthetic Data Fine-Tuning,Pablo Romero; Zihao Li; Matthew Shardlow,,,tsar2025.txt
+3,2025,paper,Findings of the TSAR 2025 Shared Task on Readability-Controlled Text Simplification,Fernando Alva-Manchego; Regina Stodden; Joseph Marvin Imperial; Abdullah Barayan; Kai North; Harish Tayyar Madabushi,,,tsar2025.txt
+3,2025,paper,OneNRC@TSAR2025 Shared Task Small Models for Readability Controlled Text Simplification,Sowmya Vajjala,,,tsar2025.txt
+3,2025,paper,GRIPF at TSAR 2025 Shared Task Towards controlled CEFR level simplification with the help of inter-model interactions,David Alfter; Sebastian Gombert,,,tsar2025.txt
+3,2025,paper,ITU NLP at TSAR 2025 Shared Task A Three-Stage Prompting Approach for CEFR-Oriented Text Simplification,Kutay Arda Dinç; Fatih Bektaş; Gülşen Eryiğit,,,tsar2025.txt
+3,2025,paper,STARLING at TSAR 2025 Shared Task Leveraging Alternative Generations for Readability Level Adjustment in Text Simplification,Piotr Przybyła,,,tsar2025.txt
+3,2025,paper,taskGen at TSAR 2025 Shared Task Exploring prompt strategies with linguistic knowledge,Juan Cruz Oviedo; Elisabet Comelles Pujadas; Laura Alonso Alemany; Jordi Atserias Batalla,,,tsar2025.txt
+3,2025,paper,EasyJon at TSAR 2025 Shared Task Evaluation of Automated Text Simplification with LLM-as-a-Judge,Paul-Gerhard Barbu; Adrianna Lipska-Dieck; Lena Lindner,,,tsar2025.txt
+3,2025,paper,HULAT-UC3M at TSAR 2025 Shared Task A Prompt-Based Approach using Lightweight Language Models for Readability-Controlled Text Simplification,Jesus M. Sanchez-Gomez; Lourdes Moreno; Paloma Martínez; Marco Antonio Sanchez-Escudero,,,tsar2025.txt
+3,2025,paper,UoL-UPF at TSAR 2025 Shared Task A Generate-and-Select Approach for Readability-Controlled Text Simplification,Akio Hayakawa; Nouran Khallaf; Horacio Saggion; Serge Sharoff,,,tsar2025.txt
+3,2025,paper,Uniandes at TSAR 2025 Shared Task Multi-Agent CEFR Text Simplification with Automated Quality Assessment and Iterative Refinement,Felipe Arias Russi; Kevin Cohen Solano; Ruben Manrique,,,tsar2025.txt
+3,2025,paper,EhiMeNLP at TSAR 2025 Shared Task Candidate Generation via Iterative Simplification and Reranking by Readability and Semantic Similarity,Rina Miyata; Koki Horiguchi; Risa Kondo; Yuki Fujiwara; Tomoyuki Kajiwara,,,tsar2025.txt
+3,2025,paper,OUNLP at TSAR 2025 Shared Task Multi-Round Text Simplifier via Code Generation,Cuong Huynh; Jie Cao,,,tsar2025.txt
+3,2025,paper,"HIT-YOU at TSAR 2025 Shared Task Leveraging Similarity-Based Few-Shot Prompting, Round-Trip Translation, and Self-Refinement for Readability-Controlled Text Simplification",Mao Shimada; Kexin Bian; Zhidong Ling; Mamoru Komachi,,,tsar2025.txt
+3,2025,paper,SQUREL at TSAR 2025 Shared Task CEFR-Controlled Text Simplification with Prompting and Reinforcement Fine-Tuning,Daria Sokova; Anastasiia Bezobrazova; Constantin Orasan,,,tsar2025.txt
+3,2025,paper,Archaeology at TSAR 2025 Shared Task Teaching Small Models to do CEFR Simplifications,Rareş-Alexandru Roşcan; Sergiu Nisioi,,,tsar2025.txt
+3,2025,paper,HOPE at TSAR 2025 Shared Task Balancing Control and Complexity in Readability-Controlled Text Simplification,Sujal Maharjan; Astha Shrestha,,,tsar2025.txt
+3,2025,paper,Know-AI at TSAR 2025 Shared Task Difficulty-aware Text Simplification System,Yiheng Wu; Anisia Katinskaia; Jue Hou; Roman Yangarber,,,tsar2025.txt
+3,2025,session,Talks and panels,,,,tsar2025.txt
+3,2025,invited,Controllable Text Simplification,Tomoyuki Kajiwara,Talks and panels,,tsar2025.txt
+3,2025,session,Organizers,,,,tsar2025.txt
+3,2025,talk,Organizing committee,Matthew Shardlow (organizer); Fernando Alva-Manchego (organizer); Kai North (organizer); Regina Stodden (organizer); Horacio Saggion (organizer); Nouran Khallaf (organizer); Akio Hayakawa (organizer),Organizers,,tsar2025.txt

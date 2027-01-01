@@ -33,7 +33,7 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 SRC = REPO / "data" / "sources"
 MARK = "# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)"
 CONTACT = "ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20="
-READ = {"neurips": "2026-12-22", "aaai": "2026-12-28", "ijcai": "2026-12-28"}         # the day the pages of a conference were read
+READ = {"neurips": "2026-12-22", "aaai": "2026-12-28", "ijcai": "2026-12-28", **dict.fromkeys(("icann", "acii", "hri", "icdl", "icra", "taros"), "2026-12-30"), "emnlp": "2027-01-01"}         # the day the pages of a conference were read
 READ_ELSE = "2026-12-23"
 TITLES_ONLY = {("neurips", y) for y in range(2006, 2020)} | {("icml", y) for y in range(2017, 2020)}   # pages without the people of the talks
 PAPER_LINK = re.compile(r"proceedings\.mlr\.press/v\d+/\w|openreview\.net|aclanthology\.org/(?!volumes/)|doi\.org|arxiv\.org|/hash/|ceur-ws\.org/.*pdf|\.pdf$")
@@ -181,7 +181,7 @@ def write_meta(sub, wid, short, name, about, eds, repo, hosts):
         source = ("  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from\n"
                   "  dblp, the computer science bibliography, which gives every author an id of their own.\n")
         if any(e["book"] for e in eds):
-            source += "  The papers of the workshops held with ACL come from the ACL Anthology.\n"
+            source += "  The papers of the workshops held with conferences on language (ACL, EMNLP) come from the ACL Anthology.\n"
     (sub / "atlas.yaml").write_text(
         f"# Settings of the {label} atlas. It has no repository of its own: it lives in\n"
         f"# {where}, and its page is docs/{wid}/\n"

@@ -1,0 +1,25 @@
+# DaSH 2022, held with EMNLP 2022
+# source: https://aclanthology.org/volumes/2022.dash-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+MEGAnno: Exploratory Labeling for NLP in Computational Notebooks | Dan Zhang {Dan Zhang Dblpcbxiacycf}; Hannah Kim {Hannah Kim Dblpigxiidbyb}; Rafael Li Chen {Rafael Li Chen Dblpddhxbdgh}; Eser Kandogan {Eser Kandogan Dblpfexghfc}; Estevam Hruschka {Estevam Hruschka Dblpcjexbfji}
+Cross-lingual Short-text Entity Linking: Generating Features for Neuro-Symbolic Methods | Qiuhao Lu {Qiuhao Lu Dblpcbdxifbe}; Sairam Gurajada {Sairam Gurajada Dblpdbxhfdh}; Prithviraj Sen {Prithviraj Sen Dblpfixbdii}; Lucian Popa {Lucian Popa Dblppxlucianpopa}; Dejing Dou {Dejing Dou Dblpcgxcife}; Thien Nguyen {Thien Nguyen Dblpbhxjeah}
+Crowdsourcing Preposition Sense Disambiguation with High Precision via a Priming Task | Shira Wein {Shira Wein Dblpcgdxcfac}; Nathan Schneider {Nathan Schneider Dblpdbxjabe}
+DoSA : A System to Accelerate Annotations on Business Documents with Human-in-the-Loop | Neelesh Shukla {Neelesh Shukla Dblpdddxbbed}; Msp Raja {Msp Raja Dblpdddxahea}; Raghu Katikeri {Raghu Katikeri Dblpdddxajih}; Amit Vaid {Amit Vaid Dblpdddxafaf}
+Execution-based Evaluation for Data Science Code Generation Models | Junjie Huang {Junjie Huang Dblpifxhheyi}; Chenglong Wang {Chenglong Wang Dblpjexjibhyf}; Jipeng Zhang {Jipeng Zhang Dblpcefxdfeh}; Cong Yan {Cong Yan Dblpbcjxchee}; Haotian Cui {Haotian Cui Dblpcagxhafb}; Jeevana Priya Inala {Jeevana Priya Inala Dblpbggxbdec}; Colin Clement {Colin Clement Dblpcebxfeei}; Nan Duan {Nan Duan Dblpdaxibgayb}
+A Gamified Approach to Frame Semantic Role Labeling | Emily Amspoker {Emily Amspoker Dblpdefxaccj}; Miriam R L Petruck {Miriam R L Petruck Dblpabxjif}
+A Comparative Analysis between Human-in-the-loop Systems and Large Language Models for Pattern Extraction Tasks | Maeda Hanafi {Maeda Hanafi Dblpbjjxcjfg}; Yannis Katsis {Yannis Katsis Dblphfxeaha}; Ishan Jindal {Ishan Jindal Dblpbfjxbigg}; Lucian Popa {Lucian Popa Dblppxlucianpopa}
+Guiding Generative Language Models for Data Augmentation in Few-Shot Text Classification | Aleksandra Edwards {Aleksandra Edwards Dblpcfaxfchj}; Asahi Ushio {Asahi Ushio Dblpcabxhdbg}; Jose Camacho-collados {Jose Camacho-collados Dblpbgfxahja}; Helene Ribaupierre {Helene Ribaupierre Dblpfcxbaeid}; Alun Preece {Alun Preece Dblppxalundpreece}
+Partially Humanizing Weak Supervision: Towards a Better Low Resource Pipeline for Spoken Language Understanding | Ayush Kumar {Ayush Kumar Dblpbjfxhfcf}; Rishabh Tripathi {Rishabh Tripathi Dblpdccxigja}; Jithendra Vepa {Jithendra Vepa Dblpfhxdgfi}
+Improving Human Annotation Effectiveness for Fact Collection by Identifying the Most Relevant Answers | Pranav Kamath {Pranav Kamath Dblpdcexcaee}; Yiwen Sun {Yiwen Sun Dblpaixbcjf}; Thomas Semere; Adam Green {Adam Green Dblpbeaxfedh}; Scott Manley; Xiaoguang Qi {Xiaoguang Qi Dblpbhxdged}; Kun Qian; Yunyao Li
+AVA-TMP: A Human-in-the-Loop Multi-layer Dynamic Topic Modeling Pipeline | Viseth Sean {Viseth Sean Dblpceixjjhi}; Padideh Danaee {Padideh Danaee Dblpbjjxejbh}; Yang Yang; Hakan Kardes {Hakan Kardes Dblphixjjfi}
+Improving Named Entity Recognition in Telephone Conversations via Effective Active Learning with Human in the Loop | Md Tahmid Rahman Laskar {Md Tahmid Rahman Laskar Dblpcfaxgcjc}; Cheng Chen {Cheng Chen Dblpbaxcbh}; Xue-yong Fu {Xue-yong Fu Dblpdadxejge}; Shashi Bhushan Tn {Shashi Bhushan Tn Dblpccgxdija}
+Interactively Uncovering Latent Arguments in Social Media Platforms: A Case Study on the Covid-19 Vaccine Debate | Maria Leonor Pacheco {Maria Leonor Pacheco Dblpbghxejbb}; Tunazzina Islam {Tunazzina Islam Dblpcaexfdha}; Lyle Ungar {Lyle Ungar Dblpuxlylehungar}; Ming Yin; Dan Goldwasser {Dan Goldwasser Dblpdixddic}
+User or Labor: An Interaction Framework for Human-Machine Relationships in NLP | Ruyuan Wan {Ruyuan Wan Dblpchgxjgfg}; Naome Etori {Naome Etori Dblpdefxifji}; Karla Badillo-urquiola {Karla Badillo-urquiola Dblpbgfxcgje}; Dongyeop Kang {Dongyeop Kang Dblpgjxjafg}
+@session Talks and panels |
+@invited Decision-making in an uncertain world | Azza Abouzied {Azza Abouzied Dblpfhxhcfj}
+@invited Measuring what matters for human-AI teams | Saleema Amershi {Saleema Amershi Dblpfbxgib}
+@invited Data Preparation with human in the loop - The Case for a commodity crowdsourcing system | Mourad Ouzzani {Mourad Ouzzani Dblpoxmouradouzzani}
+@invited Enabling domain experts to create their own NLP models: Notes from our journey | Yannis Katsis {Yannis Katsis Dblphfxeaha}
+@invited Understanding and Addressing Uncertainty in Crowd Annotation on Subjective Tasks | Amy Zhang {Amy Zhang Dblpbddxidja}
+@session Organizers |
+@talk Organizing committee | Eduard Dragut {Eduard Dragut Dblpeeexifaj} [organizer]; Yunyao Li [organizer]; Lucian Popa {Lucian Popa Dblppxlucianpopa} [organizer]; Slobodan Vucetic {Slobodan Vucetic Dblpbdxfhhg} [organizer]; Shashank Srivastava {Shashank Srivastava Dblpbcgxbgbj} [organizer]

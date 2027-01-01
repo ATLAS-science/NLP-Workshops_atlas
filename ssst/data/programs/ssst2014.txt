@@ -1,0 +1,24 @@
+# SSST 2014, held with EMNLP 2014
+# source: https://aclanthology.org/volumes/W14-40/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Vector Space Models for Phrase-based Machine Translation | Tamer Alkhouli {Tamer Alkhouli Dblpbeaxciic}; Andreas Guta {Andreas Guta Dblphhxjihh}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Bilingual Markov Reordering Labels for Hierarchical SMT | Gideon Maillette de Buy Wenniger {Gideon Maillette de Buy Wenniger Dblpiixbaabi}; Khalil Sima’an {Khalil Sima’an Dblpicxbcgc}
+Better Semantic Frame Based MT Evaluation via Inversion Transduction Grammars | Dekai Wu {Dekai Wu Dblpgixdeif}; Chi-kiu Lo {Chi-kiu Lo Dblpjcxibfh}; Meriem Beloucif {Meriem Beloucif Dblpbdgxjbfh}; Markus Saers {Markus Saers Dblpdixibfb}
+Rule-based Syntactic Preprocessing for Syntax-based Machine Translation | Yuto Hatakoshi {Yuto Hatakoshi Dblpaexbbcjd}; Graham Neubig {Graham Neubig Dblpadxibff}; Sakriani Sakti {Sakriani Sakti Dblphbxdhbh}; Tomoki Toda {Tomoki Toda Dblpifxheb}; Satoshi Nakamura {Satoshi Nakamura Dblpfhxbfeiyb}
+Applying HMEANT to English-Russian Translations | Alexander Chuchunkov {Alexander Chuchunkov Dblpbihxbhij}; Alexander Tarelkin {Alexander Tarelkin Dblpbihxcbbd}; Irina Galinskaya {Irina Galinskaya Dblpdjxbbcah}
+Reducing the Impact of Data Sparsity in Statistical Machine Translation | Karan Singla {Karan Singla Dblpbihxcbbg}; Kunal Sachdeva {Kunal Sachdeva Dblpbdbxjeae}; Srinivas Bangalore {Srinivas Bangalore Dblpjexdfga}; Dipti Misra Sharma {Dipti Misra Sharma Dblpfixcbh}; Diksha Yadav {Diksha Yadav Dblpbihxbicj}
+Expanding the Language model in a low-resource hybrid MT system | George Tambouratzis {George Tambouratzis Dblpgexchge}; Sokratis Sofianopoulos {Sokratis Sofianopoulos Dblpdbxjeg}; Marina Vassiliou {Marina Vassiliou Dblpbbxfbah}
+Syntax and Semantics in Quality Estimation of Machine Translation | Rasoul Kaljahi {Rasoul Kaljahi Dblpdbxjabc}; Jennifer Foster {Jennifer Foster Dblpbexdaab}; Johann Roturier {Johann Roturier Dblpbchxaccf}
+Overcoming the Curse of Sentence Length for Neural Machine Translation using Automatic Segmentation | Jean Pouget-Abadie {Jean Pouget-Abadie Dblpbehxejaf}; Dzmitry Bahdanau {Dzmitry Bahdanau Dblpbfbxgfae}; Bart van Merriënboer {Bart van Merriënboer Dblpbehxfdfg}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Ternary Segmentation for Improving Search in Top-down Induction of Segmental ITGs | Markus Saers {Markus Saers Dblpdixibfb}; Dekai Wu {Dekai Wu Dblpgixdeif}
+A CYK+ Variant for SCFG Decoding Without a Dot Chart | Rico Sennrich {Rico Sennrich Dblpaaxideb}
+On the Properties of Neural Machine Translation: Encoder–Decoder Approaches | Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}; Bart van Merriënboer {Bart van Merriënboer Dblpbehxfdfg}; Dzmitry Bahdanau {Dzmitry Bahdanau Dblpbfbxgfae}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+Transduction Recursive Auto-Associative Memory: Learning Bilingual Compositional Distributed Vector Representations of Inversion Transduction Grammars | Karteek Addanki {Karteek Addanki Dblpdfxbagej}; Dekai Wu {Dekai Wu Dblpgixdeif}
+Transformation and Decomposition for Efficiently Implementing and Improving Dependency-to-String Model In Moses | Liangyou Li {Liangyou Li Dblphixhjec}; Jun Xie {Jun Xie Dblpddxdiib}; Andy Way {Andy Way Dblpgjxfeda}; Qun Liu {Qun Liu Dblphfxeeacyb}
+Word’s Vector Representations meet Machine Translation | Eva Martínez Garcia {Eva Martínez Garcia Dblpbfaxjaeb}; Jörg Tiedemann {Jörg Tiedemann Dblpbfxgha}; Cristina España-Bonet {Cristina España-Bonet Dblpfjxhjdf}; Lluís Màrquez {Lluís Màrquez Dblpgcxd}
+Context Sense Clustering for Translation | João Casteleiro {João Casteleiro Dblpaaxbdfa}; Gabriel Lopes {Gabriel Lopes Dblpffxe}; Joaquim Silva {Joaquim Silva Dblpfjxggab}
+Evaluating Word Order Recursively over Permutation-Forests | Miloš Stanojević {Miloš Stanojević Dblpbfdxjfja}; Khalil Sima’an {Khalil Sima’an Dblpicxbcgc}
+Preference Grammars and Soft Syntactic Constraints for GHKM Syntax-based Statistical Machine Translation | Matthias Huck {Matthias Huck Dblpjbxbbece}; Hieu Hoang {Hieu Hoang Dblpegxdeeg}; Philipp Koehn {Philipp Koehn Dblpiexefdi}
+How Synchronous are Adjuncts in Translation Data? | Sophie Arnoult {Sophie Arnoult Dblpbihxbjbg}; Khalil Sima’an {Khalil Sima’an Dblpicxbcgc}
+@session Organizers |
+@talk Organizing committee | Dekai Wu {Dekai Wu Dblpgixdeif} [organizer]; Marine Carpuat {Marine Carpuat Dblphbxbich} [organizer]; Xavier Carreras {Xavier Carreras Dblpegxebdb} [organizer]; Eva Maria Vecchi {Eva Maria Vecchi Dblpbbhxeajc} [organizer]

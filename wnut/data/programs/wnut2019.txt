@@ -1,0 +1,67 @@
+# W-NUT 2019, held with EMNLP 2019
+# source: https://aclanthology.org/volumes/D19-5/ (read 2027-01-01)
+# source: https://aclanthology.org/volumes/D19-55/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Weakly Supervised Attention Networks for Fine-Grained Opinion Mining and Public Health | Giannis Karamanolakis {Giannis Karamanolakis Dblpbjcxbjbb}; Daniel Hsu {Daniel Hsu Dblphxdanielhsu}; Luis Gravano {Luis Gravano Dblpgxluisgravano}
+Formality Style Transfer for Noisy, User-generated Conversations: Extracting Labeled, Parallel Data from Unlabeled Corpora | Isak Czeresnia Etinger {Isak Czeresnia Etinger Dblpccfxhhfg}; Alan W Black {Alan W Black Dblpbxalanwblack}
+Multilingual Whispers: Generating Paraphrases with Translation | Christian Federmann {Christian Federmann Dblpecxdhjf}; Oussama Elachqar {Oussama Elachqar Dblpcfexaidf}; Chris Quirk {Chris Quirk Dblpgdxhbid}
+Personalizing Grammatical Error Correction: Adaptation to Proficiency Level and L1 | Maria Nadejde {Maria Nadejde Dblpbifxfffg}; Joel Tetreault {Joel Tetreault Dblpeaxefbi}
+Exploiting BERT for End-to-End Aspect-based Sentiment Analysis | Xin Li {Xin Li Dblpajxbdgfyfg}; Lidong Bing {Lidong Bing Dblpfdxggcf}; Wenxuan Zhang {Wenxuan Zhang Dblpifxbbhhyb}; Wai Lam {Wai Lam Dblpeixbhah}
+Training on Synthetic Noise Improves Robustness to Natural Noise in Machine Translation | Vladimir Karpukhin {Vladimir Karpukhin Dblpcdgxegdd}; Omer Levy {Omer Levy Dblpbbhxeigg}; Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf}; Marjan Ghazvininejad {Marjan Ghazvininejad Dblpfaxbaibd}
+Character-Based Models for Adversarial Phone Extraction: Preventing Human Sex Trafficking | Nathanael Chambers {Nathanael Chambers Dblpgaxffh}; Timothy Forman {Timothy Forman Dblpcfexjbgj}; Catherine Griswold {Catherine Griswold Dblpcfexjcaj}; Kevin Lu {Kevin Lu Dblpbhxiibd}; Yogaish Khastgir {Yogaish Khastgir Dblpcfexjbee}; Stephen Steckler {Stephen Steckler Dblpcfexjbhc}
+Tkol, Httt, and r/radiohead: High Affinity Terms in Reddit Communities | Abhinav Bhandari {Abhinav Bhandari Dblpfhxdgaf}; Caitrin Armstrong {Caitrin Armstrong Dblpbiaxbfgi}
+Large Scale Question Paraphrase Retrieval with Smoothed Deep Metric Learning | Daniele Bonadiman {Daniele Bonadiman Dblpbifxfffb}; Anjishnu Kumar {Anjishnu Kumar Dblpcajxjiig}; Arpit Mittal {Arpit Mittal Dblpcaxgbeh}
+Hey Siri. Ok Google. Alexa: A topic modeling of user reviews for smart speakers | Hanh Nguyen {Hanh Nguyen Dblpcbfxejgf}; Dirk Hovy {Dirk Hovy Dblpicxibfj}
+Predicting Algorithm Classes for Programming Word Problems | Vinayak Athavale {Vinayak Athavale Dblpbiixfjcb}; Aayush Naik {Aayush Naik Dblpcdhxjgca}; Rajas Vanjape {Rajas Vanjape Dblpcdhxjeid}; Manish Shrivastava {Manish Shrivastava Dblpgfxdiib}
+Automatic identification of writers’ intentions: Comparing different methods for predicting relationship goals in online dating profile texts | Chris van der Lee {Chris van der Lee Dblpcbbxhead}; Tess van der Zanden {Tess van der Zanden Dblpcfexjbhd}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}; Maria Mos {Maria Mos Dblpbhgxbfha}; Alexander Schouten {Alexander Schouten Dblpcjxjbga}
+Contextualized Word Representations from Distant Supervision with and for NER | Abbas Ghaddar {Abbas Ghaddar Dblpbiexiidj}; Phillippe Langlais {Phillippe Langlais Dblpggxbbac}
+Extract, Transform and Filling: A Pipeline Model for Question Paraphrasing based on Template | Yunfan Gu {Yunfan Gu Dblpccixfiea}; Yang Yuqiao {Yang Yuqiao Dblpcadxaghd}; Zhongyu Wei {Zhongyu Wei Dblpdbxbaeij}
+An In-depth Analysis of the Effect of Lexical Normalization on the Dependency Parsing of Social Media | Rob van der Goot {Rob van der Goot Dblpbiexifcg}
+Who wrote this book? A challenge for e-commerce | Béranger Dumont {Béranger Dumont Dblpcbfxechh}; Simona Maggio {Simona Maggio Dblpdexieab}; Ghiles Sidi Said {Ghiles Sidi Said Dblpcebxfdaj}; Quoc-Tien Au {Quoc-Tien Au Dblpcebxfbhi}
+Mining Tweets that refer to TV programs with Deep Neural Networks | Takeshi Kobayakawa {Takeshi Kobayakawa Dblpgcxehfi}; Taro Miyazaki {Taro Miyazaki Dblpbjxcbgayb}; Hiroki Okamoto {Hiroki Okamoto Dblpbdgxhdag}; Simon Clippingdale {Simon Clippingdale Dblpffxeccf}
+Normalising Non-standardised Orthography in Algerian Code-switched User-generated Data | Wafia Adouane {Wafia Adouane Dblpbiexihbe}; Jean-Philippe Bernardy {Jean-Philippe Bernardy Dblpehxjcj}; Simon Dobnik {Simon Dobnik Dblpjjxiede}
+Dialect Text Normalization to Normative Standard Finnish | Niko Partanen {Niko Partanen Dblpcbjxfgfb}; Mika Hämäläinen {Mika Hämäläinen Dblpcbjxfgah}; Khalid Alnajjar {Khalid Alnajjar Dblpbhixbjbb}
+A Cross-Topic Method for Supervised Relevance Classification | Jiawei Yong {Jiawei Yong Dblpbdixbjfe}
+Exploring Multilingual Syntactic Sentence Representations | Chen Liu {Chen Liu Dblpbaxcgdj}; Anderson de Andrade {Anderson de Andrade Dblpcfbxiibi}; Muhammad Osama {Muhammad Osama Dblpbgbxibagye}
+FASPell: A Fast, Adaptable, Simple, Powerful Chinese Spell Checker Based On DAE-Decoder Paradigm | Yuzhong Hong {Yuzhong Hong Dblpcchxgahf}; Xianguo Yu {Xianguo Yu Dblpbihxjbgd}; Neng He {Neng He Dblpbcbxgcih}; Nan Liu {Nan Liu Dblpigxeged}; Junhui Liu {Junhui Liu Dblpccxhief}
+Latent semantic network induction in the context of linked example senses | Hunter Heidenreich {Hunter Heidenreich Dblpcfexjbid}; Jake Williams {Jake Williams Dblpbjaxhgeg}
+SmokEng: Towards Fine-grained Classification of Tobacco-related Social Media Text | Kartikey Pant {Kartikey Pant Dblpcfaxjgji}; Venkata Himakar Yanamandra {Venkata Himakar Yanamandra Dblpcfaxjbii}; Alok Debnath {Alok Debnath Dblpcecxhbci}; Radhika Mamidi {Radhika Mamidi Dblpbdexghhj}
+Modelling Uncertainty in Collaborative Document Quality Assessment | Aili Shen {Aili Shen Dblpbgdxchdg}; Daniel Beck {Daniel Beck Dblpffxeeba}; Bahar Salehi {Bahar Salehi Dblpfaxbbadc}; Jianzhong Qi {Jianzhong Qi Dblpebxbaheyb}; Timothy Baldwin {Tim Baldwin Dblpgfxeigd}
+Conceptualisation and Annotation of Drug Nonadherence Information for Knowledge Extraction from Patient-Generated Texts | Anja Belz {Anja Belz Dblpcbcxgaie}; Richard Hoile {Richard Hoile Dblpcdexbfab}; Elizabeth Ford {Elizabeth Ford Dblpbifxjehb}; Azam Mullick {Azam Mullick Dblpcfexjbde}
+What A Sunny Day ☔: Toward Emoji-Sensitive Irony Detection | Shirley Anugrah Hayati {Shirley Anugrah Hayati Dblpbjixdhjj}; Aditi Chaudhary {Aditi Chaudhary Dblpccfxhgie}; Naoki Otani {Naoki Otani Dblpbhexccbb}; Alan W Black {Alan W Black Dblpbxalanwblack}
+Geolocation with Attention-Based Multitask Learning Models | Tommaso Fornaciari {Tommaso Fornaciari Dblpbcgxihij}; Dirk Hovy {Dirk Hovy Dblpicxibfj}
+Dense Node Representation for Geolocation | Tommaso Fornaciari {Tommaso Fornaciari Dblpbcgxihij}; Dirk Hovy {Dirk Hovy Dblpicxibfj}
+Identifying Linguistic Areas for Geolocation | Tommaso Fornaciari {Tommaso Fornaciari Dblpbcgxihij}; Dirk Hovy {Dirk Hovy Dblpicxibfj}
+Robustness to Capitalization Errors in Named Entity Recognition | Sravan Bodapati {Sravan Bodapati Dblpcddxgddi}; Hyokun Yun {Hyokun Yun Dblpefxjghb}; Yaser Al-Onaizan {Yaser Al-Onaizan Dblpcibxggfd}
+Extending Event Detection to New Types with Learning from Keywords | Viet Dac Lai {Viet Dac Lai Dblpcfbxifeg}; Thien Huu Nguyen {Thien Huu Nguyen Dblpbhxjeah}
+Distant Supervised Relation Extraction with Separate Head-Tail CNN | Rui Xing {Rui Xing Dblpaaxhhyc}; Jie Luo {Jie Luo Dblpcjxbigye}
+Discovering the Functions of Language in Online Forums | Youmna Ismaeil {Youmna Ismaeil Dblpcfexjbji}; Oana Balalau {Oana Balalau Dblpbfhxgedj}; Paramita Mirza {Paramita Mirza Dblpbeaxdafi}
+Incremental processing of noisy user utterances in the spoken language understanding task | Stefan Constantin {Stefan Constantin Dblpcbhxbidj}; Jan Niehues {Jan Niehues Dblpbcaxadgf}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Benefits of Data Augmentation for NMT-based Text Normalization of User-Generated Content | Claudia Matos Veliz {Claudia Matos Veliz Dblpcfexjbih}; Orphee De Clercq {Orphee De Clercq Dblpjgxibfg}; Veronique Hoste {Veronique Hoste Dblphxveroniquehoste}
+Contextual Text Denoising with Masked Language Model | Yifu Sun {Yifu Sun Dblpcfbxjejc}; Haoming Jiang {Haoming Jiang Dblpcdaxdgie}
+Towards Automated Semantic Role Labelling of Hindi-English Code-Mixed Tweets | Riya Pal {Riya Pal Dblpcefxjeib}; Dipti Sharma {Dipti Sharma Dblpcefxjedc}
+Enhancing BERT for Lexical Normalization | Benjamin Muller {Benjamin Muller Dblpdaexdfha}; Benoit Sagot {Benoit Sagot Dblpggxbabg}; Djamé Seddah {Djamé Seddah Dblpbjxbegh}
+No, you’re not alone: A better way to find people with similar experiences on Reddit | Zhilin Wang {Zhilin Wang Dblpfdxbaged}; Elena Rastorgueva {Elena Rastorgueva Dblpcfexjbhj}; Weizhe Lin {Weizhe Lin Dblpcfexjbha}; Xiaodong Wu {Xiaodong Wu Dblpcgxdhd}
+Improving Multi-label Emotion Classification by Integrating both General and Domain-specific Knowledge | Wenhao Ying {Wenhao Ying Dblpcjxbafcj}; Rong Xiang {Rong Xiang Dblpafxhiai}; Qin Lu {Qin Lu Dblpcjxhggyb}
+Adapting Deep Learning Methods for Mental Health Prediction on Social Media | Ivan Sekulic {Ivan Sekulic Dblpbhaxjhei}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Improving Neural Machine Translation Robustness via Data Augmentation: Beyond Back-Translation | Zhenhao Li {Zhenhao Li Dblpegxbacacyd}; Lucia Specia {Lucia Specia Dblpcdxcjaa}
+An Ensemble of Humour, Sarcasm, and Hate Speechfor Sentiment Classification in Online Reviews | Rohan Badlani {Rohan Badlani Dblpbidxgeag}; Nishit Asnani {Nishit Asnani Dblpcfexjbjj}; Manan Rai {Manan Rai Dblpcfexjcae}
+Grammatical Error Correction in Low-Resource Scenarios | Jakub Náplava {Jakub Náplava Dblpcbjxffah}; Milan Straka {Milan Straka Dblpbixbfcc}
+Minimally-Augmented Grammatical Error Correction | Roman Grundkiewicz {Roman Grundkiewicz Dblpbddxbccf}; Marcin Junczys-Dowmunt {Marcin Junczys-Dowmunt Dblphjxhjch}
+A Social Opinion Gold Standard for the Malta Government Budget 2018 | Keith Cortis {Keith Cortis Dblpbdexjacf}; Brian Davis {Brian Davis Dblpaexcifyb}
+The Fallacy of Echo Chambers: Analyzing the Political Slants of User-Generated News Comments in Korean Media | Jiyoung Han {Jiyoung Han Dblpcfexjbgh}; Youngin Lee {Youngin Lee Dblpjjxfjhf}; Junbum Lee {Junbum Lee Dblpcfexjbge}; Meeyoung Cha {Meeyoung Cha Dblpfhxejce}
+Y’all should read this! Identifying Plurality in Second-Person Personal Pronouns in English Texts | Gabriel Stanovsky {Gabriel Stanovsky Dblpbggxbhea}; Ronen Tamari {Ronen Tamari Dblpbiixfhhb}
+An Edit-centric Approach for Wikipedia Article Quality Assessment | Edison Marrese-Taylor {Edison Marrese-Taylor Dblpbdhxgijj}; Pablo Loyola {Pablo Loyola Dblpgixbahbi}; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}
+Additive Compositionality of Word Vectors | Yeon Seonwoo {Yeon Seonwoo Dblpcchxdcag}; Sungjoon Park {Sungjoon Park Dblpgdxbdcg}; Dongkwan Kim {Dongkwan Kim Dblpcdaxjhae}; Alice Oh {Alice Oh Dblpfaxhfgc}
+Contextualized context2vec | Kazuki Ashihara {Kazuki Ashihara Dblpcfdxiicj}; Tomoyuki Kajiwara {Tomoyuki Kajiwara Dblpbeaxddaf}; Yuki Arase {Yuki Arase Dblpcfxbgaf}; Satoru Uchida {Satoru Uchida Dblpcbixifid}
+Phonetic Normalization for Machine Translation of User Generated Content | José Carlos Rosales Núñez {José Carlos Rosales Núñez Dblpbgjxbbfh}; Djamé Seddah {Djamé Seddah Dblpbjxbegh}; Guillaume Wisniewski {Guillaume Wisniewski Dblpfdxddg}
+Normalization of Indonesian-English Code-Mixed Twitter Data | Anab Maulana Barik {Anab Maulana Barik Dblpcfexjbfh}; Rahmad Mahendra {Rahmad Mahendra Dblpbbfxfbef}; Mirna Adriani {Mirna Adriani Dblpbfxgafh}
+Unsupervised Neologism Normalization Using Embedding Space Mapping | Nasser Zalmout {Nasser Zalmout Dblpbecxjdjg}; Kapil Thadani {Kapil Thadani Dblpigxechi}; Aasish Pappu {Aasish Pappu Dblpbbfxfiha}
+Lexical Features Are More Vulnerable, Syntactic Features Have More Predictive Power | Jekaterina Novikova {Jekaterina Novikova Dblpbecxdbcg}; Aparna Balagopalan {Aparna Balagopalan Dblpccaxfeie}; Ksenia Shkaruta {Ksenia Shkaruta Dblpcdjxeafe}; Frank Rudzicz {Frank Rudzicz Dblpdgxgfaf}
+Towards Actual (Not Operational) Textual Style Transfer Auto-Evaluation | Richard Yuanzhe Pang {Richard Yuanzhe Pang Dblpcfaxjafj}
+CodeSwitch-Reddit: Exploration of Written Multilingual Discourse in Online Discussion Forums | Ella Rabinovich {Ella Rabinovich Dblpchxeige}; Masih Sultani {Masih Sultani Dblpceixcjij}; Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}
+@session Talks and panels |
+@invited Invited talk | Isabelle Augenstein {Isabelle Augenstein Dblpjdxbbece}
+@invited Invited talk | Jing Jiang {Jing Jiang Dblpgixbjheyb}
+@session Organizers |
+@talk Organizing committee | Wei Xu [organizer]; Alan Ritter {Alan Ritter Dblpehxdbdd} [organizer]; Tim Baldwin {Tim Baldwin Dblpgfxeigd} [organizer]; Afshin Rahimi {Afshin Rahimi Dblphexeaiyb} [organizer]

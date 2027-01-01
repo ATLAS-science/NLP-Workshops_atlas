@@ -10,16 +10,16 @@ site: https://atlas-science.github.io/NLP-Workshops_atlas/socialnlp/
 intro: >-
   Every circle is a person who took part in SocialNLP (International Workshop on Natural Language Processing for Social Media).
   It is about reading posts and comments with a computer.
-  It was held together with IJCAI, the International Joint Conference on Artificial Intelligence (2016) and ACL, the Annual Meeting of the Association for Computational Linguistics (2018, 2020), and has its own organizers and programme committee.
+  It was held together with EMNLP, the Conference on Empirical Methods in Natural Language Processing (2016) and IJCAI, the International Joint Conference on Artificial Intelligence (2016) and ACL, the Annual Meeting of the Association for Computational Linguistics (2018, 2020), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
   The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
   dblp, the computer science bibliography, which gives every author an id of their own.
-  The papers of the workshops held with ACL come from the ACL Anthology.
+  The papers of the workshops held with conferences on language (ACL, EMNLP) come from the ACL Anthology.
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the papers of 2016 (the page of the workshop does not name them or their authors), and the workshops held with other conferences than IJCAI and ACL.
+  Not complete yet: the papers of 2016 (the page of the workshop does not name them or their authors), and the workshops held with other conferences than EMNLP and IJCAI and ACL.
 talks_note: >-
   Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

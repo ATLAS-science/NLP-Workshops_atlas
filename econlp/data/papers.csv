@@ -10,3 +10,31 @@ edition,year,kind,title,people,session,track,programme
 1,2018,paper,Unsupervised Word Influencer Networks from News Streams,Ananth Balashankar; Sunandan Chakraborty; Lakshminarayanan Subramanian,,,econlp2018.txt
 1,2018,session,Organizers,,,,econlp2018.txt
 1,2018,talk,Organizing committee,Udo Hahn (organizer); Véronique Hoste (organizer); Ming-Feng Tsai (organizer),Organizers,,econlp2018.txt
+2,2019,paper,Extracting Complex Relations from Banking Documents,Berke Oral; Erdem Emekligil; Seçil Arslan; Gülşen Eryiğit,,,econlp2019.txt
+2,2019,paper,Financial Event Extraction Using Wikipedia-Based Weak Supervision,Liat Ein-Dor; Ariel Gera; Orith Toledo-Ronen; Alon Halfon; Benjamin Sznajder; Lena Dankin; Yonatan Bilu; Yoav Katz; Noam Slonim,,,econlp2019.txt
+2,2019,paper,A Time Series Analysis of Emotional Loading in Central Bank Statements,Sven Buechel; Simon Junker; Thore Schlaak; Claus Michelsen; Udo Hahn,,,econlp2019.txt
+2,2019,paper,Forecasting Firm Material Events from 8-K Reports,Shuang (Sophie) Zhai; Zhu (Drew) Zhang,,,econlp2019.txt
+2,2019,paper,Incorporating Fine-grained Events in Stock Movement Prediction,Deli Chen; Yanyan Zou; Keiko Harimoto; Ruihan Bao; Xuancheng Ren; Xu Sun,,,econlp2019.txt
+2,2019,paper,"Group, Extract and Aggregate: Summarizing a Large Amount of Finance News for Forex Movement Prediction",Deli Chen; Shuming Ma; Keiko Harimoto; Ruihan Bao; Qi Su; Xu Sun,,,econlp2019.txt
+2,2019,paper,Complaint Analysis and Classification for Economic and Food Safety,João Filgueiras; Luís Barbosa; Gil Rocha; Henrique Lopes Cardoso; Luís Paulo Reis; João Pedro Machado; Ana Maria Oliveira,,,econlp2019.txt
+2,2019,paper,Annotation Process for the Dialog Act Classification of a Taglish E-commerce Q&A Corpus,Jared Rivera; Jan Caleb Oliver Pensica; Jolene Valenzuela; Alfonso Secuya; Charibeth Cheng,,,econlp2019.txt
+2,2019,session,Talks and panels,,,,econlp2019.txt
+2,2019,invited,Invited talk,Marco Enriquez,Talks and panels,,econlp2019.txt
+2,2019,session,Organizers,,,,econlp2019.txt
+2,2019,talk,Organizing committee,Udo Hahn (organizer); Véronique Hoste (organizer); Zhu Zhang (organizer),Organizers,,econlp2019.txt
+3,2021,paper,A Fine-Grained Annotated Corpus for Target-Based Opinion Analysis of Economic and Financial Narratives,Jiahui Hu; Patrick Paroubek,,,econlp2021.txt
+3,2021,paper,EDGAR-CORPUS: Billions of Tokens Make The World Go Round,Lefteris Loukas; Manos Fergadiotis; Ion Androutsopoulos; Prodromos Malakasiotis,,,econlp2021.txt
+3,2021,paper,The Global Banking Standards QA Dataset (GBS-QA),Kyunghwan Sohn; Sunjae Kwon; Jaesik Choi,,,econlp2021.txt
+3,2021,paper,Corporate Bankruptcy Prediction with Domain-Adapted BERT,Alex Gunwoo Kim; Sangwon Yoon,,,econlp2021.txt
+3,2021,paper,Is Domain Adaptation Worth Your Investment? Comparing BERT and FinBERT on Financial Tasks,Bo Peng; Emmanuele Chersoni; Yu-Yin Hsu; Chu-Ren Huang,,,econlp2021.txt
+3,2021,paper,From Stock Prediction to Financial Relevance: Repurposing Attention Weights to Assess News Relevance Without Manual Annotations,Luciano Del Corro; Johannes Hoffart,,,econlp2021.txt
+3,2021,paper,Privacy enabled Financial Text Classification using Differential Privacy and Federated Learning,Priyam Basu; Tiasa Singha Roy; Rakshit Naidu; Zumrut Muftuoglu,,,econlp2021.txt
+3,2021,paper,Using Word Embedding to Reveal Monetary Policy Explanation Changes,Akira Matsui; Xiang Ren; Emilio Ferrara,,,econlp2021.txt
+3,2021,paper,To What Extent Can English-as-a-Second Language Learners Read Economic News Texts?,Yo Ehara,,,econlp2021.txt
+3,2021,paper,Effective Use of Graph Convolution Network and Contextual Sub-Tree for Commodity News Event Extraction,Meisin Lee; Lay-Ki Soon; Eu-Gene Siew,,,econlp2021.txt
+3,2021,paper,Cryptocurrency Day Trading and Framing Prediction in Microblog Discourse,Anna Paula Pawlicka Maule; Kristen Johnson,,,econlp2021.txt
+3,2021,paper,Extracting Economic Signals from Central Bank Speeches,Maximilian Ahrens; Michael McMahon,,,econlp2021.txt
+3,2021,session,Talks and panels,,,,econlp2021.txt
+3,2021,invited,Invited talk,Gerard Hoberg,Talks and panels,,econlp2021.txt
+3,2021,session,Organizers,,,,econlp2021.txt
+3,2021,talk,Organizing committee,Udo Hahn (organizer); Véronique Hoste (organizer); Amanda Stent (organizer),Organizers,,econlp2021.txt

@@ -10,4 +10,6 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2021, dates: "August 1-6, 2021", place: "online", web: "https://aclanthology.org/volumes/2021.wat-1/", program: "wat2021.txt", checked: true, host: acl}
+- {n: 1, year: 2019, dates: "November 3-7, 2019", place: "Hong Kong", web: "https://aclanthology.org/volumes/D19-52/", program: "wat2019.txt", checked: true, host: emnlp}
+- {n: 2, year: 2021, dates: "August 1-6, 2021", place: "online", web: "https://aclanthology.org/volumes/2021.wat-1/", program: "wat2021.txt", checked: true, host: acl}
+- {n: 3, year: 2024, dates: "November 12-16, 2024", place: "Miami, FL, USA", web: "https://aclanthology.org/volumes/2024.wat-1/", program: "wat2024.txt", checked: true, host: emnlp}

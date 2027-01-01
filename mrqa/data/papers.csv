@@ -1,0 +1,68 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Ruminating Reader: Reasoning with Gated Multi-hop Attention,Yichen Gong; Samuel R. Bowman,,,mrqa2018.txt
+1,2018,paper,Systematic Error Analysis of the Stanford Question Answering Dataset,Marc-Antoine Rondeau; T. J. Hazen,,,mrqa2018.txt
+1,2018,paper,A Multi-Stage Memory Augmented Neural Network for Machine Reading Comprehension,Seunghak Yu; Sathish Reddy Indurthi; Seohyun Back; Haejun Lee,,,mrqa2018.txt
+1,2018,paper,Tackling Adversarial Examples in QA via Answer Sentence Selection,Yuanhang Ren; Ye Du; Di Wang,,,mrqa2018.txt
+1,2018,paper,DuReader: a Chinese Machine Reading Comprehension Dataset from Real-world Applications,Wei He; Kai Liu; Jing Liu; Yajuan Lyu; Shiqi Zhao; Xinyan Xiao; Yuan Liu; Yizhong Wang; Hua Wu; Qiaoqiao She; Xuan Liu; Tian Wu; Haifeng Wang,,,mrqa2018.txt
+1,2018,paper,Robust and Scalable Differentiable Neural Computer for Question Answering,Jörg Franke; Jan Niehues; Alex Waibel,,,mrqa2018.txt
+1,2018,paper,"A Systematic Classification of Knowledge, Reasoning, and Context within the ARC Dataset",Michael Boratko; Harshit Padigela; Divyendra Mikkilineni; Pritish Yuvraj; Rajarshi Das; Andrew McCallum; Maria Chang; Achille Fokoue-Nkoutche; Pavan Kapanipathi; Nicholas Mattei; Ryan Musa; Kartik Talamadupula; Michael Witbrock,,,mrqa2018.txt
+1,2018,paper,RECIPE: Applying Open Domain Question Answering to Privacy Policies,Yan Shvartzshanider; Ananth Balashankar; Thomas Wies; Lakshminarayanan Subramanian,,,mrqa2018.txt
+1,2018,paper,Neural Models for Key Phrase Extraction and Question Generation,Sandeep Subramanian; Tong Wang; Xingdi Yuan; Saizheng Zhang; Adam Trischler; Yoshua Bengio,,,mrqa2018.txt
+1,2018,paper,Comparative Analysis of Neural QA models on SQuAD,Soumya Wadhwa; Khyathi Chandu; Eric Nyberg,,,mrqa2018.txt
+1,2018,paper,Adaptations of ROUGE and BLEU to Better Evaluate Machine Reading Comprehension Task,An Yang; Kai Liu; Jing Liu; Yajuan Lyu; Sujian Li,,,mrqa2018.txt
+1,2018,session,Organizers,,,,mrqa2018.txt
+1,2018,talk,Organizing committee,Eunsol Choi (organizer); Minjoon Seo (organizer); Danqi Chen (organizer); Robin Jia (organizer); Jonathan Berant (organizer),Organizers,,mrqa2018.txt
+2,2019,paper,MRQA 2019 Shared Task: Evaluating Generalization in Reading Comprehension,Adam Fisch; Alon Talmor; Robin Jia; Minjoon Seo; Eunsol Choi; Danqi Chen,,,mrqa2019.txt
+2,2019,paper,Inspecting Unification of Encoding and Matching with Transformer: A Case Study of Machine Reading Comprehension,Hangbo Bao; Li Dong; Furu Wei; Wenhui Wang; Nan Yang; Lei Cui; Songhao Piao; Ming Zhou,,,mrqa2019.txt
+2,2019,paper,CALOR-QUEST : generating a training corpus for Machine Reading Comprehension models from shallow semantic annotations,Frederic Bechet; Cindy Aloui; Delphine Charlet; Geraldine Damnati; Johannes Heinecke; Alexis Nasr; Frederic Herledan,,,mrqa2019.txt
+2,2019,paper,Improving Question Answering with External Knowledge,Xiaoman Pan; Kai Sun; Dian Yu; Jianshu Chen; Heng Ji; Claire Cardie; Dong Yu,,,mrqa2019.txt
+2,2019,paper,Answer-Supervised Question Reformulation for Enhancing Conversational Machine Comprehension,Qian Li; Hui Su; Cheng Niu; Daling Wang; Zekang Li; Shi Feng; Yifei Zhang,,,mrqa2019.txt
+2,2019,paper,Simple yet Effective Bridge Reasoning for Open-Domain Multi-Hop Question Answering,Wenhan Xiong; Mo Yu; Xiaoxiao Guo; Hong Wang; Shiyu Chang; Murray Campbell; William Yang Wang,,,mrqa2019.txt
+2,2019,paper,Improving the Robustness of Deep Reading Comprehension Models by Leveraging Syntax Prior,Bowen Wu; Haoyang Huang; Zongsheng Wang; Qihang Feng; Jingsong Yu; Baoxun Wang,,,mrqa2019.txt
+2,2019,paper,Reasoning Over Paragraph Effects in Situations,Kevin Lin; Oyvind Tafjord; Peter Clark; Matt Gardner,,,mrqa2019.txt
+2,2019,paper,Towards Answer-unaware Conversational Question Generation,Mao Nakanishi; Tetsunori Kobayashi; Yoshihiko Hayashi,,,mrqa2019.txt
+2,2019,paper,Cross-Task Knowledge Transfer for Query-Based Text Summarization,Elozino Egonmwan; Vittorio Castelli; Md Arafat Sultan,,,mrqa2019.txt
+2,2019,paper,Book QA: Stories of Challenges and Opportunities,Stefanos Angelidis; Lea Frermann; Diego Marcheggiani; Roi Blanco; Lluís Màrquez,,,mrqa2019.txt
+2,2019,paper,FlowDelta: Modeling Flow Information Gain in Reasoning for Conversational Machine Comprehension,Yi-Ting Yeh; Yun-Nung Chen,,,mrqa2019.txt
+2,2019,paper,Do Multi-hop Readers Dream of Reasoning Chains?,Haoyu Wang; Mo Yu; Xiaoxiao Guo; Rajarshi Das; Wenhan Xiong; Tian Gao,,,mrqa2019.txt
+2,2019,paper,Machine Comprehension Improves Domain-Specific Japanese Predicate-Argument Structure Analysis,Norio Takahashi; Tomohide Shibata; Daisuke Kawahara; Sadao Kurohashi,,,mrqa2019.txt
+2,2019,paper,On Making Reading Comprehension More Comprehensive,Matt Gardner; Jonathan Berant; Hannaneh Hajishirzi; Alon Talmor; Sewon Min,,,mrqa2019.txt
+2,2019,paper,Multi-step Entity-centric Information Retrieval for Multi-Hop Question Answering,Rajarshi Das; Ameya Godbole; Dilip Kavarthapu; Zhiyu Gong; Abhishek Singhal; Mo Yu; Xiaoxiao Guo; Tian Gao; Hamed Zamani; Manzil Zaheer; Andrew McCallum,,,mrqa2019.txt
+2,2019,paper,Evaluating Question Answering Evaluation,Anthony Chen; Gabriel Stanovsky; Sameer Singh; Matt Gardner,,,mrqa2019.txt
+2,2019,paper,Bend but Don’t Break? Multi-Challenge Stress Test for QA Models,Hemant Pugaliya; James Route; Kaixin Ma; Yixuan Geng; Eric Nyberg,,,mrqa2019.txt
+2,2019,paper,ReQA: An Evaluation for End-to-End Answer Retrieval Models,Amin Ahmad; Noah Constant; Yinfei Yang; Daniel Cer,,,mrqa2019.txt
+2,2019,paper,Comprehensive Multi-Dataset Evaluation of Reading Comprehension,Dheeru Dua; Ananth Gottumukkala; Alon Talmor; Sameer Singh; Matt Gardner,,,mrqa2019.txt
+2,2019,paper,A Recurrent BERT-based Model for Question Generation,Ying-Hong Chan; Yao-Chung Fan,,,mrqa2019.txt
+2,2019,paper,Let Me Know What to Ask: Interrogative-Word-Aware Question Generation,Junmo Kang; Haritz Puerto San Roman; Sung-Hyon Myaeng,,,mrqa2019.txt
+2,2019,paper,Extractive NarrativeQA with Heuristic Pre-Training,Lea Frermann,,,mrqa2019.txt
+2,2019,paper,CLER: Cross-task Learning with Expert Representation to Generalize Reading and Understanding,Takumi Takahashi; Motoki Taniguchi; Tomoki Taniguchi; Tomoko Ohkuma,,,mrqa2019.txt
+2,2019,paper,Question Answering Using Hierarchical Attention on Top of BERT Features,Reham Osama; Nagwa El-Makky; Marwan Torki,,,mrqa2019.txt
+2,2019,paper,Domain-agnostic Question-Answering with Adversarial Training,Seanie Lee; Donggyu Kim; Jangwon Park,,,mrqa2019.txt
+2,2019,paper,Generalizing Question Answering System with Pre-trained Language Model Fine-tuning,Dan Su; Yan Xu; Genta Indra Winata; Peng Xu; Hyeondey Kim; Zihan Liu; Pascale Fung,,,mrqa2019.txt
+2,2019,paper,D-NET: A Pre-Training and Fine-Tuning Framework for Improving the Generalization of Machine Reading Comprehension,Hongyu Li; Xiyuan Zhang; Yibing Liu; Yiming Zhang; Quan Wang; Xiangyang Zhou; Jing Liu; Hua Wu; Haifeng Wang,,,mrqa2019.txt
+2,2019,paper,An Exploration of Data Augmentation and Sampling Techniques for Domain-Agnostic Question Answering,Shayne Longpre; Yi Lu; Zhucheng Tu; Chris DuBois,,,mrqa2019.txt
+2,2019,session,Talks and panels,,,,mrqa2019.txt
+2,2019,invited,Invited talk,Mohit Bansal,Talks and panels,,mrqa2019.txt
+2,2019,invited,Invited talk,Antoine Bordes,Talks and panels,,mrqa2019.txt
+2,2019,invited,Invited talk,Matt Gardner,Talks and panels,,mrqa2019.txt
+2,2019,invited,Invited talk,Jordan Boyd-Graber,Talks and panels,,mrqa2019.txt
+2,2019,session,Organizers,,,,mrqa2019.txt
+2,2019,talk,Organizing committee,Adam Fisch (organizer); Alon Talmor (organizer); Robin Jia (organizer); Minjoon Seo (organizer); Eunsol Choi (organizer); Danqi Chen (organizer),Organizers,,mrqa2019.txt
+3,2021,paper,MFAQ: a Multilingual FAQ Dataset,Maxime De Bruyn; Ehsan Lotfi; Jeska Buhmann; Walter Daelemans,,,mrqa2021.txt
+3,2021,paper,Rethinking the Objectives of Extractive Question Answering,Martin Fajcik; Josef Jon; Pavel Smrz,,,mrqa2021.txt
+3,2021,paper,What Would it Take to get Biomedical QA Systems into Practice?,Gregory Kell; Iain Marshall; Byron Wallace; Andre Jaun,,,mrqa2021.txt
+3,2021,paper,GermanQuAD and GermanDPR: Improving Non-English Question Answering and Passage Retrieval,Timo Möller; Julian Risch; Malte Pietsch,,,mrqa2021.txt
+3,2021,paper,Zero-Shot Clinical Questionnaire Filling From Human-Machine Interactions,Farnaz Ghassemi Toudeshki; Philippe Jolivet; Alexandre Durand-Salmon; Anna Liednikova,,,mrqa2021.txt
+3,2021,paper,Can Question Generation Debias Question Answering Models? A Case Study on Question–Context Lexical Overlap,Kazutoshi Shinoda; Saku Sugawara; Akiko Aizawa,,,mrqa2021.txt
+3,2021,paper,What Can a Generative Language Model Answer About a Passage?,Douglas Summers-Stay; Claire Bonial; Clare Voss,,,mrqa2021.txt
+3,2021,paper,Multi-modal Retrieval of Tables and Texts Using Tri-encoder Models,Bogdan Kostić; Julian Risch; Timo Möller,,,mrqa2021.txt
+3,2021,paper,Eliciting Bias in Question Answering Models through Ambiguity,Andrew Mao; Naveen Raman; Matthew Shu; Eric Li; Franklin Yang; Jordan Boyd-Graber,,,mrqa2021.txt
+3,2021,paper,Bilingual Alignment Pre-Training for Zero-Shot Cross-Lingual Transfer,Ziqing Yang; Wentao Ma; Yiming Cui; Jiani Ye; Wanxiang Che; Shijin Wang,,,mrqa2021.txt
+3,2021,paper,ParaShoot: A Hebrew Question Answering Dataset,Omri Keren; Omer Levy,,,mrqa2021.txt
+3,2021,paper,Unsupervised Multiple Choices Question Answering: Start Learning from Basic Knowledge,Chi-Liang Liu; Hung-yi Lee,,,mrqa2021.txt
+3,2021,paper,GANDALF: a General Character Name Description Dataset for Long Fiction,Fredrik Carlsson; Magnus Sahlgren; Fredrik Olsson; Amaru Cuba Gyllensten,,,mrqa2021.txt
+3,2021,paper,Investigating Post-pretraining Representation Alignment for Cross-Lingual Question Answering,Fahim Faisal; Antonios Anastasopoulos,,,mrqa2021.txt
+3,2021,paper,Semantic Answer Similarity for Evaluating Question Answering Models,Julian Risch; Timo Möller; Julian Gutsch; Malte Pietsch,,,mrqa2021.txt
+3,2021,paper,Simple and Efficient ways to Improve REALM,Vidhisha Balachandran; Ashish Vaswani; Yulia Tsvetkov; Niki Parmar,,,mrqa2021.txt
+3,2021,session,Organizers,,,,mrqa2021.txt
+3,2021,talk,Organizing committee,Adam Fisch (organizer); Alon Talmor (organizer); Danqi Chen (organizer); Eunsol Choi (organizer); Minjoon Seo (organizer); Patrick Lewis (organizer); Robin Jia (organizer); Sewon Min (organizer),Organizers,,mrqa2021.txt

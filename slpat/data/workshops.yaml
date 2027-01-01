@@ -10,5 +10,6 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2014, dates: "June 22-27, 2014", place: "Baltimore, MD, USA", web: "https://aclanthology.org/volumes/W14-19/", program: "slpat2014.txt", checked: true, host: acl}
-- {n: 2, year: 2022, dates: "May 22-27, 2022", place: "Dublin, Ireland", web: "https://aclanthology.org/volumes/2022.slpat-1/", program: "slpat2022.txt", checked: true, host: acl}
+- {n: 1, year: 2011, dates: "July 27-31, 2011", place: "Edinburgh, UK", web: "https://aclanthology.org/volumes/W11-23/", program: "slpat2011.txt", checked: true, host: emnlp}
+- {n: 2, year: 2014, dates: "June 22-27, 2014", place: "Baltimore, MD, USA", web: "https://aclanthology.org/volumes/W14-19/", program: "slpat2014.txt", checked: true, host: acl}
+- {n: 3, year: 2022, dates: "May 22-27, 2022", place: "Dublin, Ireland", web: "https://aclanthology.org/volumes/2022.slpat-1/", program: "slpat2022.txt", checked: true, host: acl}

@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,A Disaggregated Dataset on English Offensiveness Containing Spans,Pia Pachinger; Janis Goldzycher; Anna M. Planitzer; Julia Neidhardt; Allan Hanbury,,,nlperspectives2025.txt
+1,2025,paper,CINEMETRIC: A Framework for Multi-Perspective Evaluation of Conversational Agents using Human-AI Collaboration,Vahid Sadiri Javadi; Zain Ul Abedin; Lucie Flek,,,nlperspectives2025.txt
+1,2025,paper,Towards a Perspectivist Understanding of Irony through Rhetorical Figures,Pier Felice Balestrucci; Michael Oliverio; Elisa Chierchiello; Eliana Di Palma; Luca Anselma; Valerio Basile; Cristina Bosco; Alessandro Mazzei; Viviana Patti,,,nlperspectives2025.txt
+1,2025,paper,From Disagreement to Understanding: The Case for Ambiguity Detection in NLI,Chathuri Jayaweera; Bonnie J. Dorr,,,nlperspectives2025.txt
+1,2025,paper,Balancing Quality and Variation: Spam Filtering Distorts Data Label Distributions,Eve Fleisig; Matthias Orlikowski; Philipp Cimiano; Dan Klein,,,nlperspectives2025.txt
+1,2025,paper,Consistency is Key: Disentangling Label Variation in Natural Language Processing with Intra-Annotator Agreement,Gavin Abercrombie; Tanvi Dinkar; Amanda Cercas Curry; Verena Rieser; Dirk Hovy,,,nlperspectives2025.txt
+1,2025,paper,Revisiting Active Learning under (Human) Label Variation,Cornelia Gruber; Helen Alber; Bernd Bischl; Göran Kauermann; Barbara Plank; Matthias Aßenmacher,,,nlperspectives2025.txt
+1,2025,paper,Weak Ensemble Learning from Multiple Annotators for Subjective Text Classification,Ziyi Huang; N. R. Abeynayake; Xia Cui,,,nlperspectives2025.txt
+1,2025,paper,Aligning NLP Models with Target Population Perspectives using PAIR: Population-Aligned Instance Replication,Stephanie Eckman; Bolei Ma; Christoph Kern; Rob Chew; Barbara Plank; Frauke Kreuter,,,nlperspectives2025.txt
+1,2025,paper,Hypernetworks for Perspectivist Adaptation,Daniil Ignatev; Denis Paperno; Massimo Poesio,,,nlperspectives2025.txt
+1,2025,paper,SAGE: Steering Dialog Generation with Future-Aware State-Action Augmentation,Yizhe Zhang; Navdeep Jaitly,,,nlperspectives2025.txt
+1,2025,paper,Calibration as a Proxy for Fairness and Efficiency in a Perspectivist Ensemble Approach to Irony Detection,Samuel B. Jesus; Guilherme Dal Bianco; Wanderlei Junior; Valerio Basile; Marcos André Gonçalves,,,nlperspectives2025.txt
+1,2025,paper,Non-directive corpus annotation to reveal individual perspectives with underspecified guidelines: the case of mental workload,Iuliia Arsenteva; Caroline Dubois; Philippe Le Goff; Sylvie Plantin; Ludovic Tanguy,,,nlperspectives2025.txt
+1,2025,paper,BoN Appetit Team at LeWiDi-2025: Best-of-N Test-time Scaling Can Not Stomach Annotation Disagreements (Yet),Tomas Ruiz; Siyao Peng; Barbara Plank; Carsten Schwemmer,,,nlperspectives2025.txt
+1,2025,paper,DeMeVa at LeWiDi-2025: Modeling Perspectives with In-Context Learning and Label Distribution Learning,Daniil Ignatev; Nan Li; Hugh Mee Wong; Anh Dang; Shane Kaszefski Yaschuk,,,nlperspectives2025.txt
+1,2025,paper,LeWiDi-2025 at NLPerspectives: Third Edition of the Learning with Disagreements Shared Task,Elisa Leonardelli; Silvia Casola; Siyao Peng; Giulia Rizzi; Valerio Basile; Elisabetta Fersini; Diego Frassinelli; Hyewon Jang; Maja Pavlovic; Barbara Plank; Massimo Poesio,,,nlperspectives2025.txt
+1,2025,paper,LPI-RIT at LeWiDi-2025: Improving Distributional Predictions via Metadata and Loss Reweighting with DisCo,Mandira Sawkar; Samay U. Shetty; Deepak Pandita; Tharindu Cyril Weerasooriya; Christopher M. Homan,,,nlperspectives2025.txt
+1,2025,paper,McMaster at LeWiDi-2025: Demographic-Aware RoBERTa,Aadi Sanghani; Sarvin Azadi; Virendra Jethra; Charles Welch,,,nlperspectives2025.txt
+1,2025,paper,NLP-ResTeam at LeWiDi-2025:Performance Shifts in Perspective Aware Models based on Evaluation Metrics,Olufunke O. Sarumi; Charles Welch; Daniel Braun,,,nlperspectives2025.txt
+1,2025,paper,Opt-ICL at LeWiDi-2025: Maximizing In-Context Signal from Rater Examples via Meta-Learning,Taylor Sorensen; Yejin Choi,,,nlperspectives2025.txt
+1,2025,paper,PromotionGo at LeWiDi-2025: Enhancing Multilingual Irony Detection with Data-Augmented Ensembles and L1 Loss,Ziyi Huang; N. R. Abeynayake; Xia Cui,,,nlperspectives2025.txt
+1,2025,paper,twinhter at LeWiDi-2025: Integrating Annotator Perspectives into BERT for Learning with Disagreements,Nguyen Huu Dang Nguyen; Dang Van Thin,,,nlperspectives2025.txt
+1,2025,paper,Uncertain (Mis)Takes at LeWiDi-2025: Modeling Human Label Variation With Semantic Entropy,Ieva Raminta Staliūnaitė; Andreas Vlachos,,,nlperspectives2025.txt
+1,2025,session,Talks and panels,,,,nlperspectives2025.txt
+1,2025,invited,Cultural Awareness in Multilingual Language Models - A Perspectivist Personal Perspective,Jose Camacho Collados,Talks and panels,,nlperspectives2025.txt
+1,2025,session,Organizers,,,,nlperspectives2025.txt
+1,2025,talk,Organizing committee,Gavin Abercrombie (organizer); Valerio Basile (organizer); Simona Frenda (organizer); Sara Tonelli (organizer); Shiran Dudy (organizer),Organizers,,nlperspectives2025.txt

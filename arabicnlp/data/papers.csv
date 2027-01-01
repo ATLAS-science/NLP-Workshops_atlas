@@ -1,177 +1,806 @@
 edition,year,kind,title,people,session,track,programme
-1,2015,paper,Classifying Arab Names Geographically,Hamdy Mubarak; Kareem Darwish,,,arabicnlp2015.txt
-1,2015,paper,Deep Learning Models for Sentiment Analysis in Arabic,Ahmad Al Sallab; Hazem Hajj; Gilbert Badaro; Ramy Baly; Wassim El-Hajj; Khaled Shaban,,,arabicnlp2015.txt
-1,2015,paper,A Light Lexicon-based Mobile Application for Sentiment Mining of Arabic Tweets,Gilbert Badaro; Ramy Baly; Rana Akel; Linda Fayad; Jeffrey Khairallah; Hazem Hajj; Khaled Shaban; Wassim El-Hajj,,,arabicnlp2015.txt
-1,2015,paper,The Second QALB Shared Task on Automatic Text Correction for Arabic,Alla Rozovskaya; Houda Bouamor; Nizar Habash; Wajdi Zaghouani; Ossama Obeid; Behrang Mohit,,,arabicnlp2015.txt
-1,2015,paper,Natural Language Processing for Dialectical Arabic: A Survey,Abdulhadi Shoufan; Sumaya Alameri,,,arabicnlp2015.txt
-1,2015,paper,DIWAN: A Dialectal Word Annotation Tool for Arabic,Faisal Alshargi; Owen Rambow,,,arabicnlp2015.txt
-1,2015,paper,POS-tagging of Tunisian Dialect Using Standard Arabic Resources and Tools,Ahmed Hamdi; Alexis Nasr; Nizar Habash; Núria Gala,,,arabicnlp2015.txt
-1,2015,paper,A Conventional Orthography for Algerian Arabic,Houda Saadane; Nizar Habash,,,arabicnlp2015.txt
-1,2015,paper,A Pilot Study on Arabic Multi-Genre Corpus Diacritization,Houda Bouamor; Wajdi Zaghouani; Mona Diab; Ossama Obeid; Kemal Oflazer; Mahmoud Ghoneim; Abdelati Hawwari,,,arabicnlp2015.txt
-1,2015,paper,Annotating Targets of Opinions in Arabic using Crowdsourcing,Noura Farra; Kathy McKeown; Nizar Habash,,,arabicnlp2015.txt
-1,2015,paper,Best Practices for Crowdsourcing Dialectal Arabic Speech Transcription,Samantha Wray; Hamdy Mubarak; Ahmed Ali,,,arabicnlp2015.txt
-1,2015,paper,Joint Arabic Segmentation and Part-Of-Speech Tagging,Shabib AlGahtani; John McNaught,,,arabicnlp2015.txt
-1,2015,paper,Multi-Reference Evaluation for Dialectal Speech Recognition System: A Study for Egyptian ASR,Ahmed Ali; Walid Magdy; Steve Renals,,,arabicnlp2015.txt
-1,2015,paper,Arib@QALB-2015 Shared Task: A Hybrid Cascade Model for Arabic Spelling Error Detection and Correction,Nouf AlShenaifi; Rehab AlNefie; Maha Al-Yahya; Hend Al-Khalifa,,,arabicnlp2015.txt
-1,2015,paper,CUFE@QALB-2015 Shared Task: Arabic Error Correction System,Michael Nawar,,,arabicnlp2015.txt
-1,2015,paper,GWU-HASP-2015@QALB-2015 Shared Task: Priming Spelling Candidates with Probability,Mohammed Attia; Mohamed Al-Badrashiny; Mona Diab,,,arabicnlp2015.txt
-1,2015,paper,QCMUQ@QALB-2015 Shared Task: Combining Character level MT and Error-tolerant Finite-State Recognition for Arabic Spelling Correction,Houda Bouamor; Hassan Sajjad; Nadir Durrani; Kemal Oflazer,,,arabicnlp2015.txt
-1,2015,paper,QCRI@QALB-2015 Shared Task: Correction of Arabic Text for Native and Non-Native Speakers’ Errors,Hamdy Mubarak; Kareem Darwish; Ahmed Abdelali,,,arabicnlp2015.txt
-1,2015,paper,SAHSOH@QALB-2015 Shared Task: A Rule-Based Correction Method of Common Arabic Native and Non-Native Speakers’ Errors,Wajdi Zaghouani; Taha Zerrouki; Amar Balla,,,arabicnlp2015.txt
-1,2015,paper,TECHLIMED@QALB-Shared Task 2015: a hybrid Arabic Error Correction System,Djamel Mostefa; Jaber Abualasal; Omar Asbayou; Mahmoud Gzawi; Ramzi Abbes,,,arabicnlp2015.txt
-1,2015,paper,UMMU@QALB-2015 Shared Task: Character and Word level SMT pipeline for Automatic Error Correction of Arabic Text,Fethi Bougares; Houda Bouamor,,,arabicnlp2015.txt
-1,2015,paper,Robust Part-of-speech Tagging of Arabic Text,Hanan Aldarmaki; Mona Diab,,,arabicnlp2015.txt
-1,2015,paper,Answer Selection in Arabic Community Question Answering: A Feature-Rich Approach,Yonatan Belinkov; Alberto Barrón-Cedeño; Hamdy Mubarak,,,arabicnlp2015.txt
-1,2015,paper,EDRAK: Entity-Centric Data Resource for Arabic Knowledge,Mohamed H. Gad-Elrab; Mohamed Amir Yosef; Gerhard Weikum,,,arabicnlp2015.txt
-1,2015,session,Organizers,,,,arabicnlp2015.txt
-1,2015,talk,Organizing committee,Nizar Habash (organizer); Stephan Vogel (organizer); Kareem Darwish (organizer),Organizers,,arabicnlp2015.txt
-2,2019,paper,Incremental Domain Adaptation for Neural Machine Translation in Low-Resource Settings,Marimuthu Kalimuthu; Michael Barz; Daniel Sonntag,,,arabicnlp2019.txt
-2,2019,paper,Morphology-aware Word-Segmentation in Dialectal Arabic Adaptation of Neural Machine Translation,Ahmed Tawfik; Mahitab Emam; Khaled Essam; Robert Nabil; Hany Hassan,,,arabicnlp2019.txt
-2,2019,paper,POS Tagging for Improving Code-Switching Identification in Arabic,Mohammed Attia; Younes Samih; Ali Elkahky; Hamdy Mubarak; Ahmed Abdelali; Kareem Darwish,,,arabicnlp2019.txt
-2,2019,paper,Syntax-Ignorant N-gram Embeddings for Sentiment Analysis of Arabic Dialects,Hala Mulki; Hatem Haddad; Mourad Gridach; Ismail Babaoğlu,,,arabicnlp2019.txt
-2,2019,paper,ArbEngVec : Arabic-English Cross-Lingual Word Embedding Model,Raki Lachraf; El Moatez Billah Nagoudi; Youcef Ayachi; Ahmed Abdelali; Didier Schwab,,,arabicnlp2019.txt
-2,2019,paper,Homograph Disambiguation through Selective Diacritic Restoration,Sawsan Alqahtani; Hanan Aldarmaki; Mona Diab,,,arabicnlp2019.txt
-2,2019,paper,Arabic Named Entity Recognition: What Works and What’s Next,Liyuan Liu; Jingbo Shang; Jiawei Han,,,arabicnlp2019.txt
-2,2019,paper,hULMonA: The Universal Language Model in Arabic,Obeida ElJundi; Wissam Antoun; Nour El Droubi; Hazem Hajj; Wassim El-Hajj; Khaled Shaban,,,arabicnlp2019.txt
-2,2019,paper,Neural Models for Detecting Binary Semantic Textual Similarity for Algerian and MSA,Wafia Adouane; Jean-Philippe Bernardy; Simon Dobnik,,,arabicnlp2019.txt
-2,2019,paper,Constrained Sequence-to-sequence Semitic Root Extraction for Enriching Word Embeddings,Ahmed El-Kishky; Xingyu Fu; Aseel Addawood; Nahil Sobh; Clare Voss; Jiawei Han,,,arabicnlp2019.txt
-2,2019,paper,En-Ar Bilingual Word Embeddings without Word Alignment: Factors Effects,Taghreed Alqaisi; Simon O’Keefe,,,arabicnlp2019.txt
-2,2019,paper,Neural Arabic Question Answering,Hussein Mozannar; Elie Maamary; Karl El Hajal; Hazem Hajj,,,arabicnlp2019.txt
-2,2019,paper,Segmentation for Domain Adaptation in Arabic,Mohammed Attia; Ali Elkahky,,,arabicnlp2019.txt
-2,2019,paper,Assessing Arabic Weblog Credibility via Deep Co-learning,Chadi Helwe; Shady Elbassuoni; Ayman Al Zaatari; Wassim El-Hajj,,,arabicnlp2019.txt
-2,2019,paper,"Morphologically Annotated Corpora for Seven Arabic Dialects: Taizi, Sanaani, Najdi, Jordanian, Syrian, Iraqi and Moroccan",Faisal Alshargi; Shahd Dibas; Sakhar Alkhereyf; Reem Faraj; Basmah Abdulkareem; Sane Yagi; Ouafaa Kacha; Nizar Habash; Owen Rambow,,,arabicnlp2019.txt
-2,2019,paper,Construction and Annotation of the Jordan Comprehensive Contemporary Arabic Corpus (JCCA),Majdi Sawalha; Faisal Alshargi; Abdallah AlShdaifat; Sane Yagi; Mohammad A. Qudah,,,arabicnlp2019.txt
-2,2019,paper,Translating Between Morphologically Rich Languages: An Arabic-to-Turkish Machine Translation System,İlknur Durgar El-Kahlout; Emre Bektaş; Naime Şeyma Erdem; Hamza Kaya,,,arabicnlp2019.txt
-2,2019,paper,Improved Generalization of Arabic Text Classifiers,Alaa Khaddaj; Hazem Hajj; Wassim El-Hajj,,,arabicnlp2019.txt
-2,2019,paper,OSIAN: Open Source International Arabic News Corpus - Preparation and Integration into the CLARIN-infrastructure,Imad Zeroual; Dirk Goldhahn; Thomas Eckart; Abdelhak Lakhouaja,,,arabicnlp2019.txt
-2,2019,paper,Arabic Tweet-Act: Speech Act Recognition for Arabic Asynchronous Conversations,Bushra Algotiml; AbdelRahim Elmadany; Walid Magdy,,,arabicnlp2019.txt
-2,2019,paper,Mazajak: An Online Arabic Sentiment Analyser,Ibrahim Abu Farha; Walid Magdy,,,arabicnlp2019.txt
-2,2019,paper,The MADAR Shared Task on Arabic Fine-Grained Dialect Identification,Houda Bouamor; Sabit Hassan; Nizar Habash,,,arabicnlp2019.txt
-2,2019,paper,ZCU-NLP at MADAR 2019: Recognizing Arabic Dialects,Pavel Přibáň; Stephen Taylor,,,arabicnlp2019.txt
-2,2019,paper,Simple But Not Naïve: Fine-Grained Arabic Dialect Identification Using Only N-Grams,Sohaila Eltanbouly; May Bashendy; Tamer Elsayed,,,arabicnlp2019.txt
-2,2019,paper,LIUM-MIRACL Participation in the MADAR Arabic Dialect Identification Shared Task,Saméh Kchaou; Fethi Bougares; Lamia Hadrich Belguith,,,arabicnlp2019.txt
-2,2019,paper,Arabic Dialect Identification with Deep Learning and Hybrid Frequency Based Features,Youssef Fares; Zeyad El-Zanaty; Kareem Abdel-Salam; Muhammed Ezzeldin; Aliaa Mohamed; Karim El-Awaad; Marwan Torki,,,arabicnlp2019.txt
-2,2019,paper,MICHAEL: Mining Character-level Patterns for Arabic Dialect Identification (MADAR Challenge),Dhaou Ghoul; Gaël Lejeune,,,arabicnlp2019.txt
-2,2019,paper,Arabic Dialect Identification for Travel and Twitter Text,Pruthwik Mishra; Vandan Mujadia,,,arabicnlp2019.txt
-2,2019,paper,Mawdoo3 AI at MADAR Shared Task: Arabic Tweet Dialect Identification,Bashar Talafha; Wael Farhan; Ahmed Altakrouri; Hussein T. Al-Natsheh,,,arabicnlp2019.txt
-2,2019,paper,Mawdoo3 AI at MADAR Shared Task: Arabic Fine-Grained Dialect Identification with Ensemble Learning,Ahmad Ragab; Haitham Seelawi; Mostafa Samir; Abdelrahman Mattar; Hesham Al-Bataineh; Mohammad Zaghloul; Ahmad Mustafa; Bashar Talafha; Abed Alhakim Freihat; Hussein T. Al-Natsheh,,,arabicnlp2019.txt
-2,2019,paper,Hierarchical Deep Learning for Arabic Dialect Identification,Gael de Francony; Victor Guichard; Praveen Joshi; Haithem Afli; Abdessalam Bouchekif,,,arabicnlp2019.txt
-2,2019,paper,ArbDialectID at MADAR Shared Task 1: Language Modelling and Ensemble Learning for Fine Grained Arabic Dialect Identification,Kathrein Abu Kwaik; Motaz Saad,,,arabicnlp2019.txt
-2,2019,paper,The SMarT Classifier for Arabic Fine-Grained Dialect Identification,Karima Meftouh; Karima Abidi; Salima Harrat; Kamel Smaili,,,arabicnlp2019.txt
-2,2019,paper,JHU System Description for the MADAR Arabic Dialect Identification Shared Task,Tom Lippincott; Pamela Shapiro; Kevin Duh; Paul McNamee,,,arabicnlp2019.txt
-2,2019,paper,ST MADAR 2019 Shared Task: Arabic Fine-Grained Dialect Identification,Mourad Abbas; Mohamed Lichouri; Abed Alhakim Freihat,,,arabicnlp2019.txt
-2,2019,paper,A Character Level Convolutional BiLSTM for Arabic Dialect Identification,Mohamed Elaraby; Ahmed Zahran,,,arabicnlp2019.txt
-2,2019,paper,"No Army, No Navy: BERT Semi-Supervised Learning of Arabic Dialects",Chiyu Zhang; Muhammad Abdul-Mageed,,,arabicnlp2019.txt
-2,2019,paper,Team JUST at the MADAR Shared Task on Arabic Fine-Grained Dialect Identification,Bashar Talafha; Ali Fadel; Mahmoud Al-Ayyoub; Yaser Jararweh; Mohammad AL-Smadi; Patrick Juola,,,arabicnlp2019.txt
-2,2019,paper,QC-GO Submission for MADAR Shared Task: Arabic Fine-Grained Dialect Identification,Younes Samih; Hamdy Mubarak; Ahmed Abdelali; Mohammed Attia; Mohamed Eldesouki; Kareem Darwish,,,arabicnlp2019.txt
-2,2019,session,Organizers,,,,arabicnlp2019.txt
-2,2019,talk,Organizing committee,Wassim El-Hajj (organizer); Lamia Hadrich Belguith (organizer); Fethi Bougares (organizer); Walid Magdy (organizer); Imed Zitouni (organizer); Nadi Tomeh (organizer); Mahmoud El-Haj (organizer); Wajdi Zaghouani (organizer),Organizers,,arabicnlp2019.txt
-3,2024,paper,Wikidata as a Source of Demographic Information,Samir Abdaljalil; Hamdy Mubarak,,,arabicnlp2024.txt
-3,2024,paper,Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques,Mariam ALMutairi; Lulwah AlKulaib; Melike Aktas; Sara Alsalamah; Chang-Tien Lu,,,arabicnlp2024.txt
-3,2024,paper,AuRED: Enabling Arabic Rumor Verification using Evidence from Authorities over Twitter,Fatima Haouari; Tamer Elsayed; Reem Suwaileh,,,arabicnlp2024.txt
-3,2024,paper,Exploiting Dialect Identification in Automatic Dialectal Text Normalization,Bashar Alhafni; Sarah Al-Towaity; Ziyad Fawzy; Fatema Nassar; Fadhl Eryani; Houda Bouamor; Nizar Habash,,,arabicnlp2024.txt
-3,2024,paper,Strategies for Arabic Readability Modeling,Juan Liberato; Bashar Alhafni; Muhamed Khalil; Nizar Habash,,,arabicnlp2024.txt
-3,2024,paper,AREEj: Arabic Relation Extraction with Evidence,Osama Rakan Al Mraikhat; Hadi Hamoud; Fadi A. Zaraket,,,arabicnlp2024.txt
-3,2024,paper,Improving Language Models Trained on Translated Data with Continual Pre-Training and Dictionary Learning Analysis,Sabri Boughorbel; Md Rizwan Parvez; Majd Hawasly,,,arabicnlp2024.txt
-3,2024,paper,A Context-Contrastive Inference Approach To Partial Diacritization,Muhammad ElNokrashy; Badr AlKhamissi,,,arabicnlp2024.txt
-3,2024,paper,AraCLIP: Cross-Lingual Learning for Effective Arabic Image Retrieval,Muhammad Al-Barham; Imad Afyouni; Khalid Almubarak; Ashraf Elnagar; Ayad Turky; Ibrahim Hashem,,,arabicnlp2024.txt
-3,2024,paper,Large Language Models as Legal Translators of Arabic Legislation: Do ChatGPT and Gemini Care for Context and Terminology?,Khadija Ait ElFqih; Johanna Monti,,,arabicnlp2024.txt
-3,2024,paper,Towards Zero-Shot Text-To-Speech for Arabic Dialects,Khai Doan; Abdul Waheed; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
-3,2024,paper,Performance Analysis of Speech Encoders for Low-Resource SLU and ASR in Tunisian Dialect,Salima Mdhaffar; Haroun Elleuch; Fethi Bougares; Yannick Estève,,,arabicnlp2024.txt
-3,2024,paper,Arabic Automatic Story Generation with Large Language Models,Ahmed Oumar El-Shangiti; Fakhraddin Alwajih; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
-3,2024,paper,AlclaM: Arabic Dialect Language Model,Murtadha Ahmed; Saghir Alfasly; Bo Wen; Jamal Addeen; Mohammed Ahmed; Yunfeng Liu,,,arabicnlp2024.txt
-3,2024,paper,Data Augmentation for Speech-Based Diacritic Restoration,Sara Shatnawi; Sawsan Alqahtani; Shady Shehata; Hanan Aldarmaki,,,arabicnlp2024.txt
-3,2024,paper,Out-of-Domain Dependency Parsing for Dialects of Arabic: A Case Study,Noor Abo Mokh; Daniel Dakota; Sandra Kübler,,,arabicnlp2024.txt
-3,2024,paper,Investigating Linguistic Features for Arabic NLI,Yasmeen Bassas; Sandra Kübler,,,arabicnlp2024.txt
-3,2024,paper,John vs. Ahmed: Debate-Induced Bias in Multilingual LLMs,Anastasiia Demidova; Hanin Atwany; Nour Rabih; Sanad Sha’ban; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
-3,2024,paper,Qalam: A Multimodal LLM for Arabic Optical Character and Handwriting Recognition,Gagan Bhatia; El Moatez Billah Nagoudi; Fakhraddin Alwajih; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
-3,2024,paper,ArabLegalEval: A Multitask Benchmark for Assessing Arabic Legal Knowledge in Large Language Models,Faris Hijazi; Somayah AlHarbi; Abdulaziz AlHussein; Harethah Abu Shairah; Reem AlZahrani; Hebah AlShamlan; Omar Knio; George Turkiyyah,,,arabicnlp2024.txt
-3,2024,paper,CATT: Character-based Arabic Tashkeel Transformer,Faris Alasmary; Orjuwan Zaafarani; Ahmad Ghannam,,,arabicnlp2024.txt
-3,2024,paper,Picking Up Where the Linguist Left Off: Mapping Morphology to Phonology through Learning the Residuals,Salam Khalifa; Abdelrahim Qaddoumi; Ellen Broselow; Owen Rambow,,,arabicnlp2024.txt
-3,2024,paper,On the Utility of Pretraining Language Models on Synthetic Data,Alcides Alcoba Inciarte; Sang Yun Kwon; El Moatez Billah Nagoudi; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
-3,2024,paper,Benchmarking LLaMA-3 on Arabic Language Generation Tasks,Md Tawkat Islam Khondaker; Numaan Naeem; Fatimah Khan; AbdelRahim Elmadany; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
-3,2024,paper,From Nile Sands to Digital Hands: Machine Translation of Coptic Texts,Muhammed Saeed; Asim Mohamed; Mukhtar Mohamed; Shady Shehata; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
-3,2024,paper,Event-Arguments Extraction Corpus and Modeling using BERT for Arabic,Alaa Aljabari; Lina Duaibes; Mustafa Jarrar; Mohammed Khalilia,,,arabicnlp2024.txt
-3,2024,paper,Dallah: A Dialect-Aware Multimodal Large Language Model for Arabic,Fakhraddin Alwajih; Gagan Bhatia; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
-3,2024,paper,QAES: First Publicly-Available Trait-Specific Annotations for Automated Scoring of Arabic Essays,May Bashendy; Salam Albatarni; Sohaila Eltanbouly; Eman Zahran; Hamdo Elhuseyin; Tamer Elsayed; Walid Massoud; Houda Bouamor,,,arabicnlp2024.txt
-3,2024,paper,Functional Text Dimensions for Arabic Text Classification,Zeyd Ferhat; Abir Betka; Riyadh Barka; Zineddine Kahhoul; Selma Boutiba; Mohamed Tiar; Habiba Dahmani; Ahmed Abdelali,,,arabicnlp2024.txt
-3,2024,paper,ArabicNLU 2024: The First Arabic Natural Language Understanding Shared Task,Mohammed Khalilia; Sanad Malaysha; Reem Suwaileh; Mustafa Jarrar; Alaa Aljabari; Tamer Elsayed; Imed Zitouni,,,arabicnlp2024.txt
-3,2024,paper,Pirates at ArabicNLU2024: Enhancing Arabic Word Sense Disambiguation using Transformer-Based Approaches,Tasneem Wael; Eman Elrefai; Mohamed Makram; Sahar Selim; Ghada Khoriba,,,arabicnlp2024.txt
-3,2024,paper,Upaya at ArabicNLU Shared-Task: Arabic Lexical Disambiguation using Large Language Models,Pawan Rajpoot; Ashvini Jindal; Ankur Parikh,,,arabicnlp2024.txt
-3,2024,paper,rematchka at ArabicNLU2024: Evaluating Large Language Models for Arabic Word Sense and Location Sense Disambiguation,Reem Abdel-Salam,,,arabicnlp2024.txt
-3,2024,paper,AraFinNLP 2024: The First Arabic Financial NLP Shared Task,Sanad Malaysha; Mo El-Haj; Saad Ezzini; Mohammed Khalilia; Mustafa Jarrar; Sultan Almujaiwel; Ismail Berrada; Houda Bouamor,,,arabicnlp2024.txt
-3,2024,paper,SMASH at AraFinNLP2024: Benchmarking Arabic BERT Models on the Intent Detection,Youssef Al Hariri; Ibrahim Abu Farha,,,arabicnlp2024.txt
-3,2024,paper,Fired_from_NLP at AraFinNLP 2024: Dual-Phase-BERT - A Fine-Tuned Transformer-Based Model for Multi-Dialect Intent Detection in The Financial Domain for The Arabic Language,Md. Sajid Alam Chowdhury; Mostak Mahmud Chowdhury; Anik Mahmud Shanto; Hasan Murad; Udoy Das,,,arabicnlp2024.txt
-3,2024,paper,AlexuNLP24 at AraFinNLP2024: Multi-Dialect Arabic Intent Detection with Contrastive Learning in Banking Domain,Hossam Elkordi; Ahmed Sakr; Marwan Torki; Nagwa El-Makky,,,arabicnlp2024.txt
-3,2024,paper,SemanticCuetSync at AraFinNLP2024: Classification of Cross-Dialect Intent in the Banking Domain using Transformers,Ashraful Paran; Symom Shohan; Md. Hossain; Jawad Hossain; Shawly Ahsan; Mohammed Moshiul Hoque,,,arabicnlp2024.txt
-3,2024,paper,SENIT at AraFinNLP2024: trust your model or combine two,Abdelmomen Nasr; Moez Ben HajHmida,,,arabicnlp2024.txt
-3,2024,paper,BabelBot at AraFinNLP2024: Fine-tuning T5 for Multi-dialect Intent Detection with Synthetic Data and Model Ensembling,Murhaf Fares; Samia Touileb,,,arabicnlp2024.txt
-3,2024,paper,MA at AraFinNLP2024: BERT-based Ensemble for Cross-dialectal Arabic Intent Detection,Asmaa Ramadan; Manar Amr; Marwan Torki; Nagwa El-Makky,,,arabicnlp2024.txt
-3,2024,paper,BFCI at AraFinNLP2024: Support Vector Machines for Arabic Financial Text Classification,Nsrin Ashraf; Hamada Nayel; Mohammed Aldawsari; Hosahalli Shashirekha; Tarek Elshishtawy,,,arabicnlp2024.txt
-3,2024,paper,dzFinNlp at AraFinNLP: Improving Intent Detection in Financial Conversational Agents,Mohamed Lichouri; Khaled Lounnas; Amziane Zakaria,,,arabicnlp2024.txt
-3,2024,paper,ArAIEval Shared Task: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content,Maram Hasanain; Md. Arid Hasan; Fatema Ahmad; Reem Suwaileh; Md. Rafiul Biswas; Wajdi Zaghouani; Firoj Alam,,,arabicnlp2024.txt
-3,2024,paper,MemeMind at ArAIEval Shared Task: Generative Augmentation and Feature Fusion for Multimodal Propaganda Detection in Arabic Memes through Advanced Language and Vision Models,Uzair Shah; Md. Rafiul Biswas; Marco Agus; Mowafa Househ; Wajdi Zaghouani,,,arabicnlp2024.txt
-3,2024,paper,ASOS at ArAIEval Shared Task: Integrating Text and Image Embeddings for Multimodal Propaganda Detection in Arabic Memes,Yasser Alhabashi; Abdullah Alharbi; Samar Ahmad; Serry Sibaee; Omer Nacar; Lahouari Ghouti; Anis Koubaa,,,arabicnlp2024.txt
-3,2024,paper,Mela at ArAIEval Shared Task: Propagandistic Techniques Detection in Arabic with a Multilingual Approach,Md Abdur Razzaq Riyadh; Sara Nabhani,,,arabicnlp2024.txt
-3,2024,paper,"MODOS at ArAIEval Shared Task: Multimodal Propagandistic Memes Classification Using Weighted SAM, CLIP and ArabianGPT",Abdelhamid Haouhat; Hadda Cherroun; Slimane Bellaouar; Attia Nehar,,,arabicnlp2024.txt
-3,2024,paper,Nullpointer at ArAIEval Shared Task: Arabic Propagandist Technique Detection with Token-to-Word Mapping in Sequence Tagging,Abrar Abir; Kemal Oflazer,,,arabicnlp2024.txt
-3,2024,paper,MemeMind at ArAIEval Shared Task: Spotting Persuasive Spans in Arabic Text with Persuasion Techniques Identification,Md. Rafiul Biswas; Zubair Shah; Wajdi Zaghouani,,,arabicnlp2024.txt
-3,2024,paper,CLTL at ArAIEval Shared Task: Multimodal Propagandistic Memes Classification Using Transformer Models,Yeshan Wang; Ilia Markov,,,arabicnlp2024.txt
-3,2024,paper,CUET_sstm at ArAIEval Shared Task: Unimodal (Text) Propagandistic Technique Detection Using Transformer-Based Model,Momtazul Labib; Samia Rahman; Hasan Murad; Udoy Das,,,arabicnlp2024.txt
-3,2024,paper,"AlexUNLP-MZ at ArAIEval Shared Task: Contrastive Learning, LLM Features Extraction and Multi-Objective Optimization for Arabic Multi-Modal Meme Propaganda Detection",Mohamed Zaytoon; Nagwa El-Makky; Marwan Torki,,,arabicnlp2024.txt
-3,2024,paper,SemanticCuetSync at ArAIEval Shared Task: Detecting Propagandistic Spans with Persuasion Techniques Identification using Pre-trained Transformers,Symom Shohan; Md. Hossain; Ashraful Paran; Shawly Ahsan; Jawad Hossain; Mohammed Moshiul Hoque,,,arabicnlp2024.txt
-3,2024,paper,SussexAI at ArAIEval Shared Task: Mitigating Class Imbalance in Arabic Propaganda Detection,Mary Fouad; Julie Weeds,,,arabicnlp2024.txt
-3,2024,paper,The FIGNEWS Shared Task on News Media Narratives,Wajdi Zaghouani; Mustafa Jarrar; Nizar Habash; Houda Bouamor; Imed Zitouni; Mona Diab; Samhaa El-Beltagy; Muhammed AbuOdeh,,,arabicnlp2024.txt
-3,2024,paper,Narrative Navigators at FIGNEWS 2024 Shared Task: New Frontiers in Bias and Propaganda Annotation Techniques,Maryam AlEmadi; Jana ElMesselmani; Lyna Bermak; Goumana Abdullah; Esra’a Sharqawi; Anissa Jrad; Zied Zouabi; Wajdi Zaghouani,,,arabicnlp2024.txt
-3,2024,paper,DRAGON at FIGNEWS 2024 Shared Task: a Dedicated RAG for October 7th conflict News,Sadegh Jafari; Mohsen Mahmoodzadeh; Vanooshe Nazari; Razieh Bahmanyar; Kathryn Burrows,,,arabicnlp2024.txt
-3,2024,paper,LexiconLadies at FIGNEWS 2024 Shared Task: Identifying Keywords for Bias Annotation Guidelines of Facebook News Headlines on the Israel-Palestine 2023 War,Yousra El-Ghawi; Abeer Marzouk; Aya Khamis,,,arabicnlp2024.txt
-3,2024,paper,Uot1 at FIGNEWS 2024 Shared Task: Labeling News Bias,Abdusalam Nwesri; Mai Elbaabaa; Fatima Lashihar; Fatma Alalos,,,arabicnlp2024.txt
-3,2024,paper,NLPColab at FigNews 2024 Shared Task: Challenges in Bias and Propaganda Annotation for News Media,Sadaf Abdul Rauf; Huda Sarfraz; Saadia Nauman; Arooj Fatima; SadafZiafat SadafZiafat; Momina Ishfaq; Alishba Suboor; Hammad Afzal; Seemab Latif,,,arabicnlp2024.txt
-3,2024,paper,Bias Bluff Busters at FIGNEWS 2024 Shared Task: Developing Guidelines to Make Bias Conscious,Silvia Pareti; Jasmin Heierli; Serena Pareti; Tatiana Lando,,,arabicnlp2024.txt
-3,2024,paper,Ceasefire at FIGNEWS 2024 Shared Task: Automated Detection and Annotation of Media Bias Using Large Language Models,Noor Sadiah; Sara Al-Emadi; Sumaya Rahman,,,arabicnlp2024.txt
-3,2024,paper,Sahara Pioneers at FIGNEWS 2024 Shared Task: Data Annotation Guidelines for Propaganda Detection in News Items,Marwa Solla; Hassan Ebrahem; Alya Issa; Harmain Harmain; Abdusalam Nwesri,,,arabicnlp2024.txt
-3,2024,paper,BiasGanda at FIGNEWS 2024 Shared Task: A Quest to Uncover Biased Views in News Coverage,Al Manar Al Wardi; Blqees Al Busaidi; Malath Al-Sibani; Hiba Salim Muhammad Al-Siyabi; Najma Al Zidjaly,,,arabicnlp2024.txt
-3,2024,paper,The CyberEquity Lab at FIGNEWS 2024 Shared Task: Annotating a Corpus of Facebook Posts to Label Bias and Propaganda in Gaza-Israel War Coverage in Five Languages,Mohammed Helal; Radi Jarrar; Mohammed Alkhanafseh; Abdallah Karakra; Ruba Awadallah,,,arabicnlp2024.txt
-3,2024,paper,BSC-LANGTECH at FIGNEWS 2024 Shared Task: Exploring Semi-Automatic Bias Annotation using Frame Analysis,Valle Ruiz-Fernández; José Saiz; Aitor Gonzalez-Agirre,,,arabicnlp2024.txt
-3,2024,paper,GroningenAnnotatesGaza at the FIGNEWS 2024 Shared Task: Analyzing Bias in Conflict Narratives,Khalid Al Khatib; Sara Gemelli; Saskia J. Heisterborg; Pritha Majumdar; Gosse Minnema; Arianna Muti; Noa Visser Solissa,,,arabicnlp2024.txt
-3,2024,paper,Sina at FigNews 2024: Multilingual Datasets Annotated with Bias and Propaganda,Lina Duaibes; Areej Jaber; Mustafa Jarrar; Ahmad Qadi; Mais Qandeel,,,arabicnlp2024.txt
-3,2024,paper,SQUad at FIGNEWS 2024 Shared Task: Unmasking Bias in Social Media Through Data Analysis and Annotation,Asmahan Al-Mamari; Fatma Al-Farsi; Najma Zidjaly,,,arabicnlp2024.txt
-3,2024,paper,JusticeLeague at FIGNEWS 2024 Shared Task: Innovations in Bias Annotation,Amr Saleh; Huda Mohamed; Hager Sayed,,,arabicnlp2024.txt
-3,2024,paper,Eagles at FIGNEWS 2024 Shared Task: A Context-informed Prescriptive Approach to Bias Detection in Contentious News Narratives,Amanda Chan; Mai A.Baddar; Sofien Baazaoui,,,arabicnlp2024.txt
-3,2024,paper,The Guidelines Specialists at FIGNEWS 2024 Shared Task: An annotation guideline to Unravel Bias in News Media Narratives Using a Linguistic Approach,Ghizlane Bourahouat; Samar Amer,,,arabicnlp2024.txt
-3,2024,paper,KSAA-CAD Shared Task: Contemporary Arabic Dictionary for Reverse Dictionary and Word Sense Disambiguation,Waad Alshammari; Amal Almazrua; Asma Al Wazrah; Rawan Almatham; Muneera Alhoshan; Abdulrahman Alosaimy,,,arabicnlp2024.txt
-3,2024,paper,Cher at KSAA-CAD 2024: Compressing Words and Definitions into the Same Space for Arabic Reverse Dictionary,Pinzhen Chen; Zheng Zhao; Shun Shao,,,arabicnlp2024.txt
-3,2024,paper,MISSION at KSAA-CAD 2024: AraT5 with Arabic Reverse Dictionary,Thamer Alharbi,,,arabicnlp2024.txt
-3,2024,paper,ASOS at KSAA-CAD 2024: One Embedding is All You Need for Your Dictionary,Serry Sibaee; Abdullah Alharbi; Samar Ahmad; Omer Nacar; Anis Koubaa; Lahouari Ghouti,,,arabicnlp2024.txt
-3,2024,paper,Baleegh at KSAA-CAD 2024: Towards Enhancing Arabic Reverse Dictionaries,Mais Alheraki; Souham Meshoul,,,arabicnlp2024.txt
-3,2024,paper,NADI 2024: The Fifth Nuanced Arabic Dialect Identification Shared Task,Muhammad Abdul-Mageed; Amr Keleg; AbdelRahim Elmadany; Chiyu Zhang; Injy Hamed; Walid Magdy; Houda Bouamor; Nizar Habash,,,arabicnlp2024.txt
-3,2024,paper,Arabic Train at NADI 2024 shared task: LLMs’ Ability to Translate Arabic Dialects into Modern Standard Arabic,Anastasiia Demidova; Hanin Atwany; Nour Rabih; Sanad Sha’ban,,,arabicnlp2024.txt
-3,2024,paper,"AlexUNLP-STM at NADI 2024 shared task: Quantifying the Arabic Dialect Spectrum with Contrastive Learning, Weighted Sampling, and BERT-based Regression Ensemble",Abdelrahman Sakr; Marwan Torki; Nagwa El-Makky,,,arabicnlp2024.txt
-3,2024,paper,NLP_DI at NADI 2024 shared task: Multi-label Arabic Dialect Classifications with an Unsupervised Cross-Encoder,Vani Kanjirangat; Tanja Samardzic; Ljiljana Dolamic; Fabio Rinaldi,,,arabicnlp2024.txt
-3,2024,paper,ASOS at NADI 2024 shared task: Bridging Dialectness Estimation and MSA Machine Translation for Arabic Language Enhancement,Omer Nacar; Serry Sibaee; Abdullah Alharbi; Lahouari Ghouti; Anis Koubaa,,,arabicnlp2024.txt
-3,2024,paper,dzNLP at NADI 2024 Shared Task: Multi-Classifier Ensemble with Weighted Voting and TF-IDF Features,Mohamed Lichouri; Khaled Lounnas; Zahaf Nadjib; Rabiai Ayoub,,,arabicnlp2024.txt
-3,2024,paper,ELYADATA at NADI 2024 shared task: Arabic Dialect Identification with Similarity-Induced Mono-to-Multi Label Transformation,Amira Karoui; Farah Gharbi; Rami Kammoun; Imen Laouirine; Fethi Bougares,,,arabicnlp2024.txt
-3,2024,paper,Alson at NADI 2024 shared task: Alson - A fine-tuned model for Arabic Dialect Translation,Manan AlMusallam; Samar Ahmad,,,arabicnlp2024.txt
-3,2024,paper,CUFE at NADI 2024 shared task: Fine-Tuning Llama-3 To Translate From Arabic Dialects To Modern Standard Arabic,Michael Ibrahim,,,arabicnlp2024.txt
-3,2024,paper,StanceEval 2024: The First Arabic Stance Detection Shared Task,Nora Alturayeif; Hamzah Luqman; Zaid Alyafeai; Asma Yamani,,,arabicnlp2024.txt
-3,2024,paper,Team_Zero at StanceEval2024: Frozen PLMs for Arabic Stance Detection,Omar Galal; Abdelrahman Kaseb,,,arabicnlp2024.txt
-3,2024,paper,"ANLP RG at StanceEval2024: Comparative Evaluation of Stance, Sentiment and Sarcasm Detection",Mezghani Amal; Rahma Boujelbane; Mariem Ellouze,,,arabicnlp2024.txt
-3,2024,paper,dzStance at StanceEval2024: Arabic Stance Detection based on Sentence Transformers,Mohamed Lichouri; Khaled Lounnas; Ouaras Rafik; Mohamed ABi; Anis Guechtouli,,,arabicnlp2024.txt
-3,2024,paper,SMASH at StanceEval 2024: Prompt Engineering LLMs for Arabic Stance Detection,Youssef Al Hariri; Ibrahim Abu Farha,,,arabicnlp2024.txt
-3,2024,paper,CUFE at StanceEval2024: Arabic Stance Detection with Fine-Tuned Llama-3 Model,Michael Ibrahim,,,arabicnlp2024.txt
-3,2024,paper,StanceCrafters at StanceEval2024: Multi-task Stance Detection using BERT Ensemble with Attention Based Aggregation,Ahmed Hasanaath; Aisha Alansari,,,arabicnlp2024.txt
-3,2024,paper,MGKM at StanceEval2024 Fine-Tuning Large Language Models for Arabic Stance Detection,Mamoun Alghaslan; Khaled Almutairy,,,arabicnlp2024.txt
-3,2024,paper,AlexUNLP-BH at StanceEval2024: Multiple Contrastive Losses Ensemble Strategy with Multi-Task Learning For Stance Detection in Arabic,Mohamed Badran; Mo’men Hamdy; Marwan Torki; Nagwa El-Makky,,,arabicnlp2024.txt
-3,2024,paper,Rasid at StanceEval: Fine-tuning MARBERT for Arabic Stance Detection,Nouf AlShenaifi; Nourah Alangari; Hadeel Al-Negheimish,,,arabicnlp2024.txt
-3,2024,paper,ISHFMG_TUN at StanceEval: Ensemble Method for Arabic Stance Evaluation System,Ammar Mars; Mustapha Jaballah; Dhaou Ghoul,,,arabicnlp2024.txt
-3,2024,paper,PICT at StanceEval2024: Stance Detection in Arabic using Ensemble of Large Language Models,Ishaan Shukla; Ankit Vaidya; Geetanjali Kale,,,arabicnlp2024.txt
-3,2024,paper,TAO at StanceEval2024 Shared Task: Arabic Stance Detection using AraBERT,Anas Melhem; Osama Hamed; Thaer Sammar,,,arabicnlp2024.txt
-3,2024,paper,WojoodNER 2024: The Second Arabic Named Entity Recognition Shared Task,Mustafa Jarrar; Nagham Hamad; Mohammed Khalilia; Bashar Talafha; AbdelRahim Elmadany; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
-3,2024,paper,muNERa at WojoodNER 2024: Multi-tasking NER Approach,Nouf Alotaibi; Haneen Alhomoud; Hanan Murayshid; Waad Alshammari; Nouf Alshalawi; Sakhar Alkhereyf,,,arabicnlp2024.txt
-3,2024,paper,Addax at WojoodNER 2024: Attention-Based Dual-Channel Neural Network for Arabic Named Entity Recognition,Issam Yahia; Houdaifa Atou; Ismail Berrada,,,arabicnlp2024.txt
-3,2024,paper,DRU at WojoodNER 2024: A Multi-level Method Approach,Hadi Hamoud; Chadi Abou Chakra; Nancy Hamdan; Osama Rakan Al Mraikhat; Doha Albared; Fadi A. Zaraket,,,arabicnlp2024.txt
-3,2024,paper,Bangor University at WojoodNER 2024: Advancing Arabic Named Entity Recognition with CAMeLBERT-Mix,Norah Alshammari,,,arabicnlp2024.txt
-3,2024,paper,DRU at WojoodNER 2024: ICL LLM for Arabic NER,Nancy Hamdan; Hadi Hamoud; Chadi Abou Chakra; Osama Rakan Al Mraikhat; Doha Albared; Fadi A. Zaraket,,,arabicnlp2024.txt
-3,2024,paper,mucAI at WojoodNER 2024: Arabic Named Entity Recognition with Nearest Neighbor Search,Ahmed Abdou; Tasneem Mahmoud,,,arabicnlp2024.txt
-3,2024,session,Organizers,,,,arabicnlp2024.txt
-3,2024,talk,Organizing committee,Nizar Habash (organizer); Houda Bouamor (organizer); Ramy Eskander (organizer); Nadi Tomeh (organizer); Ibrahim Abu Farha (organizer); Ahmed Abdelali (organizer); Samia Touileb (organizer); Injy Hamed (organizer); Yaser Onaizan (organizer); Bashar Alhafni (organizer); Wissam Antoun (organizer); Salam Khalifa (organizer); Hatem Haddad (organizer); Imed Zitouni (organizer); Badr AlKhamissi (organizer); Rawan Almatham (organizer); Khalil Mrini (organizer),Organizers,,arabicnlp2024.txt
+1,2014,paper,Using Twitter to Collect a Multi-Dialectal Corpus of Arabic,Hamdy Mubarak; Kareem Darwish,,,arabicnlp2014.txt
+1,2014,paper,"The International Corpus of Arabic: Compilation, Analysis and Evaluation",Sameh Alansary; Magdy Nagi,,,arabicnlp2014.txt
+1,2014,paper,Building a Corpus for Palestinian Arabic: a Preliminary Study,Mustafa Jarrar; Nizar Habash; Diyam Akra; Nasser Zalmout,,,arabicnlp2014.txt
+1,2014,paper,"Annotating corpus data for a quantitative, constructional analysis of motion verbs in Modern Standard Arabic",Dana Abdulrahim,,,arabicnlp2014.txt
+1,2014,paper,The First QALB Shared Task on Automatic Text Correction for Arabic,Behrang Mohit; Alla Rozovskaya; Nizar Habash; Wajdi Zaghouani; Ossama Obeid,,,arabicnlp2014.txt
+1,2014,paper,A Framework for the Classification and Annotation of Multiword Expressions in Dialectal Arabic,Abdelati Hawwari; Mohammed Attia; Mona Diab,,,arabicnlp2014.txt
+1,2014,paper,Al-Bayan: An Arabic Question Answering System for the Holy Quran,Heba Abdelnasser; Maha Ragab; Reham Mohamed; Alaa Mohamed; Bassant Farouk; Nagwa El-Makky; Marwan Torki,,,arabicnlp2014.txt
+1,2014,paper,Automatic Arabic diacritics restoration based on deep nets,Ahmad Al Sallab; Mohsen Rashwan; Hazem M. Raafat; Ahmed Rafea,,,arabicnlp2014.txt
+1,2014,paper,Combining strategies for tagging and parsing Arabic,Maytham Alabbas; Allan Ramsay,,,arabicnlp2014.txt
+1,2014,paper,Named Entity Recognition System for Dialectal Arabic,Ayah Zirikly; Mona Diab,,,arabicnlp2014.txt
+1,2014,paper,Semantic Query Expansion for Arabic Information Retrieval,Ashraf Mahgoub; Mohsen Rashwan; Hazem M. Raafat; Mohamed Zahran; Magda Fayek,,,arabicnlp2014.txt
+1,2014,paper,Transliteration of Arabizi into Arabic Orthography: Developing a Parallel Annotated Arabizi-Arabic Script SMS/Chat Corpus,Ann Bies; Zhiyi Song; Mohamed Maamouri; Stephen Grimes; Haejoong Lee; Jonathan Wright; Stephanie Strassel; Nizar Habash; Ramy Eskander; Owen Rambow,,,arabicnlp2014.txt
+1,2014,paper,Tunisian dialect Wordnet creation and enrichment using web resources and other Wordnets,Rihab Bouchlaghem; Aymen Elkhlifi; Rim Faiz,,,arabicnlp2014.txt
+1,2014,paper,A Pipeline Approach to Supervised Error Correction for the QALB-2014 Shared Task,Nadi Tomeh; Nizar Habash; Ramy Eskander; Joseph Le Roux,,,arabicnlp2014.txt
+1,2014,paper,Arabic Spelling Correction using Supervised Learning,Youssef Hassan; Mohamed Aly; Amir Atiya,,,arabicnlp2014.txt
+1,2014,paper,Autocorrection of arabic common errors for large text corpus,Taha Zerrouki; Khaled Alhawiti; Amar Balla,,,arabicnlp2014.txt
+1,2014,paper,Automatic Correction of Arabic Text: a Cascaded Approach,Hamdy Mubarak; Kareem Darwish,,,arabicnlp2014.txt
+1,2014,paper,CMUQ@QALB-2014: An SMT-based System for Automatic Arabic Error Correction,Serena Jeblee; Houda Bouamor; Wajdi Zaghouani; Kemal Oflazer,,,arabicnlp2014.txt
+1,2014,paper,Fast and Robust Arabic Error Correction System,Michael Ibrahim; Moheb Ragheb,,,arabicnlp2014.txt
+1,2014,paper,GWU-HASP: Hybrid Arabic Spelling and Punctuation Corrector,Mohammed Attia; Mohamed Al-Badrashiny; Mona Diab,,,arabicnlp2014.txt
+1,2014,paper,TECHLIMED system description for the Shared Task on Automatic Arabic Error Correction,Djamel Mostefa; Omar Asbayou; Ramzi Abbes,,,arabicnlp2014.txt
+1,2014,paper,The Columbia System in the QALB-2014 Shared Task on Arabic Error Correction,Alla Rozovskaya; Nizar Habash; Ramy Eskander; Noura Farra; Wael Salloum,,,arabicnlp2014.txt
+1,2014,paper,A Large Scale Arabic Sentiment Lexicon for Arabic Opinion Mining,Gilbert Badaro; Ramy Baly; Hazem Hajj; Nizar Habash; Wassim El-Hajj,,,arabicnlp2014.txt
+1,2014,paper,Evaluating Distant Supervision for Subjectivity and Sentiment Analysis on Arabic Twitter Feeds,Eshrag Refaee; Verena Rieser,,,arabicnlp2014.txt
+1,2014,paper,Arabic Native Language Identification,Shervin Malmasi; Mark Dras,,,arabicnlp2014.txt
+1,2014,paper,AIDArabic A Named-Entity Disambiguation Framework for Arabic Text,Mohamed Amir Yosef; Marc Spaniol; Gerhard Weikum,,,arabicnlp2014.txt
+1,2014,paper,Domain and Dialect Adaptation for Machine Translation into Egyptian Arabic,Serena Jeblee; Weston Feely; Houda Bouamor; Alon Lavie; Nizar Habash; Kemal Oflazer,,,arabicnlp2014.txt
+1,2014,paper,Unsupervised Word Segmentation Improves Dialectal Arabic to English Machine Translation,Kamla Al-Mannai; Hassan Sajjad; Alaa Khader; Fahad Al Obaidli; Preslav Nakov; Stephan Vogel,,,arabicnlp2014.txt
+1,2014,paper,Arabizi Detection and Conversion to Arabic,Kareem Darwish,,,arabicnlp2014.txt
+1,2014,session,Organizers,,,,arabicnlp2014.txt
+1,2014,talk,Organizing committee,Nizar Habash (organizer); Stephan Vogel (organizer),Organizers,,arabicnlp2014.txt
+2,2015,paper,Classifying Arab Names Geographically,Hamdy Mubarak; Kareem Darwish,,,arabicnlp2015.txt
+2,2015,paper,Deep Learning Models for Sentiment Analysis in Arabic,Ahmad Al Sallab; Hazem Hajj; Gilbert Badaro; Ramy Baly; Wassim El-Hajj; Khaled Shaban,,,arabicnlp2015.txt
+2,2015,paper,A Light Lexicon-based Mobile Application for Sentiment Mining of Arabic Tweets,Gilbert Badaro; Ramy Baly; Rana Akel; Linda Fayad; Jeffrey Khairallah; Hazem Hajj; Khaled Shaban; Wassim El-Hajj,,,arabicnlp2015.txt
+2,2015,paper,The Second QALB Shared Task on Automatic Text Correction for Arabic,Alla Rozovskaya; Houda Bouamor; Nizar Habash; Wajdi Zaghouani; Ossama Obeid; Behrang Mohit,,,arabicnlp2015.txt
+2,2015,paper,Natural Language Processing for Dialectical Arabic: A Survey,Abdulhadi Shoufan; Sumaya Alameri,,,arabicnlp2015.txt
+2,2015,paper,DIWAN: A Dialectal Word Annotation Tool for Arabic,Faisal Alshargi; Owen Rambow,,,arabicnlp2015.txt
+2,2015,paper,POS-tagging of Tunisian Dialect Using Standard Arabic Resources and Tools,Ahmed Hamdi; Alexis Nasr; Nizar Habash; Núria Gala,,,arabicnlp2015.txt
+2,2015,paper,A Conventional Orthography for Algerian Arabic,Houda Saadane; Nizar Habash,,,arabicnlp2015.txt
+2,2015,paper,A Pilot Study on Arabic Multi-Genre Corpus Diacritization,Houda Bouamor; Wajdi Zaghouani; Mona Diab; Ossama Obeid; Kemal Oflazer; Mahmoud Ghoneim; Abdelati Hawwari,,,arabicnlp2015.txt
+2,2015,paper,Annotating Targets of Opinions in Arabic using Crowdsourcing,Noura Farra; Kathy McKeown; Nizar Habash,,,arabicnlp2015.txt
+2,2015,paper,Best Practices for Crowdsourcing Dialectal Arabic Speech Transcription,Samantha Wray; Hamdy Mubarak; Ahmed Ali,,,arabicnlp2015.txt
+2,2015,paper,Joint Arabic Segmentation and Part-Of-Speech Tagging,Shabib AlGahtani; John McNaught,,,arabicnlp2015.txt
+2,2015,paper,Multi-Reference Evaluation for Dialectal Speech Recognition System: A Study for Egyptian ASR,Ahmed Ali; Walid Magdy; Steve Renals,,,arabicnlp2015.txt
+2,2015,paper,Arib@QALB-2015 Shared Task: A Hybrid Cascade Model for Arabic Spelling Error Detection and Correction,Nouf AlShenaifi; Rehab AlNefie; Maha Al-Yahya; Hend Al-Khalifa,,,arabicnlp2015.txt
+2,2015,paper,CUFE@QALB-2015 Shared Task: Arabic Error Correction System,Michael Nawar,,,arabicnlp2015.txt
+2,2015,paper,GWU-HASP-2015@QALB-2015 Shared Task: Priming Spelling Candidates with Probability,Mohammed Attia; Mohamed Al-Badrashiny; Mona Diab,,,arabicnlp2015.txt
+2,2015,paper,QCMUQ@QALB-2015 Shared Task: Combining Character level MT and Error-tolerant Finite-State Recognition for Arabic Spelling Correction,Houda Bouamor; Hassan Sajjad; Nadir Durrani; Kemal Oflazer,,,arabicnlp2015.txt
+2,2015,paper,QCRI@QALB-2015 Shared Task: Correction of Arabic Text for Native and Non-Native Speakers’ Errors,Hamdy Mubarak; Kareem Darwish; Ahmed Abdelali,,,arabicnlp2015.txt
+2,2015,paper,SAHSOH@QALB-2015 Shared Task: A Rule-Based Correction Method of Common Arabic Native and Non-Native Speakers’ Errors,Wajdi Zaghouani; Taha Zerrouki; Amar Balla,,,arabicnlp2015.txt
+2,2015,paper,TECHLIMED@QALB-Shared Task 2015: a hybrid Arabic Error Correction System,Djamel Mostefa; Jaber Abualasal; Omar Asbayou; Mahmoud Gzawi; Ramzi Abbes,,,arabicnlp2015.txt
+2,2015,paper,UMMU@QALB-2015 Shared Task: Character and Word level SMT pipeline for Automatic Error Correction of Arabic Text,Fethi Bougares; Houda Bouamor,,,arabicnlp2015.txt
+2,2015,paper,Robust Part-of-speech Tagging of Arabic Text,Hanan Aldarmaki; Mona Diab,,,arabicnlp2015.txt
+2,2015,paper,Answer Selection in Arabic Community Question Answering: A Feature-Rich Approach,Yonatan Belinkov; Alberto Barrón-Cedeño; Hamdy Mubarak,,,arabicnlp2015.txt
+2,2015,paper,EDRAK: Entity-Centric Data Resource for Arabic Knowledge,Mohamed H. Gad-Elrab; Mohamed Amir Yosef; Gerhard Weikum,,,arabicnlp2015.txt
+2,2015,session,Organizers,,,,arabicnlp2015.txt
+2,2015,talk,Organizing committee,Nizar Habash (organizer); Stephan Vogel (organizer); Kareem Darwish (organizer),Organizers,,arabicnlp2015.txt
+3,2019,paper,Incremental Domain Adaptation for Neural Machine Translation in Low-Resource Settings,Marimuthu Kalimuthu; Michael Barz; Daniel Sonntag,,,arabicnlp2019.txt
+3,2019,paper,Morphology-aware Word-Segmentation in Dialectal Arabic Adaptation of Neural Machine Translation,Ahmed Tawfik; Mahitab Emam; Khaled Essam; Robert Nabil; Hany Hassan,,,arabicnlp2019.txt
+3,2019,paper,POS Tagging for Improving Code-Switching Identification in Arabic,Mohammed Attia; Younes Samih; Ali Elkahky; Hamdy Mubarak; Ahmed Abdelali; Kareem Darwish,,,arabicnlp2019.txt
+3,2019,paper,Syntax-Ignorant N-gram Embeddings for Sentiment Analysis of Arabic Dialects,Hala Mulki; Hatem Haddad; Mourad Gridach; Ismail Babaoğlu,,,arabicnlp2019.txt
+3,2019,paper,ArbEngVec : Arabic-English Cross-Lingual Word Embedding Model,Raki Lachraf; El Moatez Billah Nagoudi; Youcef Ayachi; Ahmed Abdelali; Didier Schwab,,,arabicnlp2019.txt
+3,2019,paper,Homograph Disambiguation through Selective Diacritic Restoration,Sawsan Alqahtani; Hanan Aldarmaki; Mona Diab,,,arabicnlp2019.txt
+3,2019,paper,Arabic Named Entity Recognition: What Works and What’s Next,Liyuan Liu; Jingbo Shang; Jiawei Han,,,arabicnlp2019.txt
+3,2019,paper,hULMonA: The Universal Language Model in Arabic,Obeida ElJundi; Wissam Antoun; Nour El Droubi; Hazem Hajj; Wassim El-Hajj; Khaled Shaban,,,arabicnlp2019.txt
+3,2019,paper,Neural Models for Detecting Binary Semantic Textual Similarity for Algerian and MSA,Wafia Adouane; Jean-Philippe Bernardy; Simon Dobnik,,,arabicnlp2019.txt
+3,2019,paper,Constrained Sequence-to-sequence Semitic Root Extraction for Enriching Word Embeddings,Ahmed El-Kishky; Xingyu Fu; Aseel Addawood; Nahil Sobh; Clare Voss; Jiawei Han,,,arabicnlp2019.txt
+3,2019,paper,En-Ar Bilingual Word Embeddings without Word Alignment: Factors Effects,Taghreed Alqaisi; Simon O’Keefe,,,arabicnlp2019.txt
+3,2019,paper,Neural Arabic Question Answering,Hussein Mozannar; Elie Maamary; Karl El Hajal; Hazem Hajj,,,arabicnlp2019.txt
+3,2019,paper,Segmentation for Domain Adaptation in Arabic,Mohammed Attia; Ali Elkahky,,,arabicnlp2019.txt
+3,2019,paper,Assessing Arabic Weblog Credibility via Deep Co-learning,Chadi Helwe; Shady Elbassuoni; Ayman Al Zaatari; Wassim El-Hajj,,,arabicnlp2019.txt
+3,2019,paper,"Morphologically Annotated Corpora for Seven Arabic Dialects: Taizi, Sanaani, Najdi, Jordanian, Syrian, Iraqi and Moroccan",Faisal Alshargi; Shahd Dibas; Sakhar Alkhereyf; Reem Faraj; Basmah Abdulkareem; Sane Yagi; Ouafaa Kacha; Nizar Habash; Owen Rambow,,,arabicnlp2019.txt
+3,2019,paper,Construction and Annotation of the Jordan Comprehensive Contemporary Arabic Corpus (JCCA),Majdi Sawalha; Faisal Alshargi; Abdallah AlShdaifat; Sane Yagi; Mohammad A. Qudah,,,arabicnlp2019.txt
+3,2019,paper,Translating Between Morphologically Rich Languages: An Arabic-to-Turkish Machine Translation System,İlknur Durgar El-Kahlout; Emre Bektaş; Naime Şeyma Erdem; Hamza Kaya,,,arabicnlp2019.txt
+3,2019,paper,Improved Generalization of Arabic Text Classifiers,Alaa Khaddaj; Hazem Hajj; Wassim El-Hajj,,,arabicnlp2019.txt
+3,2019,paper,OSIAN: Open Source International Arabic News Corpus - Preparation and Integration into the CLARIN-infrastructure,Imad Zeroual; Dirk Goldhahn; Thomas Eckart; Abdelhak Lakhouaja,,,arabicnlp2019.txt
+3,2019,paper,Arabic Tweet-Act: Speech Act Recognition for Arabic Asynchronous Conversations,Bushra Algotiml; AbdelRahim Elmadany; Walid Magdy,,,arabicnlp2019.txt
+3,2019,paper,Mazajak: An Online Arabic Sentiment Analyser,Ibrahim Abu Farha; Walid Magdy,,,arabicnlp2019.txt
+3,2019,paper,The MADAR Shared Task on Arabic Fine-Grained Dialect Identification,Houda Bouamor; Sabit Hassan; Nizar Habash,,,arabicnlp2019.txt
+3,2019,paper,ZCU-NLP at MADAR 2019: Recognizing Arabic Dialects,Pavel Přibáň; Stephen Taylor,,,arabicnlp2019.txt
+3,2019,paper,Simple But Not Naïve: Fine-Grained Arabic Dialect Identification Using Only N-Grams,Sohaila Eltanbouly; May Bashendy; Tamer Elsayed,,,arabicnlp2019.txt
+3,2019,paper,LIUM-MIRACL Participation in the MADAR Arabic Dialect Identification Shared Task,Sameh Kchaou; Fethi Bougares; Lamia Hadrich-Belguith,,,arabicnlp2019.txt
+3,2019,paper,Arabic Dialect Identification with Deep Learning and Hybrid Frequency Based Features,Youssef Fares; Zeyad El-Zanaty; Kareem Abdel-Salam; Muhammed Ezzeldin; Aliaa Mohamed; Karim El-Awaad; Marwan Torki,,,arabicnlp2019.txt
+3,2019,paper,MICHAEL: Mining Character-level Patterns for Arabic Dialect Identification (MADAR Challenge),Dhaou Ghoul; Gaël Lejeune,,,arabicnlp2019.txt
+3,2019,paper,Arabic Dialect Identification for Travel and Twitter Text,Pruthwik Mishra; Vandan Mujadia,,,arabicnlp2019.txt
+3,2019,paper,Mawdoo3 AI at MADAR Shared Task: Arabic Tweet Dialect Identification,Bashar Talafha; Wael Farhan; Ahmed Altakrouri; Hussein T. Al-Natsheh,,,arabicnlp2019.txt
+3,2019,paper,Mawdoo3 AI at MADAR Shared Task: Arabic Fine-Grained Dialect Identification with Ensemble Learning,Ahmad Ragab; Haitham Seelawi; Mostafa Samir; Abdelrahman Mattar; Hesham Al-Bataineh; Mohammad Zaghloul; Ahmad Mustafa; Bashar Talafha; Abed Alhakim Freihat; Hussein T. Al-Natsheh,,,arabicnlp2019.txt
+3,2019,paper,Hierarchical Deep Learning for Arabic Dialect Identification,Gael de Francony; Victor Guichard; Praveen Joshi; Haithem Afli; Abdessalam Bouchekif,,,arabicnlp2019.txt
+3,2019,paper,ArbDialectID at MADAR Shared Task 1: Language Modelling and Ensemble Learning for Fine Grained Arabic Dialect Identification,Kathrein Abu Kwaik; Motaz Saad,,,arabicnlp2019.txt
+3,2019,paper,The SMarT Classifier for Arabic Fine-Grained Dialect Identification,Karima Meftouh; Karima Abidi; Salima Harrat; Kamel Smaili,,,arabicnlp2019.txt
+3,2019,paper,JHU System Description for the MADAR Arabic Dialect Identification Shared Task,Tom Lippincott; Pamela Shapiro; Kevin Duh; Paul McNamee,,,arabicnlp2019.txt
+3,2019,paper,ST MADAR 2019 Shared Task: Arabic Fine-Grained Dialect Identification,Mourad Abbas; Mohamed Lichouri; Abed Alhakim Freihat,,,arabicnlp2019.txt
+3,2019,paper,A Character Level Convolutional BiLSTM for Arabic Dialect Identification,Mohamed Elaraby; Ahmed Zahran,,,arabicnlp2019.txt
+3,2019,paper,"No Army, No Navy: BERT Semi-Supervised Learning of Arabic Dialects",Chiyu Zhang; Muhammad Abdul-Mageed,,,arabicnlp2019.txt
+3,2019,paper,Team JUST at the MADAR Shared Task on Arabic Fine-Grained Dialect Identification,Bashar Talafha; Ali Fadel; Mahmoud Al-Ayyoub; Yaser Jararweh; Mohammad AL-Smadi; Patrick Juola,,,arabicnlp2019.txt
+3,2019,paper,QC-GO Submission for MADAR Shared Task: Arabic Fine-Grained Dialect Identification,Younes Samih; Hamdy Mubarak; Ahmed Abdelali; Mohammed Attia; Mohamed Eldesouki; Kareem Darwish,,,arabicnlp2019.txt
+3,2019,session,Organizers,,,,arabicnlp2019.txt
+3,2019,talk,Organizing committee,Wassim El-Hajj (organizer); Lamia Hadrich-Belguith (organizer); Fethi Bougares (organizer); Walid Magdy (organizer); Imed Zitouni (organizer); Nadi Tomeh (organizer); Mahmoud El-Haj (organizer); Wajdi Zaghouani (organizer),Organizers,,arabicnlp2019.txt
+4,2022,paper,CAraNER: The COVID-19 Arabic Named Entity Corpus,Abdulmohsen Al-Thubaity; Sakhar Alkhereyf; Wejdan Alzahrani; Alia Bahanshal,,,arabicnlp2022.txt
+4,2022,paper,Joint Coreference Resolution for Zeros and non-Zeros in Arabic,Abdulrahman Aloraini; Sameer Pradhan; Massimo Poesio,,,arabicnlp2022.txt
+4,2022,paper,SAIDS: A Novel Approach for Sentiment Analysis Informed of Dialect and Sarcasm,Abdelrahman Kaseb; Mona Farouk,,,arabicnlp2022.txt
+4,2022,paper,AraBART: a Pretrained Arabic Sequence-to-Sequence Model for Abstractive Summarization,Moussa Kamal Eddine; Nadi Tomeh; Nizar Habash; Joseph Le Roux; Michalis Vazirgiannis,,,arabicnlp2022.txt
+4,2022,paper,Towards Arabic Sentence Simplification via Classification and Generative Approaches,Nouran Khallaf; Serge Sharoff; Rasha Soliman,,,arabicnlp2022.txt
+4,2022,paper,Generating Classical Arabic Poetry using Pre-trained Models,Maryam ElOraby; Mohamed Abdelgaber; Nehal Elkaref; Mervat Abu-Elkheir,,,arabicnlp2022.txt
+4,2022,paper,A Benchmark Study of Contrastive Learning for Arabic Social Meaning,Md Tawkat Islam Khondaker; El Moatez Billah Nagoudi; AbdelRahim Elmadany; Muhammad Abdul-Mageed; Laks V.S. Lakshmanan,,,arabicnlp2022.txt
+4,2022,paper,Adversarial Text-to-Speech for low-resource languages,Ashraf Elneima; Mikołaj Bińkowski,,,arabicnlp2022.txt
+4,2022,paper,NADI 2022: The Third Nuanced Arabic Dialect Identification Shared Task,Muhammad Abdul-Mageed; Chiyu Zhang; AbdelRahim Elmadany; Houda Bouamor; Nizar Habash,,,arabicnlp2022.txt
+4,2022,paper,The Shared Task on Gender Rewriting,Bashar Alhafni; Nizar Habash; Houda Bouamor; Ossama Obeid; Sultan Alrowili; Daliyah Alzeer; Khawlah M. Alshanqiti; Ahmed ElBakry; Muhammad ElNokrashy; Mohamed Gabr; Abderrahmane Issam; Abdelrahim Qaddoumi; K Vijay-Shanker; Mahmoud Zyate,,,arabicnlp2022.txt
+4,2022,paper,Overview of the WANLP 2022 Shared Task on Propaganda Detection in Arabic,Firoj Alam; Hamdy Mubarak; Wajdi Zaghouani; Giovanni Da San Martino; Preslav Nakov,,,arabicnlp2022.txt
+4,2022,paper,ArzEn-ST: A Three-way Speech Translation Corpus for Code-Switched Egyptian Arabic-English,Injy Hamed; Nizar Habash; Slim Abdennadher; Ngoc Thang Vu,,,arabicnlp2022.txt
+4,2022,paper,Maknuune: A Large Open Palestinian Arabic Lexicon,Shahd Dibas; Christian Khairallah; Nizar Habash; Omar Fayez Sadi; Tariq Sairafy; Karmel Sarabta; Abrar Ardah,,,arabicnlp2022.txt
+4,2022,paper,Developing a Tag-Set and Extracting the Morphological Lexicons to Build a Morphological Analyzer for Egyptian Arabic,Amany Fashwan; Sameh Alansary,,,arabicnlp2022.txt
+4,2022,paper,A Weak Supervised Transfer Learning Approach for Sentiment Analysis to the Kuwaiti Dialect,Fatemah Husain; Hana Al-Ostad; Halima Omar,,,arabicnlp2022.txt
+4,2022,paper,Mawqif: A Multi-label Arabic Dataset for Target-specific Stance Detection,Nora Saleh Alturayeif; Hamzah Luqman; Moataz Aly Kamaleldin Ahmed,,,arabicnlp2022.txt
+4,2022,paper,Assessing the Linguistic Knowledge in Arabic Pre-trained Language Models Using Minimal Pairs,Wafa Abdullah Alrajhi; Hend Al-Khalifa; Abdulmalik AlSalman,,,arabicnlp2022.txt
+4,2022,paper,Identifying Code-switching in Arabizi,Safaa Shehadi; Shuly Wintner,,,arabicnlp2022.txt
+4,2022,paper,Authorship Verification for Arabic Short Texts Using Arabic Knowledge-Base Model (AraKB),Fatimah Alqahtani; Helen Yannakoudakis,,,arabicnlp2022.txt
+4,2022,paper,A Semi-supervised Approach for a Better Translation of Sentiment in Dialectical Arabic UGT,Hadeel Saadany; Constantin Orăsan; Emad Soliman Ali Mohamed; Ashraf Tantawy,,,arabicnlp2022.txt
+4,2022,paper,Cross-lingual transfer for low-resource Arabic language understanding,Khadige Abboud; Olga Golovneva; Christopher DiPersio,,,arabicnlp2022.txt
+4,2022,paper,Improving POS Tagging for Arabic Dialects on Out-of-Domain Texts,Noor Abo Mokh; Daniel Dakota; Sandra Kübler,,,arabicnlp2022.txt
+4,2022,paper,Domain Adaptation for Arabic Crisis Response,Reem Alrashdi; Simon O’Keefe,,,arabicnlp2022.txt
+4,2022,paper,Weakly and Semi-Supervised Learning for Arabic Text Classification using Monodialectal Language Models,Reem AlYami; Rabeah Al-Zaidy,,,arabicnlp2022.txt
+4,2022,paper,Event-Based Knowledge MLM for Arabic Event Detection,Asma Yamani; Amjad Alsulami; Rabeah Al-Zaidy,,,arabicnlp2022.txt
+4,2022,paper,Establishing a Baseline for Arabic Patents Classification: A Comparison of Twelve Approaches,Taif Omar Al-Omar; Hend Al-Khalifa; Rawan Almatham,,,arabicnlp2022.txt
+4,2022,paper,Towards Learning Arabic Morphophonology,Salam Khalifa; Jordan Kodner; Owen Rambow,,,arabicnlp2022.txt
+4,2022,paper,AraDepSu: Detecting Depression and Suicidal Ideation in Arabic Tweets Using Transformers,Mariam E. Hassib; Nancy Hossam; Jolie Sameh; Marwan Torki,,,arabicnlp2022.txt
+4,2022,paper,End-to-End Speech Translation of Arabic to English Broadcast News,Fethi Bougares; Salim Jouili,,,arabicnlp2022.txt
+4,2022,paper,Arabic Keyphrase Extraction: Enhancing Deep Learning Models with Pre-trained Contextual Embedding and External Features,Randah Alharbi; Husni Al-Muhtasab,,,arabicnlp2022.txt
+4,2022,paper,"ArabIE: Joint Entity, Relation and Event Extraction for Arabic",Niama Elkhbir; Nadi Tomeh; Thierry Charnois,,,arabicnlp2022.txt
+4,2022,paper,Emoji Sentiment Roles for Sentiment Analysis: A Case Study in Arabic Texts,Shatha Ali A. Hakami; Robert Hendley; Phillip Smith,,,arabicnlp2022.txt
+4,2022,paper,"Gulf Arabic Diacritization: Guidelines, Initial Dataset, and Results",Nouf Alabbasi; Mohamed Al-Badrashiny; Maryam Aldahmani; Ahmed AlDhanhani; Abdullah Saleh Alhashmi; Fawaghy Ahmed Alhashmi; Khalid Al Hashemi; Rama Emad Alkhobbi; Shamma T Al Maazmi; Mohammed Ali Alyafeai; Mariam M Alzaabi; Mohamed Saqer Alzaabi; Fatma Khalid Badri; Kareem Darwish; Ehab Mansour Diab; Muhammad Morsy Elmallah; Amira Ayman Elnashar; Ashraf Hatim Elneima; MHD Tameem Kabbani; Nour Rabih; Ahmad Saad; Ammar Mamoun Sousou,,,arabicnlp2022.txt
+4,2022,paper,Learning From Arabic Corpora But Not Always From Arabic Speakers: A Case Study of the Arabic Wikipedia Editions,Saied Alshahrani; Esma Wali; Jeanna Matthews,,,arabicnlp2022.txt
+4,2022,paper,A Pilot Study on the Collection and Computational Analysis of Linguistic Differences Amongst Men and Women in a Kuwaiti Arabic WhatsApp Dataset,Hesah Aldihan; Robert Gaizauskas; Susan Fitzmaurice,,,arabicnlp2022.txt
+4,2022,paper,Beyond Arabic: Software for Perso-Arabic Script Manipulation,Alexander Gutkin; Cibu Johny; Raiomond Doctor; Brian Roark; Richard Sproat,,,arabicnlp2022.txt
+4,2022,paper,Coreference Annotation of an Arabic Corpus using a Virtual World Game,Wateen Abdullah Aliady; Abdulrahman Aloraini; Christopher Madge; Juntao Yu; Richard Bartle; Massimo Poesio,,,arabicnlp2022.txt
+4,2022,paper,NatiQ: An End-to-end Text-to-Speech System for Arabic,Ahmed Abdelali; Nadir Durrani; Cenk Demiroglu; Fahim Dalvi; Hamdy Mubarak; Kareem Darwish,,,arabicnlp2022.txt
+4,2022,paper,The Effect of Arabic Dialect Familiarity on Data Annotation,Ibrahim Abu Farha; Walid Magdy,,,arabicnlp2022.txt
+4,2022,paper,Optimizing Naive Bayes for Arabic Dialect Identification,Tommi Jauhiainen; Heidi Jauhiainen; Krister Lindén,,,arabicnlp2022.txt
+4,2022,paper,iCompass Working Notes for the Nuanced Arabic Dialect Identification Shared task,Abir Messaoudi; Chayma Fourati; Hatem Haddad; Moez Ben HajHmida,,,arabicnlp2022.txt
+4,2022,paper,TF-IDF or Transformers for Arabic Dialect Identification? ITFLOWS participation in the NADI 2022 Shared Task,Fouad Shammary; Yiyi Chen; Zsolt T Kardkovacs; Mehwish Alam; Haithem Afli,,,arabicnlp2022.txt
+4,2022,paper,Domain-Adapted BERT-based Models for Nuanced Arabic Dialect Identification and Tweet Sentiment Analysis,Giyaseddin Bayrak; Abdul Majeed Issifu,,,arabicnlp2022.txt
+4,2022,paper,Benchmarking transfer learning approaches for sentiment analysis of Arabic dialect,Emna Fsih; Sameh Kchaou; Rahma Boujelbane; Lamia Hadrich-Belguith,,,arabicnlp2022.txt
+4,2022,paper,SQU-CS @ NADI 2022: Dialectal Arabic Identification using One-vs-One Classification with TF-IDF Weights Computed on Character n-grams,Abdulrahman Khalifa AAlAbdulsalam,,,arabicnlp2022.txt
+4,2022,paper,Ahmed and Khalil at NADI 2022: Transfer Learning and Addressing Class Imbalance for Arabic Dialect Identification and Sentiment Analysis,Ahmed Oumar; Khalil Mrini,,,arabicnlp2022.txt
+4,2022,paper,Arabic Sentiment Analysis by Pretrained Ensemble,Abdelrahim Qaddoumi,,,arabicnlp2022.txt
+4,2022,paper,"Dialect & Sentiment Identification in Nuanced Arabic Tweets Using an Ensemble of Prompt-based, Fine-tuned, and Multitask BERT-Based Models",Reem Abdel-Salam,,,arabicnlp2022.txt
+4,2022,paper,On The Arabic Dialects’ Identification: Overcoming Challenges of Geographical Similarities Between Arabic dialects and Imbalanced Datasets,Salma Jamal; Aly M. Kassem; Omar Mohamed; Ali Ashraf,,,arabicnlp2022.txt
+4,2022,paper,Arabic dialect identification using machine learning and transformer-based models: Submission to the NADI 2022 Shared Task,Nouf AlShenaifi; Aqil Azmi,,,arabicnlp2022.txt
+4,2022,paper,NLP DI at NADI Shared Task Subtask-1: Sub-word Level Convolutional Neural Models and Pre-trained Binary Classifiers for Dialect Identification,Vani Kanjirangat; Tanja Samardzic; Ljiljana Dolamic; Fabio Rinaldi,,,arabicnlp2022.txt
+4,2022,paper,Word Representation Models for Arabic Dialect Identification,Mahmoud Sobhy; Ahmed H. Abu El-Atta; Ahmed A. El-Sawy; Hamada Nayel,,,arabicnlp2022.txt
+4,2022,paper,Building an Ensemble of Transformer Models for Arabic Dialect Classification and Sentiment Analysis,Abdullah Khered; Ingy Abdelhalim; Riza Batista-Navarro,,,arabicnlp2022.txt
+4,2022,paper,Arabic Dialect Identification and Sentiment Classification using Transformer-based Models,Joseph Attieh; Fadi Hassan,,,arabicnlp2022.txt
+4,2022,paper,Generative Approach for Gender-Rewriting Task with ArabicT5,Sultan Alrowili; K. Vijay-Shanker,,,arabicnlp2022.txt
+4,2022,paper,AraProp at WANLP 2022 Shared Task: Leveraging Pre-Trained Language Models for Arabic Propaganda Detection,Gaurav Singh,,,arabicnlp2022.txt
+4,2022,paper,TUB at WANLP22 Shared Task: Using Semantic Similarity for Propaganda Detection in Arabic,Salar Mohtaj; Sebastian Möller,,,arabicnlp2022.txt
+4,2022,paper,"SI2M & AIOX Labs at WANLP 2022 Shared Task: Propaganda Detection in Arabic, A Data Augmentation and Name Entity Recognition Approach",Kamel Gaanoun; Imade Benelallam,,,arabicnlp2022.txt
+4,2022,paper,iCompass at WANLP 2022 Shared Task: ARBERT and MARBERT for Multilabel Propaganda Classification of Arabic Tweets,Bilel Taboubi; Bechir Brahem; Hatem Haddad,,,arabicnlp2022.txt
+4,2022,paper,ChavanKane at WANLP 2022 Shared Task: Large Language Models for Multi-label Propaganda Detection,Tanmay Chavan; Aditya Manish Kane,,,arabicnlp2022.txt
+4,2022,paper,AraBERT Model for Propaganda Detection,Mohamad Sharara; Wissam Mohamad; Ralph Tawil; Ralph Chobok; Wolf Assi; Antonio Tannoury,,,arabicnlp2022.txt
+4,2022,paper,AraBEM at WANLP 2022 Shared Task: Propaganda Detection in Arabic Tweets,Eshrag Ali Refaee; Basem Ahmed; Motaz Saad,,,arabicnlp2022.txt
+4,2022,paper,IITD at WANLP 2022 Shared Task: Multilingual Multi-Granularity Network for Propaganda Detection,Shubham Mittal; Preslav Nakov,,,arabicnlp2022.txt
+4,2022,paper,Pythoneers at WANLP 2022 Shared Task: Monolingual AraBERT for Arabic Propaganda Detection and Span Extraction,Joseph Attieh; Fadi Hassan,,,arabicnlp2022.txt
+4,2022,paper,CNLP-NITS-PP at WANLP 2022 Shared Task: Propaganda Detection in Arabic using Data Augmentation and AraBERT Pre-trained Model,Sahinur Rahman Laskar; Rahul Singh; Abdullah Faiz Ur Rahman Khilji; Riyanka Manna; Partha Pakray; Sivaji Bandyopadhyay,,,arabicnlp2022.txt
+4,2022,paper,NGU CNLP atWANLP 2022 Shared Task: Propaganda Detection in Arabic,Ahmed Samir Hussein; Abu Bakr Soliman Mohammad; Mohamed Ibrahim; Laila Hesham Afify; Samhaa R. El-Beltagy,,,arabicnlp2022.txt
+4,2022,session,Talks and panels,,,,arabicnlp2022.txt
+4,2022,invited,Digital Preservation of Arabic between Linguistics and AI,Karim Bouzoubaa,Talks and panels,,arabicnlp2022.txt
+4,2022,session,Organizers,,,,arabicnlp2022.txt
+4,2022,talk,Organizing committee,Houda Bouamor (organizer); Hend Al-Khalifa (organizer); Kareem Darwish (organizer); Owen Rambow (organizer); Fethi Bougares (organizer); Ahmed Abdelali (organizer); Nadi Tomeh (organizer); Salam Khalifa (organizer); Wajdi Zaghouani (organizer),Organizers,,arabicnlp2022.txt
+5,2023,paper,Violet: A Vision-Language Model for Arabic Image Captioning with Gemini Decoder,Abdelrahman Mohamed; Fakhraddin Alwajih; El Moatez Billah Nagoudi; Alcides Alcoba Inciarte; Muhammad Abdul-Mageed,,,arabicnlp2023.txt
+5,2023,paper,Nâbra: Syrian Arabic Dialects with Morphological Annotations,Amal Nayouf; Tymaa Hammouda; Mustafa Jarrar; Fadi Zaraket; Mohamad-Bassam Kurdy,,,arabicnlp2023.txt
+5,2023,paper,HICMA: The Handwriting Identification for Calligraphy and Manuscripts in Arabic Dataset,Anis Ismail; Zena Kamel; Reem Mahmoud,,,arabicnlp2023.txt
+5,2023,paper,Automated De-Identification of Arabic Medical Records,Veysel Kocaman; Youssef Mellah; Hasham Haq; David Talby,,,arabicnlp2023.txt
+5,2023,paper,ArTST: Arabic Text and Speech Transformer,Hawau Olamide Toyin; Amirbek Djanibekov; Ajinkya Kulkarni; Hanan Aldarmaki,,,arabicnlp2023.txt
+5,2023,paper,TARJAMAT: Evaluation of Bard and ChatGPT on Machine Translation of Ten Arabic Varieties,Karima Kadaoui; Samar M. Magdy; Abdul Waheed; Md Tawkat Islam Khondaker; Ahmed Oumar El-Shangiti; El Moatez Billah Nagoudi; Muhammad Abdul-Mageed,,,arabicnlp2023.txt
+5,2023,paper,Leveraging Domain Adaptation and Data Augmentation to Improve Qur’anic IR in English and Arabic,Vera Pavlova,,,arabicnlp2023.txt
+5,2023,paper,LANS: Large-scale Arabic News Summarization Corpus,Abdulaziz Alhamadani; Xuchao Zhang; Jianfeng He; Aadyant Khatri; Chang-Tien Lu,,,arabicnlp2023.txt
+5,2023,paper,Beyond English: Evaluating LLMs for Arabic Grammatical Error Correction,Sang Yun Kwon; Gagan Bhatia; El Moatez Billah Nagoudi; Muhammad Abdul-Mageed,,,arabicnlp2023.txt
+5,2023,paper,Aswat: Arabic Audio Dataset for Automatic Speech Recognition Using Speech-Representation Learning,Lamya Alkanhal; Abeer Alessa; Elaf Almahmoud; Rana Alaqil,,,arabicnlp2023.txt
+5,2023,paper,Analyzing Multilingual Competency of LLMs in Multi-Turn Instruction Following: A Case Study of Arabic,Sabri Boughorbel; Majd Hawasly,,,arabicnlp2023.txt
+5,2023,paper,Cross-Dialectal Named Entity Recognition in Arabic,Niama Elkhbir; Urchade Zaratiana; Nadi Tomeh; Thierry Charnois,,,arabicnlp2023.txt
+5,2023,paper,Enhancing Arabic Machine Translation for E-commerce Product Information: Data Quality Challenges and Innovative Selection Approaches,Bryan Zhang; Salah Danial; Stephan Walter,,,arabicnlp2023.txt
+5,2023,paper,IDRISI-D: Arabic and English Datasets and Benchmarks for Location Mention Disambiguation over Disaster Microblogs,Reem Suwaileh; Tamer Elsayed; Muhammad Imran,,,arabicnlp2023.txt
+5,2023,paper,CamelParser2.0: A State-of-the-Art Dependency Parser for Arabic,Ahmed Elshabrawy; Muhammed AbuOdeh; Go Inoue; Nizar Habash,,,arabicnlp2023.txt
+5,2023,paper,GARI: Graph Attention for Relative Isomorphism of Arabic Word Embeddings,Muhammad Ali; Maha Alshmrani; Jianbin Qin; Yan Hu; Di Wang,,,arabicnlp2023.txt
+5,2023,paper,ArTrivia: Harvesting Arabic Wikipedia to Build A New Arabic Question Answering Dataset,Sultan Alrowili; K Vijay-Shanker,,,arabicnlp2023.txt
+5,2023,paper,ArSarcasMoji Dataset: The Emoji Sentiment Roles in Arabic Ironic Contexts,Shatha Ali A. Hakami; Robert Hendley; Phillip Smith,,,arabicnlp2023.txt
+5,2023,paper,Performance Implications of Using Unrepresentative Corpora in Arabic Natural Language Processing,Saied Alshahrani; Norah Alshahrani; Soumyabrata Dey; Jeanna Matthews,,,arabicnlp2023.txt
+5,2023,paper,Octopus: A Multitask Model and Toolkit for Arabic Natural Language Generation,AbdelRahim Elmadany; El Moatez Billah Nagoudi; Muhammad Abdul-Mageed,,,arabicnlp2023.txt
+5,2023,paper,AlGhafa Evaluation Benchmark for Arabic Language Models,Ebtesam Almazrouei; Ruxandra Cojocaru; Michele Baldo; Quentin Malartic; Hamza Alobeidli; Daniele Mazzotta; Guilherme Penedo; Giulia Campesan; Mugariya Farooq; Maitha Alhammadi; Julien Launay; Badreddine Noune,,,arabicnlp2023.txt
+5,2023,paper,ArBanking77: Intent Detection Neural Model and a New Dataset in Modern and Dialectical Arabic,Mustafa Jarrar; Ahmet Birim; Mohammed Khalilia; Mustafa Erden; Sana Ghanem,,,arabicnlp2023.txt
+5,2023,paper,ArabIcros: AI-Powered Arabic Crossword Puzzle Generation for Educational Applications,Kamyar Zeinalipour; Mohamed Zaky Saad; Marco Maggini; Marco Gori,,,arabicnlp2023.txt
+5,2023,paper,Machine Translation of Omani Arabic Dialect from Social Media,Khoula Al-Kharusi; Abdurahman AAlAbdulsalam,,,arabicnlp2023.txt
+5,2023,paper,Arabic Fine-Grained Entity Recognition,Haneen Abdallatif Liqreina; Mustafa Jarrar; Mohammed Khalilia; Ahmed Oumar El-Shangiti; Muhammad Abdul-Mageed,,,arabicnlp2023.txt
+5,2023,paper,Investigating Zero-shot Cross-lingual Language Understanding for Arabic,Zaid Alyafeai; Moataz Aly Kamaleldin Ahmed,,,arabicnlp2023.txt
+5,2023,paper,Evaluating ChatGPT and Bard AI on Arabic Sentiment Analysis,Abdulmohsen Al-Thubaity; Sakhar Alkhereyf; Hanan Murayshid; Nouf Alshalawi; Maha Omirah; Raghad Alateeq; Rawabi Almutairi; Razan Alsuwailem; Manal Alhassoun; Imaan Mohammed Alkhanen,,,arabicnlp2023.txt
+5,2023,paper,In-Context Meta-Learning vs. Semantic Score-Based Similarity: A Comparative Study in Arabic Short Answer Grading,Menna Fateen; Tsunenori Mine,,,arabicnlp2023.txt
+5,2023,paper,SALMA: Arabic Sense-Annotated Corpus and WSD Benchmarks,Mustafa Jarrar; Sanad Malaysha; Tymaa Hammouda; Mohammed Khalilia,,,arabicnlp2023.txt
+5,2023,paper,Arabic dialect identification: An in-depth error analysis on the MADAR parallel corpus,Helene Olsen; Samia Touileb; Erik Velldal,,,arabicnlp2023.txt
+5,2023,paper,Arabic Dialect Identification under Scrutiny: Limitations of Single-label Classification,Amr Keleg; Walid Magdy,,,arabicnlp2023.txt
+5,2023,paper,Arabic Topic Classification in the Generative and AutoML Era,Doha Albared; Hadi Hamoud; Fadi Zaraket,,,arabicnlp2023.txt
+5,2023,paper,On Enhancing Fine-Tuning for Pre-trained Language Models,Abir Betka; Zeyd Ferhat; Riyadh Barka; Selma Boutiba; Zineddine Kahhoul; Tiar Lakhdar; Ahmed Abdelali; Habiba Dahmani,,,arabicnlp2023.txt
+5,2023,paper,Multi-Parallel Corpus of North Levantine Arabic,Mateusz Krubiński; Hashem Sellat; Shadi Saleh; Adam Pospíšil; Petr Zemánek; Pavel Pecina,,,arabicnlp2023.txt
+5,2023,paper,Simplify: Automatic Arabic Sentence Simplification using Word Embeddings,Yousef SalahEldin; Caroline Sabty,,,arabicnlp2023.txt
+5,2023,paper,Offensive Language Detection in Arabizi,Imene Bensalem; Meryem Mout; Paolo Rosso,,,arabicnlp2023.txt
+5,2023,paper,Yet Another Model for Arabic Dialect Identification,Ajinkya Kulkarni; Hanan Aldarmaki,,,arabicnlp2023.txt
+5,2023,paper,VoxArabica: A Robust Dialect-Aware Arabic Speech Recognition System,Abdul Waheed; Bashar Talafha; Peter Sullivan; AbdelRahim Elmadany; Muhammad Abdul-Mageed,,,arabicnlp2023.txt
+5,2023,paper,KSAA-RD Shared Task: Arabic Reverse Dictionary,Rawan Almatham; Waad Alshammari; Abdulrahman Alosaimy; Sarah Alhumoud; Asma Al Wazrah; Afrah Altamimi; Halah Alharbi; Abdullah Alaifi,,,arabicnlp2023.txt
+5,2023,paper,UWB at Arabic Reverse Dictionary shared task: Computing the meaning of a gloss,Stephen Taylor,,,arabicnlp2023.txt
+5,2023,paper,Qamosy at Arabic Reverse Dictionary shared task: Semi Decoder Architecture for Reverse Dictionary with SBERT Encoder,Serry Sibaee; Samar Ahmad; Ibrahim Khurfan; Vian Sabeeh; Ahmed Bahaaulddin; Hanan Belhaj; Abdullah Alharbi,,,arabicnlp2023.txt
+5,2023,paper,Abed at KSAA-RD Shared Task: Enhancing Arabic Word Embedding with Modified BERT Multilingual,Abdelrahim Qaddoumi,,,arabicnlp2023.txt
+5,2023,paper,Rosetta Stone at KSAA-RD Shared Task: A Hop From Language Modeling To Word–Definition Alignment,Ahmed ElBakry; Mohamed Gabr; Muhammad ElNokrashy; Badr AlKhamissi,,,arabicnlp2023.txt
+5,2023,paper,ArAIEval Shared Task: Persuasion Techniques and Disinformation Detection in Arabic Text,Maram Hasanain; Firoj Alam; Hamdy Mubarak; Samir Abdaljalil; Wajdi Zaghouani; Preslav Nakov; Giovanni Da San Martino; Abed Alhakim Freihat,,,arabicnlp2023.txt
+5,2023,paper,DetectiveRedasers at ArAIEval Shared Task: Leveraging Transformer Ensembles for Arabic Deception Detection,Bryan Tuck; Fatima Zahra Qachfar; Dainis Boumber; Rakesh Verma,,,arabicnlp2023.txt
+5,2023,paper,HTE at ArAIEval Shared Task: Integrating Content Type Information in Binary Persuasive Technique Detection,Khaldi Hadjer; Taqiy Bouklouha,,,arabicnlp2023.txt
+5,2023,paper,USTHB at ArAIEval’23 Shared Task: Disinformation Detection System based on Linguistic Feature Concatenation,Mohamed Lichouri; Khaled Lounnas; Aicha Zitouni; Houda Latrache; Rachida Djeradi,,,arabicnlp2023.txt
+5,2023,paper,Mavericks at ArAIEval Shared Task: Towards a Safer Digital Space - Transformer Ensemble Models Tackling Deception and Persuasion,Sudeep Mangalvedhekar; Kshitij Deshpande; Yash Patwardhan; Vedant Deshpande; Ravindra Murumkar,,,arabicnlp2023.txt
+5,2023,paper,KnowTellConvince at ArAIEval Shared Task: Disinformation and Persuasion Detection in Arabic using Similar and Contrastive Representation Alignment,Hariram Veeramani; Surendrabikram Thapa; Usman Naseem,,,arabicnlp2023.txt
+5,2023,paper,PTUK-HULAT at ArAIEval Shared Task Fine-tuned Distilbert to Predict Disinformative Tweets,Areej Jaber; Paloma Martinez,,,arabicnlp2023.txt
+5,2023,paper,AraDetector at ArAIEval Shared Task: An Ensemble of Arabic-specific pre-trained BERT and GPT-4 for Arabic Disinformation Detection,Ahmed Bahaaulddin; Vian Sabeeh; Hanan Belhaj; Serry Sibaee; Samar Ahmad; Ibrahim Khurfan; Abdullah Alharbi,,,arabicnlp2023.txt
+5,2023,paper,rematchka at ArAIEval Shared Task: Prefix-Tuning & Prompt-tuning for Improved Detection of Propaganda and Disinformation in Arabic Social Media Content,Reem Abdel-Salam,,,arabicnlp2023.txt
+5,2023,paper,Itri Amigos at ArAIEval Shared Task: Transformer vs. Compression-Based Models for Persuasion Techniques and Disinformation Detection,Jehad Oumer; Nouman Ahmed; Natalia Flechas Manrique,,,arabicnlp2023.txt
+5,2023,paper,ReDASPersuasion at ArAIEval Shared Task: Multilingual and Monolingual Models For Arabic Persuasion Detection,Fatima Zahra Qachfar; Rakesh Verma,,,arabicnlp2023.txt
+5,2023,paper,UL & UM6P at ArAIEval Shared Task: Transformer-based model for Persuasion Techniques and Disinformation detection in Arabic,Salima Lamsiyah; Abdelkader El Mahdaouy; Hamza Alami; Ismail Berrada; Christoph Schommer,,,arabicnlp2023.txt
+5,2023,paper,AAST-NLP at ArAIEval Shared Task: Tackling Persuasion technique and Disinformation Detection using Pre-Trained Language Models On Imbalanced Datasets,Ahmed El-Sayed; Omar Nasr; Noureldin Elmadany,,,arabicnlp2023.txt
+5,2023,paper,PD-AR at ArAIEval Shared Task: A BERT-Centric Approach to Tackle Arabic Disinformation,Pritam Deka; Ashwathy Revi,,,arabicnlp2023.txt
+5,2023,paper,Nexus at ArAIEval Shared Task: Fine-Tuning Arabic Language Models for Propaganda and Disinformation Detection,Yunze Xiao; Firoj Alam,,,arabicnlp2023.txt
+5,2023,paper,Frank at ArAIEval Shared Task: Arabic Persuasion and Disinformation: The Power of Pretrained Models,Dilshod Azizov; Jiyong Li; Shangsong Liang,,,arabicnlp2023.txt
+5,2023,paper,"Raphael at ArAIEval Shared Task: Understanding Persuasive Language and Tone, an LLM Approach",Utsav Shukla; Manan Vyas; Shailendra Tiwari,,,arabicnlp2023.txt
+5,2023,paper,Legend at ArAIEval Shared Task: Persuasion Technique Detection using a Language-Agnostic Text Representation Model,Olumide Ebenezer Ojo; Olaronke Oluwayemisi Adebanji; Hiram Calvo; Damian Dieke; Olumuyiwa Ojo; Seye Akinsanya; Tolulope Olalekan Abiola; Anna Feldman,,,arabicnlp2023.txt
+5,2023,paper,NADI 2023: The Fourth Nuanced Arabic Dialect Identification Shared Task,Muhammad Abdul-Mageed; AbdelRahim Elmadany; Chiyu Zhang; El Moatez Billah Nagoudi; Houda Bouamor; Nizar Habash,,,arabicnlp2023.txt
+5,2023,paper,DialectNLU at NADI 2023 Shared Task: Transformer Based Multitask Approach Jointly Integrating Dialect and Machine Translation Tasks in Arabic,Hariram Veeramani; Surendrabikram Thapa; Usman Naseem,,,arabicnlp2023.txt
+5,2023,paper,UoT at NADI 2023 shared task: Automatic Arabic Dialect Identification is Made Possible,Abduslam F A Nwesri; Nabila A S Shinbir; Hassan Ebrahem,,,arabicnlp2023.txt
+5,2023,paper,SANA at NADI 2023 shared task: Ensemble of Layer-Wise BERT-based models for Dialectal Arabic Identification,Nada Almarwani; Samah Aloufi,,,arabicnlp2023.txt
+5,2023,paper,ISL-AAST at NADI 2023 shared task: Enhancing Arabic Dialect Identification in the Era of Globalization and Technological Progress,Shorouk Adel; Noureldin Elmadany,,,arabicnlp2023.txt
+5,2023,paper,Frank at NADI 2023 Shared Task: Trio-Based Ensemble Approach for Arabic Dialect Identification,Dilshod Azizov; Jiyong Li; Shangsong Liang,,,arabicnlp2023.txt
+5,2023,paper,NLPeople at NADI 2023 Shared Task: Arabic Dialect Identification with Augmented Context and Multi-Stage Tuning,Mohab Elkaref; Movina Moses; Shinnosuke Tanaka; James Barry; Geeth De Mel,,,arabicnlp2023.txt
+5,2023,paper,USTHB at NADI 2023 shared task: Exploring Preprocessing and Feature Engineering Strategies for Arabic Dialect Identification,Mohamed Lichouri; Khaled Lounnas; Aicha Zitouni; Houda Latrache; Rachida Djeradi,,,arabicnlp2023.txt
+5,2023,paper,rematchka at NADI 2023 shared task: Parameter Efficient tuning for Dialect Identification and Dialect Machine Translation,Reem Abdel-Salam,,,arabicnlp2023.txt
+5,2023,paper,UniManc at NADI 2023 Shared Task: A Comparison of Various T5-based Models for Translating Arabic Dialectical Text to Modern Standard Arabic,Abdullah Khered; Ingy Abdelhalim; Nadine Abdelhalim; Ahmed Soliman; Riza Batista-Navarro,,,arabicnlp2023.txt
+5,2023,paper,IUNADI at NADI 2023 shared task: Country-level Arabic Dialect Classification in Tweets for the Shared Task NADI 2023,Yash A. Hatekar; Muhammad S. Abdo,,,arabicnlp2023.txt
+5,2023,paper,The Helsinki-NLP Submissions at NADI 2023 Shared Task: Walking the Baseline,Yves Scherrer; Aleksandra Miletić; Olli Kuparinen,,,arabicnlp2023.txt
+5,2023,paper,Mavericks at NADI 2023 Shared Task: Unravelling Regional Nuances through Dialect Identification using Transformer-based Approach,Vedant Deshpande; Yash Patwardhan; Kshitij Deshpande; Sudeep Mangalvedhekar; Ravindra Murumkar,,,arabicnlp2023.txt
+5,2023,paper,ANLP-RG at NADI 2023 shared task: Machine Translation of Arabic Dialects: A Comparative Study of Transformer Models,Wiem Derouich; Sameh Kchaou; Rahma Boujelbane,,,arabicnlp2023.txt
+5,2023,paper,Qur’an QA 2023 Shared Task: Overview of Passage Retrieval and Reading Comprehension Tasks over the Holy Qur’an,Rana Malhas; Watheq Mansour; Tamer Elsayed,,,arabicnlp2023.txt
+5,2023,paper,AHJL at Qur’an QA 2023 Shared Task: Enhancing Passage Retrieval using Sentence Transformer and Translation,Hessa Alawwad; Lujain Alawwad; Jamilah Alharbi; Abdullah Alharbi,,,arabicnlp2023.txt
+5,2023,paper,LowResContextQA at Qur’an QA 2023 Shared Task: Temporal and Sequential Representation Augmented Question Answering Span Detection in Arabic,Hariram Veeramani; Surendrabikram Thapa; Usman Naseem,,,arabicnlp2023.txt
+5,2023,paper,GYM at Qur’an QA 2023 Shared Task: Multi-Task Transfer Learning for Quranic Passage Retrieval and Question Answering with Large Language Models,Ghazaleh Mahmoudi; Yeganeh Morshedzadeh; Sauleh Eetemadi,,,arabicnlp2023.txt
+5,2023,paper,LKAU23 at Qur’an QA 2023: Using Transformer Models for Retrieving Passages and Finding Answers to Questions from the Qur’an,Sarah Alnefaie; Abdullah Alsaleh; Eric Atwell; Mohammad Alsalka; Abdulrahman Altahhan,,,arabicnlp2023.txt
+5,2023,paper,TCE at Qur’an QA 2023 Shared Task: Low Resource Enhanced Transformer-based Ensemble Approach for Qur’anic QA,Mohammed Elkomy; Amany Sarhan,,,arabicnlp2023.txt
+5,2023,paper,Al-Jawaab at Qur’an QA 2023 Shared Task: Exploring Embeddings and GPT Models for Passage Retrieval and Reading Comprehension,Abdulrezzak Zekiye; Fadi Amroush,,,arabicnlp2023.txt
+5,2023,paper,WojoodNER 2023: The First Arabic Named Entity Recognition Shared Task,Mustafa Jarrar; Muhammad Abdul-Mageed; Mohammed Khalilia; Bashar Talafha; AbdelRahim Elmadany; Nagham Hamad; Alaa’ Omar,,,arabicnlp2023.txt
+5,2023,paper,ELYADATA at WojoodNER Shared Task: Data and Model-centric Approaches for Arabic Flat and Nested NER,Imen Laouirine; Haroun Elleuch; Fethi Bougares,,,arabicnlp2023.txt
+5,2023,paper,Lotus at WojoodNER Shared Task: Multilingual Transformers: Unveiling Flat and Nested Entity Recognition,Jiyong Li; Dilshod Azizov; Hilal AlQuabeh; Shangsong Liang,,,arabicnlp2023.txt
+5,2023,paper,AlexU-AIC at WojoodNER shared task: Sequence Labeling vs MRC and SWA for Arabic Named Entity Recognition,Shereen Elkordi; Noha Adly; Marwan Torki,,,arabicnlp2023.txt
+5,2023,paper,UM6P & UL at WojoodNER shared task: Improving Multi-Task Learning for Flat and Nested Arabic Named Entity Recognition,Abdelkader El Mahdaouy; Salima Lamsiyah; Hamza Alami; Christoph Schommer; Ismail Berrada,,,arabicnlp2023.txt
+5,2023,paper,AlphaBrains at WojoodNER shared task: Arabic Named Entity Recognition by Using Character-based Context-Sensitive Word Representations,Toqeer Ehsan; Amjad Ali; Ala Al-Fuqaha,,,arabicnlp2023.txt
+5,2023,paper,LIPN at WojoodNER shared task: A Span-Based Approach for Flat and Nested Arabic Named Entity Recognition,Niama Elkhbir; Urchade Zaratiana; Nadi Tomeh; Thierry Charnois,,,arabicnlp2023.txt
+5,2023,paper,Alex-U 2023 NLP at WojoodNER shared task: AraBINDER (Bi-encoder for Arabic Named Entity Recognition),Mariam Hussein; Sarah Khaled; Marwan Torki; Nagwa El-Makky,,,arabicnlp2023.txt
+5,2023,paper,El-Kawaref at WojoodNER shared task: StagedNER for Arabic Named Entity Recognition,Nehal Elkaref; Mohab Elkaref,,,arabicnlp2023.txt
+5,2023,session,Organizers,,,,arabicnlp2023.txt
+5,2023,talk,Organizing committee,Hassan Sawaf (organizer); Samhaa R. El-Beltagy (organizer); Wajdi Zaghouani (organizer); Walid Magdy (organizer); Ahmed Abdelali (organizer); Nadi Tomeh (organizer); Ibrahim Abu Farha (organizer); Nizar Habash (organizer); Salam Khalifa (organizer); Amr Keleg (organizer); Hatem Haddad (organizer); Imed Zitouni (organizer); Khalil Mrini (organizer); Rawan Almatham (organizer),Organizers,,arabicnlp2023.txt
+6,2024,paper,Wikidata as a Source of Demographic Information,Samir Abdaljalil; Hamdy Mubarak,,,arabicnlp2024.txt
+6,2024,paper,Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques,Mariam ALMutairi; Lulwah AlKulaib; Melike Aktas; Sara Alsalamah; Chang-Tien Lu,,,arabicnlp2024.txt
+6,2024,paper,AuRED: Enabling Arabic Rumor Verification using Evidence from Authorities over Twitter,Fatima Haouari; Tamer Elsayed; Reem Suwaileh,,,arabicnlp2024.txt
+6,2024,paper,Exploiting Dialect Identification in Automatic Dialectal Text Normalization,Bashar Alhafni; Sarah Al-Towaity; Ziyad Fawzy; Fatema Nassar; Fadhl Eryani; Houda Bouamor; Nizar Habash,,,arabicnlp2024.txt
+6,2024,paper,Strategies for Arabic Readability Modeling,Juan Liberato; Bashar Alhafni; Muhamed Khalil; Nizar Habash,,,arabicnlp2024.txt
+6,2024,paper,AREEj: Arabic Relation Extraction with Evidence,Osama Rakan Al Mraikhat; Hadi Hamoud; Fadi Zaraket,,,arabicnlp2024.txt
+6,2024,paper,Improving Language Models Trained on Translated Data with Continual Pre-Training and Dictionary Learning Analysis,Sabri Boughorbel; Md Rizwan Parvez; Majd Hawasly,,,arabicnlp2024.txt
+6,2024,paper,A Context-Contrastive Inference Approach To Partial Diacritization,Muhammad ElNokrashy; Badr AlKhamissi,,,arabicnlp2024.txt
+6,2024,paper,AraCLIP: Cross-Lingual Learning for Effective Arabic Image Retrieval,Muhammad Al-Barham; Imad Afyouni; Khalid Almubarak; Ashraf Elnagar; Ayad Turky; Ibrahim Hashem,,,arabicnlp2024.txt
+6,2024,paper,Large Language Models as Legal Translators of Arabic Legislation: Do ChatGPT and Gemini Care for Context and Terminology?,Khadija Ait ElFqih; Johanna Monti,,,arabicnlp2024.txt
+6,2024,paper,Towards Zero-Shot Text-To-Speech for Arabic Dialects,Khai Doan; Abdul Waheed; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
+6,2024,paper,Performance Analysis of Speech Encoders for Low-Resource SLU and ASR in Tunisian Dialect,Salima Mdhaffar; Haroun Elleuch; Fethi Bougares; Yannick Estève,,,arabicnlp2024.txt
+6,2024,paper,Arabic Automatic Story Generation with Large Language Models,Ahmed Oumar El-Shangiti; Fakhraddin Alwajih; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
+6,2024,paper,AlclaM: Arabic Dialect Language Model,Murtadha Ahmed; Saghir Alfasly; Bo Wen; Jamal Addeen; Mohammed Ahmed; Yunfeng Liu,,,arabicnlp2024.txt
+6,2024,paper,Data Augmentation for Speech-Based Diacritic Restoration,Sara Shatnawi; Sawsan Alqahtani; Shady Shehata; Hanan Aldarmaki,,,arabicnlp2024.txt
+6,2024,paper,Out-of-Domain Dependency Parsing for Dialects of Arabic: A Case Study,Noor Abo Mokh; Daniel Dakota; Sandra Kübler,,,arabicnlp2024.txt
+6,2024,paper,Investigating Linguistic Features for Arabic NLI,Yasmeen Bassas; Sandra Kübler,,,arabicnlp2024.txt
+6,2024,paper,John vs. Ahmed: Debate-Induced Bias in Multilingual LLMs,Anastasiia Demidova; Hanin Atwany; Nour Rabih; Sanad Sha’ban; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
+6,2024,paper,Qalam: A Multimodal LLM for Arabic Optical Character and Handwriting Recognition,Gagan Bhatia; El Moatez Billah Nagoudi; Fakhraddin Alwajih; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
+6,2024,paper,ArabLegalEval: A Multitask Benchmark for Assessing Arabic Legal Knowledge in Large Language Models,Faris Hijazi; Somayah AlHarbi; Abdulaziz AlHussein; Harethah Abu Shairah; Reem AlZahrani; Hebah AlShamlan; Omar Knio; George Turkiyyah,,,arabicnlp2024.txt
+6,2024,paper,CATT: Character-based Arabic Tashkeel Transformer,Faris Alasmary; Orjuwan Zaafarani; Ahmad Ghannam,,,arabicnlp2024.txt
+6,2024,paper,Picking Up Where the Linguist Left Off: Mapping Morphology to Phonology through Learning the Residuals,Salam Khalifa; Abdelrahim Qaddoumi; Ellen Broselow; Owen Rambow,,,arabicnlp2024.txt
+6,2024,paper,On the Utility of Pretraining Language Models on Synthetic Data,Alcides Alcoba Inciarte; Sang Yun Kwon; El Moatez Billah Nagoudi; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
+6,2024,paper,Benchmarking LLaMA-3 on Arabic Language Generation Tasks,Md Tawkat Islam Khondaker; Numaan Naeem; Fatimah Khan; AbdelRahim Elmadany; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
+6,2024,paper,From Nile Sands to Digital Hands: Machine Translation of Coptic Texts,Muhammed Saeed; Asim Mohamed; Mukhtar Mohamed; Shady Shehata; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
+6,2024,paper,Event-Arguments Extraction Corpus and Modeling using BERT for Arabic,Alaa Aljabari; Lina Duaibes; Mustafa Jarrar; Mohammed Khalilia,,,arabicnlp2024.txt
+6,2024,paper,Dallah: A Dialect-Aware Multimodal Large Language Model for Arabic,Fakhraddin Alwajih; Gagan Bhatia; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
+6,2024,paper,QAES: First Publicly-Available Trait-Specific Annotations for Automated Scoring of Arabic Essays,May Bashendy; Salam Albatarni; Sohaila Eltanbouly; Eman Zahran; Hamdo Elhuseyin; Tamer Elsayed; Walid Massoud; Houda Bouamor,,,arabicnlp2024.txt
+6,2024,paper,Functional Text Dimensions for Arabic Text Classification,Zeyd Ferhat; Abir Betka; Riyadh Barka; Zineddine Kahhoul; Selma Boutiba; Mohamed Tiar; Habiba Dahmani; Ahmed Abdelali,,,arabicnlp2024.txt
+6,2024,paper,ArabicNLU 2024: The First Arabic Natural Language Understanding Shared Task,Mohammed Khalilia; Sanad Malaysha; Reem Suwaileh; Mustafa Jarrar; Alaa Aljabari; Tamer Elsayed; Imed Zitouni,,,arabicnlp2024.txt
+6,2024,paper,Pirates at ArabicNLU2024: Enhancing Arabic Word Sense Disambiguation using Transformer-Based Approaches,Tasneem Wael; Eman Elrefai; Mohamed Makram; Sahar Selim; Ghada Khoriba,,,arabicnlp2024.txt
+6,2024,paper,Upaya at ArabicNLU Shared-Task: Arabic Lexical Disambiguation using Large Language Models,Pawan Rajpoot; Ashvini Jindal; Ankur Parikh,,,arabicnlp2024.txt
+6,2024,paper,rematchka at ArabicNLU2024: Evaluating Large Language Models for Arabic Word Sense and Location Sense Disambiguation,Reem Abdel-Salam,,,arabicnlp2024.txt
+6,2024,paper,AraFinNLP 2024: The First Arabic Financial NLP Shared Task,Sanad Malaysha; Mo El-Haj; Saad Ezzini; Mohammed Khalilia; Mustafa Jarrar; Sultan Almujaiwel; Ismail Berrada; Houda Bouamor,,,arabicnlp2024.txt
+6,2024,paper,SMASH at AraFinNLP2024: Benchmarking Arabic BERT Models on the Intent Detection,Youssef Al Hariri; Ibrahim Abu Farha,,,arabicnlp2024.txt
+6,2024,paper,Fired_from_NLP at AraFinNLP 2024: Dual-Phase-BERT - A Fine-Tuned Transformer-Based Model for Multi-Dialect Intent Detection in The Financial Domain for The Arabic Language,Md. Sajid Alam Chowdhury; Mostak Mahmud Chowdhury; Anik Mahmud Shanto; Hasan Murad; Udoy Das,,,arabicnlp2024.txt
+6,2024,paper,AlexuNLP24 at AraFinNLP2024: Multi-Dialect Arabic Intent Detection with Contrastive Learning in Banking Domain,Hossam Elkordi; Ahmed Sakr; Marwan Torki; Nagwa El-Makky,,,arabicnlp2024.txt
+6,2024,paper,SemanticCuetSync at AraFinNLP2024: Classification of Cross-Dialect Intent in the Banking Domain using Transformers,Ashraful Paran; Symom Shohan; Md. Hossain; Jawad Hossain; Shawly Ahsan; Mohammed Moshiul Hoque,,,arabicnlp2024.txt
+6,2024,paper,SENIT at AraFinNLP2024: trust your model or combine two,Abdelmomen Nasr; Moez Ben HajHmida,,,arabicnlp2024.txt
+6,2024,paper,BabelBot at AraFinNLP2024: Fine-tuning T5 for Multi-dialect Intent Detection with Synthetic Data and Model Ensembling,Murhaf Fares; Samia Touileb,,,arabicnlp2024.txt
+6,2024,paper,MA at AraFinNLP2024: BERT-based Ensemble for Cross-dialectal Arabic Intent Detection,Asmaa Ramadan; Manar Amr; Marwan Torki; Nagwa El-Makky,,,arabicnlp2024.txt
+6,2024,paper,BFCI at AraFinNLP2024: Support Vector Machines for Arabic Financial Text Classification,Nsrin Ashraf; Hamada Nayel; Mohammed Aldawsari; Hosahalli Shashirekha; Tarek Elshishtawy,,,arabicnlp2024.txt
+6,2024,paper,dzFinNlp at AraFinNLP: Improving Intent Detection in Financial Conversational Agents,Mohamed Lichouri; Khaled Lounnas; Amziane Zakaria,,,arabicnlp2024.txt
+6,2024,paper,ArAIEval Shared Task: Propagandistic Techniques Detection in Unimodal and Multimodal Arabic Content,Maram Hasanain; Md Arid Hasan; Fatema Ahmad; Reem Suwaileh; Md. Rafiul Biswas; Wajdi Zaghouani; Firoj Alam,,,arabicnlp2024.txt
+6,2024,paper,MemeMind at ArAIEval Shared Task: Generative Augmentation and Feature Fusion for Multimodal Propaganda Detection in Arabic Memes through Advanced Language and Vision Models,Uzair Shah; Md. Rafiul Biswas; Marco Agus; Mowafa Househ; Wajdi Zaghouani,,,arabicnlp2024.txt
+6,2024,paper,ASOS at ArAIEval Shared Task: Integrating Text and Image Embeddings for Multimodal Propaganda Detection in Arabic Memes,Yasser Alhabashi; Abdullah Alharbi; Samar Ahmad; Serry Sibaee; Omer Nacar; Lahouari Ghouti; Anis Koubaa,,,arabicnlp2024.txt
+6,2024,paper,Mela at ArAIEval Shared Task: Propagandistic Techniques Detection in Arabic with a Multilingual Approach,Md Abdur Razzaq Riyadh; Sara Nabhani,,,arabicnlp2024.txt
+6,2024,paper,"MODOS at ArAIEval Shared Task: Multimodal Propagandistic Memes Classification Using Weighted SAM, CLIP and ArabianGPT",Abdelhamid Haouhat; Hadda Cherroun; Slimane Bellaouar; Attia Nehar,,,arabicnlp2024.txt
+6,2024,paper,Nullpointer at ArAIEval Shared Task: Arabic Propagandist Technique Detection with Token-to-Word Mapping in Sequence Tagging,Abrar Abir; Kemal Oflazer,,,arabicnlp2024.txt
+6,2024,paper,MemeMind at ArAIEval Shared Task: Spotting Persuasive Spans in Arabic Text with Persuasion Techniques Identification,Md. Rafiul Biswas; Zubair Shah; Wajdi Zaghouani,,,arabicnlp2024.txt
+6,2024,paper,CLTL at ArAIEval Shared Task: Multimodal Propagandistic Memes Classification Using Transformer Models,Yeshan Wang; Ilia Markov,,,arabicnlp2024.txt
+6,2024,paper,CUET_sstm at ArAIEval Shared Task: Unimodal (Text) Propagandistic Technique Detection Using Transformer-Based Model,Momtazul Labib; Samia Rahman; Hasan Murad; Udoy Das,,,arabicnlp2024.txt
+6,2024,paper,"AlexUNLP-MZ at ArAIEval Shared Task: Contrastive Learning, LLM Features Extraction and Multi-Objective Optimization for Arabic Multi-Modal Meme Propaganda Detection",Mohamed Zaytoon; Nagwa El-Makky; Marwan Torki,,,arabicnlp2024.txt
+6,2024,paper,SemanticCuetSync at ArAIEval Shared Task: Detecting Propagandistic Spans with Persuasion Techniques Identification using Pre-trained Transformers,Symom Shohan; Md. Hossain; Ashraful Paran; Shawly Ahsan; Jawad Hossain; Mohammed Moshiul Hoque,,,arabicnlp2024.txt
+6,2024,paper,SussexAI at ArAIEval Shared Task: Mitigating Class Imbalance in Arabic Propaganda Detection,Mary Fouad; Julie Weeds,,,arabicnlp2024.txt
+6,2024,paper,The FIGNEWS Shared Task on News Media Narratives,Wajdi Zaghouani; Mustafa Jarrar; Nizar Habash; Houda Bouamor; Imed Zitouni; Mona Diab; Samhaa R. El-Beltagy; Muhammed AbuOdeh,,,arabicnlp2024.txt
+6,2024,paper,Narrative Navigators at FIGNEWS 2024 Shared Task: New Frontiers in Bias and Propaganda Annotation Techniques,Maryam AlEmadi; Jana ElMesselmani; Lyna Bermak; Goumana Abdullah; Esra’a Sharqawi; Anissa Jrad; Zied Zouabi; Wajdi Zaghouani,,,arabicnlp2024.txt
+6,2024,paper,DRAGON at FIGNEWS 2024 Shared Task: a Dedicated RAG for October 7th conflict News,Sadegh Jafari; Mohsen Mahmoodzadeh; Vanooshe Nazari; Razieh Bahmanyar; Kathryn Burrows,,,arabicnlp2024.txt
+6,2024,paper,LexiconLadies at FIGNEWS 2024 Shared Task: Identifying Keywords for Bias Annotation Guidelines of Facebook News Headlines on the Israel-Palestine 2023 War,Yousra Alaa El-Ghawi; Abeer Marzouk; Aya Khamis,,,arabicnlp2024.txt
+6,2024,paper,Uot1 at FIGNEWS 2024 Shared Task: Labeling News Bias,Abdusalam Nwesri; Mai Elbaabaa; Fatima Lashihar; Fatma Alalos,,,arabicnlp2024.txt
+6,2024,paper,NLPColab at FigNews 2024 Shared Task: Challenges in Bias and Propaganda Annotation for News Media,Sadaf Abdul Rauf; Huda Sarfraz; Saadia Nauman; Arooj Fatima; SadafZiafat SadafZiafat; Momina Ishfaq; Alishba Suboor; Hammad Afzal; Seemab Latif,,,arabicnlp2024.txt
+6,2024,paper,Bias Bluff Busters at FIGNEWS 2024 Shared Task: Developing Guidelines to Make Bias Conscious,Silvia Pareti; Jasmin Heierli; Serena Pareti; Tatiana Lando,,,arabicnlp2024.txt
+6,2024,paper,Ceasefire at FIGNEWS 2024 Shared Task: Automated Detection and Annotation of Media Bias Using Large Language Models,Noor Sadiah; Sara Al-Emadi; Sumaya Rahman,,,arabicnlp2024.txt
+6,2024,paper,Sahara Pioneers at FIGNEWS 2024 Shared Task: Data Annotation Guidelines for Propaganda Detection in News Items,Marwa Solla; Hassan Ebrahem; Alya Issa; Harmain Harmain; Abdusalam Nwesri,,,arabicnlp2024.txt
+6,2024,paper,BiasGanda at FIGNEWS 2024 Shared Task: A Quest to Uncover Biased Views in News Coverage,Al Manar Al Wardi; Blqees Al Busaidi; Malath Al-Sibani; Hiba Salim Muhammad Al-Siyabi; Najma Al Zidjaly,,,arabicnlp2024.txt
+6,2024,paper,The CyberEquity Lab at FIGNEWS 2024 Shared Task: Annotating a Corpus of Facebook Posts to Label Bias and Propaganda in Gaza-Israel War Coverage in Five Languages,Mohammed Helal; Radi Jarrar; Mohammed Alkhanafseh; Abdallah Karakra; Ruba Awadallah,,,arabicnlp2024.txt
+6,2024,paper,BSC-LANGTECH at FIGNEWS 2024 Shared Task: Exploring Semi-Automatic Bias Annotation using Frame Analysis,Valle Ruiz-Fernández; José Saiz; Aitor Gonzalez-Agirre,,,arabicnlp2024.txt
+6,2024,paper,GroningenAnnotatesGaza at the FIGNEWS 2024 Shared Task: Analyzing Bias in Conflict Narratives,Khalid Al Khatib; Sara Gemelli; Saskia J. Heisterborg; Pritha Majumdar; Gosse Minnema; Arianna Muti; Noa Visser Solissa,,,arabicnlp2024.txt
+6,2024,paper,Sina at FigNews 2024: Multilingual Datasets Annotated with Bias and Propaganda,Lina Duaibes; Areej Jaber; Mustafa Jarrar; Ahmad Qadi; Mais Qandeel,,,arabicnlp2024.txt
+6,2024,paper,SQUad at FIGNEWS 2024 Shared Task: Unmasking Bias in Social Media Through Data Analysis and Annotation,Asmahan Al-Mamari; Fatma Al-Farsi; Najma Zidjaly,,,arabicnlp2024.txt
+6,2024,paper,JusticeLeague at FIGNEWS 2024 Shared Task: Innovations in Bias Annotation,Amr Saleh; Huda Mohamed; Hager Sayed,,,arabicnlp2024.txt
+6,2024,paper,Eagles at FIGNEWS 2024 Shared Task: A Context-informed Prescriptive Approach to Bias Detection in Contentious News Narratives,Amanda Chan; Mai A.Baddar; Sofien Baazaoui,,,arabicnlp2024.txt
+6,2024,paper,The Guidelines Specialists at FIGNEWS 2024 Shared Task: An annotation guideline to Unravel Bias in News Media Narratives Using a Linguistic Approach,Ghizlane Bourahouat; Samar Amer,,,arabicnlp2024.txt
+6,2024,paper,KSAA-CAD Shared Task: Contemporary Arabic Dictionary for Reverse Dictionary and Word Sense Disambiguation,Waad Alshammari; Amal Almazrua; Asma Al Wazrah; Rawan Almatham; Muneera Alhoshan; Abdulrahman Alosaimy,,,arabicnlp2024.txt
+6,2024,paper,Cher at KSAA-CAD 2024: Compressing Words and Definitions into the Same Space for Arabic Reverse Dictionary,Pinzhen Chen; Zheng Zhao; Shun Shao,,,arabicnlp2024.txt
+6,2024,paper,MISSION at KSAA-CAD 2024: AraT5 with Arabic Reverse Dictionary,Thamer Alharbi,,,arabicnlp2024.txt
+6,2024,paper,ASOS at KSAA-CAD 2024: One Embedding is All You Need for Your Dictionary,Serry Sibaee; Abdullah Alharbi; Samar Ahmad; Omer Nacar; Anis Koubaa; Lahouari Ghouti,,,arabicnlp2024.txt
+6,2024,paper,Baleegh at KSAA-CAD 2024: Towards Enhancing Arabic Reverse Dictionaries,Mais Alheraki; Souham Meshoul,,,arabicnlp2024.txt
+6,2024,paper,NADI 2024: The Fifth Nuanced Arabic Dialect Identification Shared Task,Muhammad Abdul-Mageed; Amr Keleg; AbdelRahim Elmadany; Chiyu Zhang; Injy Hamed; Walid Magdy; Houda Bouamor; Nizar Habash,,,arabicnlp2024.txt
+6,2024,paper,Arabic Train at NADI 2024 shared task: LLMs’ Ability to Translate Arabic Dialects into Modern Standard Arabic,Anastasiia Demidova; Hanin Atwany; Nour Rabih; Sanad Sha’ban,,,arabicnlp2024.txt
+6,2024,paper,"AlexUNLP-STM at NADI 2024 shared task: Quantifying the Arabic Dialect Spectrum with Contrastive Learning, Weighted Sampling, and BERT-based Regression Ensemble",Abdelrahman Sakr; Marwan Torki; Nagwa El-Makky,,,arabicnlp2024.txt
+6,2024,paper,NLP_DI at NADI 2024 shared task: Multi-label Arabic Dialect Classifications with an Unsupervised Cross-Encoder,Vani Kanjirangat; Tanja Samardzic; Ljiljana Dolamic; Fabio Rinaldi,,,arabicnlp2024.txt
+6,2024,paper,ASOS at NADI 2024 shared task: Bridging Dialectness Estimation and MSA Machine Translation for Arabic Language Enhancement,Omer Nacar; Serry Sibaee; Abdullah Alharbi; Lahouari Ghouti; Anis Koubaa,,,arabicnlp2024.txt
+6,2024,paper,dzNLP at NADI 2024 Shared Task: Multi-Classifier Ensemble with Weighted Voting and TF-IDF Features,Mohamed Lichouri; Khaled Lounnas; Zahaf Nadjib; Rabiai Ayoub,,,arabicnlp2024.txt
+6,2024,paper,ELYADATA at NADI 2024 shared task: Arabic Dialect Identification with Similarity-Induced Mono-to-Multi Label Transformation,Amira Karoui; Farah Gharbi; Rami Kammoun; Imen Laouirine; Fethi Bougares,,,arabicnlp2024.txt
+6,2024,paper,Alson at NADI 2024 shared task: Alson - A fine-tuned model for Arabic Dialect Translation,Manan AlMusallam; Samar Ahmad,,,arabicnlp2024.txt
+6,2024,paper,CUFE at NADI 2024 shared task: Fine-Tuning Llama-3 To Translate From Arabic Dialects To Modern Standard Arabic,Michael Ibrahim,,,arabicnlp2024.txt
+6,2024,paper,StanceEval 2024: The First Arabic Stance Detection Shared Task,Nora Saleh Alturayeif; Hamzah Luqman; Zaid Alyafeai; Asma Z. Yamani,,,arabicnlp2024.txt
+6,2024,paper,Team_Zero at StanceEval2024: Frozen PLMs for Arabic Stance Detection,Omar Galal; Abdelrahman Kaseb,,,arabicnlp2024.txt
+6,2024,paper,"ANLP RG at StanceEval2024: Comparative Evaluation of Stance, Sentiment and Sarcasm Detection",Mezghani Amal; Rahma Boujelbane; Mariem Ellouze,,,arabicnlp2024.txt
+6,2024,paper,dzStance at StanceEval2024: Arabic Stance Detection based on Sentence Transformers,Mohamed Lichouri; Khaled Lounnas; Ouaras Rafik; Mohamed ABi; Anis Guechtouli,,,arabicnlp2024.txt
+6,2024,paper,SMASH at StanceEval 2024: Prompt Engineering LLMs for Arabic Stance Detection,Youssef Al Hariri; Ibrahim Abu Farha,,,arabicnlp2024.txt
+6,2024,paper,CUFE at StanceEval2024: Arabic Stance Detection with Fine-Tuned Llama-3 Model,Michael Ibrahim,,,arabicnlp2024.txt
+6,2024,paper,StanceCrafters at StanceEval2024: Multi-task Stance Detection using BERT Ensemble with Attention Based Aggregation,Ahmed Hasanaath; Aisha Alansari,,,arabicnlp2024.txt
+6,2024,paper,MGKM at StanceEval2024 Fine-Tuning Large Language Models for Arabic Stance Detection,Mamoun Alghaslan; Khaled Almutairy,,,arabicnlp2024.txt
+6,2024,paper,AlexUNLP-BH at StanceEval2024: Multiple Contrastive Losses Ensemble Strategy with Multi-Task Learning For Stance Detection in Arabic,Mohamed Badran; Mo’men Hamdy; Marwan Torki; Nagwa El-Makky,,,arabicnlp2024.txt
+6,2024,paper,Rasid at StanceEval: Fine-tuning MARBERT for Arabic Stance Detection,Nouf AlShenaifi; Nourah Alangari; Hadeel Al-Negheimish,,,arabicnlp2024.txt
+6,2024,paper,ISHFMG_TUN at StanceEval: Ensemble Method for Arabic Stance Evaluation System,Ammar Mars; Mustapha Jaballah; Dhaou Ghoul,,,arabicnlp2024.txt
+6,2024,paper,PICT at StanceEval2024: Stance Detection in Arabic using Ensemble of Large Language Models,Ishaan Shukla; Ankit Vaidya; Geetanjali Kale,,,arabicnlp2024.txt
+6,2024,paper,TAO at StanceEval2024 Shared Task: Arabic Stance Detection using AraBERT,Anas Melhem; Osama Hamed; Thaer Sammar,,,arabicnlp2024.txt
+6,2024,paper,WojoodNER 2024: The Second Arabic Named Entity Recognition Shared Task,Mustafa Jarrar; Nagham Hamad; Mohammed Khalilia; Bashar Talafha; AbdelRahim Elmadany; Muhammad Abdul-Mageed,,,arabicnlp2024.txt
+6,2024,paper,muNERa at WojoodNER 2024: Multi-tasking NER Approach,Nouf Alotaibi; Haneen Alhomoud; Hanan Murayshid; Waad Alshammari; Nouf Alshalawi; Sakhar Alkhereyf,,,arabicnlp2024.txt
+6,2024,paper,Addax at WojoodNER 2024: Attention-Based Dual-Channel Neural Network for Arabic Named Entity Recognition,Issam Ait Yahia; Houdaifa Atou; Ismail Berrada,,,arabicnlp2024.txt
+6,2024,paper,DRU at WojoodNER 2024: A Multi-level Method Approach,Hadi Hamoud; Chadi Abou Chakra; Nancy Hamdan; Osama Rakan Al Mraikhat; Doha Albared; Fadi Zaraket,,,arabicnlp2024.txt
+6,2024,paper,Bangor University at WojoodNER 2024: Advancing Arabic Named Entity Recognition with CAMeLBERT-Mix,Norah Alshammari,,,arabicnlp2024.txt
+6,2024,paper,DRU at WojoodNER 2024: ICL LLM for Arabic NER,Nancy Hamdan; Hadi Hamoud; Chadi Abou Chakra; Osama Rakan Al Mraikhat; Doha Albared; Fadi Zaraket,,,arabicnlp2024.txt
+6,2024,paper,mucAI at WojoodNER 2024: Arabic Named Entity Recognition with Nearest Neighbor Search,Ahmed Abdou; Tasneem Mahmoud,,,arabicnlp2024.txt
+6,2024,session,Organizers,,,,arabicnlp2024.txt
+6,2024,talk,Organizing committee,Nizar Habash (organizer); Houda Bouamor (organizer); Ramy Eskander (organizer); Nadi Tomeh (organizer); Ibrahim Abu Farha (organizer); Ahmed Abdelali (organizer); Samia Touileb (organizer); Injy Hamed (organizer); Yaser Onaizan (organizer); Bashar Alhafni (organizer); Wissam Antoun (organizer); Salam Khalifa (organizer); Hatem Haddad (organizer); Imed Zitouni (organizer); Badr AlKhamissi (organizer); Rawan Almatham (organizer); Khalil Mrini (organizer),Organizers,,arabicnlp2024.txt
+7,2025,paper,"Adapting Falcon3-7B Language Model for Arabic: Methods, Challenges, and Outcomes",Basma El Amel Boussaha; Mohammed Alyafeai; Ahmed Alzubaidi; Leen Al Qadi; Shaikha Alsuwaidi; Hakim Hacid,,,arabicnlp2025.txt
+7,2025,paper,ArabJobs: A Multinational Corpus of Arabic Job Ads,Mo El-Haj,,,arabicnlp2025.txt
+7,2025,paper,Semitic Root Encoding: Tokenization Based on the Templatic Morphology of Semitic Languages in NMT,Brendan T. Hatch; Stephen D. Richardson,,,arabicnlp2025.txt
+7,2025,paper,"3LM: Bridging Arabic, STEM, and Code through Benchmarking",Basma El Amel Boussaha; Leen Al Qadi; Mugariya Farooq; Shaikha Alsuwaidi; Giulia Campesan; Ahmed Alzubaidi; Mohammed Alyafeai; Hakim Hacid,,,arabicnlp2025.txt
+7,2025,paper,TuniFra: A Tunisian Arabic Speech Corpus with Orthographic Transcriptions and French Translations,Alex Choux; Marko Avila; Josep Crego; Fethi Bougares; Antoine Laurent,,,arabicnlp2025.txt
+7,2025,paper,The Cross-Lingual Cost: Retrieval Biases in RAG over Arabic-English Corpora,Chen Amiraz; Yaroslav Fyodorov; Elad Haramaty; Zohar Karnin; Liane Lewin-Eytan,,,arabicnlp2025.txt
+7,2025,paper,Open-domain Arabic Conversational Question Answering with Question Rewriting,Mariam E. Hassib; Nagwa El-Makky; Marwan Torki,,,arabicnlp2025.txt
+7,2025,paper,ATHAR: A High-Quality and Diverse Dataset for Classical Arabic to English Translation,Mohammed Sabry Mohammed; Mohammed Khalil,,,arabicnlp2025.txt
+7,2025,paper,"A-SEA3L-QA: A Fully Automated Self-Evolving, Adversarial Workflow for Arabic Long-Context Question-Answer Generation",Kesen Wang; Daulet Toibazar; Pedro J Moreno Mengibar,,,arabicnlp2025.txt
+7,2025,paper,Lemmatizing Dialectal Arabic with Sequence-to-Sequence Models,Mostafa Saeed; Nizar Habash,,,arabicnlp2025.txt
+7,2025,paper,Saudi-Alignment Benchmark: Assessing LLMs Alignment with Cultural Norms and Domain Knowledge in the Saudi Context,Manal Alhassoun; Imaan Mohammed Alkhanen; Nouf Alshalawi; Ibtehal Baazeem; Waleed Alsanie,,,arabicnlp2025.txt
+7,2025,paper,AraHalluEval: A Fine-grained Hallucination Evaluation Framework for Arabic LLMs,Aisha Alansari; Hamzah Luqman,,,arabicnlp2025.txt
+7,2025,paper,Evaluating Prompt Relevance in Arabic Automatic Essay Scoring: Insights from Synthetic and Real-World Data,Chatrine Qwaider; Kirill Chirkunov; Bashar Alhafni; Nizar Habash; Ted Briscoe,,,arabicnlp2025.txt
+7,2025,paper,WojoodOntology: Ontology-Driven LLM Prompting for Unified Information Extraction Tasks,Alaa Aljabari; Nagham Hamad; Mohammed Khalilia; Mustafa Jarrar,,,arabicnlp2025.txt
+7,2025,paper,Tahḏīb: A Rhythm-Aware Phrase Insertion for Classical Arabic Poetry Composition,Mohamad Elzohbi; Richard Zhao,,,arabicnlp2025.txt
+7,2025,paper,Can LLMs Directly Retrieve Passages for Answering Questions from Qur’an?,Sohaila Eltanbouly; Salam Albatarni; Shaimaa Hassanein; Tamer Elsayed,,,arabicnlp2025.txt
+7,2025,paper,ArabEmoNet: A Lightweight Hybrid 2D CNN-BiLSTM Model with Attention for Robust Arabic Speech Emotion Recognition,Ali Abouzeid; Bilal Elbouardi; Mohamed Maged; Shady Shehata,,,arabicnlp2025.txt
+7,2025,paper,Capturing Intra-Dialectal Variation in Qatari Arabic: A Corpus of Cultural and Gender Dimensions,Houda Bouamor; Sara Al-Emadi; Zeinab Ibrahim; Hany Fazzaa; Aisha Al-Sultan,,,arabicnlp2025.txt
+7,2025,paper,Feature Engineering is not Dead: A Step Towards State of the Art for Arabic Automated Essay Scoring,Marwan Sayed; Sohaila Eltanbouly; May Bashendy; Tamer Elsayed,,,arabicnlp2025.txt
+7,2025,paper,Assessing Large Language Models on Islamic Legal Reasoning: Evidence from Inheritance Law Evaluation,Abdessalam Bouchekif; Samer Rashwani; Heba Sbahi; Shahd Gaben; Mutaz al-Khatib; Mohammed Ghaly,,,arabicnlp2025.txt
+7,2025,paper,BALSAM: A Platform for Benchmarking Arabic Large Language Models,Rawan Almatham; Kareem Darwish; Raghad Al-Rasheed; Waad Alshammari; Muneera Alhoshan; Amal Almazrua; Asma Al Wazrah; Mais Alheraki; Firoj Alam; Preslav Nakov; Norah Alzahrani; Eman AlBilali; Nizar Habash; Abdelrahman El-Sheikh; Muhammad Morsy Elmallah; Haonan Li; Hamdy Mubarak; Mohamed Anwar; Zaid Alyafeai; Ahmed Abdelali; Nora Altwairesh; Maram Hasanain; Abdulmohsen Al-Thubaity; Shady Shehata; Bashar Alhafni; Injy Hamed; Go Inoue; Khalid N. Elmadani; Ossama Obeid; Fatima Haouari; Tamer Elsayed; Emad A. Alghamdi; Khalid Almubarak; Saied Alshahrani; Ola Aljarrah; Safa Alajlan; Areej Alshaqarawi; Maryam Alshihri; Sultana Alghurabi; Atikah Alzeghayer; Afrah Altamimi; Abdullah Alfaifi; Abdulrahman Alosaimy,,,arabicnlp2025.txt
+7,2025,paper,TEDxTN: A Three-way Speech Translation Corpus for Code-Switched Tunisian Arabic - English,Fethi Bougares; Salima Mdhaffar; Haroun Elleuch; Yannick Estève,,,arabicnlp2025.txt
+7,2025,paper,AutoArabic: A Three-Stage Framework for Localizing Video-Text Retrieval Benchmarks,Mohamed Eltahir; Osamah Sarraj; Abdulrahman M. Alfrihidi; Taha Alshatiri; Mohammed Khurd; Mohammed Bremoo; Tanveer Hussain,,,arabicnlp2025.txt
+7,2025,paper,Zero-Shot and Fine-Tuned Evaluation of Generative LLMs for Arabic Word Sense Disambiguation,Yossra Noureldien; Abdelrazig Mohamed; Farah Attallah,,,arabicnlp2025.txt
+7,2025,paper,Nile-Chat: Egyptian Language Models for Arabic and Latin Scripts,Guokan Shang; Hadi Abdine; Ahmad Chamma; Amr Mohamed; Mohamed Anwar; Abdelaziz Bounhar; Omar El Herraoui; Preslav Nakov; Michalis Vazirgiannis; Eric P. Xing,,,arabicnlp2025.txt
+7,2025,paper,Mind the Gap: A Review of Arabic Post-Training Datasets and Their Limitations,Mohammed Alkhowaiter; Norah Alshahrani; Saied Alshahrani; Reem I. Masoud; Alaa Alzahrani; Deema Alnuhait; Emad A. Alghamdi; Khalid Almubarak,,,arabicnlp2025.txt
+7,2025,paper,Bridging Dialectal Gaps in Arabic Medical LLMs through Model Merging,Ahmed Ibrahim; Abdullah Hosseini; Hoda Helmy; Wafa Lakhdhar; Ahmed Serag,,,arabicnlp2025.txt
+7,2025,paper,Tool Calling for Arabic LLMs: Data Strategies and Instruction Tuning,Asım Ersoy; Enes Altinisik; Kareem Darwish; Husrev Taha Sencar,,,arabicnlp2025.txt
+7,2025,paper,Toward Culturally-Aware Arabic Debate Platforms with NLP Support,Khalid Al Khatib; Mohammad Khader,,,arabicnlp2025.txt
+7,2025,paper,Modeling North African Dialects from Standard Languages,Yassine Toughrai; Kamel Smaili; David Langlois,,,arabicnlp2025.txt
+7,2025,paper,Learning Word Embeddings from Glosses: A Multi-Loss Framework for Arabic Reverse Dictionary Tasks,Engy Ibrahim; Farhah Adel; Marwan Torki; Nagwa El-Makky,,,arabicnlp2025.txt
+7,2025,paper,ALARB: An Arabic Legal Argument Reasoning Benchmark,Harethah Abu Shairah; Somayah AlHarbi; Abdulaziz AlHussein; Sameer Alsabea; Omar Shaqaqi; Hebah AlShamlan; Omar Knio; George Turkiyyah,,,arabicnlp2025.txt
+7,2025,paper,Transfer or Translate? Argument Mining in Arabic with No Native Annotations,Sara Nabhani; Khalid Al Khatib,,,arabicnlp2025.txt
+7,2025,paper,An Exploration of Knowledge Editing for Arabic,Basel Mousi; Nadir Durrani; Fahim Dalvi,,,arabicnlp2025.txt
+7,2025,paper,Octopus: Towards Building the Arabic Speech LLM Suite,Sara Althubaiti; Vasista Sai Lodagala; Tjad Clark; Yousseif Ahmed Elshahawy; Daniel Izham; Abdullah Alrajeh; Aljawahrah Bin Tamran; Ahmed Ali,,,arabicnlp2025.txt
+7,2025,paper,ArabicWeb-Edu: Educational Quality Data for Arabic LLM Training,Majd Hawasly; Tasnim Mohiuddin; Hamdy Mubarak; Sabri Boughorbel,,,arabicnlp2025.txt
+7,2025,paper,AMCrawl: An Arabic Web-Scale Dataset of Interleaved Image-Text Documents and Image-Text Pairs,Shahad Aboukozzana; Muhammad Kamran J Khan; Ahmed Ali,,,arabicnlp2025.txt
+7,2025,paper,DialG2P: Dialectal Grapheme-to-Phoneme. Arabic as a Case Study,Majd Hawasly; Hamdy Mubarak; Ahmed Abdelali; Ahmed Ali,,,arabicnlp2025.txt
+7,2025,paper,"Shawarma Chats: A Benchmark Exact Dialogue & Evaluation Platter in Egyptian, Maghrebi & Modern Standard Arabic—A Triple-Dialect Feast for Hungry Language Models",Kamyar Zeinalipour; Mohamed Zaky Saad; Oumaima Attafi; Marco Maggini; Marco Gori,,,arabicnlp2025.txt
+7,2025,paper,The AraGenEval Shared Task on Arabic Authorship Style Transfer and AI Generated Text Detection,Shadi Abudalfa; Saad Ezzini; Ahmed Abdelali; Hamza Alami; Abdessamad Benlahbib; Salmane Chafik; Mo El-Haj; Abdelkader El Mahdaouy; Mustafa Jarrar; Salima Lamsiyah; Hamzah Luqman,,,arabicnlp2025.txt
+7,2025,paper,MISSION at AraGenEval Shared Task: Enhanced Arabic Authority Classification,Thamer Maseer Alharbi,,,arabicnlp2025.txt
+7,2025,paper,Nojoom.AI at AraGenEval Shared Task: Arabic Authorship Style Transfer,Hafsa Kara Achira; Mourad Bouache; Mourad Dahmane,,,arabicnlp2025.txt
+7,2025,paper,LMSA at AraGenEval Shared Task: Ensemble-Based Detection of AI-Generated Arabic Text Using Multilingual and Arabic-Specific Models,Kaoutar Zita; Attia Nehar; Abdelkader Khelil; Slimane Bellaouar; Hadda Cherroun,,,arabicnlp2025.txt
+7,2025,paper,Amr&MohamedSabaa at AraGenEval shared task: Arabic Authorship Identification using Term Frequency – Inverse Document Frequency Features with Supervised Machine Learning,Amr Sabaa; Mohamed Sabaa,,,arabicnlp2025.txt
+7,2025,paper,NLP_wizard at AraGenEval shared task: Embedding-Based Classification for AI Detection and Authorship Attribution,Mena Hany,,,arabicnlp2025.txt
+7,2025,paper,PTUK-HULAT at AraGenEval Shared Task: Fine-tuning XLM-RoBERTa for AI-Generated Arabic News Detection,Tasneem Duridi; Areej Jaber; Paloma Martinez,,,arabicnlp2025.txt
+7,2025,paper,ANLPers at AraGenEval Shared Task: Descriptive Author Tokens for Transparent Arabic Authorship Style Transfer,Omer Nacar; Mahmoud Reda; Serry Sibaee; Yasser Alhabashi; Adel Ammar; Wadii Boulila,,,arabicnlp2025.txt
+7,2025,paper,Athership at AraGenEval Shared Task: Identifying Arabic Authorship with a Dual-Model Logit Fusion,Mohamed Amin; Mahmoud Rady; Mariam Hossam; Sara Gaballa; Eman Samir; Maria Bassem; Nisreen Hisham; Ayman Khalafallah,,,arabicnlp2025.txt
+7,2025,paper,Sebaweh at AraGenEval Shared Task: BERENSE - BERt based ENSEmbler for Arabic Authorship Identification,Muhammad Helmy; Batool Najeh Balah; Ahmed Mohamed Sallam; Ammar Sherif,,,arabicnlp2025.txt
+7,2025,paper,CUET-NLP_Team_SS306 at AraGenEval Shared Task: A Transformer-based Framework for Detecting AI-Generated Arabic Text,Sowrav Nath; Shadman Saleh; Kawsar Ahmed; Mohammed Moshiul Hoque,,,arabicnlp2025.txt
+7,2025,paper,BUSTED at ARATECT Shared Task: A Comparative Study of Transformer-Based Models for Arabic AI-Generated Text Detection,Ali Zain; Sareem Farooqui; Muhammad Rafi,,,arabicnlp2025.txt
+7,2025,paper,CIOL at AraGenEval shared task: Authorship Identification and AI Generated Text Detection in Arabic using Pretrained Models,Sadia Tasnim Meem; Azmine Toushik Wasi,,,arabicnlp2025.txt
+7,2025,paper,Osint at AraGenEval shared task: Fine-Tuned Modeling for Tracking Style Signatures and AI Generation in Arabic Texts,Shifali Agrahari; Hemanth Prakash Simhadri; Ashutosh Kumar Verma; Ranbir Singh Sanasam,,,arabicnlp2025.txt
+7,2025,paper,MarsadLab at AraGenEval Shared Task: LLM-Based Approaches to Arabic Authorship Style Transfer and Identification,Md. Rafiul Biswas; Mabrouka Bessghaier; Firoj Alam; Wajdi Zaghouani,,,arabicnlp2025.txt
+7,2025,paper,REGLAT at AraGenEval shared task: Morphology-Aware AraBERT for Detecting Arabic AI-Generated Text,Mariam Francies; Nsrin Ashraf; Mohammed Aldawsari; Hamada Nayel,,,arabicnlp2025.txt
+7,2025,paper,Jenin at AraGenEval Shared Task: Parameter-Efficient Fine-Tuning and Layer-Wise Analysis of Arabic LLMs for Authorship Style Transfer and Classification,Huthayfa Malhis; Mohammad Tami; Huthaifa I. Ashqar,,,arabicnlp2025.txt
+7,2025,paper,AraHealthQA 2025: The First Shared Task on Arabic Health Question Answering,Hassan Alhuzali; Walid Al-Eisawi; Muhammad Abdul-Mageed; Chaimae Abouzahir; Mouath Abu-Daoud; Ashwag Alasmari; Renad Al-Monef; Ali Alqahtani; Lama Ayash; Leen Kharouf; Farah E. Shamout; Nizar Habash,,,arabicnlp2025.txt
+7,2025,paper,NYUAD at AraHealthQA Shared Task: Benchmarking the Medical Understanding and Reasoning of Large Language Models in Arabic Healthcare Tasks,Nouar AlDahoul; Yasir Zaki,,,arabicnlp2025.txt
+7,2025,paper,MedLingua at MedArabiQ2025: Zero- and Few-Shot Prompting of Large Language Models for Arabic Medical QA,Fatimah Mohamed Emad Elden; Mumina Ab. Abukar,,,arabicnlp2025.txt
+7,2025,paper,"Sakinah-AI at MentalQA: A Comparative Study of Few-Shot, Optimized, and Ensemble Methods for Arabic Mental Health Question Classification",Fatimah Mohamed Emad Elden; Mumina Ab. Abukar,,,arabicnlp2025.txt
+7,2025,paper,MindLLM at AraHealthQA 2025 Track 1: Leveraging Large Language Models for Mental Health Question Answering,Nejood Abdulaziz Bin Eshaq,,,arabicnlp2025.txt
+7,2025,paper,Quasar at AraHealthQA Track 1 : Leveraging Zero-Shot Large Language Models for Question and Answer Categorization in Arabic Mental Health,Adiba Fairooz Chowdhury; Md Sagor Chowdhury,,,arabicnlp2025.txt
+7,2025,paper,Binary_Bunch at AraHealthQA Track 1: Arabic Mental Health Q&A Classification Using Data Augmentation and Transformer Models,Sajib Bhattacharjee; Ratnajit Dhar; Kawsar Ahmed; Mohammed Moshiul Hoque,,,arabicnlp2025.txt
+7,2025,paper,!MSA at AraHealthQA 2025 Shared Task: Enhancing LLM Performance for Arabic Clinical Question Answering through Prompt Engineering and Ensemble Learning,Mohamed Younes; Seif Ahmed; Mohamed Basem,,,arabicnlp2025.txt
+7,2025,paper,Sindbad at AraHealthQA Track 1: Leveraging Large Language Models for Mental Health Q&A,AbdulRahman A. Morsy; Saad Mankarious; Ayah Zirikly,,,arabicnlp2025.txt
+7,2025,paper,Arabic Mental Health Question Answering: A Multi-Task Approach with Advanced Retrieval-Augmented Generation,AbdelAziz Amr; Mamdouh Koritam; Mohamed Youssef; Marwa Aldeeb; Ensaf H. Mohamed,,,arabicnlp2025.txt
+7,2025,paper,AraMinds at AraHealthQA 2025: A Retrieval-Augmented Generation System for Fine-Grained Classification and Answer Generation of Arabic Mental Health Q&A,Mohamed Zaytoon; Ahmed Mahmoud Salem; Ahmed Sakr; Hossam Elkordi,,,arabicnlp2025.txt
+7,2025,paper,Fahmni at AraHealthQA Track 1: Multi-Agent Retrieval-Augmented Generation and Multi-Label Classification for Arabic Mental Health Q&A,Caroline Sabty; Mohamad Rasmy; Mohamed Eyad Badran; Nourhan Sakr; Alia El Bolock,,,arabicnlp2025.txt
+7,2025,paper,MedGapGab at AraHealthQA: Modular LLM Assignment for Gaps and Gabs in Arabic Medical Question Answering,Baraa Hikal,,,arabicnlp2025.txt
+7,2025,paper,Egyhealth at General Arabic Health QA (MedArabiQ): An Enhanced RAG Framework with Large-Scale Arabic Q&A Medical Data,Hossam Amer; Rawan Tarek Taha; Gannat Elsayed; Ensaf H. Mohamed,,,arabicnlp2025.txt
+7,2025,paper,mucAI at AraHealthQA 2025: Explain–Retrieve–Verify (ERV) Workflow for Multi-Label Arabic Health QA Classification,Ahmed Abdou,,,arabicnlp2025.txt
+7,2025,paper,MarsadLab at AraHealthQA: Hybrid Contextual–Lexical Fusion with AraBERT for Question and Answer Categorization,Mabrouka Bessghaier; Shimaa Ibrahim; Md. Rafiul Biswas; Wajdi Zaghouani,,,arabicnlp2025.txt
+7,2025,paper,BAREC Shared Task 2025 on Arabic Readability Assessment,Khalid N. Elmadani; Bashar Alhafni; Hanada Taha; Nizar Habash,,,arabicnlp2025.txt
+7,2025,paper,Syntaxa at BAREC Shared Task 2025: BERTnParse - Fusion of BERT and Dependency Graphs for Readability Prediction,Ahmed Bahloul,,,arabicnlp2025.txt
+7,2025,paper,GNNinjas at BAREC Shared Task 2025: Lexicon-Enriched Graph Modeling for Arabic Document Readability Prediction,Passant Elchafei; Mayar Osama; Mohamad Rageh; Mervat Abu-Elkheir,,,arabicnlp2025.txt
+7,2025,paper,ZAI at BAREC Shared Task 2025: AraBERT CORAL for Fine Grained Arabic Readability,Ahmad M. Nazzal,,,arabicnlp2025.txt
+7,2025,paper,ANLPers at BAREC Shared Task 2025: Readability of Embeddings Training Neural Readability Classifiers on the BAREC Corpus,Serry Sibaee; Omer Nacar; Yasser Alhabashi; Adel Ammar; Wadii Boulila,,,arabicnlp2025.txt
+7,2025,paper,MarsadLab at BAREC Shared Task 2025: Strict-Track Readability Prediction with Specialized AraBERT Models on BAREC,Shimaa Ibrahim; Md. Rafiul Biswas; Mabrouka Bessghaier; Wajdi Zaghouani,,,arabicnlp2025.txt
+7,2025,paper,SATLab at BAREC Shared Task 2025: Optimizing a Language-Independent System for Fine-Grained Readability Assessment,Yves Bestgen,,,arabicnlp2025.txt
+7,2025,paper,MorphoArabia at BAREC Shared Task 2025: A Hybrid Architecture with Morphological Analysis for Arabic Readability Assessment,Fatimah Mohamed Emad Elden,,,arabicnlp2025.txt
+7,2025,paper,!MSA at BAREC Shared Task 2025: Ensembling Arabic Transformers for Readability Assessment,Mohamed Basem; Mohamed Younes; Seif Ahmed; Abdelrahman Moustafa,,,arabicnlp2025.txt
+7,2025,paper,Qais at BAREC Shared Task 2025: A Fine-Grained Approach for Arabic Readability Classification Using a pre-trained model,Samar Ahmad,,,arabicnlp2025.txt
+7,2025,paper,mucAI at BAREC Shared Task 2025: Towards Uncertainty Aware Arabic Readability Assessment,Ahmed Abdou,,,arabicnlp2025.txt
+7,2025,paper,AMAR at BAREC Shared Task 2025: Arabic Meta-learner for Assessing Readability,Mostafa Saeed; Rana Waly; Abdelaziz Ashraf Hussein,,,arabicnlp2025.txt
+7,2025,paper,Noor at BAREC Shared Task 2025: A Hybrid Transformer-Feature Architecture for Sentence-level Readability Assessment,Nour Rabih,,,arabicnlp2025.txt
+7,2025,paper,PalNLP at BAREC Shared Task 2025: Predicting Arabic Readability Using Ordinal Regression and K-Fold Ensemble Learning,Mutaz Ayesh,,,arabicnlp2025.txt
+7,2025,paper,Pixels at BAREC Shared Task 2025: Visual Arabic Readability Assessment,Ben Sapirstein,,,arabicnlp2025.txt
+7,2025,paper,Phantoms at BAREC Shared Task 2025: Enhancing Arabic Readability Prediction with Hybrid BERT and Linguistic Features,Ahmed Alhassan; Asim Mohamed; Moayad Elamin,,,arabicnlp2025.txt
+7,2025,paper,STBW at BAREC Shared Task 2025: AraBERT-v2 with MSE-SoftQWK Loss for Sentence-Level Arabic Readability,Saoussan Trigui,,,arabicnlp2025.txt
+7,2025,paper,LIS at BAREC Shared Task 2025: Multi-Scale Curriculum Learning for Arabic Sentence-Level Readability Assessment Using Pre-trained Language Models,Anya Amel Nait Djoudi; Patrice Bellot; Adrian-Gabriel Chifu,,,arabicnlp2025.txt
+7,2025,paper,ImageEval 2025: The First Arabic Image Captioning Shared Task,Ahlam Bashiti; Alaa Aljabari; Hadi Hamoud; Md. Rafiul Biswas; Bilal Shalash; Mustafa Jarrar; Fadi Zaraket; George Mikros; Ehsaneddin Asgari; Wajdi Zaghouani,,,arabicnlp2025.txt
+7,2025,paper,Codezone Research Group at ImageEval Shared-Task 2: Arabic Image Captioning Using BLIP and M2M100: A Two-Stage Translation Approach for ImageEval 2025,Abdulkadir Shehu Bichi,,,arabicnlp2025.txt
+7,2025,paper,BZU-AUM@ImageEval2025: An Arabic Image Captioning Dataset for Conflict Narratives with Human Annotation,Mohammed Alkhanafseh; Ola Surakhi; Abdallah Abedaljalill,,,arabicnlp2025.txt
+7,2025,paper,ImpactAi at ImageEval 2025 Shared Task: Region-Aware Transformers for Arabic Image Captioning – A Case Study on the Palestinian Narrative,Rabee Al-Qasem; Mohannad Hendi,,,arabicnlp2025.txt
+7,2025,paper,VLCAP at ImageEval 2025 Shared Task: Multimodal Arabic Captioning with Interpretable Visual Concept Integration,Passant Elchafei; Amany Fashwan,,,arabicnlp2025.txt
+7,2025,paper,PhantomTroupe at ImageEval 2025 Shared Task: Multimodal Arabic Image Captioning through Translation-Based Fine-Tuning of LLM Models,Muhammad Abu Horaira; Farhan Amin; Sakibul Hasan; Md. Tanvir Ahammed Shawon; Muhammad Ibrahim Khan,,,arabicnlp2025.txt
+7,2025,paper,NU_Internship team at ImageEval 2025: From Zero-Shot to Ensembles: Enhancing Grounded Arabic Image Captioning,Rana Gaber; Seif Eldin Amgad; Ahmed Sherif Nasri; Mohamed Ibrahim Ragab; Ensaf H. Mohamed,,,arabicnlp2025.txt
+7,2025,paper,Averroes at ImageEval 2025 Shared Task: Advancing Arabic Image Captioning with Augmentation and Two-Stage Generation,Mariam Saeed; Sarah Elshabrawy; Abdelrahman Hagrass; Mazen Yasser; Ayman Khalafallah,,,arabicnlp2025.txt
+7,2025,paper,AZLU at ImagEval Shared Task: Bridging Linguistics and Cultural Gaps in Arabic Image Captioning,Sarah Yassine,,,arabicnlp2025.txt
+7,2025,paper,Iqra’Eval: A Shared Task on Qur’anic Pronunciation Assessment,Yassine El Kheir; Amit Meghanani; Hawau Olamide Toyin; Nada Almarwani; Omnia Ibrahim; Yousseif Ahmed Elshahawy; Mostafa Shahin; Ahmed Ali,,,arabicnlp2025.txt
+7,2025,paper,Hafs2Vec: A System for the IqraEval Arabic and Qur’anic Phoneme-level Pronunciation Assessment,Ahmed Ibrahim,,,arabicnlp2025.txt
+7,2025,paper,Phoneme-level mispronunciation detection in Quranic recitation using ShallowTransformer,Mohamed Nadhir Daoud; Mohamed Anouar Ben Messaoud,,,arabicnlp2025.txt
+7,2025,paper,ANPLers at IqraEval Shared task: Adapting Whisper-large-v3 as Speech-to-Phoneme for Qur’anic Recitation Mispronunciation Detection,Nour Qandos; Serry Sibaee; Samar Ahmad; Omer Nacar; Adel Ammar; Wadii Boulila; Yasser Alhabashi,,,arabicnlp2025.txt
+7,2025,paper,AraS2P: Arabic Speech-to-Phonemes System,Bassam Mattar; Mohamed Fayed; Ayman Khalafallah,,,arabicnlp2025.txt
+7,2025,paper,Metapseud at Iqra’Eval: Domain Adaptation with Multi-Stage Fine-Tuning for Phoneme-Level Qur’anic Mispronunciation Detection,Ayman Mansour,,,arabicnlp2025.txt
+7,2025,paper,IslamicEval 2025: The First Shared Task of Capturing LLMs Hallucination in Islamic Content,Hamdy Mubarak; Rana Malhas; Watheq Mansour; Abubakr Mohamed; Mahmoud Fawzi; Majd Hawasly; Tamer Elsayed; Kareem Darwish; Walid Magdy,,,arabicnlp2025.txt
+7,2025,paper,NUR at IslamicEval 2025 Shared Task: Retrieval-Augmented LLMs for Qur’an and Hadith QA,Serag Amin; Ranwa Aly; Yara Allam; Yomna Eid; Ensaf H. Mohamed,,,arabicnlp2025.txt
+7,2025,paper,"BurhanAI at IslamicEval 2025 Shared Task: Combating Hallucinations in LLMs for Islamic Content; Evaluation, Correction, and Retrieval-Based Solution",Arij Al Adel; Abu Bakr Soliman; Mohamed Sakher Sawan; Rahaf Al-Najjar; Sameh Amin,,,arabicnlp2025.txt
+7,2025,paper,HUMAIN at IslamicEval 2025 Shared Task 1: A Three-Stage LLM-Based Pipeline for Detecting and Correcting Hallucinations in Quran and Hadith,Arwa Omayrah; Sakhar Alkhereyf; Ahmed Abdelali; Abdulmohsen Al-Thubaity; Jeril Kuriakose; Ibrahim AbdulMajeed,,,arabicnlp2025.txt
+7,2025,paper,TCE at IslamicEval 2025: Retrieval-Augmented LLMs for Quranic and Hadith Content Identification and Verification,Mohammed ElKoumy; Khalid Allam; Ahmad Tamer; Mohamed Alqablawi,,,arabicnlp2025.txt
+7,2025,paper,ThinkDrill at IslamicEval 2025 Shared Task: LLM Hybrid Approach for Qur’an and Hadith Question Answering,Eman Elrefai; Toka Khaled; Ahmed Soliman,,,arabicnlp2025.txt
+7,2025,paper,Burhan at IslamicEval: Fact-Augmented and LLM-Driven Retrieval for Islamic QA,Mohammad Basheer; Watheq Mansour; Abdulhamid Touma; Ahmad Qadeib Alban,,,arabicnlp2025.txt
+7,2025,paper,Isnad AI at IslamicEval 2025: A Rule-Based System for Identifying Religious Texts in LLM Outputs,Fatimah Mohamed Emad Elden,,,arabicnlp2025.txt
+7,2025,paper,MAHED Shared Task: Multimodal Detection of Hope and Hate Emotions in Arabic Content,Wajdi Zaghouani; Md. Rafiul Biswas; Mabrouka Bessghaier; Shimaa Ibrahim; George Mikros; Abul Hasnat; Firoj Alam,,,arabicnlp2025.txt
+7,2025,paper,"NYUAD at MAHED Shared Task: Detecting Hope, Hate, and Emotion in Arabic Textual Speech and Multi-modal Memes Using Large Language Models",Nouar AlDahoul; Yasir Zaki,,,arabicnlp2025.txt
+7,2025,paper,NguyenTriet at MAHED Shared Task: Ensemble of Arabic BERT Models with Hierarchical Prediction and Soft Voting for Text-Based Hope and Hate Detection,Nguyen Minh Triet; Thìn Đặng Văn,,,arabicnlp2025.txt
+7,2025,paper,ANLPers at MAHED2025: From Hate to Hope: Boosting Arabic Text Classification,Yasser Alhabashi; Serry Sibaee; Omer Nacar; Adel Ammar; Wadii Boulila,,,arabicnlp2025.txt
+7,2025,paper,LoveHeaven at MAHED 2025: Text-based Hate and Hope Speech Classification Using AraBERT-Twitter Ensemble,Nguyễn Thiên Bảo; Dang Van Thin,,,arabicnlp2025.txt
+7,2025,paper,CIC-NLP at MAHED 2025 TASK 1:Assessing the Role of Bigram Augmentation in Multiclass Arabic Hate and Hope Speech Classification,Tolulope Olalekan Abiola; Oluwatobi Joseph Abiola; Ogunleye Temitope Dasola; Tewodros Achamaleh; Obiadoh Augustine Ekenedilichukwu,,,arabicnlp2025.txt
+7,2025,paper,TranTranUIT at MAHED Shared Task: Multilingual Transformer Ensemble with Advanced Data Augmentation and Optuna-based Hyperparameter Optimization,Trinh Tran Tran; Dang Van Thin,,,arabicnlp2025.txt
+7,2025,paper,YassirEA at MAHED 2025: Fusion-Based Multimodal Models for Arabic Hate Meme Detection,Yassir El Attar,,,arabicnlp2025.txt
+7,2025,paper,AAA at MAHED Text-based Hate and Hope Speech Classification: A Systematic Encoder Evaluation for Arabic Hope and Hate Speech Classification,Ahmed Khalil Elzainy; Mohamed Amin; Ahmed Samir; Hazem Abdelsalam,,,arabicnlp2025.txt
+7,2025,paper,"CUET-823 at MAHED 2025 Shared Task: Large Language Model-Based Framework for Emotion, Offensive, and Hate Detection in Arabic",Ratnajit Dhar; Arpita Mallik,,,arabicnlp2025.txt
+7,2025,paper,AraMinds at MAHED 2025: Leveraging Vision-Language Models and Contrastive Multi-task Learning for Multimodal Hate Speech Detection,Mohamed Zaytoon; Ahmed Mahmoud Salem; Ahmed Sakr; Hossam Elkordi,,,arabicnlp2025.txt
+7,2025,paper,DesCartes-HOPE at MAHED Shared task 2025: Integrating Pragmatic Features for Arabic Hope and Hate Speech Detection,Leila Moudjari; Hacène-Cherkaski Mélissa; Farah Benamara,,,arabicnlp2025.txt
+7,2025,paper,ANLP-UniSo at MAHED Shared Task: Detection of Hate and Hope Speech in Arabic Social Media based on XLM-RoBERTa and Logistic Regression,Yasmine El Abed; Mariem Ben Arbia; Saoussen Ben Chaabene; Omar Trigui,,,arabicnlp2025.txt
+7,2025,paper,REGLAT at MAHED Shared Task: A Hybrid Ensemble-Based System for Arabic Hate Speech Detection,Nsrin Ashraf; Mariam Francies; Tarek Elshishtawy; Hamada Nayel,,,arabicnlp2025.txt
+7,2025,paper,HTU at MAHED Shared Task: Ensemble-Based Classification of Arabic Hate and Hope Speech Using Pre-trained Dialectal Arabic Models,Abdallah Saleh; Mariam M Biltawi,,,arabicnlp2025.txt
+7,2025,paper,"SmolLab_SEU at MAHED Shared Task: Do Arabic-Native Encoders Surpass Multilingual Models in Detecting the Nuances of Hope, Hate, and Emotion?",Md Abdur Rahman; Md Sabbir Dewan; Md. Tofael Ahmed Bhuiyan; Md Ashiqur Rahman,,,arabicnlp2025.txt
+7,2025,paper,Baoflowin502 at MAHED Shared Task: Text-based Hate and Hope Speech Classification,Nguyen Minh Bao; Dang Van Thin,,,arabicnlp2025.txt
+7,2025,paper,AyahVerse at MAHED Shared Task: Fine-Tuning ArabicBERT with Preprocessing for Hope and Hate Detection,Ibad-ur-Rehman Rashid; Muhammad Hashir Khalil,,,arabicnlp2025.txt
+7,2025,paper,"MultiMinds at MAHED 2025: Multimodal and Multitask Approaches for Detecting Emotional, Hate, and Offensive Speech in Arabic Content",Riddhiman Debnath; Abdul Wadud Shakib; Md Saiful Islam,,,arabicnlp2025.txt
+7,2025,paper,joy_2004114 at MAHED Shared Task : Filtering Hate Speech from Memes using A Multimodal Fusion-based Approach,Joy Das; Alamgir Hossain; Mohammed Moshiul Hoque,,,arabicnlp2025.txt
+7,2025,paper,Quasar at MAHED Shared Task : Decoding Emotions and Offense in Arabic Text using LLM and Transformer-Based Approaches,Md Sagor Chowdhury; Adiba Fairooz Chowdhury,,,arabicnlp2025.txt
+7,2025,paper,CUET_Zahra_Duo@Mahed 2025: Hate and Hope Speech Detection in Arabic Social Media Content using Transformer,Walisa Alam; Mehreen Rahman; Shawly Ahsan; Mohammed Moshiul Hoque,,,arabicnlp2025.txt
+7,2025,paper,AraNLP at MAHED 2025 Shared Task: Using AraBERT for Text-based Hate and Hope Speech Classification,Wafaa S. El-Kassas; Enas A. Hakim Khalil,,,arabicnlp2025.txt
+7,2025,paper,Thinking Nodes at MAHED: A Comparative Study of Multimodal Architectures for Arabic Hateful Meme Detection,Itbaan Safwan,,,arabicnlp2025.txt
+7,2025,paper,NADI 2025: The First Multidialectal Arabic Speech Processing Shared Task,Bashar Talafha; Hawau Olamide Toyin; Peter Sullivan; AbdelRahim Elmadany; Abdurrahman Juma; Amirbek Djanibekov; Chiyu Zhang; Hamad Alshehhi; Hanan Aldarmaki; Mustafa Jarrar; Nizar Habash; Muhammad Abdul-Mageed,,,arabicnlp2025.txt
+7,2025,paper,Munsit at NADI 2025 Shared Task 2: Pushing the Boundaries of Multidialectal Arabic ASR with Weakly Supervised Pretraining and Continual Supervised Fine-tuning,Mahmoud Salhab; Shameed Sait; Mohammad Abusheikh; Hasan Abusheikh,,,arabicnlp2025.txt
+7,2025,paper,Lahjati at NADI 2025 A ECAPA-WavLM Fusion with Multi-Stage Optimization,Sanad Albawwab; Omar Qawasmeh,,,arabicnlp2025.txt
+7,2025,paper,Saarland-Groningen at NADI 2025 Shared Task: Effective Dialectal Arabic Speech Processing under Data Constraints,Badr M. Abdullah; Yusser Al Ghussin; Zena Al-Khalili; Ömer Tarik Özyilmaz; Matias Valdenegro-Toro; Simon Ostermann; Dietrich Klakow,,,arabicnlp2025.txt
+7,2025,paper,MarsadLab at NADI Shared Task: Arabic Dialect Identification and Speech Recognition using ECAPA-TDNN and Whisper,Md. Rafiul Biswas; Kais Attia; Shimaa Ibrahim; Mabrouka Bessghaier; Wajdi Zaghouani,,,arabicnlp2025.txt
+7,2025,paper,Abjad AI at NADI 2025: CATT-Whisper: Multimodal Diacritic Restoration Using Text and Speech Representations,Ahmad Ghannam; Naif Alharthi; Faris Alasmary; Kholood Al Tabash; Shouq Sadah; Lahouari Ghouti,,,arabicnlp2025.txt
+7,2025,paper,ELYADATA & LIA at NADI 2025: ASR and ADI Subtasks,Haroun Elleuch; Youssef Saidi; Salima Mdhaffar; Yannick Estève; Fethi Bougares,,,arabicnlp2025.txt
+7,2025,paper,Unicorn at NADI 2025 Subtask 3: GEMM3N-DR: Audio-Text Diacritic Restoration via Fine-tuning Multimodal Arabic LLM,Mohamed Lotfy Elrefai,,,arabicnlp2025.txt
+7,2025,paper,PalmX 2025: The First Shared Task on Benchmarking LLMs on Arabic and Islamic Culture,Fakhraddin Alwajih; Abdellah El Mekki; Hamdy Mubarak; Majd Hawasly; Abubakr Mohamed; Muhammad Abdul-Mageed,,,arabicnlp2025.txt
+7,2025,paper,Hamyaria at PalmX2025: Leveraging Large Language Models to Improve Arabic Multiple-Choice Questions in Cultural and Islamic Domains,Walid Al-Dhabyani; Hamzah A. Alsayadi,,,arabicnlp2025.txt
+7,2025,paper,ISL-NLP at PalmX 2025: Retrieval-Augmented Fine-Tuning for Arabic Cultural Question Answering,Mohamed Gomaa; Noureldin Elmadany,,,arabicnlp2025.txt
+7,2025,paper,ADAPT–MTU HAI at PalmX 2025: Leveraging Full and Parameter‐Efficient LLM Fine‐Tuning for Arabic Cultural QA,Shehenaz Hossain; Haithem Afli,,,arabicnlp2025.txt
+7,2025,paper,CultranAI at PalmX 2025: Data Augmentation for Cultural Knowledge Representation,Hunzalah Hassan Bhatti; Youssef Ahmed; Md Arid Hasan; Firoj Alam,,,arabicnlp2025.txt
+7,2025,paper,MarsadLab at PalmX Shared Task: An LLM Benchmark for Arabic Culture and Islamic Civilization,Md. Rafiul Biswas; Shimaa Ibrahim; Kais Attia; Firoj Alam; Wajdi Zaghouani,,,arabicnlp2025.txt
+7,2025,paper,Star at PalmX 2025: Arabic Cultural Understanding via Targeted Pretraining and Lightweight Fine-tuning,Eman Elrefai; Esraa Khaled; Alhassan Ehab,,,arabicnlp2025.txt
+7,2025,paper,AYA at PalmX 2025: Modeling Cultural and Islamic Knowledge in LLMs,Jannatul Tajrin; Bir Ballav Roy; Firoj Alam,,,arabicnlp2025.txt
+7,2025,paper,Cultura-Arabica: Probing and Enhancing Arabic Cultural Awareness in Large Language Models via LoRA,Pulkit Chatwal; Santosh Kumar Mishra,,,arabicnlp2025.txt
+7,2025,paper,Phoenix at Palmx: Exploring Data Augmentation for Arabic Cultural Question Answering,Houdaifa Atou; Issam Ait Yahia; Ismail Berrada,,,arabicnlp2025.txt
+7,2025,paper,QIAS 2025: Overview of the Shared Task on Islamic Inheritance Reasoning and Knowledge Assessment,Abdessalam Bouchekif; Samer Rashwani; Emad Soliman Ali Mohamed; Mutaz al-Khatib; Heba Sbahi; Shahd Gaben; Wajdi Zaghouani; Aiman Erbad; Mohammed Ghaly,,,arabicnlp2025.txt
+7,2025,paper,NYUAD at QIAS Shared Task: Benchmarking the Legal Reasoning of LLMs in Arabic Islamic Inheritance Cases,Nouar AlDahoul; Yasir Zaki,,,arabicnlp2025.txt
+7,2025,paper,SHA at the QIAS Shared Task: LLMs for Arabic Islamic Inheritance Reasoning,Shatha Altammami,,,arabicnlp2025.txt
+7,2025,paper,ANLPers at QIAS: CoT for Islamic Inheritance,Serry Sibaee; Mahmoud Reda; Omer Nacar; Yasser Alhabashi; Adel Ammar; Wadii Boulila,,,arabicnlp2025.txt
+7,2025,paper,N&N at QIAS 2025: Chain-of-Thought Ensembles with Retrieval-Augmented framework for Classical Arabic Islamic,Nourah Alangari; Nouf AlShenaifi,,,arabicnlp2025.txt
+7,2025,paper,HIAST at QIAS 2025: Retrieval-Augmented LLMs with Top-Hit Web Evidence for Arabic Islamic Reasoning QA,Mohamed Motasim Hamed; Nada Ghneim; Riad Sonbol,,,arabicnlp2025.txt
+7,2025,paper,QU-NLP at QIAS 2025 Shared Task: A Two-Phase LLM Fine-Tuning and Retrieval-Augmented Generation Approach for Islamic Inheritance Reasoning,Mohammad AL-Smadi,,,arabicnlp2025.txt
+7,2025,paper,Transformer Tafsir at QIAS 2025 Shared Task: Hybrid Retrieval-Augmented Generation for Islamic Knowledge Question Answering,Muhammad Abu Ahmad; Mohamad Ballout; Raia Abu Ahmad; Elia Bruni,,,arabicnlp2025.txt
+7,2025,paper,PuxAI at QIAS 2025: Multi-Agent Retrieval-Augmented Generation for Islamic Inheritance and Knowledge Reasoning,Nguyen Xuan Phuc; Thìn Đặng Văn,,,arabicnlp2025.txt
+7,2025,paper,Athar at QIAS2025: LLM-based Question Answering Systems for Islamic Inheritance and Classical Islamic Knowledge,Yossra Noureldien; Hassan Suliman; Farah Attallah; Abdelrazig Mohamed; Sara Abdalla,,,arabicnlp2025.txt
+7,2025,paper,ADAPT–MTU HAI at QIAS2025: Dual-Expert LLM Fine-Tuning and Constrained Decoding for Arabic Islamic Inheritance Reasoning,Shehenaz Hossain; Haithem Afli,,,arabicnlp2025.txt
+7,2025,paper,CVPD at QIAS 2025 Shared Task: An Efficient Encoder-Based Approach for Islamic Inheritance Reasoning,Salah Eddine Bekhouche; Abdellah Zakaria Sellam; Hichem Telli; Cosimo Distante; Abdenour Hadid,,,arabicnlp2025.txt
+7,2025,paper,CIS-RG at QIAS 2025 Shared Task: Approaches for Enhancing Performance of LLM on Islamic Legal Reasoning and its Mathematical Calculations,Osama Farouk Zaki,,,arabicnlp2025.txt
+7,2025,paper,SEA-Team at QIAS 2025: Enhancing LLMs for Question Answering in Islamic Texts,Sanaa Alowaidi; Eric Atwella; Mohammed Ammar Alsalkaa,,,arabicnlp2025.txt
+7,2025,paper,MorAI at QIAS 2025: Collaborative LLM via Voting and Retrieval-Augmented Generation for Solving Complex Inheritance Problems,Jihad R’baiti; Chouaib El Hachimi; Youssef Hmamouche; Amal El Fallah Seghrouchni,,,arabicnlp2025.txt
+7,2025,paper,Gumball at QIAS 2025: Arabic LLM Automated Reasoning in Islamic Inheritance,Eman Elrefai; Mohamed Lotfy Elrefai; Aml Hassan Esmail,,,arabicnlp2025.txt
+7,2025,paper,Tokenizers United at QIAS-2025: RAG-Enhanced Question Answering for Islamic Studies by Integrating Semantic Retrieval with Generative Reasoning,Mohamed Samy; Mayar Boghdady; Marwan El Adawi; Mohamed Nassar; Ensaf Hussein,,,arabicnlp2025.txt
+7,2025,paper,TAQEEM 2025: Overview of The First Shared Task for Arabic Quality Evaluation of Essays in Multi-dimensions,May Bashendy; Salam Albatarni; Sohaila Eltanbouly; Walid Massoud; Houda Bouamor; Tamer Elsayed,,,arabicnlp2025.txt
+7,2025,paper,ARxHYOKA at TAQEEM2025: Comparative Approaches to Arabic Essay Trait Scoring,Mohamad Alnajjar; Ahmad Almoustafa; Tomohiro Nishiyama; Shoko Wakamiya; Eiji Aramaki; Takuya Matsuzaki,,,arabicnlp2025.txt
+7,2025,paper,912 at TAQEEM 2025: A Distribution-aware Approach to Arabic Essay Scoring,Trong-Tai Dam Vu; Thìn Đặng Văn,,,arabicnlp2025.txt
+7,2025,paper,Taibah at TAQEEM 2025: Leveraging GPT-4o for Arabic Essay Scoring,Nada Almarwani; Alaa Alharbi; Samah Aloufi,,,arabicnlp2025.txt
+7,2025,paper,MarsadLab at TAQEEM 2025: Prompt-Aware Lexicon-Enhanced Transformer for Arabic Automated Essay Scoring,Mabrouka Bessghaier; Md. Rafiul Biswas; Amira Dhouib; Wajdi Zaghouani,,,arabicnlp2025.txt
+7,2025,session,Talks and panels,,,,arabicnlp2025.txt
+7,2025,invited,"Beyond Resources: Building an Arabic NLP Ecosystem Rooted in Representation, Collaboration, and Responsibility",Houda Bouamor,Talks and panels,,arabicnlp2025.txt
+7,2025,invited,From Benchmarks to the Real-World Impact: Arabic LLMs in Production,Areeb Alowisheq,Talks and panels,,arabicnlp2025.txt
+7,2025,session,Organizers,,,,arabicnlp2025.txt
+7,2025,talk,Organizing committee,Kareem Darwish (organizer); Ahmed Ali (organizer); Ibrahim Abu Farha (organizer); Samia Touileb (organizer); Imed Zitouni (organizer); Ahmed Abdelali (organizer); Sharefah Al-Ghamdi (organizer); Sakhar Alkhereyf (organizer); Wajdi Zaghouani (organizer); Salam Khalifa (organizer); Badr AlKhamissi (organizer); Rawan Almatham (organizer); Injy Hamed (organizer); Zaid Alyafeai (organizer); Areeb Alowisheq (organizer); Go Inoue (organizer); Khalil Mrini (organizer); Waad Alshammari (organizer),Organizers,,arabicnlp2025.txt
+8,2026,paper,"Same Legal Facts, Different Verdicts: Evaluating Cross-Lingual and Dialectal Robustness in LLM Legal Reasoning",Dana R Alsagheer; Mohammad Kamal; Abdulrahman Kamal; Yang Lu; Nour Diallo; Weidong Shi; Omar Kamal,,,arabicnlp2026.txt
+8,2026,paper,Fine-tuning Small Language Models for Cross-Prompt Arabic Essay Scoring: A Benchmarking Study,Salam Albatarni; Fahim Dalvi; Sohaila Eltanbouly; Tamer Elsayed,,,arabicnlp2026.txt
+8,2026,paper,Align-Extract-Score: Graded Relevance of Arabic Essays,Marwan Sayed; Salam Albatarni; Reem Suwaileh; Tamer Elsayed,,,arabicnlp2026.txt
+8,2026,paper,AraDetox: A Multi-Dialect Arabic Detoxification Dataset,Mo El-Haj,,,arabicnlp2026.txt
+8,2026,paper,Some Dialects are More Equal than Others: Non-Prestigious Arabic Dialectal Bias in LLMs,Mai Mohamed Eida; Ryan Dolan; Paul de Nijs; Jonathan Dunn,,,arabicnlp2026.txt
+8,2026,paper,DAASI: Arabic Text Simplification Corpus for Israeli Government Documents,Natalia Vanetik; Maysa Mosa Abu Shareb; Hussein Abo Ismael,,,arabicnlp2026.txt
+8,2026,paper,"Beyond Gender, Number, and Rationality: Modeling Extended Arabic Morpho-Syntactic Agreement with Aggregation",Bielasan Zaina; Salam Khalifa; Nizar Habash,,,arabicnlp2026.txt
+8,2026,paper,SHAMS: An Audio-Grounded Pronunciation Benchmark for Levantine Arabic,Ben Sapirstein; Roy Mattar; Guy Mor-Lan; Ahlam Mohamed; Letizia Cerqueglini; Morris Alper,,,arabicnlp2026.txt
+8,2026,paper,BAREC-TB: A Dependency Treebank and Parsing Benchmark for Arabic Children’s Texts,Khalid N. Elmadani; Mohamed Adel; Muhammed AbuOdeh; Reem Faraj; Jamila El-Gizuli; Hanada Taha; Nizar Habash,,,arabicnlp2026.txt
+8,2026,paper,"HalluTruthQA: A Fine-Grained Benchmark for Hallucination Detection, Localization, and Explanation in Arabic Question Answering",Abdessalam Bouchekif; Mohammed-En-Nadhir Zighem; Salah Eddine Bekhouche; Hichem Telli; Somaya Eltanbouly; Shahd Gaben; Heba Sbahi; Samer Rashwani; Mutaz al-Khatib; Emad Soliman Ali Mohamed; Mohammed Ghaly; Abdenour Hadid,,,arabicnlp2026.txt
+8,2026,paper,MAQAM: A Richly Annotated Corpus for Quranic Arabic Morphological Analysis and Disambiguation,Mostafa Saeed; Mohammad Amjad; Mahmoud Kassem; Rawan Bondok; Mayar Nassar; Adel Mahmoud Wizani; Salman Elgamal; Mahmoud Reda; Nizar Habash,,,arabicnlp2026.txt
+8,2026,paper,Using LALMs for Pronunciation Error Detection in Arabic,Osama E. Youssef; Ahmed Ali; Walid Magdy,,,arabicnlp2026.txt
+8,2026,paper,Optimizing Inference Cost for Arabic–English Mathematical Reasoning in LLMs,Sahar Melhem; Ahmad Mustafa,,,arabicnlp2026.txt
+8,2026,paper,Shaer: Controlled Arabic Poetry Generation with Meter Subform and Semantic Conditioning,Ahmad Abbas; Tamara Fakih; Nour Fakih; Ammar Mohanna,,,arabicnlp2026.txt
+8,2026,paper,Cultural Understanding in Large Language Models: A Comparative Study with Human Judgments,Elsayed Issa; Kamilia Rahmouni,,,arabicnlp2026.txt
+8,2026,paper,Gahwa: A Computational Lexicon for Emirati Arabic,Saeed Alzaabi; Salam Khalifa; Mostafa Saeed; Shahd Dibas; Hanan Aldarmaki; Nizar Habash,,,arabicnlp2026.txt
+8,2026,paper,"Arabic Safety Alignment as Selective Refusal: An Empirical Study of SFT, DPO, and Guard Calibration",Mohammad Zbeeb; Ammar Mohanna,,,arabicnlp2026.txt
+8,2026,paper,What Makes a Good Fiqh Retriever? Answer Retrieval for Arabic Islamic Jurisprudence,Somaya Eltanbouly; Heba Sbahi; Samer Rashwani; Abdessalam Bouchekif; Mutaz al-Khatib; Shahd Gaben; Mohammed Ghaly,,,arabicnlp2026.txt
+8,2026,paper,From Subwords to Pixels: Evaluating Text Representations for Arabic Machine Translation,Abdelrahman Shaheen; Mohamed Abbas; Tereza Truckova; Yova Kementchedjhieva; Bashar Alhafni,,,arabicnlp2026.txt
+8,2026,paper,SAFIR: A Sub-Dialectal Benchmark for Saudi Arabic–English Machine Translation,Nour Qandos; Omer Nacar; Aya Hamod; Samar Ahmad; Rahaf Saeed Al Hallay; Ahmad Al Rabghi,,,arabicnlp2026.txt
+8,2026,paper,QuranicMMLU: A Cognitively-Aware Benchmark for Evaluating Generative AI Solutions on Quranic Linguistic Knowledge,Rawan El Ghali; Umm Kulsoom; Anas Madkoor; Roaa Abdelmagid; Abdullah Khanafer; Raghad Mousa; Roaa Ibrahim; Hamza Aljaji; Abdallah Alkanani; Ehsaneddin Asgari,,,arabicnlp2026.txt
+8,2026,paper,Comparative Study of Classical NLP and Pretrained Language Models for Tunisian Dialect Processing,Latifa Iben Nasr; Ismail Badache; Lamia Hadrich-Belguith,,,arabicnlp2026.txt
+8,2026,paper,AraMIP: Extending MIPVU Towards Metaphor Identification in Arabic,Mandar Marathe; Manar Ali; Sara Nabhani; Raia Abu Ahmad; Ibrahim Baroud; Omar Momen,,,arabicnlp2026.txt
+8,2026,paper,AraScholar: Calibrating Academic Paraphrasing in Modern Standard Arabic,Omer Nacar; Asma Al Wazrah; Rawan Almatham; Afrah Altamimi; Abdulrahman Alosaimy,,,arabicnlp2026.txt
+8,2026,paper,Arabic-Centric Preference Optimization for Efficient Dialect-Sensitive Machine Translation: A Seq2Seq Approach,Abdelrahman Hisham; Malak Fathallah; Ayman Khalafallah,,,arabicnlp2026.txt
+8,2026,paper,What WER Hides: A Closer Look at Algerian Code-Switched ASR,Othman Istaiteh; Yassine Toughrai; Kamel Smaili; Salima Mdhaffar; David Langlois; Yannick Estève,,,arabicnlp2026.txt
+8,2026,paper,AHA-Memes: A Fine-Grained Multimodal Benchmark for Hate Detection in Arabic Memes,Mohamed Bayan Kmainasi; Ali Ezzat Shahroor; Abul Hasnat; Md. Rafiul Biswas; Wajdi Zaghouani; Firoj Alam,,,arabicnlp2026.txt
+8,2026,paper,Towards Speech ALDi: Predicting the Arabic Level of Dialectness Directly from Speech,Wageeh Khadawardi; Amr Keleg; Walid Magdy,,,arabicnlp2026.txt
+8,2026,paper,Definition-Guided Learning and Root-Stratified Evaluation for Arabic Lexical Semantics,Samar Ahmad; Abdullah I. Alharbi; Omer Nacar; Shahad Altamimi; Yahya Assiri,,,arabicnlp2026.txt
+8,2026,paper,Real-Time Quranic Recitation Assessment on Mobile Devices Using Streaming Inference and Model Compression,Abdelrahman Ayman Amin Mohamed; Abdullah Haytham Mohamed Salah Hedeya,,,arabicnlp2026.txt
+8,2026,paper,KASHAF: A Hierarchical Resource and Pipeline for Arabic Interpretable Semantic Textual Similarity,Fahad AlGhamdi; Abdelati Hawwari; Abdulrahman Alosaimy; Rawan Almatham; Asma Al Wazrah,,,arabicnlp2026.txt
+8,2026,paper,Quanta: A Fine-Grained Dataset and Benchmark for Arabic Machine-Translation Error Analysis,Afraa Alshammari; Ahmad Alahmari; Amal Alaboud; Jaber Ahmed Harthi; Karima Ali Shahwan Alzahrani; Ahnaf Adib; Patrick Brandt; Javier Osorio; Vito D’Orazio; Latifur Khan,,,arabicnlp2026.txt
+8,2026,paper,Beyond Monolithic Libyan Arabic: A Sub-Regional Speech Corpus and Dialect Identification Benchmark,Nour A. Zohdy; Mansour Essgaer,,,arabicnlp2026.txt
+8,2026,paper,SALM: Social Arabic Language Model,Saad Mankarious; Ayah Zirikly,,,arabicnlp2026.txt
+8,2026,paper,Knowledge Graphs and Distributional Readability of Arabic Documents,Mohamad Chhaytle; Hadi Hamoud; Sally Choker; Chadi Abou Chakra; Mohamad Ballout; Fadi Zaraket,,,arabicnlp2026.txt
+8,2026,paper,Why LLM Aggregation Falls Short: Correlated Errors and Selection Gaps in Arabic Punctuation Restoration,Rana Alshaikh; Majedah Alrehiely,,,arabicnlp2026.txt
+8,2026,paper,Child ASR Adaptation with Adult Retention: An Empirical Study,Houssam Eddine-Othman Lachemat; Shammur Absar Chowdhury,,,arabicnlp2026.txt
+8,2026,paper,NADI 2026: The Second Multidialectal Arabic Speech Processing Shared Task,Peter Sullivan; Bashar Talafha; Ahmed Ashraf; Fethi Bougares; Haroun Elleuch; Chiyu Zhang; AbdelRahim Elmadany; Youssef Mohamed; Salima Mdhaffar; Yannick Estève; Mohamed Elhoseiny; Hamzah Luqman; Nizar Habash; Muhammad Abdul-Mageed,,,arabicnlp2026.txt
+8,2026,paper,Sabaa at NADI 2026 Subtask 1.1: Matching Annotation Conventions for Dialectal Arabic ASR,Amr Sabaa; Mohamed Sabaa,,,arabicnlp2026.txt
+8,2026,paper,Aslema at NADI 2026: Data Augmentation for Intent Recognition and Slot Filling,Tajwaar Shafiq; Hunzalah Hassan Bhatti; Firoj Alam; Shammur Absar Chowdhury,,,arabicnlp2026.txt
+8,2026,paper,Abjad AI at NADI 2026 shared task: Overcoming Data Scarcity in Arabic Speech Processing through Augmentation,Hatim Alhumid; Naif Alharthi; Elaf S. Alsaedi; Faris Alasmary; Ahmad Ghannam; Anas Adel Salamah; Shouq Sadah; Lahouari Ghouti,,,arabicnlp2026.txt
+8,2026,paper,The Nile at NADI 2026 Subtask 1.1: A Two-Phase Acoustic Fine-Tuning Strategy for Robust Dialectal Arabic Speech Recognition,Mahmoud Alshrief; Mohamed Bahgat; Mahmoud Zaher; Sahar Selim,,,arabicnlp2026.txt
+8,2026,paper,Wifaq at NADI 2026 Shared Task: Data Expansion and System Combination for Robust Arabic ASR,Sulaiman Alkurbi,,,arabicnlp2026.txt
+8,2026,paper,NAMAA Community at NADI 2026: Mixed-Dialect and Code-Switched Arabic ASR and Spoken Dialect Identification,Mohamed Abdelaziz; Fatimah Mohamed Emad Elden; Mousa Ashraf Abd El Malak; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,CIS-OpenSLU at NADI 2026 Shared Task: ASR-Matched Training and Confidence-Based Rejection for Open-Set Tunisian Arabic Intent Recognition,Salma Khaled Hegazy,,,arabicnlp2026.txt
+8,2026,paper,CodeZone Research Group at NADI 2026 Shared Task: Cross-Domain Score Calibration for Spoken Arabic Dialect Identification,Sarah Yassine; Abdulkadir Shehu Bichi,,,arabicnlp2026.txt
+8,2026,paper,AI Elites at NADI 2026 Shared Task: Selecting on Out-of-Domain Accuracy for Cross-Domain Spoken Arabic Dialect Identification,Musab Iskandar; Mohammed Al-Haig; Adel Sameer Alharbi; Khalid Alharbi; Youssef Mohamed,,,arabicnlp2026.txt
+8,2026,paper,Thakaa at NADI 2026 Shared Task: ROVER Ensembling and Multi-Representation Fusion for Robust Arabic ASR and Dialect Identification,Abdulaziz Otaif; Hazem Bakhshwain; Abdulhamid Aldoobi; Meshal Alamr; Abdullah Aldahlawi,,,arabicnlp2026.txt
+8,2026,paper,KAND CA at NADI 2026 Shared Task: Multi-Stage Fine-Tuning for Spoken Arabic Dialects,Ahmed Wasfy; Nourhan Anber,,,arabicnlp2026.txt
+8,2026,paper,Lynx at the NADI 2026 Shared Task: Exploring ASR Representations and Transcripts for Dialectal Arabic Speech Understanding,Houdaifa Atou; Issam Ait Yahia; Ismail Berrada,,,arabicnlp2026.txt
+8,2026,paper,Resonate at NADI 2026 Shared Task: Robust Speech Recognition and Dialect Identification under Acoustic and Domain Shift,Omar Shoaib; Mohamed Ashraf Sokar; Mohamed Motawie; Omar AboElFottouh; Ahmed Hassouna; Al-Amir Hassan; Nader Essam Zaki; Wael Ali,,,arabicnlp2026.txt
+8,2026,paper,"Itgan at NADI 2026 shared task: Parameter-Efficient Whisper Adaptation for Robust, Mixed-Dialect and Code-Switched Arabic ASR",Ibrahim Almajai,,,arabicnlp2026.txt
+8,2026,paper,BAREC-ST-2026: The Second Shared Task on Arabic Readability Assessment,Khalid N. Elmadani; Bashar Alhafni; Hanada Taha; Nizar Habash,,,arabicnlp2026.txt
+8,2026,paper,HP at BAREC Shared Task 2026: Parameter-Efficient Ordinal Regression and Threshold Optimization for Arabic Readability,Hoàng Phong Đinh; Thìn Đặng Văn,,,arabicnlp2026.txt
+8,2026,paper,thylinao at BAREC Shared Task 2026: Ensembling at the Noise Floor,Maksim Silchenko,,,arabicnlp2026.txt
+8,2026,paper,Northwestern 2 at BAREC Shared Task 2026: CAMeLBERT-Mix for Fine-Grained Arabic Readability Assessment,Eman Sedqy Shlkamy; Wajdi Zaghouani,,,arabicnlp2026.txt
+8,2026,paper,Nile Nexus at BAREC Shared Task 2026: Enhancing Fine-Grained Arabic Readability Assessment through Ordinal-Aware Transformer Ensembling and Decision Calibration,Sumaiya Zaman; Miftahul Jannat Rishta,,,arabicnlp2026.txt
+8,2026,paper,Viper at BAREC Shared Task 2026: Structured Arabic Representations and Robust Multi-Seed Ensembling for Readability Assessment,Nguyen Minh Khang; Nguyen Ngoc Nho; Trong Thanh Le; Thìn Đặng Văn,,,arabicnlp2026.txt
+8,2026,paper,Skywalker at BAREC Shared Task 2026: Multi-Expert PLM Fusion and QWK-Aware Ordinal Decoding,Junhong Liang; Xueqi li,,,arabicnlp2026.txt
+8,2026,paper,NAMAA Community at the BAREC Shared Task 2026: Ordinal-Aware Training for Fine-Grained Arabic Readability Assessment Beyond Architectural Scale,Serry Sibaee; Khloud Al Jallad; Israa Elhosiny; Fatimah Mohamed Emad Elden; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,ZHR at BAREC Shared Task 2026: Ordinal-Objective Ensembles with Threshold Calibration and Silver-Label Pretraining for Arabic Readability Assessment,Mahmoud Zaher,,,arabicnlp2026.txt
+8,2026,paper,"LSI at BAREC Shared Task 2026: A Controlled Study of Training Convergence, Heuristics, and Ensembles for Arabic Sentence-Level Readability",Sahara H. Al-Madi,,,arabicnlp2026.txt
+8,2026,paper,Soloeval at BAREC Shared Task 2026: QWK-Aligned Soft-Label Ordinal Classification with Auxiliary Surface Features for Arabic Readability Assessment,Turab Hussain Usmani,,,arabicnlp2026.txt
+8,2026,paper,AraGenre 2026: A Hierarchical Definition-Guided Arabic Genre Classification Shared Task,Mo El-Haj; Saad Ezzini; Shadi Abudalfa; Mustafa Jarrar; Nguyen Minh Chi; Quan Minh Nguyen,,,arabicnlp2026.txt
+8,2026,paper,Rabee Al-Qasem at AraGenre 2026: Conformer Based Hierarchical Classifier for Arabic Genres,Rabee Al-Qasem,,,arabicnlp2026.txt
+8,2026,paper,HP at AraGenre 2026: LLM-Guided Pseudo-Labeling for Hierarchical Arabic Genre Classification with MARBERT,Hoàng Phong Đinh; Thìn Đặng Văn,,,arabicnlp2026.txt
+8,2026,paper,Northwestern at AraGenre 2026 : Definition-Guided Dense Retrieval Using BGE-M3 for Hierarchical Arabic Genre Classification,Eman Sedqy Shlkamy; Wajdi Zaghouani,,,arabicnlp2026.txt
+8,2026,paper,Phoenix at AraGenre 2026: Transductive Bias Correction and Multi-View Label Representations for Zero-Shot Arabic Genre Classification,Nguyen Minh Chi,,,arabicnlp2026.txt
+8,2026,paper,MohannadHendi at AraGenre 2026: Contrastive Cross-Lingual Definition Retrieval for Hierarchical Arabic Genre Classification,Mohannad Hendi,,,arabicnlp2026.txt
+8,2026,paper,NAMAA Community at AraGenre 2026: From Encoder Baselines to Self-Consistent LLM Ensembling for Hierarchical Arabic Genre Classification,Hassan Barmandah; Israa Elhosiny; Yousra Alaa El-Ghawi; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,GHADAI at AraGenre 2026: Definition-Guided Classification of Arabic Text Genres via Bi-Encoder Retrieval and Large Language Model Reranking,Manar Ali; Ghader Kurdi,,,arabicnlp2026.txt
+8,2026,paper,Nasaq at AraGenre 2026: Definition-Guided Approaches for Hierarchical Arabic Genre Classification,Shahad Altamimi; Samar Ahmad; Morooj Alrajhi; Yahya Assiri; Abdullah I. Alharbi,,,arabicnlp2026.txt
+8,2026,paper,SAGE at AraGenre 2026: Adapter-Refined Definition Embeddings for Zero-Shot Arabic Genre Classification,Yasmina Mansour; Mohamad Ballout; Ahmad Afles,,,arabicnlp2026.txt
+8,2026,paper,WathiqTeam at AraGenre 2026: Class-Balanced Hybrid Retrieval with Selective LLM Reranking,Najat Bostaty; Salam Almasri; Bushra Al Shaabani; Raghad Alhossny; Riad Sonbol,,,arabicnlp2026.txt
+8,2026,paper,Thakaa at AraGenre 2026: Definition-Guided LLM Judging with Full-Taxonomy Agreement-Gated Correction for Hierarchical Arabic Genre Classification,Hassan Alqaeri; Meshal Alamr; Abdullah Aldahlawi,,,arabicnlp2026.txt
+8,2026,paper,ArGuard Shared Task: Harmful Content Detection in Arabic Memes and LLM Prompts,Firoj Alam; Md. Rafiul Biswas; Mohamed Bayan Kmainasi; Ali Ezzat Shahroor; Hamdy Mubarak; George Mikros; Abul Hasnat; Wajdi Zaghouani,,,arabicnlp2026.txt
+8,2026,paper,dbilianos at ArGuard Shared Tasks: When Does Translation Help in Arabic Harmful Prompt Detection?,Dimitris Bilianos,,,arabicnlp2026.txt
+8,2026,paper,Nile Nexus at ArGuard Shared Tasks: Leakage-Controlled MARBERTv2–SVM Ensemble for Arabic Harmful-Prompt Classification,Miftahul Jannat Rishta; Sumaiya Zaman,,,arabicnlp2026.txt
+8,2026,paper,L3IA Morocco at ArGuard 2026: Intent over Words - Uncovering Implicit Harm in Arabic LLM Prompts,Wiam Saidi; Satori Khalid,,,arabicnlp2026.txt
+8,2026,paper,AK_QMUL at ArGuard Shared Tasks: A Single Fine-Tuned JAIS for Arabic Harmful-Prompt Detection,Ali Khairallah; Arkaitz Zubiaga,,,arabicnlp2026.txt
+8,2026,paper,NYUAD at ArGuard Shared Tasks: Multimodal Embedding Models for Detecting Arabic Hateful Memes and Unsafe Prompts,Nouar AlDahoul; Yasir Zaki,,,arabicnlp2026.txt
+8,2026,paper,Lattice AI at ArGuard Shared Tasks: Encoder Ensembles and a Re-Annotated Test Slice in Arabic Harmful-Prompt Detection,Rahul Srivastava,,,arabicnlp2026.txt
+8,2026,paper,Dynamos at ArGuard Shared Tasks: Multimodal Transformers and Selective Ensembling for Binary and Fine-Grained Arabic Hateful Meme and Harmful Prompt Detection,Sheikh Abdul Wahid; Muhammad Yamin; Ali Arshad,,,arabicnlp2026.txt
+8,2026,paper,CalibGuard at ArGuard Shared Tasks: Threshold Calibration and Label-Space Constraints for Arabic Multimodal Hate Speech and Harmful Prompt Detection,Md. Faisal Sheikh,,,arabicnlp2026.txt
+8,2026,paper,SZED at ArGuard Shared Tasks: Multi-Task Label-Attention and Cross-Modal Fusion for Arabic Hateful Meme Detection,Selma Khelili; Zohra Abdeli,,,arabicnlp2026.txt
+8,2026,paper,LingLab at ArGuard Shared Tasks: A Lightweight Hybrid Classifier for Arabic Harmful Prompt Detection,Olaronke Oluwayemisi Adebanji; Emmanuel O. Ilesanmi; Olumide Ebenezer Ojo; Hiram Calvo; Grigori Sidorov; Anna Feldman,,,arabicnlp2026.txt
+8,2026,paper,Axiom at ArGuard Shared Tasks: Unimodal Text Dominance for Arabic Hate Meme Detection,Md. Ajwad Hossain,,,arabicnlp2026.txt
+8,2026,paper,TextLing at ArGuard Shared Tasks: An Enhanced MARBERT-Based Late-Fusion Model for Multimodal Hateful Meme Detection in Arabic,Emmanuel O. Ilesanmi; Olaronke Oluwayemisi Adebanji; Hamid T. Ogunlenu; Olumide Ebenezer Ojo; Hiram Calvo; Alexander Gelbukh,,,arabicnlp2026.txt
+8,2026,paper,SATLab at ArGuard Shared Tasks: Character N-Grams for Fine-Grained Categorization of Harmful LLM Prompts in Arabic,Yves Bestgen,,,arabicnlp2026.txt
+8,2026,paper,QuadCore at ArGuard Shared Tasks: Ensembling Arabic Encoders with Dialect Conditioning for Harm-Domain Classification,Sidratul Muntaha; Sabila Anzum; Umme Saima Tonny; Maimuna Tabassum,,,arabicnlp2026.txt
+8,2026,paper,CompLing at ArGuard Shared Tasks: Dialect-Aware Sparse Fusion for Arabic Prompt Safety Classification,Hamid T. Ogunlenu; Olaronke Oluwayemisi Adebanji; Emmanuel O. Ilesanmi; Olumide Ebenezer Ojo; Hiram Calvo; Grigori Sidorov,,,arabicnlp2026.txt
+8,2026,paper,Bahash-AI at ArGuard Shared Tasks: Multimodal Ensemble Learning for Hateful Meme Detection,Ahmadullah Laskar; Sahinur Rahman Laskar,,,arabicnlp2026.txt
+8,2026,paper,NLPLab at ArGuard Shared Tasks: Balancing Confidence Scores for Fine-Grained Classification of Unsafe Arabic Prompts Across Harm Domains,Olumide Ebenezer Ojo; Hamid T. Ogunlenu; Olaronke Oluwayemisi Adebanji; Tolulope Olalekan Abiola; Hiram Calvo; Alexander Gelbukh,,,arabicnlp2026.txt
+8,2026,paper,iMak AI Lab at ArGuard Shared Tasks: Heterogeneous LoRA Ensembles of Vision-Language Models for Arabic Hateful Meme Detection,Artiom Lipinski; Ilya Makarov,,,arabicnlp2026.txt
+8,2026,paper,ANLP-UniSo at ArGuard 2026 Task A: Multimodal AraBERT–ResNet50 with Knowledge Graph Fusion for Arabic Hateful Meme Detection,Saoussen Ben Chaabane; Omar Trigui; Maher Jaoua,,,arabicnlp2026.txt
+8,2026,paper,ANLP-UniSo at ArGuard 2026 Task B: Multi-Task MARBERT with Focal Loss and Hierarchical Consistency for Arabic Harmful Prompt Detection,Saoussen Ben Chaabane; Omar Trigui; Maher Jaoua,,,arabicnlp2026.txt
+8,2026,paper,RACAI at ArGuard Shared Task: Exploring Self-Taught LLM Reasoners and Fine-Tuned Transformers Classifiers for Arabic Prompt Toxicity Detection,Tiberiu Boros; Radu-Gabriel Chivereanu,,,arabicnlp2026.txt
+8,2026,paper,Ahmed Younis at ArGuard Shared Tasks: Calibration Is Most of What You Tune: Decode-Time Structure and Threshold Transport for Arabic Harmful-Content Detection,Ahmed Younis,,,arabicnlp2026.txt
+8,2026,paper,"NAMAA at ArGuard Shared Tasks: Multimodal Fusion, Vision–Language Model Adaptation, and In-Context Prompting for Arabic Hateful Meme Detection",Abdelbasset Djamai; Khloud Al Jallad; Fatimah Mohamed Emad Elden; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,DetectorAI at ArGuard Shared Tasks: Calibrated Multimodal and Label-Frequency-Aware Systems for Arabic Meme Safety Detection,Mohammed Al-Ani; Abdelrahman Sameh Ibrahim Ibrahim Hassaan,,,arabicnlp2026.txt
+8,2026,paper,QuadCore at ArGuard Shared Tasks: A Simple Threshold Calibration Approach for Arabic Hateful Meme Detection,Umme Saima Tonny; Maimuna Tabassum; Sidratul Muntaha; Sabila Anzum,,,arabicnlp2026.txt
+8,2026,paper,StanceEval 2026: The Second Stance Detection Shared Task,Rasha Albalawi; Nuha Albadi; Hamzah Luqman; Asma Z. Yamani; Maram Kurdi; Saad Ezzini; Ahmed Ashraf; Maged S. Al-shaibani; Nora Alturayeif,,,arabicnlp2026.txt
+8,2026,paper,TTLab at StanceEval-2026: A Cloze-Style Prompting Approach for Arabic-Language Stance Detection (CLASP-Ar),Bhuvanesh Verma; Ali Abusaleh; Alexander Mehler,,,arabicnlp2026.txt
+8,2026,paper,Razan Alsulieman at StanceEval-2026: Validation Under Target Shift for Arabic Stance Detection,Razan Alsulieman,,,arabicnlp2026.txt
+8,2026,paper,Axiom at StanceEval-2026: A Two-Stage Hybrid Cascade for Arabic Stance Detection,Md. Ajwad Hossain,,,arabicnlp2026.txt
+8,2026,paper,Tarjih at StanceEval-2026: Argument-Guided Arabic Stance Detection,Samah Aloufi; Joud Ibrahim Alrefaei; Rafaa Faisal Alharbi; Wejdan Ahmed Alsaedi; Nada Almarwani,,,arabicnlp2026.txt
+8,2026,paper,rabia_naz at StanceEval-2026: An Ensemble of Fine-Tuned Open LLMs for Arabic Stance Detection on Seen Targets,Rabia Naz,,,arabicnlp2026.txt
+8,2026,paper,JLShen at StanceEval-2026: Cross-Lab LLM Ensembles and a Break-Even Rule for the Excluded Class,Junlong Shen,,,arabicnlp2026.txt
+8,2026,paper,SRK AI Lab at StanceEval-2026: Multi-LLM Few-Shot Prompting with Evidence-Guided Auditing for Arabic Stance Detection,V. T. Rushi Kannan; Sara Renjit; Dr. Hitesh Tekchandani,,,arabicnlp2026.txt
+8,2026,paper,phonghoang at StanceEval-2026: A Two-Stage Framework for Arabic Stance Detection via Multi-Task Regularization and LLM-Guided Data Augmentation,Hoàng Phong Đinh; Thìn Đặng Văn,,,arabicnlp2026.txt
+8,2026,paper,NAMAA at StanceEval-2026: From Encoder and Decoder Model Fine-Tuning to Data-Centric Retrieval-Augmented In-Context Learning for Arabic Stance Detection,Abdelbasset Djamai; Hassan Barmandah; Nour Qandos; Samar Ahmad; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,Saigum at StanceEval-2026: Evaluating LLM-ensemble models and Retrieval Augmented Classification for Arabic Stance Detection,Sairam Narendra Babu,,,arabicnlp2026.txt
+8,2026,paper,HardStance at StanceEval-2026: Error-Driven Prompt Calibration for Arabic Stance Detection,Abdullah Ehsan; Faiza Qamar,,,arabicnlp2026.txt
+8,2026,paper,Nabra at StanceEval-2026: Exploring Fine-Tuning Strategies for Arabic Stance Detection,Lama Alnashri; Elham Alshanqiti,,,arabicnlp2026.txt
+8,2026,paper,Meta_Labs at StanceEval-2026: Calibrated Routing and Pseudo-Label Self-Training for Cross-Target Arabic Stance Detection,Maryam Gheysari; Behnam Nazari; Fatemeh Rahimzadeh,,,arabicnlp2026.txt
+8,2026,paper,"U4RASD at StanceEval 2026: Fine-Tuning, Prompting, and Ensembling for Unseen-Target Arabic Stance Detection",Giovanni Khadra; Mohamad Chhaytle; Nancy Hamdan; Fadi Zaraket,,,arabicnlp2026.txt
+8,2026,paper,saliyah at StanceEval-2026: Few-Shot Arabic LLMs and Complementary-Model Fusion for Stance Detection across Seen and Unseen Targets,Saliyah Alotaibi,,,arabicnlp2026.txt
+8,2026,paper,Orni at StanceEval-2026: Arabic Stance Detection with Reasoning-Augmented LLM Prompting and Encoder Ensembles,Dipannita Orni; Kawsar Ahmed; Mohammed Moshiul Hoque,,,arabicnlp2026.txt
+8,2026,paper,Thakaa at StanceEval-2026: Inference-Time Target Grounding for Arabic Stance Detection,Meshal Alamr; Hassan Alqaeri; Abdullah Aldahlawi,,,arabicnlp2026.txt
+8,2026,paper,ZHR at StanceEval-2026: Surface-Matched Synthetic Demonstrations and Metric-Aware Decoding for Arabic Cross-Target Stance Detection,Mahmoud Zaher; Mohamed Bahgat; Mahmoud Alshrief,,,arabicnlp2026.txt
+8,2026,paper,ImageEval 2026: Culturally Grounded Arabic Multimodal Evaluation,Samir Abdaljalil; Hunzalah Hassan Bhatti; Ahlam Bashiti; Farina Amir; Md Arid Hasan; Basel Mousi; Nadir Durrani; Fahim Dalvi; Zien Sheikh Ali; Erchin Serpedin; Hasan Kurban; Mustafa Jarrar; Shammur Absar Chowdhury; Firoj Alam,,,arabicnlp2026.txt
+8,2026,paper,Dynamos at ImageEval 2026 Shared Tasks: Metric-Aligned Selection and Cross-Family Ensembling for Vision-Language Hallucination Detection in English and Arabic,Muhammad Yamin; Sheikh Abdul Wahid; Ali Arshad,,,arabicnlp2026.txt
+8,2026,paper,NYUAD at ImageEval Shared Tasks: A Multimodal LLM for Audio-Visual Question Answering and Hallucination Detection in English and Modern Standard Arabic,Nouar AlDahoul; Yasir Zaki,,,arabicnlp2026.txt
+8,2026,paper,Nile Nexus at ImageEval 2026 Shared Tasks: Single-Choice Reformulation and Confidence-Calibrated Refinement for Culturally Grounded Hallucination Detection,Sumaiya Zaman; Miftahul Jannat Rishta,,,arabicnlp2026.txt
+8,2026,paper,Team Falcons at ImageEval 2026 Shared Tasks:Structure-Constrained QLoRA Fine-Tuning and Dual-Model Consensus Verification,Pan Ma; Liujun; Junlin Liu,,,arabicnlp2026.txt
+8,2026,paper,Ahmed Ayman at ImageEval 2026 Shared Tasks: Measurement-First Systems for Spoken VQA and Cultural Accuracy Evaluation,Ahmed Ayman Ahmed Ezzat Mohamed,,,arabicnlp2026.txt
+8,2026,paper,VisionEval at ImageEval 2026 Shared Tasks: Forced-Choice Reformulation for Hallucination Detection and a Version-Prior Baseline for Cultural Relevance,Md. Faisal Sheikh,,,arabicnlp2026.txt
+8,2026,paper,HALDETECT at ImageEval 2026 Shared Tasks: Answer-First Contrastive Grounding with QLoRA,Syed Mohaiminul Hoque; Md Sakhawat Hossain,,,arabicnlp2026.txt
+8,2026,paper,alkhder at ImageEval 2026 Shared Tasks: Constrained Selection and Rotation-Averaged Logit Scoring for Multimodal Hallucination Detection,Maher Pasa; Maria Hanini; Amro Najjar; Hasan Alkhder,,,arabicnlp2026.txt
+8,2026,paper,CUET_InferX at ImageEval 2026 Shared Tasks: Audio-Visual LoRA Adaptation of Qwen2.5-Omni for Culturally-Grounded Spoken VQA,Md. Ashraful Islam Semon; Jihadul Islam,,,arabicnlp2026.txt
+8,2026,paper,Ahmed Younis at ImageEval 2026 Shared Tasks: The Judge Needs a Prior and the Task Needs a Constraint,Ahmed Younis,,,arabicnlp2026.txt
+8,2026,paper,DATALabKU at ImageEval 2026 Shared Tasks: Metric-Aware Cultural Evaluation for CRAI-Bench,Lulwah AlKulaib; Ahmed Jlidi,,,arabicnlp2026.txt
+8,2026,paper,Digilians at ImageEval 2026 Shared Tasks: Modular Speech Parsing and Joint Multimodal Reasoning for Arabic Spoken VQA,Ahmed Eid Hassan; Nour Eldeen Hossam; Ahmed Hossam Rashad; Abdelrhman Mahmoud Fawzy; Mohammed Eid Abdelmeguid; Mohamed Mohamed,,,arabicnlp2026.txt
+8,2026,paper,AlexandriaX 2026: The First Shared Task on Dialectal Arabic Machine Translation,Abdellah El Mekki; AbdelRahim Elmadany; Samar M. Magdy; Saad Ezzini; Mo El-Haj; Mustafa Jarrar; Zaid Alyafeai; Bernard Ghanem; Muhammad Abdul-Mageed,,,arabicnlp2026.txt
+8,2026,paper,TTLab at AlexandriaX-2026: A Fine-Tuned Surface Tagger for Arabic Machine-Translation Error-Span Detection and Classification,Ali Abusaleh; Bhuvanesh Verma; Alexander Mehler,,,arabicnlp2026.txt
+8,2026,paper,Rosetta at AlexandriaX-2026: LoRA-Adapted NileChat for Context-Aware Dialectal Arabic Dialogue Translation,Nada Esmaeil; Fathima Rena; Sibi Subhash; Osama Elgendy; Mina Fady Gergis Fahmy Naguib; Salma Yehia Ali Ahmed Omar; Muhammad Arif,,,arabicnlp2026.txt
+8,2026,paper,Axiom at AlexandriaX-2026: Confidence-Thresholded Dialectal Encoder Fine-Tuning for MT Error Span Detection and Classification,Md. Ajwad Hossain,,,arabicnlp2026.txt
+8,2026,paper,CUNI at AlexandriaX-2026: Finetuning LLMs for dialectal Arabic Translation,Josef Jon; Ondřej Bojar,,,arabicnlp2026.txt
+8,2026,paper,"NAMAA Community at AlexandriaX-2026: Prompting, Fine-Tuning and Agreement Voting for Dialectal Arabic Translation and Evaluation",Fatimah Mohamed Emad Elden; Khloud Al Jallad; Mona A.Azim; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,ArabicMTDiagnostics at AlexandriaX-2026: Detecting and Classifying Errors in Dialectal Arabic Machine Translation Outputs,Sarah Yassine,,,arabicnlp2026.txt
+8,2026,paper,ALEXIS at AlexandriaX-2026 Subtask 2: Capacity Discovery and Calibrated Preference Optimization for Cross-Dialect Arabic MT,Momen Ibrahim; Mariam E. Hassib; Ahmed Mahmoud Salem; Marwan Torki,,,arabicnlp2026.txt
+8,2026,paper,REGLAT at AlexandriaX-2026: A Two-Stage Multi-Encoder Framework for Character-Level Error Detection and LQM Classification in Dialectal Arabic Machine Translation,Mariam Francies; Bakhom Ramzy; Nsrin Ashraf; Ahmed M. Fetouh; Hamada Nayel,,,arabicnlp2026.txt
+8,2026,paper,FCDS at AlexandriaX-2026: Improving Context Aware Dialogue English To Dialectal Arabic Machine Translation Via Context Strategies And Quality Aware Decoding,Ranwa Aly; Seif Eldin Maan; Farida Mohamed Aly; Isis Ashraf,,,arabicnlp2026.txt
+8,2026,paper,LahjaMT at AlexandriaX-2026: A Context-Aware English-to-Dialectal Arabic Machine Translation System with Lightweight Routing of LoRA Experts,Mohamed Abdallah; Samhaa R. El-Beltagy,,,arabicnlp2026.txt
+8,2026,paper,alkhder at AlexandriaX-2026: Context-Aware English-to-Dialectal Arabic Dialogue Translation with QLoRA-Fine-Tuned NileChat-3B,Hasan Alkhder; Maher Pasa; Maria Hanini; Amro Najjar; Ahmet Zengin,,,arabicnlp2026.txt
+8,2026,paper,Thakaa at AlexandriaX-2026: Who Gets the Final Say? Assigning Output Authority in Dialectal Arabic Machine Translation and Error Detection,Meshal Alamr; Maryam Altuwaijri; Hassan Alqaeri; Abdullah Aldahlawi,,,arabicnlp2026.txt
+8,2026,paper,Arabic Sentence Segmentation Shared Task 2026,Mohammed Elkholy; Khalid N. Elmadani; Nizar Habash; Bashar Alhafni,,,arabicnlp2026.txt
+8,2026,paper,MostafaElAraby at Arabic Segmentationtitle Shared Task 2026: Combining Lexical and Punctuation Evidence across Aligned Text View,Mostafa ElAraby,,,arabicnlp2026.txt
+8,2026,paper,"NAMAA Community at AraSeg Shared Task 2026: Model Diversity, Conditional Decoding, and Missing Punctuation in Arabic Sentence Segmentation",Muhammed Ragab; Khloud Al Jallad; Karim Elsayed; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,Axiom at AraSeg Shared Task 2026: A Regularized Dual-Model Ensemble with Domain-Adaptive Pretraining for Arabic Sentence Segmentation,Md. Ajwad Hossain,,,arabicnlp2026.txt
+8,2026,paper,iMak AI Lab at AraSeg Shared Task 2026: Greedy-Selected Arabic Encoder Ensembles with Structural Constraints for Sentence Segmentation,Artiom Lipinski; Ilya Makarov,,,arabicnlp2026.txt
+8,2026,paper,NLPBeasts at AraSeg Shared Task 2026: A Character-Word BiLSTM-CRF for Paragraph-Aware Arabic Sentence Segmentation,Michael Reda Salieb; Andrew Aziz; Kyrollos Zakaria Soliman; Mina Nady Serbana Shaker,,,arabicnlp2026.txt
+8,2026,paper,knights-ST at AraSeg Shared Task 2026: Cross-Family Ensembling with Task-Adaptive Pretraining for Arabic Sentence Segmentation,Abdelrahman Sakr; Marwan Torki,,,arabicnlp2026.txt
+8,2026,paper,ENSAR at AraSeg Shared Task 2026: An Ensemble of Encoders With Agentic Error Refinement,Noor Emam; Omar Mokhtar Gaber Saqr; Mostafa Gaafar; Ali Elaswad,,,arabicnlp2026.txt
+8,2026,paper,DxMultiHead at AraSeg Shared Task 2026: Alignment-Safe Sequence Labeling and Weighted Ensembling for Arabic Sentence Segmentation,Muhammad Bahaa; Mohamed Khaled; Mena Hany,,,arabicnlp2026.txt
+8,2026,paper,"AUC DL Lab at AraSeg Shared Task 2026: Syntax-Aware Graphs, Bidirectionalized Decoders, and Encoders for Arabic Sentence Segmentation",Mohamed Sabry; Yehia Ragab,,,arabicnlp2026.txt
+8,2026,paper,Wathiq-SPU at AraSeg Shared Task 2026: Calibrated Transformer Ensembles for Arabic Sentence Segmentation across Punctuation and Paragraph Conditions,Salam Almasri; Najat Bostaty; Bushra Al Shaabani; Raghad Alhossny; Riad Sonbol,,,arabicnlp2026.txt
+8,2026,paper,FAAMG at AraSeg Shared Task 2026: Cross-Architecture Ensembling for Punctuation-Free Arabic Segmentation,Gaser Elmasry; Abdulrahman Elbedewy; Abdelrahman Wael Atef Taha; Fahd Seddik; Mohamed Ahmed Mohamed Abdelmoniem,,,arabicnlp2026.txt
+8,2026,paper,"Itgan at AraSeg Shared Task 2026: Diversify, Don’t Curate – Learned Ensemble Combination for Arabic Sentence Segmentation",Ibrahim Almajai,,,arabicnlp2026.txt
+8,2026,paper,Abjad AI at AraSeg Shared Task 2026: Auxiliary Loss for Arabic Sentence Segmentation,Mohammed Alsudairi; Naif Alharthi; Taif Nono; Faris Alasmary; Anas Adel Salamah; Shouq Sadah; Lahouari Ghouti,,,arabicnlp2026.txt
+8,2026,paper,Al-Qahera at Arabic Segmentation Shared Task 2026: Genre-Conditioned LLM Prompting versus Supervised Multi-Backbone Ensembling,Mohamed Mohamed; Hazem Ajlan,,,arabicnlp2026.txt
+8,2026,paper,IslamicEval 2026: The Second Shared Task of Capturing LLMs Hallucination in Islamic Content,Rahaf Alharbi; Abdulelah Alturki; Watheq Mansour; Rana Malhas; Hamdy Mubarak; Kareem Darwish; Tamer Elsayed; Walid Magdy,,,arabicnlp2026.txt
+8,2026,paper,Northwestern 9 at IslamicEval 2026: Fine-Grained Span Detection in Arabic Islamic Content Using CAMeLBERT-Mix,Eman Sedqy Shlkamy; Wajdi Zaghouani,,,arabicnlp2026.txt
+8,2026,paper,HIAST at IslamicEval 2026: Context-Aware Hallucination Detection and Evidence-Guided Verification for Arabic Islamic Question Answering,Riad Sonbol,,,arabicnlp2026.txt
+8,2026,paper,AhmedNLP at IslamicEval 2026: Learning Answer Relevance from Within-Response Citation Preferences,Ahmed Almatrafi,,,arabicnlp2026.txt
+8,2026,paper,Yaqeen at IslamicEval 2026: From Contextual Detection to Retrieval-Based Verification and Canonical Correction of LLM-Generated Arabic Islamic Citations,Shahad Alsuhaibani; Mohamed Alkaoud,,,arabicnlp2026.txt
+8,2026,paper,HaDe at IslamicEval 2026: Evaluating Prompted Judgment and Fine-Tuned Encoders for Islamic Citation Relevance,Sanaa Alowaidi; Eric Atwell; Mohammed Ammar Alsalka,,,arabicnlp2026.txt
+8,2026,paper,SanadAI at IslamicEval 2026: Detecting Hallucinations in Arabic Islamic Citations through Span Detection and Hybrid Verification,Abir Korched,,,arabicnlp2026.txt
+8,2026,paper,Tathabbut at IslamicEval 2026: Evidence-Grounded Verification and Selective Canonical Correction,Salma Khaled Hegazy,,,arabicnlp2026.txt
+8,2026,paper,Bayan_CU at IslamicEval 2026: Fine-Grained Hallucination Span Detection in Arabic Quranic and Hadith Texts,Samah Ghonem,,,arabicnlp2026.txt
+8,2026,paper,Qahera at IslamicEval 2026: Corpus-Grounded Retrieval and Iterative Harness Search with a 4B-Parameter LLM for Islamic Citation Verification,Hazem Ajlan; Mohamed Mohamed,,,arabicnlp2026.txt
+8,2026,paper,Taqwatech at IslamicEval 2026: Contextual Span Detection and Corpus-Grounded Verification of Islamic Citations,Sama Ayman Zaky; Basmala Alsabagh; Kariim Reda; Abdelrahman Mohsen,,,arabicnlp2026.txt
+8,2026,paper,Namaa Community at IslamicEval 2026: Retrieval-Grounded Verification of Qur’anic and Hadith Citations for Hallucination Identification,Fatimah Mohamed Emad Elden; Israa Elhosiny; Khloud Al Jallad; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,Halluscoring 2026: The First Shared Task on LLM Hallucination Detection Answer Verification,Aisha Alansari; Abdessalam Bouchekif; Ahmed Abul Hasanaath; Salah Eddine Bekhouche; Malak Alkhorasani; Mohammed-En-Nadhir Zighem; Saad Ezzini; Hichem Telli; Hend Al-Khalifa; Muhammad Abdul-Mageed; Abdenour Hadid; Hamzah Luqman,,,arabicnlp2026.txt
+8,2026,paper,Hashtag AI at HalluScoring-2026: Distilling Knowledge-Graph Retrieval into Gemma 4 for Arabic Hallucination Detection,Anupam Chaudhuri; Anj Simmons; Satwik Mukherjee; Rongrong Song,,,arabicnlp2026.txt
+8,2026,paper,Vescera at HalluScoring 2026: Privileged-Information Distillation with Contrastive Representation Alignment for Arabic Hallucination Detection,Abdellah Zakaria Sellam; Ahmed Marouane Djouama; Ilyes Benaissa; Fadi Abdeladhim Zidi; Mohamed Amine Kerkouri; Marouane Tliba; Aladine Chetouani,,,arabicnlp2026.txt
+8,2026,paper,AyahVerse at HalluScoring-2026: Category-Aware Arabic Hallucination Detection with Multi-Layer Representations,Ibad-ur-Rehman Rashid,,,arabicnlp2026.txt
+8,2026,paper,NAMAA Community at HalluScoring 2026: Beyond Predictive Performance: Reliability and Generalization in Arabic Hallucination Detection,Najd Albahly; Hassan Barmandah; Karim Elsayed; Hewida Ali; Yousef Ammar Abdullah; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,REGLAT at HalluScoring-2026: A Multistage Approach for Arabic Hallucination Detection,Nsrin Ashraf; Mariam M. Abdellatif; Mariam Francies; Ahmed M. Fetouh; Hamada Nayel,,,arabicnlp2026.txt
+8,2026,paper,Anhnamxtanh at HalluScoring-2026: Counterfactual Cross-Checking for Hallucination Detection and Answer Verification in Islamic Knowledge,Nguyen Tu Nam; Hiroki Takahashi,,,arabicnlp2026.txt
+8,2026,paper,SCaLAR@NITK at HalluScoring-2026: A Reference-Free Generative Approach to Hallucination Detection via Teacher-Student Distillation,Anjali R; Anand Kumar Madasamy,,,arabicnlp2026.txt
+8,2026,paper,HelsinkiTeam at HalluScoring-2026: Domain-Adaptive Arabic Hallucination Detection and Answer Selection with ALLaM,Yazid Bounab; Azeddine Benlamoudi; Wassim Swaileh; Mia Sivén,,,arabicnlp2026.txt
+8,2026,paper,DzairVerse at HalluScoring-2026: Leak-Free QLoRA Fine-Tuning for Arabic Hallucination Detection and Truth Selection,Abdelmalek Chenini; Hacene Belhadef,,,arabicnlp2026.txt
+8,2026,paper,ShadowDZ at HalluScoring-2026: A Fine-Tuned Fanar Approach for Islamic Knowledge Hallucination Detection,Faiz Kraimia; Aicha Eutamene,,,arabicnlp2026.txt
+8,2026,paper,KnowledgeGraphEval 2026: The First Shared Task on Arabic Knowledge Graphs,Alaa Aljabari; Nagham Hamad; Abdellah El Mekki; Muhammad Abdul-Mageed; Imed Zitouni; Sanjay Chawla; Mustafa Jarrar,,,arabicnlp2026.txt
+8,2026,paper,AdaptLinker at KnowledgeGraphEval 2026: Cross-Domain Arabic Named Entity Recognition with Adversarial and Self-Training,Quan Hoang Ho; Thìn Đặng Văn,,,arabicnlp2026.txt
+8,2026,paper,NAMAA Community at KnowledgeGraphEval 2026: Entity-Span Voting and Constrained LLM Ensembles for Arabic Knowledge Graph Construction,Mahmoud Fathallah; Mohamed Zaytoon; Fatimah Mohamed Emad Elden; Mona A.Azim; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,PTUK-NLP at KnowledgeGraphEval 2026: Cross-Domain Nested Arabic NER with ArBERT and Targeted Data Augmentation,Tasneem Duridi; Islam HJ Salih; Mariam Jawabreh; Areej Jaber; Elaa Jaber,,,arabicnlp2026.txt
+8,2026,paper,ISNAD at KnowledgeGraphEval 2026: Arabic Relation Extraction via Entity-Aware AraBERT and Imbalance-Aware Resampling,Mena Allah Ahmed Hassaneen; Bayan Atawneh; Hani Salah,,,arabicnlp2026.txt
+8,2026,paper,Wasl at KnowledgeGraphEval 2026: Multi-Head Nested BIO Tagging and Constraint-Aware Relation Classification for Arabic Knowledge Graph Construction,Salah Abdo; Faisal Muhammad Adam,,,arabicnlp2026.txt
+8,2026,paper,McMasterNLP at KnowledgeGraphEval-2026: Heterogeneous Expert Systems for Arabic Knowledge Graph Construction,Abdelaziz Essam Abdalla Serour; Suhaila Mohammed; Sruthi Rajnikhanth; Saeed Abuzannad; Daniel Hu; Milad Alshomary; Allison Lahnala,,,arabicnlp2026.txt
+8,2026,paper,YafaRE at KnowledgeGraphEval 2026: A Relation Extraction ArBERTv2-based Approach for Arabic Knowledge Graph Construction,Anas Melhem; Osama Hamed; Noora Shawareb,,,arabicnlp2026.txt
+8,2026,paper,YafaNER at KnowledgeGraphEval 2026: AraBERTv2-based Approach to Cross-Domain Adaptation for Arabic NER,Osama Hamed; Anas Melhem; Aseel Qararia; Sara Zerie,,,arabicnlp2026.txt
+8,2026,paper,ANLP_UniSo at KnowledgeGraphEval 2026: Domain-Adaptive Nested Named Entity Recognition for Arabic via GlobalPointer Ensembling,Eya Bouzaiene; Omar Trigui; Lamia Hadrich-Belguith,,,arabicnlp2026.txt
+8,2026,paper,ArmyForRE at KnowledgeGraphEval 2026: Typed Entity Markers and Imbalance-Aware Training for Arabic Relation Extraction,Milyun Ni’ma Shoumi; Arie Rachmad Syulistyo; Aulia Resty Azizah; Savero Athallah Hardiana Putra,,,arabicnlp2026.txt
+8,2026,paper,U4RASD at KnowledgeGraphEval-2026: Ontology-Constrained Encoder and LLM Systems for Arabic Relation Extraction,Ahmad Abbas; Hussein Mazeh; Chadi Abou Chakra; Aya Jouni; Mohamad Ballout; Fadi Zaraket,,,arabicnlp2026.txt
+8,2026,paper,ArmyForNER at KnowledgeGraphEval 2026: Multi-Stage Domain Adaptation and Self-Training Ensemble for Arabic Nested Named Entity Recognition,Arie Rachmad Syulistyo; Milyun Ni’ma Shoumi; Savero Athallah Hardiana Putra; Aulia Resty Azizah,,,arabicnlp2026.txt
+8,2026,paper,Daleel 2026 Shared Task on Arabic Argumentative Discourse Mining,Sara Nabhani; Nahla Bassyouni; Ali Al-Zawqari; Mohammad Khader; Khalid Al Khatib,,,arabicnlp2026.txt
+8,2026,paper,"BME-Daleel at Daleel 2026: Joint Modeling, Structured Decoding, and Domain-Routed Ensembles for Arabic Argument Units",Mohammed Mohaisen,,,arabicnlp2026.txt
+8,2026,paper,"TTLab at Daleel 2026: STAR-Ar, Sequence Tagging for Argument Recognition in Arabic",Bhuvanesh Verma; Ali Abusaleh; Alexander Mehler,,,arabicnlp2026.txt
+8,2026,paper,"SalahAbdo at Daleel 2026: Routing Each Label to LLM Votes, a Fine-Tuned Encoder, or Sequence Structure",Salah Abdo,,,arabicnlp2026.txt
+8,2026,paper,RabeeQasem - ImpactAi at Daleel 2026: Conformer-Based Arabic Argumentative Discourse Mining,Rabee Al-Qasem,,,arabicnlp2026.txt
+8,2026,paper,"Durham-Jazan at Daleel 2026: Domain-Routed Ensembles, LLM Augmentation, and the Limits of Decision-Rule Tuning for Arabic Argument Mining",Amal Saad Alshehri; Nelly Bencomo; Housam Babiker; Amir Atapour-Abarghouei,,,arabicnlp2026.txt
+8,2026,paper,Northwestern 12 at Daleel 2026: CAMeLBERT-Mix for Multi-Label Arabic Argumentative Discourse Unit Classification,Eman Sedqy Shlkamy; Wajdi Zaghouani,,,arabicnlp2026.txt
+8,2026,paper,AIDAL-ARG at Daleel 2026: Hybrid and Multitask Approaches for Arabic Argument Mining,Karla Salas-Jimenez; Jean-Guy Mailly; Leila Moudjari,,,arabicnlp2026.txt
+8,2026,paper,NU_Analytics at Daleel 2026: Independent Label Scoring and Structured Span Prediction for Arabic Argumentative Discourse Mining,Abdelrahman Ahmad Saeed Abdelaziz; Hend Emad; Ensaf H. Mohamed,,,arabicnlp2026.txt
+8,2026,paper,BURHAN at Daleel Shared Task Subtask-1: A Multi-Label Transformer Pipeline for Arabic Argumentative Discourse Unit Classification,Ahmed Osrf; Eid Abo Baid; Shadi Abudalfa,,,arabicnlp2026.txt
+8,2026,paper,Solodiscourse at Daleel 2026: Lexically-Augmented Focal-Loss Ensembling for Arabic Argumentative Discourse Unit Classification,Turab Hussain Usmani,,,arabicnlp2026.txt
+8,2026,paper,DialectSentEval 2026: Arabic Dialect Sentiment Analysis and Swapping Shared Task,Saad Ezzini; Shadi Abudalfa; Maram Alharbi; Salmane Chafik; Hind Saleh Alatawi; Mo El-Haj; Ahmed Abdelali; Osamah Alnahari; Salima Lamsiyah,,,arabicnlp2026.txt
+8,2026,paper,Sabaa at DialectSentEval Shared Task Subtask-2: Classifier-Guided Candidate Reranking for Arabic Dialectal Sentiment Swap,Mohamed Sabaa; Amr Sabaa,,,arabicnlp2026.txt
+8,2026,paper,AKARROUCH at DialectSentEval 2026: A Generate-and-Rerank Approach for Arabic Dialect Sentiment Swapping,Mohamed Akarrouch,,,arabicnlp2026.txt
+8,2026,paper,NileNLP at DialectSentEval 2026: SWAPPER Sentiment SWAPping with Parameter-Effcient adapteRs for Arabic Dialects,Mohamed Bahgat; Mahmoud Alshrief; Ehab Ashraf Mohamed Elhossiny; Abdelgwad Elashry,,,arabicnlp2026.txt
+8,2026,paper,LahjaSensei at DialectSentEval 2026: Few-Shot Prompting and Model Merging for Sentiment Swap,Ahmad Almoustafa; Takuya Matsuzaki,,,arabicnlp2026.txt
+8,2026,paper,Northwestern at DialectSentEval 2026: A Comparative Study of MARBERTv2 and AraBERT for Arabic Dialect Sentiment Analysis,Eman Sedqy Shlkamy; Wajdi Zaghouani,,,arabicnlp2026.txt
+8,2026,paper,Gradient Descenders at DialectSentEval 2026: A Comparative Study of Pretrained Arabic Transformers for Multi-Dialect Sentiment Analysis,Tran Phuoc Thanh Nhan; Trong Thanh Le; Thìn Đặng Văn,,,arabicnlp2026.txt
+8,2026,paper,Axiom at DialectSentEval 2026: Dialect-Aware Ensembling of MARBERTv2 and AraBERTv2 for Arabic Sentiment Analysis,Md. Ajwad Hossain,,,arabicnlp2026.txt
+8,2026,paper,"PTUK-NLP at the DialectSentEval 2026 Shared Task: MARBERT-Based Sentiment Classification, Missing-Dialect Effects, and Error Analysis",Tasneem Duridi; Balsam Khaleel; Asma Murad Mallak; Areej Jaber; Elaa Jaber,,,arabicnlp2026.txt
+8,2026,paper,NAMAA Community at DialectSentEval 2026 Subtask 1: Dialect-Aware Arabic Sentiment Classification with Pretrained Transformer Models,Mona A.Azim; Hassan Barmandah; Yousra Alaa El-Ghawi; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,NAMAA at DialectSentEval 2026 Subtask 2: From Reranked Sampling to Cross-Backbone Ensembling for Arabic Dialectal Sentiment Swap,Hassan Barmandah; Yousra Alaa El-Ghawi; Mona A.Azim; Omer Nacar,,,arabicnlp2026.txt
+8,2026,paper,faisalm93 at DialectSentEval 2026: A Five-Fold MARBERTv2 Ensemble for Arabic Dialect Sentiment Analysis,Faisal Muhammad Adam,,,arabicnlp2026.txt
+8,2026,paper,Lahja at DialectSentEval Shared Task Subtask-1: Seed-Ensembled MARBERT for Multi-Dialect Arabic Sentiment Analysis with Zero-Shot Lebanese Transfer,Shaden Saad AlZeer; Raja Naeem Akram,,,arabicnlp2026.txt
+8,2026,paper,NU-SentEval at DialectSentEval Shared Task Subtask-2: Fine-Tuning AraT5 for Arabic Dialect Sentiment Swap,Areej Khaled; Maraim Mazen; Alaa Tamer; Ensaf H. Mohamed,,,arabicnlp2026.txt
+8,2026,paper,NU-SentEval at DialectSentEval Shared Task Subtask-1: Stacking Pre-trained Language Models with Focal Loss for Arabic Dialect Sentiment Analysis,Habiba Ayman Ahmed; Sara Lotfy; Ensaf H. Mohamed,,,arabicnlp2026.txt
+8,2026,paper,ALEXIS at DialectSentEval Subtask 1 Adversarial Training and Iterative Self-Training for Zero-Shot Dialect Sentiment Analysis,Momen Ibrahim; Mariam E. Hassib; Ahmed Mahmoud Salem; Marwan Torki,,,arabicnlp2026.txt
+8,2026,paper,"ALEXIS at DialectSentEval Subtask 2 Retrieval-Augmented, Preference-Tuned Generation for Arabic Sentiment Swap",Momen Ibrahim; Mariam E. Hassib; Ahmed Mahmoud Salem; Marwan Torki,,,arabicnlp2026.txt
+8,2026,paper,ArA-DF 2026: Findings of the First Shared Task on Arabic Speech Deepfake Detection,Vasista Sai Lodagala; Yassine El Kheir; Sara Althubaiti; Pedro Jose Moreno Mengibar; Ahmed Ali,,,arabicnlp2026.txt
+8,2026,paper,SparkShield at ArA-DF 2026: Robust Arabic Speech Deepfake Detection via Realistic Audio Augmentation and Multi-Scale XLS-R Score Fusion,Xin Fang; Haitao Xu; Zhipeng Xie; Tian Gao; Junqin Cao; Cunhang Fan; Minghui Wu,,,arabicnlp2026.txt
+8,2026,paper,PogranichnyZashchitnik at ArA-DF 2026: WavLM Large with LoRA and One-Class Softmax for Arabic Speech Deepfake Detection,Minh-Hoang Le,,,arabicnlp2026.txt
+8,2026,paper,R_A at ArA-DF 2026: Fine-Tuned Self-Supervised Encoders with Acoustic Degradation For Robust Arabic Deepfake Detection,Mhd Adnan Albani; Riad Sonbol,,,arabicnlp2026.txt
+8,2026,paper,SaAr-DF at ArA-DF 2026: When More Data Hurts — Diversity-Driven Ensembling for Arabic Speech Deepfake Detection,Abdelrahman Sakr; Amr Elzahaby,,,arabicnlp2026.txt
+8,2026,paper,Thakaa at ArA-DF 2026: Fusing Self-Supervised and Signal-Processing Detectors for Arabic Speech Deepfake Detection,Abeer Alhammad; Abdullah Aldahlawi,,,arabicnlp2026.txt
+8,2026,paper,"Raid AI at ArA-DF 2026: Data, Scale and Inference-Time Augmentation for Arabic Speech Deepfake Detection",Ahmed Ehab; Mooaz Salem; Mohamed Mounir; Seifeldin Hane’a Ismail Abdelrazek,,,arabicnlp2026.txt
+8,2026,paper,UZH-CL at ArA-DF 2026: Prompt-Tuned Foundation Models and Track-Adaptive Score Fusion for Arabic Speech Deepfake Detection,Aref Farhadipour; Teodora Vukovic; Petr Motlicek,,,arabicnlp2026.txt
+8,2026,paper,pi-labs.ai at ArA-DF 2026: Score-Level Fusion of Self-Supervised Speech Encoders with an AASIST Back-End for Arabic Audio Deepfake Detection,Vardhini P; Raghu Sesha Iyengar,,,arabicnlp2026.txt
+8,2026,paper,AISA-ArabicFC: The First Shared Task on Arabic Function Calling for Agentic AI Systems,Omer Nacar; Wareef Alzubaidi; Mohammed Alkhalifah,,,arabicnlp2026.txt
+8,2026,paper,Saudi Legal FC at AISA-ArabicFC: Disciplined Fine-Tuning and Gold-Free Post-Processing for Arabic Function Calling,Abdullah Almohammedi,,,arabicnlp2026.txt
+8,2026,paper,Durham-Jazan at AISA-ArabicFC: A Field-Wise QLoRA Ensemble and the Sensitivity of Exact-Match Scoring,Amal Saad Alshehri; Nelly Bencomo; Housam Babiker; Amir Atapour-Abarghouei,,,arabicnlp2026.txt
+8,2026,paper,Wajeh at AISA-ArabicFC: A Non-LLM Classical ML and Retrieval Pipeline for Arabic Function Calling,Abdullah Aldosari; Nader Alshahri,,,arabicnlp2026.txt
+8,2026,paper,PuDyDG at AISA-ArabicFC: Decomposed Fine-Tuning with Function-Centric Few-Shot Augmentation for Arabic Function Calling,Duy Dang Phu; Thìn Đặng Văn,,,arabicnlp2026.txt
+8,2026,paper,QMUL_AK at AISA-ArabicFC: Schema-Constrained Function Calling with ALLaM,Ali Khairallah; Arkaitz Zubiaga,,,arabicnlp2026.txt
+8,2026,paper,Abjad at AISA-ArabicFC: Error Analysis and Prompt Engineering for Arabic Function Calling,Randa Lakab; Shahad Abdulaziz Abdullah Alsultan; Abrar Almutiri,,,arabicnlp2026.txt
+8,2026,paper,Siraj at AISA-ArabicFC: Selective Argument Repair and the Limits of Post-Editing in Arabic Function Calling,Abdullah G. Alanazi; Reem K. Alshammari,,,arabicnlp2026.txt
+8,2026,paper,ArgTune at AISA-ArabicFC: A Modular Pipeline for Arabic Function Calling,Sabah Abdulgader Baothman,,,arabicnlp2026.txt
+8,2026,paper,Optimal at AISA-ArabicFC: A Hybrid Approach to Arabic Function Calling with PEFT Large Language Models and Deterministic Post-Processing,Sarah Alowjan; Lujain Al mana; Haya Buayyan Alwizrah,,,arabicnlp2026.txt
+8,2026,paper,Yalla at AISA-ArabicFC: Argument-Focused Fine-Tuning and Per-Argument Ensembling for Arabic Function Calling,Manish Joshi,,,arabicnlp2026.txt
+8,2026,paper,Ṣaqr at AISA-ArabicFC: What Actually Influences Arabic Function Calling?,Toka Khaled; Eman Elrefai; Ahmed Soliman,,,arabicnlp2026.txt
+8,2026,paper,Thakaa at AISA-ArabicFC: Convention-Aligned Prompting and the Limits of Argument Exact Match in Arabic Function Calling,Hassan Alqaeri; Meshal Alamr; Abdullah Aldahlawi,,,arabicnlp2026.txt
+8,2026,paper,Makeen at AISA-ArabicFC: Grounding LLM via Extracted Spans and Generalization Trade-off in Arabic Function Calling,Nouf Alzahrany; Abir Korched; Bassam Mattar,,,arabicnlp2026.txt
+8,2026,paper,"Arabic Function Forge at AISA-ArabicFC: Copy, Don’t Interpret — Training-Free Arabic Function Calling",Anfal Alshehri; Jumanah Aljubayri,,,arabicnlp2026.txt
+8,2026,session,Talks and panels,,,,arabicnlp2026.txt
+8,2026,invited,From NLP for Arabic to NLP Through Arabic What Must AI Understand Before We Trust It to Act?,Mona Diab,Talks and panels,,arabicnlp2026.txt
+8,2026,session,Organizers,,,,arabicnlp2026.txt
+8,2026,talk,Organizing committee,Muhammad Abdul-Mageed (organizer); Tamer Elsayed (organizer); Houda Bouamor (organizer); Samhaa El-Beltagy (organizer); Hend Al-Khalifa (organizer); Ahmed Abdelali (organizer); AbdelRahim Elmadany (organizer); Abdellah El Mekki (organizer); Kareem Darwish (organizer); Sakhar Alkhereyf (organizer); Hamzah Luqman (organizer); Salam Khalifa (organizer); Samar M. Magdy (organizer); Zaid Alyafeai (organizer); Injy Hamed (organizer); Wajdi Zaghouani (organizer); Imed Zitouni (organizer),Organizers,,arabicnlp2026.txt

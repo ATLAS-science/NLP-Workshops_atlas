@@ -8,3 +8,17 @@ edition,year,kind,title,people,session,track,programme
 1,2016,paper,Large-Scale Semantic Indexing and Question Answering in Biomedicine,Eirini Papagiannopoulou; Yiannis Papanikolaou; Dimitris Dimitriadis; Sakis Lagopoulos; Grigorios Tsoumakas; Manos Laliotis; Nikos Markantonatos; Ioannis Vlahavas,,,bioasq2016.txt
 1,2016,session,Organizers,,,,bioasq2016.txt
 1,2016,talk,Organizing committee,Ioannis A. Kakadiaris (organizer); Georgios Paliouras (organizer); Anastasia Krithara (organizer),Organizers,,bioasq2016.txt
+2,2018,paper,Results of the sixth edition of the BioASQ Challenge,Anastasios Nentidis; Anastasia Krithara; Konstantinos Bougiatiotis; Georgios Paliouras; Ioannis A. Kakadiaris,,,bioasq2018.txt
+2,2018,paper,Semantic role labeling tools for biomedical question answering: a study of selected tools on the BioASQ datasets,Fabian Eckert; Mariana Neves,,,bioasq2018.txt
+2,2018,paper,Macquarie University at BioASQ 6b: Deep learning and deep reinforcement learning for query-based summarisation,Diego Mollá,,,bioasq2018.txt
+2,2018,paper,AUEB at BioASQ 6: Document and Snippet Retrieval,George Brokos; Polyvios Liosis; Ryan McDonald; Dimitris Pappas; Ion Androutsopoulos,,,bioasq2018.txt
+2,2018,paper,MindLab Neural Network Approach at BioASQ 6B,Andrés Rosso-Mateus; Fabio A. González; Manuel Montes-y-Gómez,,,bioasq2018.txt
+2,2018,paper,"AttentionMeSH: Simple, Effective and Interpretable Automatic MeSH Indexer",Qiao Jin; Bhuwan Dhingra; William Cohen; Xinghua Lu,,,bioasq2018.txt
+2,2018,paper,Extraction Meets Abstraction: Ideal Answer Generation for Biomedical Questions,Yutong Li; Nicholas Gekakis; Qiuze Wu; Boyue Li; Khyathi Chandu; Eric Nyberg,,,bioasq2018.txt
+2,2018,paper,UNCC QA: Biomedical Question Answering system,Abhishek Bhandwaldar; Wlodek Zadrozny,,,bioasq2018.txt
+2,2018,paper,An Adaption of BIOASQ Question Answering dataset for Machine Reading systems by Manual Annotations of Answer Spans,Sanjay Kamath; Brigitte Grau; Yue Ma,,,bioasq2018.txt
+2,2018,paper,Ontology-Based Retrieval & Neural Approaches for BioASQ Ideal Answer Generation,Ashwin Naresh Kumar; Harini Kesavamoorthy; Madhura Das; Pramati Kalwad; Khyathi Chandu; Teruko Mitamura; Eric Nyberg,,,bioasq2018.txt
+2,2018,session,Talks and panels,,,,bioasq2018.txt
+2,2018,invited,Invited talk,Jin-Dong Kim,Talks and panels,,bioasq2018.txt
+2,2018,session,Organizers,,,,bioasq2018.txt
+2,2018,talk,Organizing committee,Ioannis A. Kakadiaris (organizer); Georgios Paliouras (organizer); Anastasia Krithara (organizer),Organizers,,bioasq2018.txt

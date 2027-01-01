@@ -20,7 +20,8 @@
 - {n: 8, year: 2010, dates: "July 11-16, 2010", place: "Uppsala, Sweden", web: "https://aclanthology.org/volumes/W10-22/", program: "sigmorphon2010.txt", checked: true, host: acl}
 - {n: 9, year: 2014, dates: "June 22-27, 2014", place: "Baltimore, MD, USA", web: "https://aclanthology.org/volumes/W14-28/", program: "sigmorphon2014.txt", checked: true, host: acl}
 - {n: 10, year: 2016, dates: "August 7-12, 2016", place: "Berlin, Germany", web: "https://aclanthology.org/volumes/W16-20/", program: "sigmorphon2016.txt", checked: true, host: acl}
-- {n: 11, year: 2019, dates: "July 28 - August 2, 2019", place: "Florence, Italy", web: "https://aclanthology.org/volumes/W19-42/", program: "sigmorphon2019.txt", checked: true, host: acl}
-- {n: 12, year: 2020, dates: "July 5-10, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.sigmorphon-1/", program: "sigmorphon2020.txt", checked: true, host: acl}
-- {n: 13, year: 2021, dates: "August 1-6, 2021", place: "online", web: "https://aclanthology.org/volumes/2021.sigmorphon-1/", program: "sigmorphon2021.txt", checked: true, host: acl}
-- {n: 14, year: 2023, dates: "July 9-14, 2023", place: "Toronto, Canada", web: "https://aclanthology.org/volumes/2023.sigmorphon-1/", program: "sigmorphon2023.txt", checked: true, host: acl}
+- {n: 11, year: 2018, dates: "October 31 - November 4, 2018", place: "Brussels, Belgium", web: "https://aclanthology.org/volumes/W18-58/", program: "sigmorphon2018.txt", checked: true, host: emnlp}
+- {n: 12, year: 2019, dates: "July 28 - August 2, 2019", place: "Florence, Italy", web: "https://aclanthology.org/volumes/W19-42/", program: "sigmorphon2019.txt", checked: true, host: acl}
+- {n: 13, year: 2020, dates: "July 5-10, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.sigmorphon-1/", program: "sigmorphon2020.txt", checked: true, host: acl}
+- {n: 14, year: 2021, dates: "August 1-6, 2021", place: "online", web: "https://aclanthology.org/volumes/2021.sigmorphon-1/", program: "sigmorphon2021.txt", checked: true, host: acl}
+- {n: 15, year: 2023, dates: "July 9-14, 2023", place: "Toronto, Canada", web: "https://aclanthology.org/volumes/2023.sigmorphon-1/", program: "sigmorphon2023.txt", checked: true, host: acl}

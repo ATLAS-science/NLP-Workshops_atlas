@@ -1,0 +1,37 @@
+# WAC 2026, held with EMNLP 2026
+# source: https://aclanthology.org/volumes/2026.wac-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+CHALIS: A Challenge Dataset for Language Identification in Difficult Scenarios | Michal Tichý {Michal Tichý Dblpedjxhbce}; Jindřich Libovický {Jindřich Libovický Dblpbgaxihhe}
+The CreateDebate Arguments Dataset: A Large-Scale Naturalistic Corpus for Computational Argumentation | Antonis Charalampous {Antonis Charalampous Dblpdfhxfjgg}; Constantinos Djouvas {Constantinos Djouvas Dblpbexefjd}
+Who Published This Headline? Editorial Fingerprinting in French News Under Topic Control | Amr Sobhy {Amr Sobhy Dblpeefxbcbf}
+A Taxonomy of Programming Languages for Code Generation | Nishat Raihan {Nishat Raihan Dblpcebxgija}; Christian Newman {Christian Newman Dblpdixbaeae}; Marcos Zampieri {Marcos Zampieri Dblpehxhjid}
+What Persists across Web Crawls? Genre and News Topic Variation in South Slavic Web Corpora | Nikola Ljubešić {Nikola Ljubešić Dblpeaxibfe}; Vuk Dinić {Vuk Dinić Dblpecbxhhji}; Peter Rupnik {Peter Rupnik Dblpcjgxbiii}
+HPLT3-PerRef: A Refined Large-Scale Persian Web Corpus via Supervised Document Quality Filtering | Alireza Razzaghi {Alireza Razzaghi Dblpdagxacde}; Tomasz Galica {Tomasz Galica Dblpeecxfaij}; Erik Henriksson {Erik Henriksson Dblpbjxhbeb}; Veronika Laippala {Veronika Laippala Dblpijxiadc}
+Host-Aware Web Crawling for LLM Pretraining Data | Malte Ostendorff {Malte Ostendorff Dblpcejxcgcj}
+Auditing Source Exposure in Baidu and Google AI Search | Yibo Li {Yibo Li Dblpjhxjij}; Enci Guan {Enci Guan Dblpeehxdgba}; Yuedan Cai {Yuedan Cai Dblpeehxddge}; Geng Liu {Geng Liu Dblpjdxfhgb}; Francesco Pierri {Francesco Pierri Dblpiaxiageyc}
+Lost in Translation: Structured-Span Corruption in Machine-Translated Multilingual Web Corpora | Ruiyang Zhang {Ruiyang Zhang Dblpcecxbiacye}
+Counting Documents Is Not Counting Text: Unit Bias in Web-PDF Corpus Statistics | Luca Foppiano {Luca Foppiano Dblpcejxbhif}
+Is Educational Content Enough? The Linguistic and Thematic Effects of Educational Filtering | Urho Kunnas; Veronika Laippala {Veronika Laippala Dblpijxiadc}; Sampo Pyysalo {Sampo Pyysalo Dblpbjxcihh}; Tomasz Galica {Tomasz Galica Dblpeecxfaij}
+WiNCC: A Reproducible Pipeline for Constructing a Wikipedia-enriched Nepali Cross-lingual Corpus | Ahrnish P Dahal; Pushkar Baranwal {Pushkar Baranwal Dblpecgxdhad}; Amit Pundir {Amit Pundir Dblpdajxcbjc}; Geetika Jain Saxena {Geetika Jain Saxena Dblpcjdxcffj}; Sanjeev Singh {Sanjeev Singh Dblphcxhhji}
+Mapping Sámi Languages in a Norwegian National Web Crawl: Results from a Representativeness Study | Magnus Breder Birkenes {Magnus Breder Birkenes Dblpbigxacab}
+Towards More Reliable Web Metadata: Do Register Classifiers Learn Register or Genre Features? | Antti Kanner {Antti Kanner Dblpcebxdjdg}; Tuomas Lundberg; Erik Henriksson {Erik Henriksson Dblpbjxhbeb}; Veronika Laippala {Veronika Laippala Dblpijxiadc}
+Same Pages, Cleaner Labels: Language Identification for Eight Low-Resource Languages in mC4 and FineWeb-2 | Gary Zhang {Gary Zhang Dblpdixgjhf}
+How Many Duplicates Are Left? Capture-Recapture and Sampling Inversion for Residual Duplication in FineWeb | Gary Zhang {Gary Zhang Dblpdixgjhf}
+Using Search Engines to Trace Metalinguistic Discussions of the Noun “Female” in Digital Discourse | Marie Flesch {Marie Flesch Dblpedfxiied}
+Keeping the Ums: Conversation-Analysis-Informed Verbatim ASR for Web Speech | Steven Coats {Steven Coats Dblpcbixhfgi}
+Segment-Level Register Analysis of the Multilingual Web | Erik Henriksson {Erik Henriksson Dblpbjxhbeb}; Alireza Razzaghi {Alireza Razzaghi Dblpdagxacde}; Tomasz Galica {Tomasz Galica Dblpeecxfaij}; Jiaqi Feng Guo; Anastasia Zhi-Ling Dong; Urho Kunnas; Erofili Psaltaki {Erofili Psaltaki Dblpdfgxjdej}; Tuomas Lundberg; Antti Kanner {Antti Kanner Dblpcebxdjdg}; Veronika Laippala {Veronika Laippala Dblpijxiadc}
+Invisible on the Web: An Audit of Low-Resource Muskogean Languages in Web-Crawled Corpora | Sharvin Goyal {Sharvin Goyal Dblpeeexhdge}
+The Crawl Gap: Where Endangered-Language Web Content Is Lost Before It Reaches a Corpus | Sharvin Goyal {Sharvin Goyal Dblpeeexhdge}
+You Can Tell Who’s Asking: What the Web’s Questions Are Made Of, and Where They Come From | Calvin Zhou {Calvin Zhou Dblpeehxdjea}; Vincent McCloskey {Vincent McCloskey Dblpeehxdgef}; Krishna Srinivasan {Krishna Srinivasan Dblpfaxbef}
+Wiktionary as a Crowdsourced Lexicon for English Dialects | Sidney Wong {Sidney Wong Dblpbehxeege}
+Task-Agnostic Web Document Annotation with LLM-Generated Descriptors | Otto Tarkka {Otto Tarkka Dblpcijxaaji}; Erik Henriksson {Erik Henriksson Dblpbjxhbeb}; Jenna Kanerva {Jenna Kanerva Dblpbejxagjb}; Filip Ginter {Filip Ginter Dblpacxcgie}
+PAWN++ in the Wild: Evaluating AI-Generated Text Detection on the Web | Oleg Chernikov {Oleg Chernikov Dblpefaxebfe}; Evgenii Ptitsyn; Albina Burlova {Albina Burlova Dblpecfxhggd}
+Extraction Changes the Route: Main-Content Extraction and Language Identification in Web Corpora | Toprak Seda Karaosmanoğlu
+CeyNews: A Sri Lankan Trilingual News Corpus | Ajintha Sivakulasingam; Kengatharaiyer Sarveswaran {Kengatharaiyer Sarveswaran Dblpcfbxcabf}; Tharindu Ranasinghe {Tharindu Ranasinghe Dblpcecxehff}
+Probing Pretraining “Quality”: Sociolinguistic Mobility as a Lens on Web Corpus Filters | Jessica Wang {Jessica Wang Dblpcbexhjff}
+A Web-Derived Typology of Multimodal Infant Crying: Taxonomy, a Text-Only Web-Corpus Comparison, and Ethical Issues | Jacob Rigal; Jonathan Ginzburg {Jonathan Ginzburg Dblpehxciec}
+Whose Robots.txt? Consent-Infrastructure Inequality Across the Languages of Web Corpora | Austin Cheng {Austin Cheng Dblpeegxihaj}; Gary Zhang {Gary Zhang Dblpdixgjhf}
+@session Talks and panels |
+@invited The Web as a Corpus and Common Crawl: A look back, forward and into present challenges | Sebastian Nagel
+@session Organizers |
+@talk Organizing committee | Pedro Ortiz Suarez {Pedro Ortiz Suarez Dblpcfexaiga} [organizer]; Laurie Burchell {Laurie Burchell Dblpchgxhaia} [organizer]; Nikola Ljubešić {Nikola Ljubešić Dblpeaxibfe} [organizer]; Yves Scherrer {Yves Scherrer Dblpgfxgghb} [organizer]; Veronika Laippala {Veronika Laippala Dblpijxiadc} [organizer]; Vuk Dinić {Vuk Dinić Dblpecbxhhji} [organizer]; Thom Vaughan {Thom Vaughan Dblpechxhhch} [organizer]

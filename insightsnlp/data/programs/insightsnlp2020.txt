@@ -1,0 +1,26 @@
+# Insights 2020, held with EMNLP 2020
+# source: https://aclanthology.org/volumes/2020.insights-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Domain adaptation challenges of BERT in tokenization and sub-word representations of Out-of-Vocabulary words | Anmol Nayak {Anmol Nayak Dblpcfgxhjjj}; Hariprasad Timmapathini {Hariprasad Timmapathini Dblpcidxeagb}; Karthikeyan Ponnalagu {Karthikeyan Ponnalagu Dblpfdxeaab}; Vijendran Gopalan Venkoparao {Vijendran Gopalan Venkoparao Dblpcdjxcagd}
+Q. Can Knowledge Graphs be used to Answer Boolean Questions? A. It’s complicated! | Daria Dzendzik {Daria Dzendzik Dblpbdexfhfh}; Carl Vogel {Carl Vogel Dblpfexbjaf}; Jennifer Foster {Jennifer Foster Dblpbexdaab}
+How Far Can We Go with Data Selection? A Case Study on Semantic Sequence Tagging Tasks | Samuel Louvan {Samuel Louvan Dblpbccxfiab}; Bernardo Magnini {Bernardo Magnini Dblpajxbice}
+Evaluating the Effectiveness of Efficient Neural Architecture Search for Sentence-Pair Tasks | Ansel MacLaughlin {Ansel MacLaughlin Dblpbjcxchib}; Jwala Dhamala {Jwala Dhamala Dblpbihxfjaf}; Anoop Kumar {Anoop Kumar Dblpeexgieb}; Sriram Venkatapathy {Sriram Venkatapathy Dblpjbxbhfb}; Ragav Venkatesan {Ragav Venkatesan Dblpbcbxbdhi}; Rahul Gupta {Rahul Gupta Dblpcexdcbdyb}
+Which Matters Most? Comparing the Impact of Concept and Document Relationships in Topic Models | Silvia Terragni {Silvia Terragni Dblpcfexhfgh}; Debora Nozza {Debora Nozza Dblpbfhxjifj}; Elisabetta Fersini {Elisabetta Fersini Dblpaaxdhaf}; Messina Enza {Messina Enza Dblpdixcagd}
+On Task-Level Dialogue Composition of Generative Transformer Model | Prasanna Parthasarathi {Prasanna Parthasarathi Dblpcbbxhfad}; Sharan Narang {Sharan Narang Dblpbhdxfcbf}; Arvind Neelakantan {Arvind Neelakantan Dblpbecxigdg}
+How Effectively Can Machines Defend Against Machine-Generated Fake News? An Empirical Study | Meghana Moorthy Bhat {Meghana Moorthy Bhat Dblpcdexigha}; Srinivasan Parthasarathy {Srinivasan Parthasarathy Dblppxsparathasarathy}
+Label Propagation-Based Semi-Supervised Learning for Hate Speech Classification | Ashwin Geet D’Sa {Ashwin Geet D’Sa Dblpcedxdcha}; Irina Illina {Irina Illina Dblpfhxcbfc}; Dominique Fohr {Dominique Fohr Dblpfixgaaa}; Dietrich Klakow {Dietrich Klakow Dblpaaxbieg}; Dana Ruiter {Dana Ruiter Dblpcefxigjg}
+Layout-Aware Text Representations Harm Clustering Documents by Type | Catherine Finegan-Dollak {Catherine Finegan-Dollak Dblpbggxbhge}; Ashish Verma {Ashish Verma Dblpebxeecyb}
+An Analysis of Capsule Networks for Part of Speech Tagging in High- and Low-resource Scenarios | Andrew Zupon {Andrew Zupon Dblpcggxchbg}; Faiz Rafique {Faiz Rafique Dblpcggxbacb}; Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}
+Can Knowledge Graph Embeddings Tell Us What Fact-checked Claims Are About? | Valentina Beretta {Valentina Beretta Dblpbghxfjii}; Sébastien Harispe {Sébastien Harispe Dblpbdexjija}; Katarina Boland {Katarina Boland Dblpiixbabai}; Luke Lo Seen {Luke Lo Seen Dblpcidxeadf}; Konstantin Todorov {Konstantin Todorov Dblpdgxghfd}; Andon Tchechmedjiev {Andon Tchechmedjiev Dblpbchxabac}
+Do Transformers Dream of Inference, or Can Pretrained Generative Models Learn Implicit Inferential Rules? | Zhengzhong Liang {Zhengzhong Liang Dblpccixbfdj}; Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}
+Counterfactually-Augmented SNLI Training Data Does Not Yield Better Generalization Than Unaugmented Data | William Huang {William Huang Dblpjexbbefg}; Haokun Liu {Haokun Liu Dblpbgjxaega}; Samuel R. Bowman {Samuel R. Bowman Dblpbbgxafac}
+NMF Ensembles? Not for Text Summarization! | Alka Khurana {Alka Khurana Dblpcehxbdgj}; Vasudha Bhatnagar {Vasudha Bhatnagar Dblphexhcd}
+If You Build Your Own NER Scorer, Non-replicable Results Will Come | Constantine Lignos {Constantine Lignos Dblphixedja}; Marjan Kamyab {Marjan Kamyab Dblpchhxicga}
+HINT3: Raising the bar for Intent Detection in the Wild | Gaurav Arora {Gaurav Arora Dblpcjxcfe}; Chirag Jain {Chirag Jain Dblpcfxfhcd}; Manas Chaturvedi {Manas Chaturvedi Dblpchfxdfdf}; Krupal Modi {Krupal Modi Dblpcbaxcfde}
+The Extraordinary Failure of Complement Coercion Crowdsourcing | Yanai Elazar {Yanai Elazar Dblpccdxefdd}; Victoria Basmov; Shauli Ravfogel {Shauli Ravfogel Dblpcchxccdb}; Yoav Goldberg {Yoav Goldberg Dblpgixfcjg}; Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg}
+Embedding Structured Dictionary Entries | Steven Wilson {Steven Wilson Dblpbgdxgchj}; Walid Magdy {Walid Magdy Dblpfgxbjaj}; Barbara McGillivray {Barbara McGillivray Dblpbaxibgc}; Gareth Tyson {Gareth Tyson Dblpifxif}
+@session Talks and panels |
+@invited Invited talk | Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}
+@invited Invited talk | Byron C. Wallace {Byron C. Wallace Dblpaaxiceh}
+@session Organizers |
+@talk Organizing committee | Anna Rogers {Anna Rogers Dblpcadxjegc} [organizer]; João Sedoc {João Sedoc Dblpbhfxbbhc} [organizer]; Anna Rumshisky {Anna Rumshisky Dblpgdxihd} [organizer]

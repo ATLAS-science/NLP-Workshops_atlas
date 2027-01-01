@@ -1,0 +1,29 @@
+# SCLeM 2017, held with EMNLP 2017
+# source: https://aclanthology.org/volumes/W17-41/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Character and Subword-Based Word Representation for Neural Language Modeling Prediction | Matthieu Labeau {Matthieu Labeau Dblpbfcxeajf}; Alexandre Allauzen {Alexandre Allauzen Dblpfexibgd}
+Learning variable length units for SMT between related languages via Byte Pair Encoding | Anoop Kunchukuttan {Anoop Kunchukuttan Dblpbcgxigdb}; Pushpak Bhattacharyya {Pushpak Bhattacharyya Dblppxpushpakbhattacharyya}
+Character Based Pattern Mining for Neology Detection | Gaël Lejeune {Gaël Lejeune Dblpjcxiifb}; Emmanuel Cartier {Emmanuel Cartier Dblpgixcica}
+Automated Word Stress Detection in Russian | Maria Ponomareva {Maria Ponomareva Dblpiexchaf}; Kirill Milintsevich {Kirill Milintsevich Dblpcafxijjg}; Ekaterina Chernyak {Ekaterina Chernyak Dblpbehxggjj}; Anatoly Starostin {Anatoly Starostin Dblpcafxijga}
+A Syllable-based Technique for Word Embeddings of Korean Words | Sanghyuk Choi {Sanghyuk Choi Dblpcafxcefh}; Taeuk Kim {Taeuk Kim Dblpcafxdbba}; Jinseok Seol {Jinseok Seol Dblpcafxchef}; Sang-goo Lee {Sang-goo Lee Dblpghxffbb}
+Supersense Tagging with a Combination of Character, Subword, and Word-level Representations | Youhyun Shin {Youhyun Shin Dblpbgaxfhda}; Sang-goo Lee {Sang-goo Lee Dblpghxffbb}
+Weakly supervised learning of allomorphy | Miikka Silfverberg {Miikka Silfverberg Dblpjjxghbk}; Mans Hulden {Mans Hulden Dblpgjxbgcf}
+Character-based recurrent neural networks for morphological relational reasoning | Olof Mogren {Olof Mogren Dblpedxched}; Richard Johansson {Richard Johansson Dblpfgxdhgh}
+Glyph-aware Embedding of Chinese Characters | Falcon Z. Dai {Falcon Z. Dai Dblpccixhjgj}; Zheng Cai {Zheng Cai Dblpeexebie}
+Exploring Cross-Lingual Transfer of Morphological Knowledge In Sequence-to-Sequence Models | Huiming Jin {Huiming Jin Dblpgcxhhhj}; Katharina Kann {Katharina Kann Dblpbicxbjcd}
+Unlabeled Data for Morphological Generation With Character-Based Sequence-to-Sequence Models | Katharina Kann {Katharina Kann Dblpbicxbjcd}; Hinrich Schütze {Hinrich Schuetze Dblpsxhinrichschutze}
+Vowel and Consonant Classification through Spectral Decomposition | Patricia Thaine {Patricia Thaine Dblpbiaxaccg}; Gerald Penn {Gerald Penn Dblpdhxbfdb}
+Syllable-level Neural Language Model for Agglutinative Language | Seunghak Yu {Seunghak Yu Dblpggxhage}; Nilesh Kulkarni {Nilesh Kulkarni Dblpbjexhfjf}; Haejun Lee {Haejun Lee Dblpjfxgfgc}; Jihie Kim {Jihie Kim Dblpaixech}
+Character-based Bidirectional LSTM-CRF with words and characters for Japanese Named Entity Recognition | Shotaro Misawa {Shotaro Misawa Dblpcafxjaai}; Motoki Taniguchi {Motoki Taniguchi Dblpcadxjdic}; Yasuhide Miura {Yasuhide Miura Dblpbgbxihih}; Tomoko Ohkuma {Tomoko Ohkuma Dblpbgbxiibi}
+Word Representation Models for Morphologically Rich Languages in Neural Machine Translation | Ekaterina Vylomova {Ekaterina Vylomova Dblpbfdxffgi}; Trevor Cohn {Trevor Cohn Dblpggxegbd}; Xuanli He {Xuanli He Dblpbicxbifj}; Gholamreza Haffari {Gholamreza Haffari Dblpfhxfbcj}
+Spell-Checking based on Syllabification and Character-level Graphs for a Peruvian Agglutinative Language | Carlo Alva {Carlo Alva Dblpcafxijih}; Arturo Oncevay {Arturo Oncevay Dblpbghxcbii}
+What do we need to know about an unknown word when parsing German | Bich-Ngoc Do {Bich-Ngoc Do Dblpcafxijhj}; Ines Rehbein {Ines Rehbein Dblpjfxibfb}; Anette Frank {Anette Frank Dblpicxgfhc}
+A General-Purpose Tagger with Convolutional Neural Networks | Xiang Yu {Xiang Yu Dblpbjxcefd}; Agnieszka Falenska {Agnieszka Falenska Dblpbiexdhea}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}
+Reconstruction of Word Embeddings from Sub-Word Parameters | Karl Stratos {Karl Stratos Dblpahxbbcjd}
+Inflection Generation for Spanish Verbs using Supervised Learning | Cristina Barros {Cristina Barros Dblpbhdxifhb}; Dimitra Gkatzia {Dimitra Gkatzia Dblpbeixefgi}; Elena Lloret {Elena Lloret Dblpicxbfef}
+Neural Paraphrase Identification of Questions with Noisy Pretraining | Gaurav Singh Tomar {Gaurav Singh Tomar Dblpjdxbbcac}; Thyago Duque {Thyago Duque Dblpbjjxbjce}; Oscar Täckström {Oscar Täckström Dblpbhxhjgi}; Jakob Uszkoreit {Jakob Uszkoreit Dblpihxeiaf}; Dipanjan Das {Dipanjan Das Dblpjaxdbicyb}
+Sub-character Neural Language Modelling in Japanese | Viet Nguyen {Viet Nguyen Dblpeaxegji}; Julian Brooke {Julian Brooke Dblpidxhfbg}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}
+Byte-based Neural Machine Translation | Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}; Carlos Escolano {Carlos Escolano Dblpfbxhhdg}; José A. R. Fonollosa {José A. R. Fonollosa Dblpgixbdcg}
+Improving Opinion-Target Extraction with Character-Level Word Embeddings | Soufian Jebbara {Soufian Jebbara Dblpbiexichc}; Philipp Cimiano {Philipp Cimiano Dblpbcxbjid}
+@session Organizers |
+@talk Organizing committee | Manaal Faruqui {Manaal Faruqui Dblpahxjhgj} [organizer]; Hinrich Schuetze {Hinrich Schuetze Dblpsxhinrichschutze} [organizer]; Isabel Trancoso {Isabel Trancoso Dblphcxgicj} [organizer]; Yadollah Yaghoobzadeh {Yadollah Yaghoobzadeh Dblpbchxabdi} [organizer]

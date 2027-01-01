@@ -1,0 +1,36 @@
+# CoNLL 2022, held with EMNLP 2022
+# source: https://aclanthology.org/volumes/2022.conll-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+A Multilingual Bag-of-Entities Model for Zero-Shot Cross-Lingual Text Classification | Sosuke Nishikawa {Sosuke Nishikawa Dblpcggxiafh}; Ikuya Yamada {Ikuya Yamada Dblpbfaxbifd}; Yoshimasa Tsuruoka {Yoshimasa Tsuruoka Dblpbixdhih}; Isao Echizen {Isao Echizen Dblpaexbfaf}
+Collateral facilitation in humans and language models | James A. Michaelov {James A. Michaelov Dblpchgxfejd}; Benjamin K. Bergen {Benjamin K. Bergen Dblpbcxdhidyb}
+How Hate Speech Varies by Target Identity: A Computational Analysis | Michael Miller Yoder {Michael Miller Yoder Dblpcaxdhee}; Lynnette Hui Xian Ng {Lynnette Hui Xian Ng Dblpchhxagid}; David West Brown {David West Brown Dblpdcjxddii}; Kathleen M. Carley {Kathleen M. Carley Dblphcxgejc}
+Continual Learning for Natural Language Generations with Transformer Calibration | Peng Yang {Peng Yang Dblpfhxfeedybd}; Dingcheng Li {Dingcheng Li Dblpigxjhgj}; Ping Li {Ping Li Dblpgcxfigayb}
+That’s so cute!: The CARE Dataset for Affective Response Detection | Jane Dwivedi-Yu {Jane Dwivedi-Yu Dblpcbfxddfc}; Alon Y. Halevy {Alon Y. Halevy Dblphxalonyhalevy}
+A Fine-grained Interpretability Evaluation Benchmark for Neural NLP | Lijie Wang {Lijie Wang Dblpjgxbedf}; Yaozong Shen {Yaozong Shen Dblpdcbxaiic}; Shuyuan Peng {Shuyuan Peng Dblpdaaxiece}; Shuai Zhang {Shuai Zhang Dblphbxcai}; Xinyan Xiao {Xinyan Xiao Dblpihxibhh}; Hao Liu {Hao Liu Dblpajxdcbeycg}; Hongxuan Tang {Hongxuan Tang Dblpcgdxgifj}; Ying Chen {Ying Chen Dblpcbxffcbybb}; Hua Wu {Hua Wu Dblpchxgaefyd}; Haifeng Wang {Haifeng Wang Dblpbaxfcajyb}
+Towards More Natural Artificial Languages | Mark Hopkins {Mark Hopkins Dblpjexfbgf}
+Causal Analysis of Syntactic Agreement Neurons in Multilingual Language Models | Aaron Mueller {Aaron Mueller Dblpceixhjej}; Yu Xia {Yu Xia Dblpcixedcg}; Tal Linzen {Tal Linzen Dblpbgjxdedi}
+Combining Noisy Semantic Signals with Orthographic Cues: Cognate Induction for the Indic Dialect Continuum | Niyati Bafna {Niyati Bafna Dblpcjhxeiie}; Josef van Genabith {Josef van Genabith Dblpicxdeeh}; Cristina España-Bonet {Cristina España-Bonet Dblpfjxhjdf}; Zdeněk Žabokrtský {Zdeněk Žabokrtský Dblpifxcgih}
+Detecting Unintended Social Bias in Toxic Language Datasets | Nihar Sahoo {Nihar Sahoo Dblpdcbxdeec}; Himanshu Gupta {Himanshu Gupta Dblpddaxahga}; Pushpak Bhattacharyya {Pushpak Bhattacharyya Dblppxpushpakbhattacharyya}
+Incremental Processing of Principle B: Mismatches Between Neural Models and Humans | Forrest Davis {Forrest Davis Dblpcafxjcia}
+Parsing as Deduction Revisited: Using an Automatic Theorem Prover to Solve an SMT Model of a Minimalist Parser | Sagar Indurkhya {Sagar Indurkhya Dblpcebxfaib}
+Entailment Semantics Can Be Extracted from an Ideal Language Model | William Merrill {William Merrill Dblpbjxdfbc}; Alex Warstadt {Alex Warstadt Dblpccaxfcib}; Tal Linzen {Tal Linzen Dblpbgjxdedi}
+On Neurons Invariant to Sentence Structural Changes in Neural Machine Translation | Gal Patel {Gal Patel Dblpdaexcdgh}; Leshem Choshen {Leshem Choshen Dblpcbixfcdh}; Omri Abend {Omri Abend Dblpdaxibfj}
+Shared knowledge in natural conversations: can entropy metrics shed light on information transfers? | Eliot Maës {Eliot Maës Dblpddaxgcde}; Philippe Blache {Philippe Blache Dblpdaxgdda}; Leonor Becerra {Leonor Becerra Dblpbgxeaah}
+Leveraging a New Spanish Corpus for Multilingual and Cross-lingual Metaphor Detection | Elisa Sanchez-Bayona {Elisa Sanchez-Bayona Dblpddbxfgcd}; Rodrigo Agerri {Rodrigo Agerri Dblpfhxfaeh}
+Cognitive Simplification Operations Improve Text Simplification | Eytan Chamovitz {Eytan Chamovitz Dblpddexabia}; Omri Abend {Omri Abend Dblpdaxibfj}
+On Language Spaces, Scales and Cross-Lingual Transfer of UD Parsers | Tanja Samardžić {Tanja Samardžić Dblpbbhxeaag}; Ximena Gutierrez-Vasques {Ximena Gutierrez-Vasques Dblpbgfxahgh}; Rob van der Goot {Rob van der Goot Dblpbiexifcg}; Max Müller-Eberstein {Max Müller-Eberstein Dblpdabxjehh}; Olga Pelloni {Olga Pelloni Dblpddaxgheg}; Barbara Plank {Barbara Plank Dblpegxfcb}
+Visual Semantic Parsing: From Images to Abstract Meaning Representation | Mohamed Ashraf Abdelsalam {Mohamed Ashraf Abdelsalam Dblpddcxajdh}; Zhan Shi {Zhan Shi Dblpchxbgca}; Federico Fancellu {Federico Fancellu Dblpbeixefhi}; Kalliopi Basioti {Kalliopi Basioti Dblpcdaxibhf}; Dhaivat Bhatt {Dhaivat Bhatt Dblpbjcxcfja}; Vladimir Pavlovic {Vladimir Pavlovic Dblpjixcfag}; Afsaneh Fazly {Afsaneh Fazly Dblpiexbjgj}
+Syntactic Surprisal From Neural Models Predicts, But Underestimates, Human Processing Difficulty From Syntactic Ambiguities | Suhas Arehalli {Suhas Arehalli Dblpciexehge}; Brian Dillon {Brian Dillon Dblpbcixgagd}; Tal Linzen {Tal Linzen Dblpbgjxdedi}
+OpenStance: Real-world Zero-shot Stance Detection | Hanzi Xu {Hanzi Xu Dblpccjxadjh}; Slobodan Vucetic {Slobodan Vucetic Dblpbdxfhhg}; Wenpeng Yin {Wenpeng Yin Dblpbbhxhdbayb}
+Optimizing text representations to capture (dis)similarity between political parties | Tanise Ceron {Tanise Ceron Dblpdaaxajeg}; Nico Blokker {Nico Blokker Dblpcefxiggj}; Sebastian Padó {Sebastian Padó Dblppxsebastianpado}
+Computational cognitive modeling of predictive sentence processing in a second language | Umesh Patil {Umesh Patil Dblpbhgxjiif}; Sol Lago {Sol Lago Dblpcjjxiahf}
+PIE-QG: Paraphrased Information Extraction for Unsupervised Question Generation from Small Corpora | Dinesh Nagumothu {Dinesh Nagumothu Dblpcfhxbcej}; Bahadorreza Ofoghi {Bahadorreza Ofoghi Dblpjgxddib}; Guangyan Huang {Guangyan Huang Dblpaaxbbji}; Peter Eklund {Peter Eklund Dblpexpweklund}
+Probing for targeted syntactic knowledge through grammatical error detection | Christopher Davis {Christopher Davis Dblpcixiifa}; Christopher Bryant {Christopher Bryant Dblpjaxdieg}; Andrew Caines {Andrew Caines Dblpbcgxihdc}; Marek Rei {Marek Rei Dblpbdgxjcdd}; Paula Buttery {Paula Buttery Dblpefxibfg}
+An Alignment-based Approach to Text Segmentation Similarity Scoring | Gerardo Ocampo Diaz {Gerardo Ocampo Diaz Dblpcccxjefb}; Jessica Ouyang {Jessica Ouyang Dblpfjxjcfgyb}
+Enhancing the Transformer Decoder with Transition-based Syntax | Leshem Choshen {Leshem Choshen Dblpcbixfcdh}; Omri Abend {Omri Abend Dblpdaxibfj}
+Characterizing Verbatim Short-Term Memory in Neural Language Models | Kristijan Armeni {Kristijan Armeni Dblpceexabae}; Christopher Honey {Christopher Honey Dblpgaxbbfea}; Tal Linzen {Tal Linzen Dblpbgjxdedi}
+@session Talks and panels |
+@invited Invited talk | Noah Goodman {Noah Goodman Dblpjgxbcbg}
+@invited Invited talk | Allyson Ettinger {Allyson Ettinger Dblpbgfxahfi}
+@session Organizers |
+@talk Organizing committee | Antske Fokkens {Antske Fokkens Dblpebxjabd} [organizer]; Vivek Srikumar {Vivek Srikumar Dblpdhxee} [organizer]

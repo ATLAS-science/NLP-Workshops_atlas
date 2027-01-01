@@ -32,7 +32,7 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Isolating the Effects of Modeling Recursive Structures: A Case Study in Pronunciation Prediction of Chinese Characters,Minh Nguyen; Gia H Ngo; Nancy Chen,,,winlp2019.txt
 1,2019,paper,Benchmarking Neural Machine Translation for Southern African Languages,Jade Abbott; Laura Martinus,,,winlp2019.txt
 1,2019,paper,OCR Quality and NLP Preprocessing,Margot Mieskes; Stefan Schmunk,,,winlp2019.txt
-1,2019,paper,Developing a Fine-grained Corpus for a Less-resourced Language: the case of Kurdish,Roshna Abdulrahman; Hossein Hassani; Sina Ahmadi,,,winlp2019.txt
+1,2019,paper,Developing a Fine-grained Corpus for a Less-resourced Language: the case of Kurdish,Roshna Omer Abdulrahman; Hossein Hassani; Sina Ahmadi,,,winlp2019.txt
 1,2019,paper,"Amharic Question Answering for Biography, Definition, and Description Questions",Tilahun Abedissa Taffa; Mulugeta Libsie,,,winlp2019.txt
 1,2019,paper,Polysemous Language in Child Directed Speech,Sammy Floyd; Libby Barak; Adele Goldberg; Casey Lew-Williams,,,winlp2019.txt
 1,2019,paper,Principled Frameworks for Evaluating Ethics in NLP Systems,Shrimai Prabhumoye; Elijah Mayfield; Alan W Black,,,winlp2019.txt
@@ -43,7 +43,7 @@ edition,year,kind,title,people,session,track,programme
 1,2019,paper,Context Effects on Human Judgments of Similarity,Libby Barak; Noe Kong-Johnson; Adele Goldberg,,,winlp2019.txt
 1,2019,paper,NLP Automation to Read Radiological Reports to Detect the Stage of Cancer Among Lung Cancer Patients,Khushbu Gupta; Ratchainant Thammasudjarit; Ammarin Thakkinstian,,,winlp2019.txt
 1,2019,paper,Augmenting Named Entity Recognition with Commonsense Knowledge,Gaith Dekhili; Tan Ngoc Le; Fatiha Sadat,,,winlp2019.txt
-1,2019,paper,Pardon the Interruption: Automatic Analysis of Gender and Competitive Turn-Taking in United States Supreme Court Hearings,Haley Lepp,,,winlp2019.txt
+1,2019,paper,Pardon the Interruption: Automatic Analysis of Gender and Competitive Turn-Taking in United States Supreme Court Hearings,Haley M. Lepp,,,winlp2019.txt
 1,2019,paper,Evaluating Coherence in Dialogue Systems using Entailment,Nouha Dziri; Ehsan Kamalloo; Kory Mathewson; Osmar Zaiane,,,winlp2019.txt
 1,2019,paper,Exploiting machine algorithms in vocalic quantification of African English corpora,Lasisi Adeiza Isiaka,,,winlp2019.txt
 1,2019,paper,Assessing the Ability of Neural Machine Translation Models to Perform Syntactic Rewriting,Jahkel Robin; Alvin Grissom II; Matthew Roselli,,,winlp2019.txt
@@ -95,3 +95,72 @@ edition,year,kind,title,people,session,track,programme
 2,2020,paper,Enhanced Urdu Word Segmentation using Conditional Random Fields and Morphological Context Features,Aamir Farhan; Mashrukh Islam; Dipti Misra Sharma,,,winlp2020.txt
 2,2020,session,Organizers,,,,winlp2020.txt
 2,2020,talk,Organizing committee,Rossana Cunha (organizer); Samira Shaikh (organizer); Erika Varis (organizer); Ryan Georgi (organizer); Alicia Tsai (organizer); Antonios Anastasopoulos (organizer); Khyathi Raghavi Chandu (organizer),Organizers,,winlp2020.txt
+3,2021,session,Organizers,,,,winlp2021.txt
+3,2021,talk,Organizing committee,Khyathi Raghavi Chandu (organizer); Antonios Anastasopoulos (organizer); Erika Doggett (organizer); Tirthankar Ghosal (organizer); Haley Lepp (organizer); Sabrina J. Mielke (organizer); Surangika Ranathunga (organizer); Alexandra Schofield (organizer); Ryan Georgi (organizer); Alicia Tsai (organizer),Organizers,,winlp2021.txt
+4,2022,session,Talks and panels,,,,winlp2022.txt
+4,2022,invited,Fireside chat,Klaus Zechner,Talks and panels,,winlp2022.txt
+4,2022,panel,Finding a Cool Job in NLP,Hussein Al-Natsheh; Roshna Omer Abdulrahman; Kinda Altarbouch; Erika Varis Doggett,Talks and panels,,winlp2022.txt
+4,2022,panel,Being a Researcher in Arabic NLP,Haithem Afli; Nedjma Ousidhoum; Mustafa Jarrar; Houda Bouamor,Talks and panels,,winlp2022.txt
+4,2022,session,Organizers,,,,winlp2022.txt
+4,2022,talk,Organizing committee,Shaily Bhatt (organizer); Sunipa Dev (organizer); Bonaventure F. P. Dossou (organizer); Tirthankar Ghosal (organizer); Hatem Haddad (organizer); Haley M. Lepp (organizer); Fatemehsadat Mireshghallah (organizer); Surangika Ranathunga (organizer); Xanda Schofield (organizer); Isidora Tourni (organizer); Weijia Xu (organizer),Organizers,,winlp2022.txt
+5,2023,session,Organizers,,,,winlp2023.txt
+5,2023,talk,Organizing committee,Bonaventure F. P. Dossou (organizer); Isidora Tourni (organizer); Hatem Haddad (organizer); Shaily Bhatt (organizer); Fatemehsadat Mireshghallah (organizer); Sunipa Dev (organizer); Tanvi Anand (organizer); Weijia Xu (organizer); Atnafu Lambebo Tonja (organizer); Alfredo Gomez (organizer); Chanjun Park (organizer),Organizers,,winlp2023.txt
+6,2024,session,Talks and panels,,,,winlp2024.txt
+6,2024,invited,Richer Output for Richer Countries - Geographical Disparities in Language and Image Generation,Danish Pruthi,Talks and panels,,winlp2024.txt
+6,2024,invited,Collaborative Multilingual Data Collection,Alham Fikri Aji,Talks and panels,,winlp2024.txt
+6,2024,panel,"Global Voices - Celebrating Diversity in Minds, Methods and MultiLingualism",Sunipa Dev; Khyathi Raghavi Chandu; Dirk Hovy; Monojit Choudhury; Malihe Alikhani,Talks and panels,,winlp2024.txt
+6,2024,panel,Sailing the NLP Seas - Navigating Research in the Age of LLMs,Abhilasha Ravichander; Sunayana Sitaram; Isabelle Augenstein; Lu Wang; Mrinmaya Sachan,Talks and panels,,winlp2024.txt
+6,2024,session,Organizers,,,,winlp2024.txt
+6,2024,talk,Organizing committee,Atnafu Lambebo Tonja (organizer); Alfredo Gomez (organizer); Chanjun Park (organizer); Hellina Hailu Nigatu (organizer); Santosh T.Y.S.S. (organizer); Tanvi Anand (organizer); Wiem Ben Rim (organizer),Organizers,,winlp2024.txt
+7,2025,paper,"Seeing Symbols, Missing Cultures: Probing Vision-Language Models’ Reasoning on Fire Imagery and Cultural Meaning",Haorui Yu; Yang Zhao; Yijia Chu; Qiufeng Yi,,,winlp2025.txt
+7,2025,paper,GPT4AMR: Does LLM-based Paraphrasing Improve AMR-to-text Generation Fluency?,Jiyuan Ji; Shira Wein,,,winlp2025.txt
+7,2025,paper,Probing Gender Bias in Multilingual LLMs: A Case Study of Stereotypes in Persian,Ghazal Kalhor; Behnam Bahrak,,,winlp2025.txt
+7,2025,paper,Whose Palestine Is It? A Topic Modelling Approach to National Framing in Academic Research,Maida Aizaz; Taegyoon Kim; Lanu Kim,,,winlp2025.txt
+7,2025,paper,Fine-tuning XLM-RoBERTa for Named Entity Recognition in Kurmanji Kurdish,Akam Nawzad; Hossein Hassani,,,winlp2025.txt
+7,2025,paper,Human-AI Moral Judgment Congruence on Real-World Scenarios: A Cross-Lingual Analysis,Nan Li; Bo Kang; Tijl De Bie,,,winlp2025.txt
+7,2025,paper,Transfer learning for dependency parsing of Vedic Sanskrit,Abhiram Vinjamuri; Weiwei Sun,,,winlp2025.txt
+7,2025,paper,Debiasing Large Language Models in Thai Political Stance Detection via Counterfactual Calibration,Kasidit Sermsri; Teerapong Panboonyuen,,,winlp2025.txt
+7,2025,paper,ECCC: Edge Code Cloak Coder for Privacy Code Agent,Haoqi He; Wenzhi Xu; Ruoying Liu; Jiarui Tang; Bairu Li; Xiaokai Lin,,,winlp2025.txt
+7,2025,paper,ValueCompass: A Framework for Measuring Contextual Value Alignment Between Human and LLMs,Hua Shen; Tiffany Knearem; Reshmi Ghosh; Yu-Ju Yang; Nicholas Clark; Tanu Mitra; Yun Huang,,,winlp2025.txt
+7,2025,paper,ASR Under Noise: Exploring Robustness for Sundanese and Javanese,Salsabila Zahirah Pranida; Rifo Ahmad Genadi; Muhammad Cendekia Airlangga; Shady Shehata,,,winlp2025.txt
+7,2025,paper,A Simple Data Augmentation Strategy for Text-in-Image Scientific VQA,Belal Shoer; Yova Kementchedjhieva,,,winlp2025.txt
+7,2025,paper,"Hybrid Fact-Checking that Integrates Knowledge Graphs, Large Language Models, and Search-Based Retrieval Agents Improves Interpretable Claim Verification",Shaghayegh Kolli; Richard Rosenbaum; Timo Cavelius; Lasse Strothe; Andrii Lata; Jana Diesner,,,winlp2025.txt
+7,2025,paper,Insights from a Disaggregated Analysis of Kinds of Biases in a Multicultural Dataset,Guido Ivetta; Hernán Maina; Luciana Benotti,,,winlp2025.txt
+7,2025,paper,That Ain’t Right: Assessing LLM Performance on QA in African American and West African English Dialects,William Coggins; Jasmine McKenzie; Sangpil Youm; Pradham Mummaleti; Juan Gilbert; Eric Ragan; Bonnie J Dorr,,,winlp2025.txt
+7,2025,paper,Amharic News Topic Classification: Dataset and Transformer-Based Model Benchmarks,Dagnachew Mekonnen Marilign; Eyob Nigussie Alemu,,,winlp2025.txt
+7,2025,paper,Is this Chatbot Trying to Sell Something? Towards Oversight of Chatbot Sales Tactics,Simrat Deol; Jack Luigi Henry Contro; Martim Brandao,,,winlp2025.txt
+7,2025,paper,Sarc7: Evaluating Sarcasm Detection and Generation with Seven Types and Emotion-Informed Techniques,Lang Xiong; Raina Gao; Alyssa Jeong,,,winlp2025.txt
+7,2025,paper,Emotionally Aware or Tone-Deaf? Evaluating Emotional Alignment in LLM-Based Conversational Recommendation Systems,Darshna Parmar; Pramit Mazumdar,,,winlp2025.txt
+7,2025,paper,MULBERE: Multilingual Jailbreak Robustness Using Targeted Latent Adversarial Training,Anastasia Dunca; Maanas Kumar Sharma; Olivia Munoz; Victor Rosales,,,winlp2025.txt
+7,2025,paper,Investigating Motivated Inference in Large Language Models,Nutchanon Yongsatianchot; Stacy Marsella,,,winlp2025.txt
+7,2025,paper,Large Language Models as Detectors or Instigators of Hate Speech in Low-resource Ethiopian Languages,Nuhu Ibrahim; Felicity Mulford; Riza Batista-Navarro,,,winlp2025.txt
+7,2025,paper,Brown Like Chocolate: How Vision-Language Models Associate Skin Tone with Food Colors,Nutchanon Yongsatianchot; Pachaya Sailamul,,,winlp2025.txt
+7,2025,paper,Improving BGE-M3 Multilingual Dense Embeddings for Nigerian Low Resource Languages,Abdulmatin Omotoso; Habeeb Shopeju; Adejumobi Monjolaoluwa Joshua; Shiloh Oni,,,winlp2025.txt
+7,2025,paper,Challenges in Processing Chinese Texts Across Genres and Eras,Minghao Zheng; Sarah Moeller,,,winlp2025.txt
+7,2025,paper,The Gemma Sutras: Fine-Tuning Gemma 3 for Sanskrit Sandhi Splitting,Samarth P; Sanjay Balaji Mahalingam,,,winlp2025.txt
+7,2025,paper,Evaluation Sheet for Deep Research: A Use Case for Academic Survey Writing,Israel Abebe Azime; Tadesse Destaw Belay; Atnafu Lambebo Tonja,,,winlp2025.txt
+7,2025,paper,Reference-Guided Verdict: LLMs-as-Judges in Automatic Evaluation of Free-Form QA,Sher Badshah; Hassan Sajjad,,,winlp2025.txt
+7,2025,paper,"No for Some, Yes for Others: Persona Prompts and Other Sources of False Refusal in Language Models",Flor Miriam Plaza-del-Arco; Paul Röttger; Nino Scherrer; Emanuele Borgonovo; Elmar Plischke; Dirk Hovy,,,winlp2025.txt
+7,2025,session,Talks and panels,,,,winlp2025.txt
+7,2025,invited,Language Models Do Not Have Human-Like Working Memory,Jen-Tse Huang,Talks and panels,,winlp2025.txt
+7,2025,invited,Scaling Multilingual Evaluation of LLMs to Many Languages,David Adelani,Talks and panels,,winlp2025.txt
+7,2025,session,Organizers,,,,winlp2025.txt
+7,2025,talk,Organizing committee,Chen Zhang (organizer); Emily Allaway (organizer); Hua Shen (organizer); Lesly Miculicich (organizer); Yinqiao Li (organizer); Meryem M'hamdi (organizer); Peerat Limkonchotiwat (organizer); Richard He Bai (organizer); Santosh T.Y.S.S. (organizer); Sophia Simeng Han (organizer); Surendrabikram Thapa (organizer); Wiem Ben Rim (organizer),Organizers,,winlp2025.txt
+8,2026,paper,Tug-of-War Tuning: Capacity and Cross-Lingual Transfer in Zero-Shot NER,Tanushree Ravindra Pratap Yadav,,,winlp2026.txt
+8,2026,paper,Beyond Calibration: Temporal LLM Confidence Assessment Across Languages and Local Settings,Sahil Kale,,,winlp2026.txt
+8,2026,paper,AmharicStoryQA: A Multicultural Story Question Answering Benchmark in Amharic,Israel Abebe Azime; Abenezer Angamo; Hana Mekonen Tamiru; Dagnachew Mekonnen Marilign; Philipp Slusallek; Seid Muhie Yimam; Dietrich Klakow,,,winlp2026.txt
+8,2026,paper,What Improves Multimodal Misinformation Detection? Answers from a Large-Scale Empirical Study,Akshit Sharma; Prashant W Patil,,,winlp2026.txt
+8,2026,paper,How Well Does It Generalize? A Robustness Study of Hausa Machine-Generated Text Detection,Abdulhamid Abubakar; Faisal Muhammad Adam; Shamsuddeen Hassan Muhammad; Abubakar Auwal Khalid; Babangida Sani,,,winlp2026.txt
+8,2026,paper,The Energy-Accuracy Frontier: Benchmarking SNNs on Low-Resource Indian Linguistic Tasks,Priyam Saha; Debiprasanna Sahoo; Abhik Jana,,,winlp2026.txt
+8,2026,paper,AmhTTS: A Low-Resource Amharic Text-to-Speech System,Walelign Tewabe Sewunetie; Rahel Mekonen Tamiru; Israel D. Gebru,,,winlp2026.txt
+8,2026,paper,Marker Signal Void: Linguistic Deception Fingerprinting and Transformer Benchmarking on a Domain-Stratified Bangla Rumour Corpus,Farzana Zahid Manoshi; Sadman Bin Rashid; Israt Jahan Anika; Md. Rakibul Islam,,,winlp2026.txt
+8,2026,paper,Does Live Browser Context Improve LLM-Assisted End-to-End Test Script Repair? An Empirical Study of Playwright MCP,Divi Galih Prasetyo Putri,,,winlp2026.txt
+8,2026,paper,Assessing Large Language Models as Automated Writing Evaluation and Feedback Tools: A Human-AI Agreement Study on L2 English Writing,Kowshik Saha; Moyen Uddin; Md Tanvirul Islam Turad; Mizanur Rahman,,,winlp2026.txt
+8,2026,paper,Improved Personalized Typing Predictions via Long Left Context,Soufia Bahmani; Keith Vertanen,,,winlp2026.txt
+8,2026,paper,Do Multilingual Encoders Produce Language-Consistent Semantic IDs?,Abhinav Bohra; Anuj Bohra,,,winlp2026.txt
+8,2026,paper,When a Name Is Not a Name: A Benchmark Dataset and Distilled Reasoning for Culturally Entangled Bangla Homographs in Low-Resource LLMs,Md. Asaduzzaman Shuvo; Md. Adnanul Islam,,,winlp2026.txt
+8,2026,paper,ASCRIBE: Atomic and Significance-Based Reasoning for Thai Clinical SOAP Note Generation,Tarm Kalavantavanich; Teerawut Ponarchar; Pattaramanee Arsomngern; Jenta Wonglertsakul; Watcharakorn Chuthong; Chiraphat Boonnag; Knot Pipatsrisawat; Titipat Achakulvisut,,,winlp2026.txt
+8,2026,paper,KuMMLU: A Multitask Language Understanding Benchmark for Central Kurdish,Akam Nawzad,,,winlp2026.txt
+8,2026,paper,A Theoretical Model of Hallucinations in NLP Large Language Models,Vicente Ivan Sanchez Carmona; Yuming Zhang; Junyu Zhou; Shanshan Jiang; Bin Dong,,,winlp2026.txt
+8,2026,session,Organizers,,,,winlp2026.txt
+8,2026,talk,Organizing committee,Chen Zhang (organizer); Emily Allaway (organizer); Meryem M'hamdi (organizer); Peerat Limkonchotiwat (organizer); Richard He Bai (organizer); Santosh T.Y.S.S. (organizer); Surendrabikram Thapa (organizer); Yinqiao Li (organizer),Organizers,,winlp2026.txt

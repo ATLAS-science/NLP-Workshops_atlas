@@ -35,3 +35,111 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,Preventing Rogue Agents Improves Multi-Agent Collaboration,Ohav Barbi; Ori Yoran; Mor Geva,,,realmagents2025.txt
 1,2025,session,Organizers,,,,realmagents2025.txt
 1,2025,talk,Organizing committee,Ehsan Kamalloo (organizer); Nicolas Gontier (organizer); Xing Han Lu (organizer); Nouha Dziri (organizer); Shikhar Murty (organizer); Alexandre Lacoste (organizer),Organizers,,realmagents2025.txt
+2,2026,paper,Shared Selective Persistent Memory for Agentic LLM Systems,Sanjana Pedada; Aditya Dhavala; Neelraj J. Patil,,,realmagents2026.txt
+2,2026,paper,Hydra: Adaptive Adversarial Attacks for Dynamic Multi-Stage Edge Intelligence Services,Linhan Li; Chuanqi Jiang; Wenqian Weng; Jacqueline J. Pang; Zhiguo Tao,,,realmagents2026.txt
+2,2026,paper,Silent Locale Corruption: Diagnosing and Mitigating Chinese-Locale Semantic Failures in LLM Tool Calling,Ruiyang Zhang,,,realmagents2026.txt
+2,2026,paper,Self-Correcting Large Language Models: Generation vs. Multiple Choice,Hossein A. Rahmani; Satyapriya Krishna; Xi Wang; Mohammadmehdi Naghiaei; Emine Yilmaz,,,realmagents2026.txt
+2,2026,paper,Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories,Prakhar Khatri,,,realmagents2026.txt
+2,2026,paper,Causal Decomposition of LLM Agent Failure via Oracle-State Intervention,Leqi Jia; Muhammad Saadat; Marlin Wong; Adithya Venkatesh; Kiran Nijjer,,,realmagents2026.txt
+2,2026,paper,Measuring the Serving Stack Instead of the Model: Hidden Confounds in Local Tool-Use Evaluation,Lijuan Tang; Yuemeng Zheng,,,realmagents2026.txt
+2,2026,paper,Authentic but Not Neutral: Selective Evidence in LLM-Agent Leaderboards,Xiaoxuan Li; Bangbang Liu; Ying Zhao,,,realmagents2026.txt
+2,2026,paper,"GRASP: Generating, Revising, and Assessing for Strategic Planning with Agentic AI",Arunabh Srivastava; Mohammad A. Khojastepour; Srimat Chakradhar; Sennur Ulukus,,,realmagents2026.txt
+2,2026,paper,Answer or Compute? Direct Inference vs. Code Generation for LLM Game-State Understanding in RTS Games,Chang Liu,,,realmagents2026.txt
+2,2026,paper,Foundation First: Stabilizing SLM Agents via Pre-execution Logical Scaffolding,Juntae Lee; Jihwan Bang; Seunghan Yang; Sungha Choi,,,realmagents2026.txt
+2,2026,paper,Agent Step Value: Auditing Evaluation-Channel Sensitivity in Black-Box Agent Traces,Andrew Zhang; Chengzhan Li,,,realmagents2026.txt
+2,2026,paper,FUSE: Failure-Guided Scenario Synthesis and Weighted Refinement for LLM Function Calling,Zhiguo Tao; Linhan Li; Lifan Sun; Zichen Yuan,,,realmagents2026.txt
+2,2026,paper,Is Progressive Disclosure All You Need for Long-Context Agents?,Yifeng He; Yinzhe Zhao; Jicheng Wang; Hao Chen,,,realmagents2026.txt
+2,2026,paper,From Credit Assignment to Repair: A Leakage-Controlled Diagnostic Study of Tool-Using Agents,Shaobo Qiao,,,realmagents2026.txt
+2,2026,paper,When Should LLM Agents Forget? Memory Filtering Under Query-Critical Resolver Errors,Samarth Vinayaka,,,realmagents2026.txt
+2,2026,paper,STAC: When Innocent Tools Form Dangerous Chains for LLM Agents,Jing-Jing Li; Jianfeng He; Chao Shang; Devang Kulshreshtha; Xun Xian; Yi Zhang; Hang Su; Sandesh Swamy; Yanjun Qi,,,realmagents2026.txt
+2,2026,paper,Do Query-Agnostic Memory Structures Earn Their Budget? A 10M-Token Audit with Exact Read Limits,Amit Maraj; Kannav Sethi,,,realmagents2026.txt
+2,2026,paper,Explicit State Elicitation Is Not Enough: A Controlled Audit of Memory-Policy Classification,Yihang Chen; Pin Qian; Su Wang; Chong Peng; Huan Xu; Shuaiting Li; Yiqi Sun,,,realmagents2026.txt
+2,2026,paper,Retrieval is Enough: A Memory-Augmented Agent for Algorithm Selection,Zhang Weizhou; Lixing Lyu,,,realmagents2026.txt
+2,2026,paper,"Decomposing Self-Reflection in LLM Agents: Diagnostic Scaffolds, Uncertainty Labels, and Action Diversity",Poli Nemkova; Haeshitha Indukuri,,,realmagents2026.txt
+2,2026,paper,Agent-Readiness of Synthesized API Tools: Parametric Gravity and the Limits of Documentation Grounding,Teodora Stereciu; Baohao Liao; Christian Herold; Shahram Khadivi; Christof Monz,,,realmagents2026.txt
+2,2026,paper,CAPSafe: A Benchmark for Contextual Action and Plan Safety Reasoning in Embodied Agents,Youmna Farag; Svetlana Stoyanchev; Simon Keizer; Mohan Li; Rama Doddipatla,,,realmagents2026.txt
+2,2026,paper,Where the Tokens Go: A Measured Anatomy of LLM Agent Trajectory Costs,Tommy Tran,,,realmagents2026.txt
+2,2026,paper,Feedback Blindness: Diagnosing Silent Failures in Closed-Loop Agentic Data-Generation Pipelines,Loc Nguyen; Nguyen Khanh Long; Vu Gia Nam; Nguyen Tran Minh Nhat,,,realmagents2026.txt
+2,2026,paper,"Tool Quality, Not Framework Complexity: Evaluating RLM Vision, Code, and Memory Pipelines for Radiology Applications",Jonas Schewior; Ansari Hamid Raja Gulam; Mohamed Ashfaq Anwerdeen; Andreas Wendemuth,,,realmagents2026.txt
+2,2026,paper,Autonomous Event Driven Multi-Agent Orchestration for Enterprise AI at Scale,Harsh Rao Dhanyamraju; Leonidas Raghav; Aaron Lee,,,realmagents2026.txt
+2,2026,paper,ToolMisuseBench: An Offline Deterministic Benchmark for Tool Misuse and Recovery in Agentic Systems,Rista Baral; Akshey Sigdel,,,realmagents2026.txt
+2,2026,paper,"Same Answers, Different Active-Store States: An Identification Audit of FactConsolidation Single-Hop",Daeun Jeong; Yongjun Zhu,,,realmagents2026.txt
+2,2026,paper,Externalizing Requirement-to-Repair Artifacts as Observable Traces for LLM-Based Program Repair,Zewen Tao; Shin-nosuke Ishikawa,,,realmagents2026.txt
+2,2026,paper,Flight to Mediocrity: Why LLM Agent Selectors Under-Hire Experts When Quality Claims Are Unverified,Soham Wasmatkar,,,realmagents2026.txt
+2,2026,paper,Translating the Translator: Decomposing the Cost of English-Forced Inter-Agent Communication,Kushagra Agrawal; Yuming Feng; Man-Fai Leung,,,realmagents2026.txt
+2,2026,paper,"Mo’ Models, Mo’ Problems: How to best select model pools when designing Multi-Agent Systems",Sara Vera Marjanovic; Jiacheng Xu; Aleksandr Laptev; Grigor Nalbandyan; Erik Arakelyan; Evelina Bakhturina,,,realmagents2026.txt
+2,2026,paper,Be Careful Who You Trust: Coordination Dynamics under Corrupted Communication in LLM Multi-Agent Games,Xuanyi Liu; Niall Dalton; Hairi Amin; Xiyuan Yin; Lydia Lim,,,realmagents2026.txt
+2,2026,paper,Weighted Memory Tree: Remembering What Matters for Long-Horizon LLM Agents,Quang Dao; Purvi Kathalkar; Kenneth Eaton,,,realmagents2026.txt
+2,2026,paper,ACIES: A Self-Evolving Agentic Contract-Based Framework for Cyber-Physical System Control Synthesis,Yifeng Xiao; Zhiyu Ni; Dinghong Song; Mi Zhou; Pierluigi Nuzzo,,,realmagents2026.txt
+2,2026,paper,Capability Is Not Complementarity: A Routing Feasibility Study in Financial Question Answering,Rishi N. Simhadri,,,realmagents2026.txt
+2,2026,paper,Generation and Verification: Human-Agent Collaboration for Safety-Critical Automotive Software Engineering,Elizaveta Zinovyeva; Aiham Taleb; Nikita Kozodoi; Daniel Schleicher; Amir Mahdi Namazi; Martin Kraus; Levent Kent; Brian Jensen,,,realmagents2026.txt
+2,2026,paper,Two Thirds of the Best-of-K Oracle Band in Tool Agents Is Unreachable by Reward-Free Selection,Srinivas Harish,,,realmagents2026.txt
+2,2026,paper,AIDG: A Formal Decomposition of Information Extraction and Containment Asymmetries in Multi-Turn LLM Dialogue,Adib Sakhawat; Fardeen Sadab; Rakin Shahriar,,,realmagents2026.txt
+2,2026,paper,V-RAM: A Visual Retrieval-Augmented Multi-Agent Reasoning Framework for Medical Dialogue Diagnosis,Shukraditya Bose; Soumen Sinha; Ananya R Bhat; Rahul Roy,,,realmagents2026.txt
+2,2026,paper,AgenticLOCI: A Multi-Agent Memory Framework for Conversational AI with Longitudinal Personalization,Jonas Schewior; Deniz Bilgin; Gonzalo Haefner; Andreas Wendemuth,,,realmagents2026.txt
+2,2026,paper,"Capture Is Easy, Forgetting Is Hard: Benchmarking Prospective Memory in Conversational Agents",Deniz Bilgin; Jonas Schewior; Andreas Wendemuth,,,realmagents2026.txt
+2,2026,paper,When Hiring Becomes Agent-Mediated: Evaluating Access and Recurrence in Two-Agent Résumé Screening,Jian Gao; Hang Jiang,,,realmagents2026.txt
+2,2026,paper,"Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search",Siddharth Vohra; Min Xu,,,realmagents2026.txt
+2,2026,paper,When Failures Propagate: Causal Failure Attribution in Agentic Retrieval-Augmented Generation,Lauren Pothuru,,,realmagents2026.txt
+2,2026,paper,What Agent Benchmarks Don’t Tell You: Recoverability and Credit Assignment in Agentic Retrieval Evaluation,Sai Krishna Rallabandi; Parag Pravin Dakle; Preethi Raghavan,,,realmagents2026.txt
+2,2026,paper,When the API Speaks the Wrong Language: Revisiting Post-Training for Multilingual Tool Use,Siddharth Chauhan; Thomas Butler; Abhishek Singhania; Pankaj Kumar Porwal; Honey Gupta,,,realmagents2026.txt
+2,2026,paper,Beating a Random-Direction Bank Does Not Establish Policy Improvement: An Exact-Value Audit of Activation Steering for Agents,Avinash Goutham Aluguvelly,,,realmagents2026.txt
+2,2026,paper,DySAS: Dynamic State-Aware Student Simulation Beyond Static Personas,Partha Sarathi Purkayastha; Heejin Do,,,realmagents2026.txt
+2,2026,paper,MCPAgentBench: A Real-world Task Benchmark for Evaluating LLM Agent MCP Tool Use,Zixiang Liu; Wenrui Liu; Elsie Dai; Wenhan Yu; Lei Yu; Tong Yang; Yinjun Han; Hong Gao,,,realmagents2026.txt
+2,2026,paper,Grounding First: Auditing a Structured Recovery Wrapper for Local Open-Weight Reflexion Agents,Nimay Ballal; Badri Prasad V R,,,realmagents2026.txt
+2,2026,paper,What Drives Recovery in Agentic Text-to-Cypher? LAST-CQ: An LLM Agent Self-Refinement Framework,Ioannis Prokopiou; Athanasios Aidinis; Panagiotis-Christos Kyrmpatsos; Pantelis Vikatos,,,realmagents2026.txt
+2,2026,paper,Runtime Verification of Dimensional Semantics in Checkpointed Large Language Model Tool Workflows,Aditya Mazumdar,,,realmagents2026.txt
+2,2026,paper,Bayesian Belief Layer for Controllable Opinion Dynamics in LLM Agents,Hafsa Akbar; Daniel Platnick; Marjan Alirezaie; Hossein Rahnama; Alex Pentland,,,realmagents2026.txt
+2,2026,paper,Failing Agents Leave Traces: Telemetry Signatures for Multi-Tier Agent Evaluation,Muthaheera Yasmeena Belgur Shamiullah,,,realmagents2026.txt
+2,2026,paper,EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems,Shuang Xie; Yunan Lu; Han Li; Lingyun Wang,,,realmagents2026.txt
+2,2026,paper,ExGQL: Self-Improving Natural Language-to-Graph Query Generation via Experience-Guided Learning,Penghong Guo; Boxin Du; Houliang Zhou; Chaman Gupta; Yina Gu; Rayssa Küllian; Shen Jiang,,,realmagents2026.txt
+2,2026,paper,Environment Steering: Using Data Flow Control to Improve Agent Utility and Safety,Charlie Summers; Prajwal Raghunath; Aaditya Pai; Mayur Kulkarni; Zhuo Zhang; Oliver Kennedy; Eugene Wu,,,realmagents2026.txt
+2,2026,paper,Role-Diverse Agent Forests for Neuroimaging Triage: When Does Prompt-Induced Role Diversity Help?,Tamara Kostova; Sonja Gievska,,,realmagents2026.txt
+2,2026,paper,The Audit Decides the Verdict: Instrument Effects Rival Demographic Bias in LLM Decision Audits,Siddharth Vohra; Manikandan Ravikiran,,,realmagents2026.txt
+2,2026,paper,SEDIMA: Cross-Run Hierarchical Insight Memory for Evolutionary Search Agents,Amirhossein Abaskohi; Mahdi Mostajabdaveh; Zirui Zhou,,,realmagents2026.txt
+2,2026,paper,When Critics Go Stale: Benchmarking Safety Guardrail Degradation Under Environment Drift,Fatemeh Taheri Dezaki; Lakshman Kolasani; Ankita Bhaumik; Siddartha Sathyamoorthy Rao; Ayush Jain,,,realmagents2026.txt
+2,2026,paper,Are LLM Shopping Agents Behaviorally Distinguishable from Human Shoppers? A Session-Level Study,Arka Dutta; Virinchi Roy Surabhi; Jiayue Tong; Dihan Dai; Olcay Boz; Amila Weerasinghe,,,realmagents2026.txt
+2,2026,paper,BioSciReview-Bench: Benchmarking Coding Agents on Silent Scientific Bug Detection in Bioinformatics Code,Junhao Qiu,,,realmagents2026.txt
+2,2026,paper,Do Tool Schemas Fully Specify Argument Binding?,Jai Kumar Sharma; Peeyush Tapadiya,,,realmagents2026.txt
+2,2026,paper,Testing Behavioral Adaptation in Repeated Interactions Between LLM Agents,Lixin Liu; Yixuan Li; Xiankun Lin; Yutian Lu; Shiguang NI,,,realmagents2026.txt
+2,2026,paper,CaseInterviewBench: Evaluating Agentic AI’s Purpose-Reflective Autonomy to Uncover What the User Really Needs,Shin-nosuke Ishikawa; Masato Todo; Atsushi Yoshino; Hirotsugu Ohba,,,realmagents2026.txt
+2,2026,paper,A Case Study of On-Premise ReAct for Collaborative Robot Programming,Yu-Seung Ma; Sangyeop Yeo,,,realmagents2026.txt
+2,2026,paper,Causal Episodic Memory for Feedback-Driven Agent Repair,Khang Nhat Hoang Vo; Tam Minh; Anh Trac Duc Dinh; Thuyen Vinh Ha Bui; Tho Quan,,,realmagents2026.txt
+2,2026,paper,Chronicle: Cut-Point Replay for Regression Testing of LLM Agents,Tisha Chawla; Susheem Koul,,,realmagents2026.txt
+2,2026,paper,Contract Before Code: Failure-Compiled Contracts for Long-Horizon Coding Agents,Jiangnan YU; Kisson Songqi Lin,,,realmagents2026.txt
+2,2026,paper,DeepRewind: Predicting and Repairing Premature Commitments in Deep Research Agents,Amirhossein Abaskohi; Amirhossein Dabiriaghdam; Lele Wang; Peter West; Giuseppe Carenini,,,realmagents2026.txt
+2,2026,paper,BirdsongChat: A Hybrid Multi-Agent Framework for Interactive Multimodal Embodied Behavior Simulation,Callie C. Liao; Duoduo Liao; Ellie L. Zhang,,,realmagents2026.txt
+2,2026,paper,An Evaluation of Data Leakage Risks in Tool-Using LLM Agents in Realistic Scenarios,Hankyul Baek; Jaewon Noh; Sang Seo; Yongsu Kim; Gabriel Waikin Loh Matienzo; Young Il Kim; Ee Wei Seah; Akriti Vij,,,realmagents2026.txt
+2,2026,paper,GLOBE: Evolving Structured Agentic Memory for E-commerce Product Optimization in Generative Search,Hyunseo Kim; Suil Choe; Sukkyoung So; Daeyeon Yi,,,realmagents2026.txt
+2,2026,paper,COMPASS: Critique-guided Optimization of MetaPolicies for Agentic Systems with Reinforcement Learning,Krishna Sayana; Ketan Kumar Todi; Ambarish Jash; Sukhdeep Sodhi,,,realmagents2026.txt
+2,2026,paper,From Trajectories to Workflows: Online Procedural Memory Abstraction for Language Agents,Swathi Shree Narashiman; Ishan Jindal; Mahesh Chandran,,,realmagents2026.txt
+2,2026,paper,Prior-History Sensitivity in Agentic Safety Evaluations,Melat Ghebreselassie; Melissa Li,,,realmagents2026.txt
+2,2026,paper,CodeGrep: An RL-Trained Retrieval Agent for LLM Coding Agents,Wuya Chen; Yihao Yang; Yang Cao; Yue Lin,,,realmagents2026.txt
+2,2026,paper,SkillCombiner: Optimizing Agent Skills via Edit Combination Search,Seungbeom Park; Jaewon Chu; Hyunwoo J. Kim,,,realmagents2026.txt
+2,2026,paper,When Better Turns Do Not Make Better Agents: Diagnosing the Gap Between Next-Turn Metrics and Workflow Success,Md Tahmid Rahman Laskar; Xue-Yong Fu; Gundeep Singh; Karol Chang; Kevin Sanders; Shi Zong; Tania Habib; Julien Bouvier Tremblay; Shayna Gardiner; Harsh Saini; Matthias Lee; Elena Khasanova; Quinten McNamara; Shashi Bhushan Tyamagondlu Nagabhushan,,,realmagents2026.txt
+2,2026,paper,Dynamics-Aware Navigation for Autonomous UI Agents on Directional-Input Devices,Ishitwa Viranchi; Akshintala Nagesh Kashyap; Mrunal Shah,,,realmagents2026.txt
+2,2026,paper,Why Pay for Long Reasoning When Rewrite Do Trick? Causal Effects of Reasoning History Compaction on Future Generation and Agent Cost,Anton Ivanov Hristov,,,realmagents2026.txt
+2,2026,paper,Diversity and Deliberation in Homogeneous LLM Prediction Polls,Jonas Gebele; Tristan Till; Florian Matthes,,,realmagents2026.txt
+2,2026,paper,When Agreement Is Not Enough: Evidence-Risk Arbitration for Multi-Strategy Agentic QA,Yang He; Jinlin Wang; Yulong Ji; Jianwei Zhang,,,realmagents2026.txt
+2,2026,paper,FlexSciEval: Structure-Grounded Multi-agent Evaluation for Flexible Electronics Research,Ke Li; Xinyi Yang; Runzhe Zhan; Qianyong Hu; Derek F. Wong; Qingsong Li; Zhiyuan Liu,,,realmagents2026.txt
+2,2026,paper,What People Almost Did: Evaluating LLM Social Simulations Beyond Behavioral Fit,JaeWon Kim; Angie Boggust,,,realmagents2026.txt
+2,2026,paper,Lost in the Handoff: Contract-Aware Compliance Checking for Multi-Agent LLM Systems,Yang He; Jinlin Wang; Yulong Ji; Jianwei Zhang,,,realmagents2026.txt
+2,2026,paper,"SFT or RL for Tool-Calling Agents? A Controlled Study Across Data, Method, and Scale",Md Tahmid Rahman Laskar; Xue-Yong Fu; Shashi Bhushan Tyamagondlu Nagabhushan,,,realmagents2026.txt
+2,2026,paper,D-Mem: A Dual-Process Memory System for LLM Agents,Zhixing You; Jiachen Yuan; Jason Cai,,,realmagents2026.txt
+2,2026,paper,VISTA: A Versatile Interactive User Simulation Toolkit for Agent Evaluation,Yunan Lu; Ryan Shea; Yusen Zhang; Zhou Yu,,,realmagents2026.txt
+2,2026,paper,CoDA-NAS: Pattern Knowledge-Based Cross-Task Neural Architecture Search with LLM Agents,Hao-Qun Huang; Kai-Chun Wu; Hsin-Yu Wang; Chun-Wei Tsai,,,realmagents2026.txt
+2,2026,paper,Disentangling Topology and Diversity in Multi-Agent LLMs for Multilingual Low-Resource Emotion Detection,Ulugbek Shernazarov; Charitha Ruwansiri Weerakon Basnayake; Abdelkhaleq El Jarjini; Noel Crespi; Praboda Rajapaksha,,,realmagents2026.txt
+2,2026,paper,Teaching Coding Assistants What to Change: Fine-Tuning from Pairwise Preferences,Hongmo Tao; Hiroyuki Kamata,,,realmagents2026.txt
+2,2026,paper,Does The Way You Plan Matter? An Empirical Study of Planning Representations for LLM Web Agents,Alejandra Zambrano; Sara Vera Marjanovic; Imene Kerboua; Xing Han Lu; Leila Kosseim,,,realmagents2026.txt
+2,2026,paper,Prompting Strategies for Conceptual Ideation in Problem Solving,Chris Bates; Ian Perera,,,realmagents2026.txt
+2,2026,paper,Policy Loopholes in Agent Evaluation: When Policy Ambiguity Masquerades as Agent Error,Hongliu Cao,,,realmagents2026.txt
+2,2026,paper,ToolFuse: Documentation-Intent Fusion for Training-Free Tool Retrieval,Shao-Cheng Lu; Shui-Hsiang Hsu; Chen-Jui Yu; Yao-Chung Fan,,,realmagents2026.txt
+2,2026,paper,"Trace2Ground: Scenario, Disambiguation, and Relation Traces for Web GUI Grounding",Ruozhen He; Zhongnan Qu; Sheng Zhang; Mesut Erhan Unal; Zhuowen Tu; Srikar Appalaraju; Jianbo Yuan; Shabnam Ghadar; Haofu Liao,,,realmagents2026.txt
+2,2026,paper,Securing the Floor and Raising the Ceiling: A Merging-based Paradigm for Multi-modal Search Agents,Zhixiang Wang; Jingxuan Xu; Dajun Chen; Yunfang Wu; Wei Jiang; Yong Li,,,realmagents2026.txt
+2,2026,paper,CoHyDE: Iterative Co-Training of LLM Rewriter & Dense Encoder for Tool Retrieval,Vaishali Senthil; Ashutosh Hathidara; Sebastian Schreiber,,,realmagents2026.txt
+2,2026,paper,MATEO: A Multimodal Benchmark for Planning with Temporal Execution Ordering,Gabriel Roccabruna; Olha Khomyn; Giuseppe Riccardi,,,realmagents2026.txt
+2,2026,paper,Rethinking Agentic Search with Piika: Is Lexical Retrieval Sufficient?,Tz-Huan Hsu; Jheng-Hong Yang; Yijun Ge; Jimmy Lin,,,realmagents2026.txt
+2,2026,paper,CamPilot: A Multi-Agent Cinematic Assistant for Camera-Controlled Movie Generation,Yang Wu; Stefano Petrangeli; Ishita Dasgupta; Yu Shen,,,realmagents2026.txt
+2,2026,paper,Whose Repair? A Multi-Loop Diagnostic of Interactive Alignment in Human–LLM Conversation,Wanqing Psyche He; Midam Kim,,,realmagents2026.txt
+2,2026,session,Organizers,,,,realmagents2026.txt
+2,2026,talk,Organizing committee,Ehsan Kamalloo (organizer); Nicolas Gontier (organizer); Nikolai Rozanov (organizer); Maryam Hashemzadeh (organizer); Akhil Arora (organizer),Organizers,,realmagents2026.txt

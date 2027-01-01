@@ -1,0 +1,37 @@
+# BlackboxNLP 2023, held with EMNLP 2023
+# source: https://aclanthology.org/volumes/2023.blackboxnlp-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Knowledge-Grounded Natural Language Recommendation Explanation | Anthony Colas {Anthony Colas Dblpdgbxbchc}; Jun Araki {Jun Araki Dblpbeaxcjeb}; Zhengyu Zhou {Zhengyu Zhou Dblpgjxhice}; Bingqing Wang {Bingqing Wang Dblphfxchjd}; Zhe Feng {Zhe Feng Dblpdgxbfaiyd}
+Emergent Linear Representations in World Models of Self-Supervised Sequence Models | Neel Nanda {Neel Nanda Dblpcifxgdij}; Andrew Lee {Andrew Lee Dblpfhxbfieyb}; Martin Wattenberg {Martin Wattenberg Dblpwxmartinwattenberg}
+Explaining Data Patterns in Natural Language with Language Models | Chandan Singh {Chandan Singh Dblpdixcdbh}; John X. Morris {John Morris Dblpcgdxjjfi}; Jyoti Aneja {Jyoti Aneja Dblpcbaxcdgi}; Alexander Rush {Alexander Rush Dblpghxjabc}; Jianfeng Gao {Jianfeng Gao Dblpjcxfddj}
+Probing Quantifier Comprehension in Large Language Models: Another Example of Inverse Scaling | Akshat Gupta {Akshat Gupta Dblpjixicda}
+Disentangling the Linguistic Competence of Privacy-Preserving BERT | Stefan Arnold {Stefan Arnold Dblpidxihch}; Nils Kemmerzell {Nils Kemmerzell Dblpdefxfigb}; Annika Schreiner {Annika Schreiner Dblpdfjxbdbf}
+“Honey, Tell Me What’s Wrong”, Global Explanation of Textual Discriminative Models through Cooperative Generation | Antoine Chaffin {Antoine Chaffin Dblpcjixjccf}; Julien Delaunay {Julien Delaunay Dblpcfcxejib}
+Self-Consistency of Large Language Models under Ambiguity | Henning Bartsch {Henning Bartsch Dblpcffxehdj}; Ole Jorgensen {Ole Jorgensen Dblpdhbxjdcb}; Domenic Rosati {Domenic Rosati Dblpcaexibcj}; Jason Hoelscher-Obermaier {Jason Hoelscher-Obermaier Dblpdafxdfgd}; Jacob Pfau {Jacob Pfau Dblpcfbxdcjd}
+Character-Level Chinese Backpack Language Models | Hao Sun {Hao Sun Dblpicxccei}; John Hewitt {John Hewitt Dblpcafxjacf}
+Unveiling Multilinguality in Transformer Models: Exploring Language Specificity in Feed-Forward Networks | Sunit Bhattacharya {Sunit Bhattacharya Dblpbjaxeaaf}; Ondřej Bojar {Ondřej Bojar Dblphdxdajh}
+Why Bother with Geometry? On the Relevance of Linear Decompositions of Transformer Embeddings | Timothee Mickus {Timothee Mickus Dblpcfexbcdg}; Raúl Vázquez {Raúl Vázquez Dblpjgxfdag}
+Investigating Semantic Subspaces of Transformer Sentence Embeddings through Linear Structural Probing | Dmitry Nikolaev {Dmitry Nikolaev Dblpcgexfjhj}; Sebastian Padó {Sebastian Padó Dblppxsebastianpado}
+Causal Abstraction for Chain-of-Thought Reasoning in Arithmetic Word Problems | Juanhe (TJ) Tan {Juanhe (TJ) Tan Dblpdhcxehag}
+Enhancing Interpretability Using Human Similarity Judgements to Prune Word Embeddings | Natalia Flechas Manrique {Natalia Flechas Manrique Dblpdfjxaeja}; Wanqian Bao {Wanqian Bao Dblpdfjxbajj}; Aurelie Herbelot {Aurelie Herbelot Dblpcgxibc}; Uri Hasson {Uri Hasson Dblpggxicgh}
+When Your Language Model Cannot Even Do Determiners Right: Probing for Anti-Presuppositions and the Maximize Presupposition! Principle | Judith Sieker {Judith Sieker Dblpddaxgibb}; Sina Zarrieß {Sina Zarrieß Dblpejxibff}
+Introducing VULCAN: A Visualization Tool for Understanding Our Models and Data by Example | Jonas Groschwitz {Jonas Groschwitz Dblpbggxbhfe}
+The Self-Contained Negation Test Set | David Kletz {David Kletz Dblpddaxggge}; Pascal Amsili {Pascal Amsili Dblpjcxejaf}; Marie Candito {Marie Candito Dblpihxibfa}
+Investigating the Effect of Discourse Connectives on Transformer Surprisal: Language Models Understand Connectives, Even So They Are Surprised | Yan Cong {Yan Cong Dblpbhexhedc}; Emmanuele Chersoni {Emmanuele Chersoni Dblpbidxggba}; Yu-Yin Hsu {Yu-Yin Hsu Dblpbfhxcbhh}; Philippe Blache {Philippe Blache Dblpdaxgdda}
+METAPROBE: A Representation- and Task-Agnostic Probe | Yichu Zhou {Yichu Zhou Dblpbgjxbcia}; Vivek Srikumar {Vivek Srikumar Dblpdhxee}
+How Much Consistency Is Your Accuracy Worth? | Jacob K. Johnson {Jacob K. Johnson Dblpdfjxddbc}; Ana Marasović {Ana Marasović Dblpbifxajfa}
+Investigating the Encoding of Words in BERT’s Neurons Using Feature Textualization | Tanja Baeumel {Tanja Baeumel Dblpdgbxaaeb}; Soniya Vijayakumar {Soniya Vijayakumar Dblpddhxajde}; Josef van Genabith {Josef Van Genabith Dblpicxdeeh}; Guenter Neumann {Guenter Neumann Dblpjexcfbj}; Simon Ostermann {Simon Ostermann Dblpddxhgieyc}
+Evaluating Transformer’s Ability to Learn Mildly Context-Sensitive Languages | Shunjie Wang {Shunjie Wang Dblpdfgxdacb}; Shane Steinert-Threlkeld {Shane Steinert-Threlkeld Dblpaixbadha}
+Layered Bias: Interpreting Bias in Pretrained Large Language Models | Nirmalendu Prakash {Nirmalendu Prakash Dblpdeixghgc}; Roy Ka-Wei Lee {Roy Ka-Wei Lee Dblpbdjxccgg}
+Not Wacky vs. Definitely Wacky: A Study of Scalar Adverbs in Pretrained Language Models | Isabelle Lorge {Isabelle Lorge Dblpdeixgfef}; Janet B. Pierrehumbert {Janet B. Pierrehumbert Dblpgaxfibe}
+Rigorously Assessing Natural Language Explanations of Neurons | Jing Huang {Jing Huang Dblpbexeideybe}; Atticus Geiger {Atticus Geiger Dblpccjxeaig}; Karel D’Oosterlinck {Karel D’Oosterlinck Dblpcjjxheje}; Zhengxuan Wu {Zhengxuan Wu Dblpcdexegfa}; Christopher Potts {Christopher Potts Dblpbdxcgbh}
+NPIs Aren’t Exactly Easy: Variation in Licensing across Large Language Models | Deanna DeCarlo {Deanna DeCarlo Dblpdhcxfcfa}; William Palmer {William Palmer Dblpbgaxhbfj}; Michael Wilson {Michael Wilson Dblpbibxchfg}; Bob Frank {Robert Frank Dblpdcxecgyb}
+Memory Injections: Correcting Multi-Hop Reasoning Failures During Inference in Transformer-Based Language Models | Mansi Sakarvadia {Mansi Sakarvadia Dblpdfgxhehj}; Aswathy Ajith {Aswathy Ajith Dblpcecxejjh}; Arham Khan {Arham Khan Dblpdeaxeaga}; Daniel Grzenda {Daniel Grzenda Dblpddbxcabc}; Nathaniel Hudson {Nathaniel Hudson Dblpbhdxhfcd}; André Bauer {André Bauer Dblpbhxdbhi}; Kyle Chard {Kyle Chard Dblpbaxgggb}; Ian Foster {Ian Foster Dblpfxiantfoster}
+Systematic Generalization by Finetuning? Analyzing Pretrained Language Models Using Constituency Tests | Aishik Chakraborty {Aishik Chakraborty Dblpbjfxdjhd}; Jackie CK Cheung {Jackie CK Cheung Dblpaaxjabc}; Timothy J. O’Donnell {Timothy J. O’Donnell Dblpijxdbii}
+On Quick Kisses and How to Make Them Count: A Study on Event Construal in Light Verb Constructions with BERT | Chenxin Liu {Chenxin Liu Dblpbdixecef}; Emmanuele Chersoni {Emmanuele Chersoni Dblpbidxggba}
+Identifying and Adapting Transformer-Components Responsible for Gender Bias in an English Language Model | Abhijith Chintam {Abhijith Chintam Dblpdfjxdbhf}; Rahel Beloch {Rahel Beloch Dblpdfjxdagg}; Willem Zuidema {Willem Zuidema Dblpghxbabg}; Michael Hanna {Michael Hanna Dblpdagxjgggyb}; Oskar van der Wal {Oskar van der Wal Dblpchgxacgj}
+@session Talks and panels |
+@invited Invited talk | Zhijing Jin {Zhijing Jin Dblpccjxecghyb}
+@invited Invited talk | Antoine Bosselut {Antoine Bosselut Dblpbiexdhec}
+@session Organizers |
+@talk Organizing committee | Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf} [organizer]; Sophie Hao {Sophie Hao Dblpdfjxdihb} [organizer]; Jaap Jumelet {Jaap Jumelet Dblpccfxhhbb} [organizer]; Najoung Kim {Najoung Kim Dblpbjexbcej} [organizer]; Arya McCarthy {Arya McCarthy Dblpcbjxfhbc} [organizer]; Hosein Mohebbi {Hosein Mohebbi Dblpcijxgdgc} [organizer]

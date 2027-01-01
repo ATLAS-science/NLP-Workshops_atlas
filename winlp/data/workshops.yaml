@@ -12,3 +12,9 @@
 
 - {n: 1, year: 2019, dates: "July 28 - August 2, 2019", place: "Florence, Italy", web: "https://aclanthology.org/volumes/W19-36/", program: "winlp2019.txt", checked: true, host: acl}
 - {n: 2, year: 2020, dates: "July 5-10, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.winlp-1/", program: "winlp2020.txt", checked: true, host: acl}
+- {n: 3, year: 2021, dates: "November 7-11, 2021", place: "Punta Cana, Dominican Republic", web: "http://www.winlp.org/winlp-2021-workshop/", program: "winlp2021.txt", checked: true, host: emnlp}
+- {n: 4, year: 2022, dates: "December 7-11, 2022", place: "Abu Dhabi, UAE", web: "https://aclanthology.org/volumes/2022.winlp-1/", program: "winlp2022.txt", checked: true, host: emnlp}
+- {n: 5, year: 2023, dates: "December 6-10, 2023", place: "Singapore", web: "https://aclanthology.org/volumes/2023.winlp-1/", program: "winlp2023.txt", checked: true, host: emnlp}
+- {n: 6, year: 2024, dates: "November 12-16, 2024", place: "Miami, FL, USA", web: "https://aclanthology.org/volumes/2024.winlp-1/", program: "winlp2024.txt", checked: true, host: emnlp}
+- {n: 7, year: 2025, dates: "November 4-9, 2025", place: "Suzhou, China", web: "https://aclanthology.org/volumes/2025.winlp-main/", program: "winlp2025.txt", checked: true, host: emnlp}
+- {n: 8, year: 2026, dates: "October 24-29, 2026", place: "Budapest, Hungary", web: "https://aclanthology.org/volumes/2026.winlp-main/", program: "winlp2026.txt", checked: true, host: emnlp}

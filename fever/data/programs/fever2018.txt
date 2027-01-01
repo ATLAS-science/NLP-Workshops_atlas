@@ -1,0 +1,38 @@
+# FEVER 2018, held with EMNLP 2018
+# source: https://aclanthology.org/volumes/W18-55/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+The Fact Extraction and VERification (FEVER) Shared Task | James Thorne {James Thorne Dblpcaexbdia}; Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}; Oana Cocarascu {Oana Cocarascu Dblpbifxhfhg}; Christos Christodoulopoulos {Christos Christodoulopoulos Dblpicxbjag}; Arpit Mittal {Arpit Mittal Dblpcaxgbeh}
+The Data Challenge in Misinformation Detection: Source Reputation vs. Content Veracity | Fatemeh Torabi Asr {Fatemeh Torabi Asr Dblpfaxcbjb}; Maite Taboada {Maite Taboada Dblphixffe}
+Crowdsourcing Semantic Label Propagation in Relation Classification | Anca Dumitrache {Anca Dumitrache Dblpabxbaceg}; Lora Aroyo {Lora Aroyo Dblpecxgbaa}; Chris Welty {Chris Welty Dblpwxcawelty}
+Retrieve and Re-rank: A Simple and Effective IR Approach to Simple Question Answering over Knowledge Graphs | Vishal Gupta {Vishal Gupta Dblpggxgbha}; Manoj Chinnakotla {Manoj Chinnakotla Dblpfixgagg}; Manish Shrivastava {Manish Shrivastava Dblpgfxdiib}
+Information Nutrition Labels: A Plugin for Online News Evaluation | Vincentius Kevin {Vincentius Kevin Dblpcefxeaji}; Birte Högden {Birte Högden Dblpdhhxefgi}; Claudia Schwenger {Claudia Schwenger Dblpchaxccej}; Ali Şahan {Ali Şahan Dblpdhhxeibf}; Neelu Madan {Neelu Madan Dblpcjjxaifc}; Piush Aggarwal {Piush Aggarwal Dblpcecxeide}; Anusha Bangaru {Anusha Bangaru Dblpdhhxegge}; Farid Muradov {Farid Muradov Dblpdhhxfbib}; Ahmet Aker {Ahmet Aker Dblpghxhjgf}
+Joint Modeling for Query Expansion and Information Extraction with Reinforcement Learning | Motoki Taniguchi {Motoki Taniguchi Dblpcadxjdic}; Yasuhide Miura {Yasuhide Miura Dblpbgbxihih}; Tomoko Ohkuma {Tomoko Ohkuma Dblpbgbxiibi}
+Towards Automatic Fake News Detection: Cross-Level Stance Detection in News Articles | Costanza Conforti {Costanza Conforti Dblpcabxfcae}; Mohammad Taher Pilehvar {Mohammad Taher Pilehvar Dblpbdgxihae}; Nigel Collier {Nigel Collier Dblpjaxcgbj}
+Belittling the Source: Trustworthiness Indicators to Obfuscate Fake News on the Web | Diego Esteves {Diego Esteves Dblpbgixbegg}; Aniketh Janardhan Reddy {Aniketh Janardhan Reddy Dblpcbgxjddd}; Piyush Chawla {Piyush Chawla Dblpcchxdcci}; Jens Lehmann {Jens Lehmann Dblphbxeiic}
+Automated Fact-Checking of Claims in Argumentative Parliamentary Debates | Nona Naderi {Nona Naderi Dblpfhxbacaa}; Graeme Hirst {Graeme Hirst Dblphxgraemehirst}
+Stance Detection in Fake News A Combined Feature Representation | Bilal Ghanem {Bilal Ghanem Dblpcbjxieai}; Paolo Rosso {Paolo Rosso Dblpafxdegd}; Francisco Rangel {Francisco Rangel Dblpgdxicec}
+Zero-shot Relation Classification as Textual Entailment | Abiola Obamuyide {Abiola Obamuyide Dblpcaexbagj}; Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}
+Teaching Syntax by Adversarial Distraction | Juho Kim {Juho Kim Dblpgexdegc}; Christopher Malon {Christopher Malon Dblpchxgbad}; Asim Kadav {Asim Kadav Dblpecxeejg}
+Where is Your Evidence: Improving Fact-checking by Justification Modeling | Tariq Alhindi {Tariq Alhindi Dblpbgfxgjhb}; Savvas Petridis {Savvas Petridis Dblpbifxfggf}; Smaranda Muresan {Smaranda Muresan Dblpeexha}
+Affordance Extraction and Inference based on Semantic Role Labeling | Daniel Loureiro {Daniel Loureiro Dblpgdxcadi}; Alípio Jorge {Alípio Jorge Dblpjxalipiomariojorge}
+UCL Machine Reading Group: Four Factor Framework For Fact Finding (HexaF) | Takuma Yoneda {Takuma Yoneda Dblpcacxcbce}; Jeff Mitchell {Jeff Mitchell Dblpcixibgayb}; Johannes Welbl {Johannes Welbl Dblpbfaxdcje}; Pontus Stenetorp {Pontus Stenetorp Dblpeexidfi}; Sebastian Riedel {Sebastian Riedel Dblpbixddeiyb}
+UKP-Athene: Multi-Sentence Textual Entailment for Claim Verification | Andreas Hanselowski {Andreas Hanselowski Dblpcbfxgifj}; Hao Zhang {Hao Zhang Dblpffxccha}; Zile Li {Zile Li Dblpcchxdehd}; Daniil Sorokin {Daniil Sorokin Dblpcafxjaaa}; Benjamin Schiller {Benjamin Schiller Dblpffxihdd}; Claudia Schulz {Claudia Schulz Dblpbcfxehcfyb}; Iryna Gurevych {Iryna Gurevych Dblpifxgcab}
+Team Papelo: Transformer Networks at FEVER | Christopher Malon {Christopher Malon Dblpchxgbad}
+Uni-DUE Student Team: Tackling fact checking through decomposable attention neural network | Jan Kowollik {Jan Kowollik Dblpcdcxdaea}; Ahmet Aker {Ahmet Aker Dblpghxhjgf}
+SIRIUS-LTG: An Entity Linking Approach to Fact Extraction and Verification | Farhad Nooralahzadeh {Farhad Nooralahzadeh Dblpbfbxieha}; Lilja Øvrelid {Lilja Øvrelid Dblpadxghjh}
+Integrating Entity Linking and Evidence Ranking for Fact Extraction and Verification | Motoki Taniguchi {Motoki Taniguchi Dblpcadxjdic}; Tomoki Taniguchi {Tomoki Taniguchi Dblpcadxjhfj}; Takumi Takahashi {Takumi Takahashi Dblpbjexhiia}; Yasuhide Miura {Yasuhide Miura Dblpbgbxihih}; Tomoko Ohkuma {Tomoko Ohkuma Dblpbgbxiibi}
+Robust Document Retrieval and Individual Evidence Modeling for Fact Extraction and Verification | Tuhin Chakrabarty {Tuhin Chakrabarty Dblpcchxcibc}; Tariq Alhindi {Tariq Alhindi Dblpbgfxgjhb}; Smaranda Muresan {Smaranda Muresan Dblpeexha}
+DeFactoNLP: Fact Verification using Entity Recognition, TFIDF Vector Comparison and Decomposable Attention | Aniketh Janardhan Reddy {Aniketh Janardhan Reddy Dblpcbgxjddd}; Gil Rocha {Gil Rocha Dblpcaexjahc}; Diego Esteves {Diego Esteves Dblpbgixbegg}
+An End-to-End Multi-task Learning Model for Fact Checking | Sizhen Li {Sizhen Li Dblpfgxihji}; Shuai Zhao {Shuai Zhao Dblpbbgxigicyb}; Bo Cheng {Bo Cheng Dblpafxchaayb}; Hao Yang {Hao Yang Dblpfexeaijyg}
+Team GESIS Cologne: An all in all sentence-based approach for FEVER | Wolfgang Otto {Wolfgang Otto Dblpajxbhccyc}
+Team SWEEPer: Joint Sentence Extraction and Fact Checking with Pointer Networks | Christopher Hidey {Christopher Hidey Dblpbiexdhej}; Mona Diab {Mona Diab Dblpbfxedaf}
+QED: A fact verification system for the FEVER shared task | Jackson Luken {Jackson Luken Dblpcabxhcjf}; Nanjiang Jiang {Nanjiang Jiang Dblpcefxigdb}; Marie-Catherine de Marneffe {Marie-Catherine de Marneffe Dblpdgxgfhi}
+Team UMBC-FEVER : Claim verification using Semantic Lexical Resources | Ankur Padia {Ankur Padia Dblpbchxgfhh}; Francis Ferraro {Francis Ferraro Dblpjdxbahib}; Tim Finin {Tim Finin Dblpfxtwfinin}
+A mostly unlexicalized model for recognizing textual entailment | Mithun Paul {Mithun Paul Dblpdhxjfgj}; Rebecca Sharp {Rebecca Sharp Dblpbefxdjhj}; Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}
+@session Talks and panels |
+@invited Invited talk | Xin Luna Dong {Xin Luna Dong Dblpdxxinlunadong}
+@invited Invited talk | Marie-Francine Moens {Marie-Francine Moens Dblpmxmariefrancinemoens}
+@invited Invited talk | Delip Rao {Delip Rao Dblpgfxehhg}
+@invited Invited talk | Tim Rocktäschel {Tim Rocktäschel Dblpedxbbfdh}
+@session Organizers |
+@talk Organizing committee | James Thorne {James Thorne Dblpcaexbdia} [organizer]; Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb} [organizer]; Oana Cocarascu {Oana Cocarascu Dblpbifxhfhg} [organizer]; Christos Christodoulopoulos {Christos Christodoulopoulos Dblpicxbjag} [organizer]; Arpit Mittal {Arpit Mittal Dblpcaxgbeh} [organizer]

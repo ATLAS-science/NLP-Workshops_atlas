@@ -10,3 +10,60 @@ edition,year,kind,title,people,session,track,programme
 1,2018,paper,The Annotated Transformer,Alexander Rush,,,nlposs2018.txt
 1,2018,session,Organizers,,,,nlposs2018.txt
 1,2018,talk,Organizing committee,Eunjeong L. Park (organizer); Masato Hagiwara (organizer); Dmitrijs Milajevs (organizer); Liling Tan (organizer),Organizers,,nlposs2018.txt
+2,2020,paper,A Framework to Assist Chat Operators of Mental Healthcare Services,Thiago Madeira; Heder Bernardino; Jairo Francisco De Souza; Henrique Gomide; Nathália Munck Machado; Bruno Marcos Pinheiro da Silva; Alexandre Vieira Pereira Pacelli,,,nlposs2020.txt
+2,2020,paper,ARBML: Democratizing Arabic Natural Language Processing Tools,Zaid Alyafeai; Maged S. Al-Shaibani,,,nlposs2020.txt
+2,2020,paper,CLEVR Parser: A Graph Parser Library for Geometric Learning on Language Grounded Image Scenes,Raeid Saqur; Ameet Deshpande,,,nlposs2020.txt
+2,2020,paper,End-to-end NLP Pipelines in Rust,Guillaume Becquin,,,nlposs2020.txt
+2,2020,paper,Fair Embedding Engine: A Library for Analyzing and Mitigating Gender Bias in Word Embeddings,Vaibhav Kumar; Tenzin Bhotia; Vaibhav Kumar,,,nlposs2020.txt
+2,2020,paper,Flexible retrieval with NMSLIB and FlexNeuART,Leonid Boytsov; Eric Nyberg,,,nlposs2020.txt
+2,2020,paper,"fugashi, a Tool for Tokenizing Japanese in Python",Paul McCann,,,nlposs2020.txt
+2,2020,paper,Going Beyond T-SNE: Exposing whatlies in Text Embeddings,Vincent Warmerdam; Thomas Kober; Rachael Tatman,,,nlposs2020.txt
+2,2020,paper,"Howl: A Deployed, Open-Source Wake Word Detection System",Raphael Tang; Jaejun Lee; Afsaneh Razi; Julia Cambre; Ian Bicking; Jofish Kaye; Jimmy Lin,,,nlposs2020.txt
+2,2020,paper,iNLTK: Natural Language Toolkit for Indic Languages,Gaurav Arora,,,nlposs2020.txt
+2,2020,paper,KLPT – Kurdish Language Processing Toolkit,Sina Ahmadi,,,nlposs2020.txt
+2,2020,paper,Open Korean Corpora: A Practical Report,Won Ik Cho; Sangwhan Moon; Youngsook Song,,,nlposs2020.txt
+2,2020,paper,Open-Source Morphology for Endangered Mordvinic Languages,Jack Rueter; Mika Hämäläinen; Niko Partanen,,,nlposs2020.txt
+2,2020,paper,Pimlico: A toolkit for corpus-processing pipelines and reproducible experiments,Mark Granroth-Wilding,,,nlposs2020.txt
+2,2020,paper,PySBD: Pragmatic Sentence Boundary Disambiguation,Nipun Sadvilkar; Mark Neumann,,,nlposs2020.txt
+2,2020,paper,iobes: Library for Span Level Processing,Brian Lester,,,nlposs2020.txt
+2,2020,paper,SacreROUGE: An Open-Source Library for Using and Developing Summarization Evaluation Metrics,Daniel Deutsch; Dan Roth,,,nlposs2020.txt
+2,2020,paper,TextAttack: Lessons learned in designing Python frameworks for NLP,John Morris; Jin Yong Yoo; Yanjun Qi,,,nlposs2020.txt
+2,2020,paper,"TOMODAPI: A Topic Modeling API to Train, Use and Compare Topic Models",Pasquale Lisena; Ismail Harrando; Oussama Kandakji; Raphaël Troncy,,,nlposs2020.txt
+2,2020,paper,User-centered & Robust NLP OSS: Lessons Learned from Developing & Maintaining RSMTool,Nitin Madnani; Anastassia Loukina,,,nlposs2020.txt
+2,2020,paper,WAFFLE: A Graph for WordNet Applied to FreeForm Linguistic Exploration,Berk Ekmekci; Blake Howald,,,nlposs2020.txt
+2,2020,session,Talks and panels,,,,nlposs2020.txt
+2,2020,invited,Invited talk,Chip Huyen,Talks and panels,,nlposs2020.txt
+2,2020,invited,Invited talk,Spencer Kelly,Talks and panels,,nlposs2020.txt
+2,2020,invited,Invited talk,Thomas Wolf,Talks and panels,,nlposs2020.txt
+2,2020,session,Organizers,,,,nlposs2020.txt
+2,2020,talk,Organizing committee,Eunjeong L. Park (organizer); Masato Hagiwara (organizer); Dmitrijs Milajevs (organizer); Nelson F. Liu (organizer); Geeticka Chauhan (organizer); Liling Tan (organizer),Organizers,,nlposs2020.txt
+3,2023,paper,calamanCy: A Tagalog Natural Language Processing Toolkit,Lester James V. Miranda,,,nlposs2023.txt
+3,2023,paper,Jina Embeddings: A Novel Set of High-Performance Sentence Embedding Models,Michael Günther; Louis Milliken; Jonathan Geuter; Georgios Mastrapas; Bo Wang; Han Xiao,,,nlposs2023.txt
+3,2023,paper,"Deepparse : An Extendable, and Fine-Tunable State-Of-The-Art Library for Parsing Multinational Street Addresses",David Beauchemin; Marouane Yassine,,,nlposs2023.txt
+3,2023,paper,PyThaiNLP: Thai Natural Language Processing in Python,Wannaphong Phatthiyaphaibun; Korakot Chaovavanich; Charin Polpanumas; Arthit Suriyawongkul; Lalita Lowphansirikul; Pattarawat Chormai; Peerat Limkonchotiwat; Thanathip Suntorntip; Can Udomcharoenchaikit,,,nlposs2023.txt
+3,2023,paper,Empowering Knowledge Discovery from Scientific Literature: A novel approach to Research Artifact Analysis,Petros Stavropoulos; Ioannis Lyris; Natalia Manola; Ioanna Grypari; Haris Papageorgiou,,,nlposs2023.txt
+3,2023,paper,Zelda Rose: a tool for hassle-free training of transformer models,Loïc Grobol,,,nlposs2023.txt
+3,2023,paper,GPT4All: An Ecosystem of Open Source Compressed Language Models,Yuvanesh Anand; Zach Nussbaum; Adam Treat; Aaron Miller; Richard Guo; Benjamin Schmidt; Brandon Duderstadt; Andriy Mulyar,,,nlposs2023.txt
+3,2023,paper,Kani: A Lightweight and Highly Hackable Framework for Building Language Model Applications,Andrew Zhu; Liam Dugan; Alyssa Hwang; Chris Callison-Burch,,,nlposs2023.txt
+3,2023,paper,Beyond the Repo: A Case Study on Open Source Integration with GECToR,Sanjna Kashyap; Zhaoyang Xie; Kenneth Steimel; Nitin Madnani,,,nlposs2023.txt
+3,2023,paper,"Two Decades of the ACL Anthology: Development, Impact, and Open Challenges",Marcel Bollmann; Nathan Schneider; Arne Köhn; Matt Post,,,nlposs2023.txt
+3,2023,paper,nanoT5: Fast & Simple Pre-training and Fine-tuning of T5 Models with Limited Resources,Piotr Nawrot,,,nlposs2023.txt
+3,2023,paper,AWARE-TEXT: An Android Package for Mobile Phone Based Text Collection and On-Device Processing,Salvatore Giorgi; Garrick Sherman; Douglas Bellew; Sharath Chandra Guntuku; Lyle Ungar; Brenda Curtis,,,nlposs2023.txt
+3,2023,paper,SOTASTREAM: A Streaming Approach to Machine Translation Training,Matt Post; Thamme Gowda; Roman Grundkiewicz; Huda Khayrallah; Rohit Jain; Marcin Junczys-Dowmunt,,,nlposs2023.txt
+3,2023,paper,An Open-source Web-based Application for Development of Resources and Technologies in Underresourced Languages,Siddharth Singh; Shyam Ratan; Neerav Mathur; Ritesh Kumar,,,nlposs2023.txt
+3,2023,paper,Rumour Detection in the Wild: A Browser Extension for Twitter,Andrej Jovanovic; Björn Ross,,,nlposs2023.txt
+3,2023,paper,DeepZensols: A Deep Learning Natural Language Processing Framework for Experimentation and Reproducibility,Paul Landes; Barbara Di Eugenio; Cornelia Caragea,,,nlposs2023.txt
+3,2023,paper,Improving NER Research Workflows with SeqScore,Constantine Lignos; Maya Kruse; Andrew Rueda,,,nlposs2023.txt
+3,2023,paper,"torchdistill Meets Hugging Face Libraries for Reproducible, Coding-Free Deep Learning Studies: A Case Study on NLP",Yoshitomo Matsubara,,,nlposs2023.txt
+3,2023,paper,Using Captum to Explain Generative Language Models,Vivek Miglani; Aobo Yang; Aram Markosyan; Diego Garcia-Olano; Narine Kokhlikyan,,,nlposs2023.txt
+3,2023,paper,nerblackbox: A High-level Library for Named Entity Recognition in Python,Felix Stollenwerk,,,nlposs2023.txt
+3,2023,paper,News Signals: An NLP Library for Text and Time Series,Chris Hokamp; Demian Ghalandari; Parsa Ghaffari,,,nlposs2023.txt
+3,2023,paper,PyTAIL: An Open Source Tool for Interactive and Incremental Learning of NLP Models with Human in the Loop for Online Data,Shubhanshu Mishra; Jana Diesner,,,nlposs2023.txt
+3,2023,paper,Antarlekhaka: A Comprehensive Tool for Multi-task Natural Language Annotation,Hrishikesh Terdalkar; Arnab Bhattacharya,,,nlposs2023.txt
+3,2023,paper,GPTCache: An Open-Source Semantic Cache for LLM Applications Enabling Faster Answers and Cost Savings,Fu Bang,,,nlposs2023.txt
+3,2023,paper,The Vault: A Comprehensive Multilingual Dataset for Advancing Code Understanding and Generation,Dung Nguyen Manh; Nam Le Hai; Anh T. V. Dau; Anh Minh Nguyen; Khanh Nghiem; Jin Guo; Nghi D. Q. Bui,,,nlposs2023.txt
+3,2023,paper,SEA-LION (Southeast Asian Languages In One Network): A Family of Southeast Asian Language Models,David Ong; Peerat Limkonchotiwat,,,nlposs2023.txt
+3,2023,paper,trlX: A Framework for Large Scale Open Source RLHF,Louis Castricato,,,nlposs2023.txt
+3,2023,paper,Towards Explainable and Accessible AI,Brandon Duderstadt; Yuvanesh Anand,,,nlposs2023.txt
+3,2023,session,Organizers,,,,nlposs2023.txt
+3,2023,talk,Organizing committee,Liling Tan (organizer); Dmitrijs Milajevs (organizer); Geeticka Chauhan (organizer); Jeremy Gwinnup (organizer); Elijah Rippeth (organizer),Organizers,,nlposs2023.txt

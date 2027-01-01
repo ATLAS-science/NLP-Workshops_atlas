@@ -10,10 +10,12 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2020, dates: "July 5-10, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.iwslt-1/", program: "iwslt2020.txt", checked: true, host: acl}
-- {n: 2, year: 2021, dates: "August 1-6, 2021", place: "online", web: "https://aclanthology.org/volumes/2021.iwslt-1/", program: "iwslt2021.txt", checked: true, host: acl}
-- {n: 3, year: 2022, dates: "May 22-27, 2022", place: "Dublin, Ireland", web: "https://aclanthology.org/volumes/2022.iwslt-1/", program: "iwslt2022.txt", checked: true, host: acl}
-- {n: 4, year: 2023, dates: "July 9-14, 2023", place: "Toronto, Canada", web: "https://aclanthology.org/volumes/2023.iwslt-1/", program: "iwslt2023.txt", checked: true, host: acl}
-- {n: 5, year: 2024, dates: "August 11-16, 2024", place: "Bangkok, Thailand", web: "https://aclanthology.org/volumes/2024.iwslt-1/", program: "iwslt2024.txt", checked: true, host: acl}
-- {n: 6, year: 2025, dates: "July 27 - August 1, 2025", place: "Vienna, Austria", web: "https://aclanthology.org/volumes/2025.iwslt-1/", program: "iwslt2025.txt", checked: true, host: acl}
-- {n: 7, year: 2026, dates: "July 2-7, 2026", place: "San Diego, CA, USA", web: "https://aclanthology.org/volumes/2026.iwslt-1/", program: "iwslt2026.txt", checked: true, host: acl}
+- {n: 1, year: 2008, dates: "October 25-27, 2008", place: "Honolulu, HI, USA", web: "https://aclanthology.org/volumes/2008.iwslt-keynotes/", program: "iwslt2008.txt", checked: true, host: emnlp}
+- {n: 2, year: 2018, dates: "October 31 - November 4, 2018", place: "Brussels, Belgium", web: "https://aclanthology.org/volumes/2018.iwslt-1/", program: "iwslt2018.txt", checked: true, host: emnlp}
+- {n: 3, year: 2020, dates: "July 5-10, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.iwslt-1/", program: "iwslt2020.txt", checked: true, host: acl}
+- {n: 4, year: 2021, dates: "August 1-6, 2021", place: "online", web: "https://aclanthology.org/volumes/2021.iwslt-1/", program: "iwslt2021.txt", checked: true, host: acl}
+- {n: 5, year: 2022, dates: "May 22-27, 2022", place: "Dublin, Ireland", web: "https://aclanthology.org/volumes/2022.iwslt-1/", program: "iwslt2022.txt", checked: true, host: acl}
+- {n: 6, year: 2023, dates: "July 9-14, 2023", place: "Toronto, Canada", web: "https://aclanthology.org/volumes/2023.iwslt-1/", program: "iwslt2023.txt", checked: true, host: acl}
+- {n: 7, year: 2024, dates: "August 11-16, 2024", place: "Bangkok, Thailand", web: "https://aclanthology.org/volumes/2024.iwslt-1/", program: "iwslt2024.txt", checked: true, host: acl}
+- {n: 8, year: 2025, dates: "July 27 - August 1, 2025", place: "Vienna, Austria", web: "https://aclanthology.org/volumes/2025.iwslt-1/", program: "iwslt2025.txt", checked: true, host: acl}
+- {n: 9, year: 2026, dates: "July 2-7, 2026", place: "San Diego, CA, USA", web: "https://aclanthology.org/volumes/2026.iwslt-1/", program: "iwslt2026.txt", checked: true, host: acl}

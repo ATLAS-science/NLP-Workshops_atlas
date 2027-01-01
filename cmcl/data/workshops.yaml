@@ -14,5 +14,6 @@
 - {n: 2, year: 2011, dates: "June 19-24, 2011", place: "Portland, OR, USA", web: "https://aclanthology.org/volumes/W11-06/", program: "cmcl2011.txt", checked: true, host: acl}
 - {n: 3, year: 2013, dates: "August 4-9, 2013", place: "Sofia, Bulgaria", web: "https://aclanthology.org/volumes/W13-26/", program: "cmcl2013.txt", checked: true, host: acl}
 - {n: 4, year: 2014, dates: "June 22-27, 2014", place: "Baltimore, MD, USA", web: "https://aclanthology.org/volumes/W14-20/", program: "cmcl2014.txt", checked: true, host: acl}
-- {n: 5, year: 2022, dates: "May 22-27, 2022", place: "Dublin, Ireland", web: "https://aclanthology.org/volumes/2022.cmcl-1/", program: "cmcl2022.txt", checked: true, host: acl}
-- {n: 6, year: 2024, dates: "August 11-16, 2024", place: "Bangkok, Thailand", web: "https://aclanthology.org/volumes/2024.cmcl-1/", program: "cmcl2024.txt", checked: true, host: acl}
+- {n: 5, year: 2020, dates: "November 16-20, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.cmcl-1/", program: "cmcl2020.txt", checked: true, host: emnlp}
+- {n: 6, year: 2022, dates: "May 22-27, 2022", place: "Dublin, Ireland", web: "https://aclanthology.org/volumes/2022.cmcl-1/", program: "cmcl2022.txt", checked: true, host: acl}
+- {n: 7, year: 2024, dates: "August 11-16, 2024", place: "Bangkok, Thailand", web: "https://aclanthology.org/volumes/2024.cmcl-1/", program: "cmcl2024.txt", checked: true, host: acl}

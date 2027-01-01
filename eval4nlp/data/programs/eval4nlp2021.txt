@@ -1,0 +1,34 @@
+# Eval4NLP 2021, held with EMNLP 2021
+# source: https://aclanthology.org/volumes/2021.eval4nlp-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Differential Evaluation: a Qualitative Analysis of Natural Language Processing System Behavior Based Upon Data Resistance to Processing | Lucie Gianola {Lucie Gianola Dblpcggxjbai}; Hicham El Boukkouri {Hicham El Boukkouri Dblpcefxigif}; Cyril Grouin {Cyril Grouin Dblpgixhddg}; Thomas Lavergne {Thomas Lavergne Dblpaaxdbab}; Patrick Paroubek {Patrick Paroubek Dblpaixfgcj}; Pierre Zweigenbaum {Pierre Zweigenbaum Dblpgbxbcfc}
+Validating Label Consistency in NER Data Annotation | Qingkai Zeng {Qingkai Zeng Dblpggxdaafyb}; Mengxia Yu {Mengxia Yu Dblpbjixfiba}; Wenhao Yu {Wenhao Yu Dblpbfjxibbhyc}; Tianwen Jiang {Tianwen Jiang Dblpcahxfdjf}; Meng Jiang {Meng Jiang Dblpgjxddjyb}
+How Emotionally Stable is ALBERT? Testing Robustness with Stochastic Weight Averaging on a Sentiment Analysis Task | Urja Khurana {Urja Khurana Dblpdagxhjij}; Eric Nalisnick {Eric Nalisnick Dblpbdgxeafh}; Antske Fokkens {Antske Fokkens Dblpebxjabd}
+StoryDB: Broad Multi-language Narrative Dataset | Alexey Tikhonov {Alexey Tikhonov Dblpicxijhi}; Igor Samenko {Igor Samenko Dblpcgaxhbjj}; Ivan P. Yamshchikov {Ivan P. Yamshchikov Dblpbhixjaje}
+SeqScore: Addressing Barriers to Reproducible Named Entity Recognition Evaluation | Chester Palen-Michel {Chester Palen-Michel Dblpcefxjejb}; Nolan Holley {Nolan Holley Dblpcjixfagh}; Constantine Lignos {Constantine Lignos Dblphixedja}
+Trainable Ranking Models to Evaluate the Semantic Accuracy of Data-to-Text Neural Generator | Nicolas Garneau {Nicolas Garneau Dblpcdexddgj}; Luc Lamontagne {Luc Lamontagne Dblpefxdbbb}
+Evaluation of Unsupervised Automatic Readability Assessors Using Rank Correlations | Yo Ehara {Yo Ehara Dblpajxhiej}
+Testing Cross-Database Semantic Parsers With Canonical Utterances | Heather Lent {Heather Lent Dblpcjexaiac}; Semih Yavuz {Semih Yavuz Dblpbcjxbcbh}; Tao Yu {Tao Yu Dblpghxbabeyj}; Tong Niu {Tong Niu Dblpiixhhdd}; Yingbo Zhou {Yingbo Zhou Dblphcxigbeyc}; Dragomir Radev {Dragomir Radev Dblprxdragomirrradev}; Xi Victoria Lin {Xi Victoria Lin Dblpcbfxfcge}
+Writing Style Author Embedding Evaluation | Enzo Terreau {Enzo Terreau Dblpdhdxbhef}; Antoine Gourru {Antoine Gourru Dblpcbjxiedf}; Julien Velcin {Julien Velcin Dblpihxbjfa}
+ESTIME: Estimation of Summary-to-Text Inconsistency by Mismatched Embeddings | Oleg Vasilyev {Oleg Vasilyev Dblpfcxfgcfyb}; John Bohannon {John Bohannon Dblphjxbajaj}
+Statistically Significant Detection of Semantic Shifts using Contextual Word Embeddings | Yang Liu {Yang Liu Dblpfbxdhbaycfe}; Alan Medlar {Alan Medlar Dblpegxjefj}; Dorota Glowacka {Dorota Glowacka Dblpicxjdib}
+Referenceless Parsing-Based Evaluation of AMR-to-English Generation | Emma Manning {Emma Manning Dblpcecxhdhe}; Nathan Schneider {Nathan Schneider Dblpdbxjabe}
+MIPE: A Metric Independent Pipeline for Effective Code-Mixed NLG Evaluation | Ayush Garg {Ayush Garg Dblpcbdxbejgyb}; Sammed Kagi {Sammed Kagi Dblpcjixbcii}; Vivek Srivastava {Vivek Srivastava Dblpiixdgca}; Mayank Singh {Mayank Singh Dblpjgxehha}
+IST-Unbabel 2021 Submission for the Explainable Quality Estimation Shared Task | Marcos Treviso {Marcos Treviso Dblpbiixfjdi}; Nuno M. Guerreiro {Nuno M. Guerreiro Dblpcghxacgf}; Ricardo Rei {Ricardo Rei Dblphcxdbhg}; André F. T. Martins {André F. T. Martins Dblpmxandreftmartins}
+Error Identification for Machine Translation with Metric Embedding and Attention | Raphael Rubino {Raphael Rubino Dblpbixjbcf}; Atsushi Fujita {Atsushi Fujita Dblpeexcich}; Benjamin Marie {Benjamin Marie Dblpbfdxjgch}
+Reference-Free Word- and Sentence-Level Translation Evaluation with Token-Matching Metrics | Christoph Wolfgang Leiter {Christoph Wolfgang Leiter Dblpdhdxbeda}
+The Eval4NLP Shared Task on Explainable Quality Estimation: Overview and Results | Marina Fomicheva {Marina Fomicheva Dblpbegxeejh}; Piyawat Lertvittayakumjorn {Piyawat Lertvittayakumjorn Dblpcafxdchc}; Wei Zhao {Wei Zhao Dblpbibxcifcydd}; Steffen Eger {Steffen Eger Dblpgjxjchb}; Yang Gao {Yang Gao Dblpijxeeacycb}
+Developing a Benchmark for Reducing Data Bias in Authorship Attribution | Benjamin Murauer {Benjamin Murauer Dblpbjgxcdeh}; Günther Specht {Günther Specht Dblpsxguntherspecht}
+Error-Sensitive Evaluation for Ordinal Target Variables | David Chen {David Chen Dblpcfxdeic}; Maury Courtland {Maury Courtland Dblpcejxgjhi}; Adam Faulkner {Adam Faulkner Dblpibxbbada}; Aysu Ezen-Can {Aysu Ezen-Can Dblpbfaxadda}
+HinGE: A Dataset for Generation and Evaluation of Code-Mixed Hinglish Text | Vivek Srivastava {Vivek Srivastava Dblpiixdgca}; Mayank Singh {Mayank Singh Dblpjgxehha}
+What is SemEval evaluating? A Systematic Analysis of Evaluation Campaigns in NLP | Oskar Wysocki {Oskar Wysocki Dblpcecxbjgb}; Malina Florea {Malina Florea Dblpcggxdbic}; Dónal Landers {Dónal Landers Dblpcjcxhcif}; André Freitas {André Freitas Dblpehxjeaj}
+The UMD Submission to the Explainable MT Quality Estimation Shared Task: Combining Explanation Models with Sequence Labeling | Tasnim Kabir {Tasnim Kabir Dblpcbixhiah}; Marine Carpuat {Marine Carpuat Dblphbxbich}
+Explaining Errors in Machine Translation with Absolute Gradient Ensembles | Melda Eksi {Melda Eksi Dblpdhdxbiee}; Erik Gelbing {Erik Gelbing Dblpdagxfgaj}; Jonathan Stieber {Jonathan Stieber Dblpdcgxadag}; Chi Viet Vu {Chi Viet Vu Dblpdhdxbfjb}
+Explainable Quality Estimation: CUNI Eval4NLP Submission | Peter Polák {Peter Polák Dblpibxcedj}; Muskaan Singh {Muskaan Singh Dblpcejxefed}; Ondřej Bojar {Ondřej Bojar Dblphdxdajh}
+@session Talks and panels |
+@invited Invited talk | Ani Nenkova {Ani Nenkova Dblpfixijg}
+@invited Invited talk | Chien-Sheng Wu {Chien-Sheng Wu Dblpbiaxffdh}
+@invited Invited talk | Dan Roth {Dan Roth Dblprxdanroth}
+@invited Invited talk | Sebastian Ruder {Sebastian Ruder Dblpbigxhagg}
+@session Organizers |
+@talk Organizing committee | Yang Gao [organizer]; Steffen Eger {Steffen Eger Dblpgjxjchb} [organizer]; Wei Zhao [organizer]; Piyawat Lertvittayakumjorn {Piyawat Lertvittayakumjorn Dblpcafxdchc} [organizer]; Marina Fomicheva {Marina Fomicheva Dblpbegxeejh} [organizer]

@@ -1,0 +1,54 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Truth or Error? Towards systematic analysis of factual errors in abstractive summaries,Klaus-Michael Lux; Maya Sappelli; Martha Larson,,,eval4nlp2020.txt
+1,2020,paper,Fill in the BLANC: Human-free quality estimation of document summaries,Oleg Vasilyev; Vedant Dharnidharka; John Bohannon,,,eval4nlp2020.txt
+1,2020,paper,Item Response Theory for Efficient Human Evaluation of Chatbots,João Sedoc; Lyle Ungar,,,eval4nlp2020.txt
+1,2020,paper,ViLBERTScore: Evaluating Image Caption Using Vision-and-Language BERT,Hwanhee Lee; Seunghyun Yoon; Franck Dernoncourt; Doo Soon Kim; Trung Bui; Kyomin Jung,,,eval4nlp2020.txt
+1,2020,paper,BLEU Neighbors: A Reference-less Approach to Automatic Evaluation,Kawin Ethayarajh; Dorsa Sadigh,,,eval4nlp2020.txt
+1,2020,paper,Improving Text Generation Evaluation with Batch Centering and Tempered Word Mover Distance,Xi Chen; Nan Ding; Tomer Levinboim; Radu Soricut,,,eval4nlp2020.txt
+1,2020,paper,On the Evaluation of Machine Translation n-best Lists,Jacob Bremerman; Huda Khayrallah; Douglas Oard; Matt Post,,,eval4nlp2020.txt
+1,2020,paper,Artemis: A Novel Annotation Methodology for Indicative Single Document Summarization,Rahul Jha; Keping Bi; Yang Li; Mahdi Pakdaman; Asli Celikyilmaz; Ivan Zhiboedov; Kieran McDonald,,,eval4nlp2020.txt
+1,2020,paper,"Probabilistic Extension of Precision, Recall, and F1 Score for More Thorough Evaluation of Classification Models",Reda Yacouby; Dustin Axman,,,eval4nlp2020.txt
+1,2020,paper,A survey on Recognizing Textual Entailment as an NLP Evaluation,Adam Poliak,,,eval4nlp2020.txt
+1,2020,paper,Grammaticality and Language Modelling,Jingcheng Niu; Gerald Penn,,,eval4nlp2020.txt
+1,2020,paper,One of these words is not like the other: a reproduction of outlier identification using non-contextual word representations,Jesper Brink Andersen; Mikkel Bak Bertelsen; Mikkel Hørby Schou; Manuel R. Ciosici; Ira Assent,,,eval4nlp2020.txt
+1,2020,paper,Are Some Words Worth More than Others?,Shiran Dudy; Steven Bedrick,,,eval4nlp2020.txt
+1,2020,paper,On Aligning OpenIE Extractions with Knowledge Bases: A Case Study,Kiril Gashteovski; Rainer Gemulla; Bhushan Kotnis; Sven Hertling; Christian Meilicke,,,eval4nlp2020.txt
+1,2020,paper,ClusterDataSplit: Exploring Challenging Clustering-Based Data Splits for Model Performance Evaluation,Hanna Wecker; Annemarie Friedrich; Heike Adel,,,eval4nlp2020.txt
+1,2020,paper,"Best Practices for Crowd-based Evaluation of German Summarization: Comparing Crowd, Expert and Automatic Evaluation",Neslihan Iskender; Tim Polzehl; Sebastian Möller,,,eval4nlp2020.txt
+1,2020,paper,Evaluating Word Embeddings on Low-Resource Languages,Nathan Stringham; Mike Izbicki,,,eval4nlp2020.txt
+1,2020,session,Talks and panels,,,,eval4nlp2020.txt
+1,2020,invited,Invited talk,Ido Dagan,Talks and panels,,eval4nlp2020.txt
+1,2020,invited,Invited talk,William Yang Wang,Talks and panels,,eval4nlp2020.txt
+1,2020,session,Organizers,,,,eval4nlp2020.txt
+1,2020,talk,Organizing committee,Steffen Eger (organizer); Yang Gao (organizer); Maxime Peyrard (organizer); Wei Zhao (organizer); Eduard Hovy (organizer),Organizers,,eval4nlp2020.txt
+2,2021,paper,Differential Evaluation: a Qualitative Analysis of Natural Language Processing System Behavior Based Upon Data Resistance to Processing,Lucie Gianola; Hicham El Boukkouri; Cyril Grouin; Thomas Lavergne; Patrick Paroubek; Pierre Zweigenbaum,,,eval4nlp2021.txt
+2,2021,paper,Validating Label Consistency in NER Data Annotation,Qingkai Zeng; Mengxia Yu; Wenhao Yu; Tianwen Jiang; Meng Jiang,,,eval4nlp2021.txt
+2,2021,paper,How Emotionally Stable is ALBERT? Testing Robustness with Stochastic Weight Averaging on a Sentiment Analysis Task,Urja Khurana; Eric Nalisnick; Antske Fokkens,,,eval4nlp2021.txt
+2,2021,paper,StoryDB: Broad Multi-language Narrative Dataset,Alexey Tikhonov; Igor Samenko; Ivan P. Yamshchikov,,,eval4nlp2021.txt
+2,2021,paper,SeqScore: Addressing Barriers to Reproducible Named Entity Recognition Evaluation,Chester Palen-Michel; Nolan Holley; Constantine Lignos,,,eval4nlp2021.txt
+2,2021,paper,Trainable Ranking Models to Evaluate the Semantic Accuracy of Data-to-Text Neural Generator,Nicolas Garneau; Luc Lamontagne,,,eval4nlp2021.txt
+2,2021,paper,Evaluation of Unsupervised Automatic Readability Assessors Using Rank Correlations,Yo Ehara,,,eval4nlp2021.txt
+2,2021,paper,Testing Cross-Database Semantic Parsers With Canonical Utterances,Heather Lent; Semih Yavuz; Tao Yu; Tong Niu; Yingbo Zhou; Dragomir Radev; Xi Victoria Lin,,,eval4nlp2021.txt
+2,2021,paper,Writing Style Author Embedding Evaluation,Enzo Terreau; Antoine Gourru; Julien Velcin,,,eval4nlp2021.txt
+2,2021,paper,ESTIME: Estimation of Summary-to-Text Inconsistency by Mismatched Embeddings,Oleg Vasilyev; John Bohannon,,,eval4nlp2021.txt
+2,2021,paper,Statistically Significant Detection of Semantic Shifts using Contextual Word Embeddings,Yang Liu; Alan Medlar; Dorota Glowacka,,,eval4nlp2021.txt
+2,2021,paper,Referenceless Parsing-Based Evaluation of AMR-to-English Generation,Emma Manning; Nathan Schneider,,,eval4nlp2021.txt
+2,2021,paper,MIPE: A Metric Independent Pipeline for Effective Code-Mixed NLG Evaluation,Ayush Garg; Sammed Kagi; Vivek Srivastava; Mayank Singh,,,eval4nlp2021.txt
+2,2021,paper,IST-Unbabel 2021 Submission for the Explainable Quality Estimation Shared Task,Marcos Treviso; Nuno M. Guerreiro; Ricardo Rei; André F. T. Martins,,,eval4nlp2021.txt
+2,2021,paper,Error Identification for Machine Translation with Metric Embedding and Attention,Raphael Rubino; Atsushi Fujita; Benjamin Marie,,,eval4nlp2021.txt
+2,2021,paper,Reference-Free Word- and Sentence-Level Translation Evaluation with Token-Matching Metrics,Christoph Wolfgang Leiter,,,eval4nlp2021.txt
+2,2021,paper,The Eval4NLP Shared Task on Explainable Quality Estimation: Overview and Results,Marina Fomicheva; Piyawat Lertvittayakumjorn; Wei Zhao; Steffen Eger; Yang Gao,,,eval4nlp2021.txt
+2,2021,paper,Developing a Benchmark for Reducing Data Bias in Authorship Attribution,Benjamin Murauer; Günther Specht,,,eval4nlp2021.txt
+2,2021,paper,Error-Sensitive Evaluation for Ordinal Target Variables,David Chen; Maury Courtland; Adam Faulkner; Aysu Ezen-Can,,,eval4nlp2021.txt
+2,2021,paper,HinGE: A Dataset for Generation and Evaluation of Code-Mixed Hinglish Text,Vivek Srivastava; Mayank Singh,,,eval4nlp2021.txt
+2,2021,paper,What is SemEval evaluating? A Systematic Analysis of Evaluation Campaigns in NLP,Oskar Wysocki; Malina Florea; Dónal Landers; André Freitas,,,eval4nlp2021.txt
+2,2021,paper,The UMD Submission to the Explainable MT Quality Estimation Shared Task: Combining Explanation Models with Sequence Labeling,Tasnim Kabir; Marine Carpuat,,,eval4nlp2021.txt
+2,2021,paper,Explaining Errors in Machine Translation with Absolute Gradient Ensembles,Melda Eksi; Erik Gelbing; Jonathan Stieber; Chi Viet Vu,,,eval4nlp2021.txt
+2,2021,paper,Explainable Quality Estimation: CUNI Eval4NLP Submission,Peter Polák; Muskaan Singh; Ondřej Bojar,,,eval4nlp2021.txt
+2,2021,session,Talks and panels,,,,eval4nlp2021.txt
+2,2021,invited,Invited talk,Ani Nenkova,Talks and panels,,eval4nlp2021.txt
+2,2021,invited,Invited talk,Chien-Sheng Wu,Talks and panels,,eval4nlp2021.txt
+2,2021,invited,Invited talk,Dan Roth,Talks and panels,,eval4nlp2021.txt
+2,2021,invited,Invited talk,Sebastian Ruder,Talks and panels,,eval4nlp2021.txt
+2,2021,session,Organizers,,,,eval4nlp2021.txt
+2,2021,talk,Organizing committee,Yang Gao (organizer); Steffen Eger (organizer); Wei Zhao (organizer); Piyawat Lertvittayakumjorn (organizer); Marina Fomicheva (organizer),Organizers,,eval4nlp2021.txt

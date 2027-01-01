@@ -16,3 +16,37 @@ edition,year,kind,title,people,session,track,programme
 1,2016,paper,LTL-UDE @ EmpiriST 2015: Tokenization and PoS Tagging of Social Media Text,Tobias Horsmann; Torsten Zesch,,,wac2016.txt
 1,2016,session,Organizers,,,,wac2016.txt
 1,2016,talk,Organizing committee,Paul Cook (organizer); Stefan Evert (organizer); Roland Schäfer (organizer); Egon Stemle (organizer),Organizers,,wac2016.txt
+2,2026,paper,CHALIS: A Challenge Dataset for Language Identification in Difficult Scenarios,Michal Tichý; Jindřich Libovický,,,wac2026.txt
+2,2026,paper,The CreateDebate Arguments Dataset: A Large-Scale Naturalistic Corpus for Computational Argumentation,Antonis Charalampous; Constantinos Djouvas,,,wac2026.txt
+2,2026,paper,Who Published This Headline? Editorial Fingerprinting in French News Under Topic Control,Amr Sobhy,,,wac2026.txt
+2,2026,paper,A Taxonomy of Programming Languages for Code Generation,Nishat Raihan; Christian Newman; Marcos Zampieri,,,wac2026.txt
+2,2026,paper,What Persists across Web Crawls? Genre and News Topic Variation in South Slavic Web Corpora,Nikola Ljubešić; Vuk Dinić; Peter Rupnik,,,wac2026.txt
+2,2026,paper,HPLT3-PerRef: A Refined Large-Scale Persian Web Corpus via Supervised Document Quality Filtering,Alireza Razzaghi; Tomasz Galica; Erik Henriksson; Veronika Laippala,,,wac2026.txt
+2,2026,paper,Host-Aware Web Crawling for LLM Pretraining Data,Malte Ostendorff,,,wac2026.txt
+2,2026,paper,Auditing Source Exposure in Baidu and Google AI Search,Yibo Li; Enci Guan; Yuedan Cai; Geng Liu; Francesco Pierri,,,wac2026.txt
+2,2026,paper,Lost in Translation: Structured-Span Corruption in Machine-Translated Multilingual Web Corpora,Ruiyang Zhang,,,wac2026.txt
+2,2026,paper,Counting Documents Is Not Counting Text: Unit Bias in Web-PDF Corpus Statistics,Luca Foppiano,,,wac2026.txt
+2,2026,paper,Is Educational Content Enough? The Linguistic and Thematic Effects of Educational Filtering,Urho Kunnas; Veronika Laippala; Sampo Pyysalo; Tomasz Galica,,,wac2026.txt
+2,2026,paper,WiNCC: A Reproducible Pipeline for Constructing a Wikipedia-enriched Nepali Cross-lingual Corpus,Ahrnish P Dahal; Pushkar Baranwal; Amit Pundir; Geetika Jain Saxena; Sanjeev Singh,,,wac2026.txt
+2,2026,paper,Mapping Sámi Languages in a Norwegian National Web Crawl: Results from a Representativeness Study,Magnus Breder Birkenes,,,wac2026.txt
+2,2026,paper,Towards More Reliable Web Metadata: Do Register Classifiers Learn Register or Genre Features?,Antti Kanner; Tuomas Lundberg; Erik Henriksson; Veronika Laippala,,,wac2026.txt
+2,2026,paper,"Same Pages, Cleaner Labels: Language Identification for Eight Low-Resource Languages in mC4 and FineWeb-2",Gary Zhang,,,wac2026.txt
+2,2026,paper,How Many Duplicates Are Left? Capture-Recapture and Sampling Inversion for Residual Duplication in FineWeb,Gary Zhang,,,wac2026.txt
+2,2026,paper,Using Search Engines to Trace Metalinguistic Discussions of the Noun “Female” in Digital Discourse,Marie Flesch,,,wac2026.txt
+2,2026,paper,Keeping the Ums: Conversation-Analysis-Informed Verbatim ASR for Web Speech,Steven Coats,,,wac2026.txt
+2,2026,paper,Segment-Level Register Analysis of the Multilingual Web,Erik Henriksson; Alireza Razzaghi; Tomasz Galica; Jiaqi Feng Guo; Anastasia Zhi-Ling Dong; Urho Kunnas; Erofili Psaltaki; Tuomas Lundberg; Antti Kanner; Veronika Laippala,,,wac2026.txt
+2,2026,paper,Invisible on the Web: An Audit of Low-Resource Muskogean Languages in Web-Crawled Corpora,Sharvin Goyal,,,wac2026.txt
+2,2026,paper,The Crawl Gap: Where Endangered-Language Web Content Is Lost Before It Reaches a Corpus,Sharvin Goyal,,,wac2026.txt
+2,2026,paper,"You Can Tell Who’s Asking: What the Web’s Questions Are Made Of, and Where They Come From",Calvin Zhou; Vincent McCloskey; Krishna Srinivasan,,,wac2026.txt
+2,2026,paper,Wiktionary as a Crowdsourced Lexicon for English Dialects,Sidney Wong,,,wac2026.txt
+2,2026,paper,Task-Agnostic Web Document Annotation with LLM-Generated Descriptors,Otto Tarkka; Erik Henriksson; Jenna Kanerva; Filip Ginter,,,wac2026.txt
+2,2026,paper,PAWN++ in the Wild: Evaluating AI-Generated Text Detection on the Web,Oleg Chernikov; Evgenii Ptitsyn; Albina Burlova,,,wac2026.txt
+2,2026,paper,Extraction Changes the Route: Main-Content Extraction and Language Identification in Web Corpora,Toprak Seda Karaosmanoğlu,,,wac2026.txt
+2,2026,paper,CeyNews: A Sri Lankan Trilingual News Corpus,Ajintha Sivakulasingam; Kengatharaiyer Sarveswaran; Tharindu Ranasinghe,,,wac2026.txt
+2,2026,paper,Probing Pretraining “Quality”: Sociolinguistic Mobility as a Lens on Web Corpus Filters,Jessica Wang,,,wac2026.txt
+2,2026,paper,"A Web-Derived Typology of Multimodal Infant Crying: Taxonomy, a Text-Only Web-Corpus Comparison, and Ethical Issues",Jacob Rigal; Jonathan Ginzburg,,,wac2026.txt
+2,2026,paper,Whose Robots.txt? Consent-Infrastructure Inequality Across the Languages of Web Corpora,Austin Cheng; Gary Zhang,,,wac2026.txt
+2,2026,session,Talks and panels,,,,wac2026.txt
+2,2026,invited,"The Web as a Corpus and Common Crawl: A look back, forward and into present challenges",Sebastian Nagel,Talks and panels,,wac2026.txt
+2,2026,session,Organizers,,,,wac2026.txt
+2,2026,talk,Organizing committee,Pedro Ortiz Suarez (organizer); Laurie Burchell (organizer); Nikola Ljubešić (organizer); Yves Scherrer (organizer); Veronika Laippala (organizer); Vuk Dinić (organizer); Thom Vaughan (organizer),Organizers,,wac2026.txt

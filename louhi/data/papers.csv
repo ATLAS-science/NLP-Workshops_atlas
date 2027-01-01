@@ -1,0 +1,138 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,In-depth annotation for patient level liver cancer staging,Wen-wai Yim; Sharon Kwan; Meliha Yetisgen,,,louhi2015.txt
+1,2015,paper,Predicting Continued Participation in Online Health Forums,Farig Sadeque; Thamar Solorio; Ted Pedersen; Prasha Shrestha; Steven Bethard,,,louhi2015.txt
+1,2015,paper,Redundancy in French Electronic Health Records: A preliminary study,Eva D’hondt; Xavier Tannier; Aurélie Névéol,,,louhi2015.txt
+1,2015,paper,Is it possible to recover personal health information from an automatically de-identified corpus of French EHRs?,Cyril Grouin; Nicolas Griffon; Aurélie Névéol,,,louhi2015.txt
+1,2015,paper,An Analysis of Biomedical Tokenization: Problems and Strategies,Noa P. Cruz Díaz; Manuel Maña López,,,louhi2015.txt
+1,2015,paper,Annotation of Clinically Important Follow-up Recommendations in Radiology Reports,Meliha Yetisgen; Prescott Klassen; Lucas McCarthy; Elena Pellicer; Tom Payne; Martin Gunn,,,louhi2015.txt
+1,2015,paper,On the Impact of Twitter-based Health Campaigns: A Cross-Country Analysis of Movember,Nugroho Dwi Prasetyo; Claudia Hauff; Dong Nguyen; Tijs van den Broek; Djoerd Hiemstra,,,louhi2015.txt
+1,2015,paper,Exploring Word Embedding for Drug Name Recognition,Isabel Segura-Bedmar; Víctor Suárez-Paniagua; Paloma Martínez,,,louhi2015.txt
+1,2015,paper,Creating a rule based system for text mining of Norwegian breast cancer pathology reports,Rebecka Weegar; Hercules Dalianis,,,louhi2015.txt
+1,2015,paper,Parser Adaptation to the Biomedical Domain without Re-Training,Jeff Mitchell; Mark Steedman,,,louhi2015.txt
+1,2015,paper,Expanding a dictionary of marker words for uncertainty and negation using distributional semantics,Alyaa Alfalahi; Maria Skeppstedt; Rickard Ahlbom; Roza Baskalayci; Aron Henriksson; Lars Asker; Carita Paradis; Andreas Kerren,,,louhi2015.txt
+1,2015,paper,Held-out versus Gold Standard: Comparison of Evaluation Strategies for Distantly Supervised Relation Extraction from Medline abstracts,Roland Roller; Mark Stevenson,,,louhi2015.txt
+1,2015,paper,Checking a structured pathology report for completeness of content using terminological knowledge,Sebastian Busse,,,louhi2015.txt
+1,2015,paper,Effectively Crowdsourcing Radiology Report Annotations,Anne Cocos; Aaron Masino; Ting Qian; Ellie Pavlick; Chris Callison-Burch,,,louhi2015.txt
+1,2015,paper,Identifying Key Concepts from EHR Notes Using Domain Adaptation,Jiaping Zheng; Hong Yu,,,louhi2015.txt
+1,2015,paper,Information Extraction from Biomedical Texts: Learning Models with Limited Supervision,Marie-Francine Moens,,,louhi2015.txt
+1,2015,paper,Adverse Drug Event classification of health records using dictionary based pre-processing and machine learning,Stefanie Friedrich; Hercules Dalianis,,,louhi2015.txt
+1,2015,paper,NLP–Based Readability Assessment of Health–Related Texts: a Case Study on Italian Informed Consent Forms,Giulia Venturi; Tommaso Bellandi; Felice Dell’Orletta; Simonetta Montemagni,,,louhi2015.txt
+1,2015,paper,Mining and Ranking Biomedical Synonym Candidates from Wikipedia,Abhyuday Jagannatha; Jinying Chen; Hong Yu,,,louhi2015.txt
+1,2015,paper,Representing Clinical Notes for Adverse Drug Event Detection,Aron Henriksson,,,louhi2015.txt
+1,2015,session,Organizers,,,,louhi2015.txt
+1,2015,talk,Organizing committee,Cyril Grouin (organizer); Thierry Hamon (organizer); Aurélie Névéol (organizer); Pierre Zweigenbaum (organizer),Organizers,,louhi2015.txt
+2,2016,paper,An Investigation of Recurrent Neural Architectures for Drug Name Recognition,Raghavendra Chalapathy; Ehsan Zare Borzeshi; Massimo Piccardi,,,louhi2016.txt
+2,2016,paper,Clinical Text Prediction with Numerically Grounded Conditional Language Models,Georgios Spithourakis; Steffen Petersen; Sebastian Riedel,,,louhi2016.txt
+2,2016,paper,Modelling Radiological Language with Bidirectional Long Short-Term Memory Networks,Savelie Cornegruta; Robert Bakewell; Samuel Withey; Giovanni Montana,,,louhi2016.txt
+2,2016,paper,Data Resource Acquisition from People at Various Stages of Cognitive Decline – Design and Exploration Considerations,Dimitrios Kokkinakis; Kristina Lundholm Fors; Arto Nordlund,,,louhi2016.txt
+2,2016,paper,Analysis of Anxious Word Usage on Online Health Forums,Nicolas Rey-Villamizar; Prasha Shrestha; Farig Sadeque; Steven Bethard; Ted Pedersen; Arjun Mukherjee; Thamar Solorio,,,louhi2016.txt
+2,2016,paper,Retrofitting Word Vectors of MeSH Terms to Improve Semantic Similarity Measures,Zhiguo Yu; Trevor Cohen; Byron C. Wallace; Elmer Bernstam; Todd Johnson,,,louhi2016.txt
+2,2016,paper,Unsupervised Resolution of Acronyms and Abbreviations in Nursing Notes Using Document-Level Context Models,Katrin Kirchhoff; Anne M. Turner,,,louhi2016.txt
+2,2016,paper,Low-resource OCR error detection and correction in French Clinical Texts,Eva D’hondt; Cyril Grouin; Brigitte Grau,,,louhi2016.txt
+2,2016,paper,Citation Analysis with Neural Attention Models,Tsendsuren Munkhdalai; John P. Lalor; Hong Yu,,,louhi2016.txt
+2,2016,paper,Replicability of Research in Biomedical Natural Language Processing: a pilot evaluation for a coding task,Aurélie Névéol; Kevin Cohen; Cyril Grouin; Aude Robert,,,louhi2016.txt
+2,2016,paper,NLP and Online Health Reports: What do we say and what do we mean?,Nigel Collier,,,louhi2016.txt
+2,2016,paper,Leveraging coreference to identify arms in medical abstracts: An experimental study,Elisa Ferracane; Iain Marshall; Byron C. Wallace; Katrin Erk,,,louhi2016.txt
+2,2016,paper,Hybrid methods for ICD-10 coding of death certificates,Pierre Zweigenbaum; Thomas Lavergne,,,louhi2016.txt
+2,2016,paper,Exploring Query Expansion for Entity Searches in PubMed,Chung-Chi Huang; Zhiyong Lu,,,louhi2016.txt
+2,2016,session,Organizers,,,,louhi2016.txt
+2,2016,talk,Organizing committee,Cyril Grouin (organizer); Thierry Hamon (organizer); Aurélie Névéol (organizer); Pierre Zweigenbaum (organizer),Organizers,,louhi2016.txt
+3,2018,paper,Detecting Diabetes Risk from Social Media Activity,Dane Bell; Egoitz Laparra; Aditya Kousik; Terron Ishihara; Mihai Surdeanu; Stephen Kobourov,,,louhi2018.txt
+3,2018,paper,Treatment Side Effect Prediction from Online User-generated Content,Van Hoang Nguyen; Kazunari Sugiyama; Min-Yen Kan; Kishaloy Halder,,,louhi2018.txt
+3,2018,paper,Revisiting neural relation classification in clinical notes with external information,Simon Šuster; Madhumita Sushil; Walter Daelemans,,,louhi2018.txt
+3,2018,paper,Supervised Machine Learning for Extractive Query Based Summarisation of Biomedical Data,Mandeep Kaur; Diego Mollá,,,louhi2018.txt
+3,2018,paper,Comparing CNN and LSTM character-level embeddings in BiLSTM-CRF models for chemical and disease named entity recognition,Zenan Zhai; Dat Quoc Nguyen; Karin Verspoor,,,louhi2018.txt
+3,2018,paper,Deep learning for language understanding of mental health concepts derived from Cognitive Behavioural Therapy,Lina M. Rojas-Barahona; Bo-Hsiang Tseng; Yinpei Dai; Clare Mansfield; Osman Ramadan; Stefan Ultes; Michael Crawford; Milica Gašić,,,louhi2018.txt
+3,2018,paper,Investigating the Challenges of Temporal Relation Extraction from Clinical Text,Diana Galvan; Naoaki Okazaki; Koji Matsuda; Kentaro Inui,,,louhi2018.txt
+3,2018,paper,De-identifying Free Text of Japanese Dummy Electronic Health Records,Kohei Kajiyama; Hiromasa Horiguchi; Takashi Okumura; Mizuki Morita; Yoshinobu Kano,,,louhi2018.txt
+3,2018,paper,Unsupervised Identification of Study Descriptors in Toxicology Research: An Experimental Study,Drahomira Herrmannova; Steven Young; Robert Patton; Christopher Stahl; Nicole Kleinstreuer; Mary Wolfe,,,louhi2018.txt
+3,2018,paper,Identification of Parallel Sentences in Comparable Monolingual Corpora from Different Registers,Rémi Cardon; Natalia Grabar,,,louhi2018.txt
+3,2018,paper,Evaluation of a Prototype System that Automatically Assigns Subject Headings to Nursing Narratives Using Recurrent Neural Network,Hans Moen; Kai Hakala; Laura-Maria Peltonen; Henry Suhonen; Petri Loukasmäki; Tapio Salakoski; Filip Ginter; Sanna Salanterä,,,louhi2018.txt
+3,2018,paper,Automatically Detecting the Position and Type of Psychiatric Evaluation Report Sections,Deya Banisakher; Naphtali Rishe; Mark A. Finlayson,,,louhi2018.txt
+3,2018,paper,Iterative development of family history annotation guidelines using a synthetic corpus of clinical text,Taraka Rama; Pål Brekke; Øystein Nytrø; Lilja Øvrelid,,,louhi2018.txt
+3,2018,paper,CAS: French Corpus with Clinical Cases,Natalia Grabar; Vincent Claveau; Clément Dalloux,,,louhi2018.txt
+3,2018,paper,Analysis of Risk Factor Domains in Psychosis Patient Health Records,Eben Holderness; Nicholas Miller; Kirsten Bolton; Philip Cawkwell; Marie Meteer; James Pustejovsky; Mei Hua-Hall,,,louhi2018.txt
+3,2018,paper,Patient Risk Assessment and Warning Symptom Detection Using Deep Attention-Based Neural Networks,Ivan Girardi; Pengfei Ji; An-phi Nguyen; Nora Hollenstein; Adam Ivankay; Lorenz Kuhn; Chiara Marchiori; Ce Zhang,,,louhi2018.txt
+3,2018,paper,Syntax-based Transfer Learning for the Task of Biomedical Relation Extraction,Joël Legrand; Yannick Toussaint; Chedy Raïssi; Adrien Coulet,,,louhi2018.txt
+3,2018,paper,In-domain Context-aware Token Embeddings Improve Biomedical Named Entity Recognition,Golnar Sheikhshabbafghi; Inanc Birol; Anoop Sarkar,,,louhi2018.txt
+3,2018,paper,Self-training improves Recurrent Neural Networks performance for Temporal Relation Extraction,Chen Lin; Timothy Miller; Dmitriy Dligach; Hadi Amiri; Steven Bethard; Guergana Savova,,,louhi2018.txt
+3,2018,paper,Listwise temporal ordering of events in clinical notes,Serena Jeblee; Graeme Hirst,,,louhi2018.txt
+3,2018,paper,Time Expressions in Mental Health Records for Symptom Onset Extraction,Natalia Viani; Lucia Yin; Joyce Kam; Ayunni Alawi; André Bittar; Rina Dutta; Rashmi Patel; Robert Stewart; Sumithra Velupillai,,,louhi2018.txt
+3,2018,paper,Evaluation of a Sequence Tagging Tool for Biomedical Texts,Julien Tourille; Matthieu Doutreligne; Olivier Ferret; Aurélie Névéol; Nicolas Paris; Xavier Tannier,,,louhi2018.txt
+3,2018,paper,Learning to Summarize Radiology Findings,Yuhao Zhang; Daisy Yi Ding; Tianpei Qian; Christopher D. Manning; Curtis P. Langlotz,,,louhi2018.txt
+3,2018,session,Talks and panels,,,,louhi2018.txt
+3,2018,invited,Invited talk,Goran Nenadic,Talks and panels,,louhi2018.txt
+3,2018,session,Organizers,,,,louhi2018.txt
+3,2018,talk,Organizing committee,Alberto Lavelli (organizer); Anne-Lyse Minard (organizer); Fabio Rinaldi (organizer),Organizers,,louhi2018.txt
+4,2019,paper,Cross-document coreference: An approach to capturing coreference without context,Kristin Wright-Bettner; Martha Palmer; Guergana Savova; Piet de Groen; Timothy Miller,,,louhi2019.txt
+4,2019,paper,Comparing the Intrinsic Performance of Clinical Concept Embeddings by Their Field of Medicine,John-Jose Nunez; Giuseppe Carenini,,,louhi2019.txt
+4,2019,paper,On the Effectiveness of the Pooling Methods for Biomedical Relation Extraction with Deep Learning,Tuan Ngo Nguyen; Franck Dernoncourt; Thien Huu Nguyen,,,louhi2019.txt
+4,2019,paper,Syntax-aware Multi-task Graph Convolutional Networks for Biomedical Relation Extraction,Diya Li; Heng Ji,,,louhi2019.txt
+4,2019,paper,BioReddit: Word Embeddings for User-Generated Biomedical NLP,Marco Basaldella; Nigel Collier,,,louhi2019.txt
+4,2019,paper,Leveraging Hierarchical Category Knowledge for Data-Imbalanced Multi-Label Diagnostic Text Understanding,Shang-Chi Tsai; Ting-Yun Chang; Yun-Nung Chen,,,louhi2019.txt
+4,2019,paper,Experiments with ad hoc ambiguous abbreviation expansion,Agnieszka Mykowiecka; Malgorzata Marciniak,,,louhi2019.txt
+4,2019,paper,"Multi-Task, Multi-Channel, Multi-Input Learning for Mental Illness Detection using Social Media Text",Prasadith Kirinde Gamaarachchige; Diana Inkpen,,,louhi2019.txt
+4,2019,paper,Extracting relevant information from physician-patient dialogues for automated clinical note taking,Serena Jeblee; Faiza Khan Khattak; Noah Crampton; Muhammad Mamdani; Frank Rudzicz,,,louhi2019.txt
+4,2019,paper,Biomedical Relation Classification by single and multiple source domain adaptation,Sinchani Chakraborty; Sudeshna Sarkar; Pawan Goyal; Mahanandeeshwar Gattu,,,louhi2019.txt
+4,2019,paper,Assessing the Efficacy of Clinical Sentiment Analysis and Topic Extraction in Psychiatric Readmission Risk Prediction,Elena Alvarez-Mellado; Eben Holderness; Nicholas Miller; Fyonn Dhang; Philip Cawkwell; Kirsten Bolton; James Pustejovsky; Mei Hua-Hall,,,louhi2019.txt
+4,2019,paper,What does the language of foods say about us?,Hoang Van; Ahmad Musa; Hang Chen; Stephen Kobourov; Mihai Surdeanu,,,louhi2019.txt
+4,2019,paper,Dreaddit: A Reddit Dataset for Stress Analysis in Social Media,Elsbeth Turcan; Kathy McKeown,,,louhi2019.txt
+4,2019,paper,Towards Understanding of Medical Randomized Controlled Trials by Conclusion Generation,Alexander Te-Wei Shieh; Yung-Sung Chuang; Shang-Yu Su; Yun-Nung Chen,,,louhi2019.txt
+4,2019,paper,Building a De-identification System for Real Swedish Clinical Text Using Pseudonymised Clinical Text,Hanna Berg; Taridzo Chomutare; Hercules Dalianis,,,louhi2019.txt
+4,2019,paper,Automatic rubric-based content grading for clinical notes,Wen-wai Yim; Ashley Mills; Harold Chun; Teresa Hashiguchi; Justin Yew; Bryan Lu,,,louhi2019.txt
+4,2019,paper,Dilated LSTM with attention for Classification of Suicide Notes,Annika M Schoene; George Lacey; Alexander P Turner; Nina Dethlefs,,,louhi2019.txt
+4,2019,paper,Writing habits and telltale neighbors: analyzing clinical concept usage patterns with sublanguage embeddings,Denis Newman-Griffis; Eric Fosler-Lussier,,,louhi2019.txt
+4,2019,paper,Recognizing UMLS Semantic Types with Deep Learning,Isar Nejadgholi; Kathleen C. Fraser; Berry De Bruijn; Muqun Li; Astha LaPlante; Khaldoun Zine El Abidine,,,louhi2019.txt
+4,2019,paper,Ontological attention ensembles for capturing semantic concepts in ICD code prediction from clinical text,Matus Falis; Maciej Pajak; Aneta Lisowska; Patrick Schrempf; Lucas Deckers; Shadia Mikhael; Sotirios Tsaftaris; Alison O’Neil,,,louhi2019.txt
+4,2019,paper,Neural Token Representations and Negation and Speculation Scope Detection in Biomedical and General Domain Text,Elena Sergeeva; Henghui Zhu; Amir Tahmasebi; Peter Szolovits,,,louhi2019.txt
+4,2019,session,Organizers,,,,louhi2019.txt
+4,2019,talk,Organizing committee,Eben Holderness (organizer); Antonio Jimeno Yepes (organizer); Alberto Lavelli (organizer); Anne-Lyse Minard (organizer); James Pustejovsky (organizer); Fabio Rinaldi (organizer),Organizers,,louhi2019.txt
+5,2020,paper,The Impact of De-identification on Downstream Named Entity Recognition in Clinical Text,Hanna Berg; Aron Henriksson; Hercules Dalianis,,,louhi2020.txt
+5,2020,paper,Simple Hierarchical Multi-Task Neural End-To-End Entity Linking for Biomedical Text,Maciej Wiatrak; Juha Iso-Sipila,,,louhi2020.txt
+5,2020,paper,Medical Concept Normalization in User-Generated Texts by Learning Target Concept Embeddings,Katikapalli Subramanyam Kalyan; Sivanesan Sangeetha,,,louhi2020.txt
+5,2020,paper,Not a cute stroke: Analysis of Rule- and Neural Network-based Information Extraction Systems for Brain Radiology Reports,Andreas Grivas; Beatrice Alex; Claire Grover; Richard Tobin; William Whiteley,,,louhi2020.txt
+5,2020,paper,GGPONC: A Corpus of German Medical Text with Rich Metadata Based on Clinical Practice Guidelines,Florian Borchert; Christina Lohr; Luise Modersohn; Thomas Langer; Markus Follmann; Jan Philipp Sachs; Udo Hahn; Matthieu-P. Schapranow,,,louhi2020.txt
+5,2020,paper,Normalization of Long-tail Adverse Drug Reactions in Social Media,Emmanouil Manousogiannis; Sepideh Mesbah; Alessandro Bozzon; Robert-Jan Sips; Zoltan Szlanik; Selene Baez Santamaria,,,louhi2020.txt
+5,2020,paper,Evaluation of Machine Translation Methods applied to Medical Terminologies,Konstantinos Skianis; Yann Briand; Florent Desgrippes,,,louhi2020.txt
+5,2020,paper,Information retrieval for animal disease surveillance: a pattern-based approach,Sarah Valentin; Mathieu Roche; Renaud Lancelot,,,louhi2020.txt
+5,2020,paper,Multitask Learning of Negation and Speculation using Transformers,Aditya Khandelwal; Benita Kathleen Britto,,,louhi2020.txt
+5,2020,paper,Biomedical Event Extraction as Multi-turn Question Answering,Xing David Wang; Leon Weber; Ulf Leser,,,louhi2020.txt
+5,2020,paper,An efficient representation of chronological events in medical texts,Andrey Kormilitzin; Nemanja Vaci; Qiang Liu; Hao Ni; Goran Nenadic; Alejo Nevado-Holgado,,,louhi2020.txt
+5,2020,paper,Defining and Learning Refined Temporal Relations in the Clinical Narrative,Kristin Wright-Bettner; Chen Lin; Timothy Miller; Steven Bethard; Dmitriy Dligach; Martha Palmer; James H. Martin; Guergana Savova,,,louhi2020.txt
+5,2020,paper,Context-Aware Automatic Text Simplification of Health Materials in Low-Resource Domains,Tarek Sakakini; Jong Yoon Lee; Aditya Duri; Renato F.L. Azevedo; Victor Sadauskas; Kuangxiao Gu; Suma Bhat; Dan Morrow; James Graumlich; Saqib Walayat; Mark Hasegawa-Johnson; Thomas Huang; Ann Willemsen-Dunlap; Donald Halpin,,,louhi2020.txt
+5,2020,paper,Identifying Personal Experience Tweets of Medication Effects Using Pre-trained RoBERTa Language Model and Its Updating,Minghao Zhu; Youzhe Song; Ge Jin; Keyuan Jiang,,,louhi2020.txt
+5,2020,paper,Detecting Foodborne Illness Complaints in Multiple Languages Using English Annotations Only,Ziyi Liu; Giannis Karamanolakis; Daniel Hsu; Luis Gravano,,,louhi2020.txt
+5,2020,paper,Detection of Mental Health from Reddit via Deep Contextualized Representations,Zhengping Jiang; Sarah Ita Levitan; Jonathan Zomick; Julia Hirschberg,,,louhi2020.txt
+5,2020,session,Talks and panels,,,,louhi2020.txt
+5,2020,invited,Invited talk,Guergana Savova,Talks and panels,,louhi2020.txt
+5,2020,session,Organizers,,,,louhi2020.txt
+5,2020,talk,Organizing committee,Eben Holderness (organizer); Antonio Jimeno Yepes (organizer); Alberto Lavelli (organizer); Anne-Lyse Minard (organizer); James Pustejovsky (organizer); Fabio Rinaldi (organizer),Organizers,,louhi2020.txt
+6,2022,paper,Exploring the Influence of Dialog Input Format for Unsupervised Clinical Questionnaire Filling,Farnaz Ghassemi Toudeshki; Anna Liednikova; Philippe Jolivet; Claire Gardent,,,louhi2022.txt
+6,2022,paper,Assessing the Limits of Straightforward Models for Nested Named Entity Recognition in Spanish Clinical Narratives,Matias Rojas; Casimiro Pio Carrino; Aitor Gonzalez-Agirre; Jocelyn Dunstan; Marta Villegas,,,louhi2022.txt
+6,2022,paper,Can Current Explainability Help Provide References in Clinical Notes to Support Humans Annotate Medical Codes?,Byung-Hak Kim; Zhongfen Deng; Philip Yu; Varun Ganapathi,,,louhi2022.txt
+6,2022,paper,Distinguishing between focus and background entities in biomedical corpora using discourse structure and transformers,Antonio Jimeno Yepes; Karin Verspoor,,,louhi2022.txt
+6,2022,paper,FrenchMedMCQA: A French Multiple-Choice Question Answering Dataset for Medical domain,Yanis Labrak; Adrien Bazoge; Richard Dufour; Beatrice Daille; Pierre-Antoine Gourraud; Emmanuel Morin; Mickael Rouvier,,,louhi2022.txt
+6,2022,paper,A Large-Scale Dataset for Biomedical Keyphrase Generation,Maël Houbre; Florian Boudin; Beatrice Daille,,,louhi2022.txt
+6,2022,paper,Section Classification in Clinical Notes with Multi-task Transformers,Fan Zhang; Itay Laish; Ayelet Benjamini; Amir Feder,,,louhi2022.txt
+6,2022,paper,Building a Clinically-Focused Problem List From Medical Notes,Amir Feder; Itay Laish; Shashank Agarwal; Uri Lerner; Avel Atias; Cathy Cheung; Peter Clardy; Alon Peled-Cohen; Rachana Fellinger; Hengrui Liu; Lan Huong Nguyen; Birju Patel; Natan Potikha; Amir Taubenfeld; Liwen Xu; Seung Doo Yang; Ayelet Benjamini; Avinatan Hassidim,,,louhi2022.txt
+6,2022,paper,Specializing Static and Contextual Embeddings in the Medical Domain Using Knowledge Graphs: Let’s Keep It Simple,Hicham El Boukkouri; Olivier Ferret; Thomas Lavergne; Pierre Zweigenbaum,,,louhi2022.txt
+6,2022,paper,BioSimCSE: BioMedical Sentence Embeddings using Contrastive learning,Kamal raj Kanakarajan; Bhuvana Kundumani; Abhijith Abraham; Malaikannan Sankarasubbu,,,louhi2022.txt
+6,2022,paper,Proxy-based Zero-Shot Entity Linking by Effective Candidate Retrieval,Maciej Wiatrak; Eirini Arvaniti; Angus Brayne; Jonas Vetterle; Aaron Sim,,,louhi2022.txt
+6,2022,paper,BERT for Long Documents: A Case Study of Automated ICD Coding,Arash Afkanpour; Shabir Adeel; Hansenclever Bassani; Arkady Epshteyn; Hongbo Fan; Isaac Jones; Mahan Malihi; Adrian Nauth; Raj Sinha; Sanjana Woonna; Shiva Zamani; Elli Kanal; Mikhail Fomitchev; Donny Cheung,,,louhi2022.txt
+6,2022,paper,Parameter Efficient Transfer Learning for Suicide Attempt and Ideation Detection,Bhanu Pratap Singh Rawat; Hong Yu,,,louhi2022.txt
+6,2022,paper,Automatic Patient Note Assessment without Strong Supervision,Jianing Zhou; Vyom Nayan Thakkar; Rachel Yudkowsky; Suma Bhat; William F. Bond,,,louhi2022.txt
+6,2022,paper,DDI-MuG: Multi-aspect Graphs for Drug-Drug Interaction Extraction,Jie Yang; Yihao Ding; Siqu Long; Josiah Poon; Soyeon Caren Han,,,louhi2022.txt
+6,2022,paper,Divide and Conquer: An Extreme Multi-Label Classification Approach for Coding Diseases and Procedures in Spanish,Jose Barros; Matias Rojas; Jocelyn Dunstan; Andres Abeliuk,,,louhi2022.txt
+6,2022,paper,Curriculum-guided Abstractive Summarization for Mental Health Online Posts,Sajad Sotudeh; Nazli Goharian; Hanieh Deilamsalehy; Franck Dernoncourt,,,louhi2022.txt
+6,2022,paper,Improving information fusion on multimodal clinical data in classification settings,Sneha Jha; Erik Mayer; Mauricio Barahona,,,louhi2022.txt
+6,2022,paper,How Long Is Enough? Exploring the Optimal Intervals of Long-Range Clinical Note Language Modeling,Samuel Cahyawijaya; Bryan Wilie; Holy Lovenia; Huan Zhong; MingQian Zhong; Yuk-Yu Nancy Ip; Pascale Fung,,,louhi2022.txt
+6,2022,paper,A Quantitative and Qualitative Analysis of Schizophrenia Language,Amal Alqahtani; Efsun Sarioglu Kayi; Sardar Hamidian; Michael Compton; Mona Diab,,,louhi2022.txt
+6,2022,paper,Exploring Hybrid and Ensemble Models for Multiclass Prediction of Mental Health Status on Social Media,Sourabh Zanwar; Daniel Wiechmann; Yu Qiao; Elma Kerz,,,louhi2022.txt
+6,2022,paper,A Knowledge-Graph-Based Intrinsic Test for Benchmarking Medical Concept Embeddings and Pretrained Language Models,Claudio Aracena; Fabián Villena; Matias Rojas; Jocelyn Dunstan,,,louhi2022.txt
+6,2022,paper,Enriching Deep Learning with Frame Semantics for Empathy Classification in Medical Narrative Essays,Priyanka Dey; Roxana Girju,,,louhi2022.txt
+6,2022,paper,Condition-Treatment Relation Extraction on Disease-related Social Media Data,Sichang Tu; Stephen Doogan; Jinho D. Choi,,,louhi2022.txt
+6,2022,paper,Integration of Heterogeneous Knowledge Sources for Biomedical Text Processing,Parsa Bagherzadeh; Sabine Bergler,,,louhi2022.txt
+6,2022,session,Talks and panels,,,,louhi2022.txt
+6,2022,invited,Deep Phonology: Analysing Antimicrobial Stewardship in Veterinary Clinics through NLP,Tim Baldwin,Talks and panels,,louhi2022.txt
+6,2022,session,Organizers,,,,louhi2022.txt
+6,2022,talk,Organizing committee,Alberto Lavelli (organizer); Eben Holderness (organizer); Antonio Jimeno Yepes (organizer); Anne-Lyse Minard (organizer); James Pustejovsky (organizer); Fabio Rinaldi (organizer),Organizers,,louhi2022.txt

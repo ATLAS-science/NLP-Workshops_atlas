@@ -1,0 +1,29 @@
+# SustaiNLP 2021, held with EMNLP 2021
+# source: https://aclanthology.org/volumes/2021.sustainlp-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Low Resource Quadratic Forms for Knowledge Graph Embeddings | Zachary Zhou {Zachary Zhou Dblpdbjxihdh}; Jeffery Kline {Jeffery Kline Dblpicxcbg}; Devin Conathan {Devin Conathan Dblpccexghab}; Glenn Fung {Glenn Fung Dblpacxchb}
+Evaluating the carbon footprint of NLP methods: a survey and analysis of existing tools | Nesrine Bannour {Nesrine Bannour Dblpcdexgabj}; Sahar Ghannay {Sahar Ghannay Dblpbhbxbbaj}; Aurélie Névéol {Aurélie Névéol Dblpdhxdjai}; Anne-Laure Ligozat {Anne-Laure Ligozat Dblpdixfdah}
+Limitations of Knowledge Distillation for Zero-shot Transfer Learning | Saleh Soltan {Saleh Soltan Dblpbdaxjibd}; Haidar Khan {Haidar Khan Dblpbffxdbbg}; Wael Hamza {Wael Hamza Dblpfixeahf}
+Countering the Influence of Essay Length in Neural Essay Scoring | Sungho Jeon {Sungho Jeon Dblpjjxdaacyc}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Memory-efficient Transformers via Top-k Attention | Ankit Gupta {Ankit Gupta Dblpgfxciigyb}; Guy Dar {Guy Dar Dblpcjexijaj}; Shaya Goodman {Shaya Goodman Dblpcjexigjj}; David Ciprut {David Ciprut Dblpcjexiegj}; Jonathan Berant {Jonathan Berant Dblpdbxibhi}
+BioCopy: A Plug-And-Play Span Copy Mechanism in Seq2Seq Models | Yi Liu {Yi Liu Dblpjhxegcg}; Guoan Zhang {Guoan Zhang Dblpiixifeh}; Puning Yu {Puning Yu Dblpdadxaigi}; Jianlin Su {Jianlin Su Dblpccdxeced}; Shengfeng Pan {Shengfeng Pan Dblpcejxhfja}
+Combining Lexical and Dense Retrieval for Computationally Efficient Multi-hop Question Answering | Georgios Sidiropoulos {Georgios Sidiropoulos Dblpcggxbdjj}; Nikos Voskarides {Nikos Voskarides Dblpbedxdffa}; Svitlana Vakulenko {Svitlana Vakulenko Dblpbdcxejja}; Evangelos Kanoulas {Evangelos Kanoulas Dblpccxdaii}
+Learning to Rank in the Age of Muppets: Effectiveness–Efficiency Tradeoffs in Multi-Stage Ranking | Yue Zhang {Yue Zhang Dblpehxhccyed}; ChengCheng Hu {ChengCheng Hu Dblpfgxcgg}; Yuqi Liu {Yuqi Liu Dblpdfxjahb}; Hui Fang {Hui Fang Dblpadxcfbbyb}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+Improving Synonym Recommendation Using Sentence Context | Maria Glenski {Maria Glenski Dblpbgexgaed}; William I. Sealy {William I. Sealy Dblpchgxjdjh}; Kate Miller {Kate Miller Dblpbbgxjedb}; Dustin Arendt {Dustin Arendt Dblpbchxagej}
+Semantic Categorization of Social Knowledge for Commonsense Question Answering | Gengyu Wang {Gengyu Wang Dblpcbixhefj}; Xiaochen Hou {Xiaochen Hou Dblpcfbxfgcd}; Diyi Yang {Diyi Yang Dblphaxbbbef}; Kathleen McKeown {Kathleen McKeown Dblpmxkathleenmckeown}; Jing Huang {Jing Huang Dblpbexeideybj}
+Speeding Up Transformer Training By Using Dataset Subsampling - An Exploratory Analysis | Lovre Torbarina {Lovre Torbarina Dblpdbjxiijg}; Velimir Mihelčić {Velimir Mihelčić Dblpdbjxjcbe}; Bruno Šarlija {Bruno Šarlija Dblpdbjxjbce}; Lukasz Roguski {Lukasz Roguski Dblpbegxaiba}; Željko Kraljević {Željko Kraljević Dblpbhhxhchj}
+Hyperparameter Power Impact in Transformer Language Model Training | Lucas Høyberg Puvis de Chavannes {Lucas Høyberg Puvis de Chavannes Dblpdbjxiffj}; Mads Guldborg Kjeldgaard Kongsbak {Mads Guldborg Kjeldgaard Kongsbak Dblpdbjxjacg}; Timmie Rantzau {Timmie Rantzau Dblpdbjxiibi}; Leon Derczynski {Leon Derczynski Dblpggxibfh}
+Distiller: A Systematic Study of Model Distillation Methods in Natural Language Processing | Haoyu He {Haoyu He Dblpbiexedbc}; Xingjian Shi {Xingjian Shi Dblpbefxjjih}; Jonas Mueller {Jonas Mueller Dblpbhixdcfa}; Sheng Zha {Sheng Zha Dblpcbixfehb}; Mu Li {Mu Li Dblpdgxefcgyd}; George Karypis {George Karypis Dblpkxgeorgekarypis}
+Shrinking Bigfoot: Reducing wav2vec 2.0 footprint | Zilun Peng {Zilun Peng Dblpcadxjbbj}; Akshay Budhkar {Akshay Budhkar Dblpccexbjgh}; Ilana Tuil {Ilana Tuil Dblpcijxabff}; Jason Levy {Jason Levy Dblpccgxcbac}; Parinaz Sobhani {Parinaz Sobhani Dblpdexbacgh}; Raphael Cohen {Raphael Cohen Dblpegxjcfh}; Jumana Nassour {Jumana Nassour Dblpcbdxiefj}
+On the Role of Corpus Ordering in Language Modeling | Ameeta Agrawal {Ameeta Agrawal Dblpbdaxibbe}; Suresh Singh {Suresh Singh Dblpcbxdehbyb}; Lauren Schneider {Lauren Schneider Dblpcfxjj}; Michael Samuels {Michael Samuels Dblpdbjxiibd}
+Efficient Domain Adaptation of Language Models via Adaptive Tokenization | Vin Sachidananda {Vin Sachidananda Dblpcdbxhgic}; Jason Kessler {Jason Kessler Dblpjbxidee}; Yi-An Lai {Yi-An Lai Dblpbcfxgjiayb}
+Unsupervised Contextualized Document Representation | Ankur Gupta {Ankur Gupta Dblpjaxcghi}; Vivek Gupta {Vivek Gupta Dblphbxfddcyb}
+@session Talks and panels |
+@invited Invited talk | Jacob Andreas {Jacob Andreas Dblpjhxibfe}
+@invited Invited talk | Colin Raffel {Colin Raffel Dblpbejxaaic}
+@invited Invited talk | Nazneen Rajani {Nazneen Rajani Dblpbggxbhcj}
+@invited Invited talk | Dan Roth {Dan Roth Dblprxdanroth}
+@invited Invited talk | Roy Schwartz {Roy Schwartz Dblpbjxdhgyb}
+@invited Invited talk | Yulia Tsvetkov {Yulia Tsvetkov Dblphfxibfh}
+@session Organizers |
+@talk Organizing committee | Nafise Sadat Moosavi {Nafise Sadat Moosavi Dblpbchxdjhh} [organizer]; Iryna Gurevych {Iryna Gurevych Dblpifxgcab} [organizer]; Angela Fan {Angela Fan Dblpbjcxbihc} [organizer]; Thomas Wolf [organizer]; Yufang Hou {Yufang Hou Dblpifxbabdbyb} [organizer]; Ana Marasović {Ana Marasović Dblpbifxajfa} [organizer]; Sujith Ravi {Sujith Ravi Dblpdjxfbbb} [organizer]

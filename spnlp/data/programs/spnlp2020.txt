@@ -1,0 +1,24 @@
+# SPNLP 2020, held with EMNLP 2020
+# source: https://aclanthology.org/volumes/2020.spnlp-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Syntax-driven Iterative Expansion Language Models for Controllable Text Generation | Noe Casas {Noe Casas Dblpbgexfggg}; José A. R. Fonollosa {José A. R. Fonollosa Dblpgixbdcg}; Marta R. Costa-jussà {Marta R. Costa-jussà Dblpbhxcbid}
+CopyNext: Explicit Span Copying and Alignment in Sequence to Sequence Models | Abhinav Singh {Abhinav Singh Dblpdgxjbi}; Patrick Xia {Patrick Xia Dblpbcixeijhyc}; Guanghui Qin {Guanghui Qin Dblpccixffih}; Mahsa Yarmohammadi {Mahsa Yarmohammadi Dblpihxbbech}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}
+Generating Synthetic Data for Task-Oriented Semantic Parsing with Hierarchical Representations | Ke Tran {Ke Tran Dblpchhxjefe}; Ming Tan {Ming Tan Dblpcfxbbfa}
+Structured Prediction for Joint Class Cardinality and Entity Property Inference in Model-Complete Text Comprehension | Hendrik ter Horst {Hendrik ter Horst Dblpbijxfjci}; Philipp Cimiano {Philipp Cimiano Dblpbcxbjid}
+Energy-based Neural Modelling for Large-Scale Multiple Domain Dialogue State Tracking | Anh Duong Trinh {Anh Duong Trinh Dblpcffxehjh}; Robert J. Ross {Robert J. Ross Dblpdbxbjae}; John D. Kelleher {John D. Kelleher Dblpiexgcfe}
+End-to-End Extraction of Structured Information from Business Documents with Pointer-Generator Networks | Clément Sage {Clément Sage Dblpcfhxfiha}; Alex Aussem {Alex Aussem Dblpaxaaussem}; Véronique Eglin {Véronique Eglin Dblpexveglin}; Haytham Elghazel {Haytham Elghazel Dblpexhaythamelghazel}; Jérémy Espinas {Jérémy Espinas Dblpbdgxgbai}
+Layer-wise Guided Training for BERT: Learning Incrementally Refined Document Representations | Nikolaos Manginas {Nikolaos Manginas Dblpchgxfdii}; Ilias Chalkidis {Ilias Chalkidis Dblpbjjxibgb}; Prodromos Malakasiotis {Prodromos Malakasiotis Dblpbgxfbdh}
+Improving Joint Training of Inference Networks and Structured Prediction Energy Networks | Lifu Tu {Lifu Tu Dblpbhgxfcia}; Richard Yuanzhe Pang {Richard Yuanzhe Pang Dblpcfaxjafj}; Kevin Gimpel {Kevin Gimpel Dblpehxbcfc}
+Reading the Manual: Event Extraction as Definition Comprehension | Yunmo Chen {Yunmo Chen Dblpcfcxhidb}; Tongfei Chen {Tongfei Chen Dblpbdhxjgda}; Seth Ebner {Seth Ebner Dblpcdixaeie}; Aaron Steven White {Aaron Steven White Dblpbiixfhde}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}
+On the Discrepancy between Density Estimation and Sequence Generation | Jason Lee {Jason Lee Dblpjbxdeggyc}; Dustin Tran {Dustin Tran Dblpbgdxcbag}; Orhan Firat {Orhan Firat Dblpbcaxcccf}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}
+Log-Linear Reformulation of the Noisy Channel Model for Document-Level Neural Machine Translation | Sébastien Jean {Sébastien Jean Dblphfxecad}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}
+Deeply Embedded Knowledge Representation & Reasoning For Natural Language Question Answering: A Practitioner’s Perspective | Arindam Mitra {Arindam Mitra Dblpaexcige}; Sanjay Narayana {Sanjay Narayana Dblpciaxafia}; Chitta Baral {Chitta Baral Dblpbxchittabaral}
+@session Talks and panels |
+@invited Invited talk | Isabelle Augenstein {Isabelle Augenstein Dblpjdxbbece}
+@invited Invited talk | Jonathan Berant {Jonathan Berant Dblpdbxibhi}
+@invited Invited talk | Mark Johnson {Mark Johnson Dblphfxggdcyb}
+@invited Invited talk | Sunita Sarawagi {Sunita Sarawagi Dblpsxsunitasarawagi}
+@invited Invited talk | Ivan Titov {Ivan Titov Dblpaixfdjbyb}
+@invited Invited talk | Alexander Rush {Alexander Rush Dblpghxjabc}
+@session Organizers |
+@talk Organizing committee | Priyanka Agrawal {Priyanka Agrawal Dblpehxbcdg} [organizer]; Zornitsa Kozareva {Zornitsa Kozareva Dblpgdxfdcb} [organizer]; Julia Kreutzer {Julia Kreutzer Dblpbicxcbia} [organizer]; Gerasimos Lampouras {Gerasimos Lampouras Dblpjjxbgii} [organizer]; André Martins {André Martins Dblpmxandreftmartins} [organizer]; Sujith Ravi {Sujith Ravi Dblpdjxfbbb} [organizer]; Andreas Vlachos [organizer]

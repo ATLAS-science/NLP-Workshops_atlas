@@ -27,3 +27,16 @@ edition,year,kind,title,people,session,track,programme
 1,2016,paper,Sentence Embedding Evaluation Using Pyramid Annotation,Tal Baumel; Raphael Cohen; Michael Elhadad,,,repeval2016.txt
 1,2016,session,Organizers,,,,repeval2016.txt
 1,2016,talk,Organizing committee,Omer Levy (organizer); Felix Hill (organizer); Anna Korhonen (organizer); Kyunghyun Cho (organizer); Roi Reichart (organizer); Yoav Goldberg (organizer),Organizers,,repeval2016.txt
+2,2017,paper,The RepEval 2017 Shared Task: Multi-Genre Natural Language Inference with Sentence Representations,Nikita Nangia; Adina Williams; Angeliki Lazaridou; Samuel R. Bowman,,,repeval2017.txt
+2,2017,paper,Traversal-Free Word Vector Evaluation in Analogy Space,Xiaoyin Che; Nico Ring; Willi Raschkowski; Haojin Yang; Christoph Meinel,,,repeval2017.txt
+2,2017,paper,Hypothesis Testing based Intrinsic Evaluation of Word Embeddings,Nishant Gurnani,,,repeval2017.txt
+2,2017,paper,Evaluation of word embeddings against cognitive processes: primed reaction times in lexical decision and naming tasks,Jeremy Auguste; Arnaud Rey; Benoit Favre,,,repeval2017.txt
+2,2017,paper,Playing with Embeddings : Evaluating embeddings for Robot Language Learning through MUD Games,Anmol Gulati; Kumar Krishna Agrawal,,,repeval2017.txt
+2,2017,paper,Recognizing Textual Entailment in Twitter Using Word Embeddings,Octavia-Maria Şulea,,,repeval2017.txt
+2,2017,paper,Recurrent Neural Network-Based Sentence Encoder with Gated Attention for Natural Language Inference,Qian Chen; Xiaodan Zhu; Zhen-Hua Ling; Si Wei; Hui Jiang; Diana Inkpen,,,repeval2017.txt
+2,2017,paper,Shortcut-Stacked Sentence Encoders for Multi-Domain Inference,Yixin Nie; Mohit Bansal,,,repeval2017.txt
+2,2017,paper,Character-level Intra Attention Network for Natural Language Inference,Han Yang; Marta R. Costa-jussà; José A. R. Fonollosa,,,repeval2017.txt
+2,2017,paper,Refining Raw Sentence Representations for Textual Entailment Recognition via Attention,Jorge Balazs; Edison Marrese-Taylor; Pablo Loyola; Yutaka Matsuo,,,repeval2017.txt
+2,2017,paper,LCT-MALTA’s Submission to RepEval 2017 Shared Task,Hoa Trong Vu; Thuong-Hai Pham; Xiaoyu Bai; Marc Tanti; Lonneke van der Plas; Albert Gatt,,,repeval2017.txt
+2,2017,session,Organizers,,,,repeval2017.txt
+2,2017,talk,Organizing committee,Samuel R. Bowman (organizer); Yoav Goldberg (organizer); Felix Hill (organizer); Angeliki Lazaridou (organizer); Omer Levy (organizer); Roi Reichart (organizer); Anders Søgaard (organizer),Organizers,,repeval2017.txt

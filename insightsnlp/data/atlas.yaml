@@ -10,7 +10,7 @@ site: https://atlas-science.github.io/NLP-Workshops_atlas/insightsnlp/
 intro: >-
   Every circle is a person who took part in Insights (Workshop on Insights from Negative Results in NLP).
   It is about good ideas that did not work, and what they teach.
-  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2022), and has its own organizers and programme committee.
+  It was held together with EMNLP, the Conference on Empirical Methods in Natural Language Processing (2020-2021, 2026) and ACL, the Annual Meeting of the Association for Computational Linguistics (2022), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
   The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
   language with computers; dblp, the computer science bibliography, gives every author an id of their own.
@@ -18,7 +18,7 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the workshops held with other conferences than ACL.
+  Not complete yet: the workshops held with other conferences than EMNLP and ACL.
 talks_note: >-
   Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

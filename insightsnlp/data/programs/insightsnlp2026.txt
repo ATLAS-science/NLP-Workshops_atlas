@@ -1,0 +1,26 @@
+# Insights 2026, held with EMNLP 2026
+# source: https://aclanthology.org/volumes/2026.insights-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Geometric Separation Without Functional Specialization: Auditing Subspace Disentanglement in Dual-Encoder LLM Paraphrase Detection | Govind Arun {Govind Arun Dblpebaxgjdf}; Ashish Abraham {Ashish Abraham Dblpefaxjbej}; Gadha Lekshmi P
+Exploring Dowker Homology for Sentence Similarity | Marius Huber {Marius Huber Dblpcbhxbich}; Juri Opitz {Juri Opitz Dblpbifxfgbg}
+Does Pragmatic Transfer Help Euphemism Detection? Evidence from Target-Span Marking | Whitney Poh {Whitney Poh Dblpeecxhfgb}; Noriko Takahashi {Noriko Takahashi Dblpfixbaeje}; Patrick Lee {Patrick Lee Dblphbxbajh}; Julia Sammartino {Julia Sammartino Dblpebfxbdib}; Libby Barak {Libby Barak Dblpacxibfj}; Jing Peng {Jing Peng Dblpafxedddyb}; Anna Feldman {Anna Feldman Dblphhxchig}
+Risk-Averse Failure Modes of Jensen-Shannon Distance in RLVR Distributional Alignment | Sebastian Loftus {Sebastian Loftus Dblpdghxhcji}; Xinpeng Wang {Xinpeng Wang Dblpbfgxbggiyd}; Marie-Catherine De Marneffe {Marie-Catherine De Marneffe Dblpdgxgfhi}; Barbara Plank {Barbara Plank Dblpegxfcb}
+Controlled Fine-Tuning for Two-Tower Recommenders: Why Gradual Unfreezing Can Fail and Cosine Regularization Suffices | Gabriel Dershowitz; Djallel Bouneffouf
+Do Soft Prompts Have Useful Wavelet Structure? Negative Evidence In A Controlled Setup | Soumyadeep Dey {Soumyadeep Dey Dblpbdixcefa}; Srikanth Tenneti {Srikanth Tenneti Dblpbchxhihg}; Bamdev Mishra {Bamdev Mishra Dblpbddxicjb}; Shobhit Niranjan {Shobhit Niranjan Dblpadxfeec}; Mayur Datar {Mayur Datar Dblpagxdgjj}
+Decomposing LLM-Judge–Human Agreement: How Much Is Inherited Surface Preference? | Gaurav Kumar
+The Flip-Test: A Behavioral Diagnostic for Multi-Agent Debate Failures | Julia Hu {Julia Hu Dblpedhxcbhg}; Alfred Shen {Alfred Shen Dblpcjbxdffh}; Kumar Lakshmipathi {Kumar Lakshmipathi Dblpedhxceae}
+Activation-Based Active Learning for In-Context Learning: Challenges and Insights | Yaseen M. Osman {Yaseen M. Osman Dblpedjxhfbc}; Geoff V. Merrett {Geoff V. Merrett Dblphjxcihe}; Stuart E. Middleton {Stuart E. Middleton Dblpigxfjbc}
+The Architecture Was Doing the Work: Why NLI Debiasing Results Do Not Generalise | Prabhjot Singh {Prabhjot Singh Dblpfgxeabi}
+When Learned Context Planning Fails to Beat Strong Retrieval: A Controlled Study of Planning, Routing, and Reranking for Long-Context QA | Yingrui Li {Yingrui Li Dblpiaxehee}; Han Chen {Han Chen Dblpacxchce}
+No Optimal Language Set Exists for Multilingual Instruction Tuning: Insights from a Linguistically-Informed Study | Gürkan Soykan; Gözde Şahin {Gözde Şahin Dblpcbgxhbge}
+Short-Context Gains, Long-Context Drift: Negative Results for Token-Conditioned RoPE | Allan Kazakov {Allan Kazakov Dblpebfxfhbe}
+When Gradient Importance Lies: Adaptive LoRA Rank Allocation Fails Under GRPO | Yash Sawant
+Do Not Score the Edited Answer: A Negative Result on Loose Evaluation for Verifiable Instruction Following | José Luis Delgado {José Luis Delgado Dblpeixieha}
+Perturbation, Not Provenance: Why Activation Steering Does Not Make a Robust Text Watermark | Sergey Pletenev {Sergey Pletenev Dblpdecxfjfh}
+PEFT Gains Need Hidden Baselines: Rank and Optimizer Sweeps Change LoRA Conclusions | Ding Wu {Ding Wu Dblpbgcxhjdj}
+When Relation-Free Retrieval Is Not Relation-Aware: A Directionality Stress Test for Linear Graph RAG | Ding Wu {Ding Wu Dblpbgcxhjdj}
+@session Talks and panels |
+@invited Invited talk | Ryan L. Boyd {Ryan L. Boyd Dblpbgdxgcgb}
+@invited Invited talk | Dirk Hovy {Dirk Hovy Dblpicxibfj}
+@session Organizers |
+@talk Organizing committee | João Sedoc {João Sedoc Dblpbhfxbbhc} [organizer]; Raphael Shu {Raphael Shu Dblpbjbxgaeg} [organizer]; Aleksandr Drozd {Aleksandr Drozd Dblpagxbajfh} [organizer]; Arjun Akula {Arjun Akula Dblpbfcxdjda} [organizer]; Anna Rogers {Anna Rogers Dblpcadxjegc} [organizer]; Salvatore Giorgi {Salvatore Giorgi Dblpbiexdhdj} [organizer]; Adrian Benton {Adrian Benton Dblpcbxjahg} [organizer]

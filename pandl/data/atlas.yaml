@@ -1,0 +1,24 @@
+# Settings of the Pan-DL atlas. It has no repository of its own: it lives in
+# the folder pandl/ of the atlas of natural language processing workshops, and its page is docs/pandl/
+# (build: ATLAS_SUB=pandl). Made by tools/import_workshops.py.
+id: pandl
+short: "Pan-DL"
+name: "Workshop on Pattern-based Approaches to NLP in the Age of Deep Learning"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NLP-Workshops_atlas
+site: https://atlas-science.github.io/NLP-Workshops_atlas/pandl/
+intro: >-
+  Every circle is a person who took part in Pan-DL (Workshop on Pattern-based Approaches to NLP in the Age of Deep Learning).
+  It is about rules and patterns together with neural networks.
+  It was held together with EMNLP, the Conference on Empirical Methods in Natural Language Processing (2023), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops held with other conferences than EMNLP.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

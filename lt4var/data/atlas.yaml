@@ -1,0 +1,24 @@
+# Settings of the LT4VarDial atlas. It has no repository of its own: it lives in
+# the folder lt4var/ of the atlas of natural language processing workshops, and its page is docs/lt4var/
+# (build: ATLAS_SUB=lt4var). Made by tools/import_workshops.py.
+id: lt4var
+short: "LT4VarDial (LT4CloseLang)"
+name: "Workshop on Language Technology for Closely Related Languages, Varieties and Dialects"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/NLP-Workshops_atlas
+site: https://atlas-science.github.io/NLP-Workshops_atlas/lt4var/
+intro: >-
+  Every circle is a person who took part in LT4VarDial (Workshop on Language Technology for Closely Related Languages, Varieties and Dialects).
+  It is about tools for languages that are near to each other and for dialects.
+  It was held together with EMNLP, the Conference on Empirical Methods in Natural Language Processing (2014), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops held with other conferences than EMNLP.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

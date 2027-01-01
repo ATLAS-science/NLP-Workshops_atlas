@@ -1,0 +1,30 @@
+# Insights 2021, held with EMNLP 2021
+# source: https://aclanthology.org/volumes/2021.insights-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Corrected CBOW Performs as well as Skip-gram | Ozan İrsoy {Ozan İrsoy Dblpbccxiggi}; Adrian Benton {Adrian Benton Dblpcbxjahg}; Karl Stratos {Karl Stratos Dblpahxbbcjd}
+Does Commonsense help in detecting Sarcasm? | Somnath Basu Roy Chowdhury {Somnath Basu Roy Chowdhury Dblpbjaxhfdf}; Snigdha Chaturvedi {Snigdha Chaturvedi Dblphhxihaa}
+BERT Cannot Align Characters | Antonis Maronikolakis {Antonis Maronikolakis Dblpcgdxjiec}; Philipp Dufter {Philipp Dufter Dblpcbdxiaha}; Hinrich Schütze {Hinrich Schütze Dblpsxhinrichschutze}
+Two Heads are Better than One? Verification of Ensemble Effect in Neural Machine Translation | Chanjun Park {Chanjun Park Dblpcgixbdhj}; Sungjin Park; Seolhwa Lee {Seolhwa Lee Dblpbjaxfeje}; Taesun Whang {Taesun Whang Dblpcedxhaah}; Heuiseok Lim {Heuiseok Lim Dblpbchxeiib}
+Finetuning Pretrained Transformers into Variational Autoencoders | Seongmin Park {Seongmin Park Dblpjhxehfhye}; Jihwa Lee {Jihwa Lee Dblpbgcxhhff}
+Are BERTs Sensitive to Native Interference in L2 Production? | Zixin Tang {Zixin Tang Dblpcegxbceh}; Prasenjit Mitra {Prasenjit Mitra Dblpbjxddai}; David Reitter {David Reitter Dblpgixbibe}
+Zero-Shot Cross-Lingual Transfer is a Hard Baseline to Beat in German Fine-Grained Entity Typing | Sabine Weber {Sabine Weber Dblpbhgxaifg}; Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+Comparing Euclidean and Hyperbolic Embeddings on the WordNet Nouns Hypernymy Graph | Sameer Bansal {Sameer Bansal Dblpbigxiagj}; Adrian Benton {Adrian Benton Dblpcbxjahg}
+When does Further Pre-training MLM Help? An Empirical Study on Task-Oriented Dialog Pre-training | Qi Zhu; Yuxian Gu {Yuxian Gu Dblpceixcdbd}; Lingxiao Luo {Lingxiao Luo Dblpchixiaac}; Bing Li; Cheng Li; Wei Peng; Minlie Huang {Minlie Huang Dblpehxgggi}; Xiaoyan Zhu {Xiaoyan Zhu Dblpfaxbcccyb}
+Recurrent Attention for the Transformer | Jan Rosendahl {Jan Rosendahl Dblpcafxjadi}; Christian Herold {Christian Herold Dblpfixifif}; Frithjof Petrick {Frithjof Petrick Dblpdcbxafhc}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+On the Difficulty of Segmenting Words with Attention | Ramon Sanabria {Ramon Sanabria Dblpbjaxhcca}; Hao Tang {Hao Tang Dblpahxfhfbyc}; Sharon Goldwater {Sharon Goldwater Dblphfxfhjj}
+The Highs and Lows of Simple Lexical Domain Adaptation Approaches for Neural Machine Translation | Nikolay Bogoychev {Nikolay Bogoychev Dblpbiexdhff}; Pinzhen Chen {Pinzhen Chen Dblpcgixbccf}
+Backtranslation in Neural Morphological Inflection | Ling Liu {Ling Liu Dblpbibxcgbc}; Mans Hulden {Mans Hulden Dblpgjxbgcf}
+Learning Data Augmentation Schedules for Natural Language Processing | Daphné Chopard {Daphné Chopard Dblpcejxfhda}; Matthias S. Treder {Matthias S. Treder Dblpfjxihea}; Irena Spasić {Irena Spasić Dblpfixchde}
+An Investigation into the Contribution of Locally Aggregated Descriptors to Figurative Language Identification | Sina Mahdipour Saravani {Sina Mahdipour Saravani Dblpdajxefbh}; Ritwik Banerjee {Ritwik Banerjee Dblpbbhxeabc}; Indrakshi Ray {Indrakshi Ray Dblprxindrakshiray}
+Blindness to Modality Helps Entailment Graph Mining | Liane Guillou {Liane Guillou Dblphjxbbecf}; Sander Bijl de Vroe {Sander Bijl de Vroe Dblpcdjxechg}; Mark Johnson {Mark Johnson Dblphfxggdcyb}; Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+Investigating the Effect of Natural Language Explanations on Out-of-Distribution Generalization in Few-shot NLI | Yangqiaoyu Zhou {Yangqiaoyu Zhou Dblpdaexdcfa}; Chenhao Tan {Chenhao Tan Dblpjfxidbe}
+Generalization in NLI: Ways (Not) To Go Beyond Simple Heuristics | Prajjwal Bhargava {Prajjwal Bhargava Dblpccfxfebf}; Aleksandr Drozd {Aleksandr Drozd Dblpagxbajfh}; Anna Rogers {Anna Rogers Dblpcadxjegc}
+Challenging the Semi-Supervised VAE Framework for Text Classification | Ghazi Felhi {Ghazi Felhi Dblpcefxdebd}; Joseph Le Roux {Joseph Le Roux Dblpcfxfjjd}; Djamé Seddah {Djamé Seddah Dblpbjxbegh}
+Active Learning for Argument Strength Estimation | Nataliia Kees {Nataliia Kees Dblpdacxdfib}; Michael Fromm {Michael Fromm Dblpbexdiddyb}; Evgeniy Faerman {Evgeniy Faerman Dblpcaexceca}; Thomas Seidl {Thomas Seidl Dblpsxthomasseidlb}
+@session Talks and panels |
+@invited Invited talk | Noah Smith {Noah Smith Dblpjaxfcae}
+@invited Invited talk | Rachael Tatman {Rachael Tatman Dblpbicxagdj}
+@invited Invited talk | Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+@invited Invited talk | Zachary Lipton {Zachary Lipton Dblpbecxcidj}
+@session Organizers |
+@talk Organizing committee | João Sedoc {João Sedoc Dblpbhfxbbhc} [organizer]; Anna Rogers {Anna Rogers Dblpcadxjegc} [organizer]; Anna Rumshisky {Anna Rumshisky Dblpgdxihd} [organizer]; Shabnam Tafreshi {Shabnam Tafreshi Dblpcbjxfdie} [organizer]

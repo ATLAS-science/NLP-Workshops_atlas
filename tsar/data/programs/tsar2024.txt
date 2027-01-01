@@ -1,0 +1,21 @@
+# TSAR 2024, held with EMNLP 2024
+# source: https://aclanthology.org/volumes/2024.tsar-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+MultiLS: An End-to-End Lexical Simplification Framework | Kai North {Kai North Dblpcjdxhbjc}; Tharindu Ranasinghe {Tharindu Ranasinghe Dblpcecxehff}; Matthew Shardlow {Matthew Shardlow Dblpbdgxigii}; Marcos Zampieri {Marcos Zampieri Dblpehxhjid}
+OtoBERT: Identifying Suffixed Verbal Forms in Modern Hebrew Literature | Avi Shmidman {Avi Shmidman Dblpbhgxffeb}; Shaltiel Shmidman {Shaltiel Shmidman Dblpcgexfeei}
+CompLex-ZH: A New Dataset for Lexical Complexity Prediction in Mandarin and Cantonese | Le Qiu {Le Qiu Dblpccbxfiaf}; Shanyue Guo; Tak-Sum Wong {Tak-Sum Wong Dblpbchxaagg}; Emmanuele Chersoni {Emmanuele Chersoni Dblpbidxggba}; John Lee; Chu-Ren Huang {Chu-Ren Huang Dblpejxbgbj}
+Images Speak Volumes: User-Centric Assessment of Image Generation for Accessible Communication | Miriam Anschütz {Miriam Anschütz Dblpdafxadje}; Tringa Sylaj {Tringa Sylaj Dblpdijxigid}; Georg Groh {Georg Groh Dblpajxfddf}
+Cochrane-auto: An Aligned Dataset for the Simplification of Biomedical Abstracts | Jan Bakker {Jan Bakker Dblpjcxbahjb}; Jaap Kamps {Jaap Kamps Dblphaxhhj}
+Considering Human Interaction and Variability in Automatic Text Simplification | Jenia Kim {Jenia Kim Dblpddaxgaac}; Stefan Leijnen {Stefan Leijnen Dblpejxhfaj}; Lisa Beinborn {Lisa Beinborn Dblpbfexicbg}
+Society of Medical Simplifiers | Chen Lyu {Chen Lyu Dblpbdcxhihfyd}; Gabriele Pergola {Gabriele Pergola Dblpbiaxdhah}
+Difficult for Whom? A Study of Japanese Lexical Complexity | Adam Nohejl {Adam Nohejl Dblpdfaxfaei}; Akio Hayakawa {Akio Hayakawa Dblpchhxfaee}; Yusuke Ide {Yusuke Ide Dblpehxhiad}; Taro Watanabe {Taro Watanabe Dblpfaxeheb}
+Lexical Complexity Prediction and Lexical Simplification for Catalan and Spanish: Resource Creation, Quality Assessment, and Ethical Considerations | Horacio Saggion {Horacio Saggion Dblpdgxcgii}; Stefan Bott {Stefan Bott Dblpbbgxahgd}; Sandra Szasz {Sandra Szasz Dblpgixibfd}; Nelson Pérez {Nelson Pérez Dblpdedxcbga}; Saúl Calderón; Martín Solís {Martín Solís Dblpdbhxaghg}
+SciGisPy: a Novel Metric for Biomedical Text Simplification via Gist Inference Score | Chen Lyu {Chen Lyu Dblpbdcxhihfyd}; Gabriele Pergola {Gabriele Pergola Dblpbiaxdhah}
+EASSE-DE & EASSE-multi: Easier Automatic Sentence Simplification Evaluation for German & Multiple Languages | Regina Stodden {Regina Stodden Dblpccaxcdjh}
+Evaluating the Simplification of Brazilian Legal Rulings in LLMs Using Readability Scores as a Target | Antonio Flavio Paula; Celso Camilo-Junior
+Measuring and Modifying the Readability of English Texts with GPT-4 | Sean Trott {Sean Trott Dblpbhjxchcj}; Pamela Rivière {Pamela Rivière Dblpdhcxdaje}
+@session Talks and panels |
+@invited Artificial Intelligence and Plain Language | Iria da Cunha {Iria da Cunha Dblpicxgaib}
+@invited Easy-to-Understand Writing with AI Assistance | Walburga Fröhlich
+@session Organizers |
+@talk Organizing committee | Matthew Shardlow {Matthew Shardlow Dblpbdgxigii} [organizer]; Horacio Saggion {Horacio Saggion Dblpdgxcgii} [organizer]; Fernando Alva-Manchego {Fernando Alva-Manchego Dblpbihxddbj} [organizer]; Marcos Zampieri {Marcos Zampieri Dblpehxhjid} [organizer]; Kai North {Kai North Dblpcjdxhbjc} [organizer]; Sanja Štajner {Sanja Štajner Dblpcbxbaeij} [organizer]; Regina Stodden {Regina Stodden Dblpccaxcdjh} [organizer]

@@ -17,31 +17,130 @@ edition,year,kind,title,people,session,track,programme
 1,2021,paper,A Grounded Well-being Conversational Agent with Multiple Interaction Modes: Preliminary Results,Xinxin Yan; Ndapa Nakashole,,,nlp4pi2021.txt
 1,2021,session,Organizers,,,,nlp4pi2021.txt
 1,2021,talk,Organizing committee,Anjalie Field (organizer); Shrimai Prabhumoye (organizer); Maarten Sap (organizer); Zhijing Jin (organizer); Jieyu Zhao (organizer); Chris Brockett (organizer),Organizers,,nlp4pi2021.txt
-2,2025,paper,Tracking Green Industrial Policies with LLMs: A Demonstration,Yucheng Lu,,,nlp4pi2025.txt
-2,2025,paper,Guardians of Trust: Risks and Opportunities for LLMs in Mental Health,Miguel Baidal; Erik Derner; Nuria Oliver,,,nlp4pi2025.txt
-2,2025,paper,Health Sentinel: An AI Pipeline For Real-time Disease Outbreak Detection,Devesh Pant; Rishi Raj Grandhe; Jatin Agrawal; Jushaan Singh Kalra; Sudhir Kumar; Saransh Khanna; Vipin Samaria; Mukul Paul; Dr. Satish V Khalikar; Vipin Garg; Dr. Himanshu Chauhan; Dr. Pranay Verma; Akhil Vssg; Neha Khandelwal; Soma S Dhavala; Minesh Mathew,,,nlp4pi2025.txt
-2,2025,paper,CliME: Evaluating Multimodal Climate Discourse on Social Media and the Climate Alignment Quotient (CAQ),Abhilekh Borah; Hasnat Md Abdullah; Kangda Wei; Ruihong Huang,,,nlp4pi2025.txt
-2,2025,paper,"Does “Reasoning” with Large Language Models Improve Recognizing, Generating and Reframing Unhelpful Thoughts?",Yilin Qi; Dong Won Lee; Cynthia Breazeal; Hae Won Park,,,nlp4pi2025.txt
-2,2025,paper,"Take Shelter, Zanmi: Digitally Alerting Cyclone Victims in Their Languages",Nathaniel Romney Robinson,,,nlp4pi2025.txt
-2,2025,paper,Adaptive Linguistic Prompting (ALP) Enhances Phishing Webpage Detection in Multimodal Large Language Models,Atharva Bhargude; Ishan Gonehal; Dave Yoon; Sean O Brien; Kaustubh Vinnakota; Chandler Haney; Aaron Sandoval; Kevin Zhu,,,nlp4pi2025.txt
-2,2025,paper,Bridging Perceptual Gaps in Food NLP: A Structured Approach Using Sensory Anchors,Kana Maruyama; Angel Hsing-Chi Hwang; Tarek R. Besold,,,nlp4pi2025.txt
-2,2025,paper,Long-Term Development of Attitudes towards Schizophrenia and Depression in Scientific Abstracts,Ivan Nenchev; Tatjana Scheffler; Lisa Raithel; Elif Kara; Benjamin Wilck; Maren Rabe; Philip Stötzner; Christiane Montag,,,nlp4pi2025.txt
-2,2025,paper,Dataset of News Articles with Provenance Metadata for Media Relevance Assessment,Tomas Peterka; Matyas Bohacek,,,nlp4pi2025.txt
-2,2025,paper,Insights into Climate Change Narratives: Emotional Alignment and Engagement Analysis on TikTok,Ge Gao; Zhengyang Shan; James Crissman; Ekaterina Novozhilova; YuCheng Huang; Arti Ramanathan; Margrit Betke; Derry Wijaya,,,nlp4pi2025.txt
-2,2025,paper,What Counts Underlying LLMs’ Moral Dilemma Judgments?,Wenya Wu; Weihong Deng,,,nlp4pi2025.txt
-2,2025,paper,Unsupervised Sustainability Report Labeling based on the integration of the GRI and SDG standards,Seyed Alireza Mousavian Anaraki; Danilo Croce; Roberto Basili,,,nlp4pi2025.txt
-2,2025,paper,AfD-CCC: Analyzing the Climate Change Discourse of a German Right-wing Political Party,Manfred Stede; Ronja Memminger,,,nlp4pi2025.txt
-2,2025,paper,Multilingual Large Language Models Leak Human Stereotypes across Language Boundaries,Yang Trista Cao; Anna Sotnikova; Jieyu Zhao; Linda X. Zou; Rachel Rudinger; Hal Daumé III,,,nlp4pi2025.txt
-2,2025,paper,Operationalizing AI for Good: Spotlight on Deployment and Integration of AI Models in Humanitarian Work,Anton Abilov; Ke Zhang; Hemank Lamba; Elizabeth M. Olson; Joel Tetreault; Alex Jaimes,,,nlp4pi2025.txt
-2,2025,paper,Voices of Her: Analyzing Gender Differences in the AI Publication World,Yiwen Ding; Jiarui Liu; Zhiheng Lyu; Kun Zhang; Bernhard Schölkopf; Zhijing Jin; Rada Mihalcea,,,nlp4pi2025.txt
-2,2025,paper,Hybrid Annotation for Propaganda Detection: Integrating LLM Pre-Annotations with Human Intelligence,Ariana Sahitaj; Premtim Sahitaj; Veronika Solopova; Jiaao Li; Sebastian Möller; Vera Schmitt,,,nlp4pi2025.txt
-2,2025,paper,Multi-Task Learning approach to identify sentences with impact and affected location in a disaster news report,Sumanta Banerjee; Shyamapada Mukherjee; Sivaji Bandyopadhyay,,,nlp4pi2025.txt
-2,2025,paper,WeQA: A Benchmark for Retrieval Augmented Generation in Wind Energy Domain,Rounak Meyur; Hung Phan; Sridevi Wagle; Jan Strube; Mahantesh Halappanavar; Sameera Horawalavithana; Anurag Acharya; Sai Munikoti,,,nlp4pi2025.txt
-2,2025,paper,Participatory Design for Positive Impact: Behind the Scenes of Three NLP Projects,Marianne Wilson; David M. Howcroft; Ioannis Konstas; Dimitra Gkatzia; Gavin Abercrombie,,,nlp4pi2025.txt
-2,2025,paper,Mitigating Gender Bias in Job Ranking Systems Using Job Advertisement Neutrality,Deepak Kumar; Shahed Masoudian; Alessandro B. Melchiorre; Markus Schedl,,,nlp4pi2025.txt
-2,2025,paper,STAR: Strategy-Aware Refinement Module in Multitask Learning for Emotional Support Conversations,Suhyun Lee; Changheon Han; Woohwan Jung; Minsam Ko,,,nlp4pi2025.txt
-2,2025,paper,AI Tools Can Generate Misculture Visuals! Detecting Prompts Generating Misculture Visuals For Prevention,Venkatesh Velugubantla; Raj Sonani; Msvpj Sathvik,,,nlp4pi2025.txt
-2,2025,paper,Cross-cultural Sentiment Analysis of Social Media Responses to a Sudden Crisis Event,Zheng Hui; Zihang Xu; John Kender,,,nlp4pi2025.txt
-2,2025,paper,Tapping into Social Media in Crisis: A Survey,William D. Lewis; Haotian Zhu; Keaton Strawn; Fei Xia,,,nlp4pi2025.txt
-2,2025,session,Organizers,,,,nlp4pi2025.txt
-2,2025,talk,Organizing committee,Katherine Atwell (organizer); Laura Biester (organizer); Angana Borah (organizer); Daryna Dementieva (organizer); Oana Ignat (organizer); Neema Kotonya (organizer); Ziyi Liu (organizer); Ruyuan Wan (organizer); Steven Wilson (organizer); Jieyu Zhao (organizer),Organizers,,nlp4pi2025.txt
+2,2022,paper,A unified framework for cross-domain and cross-task learning of mental health conditions,Huikai Chua; Andrew Caines; Helen Yannakoudakis,,,nlp4pi2022.txt
+2,2022,paper,Critical Perspectives: A Benchmark Revealing Pitfalls in PerspectiveAPI,Lucas Rosenblatt; Lorena Piedras; Julia Wilkins,,,nlp4pi2022.txt
+2,2022,paper,Securely Capturing People’s Interactions with Voice Assistants at Home: A Bespoke Tool for Ethical Data Collection,Angus Addlesee,,,nlp4pi2022.txt
+2,2022,paper,Leveraging World Knowledge in Implicit Hate Speech Detection,Jessica Lin,,,nlp4pi2022.txt
+2,2022,paper,A Dataset of Sustainable Diet Arguments on Twitter,Marcus Hansen; Daniel Hershcovich,,,nlp4pi2022.txt
+2,2022,paper,Impacts of Low Socio-economic Status on Educational Outcomes: A Narrative Based Analysis,Motti Kelbessa; Ilyas Jamil; Labiba Jahan,,,nlp4pi2022.txt
+2,2022,paper,Enhancing Crisis-Related Tweet Classification with Entity-Masked Language Modeling and Multi-Task Learning,Philipp Seeberger; Korbinian Riedhammer,,,nlp4pi2022.txt
+2,2022,paper,Misinformation Detection in the Wild: News Source Classification as a Proxy for Non-article Texts,Matyas Bohacek,,,nlp4pi2022.txt
+2,2022,paper,Modelling Persuasion through Misuse of Rhetorical Appeals,Amalie Pauli; Leon Derczynski; Ira Assent,,,nlp4pi2022.txt
+2,2022,paper,Breaking through Inequality of Information Acquisition among Social Classes: A Modest Effort on Measuring “Fun”,Chenghao Xiao; Baicheng Sun; Jindi Wang; Mingyue Liu; Jiayi Feng,,,nlp4pi2022.txt
+2,2022,paper,Using NLP to Support English Teaching in Rural Schools,Luis Chiruzzo; Laura Musto; Santiago Gongora; Brian Carpenter; Juan Filevich; Aiala Rosa,,,nlp4pi2022.txt
+2,2022,paper,“Am I Answering My Job Interview Questions Right?”: A NLP Approach to Predict Degree of Explanation in Job Interview Responses,Raghu Verrap; Ehsanul Nirjhar; Ani Nenkova; Theodora Chaspari,,,nlp4pi2022.txt
+2,2022,paper,Identifying Condescending Language: A Tale of Two Distinct Phenomena?,Carla Perez Almendros; Steven Schockaert,,,nlp4pi2022.txt
+2,2022,paper,BELA: Bot for English Language Acquisition,Muskan Mahajan,,,nlp4pi2022.txt
+2,2022,paper,Applicability of Pretrained Language Models: Automatic Screening for Children’s Language Development Level,Byoung-doo Oh; Yoon-koung Lee; Yu-seop Kim,,,nlp4pi2022.txt
+2,2022,paper,Transformers-Based Approach for a Sustainability Term-Based Sentiment Analysis (STBSA),Blaise Sandwidi; Suneer Pallitharammal Mukkolakal,,,nlp4pi2022.txt
+2,2022,paper,Hate-CLIPper: Multimodal Hateful Meme Classification based on Cross-modal Interaction of CLIP Features,Gokul Karthik Kumar; Karthik Nandakumar,,,nlp4pi2022.txt
+2,2022,session,Talks and panels,,,,nlp4pi2022.txt
+2,2022,invited,Fighting the Global Social Media Infodemic: from Fake News to Harmful Content,Preslav Nakov,Talks and panels,,nlp4pi2022.txt
+2,2022,invited,The Role of Social Networks in Economic Mobility,Mike Bailey,Talks and panels,,nlp4pi2022.txt
+2,2022,invited,AI for social impact: Results from deployments for public health and conservation,Milind Tambe,Talks and panels,,nlp4pi2022.txt
+2,2022,invited,Recentering NLP Around ALL People,Rada Mihalcea,Talks and panels,,nlp4pi2022.txt
+2,2022,invited,What’s the deal with AI safety?,Sam Bowman,Talks and panels,,nlp4pi2022.txt
+2,2022,session,Organizers,,,,nlp4pi2022.txt
+2,2022,talk,Organizing committee,Laura Biester (organizer); Dorottya Demszky (organizer); Zhijing Jin (organizer); Mrinmaya Sachan (organizer); Joel Tetreault (organizer); Steven R Wilson (organizer); Lu Xiao (organizer); Jieyu Zhao (organizer),Organizers,,nlp4pi2022.txt
+3,2024,paper,What is the social benefit of hate speech detection research? A Systematic Review,Sidney Gig-Jan Wong,,,nlp4pi2024.txt
+3,2024,paper,Multilingual Fact-Checking using LLMs,Aryan Singhal; Thomas Law; Coby Kassner; Ayushman Gupta; Evan Duan; Aviral Damle; Ryan Luo Li,,,nlp4pi2024.txt
+3,2024,paper,Transferring Fairness using Multi-Task Learning with Limited Demographic Information,Carlos Alejandro Aguirre; Mark Dredze,,,nlp4pi2024.txt
+3,2024,paper,Selecting Shots for Demographic Fairness in Few-Shot Learning with Large Language Models,Carlos Alejandro Aguirre; Kuleen Sasse; Isabel Cachola; Mark Dredze,,,nlp4pi2024.txt
+3,2024,paper,Covert Bias: The Severity of Social Views’ Unalignment in Language Models Towards Implicit and Explicit Opinion,Abeer Aldayel; Areej Alokaili; Rehab Alahmadi,,,nlp4pi2024.txt
+3,2024,paper,"PG-Story: Taxonomy, Dataset, and Evaluation for Ensuring Child-Safe Content for Story Generation",Alicia Y. Tsai; Shereen Oraby; Anjali Narayan-Chen; Alessandra Cervone; Spandana Gella; Apurv Verma; Tagyoung Chung; Jing Huang; Nanyun Peng,,,nlp4pi2024.txt
+3,2024,paper,Towards Explainable Multi-Label Text Classification: A Multi-Task Rationalisation Framework for Identifying Indicators of Forced Labour,Erick Mendez Guzman; Viktor Schlegel; Riza Batista-Navarro,,,nlp4pi2024.txt
+3,2024,paper,"All Models are Wrong, But Some are Deadly: Inconsistencies in Emotion Detection in Suicide-related Tweets",Annika Marie Schoene; Resmi Ramachandranpillai; Tomo Lazovich; Ricardo A. Baeza-Yates,,,nlp4pi2024.txt
+3,2024,paper,Efficient Aspect-Based Summarization of Climate Change Reports with Small Language Models,Iacopo Ghinassi; Leonardo Catalano; Tommaso Colella,,,nlp4pi2024.txt
+3,2024,paper,An NLP Case Study on Predicting the Before and After of the Ukraine–Russia and Hamas–Israel Conflicts,Jordan Miner; John E. Ortega,,,nlp4pi2024.txt
+3,2024,paper,Exploring the Jungle of Bias: Political Bias Attribution in Language Models via Dependency Analysis,David F. Jenny; Yann Billeter; Bernhard Schölkopf; Zhijing Jin,,,nlp4pi2024.txt
+3,2024,paper,AgriLLM:Harnessing Transformers for Framer Queries,Krish Didwania; Pratinav Seth; Aditya Kasliwal; Amit Agarwal,,,nlp4pi2024.txt
+3,2024,paper,SciTechBaitRO: ClickBait Detection for Romanian Science and Technology News,Raluca-Andreea Gînga; Ana Sabina Uban,,,nlp4pi2024.txt
+3,2024,paper,Investigating Ableism in LLMs through Multi-turn Conversation,Guojun Wu; Sarah Ebling,,,nlp4pi2024.txt
+3,2024,paper,Eliciting Uncertainty in Chain-of-Thought to Mitigate Bias against Forecasting Harmful User Behaviors,Anthony Sicilia; Malihe Alikhani,,,nlp4pi2024.txt
+3,2024,paper,Inferring Mental Burnout Discourse Across Reddit Communities,Nazanin Sabri; Anh C. Pham; Ishita Kakkar; Mai ElSherief,,,nlp4pi2024.txt
+3,2024,paper,Decoding Ableism in Large Language Models: An Intersectional Approach,Rong Li; Ashwini Kamaraj; Jing Ma; Sarah Ebling,,,nlp4pi2024.txt
+3,2024,paper,Explainable Identification of Hate Speech towards Islam using Graph Neural Networks,Azmine Toushik Wasi,,,nlp4pi2024.txt
+3,2024,paper,From Text to Maps: LLM-Driven Extraction and Geotagging of Epidemiological Data,Karlyn K. Harrod; Prabin Bhandari; Antonios Anastasopoulos,,,nlp4pi2024.txt
+3,2024,paper,"Crafting Tomorrow’s Headlines: Neural News Generation and Detection in English, Turkish, Hungarian, and Persian",Cem Üyük; Danica Rovó; Shaghayeghkolli Shaghayeghkolli; Rabia Varol; Georg Groh; Daryna Dementieva,,,nlp4pi2024.txt
+3,2024,paper,Reference-Based Metrics Are Biased Against Blind and Low-Vision Users’ Image Description Preferences,Rhea Kapur; Elisa Kreiss,,,nlp4pi2024.txt
+3,2024,paper,MultiClimate: Multimodal Stance Detection on Climate Change Videos,Jiawen Wang; Longfei Zuo; Siyao Peng; Barbara Plank,,,nlp4pi2024.txt
+3,2024,paper,AAVENUE: Detecting LLM Biases on NLU Tasks in AAVE via a Novel Benchmark,Abhay Gupta; Ece Yurtseven; Philip Meng; Kevin Zhu,,,nlp4pi2024.txt
+3,2024,paper,DiversityMedQA: A Benchmark for Assessing Demographic Biases in Medical Diagnosis using Large Language Models,Rajat Rawat; Hudson McBride; Rajarshi Ghosh; Dhiyaan Nirmal; Jong Moon; Dhruv Alamuri; Sean O'Brien; Kevin Zhu,,,nlp4pi2024.txt
+3,2024,paper,Improving Industrial Safety by Auto-Generating Case-specific Preventive Recommendations,Sangameshwar Patil; Sumit Koundanya; Shubham Kumbhar; Alok Kumar,,,nlp4pi2024.txt
+3,2024,session,Organizers,,,,nlp4pi2024.txt
+3,2024,talk,Organizing committee,Daryna Dementieva (organizer); Oana Ignat (organizer); Zhijing Jin (organizer); Rada Mihalcea (organizer); Giorgio Piatti (organizer); Joel Tetreault (organizer); Steven R Wilson (organizer); Jieyu Zhao (organizer),Organizers,,nlp4pi2024.txt
+4,2025,paper,Tracking Green Industrial Policies with LLMs: A Demonstration,Yucheng Lu,,,nlp4pi2025.txt
+4,2025,paper,Guardians of Trust: Risks and Opportunities for LLMs in Mental Health,Miguel Baidal; Erik Derner; Nuria Oliver,,,nlp4pi2025.txt
+4,2025,paper,Health Sentinel: An AI Pipeline For Real-time Disease Outbreak Detection,Devesh Pant; Rishi Raj Grandhe; Jatin Agrawal; Jushaan Singh Kalra; Sudhir Kumar; Saransh Khanna; Vipin Samaria; Mukul Paul; Dr. Satish V Khalikar; Vipin Garg; Dr. Himanshu Chauhan; Dr. Pranay Verma; Akhil Vssg; Neha Khandelwal; Soma S Dhavala; Minesh Mathew,,,nlp4pi2025.txt
+4,2025,paper,CliME: Evaluating Multimodal Climate Discourse on Social Media and the Climate Alignment Quotient (CAQ),Abhilekh Borah; Hasnat Md Abdullah; Kangda Wei; Ruihong Huang,,,nlp4pi2025.txt
+4,2025,paper,"Does “Reasoning” with Large Language Models Improve Recognizing, Generating and Reframing Unhelpful Thoughts?",Yilin Qi; Dong Won Lee; Cynthia Breazeal; Hae Won Park,,,nlp4pi2025.txt
+4,2025,paper,"Take Shelter, Zanmi: Digitally Alerting Cyclone Victims in Their Languages",Nathaniel Romney Robinson,,,nlp4pi2025.txt
+4,2025,paper,Adaptive Linguistic Prompting (ALP) Enhances Phishing Webpage Detection in Multimodal Large Language Models,Atharva Bhargude; Ishan Gonehal; Dave Yoon; Sean O Brien; Kaustubh Vinnakota; Chandler Haney; Aaron Sandoval; Kevin Zhu,,,nlp4pi2025.txt
+4,2025,paper,Bridging Perceptual Gaps in Food NLP: A Structured Approach Using Sensory Anchors,Kana Maruyama; Angel Hsing-Chi Hwang; Tarek R. Besold,,,nlp4pi2025.txt
+4,2025,paper,Long-Term Development of Attitudes towards Schizophrenia and Depression in Scientific Abstracts,Ivan Nenchev; Tatjana Scheffler; Lisa Raithel; Elif Kara; Benjamin Wilck; Maren Rabe; Philip Stötzner; Christiane Montag,,,nlp4pi2025.txt
+4,2025,paper,Dataset of News Articles with Provenance Metadata for Media Relevance Assessment,Tomas Peterka; Matyas Bohacek,,,nlp4pi2025.txt
+4,2025,paper,Insights into Climate Change Narratives: Emotional Alignment and Engagement Analysis on TikTok,Ge Gao; Zhengyang Shan; James Crissman; Ekaterina Novozhilova; YuCheng Huang; Arti Ramanathan; Margrit Betke; Derry Wijaya,,,nlp4pi2025.txt
+4,2025,paper,What Counts Underlying LLMs’ Moral Dilemma Judgments?,Wenya Wu; Weihong Deng,,,nlp4pi2025.txt
+4,2025,paper,Unsupervised Sustainability Report Labeling based on the integration of the GRI and SDG standards,Seyed Alireza Mousavian Anaraki; Danilo Croce; Roberto Basili,,,nlp4pi2025.txt
+4,2025,paper,AfD-CCC: Analyzing the Climate Change Discourse of a German Right-wing Political Party,Manfred Stede; Ronja Memminger,,,nlp4pi2025.txt
+4,2025,paper,Multilingual Large Language Models Leak Human Stereotypes across Language Boundaries,Yang Trista Cao; Anna Sotnikova; Jieyu Zhao; Linda X. Zou; Rachel Rudinger; Hal Daumé III,,,nlp4pi2025.txt
+4,2025,paper,Operationalizing AI for Good: Spotlight on Deployment and Integration of AI Models in Humanitarian Work,Anton Abilov; Ke Zhang; Hemank Lamba; Elizabeth M. Olson; Joel Tetreault; Alex Jaimes,,,nlp4pi2025.txt
+4,2025,paper,Voices of Her: Analyzing Gender Differences in the AI Publication World,Yiwen Ding; Jiarui Liu; Zhiheng Lyu; Kun Zhang; Bernhard Schölkopf; Zhijing Jin; Rada Mihalcea,,,nlp4pi2025.txt
+4,2025,paper,Hybrid Annotation for Propaganda Detection: Integrating LLM Pre-Annotations with Human Intelligence,Ariana Sahitaj; Premtim Sahitaj; Veronika Solopova; Jiaao Li; Sebastian Möller; Vera Schmitt,,,nlp4pi2025.txt
+4,2025,paper,Multi-Task Learning approach to identify sentences with impact and affected location in a disaster news report,Sumanta Banerjee; Shyamapada Mukherjee; Sivaji Bandyopadhyay,,,nlp4pi2025.txt
+4,2025,paper,WeQA: A Benchmark for Retrieval Augmented Generation in Wind Energy Domain,Rounak Meyur; Hung Phan; Sridevi Wagle; Jan Strube; Mahantesh Halappanavar; Sameera Horawalavithana; Anurag Acharya; Sai Munikoti,,,nlp4pi2025.txt
+4,2025,paper,Participatory Design for Positive Impact: Behind the Scenes of Three NLP Projects,Marianne Wilson; David M. Howcroft; Ioannis Konstas; Dimitra Gkatzia; Gavin Abercrombie,,,nlp4pi2025.txt
+4,2025,paper,Mitigating Gender Bias in Job Ranking Systems Using Job Advertisement Neutrality,Deepak Kumar; Shahed Masoudian; Alessandro B. Melchiorre; Markus Schedl,,,nlp4pi2025.txt
+4,2025,paper,STAR: Strategy-Aware Refinement Module in Multitask Learning for Emotional Support Conversations,Suhyun Lee; Changheon Han; Woohwan Jung; Minsam Ko,,,nlp4pi2025.txt
+4,2025,paper,AI Tools Can Generate Misculture Visuals! Detecting Prompts Generating Misculture Visuals For Prevention,Venkatesh Velugubantla; Raj Sonani; Msvpj Sathvik,,,nlp4pi2025.txt
+4,2025,paper,Cross-cultural Sentiment Analysis of Social Media Responses to a Sudden Crisis Event,Zheng Hui; Zihang Xu; John Kender,,,nlp4pi2025.txt
+4,2025,paper,Tapping into Social Media in Crisis: A Survey,William D. Lewis; Haotian Zhu; Keaton Strawn; Fei Xia,,,nlp4pi2025.txt
+4,2025,session,Organizers,,,,nlp4pi2025.txt
+4,2025,talk,Organizing committee,Katherine Atwell (organizer); Laura Biester (organizer); Angana Borah (organizer); Daryna Dementieva (organizer); Oana Ignat (organizer); Neema Kotonya (organizer); Ziyi Liu (organizer); Ruyuan Wan (organizer); Steven Wilson (organizer); Jieyu Zhao (organizer),Organizers,,nlp4pi2025.txt
+5,2026,paper,"A Quantitative Gap Audit of LLM-era NLP for Education: Validity, Deployment, and Multilingual Equity",Farzana Zahid; Md. Rakibul Islam; Mayesha Kader; Israt Jahan Anika,,,nlp4pi2026.txt
+5,2026,paper,"A Safety-Engineered Consumer Mental-Health Assistant: A Deployment Case Report on Retrieval-First Grounding, Release Gates, and the Non-Clinical Boundary",Robert Sneiderman,,,nlp4pi2026.txt
+5,2026,paper,Accessible Translation from Standard Arabic to Moroccan Sign Language: A Rule-Based System for Low-Resource Sign Languages,Abdelhadi Soudi; Kristof Van Laerhoven; Mohammed Hannani,,,nlp4pi2026.txt
+5,2026,paper,Agentic LLM for Information Access among Refugees: A Field Report from a Resource-Constrained Organization,Nari Yoo; Youngah Kim,,,nlp4pi2026.txt
+5,2026,paper,Aligned for Whom? A Brazilian Research Agenda for Culturally Grounded AI Safety Evaluation,Livy Real; Roberta Viola,,,nlp4pi2026.txt
+5,2026,paper,An Edge AI-Based Offline System for Educational Technology in Resource-Constrained Regions,Irin Jose; Nickolas Kenyeres; Kailey Cozart-Quesada,,,nlp4pi2026.txt
+5,2026,paper,Before You Trust the Count: Auditing Multilingual Sustainable Development Goal News,Sergey Volkov,,,nlp4pi2026.txt
+5,2026,paper,Beyond Helpfulness: A Teaching-over-Solving Diagnostic for Measuring Educational Impact in LLM Tutors,Junyi Yao; Zihao Zheng; Baichuan Li,,,nlp4pi2026.txt
+5,2026,paper,Beyond the Flag: Clinical Framing Closes the Moderation Gap in Suicide Risk Measurement,Shreyas Krishnan; Gun Ahn; Jungjin Kim,,,nlp4pi2026.txt
+5,2026,paper,BodyCam-VQA: Enhanced Body-Worn Camera Video Captioning via Multimodal Reasoning and Probe Question Generation,Karish Gupta; Matthew Alex; Alex Li; Yang Wu; Yun-Wei Chu; Kashif Munir; Xiaotian Zhou; Zhengping Ji; Xiaozhong Liu,,,nlp4pi2026.txt
+5,2026,paper,Computational Preservation of Endangered Pamiri Languages through NLP: Insights from Bartangi and a Roadmap for Digital Inclusion,Warda Tariq,,,nlp4pi2026.txt
+5,2026,paper,Conjoint Auditing: A Framework for Measuring the Social Impact of LLM Deployment,Katrina M. Jones; Lennart Kasserra,,,nlp4pi2026.txt
+5,2026,paper,Correction Is Not Response: Reframing the Unverifiable Majority of Health Infodemic Discourse as Communicative Acts,Minsu Ko; Jongyoung Lee; Woonho Choi,,,nlp4pi2026.txt
+5,2026,paper,Detecting Coordinated Inauthentic Behavior on Social Media with Memory-Guided Causal Inference,Yi Han; Wen Ding; Xuanjing Chen; Zhiguo Tao,,,nlp4pi2026.txt
+5,2026,paper,Evaluating Bias in LLM-Synthetic Data across Majority and Minority Groups on General and Stigmatized Topics: The Case of Multicultural and Monocultural Adolescents in South Korea,Jiyun Beak; Myokyung Han; Lanu Kim,,,nlp4pi2026.txt
+5,2026,paper,Evaluating Therapist-in-the-Loop NLP in Comprehension Rehabilitation for Children with SEND,Martina Galletti; Caterina Marchesi; Eleonora Pasqua,,,nlp4pi2026.txt
+5,2026,paper,From Signals to Barriers: An LLM-Assisted Bow-Tie Framework for NGO Civic-Space Risk Monitoring,Noemí Orué-Guerrero; Bernat Coma-Puig,,,nlp4pi2026.txt
+5,2026,paper,Generating Curriculum Grounded Nepali Questions Based On Bloom’s Taxonomy,Prabigya Acharya,,,nlp4pi2026.txt
+5,2026,paper,"Grounded, Compute-Efficient LLM Policy Agents for Energy-Poverty Equity in Physically-Constrained Peer-to-Peer Energy Markets",Kunal Jadhav; Siddhesh More,,,nlp4pi2026.txt
+5,2026,paper,Hate Speech as a Conflict-Period Marker: Evidence from Arabic Telegram in Sudan,Tara Pai; Poli Nemkova,,,nlp4pi2026.txt
+5,2026,paper,How Persona and Message Type in Conversation Initiation Influence Learners’ Experience with Educational Chatbots,Jingchao Fang; Qingxiaoyang Zhu; Hao-Chuan Wang,,,nlp4pi2026.txt
+5,2026,paper,Human Values in Stories: Narrative-informed Directions for Value Discovery,Alexandra Barancová; Giovanni Sileno; Sennay Ghebreab,,,nlp4pi2026.txt
+5,2026,paper,LLM Mental Health Response Manipulation,Cristina Maria Popescu; Anamaria Hodivoianu; Ana Sabina Uban; Sergiu Nisioi,,,nlp4pi2026.txt
+5,2026,paper,MATCHA: LLM-Based Chart Summarization for Screen Reader Users,Lauren Claudia Kahn; Jaime Soto; Om Arya; Audrey Michal; Steven R Wilson,,,nlp4pi2026.txt
+5,2026,paper,Measuring Public Perceptions of the Social Impacts of Artificial Intelligence in YouTube Discourse,Aarav Gaur,,,nlp4pi2026.txt
+5,2026,paper,Measuring the Impact of LLM-Generated Scientific Summaries for Neurodivergent Readers,Abraham Ur Rahman; Skyler Koba; Audrey Michal; Steven R Wilson,,,nlp4pi2026.txt
+5,2026,paper,Meridian: A Bivariate Perplexity Architecture for Trustworthy and Equitable AI Text Detection,Pranil Raichura,,,nlp4pi2026.txt
+5,2026,paper,"NSIDDx: A Design Framework for Neuro-Symbolic, Practitioner-First Differential Diagnosis in Low-Resource Settings",Aarav Singh,,,nlp4pi2026.txt
+5,2026,paper,On the Neutrality of Model Confidence in German and English Gender-Bias Benchmarks,Shalaka Satheesh; Nika Jacob; Katharina Beckh,,,nlp4pi2026.txt
+5,2026,paper,Preference Optimization Improves Definition Generation: Semantic Change in EU Institutional Sustainable Finance Disclosures,Mariia Fedorova; Andrey Kutuzov; Gustavo Cadenas Delascio,,,nlp4pi2026.txt
+5,2026,paper,Reading Between the Signs: Predicting Future Suicidal Ideation from Adolescent Social Media Texts,Paul Blum; Enrico Liscio; Ruixuan Zhang; Caroline Figueroa; Pradeep K. Murukannaiah,,,nlp4pi2026.txt
+5,2026,paper,Right-Wing Rock or Just Rock? A Computational Linguistic Analysis of Frei.Wild,Carlotta Schneeberger; Kevin Tang,,,nlp4pi2026.txt
+5,2026,paper,Roleplaying with Structure: Synthetic Therapist-Client Conversation Generation from Questionnaires,Doan Nam Long Vu; Rui Tan; Svenja Jule Francke; Lena Moench; Daniel Woiwod; Florian Thomas-Odenthal; Sanna Stroth; Tilo Kircher; Christiane Hermann; Udo Dannlowski; Hamidreza Jamalabadi; Simone Balloccu; Shaoxiong Ji,,,nlp4pi2026.txt
+5,2026,paper,SEAL: SocioEconomic Alignment in LLMs,Elisa Bassignana; Lorena Calvo-Bartolomé; Esra Dönmez; Marlene Lutz; Arianna Muti; Vera Neplenbroek; Donya Rooein,,,nlp4pi2026.txt
+5,2026,paper,SOLIAS: A Reporting Standard for Social-Impact Claims in NLP,Srimonti Dutta; Akshata Kishore Moharir,,,nlp4pi2026.txt
+5,2026,paper,StageWell: A Process-Aligned Chinese Corpus for Positive-Psychology Support Dialogue,Yuxiong Wang; Ziwei Lin; Bo Wang; Yu Zhang; Shiguang Ni,,,nlp4pi2026.txt
+5,2026,paper,Temporal Epistemic Graph of Thought: Uncertainty over Latent Reasoning Structure for Selective Abstention in Clinical Prediction,Govind Arun; Sadhvik Bathini; Balu Bhasuran,,,nlp4pi2026.txt
+5,2026,paper,"The AI Therapist: ChatGPT Therapy Users at the Boundary of Human Therapy, Disillusionment, and AI Companionship on Reddit",Nari Yoo; Pengyu Chen,,,nlp4pi2026.txt
+5,2026,paper,Towards Automated Situation Awareness: A RAG-Based Framework for Peacebuilding Reports,Poli Nemkova; Suleyman Olcay Polat; Rafid Ishrak Jahan; Sagnik Ray Choudhury; Sun-Joo Lee; Shouryadipta Sarkar; Mark V. Albert,,,nlp4pi2026.txt
+5,2026,paper,UkrMeme: Multimodal Explainable Persuasion Detection in Ukrainian Memes,Nazar Andrushko; Vera Schmitt; Veronika Solopova,,,nlp4pi2026.txt
+5,2026,paper,Uncertainty Quantification to Improve the Reliability of LLM-Based Hate Speech Detection,Nehir Idil Yuksel; Daryna Dementieva; Alexander Fraser,,,nlp4pi2026.txt
+5,2026,paper,When Cultures Move: Measuring and Improving Multicultural Text-to-Video Generation,Shuowei Li; Yuming Zhao; Parth Bhalerao; Oana Ignat,,,nlp4pi2026.txt
+5,2026,paper,Where Do Predictions Go? Class-Level Shifts and Carbon Cost in Stance Detection,Nityaa Kalra; Jisk J Attema; Dimitar Shterionov,,,nlp4pi2026.txt
+5,2026,paper,Who Gets Annotated? Impact-Aware Active Learning for Robust Humanitarian Text Classification,Divyajot Singh,,,nlp4pi2026.txt
+5,2026,paper,"Whose Good, Whose Place? The Moral Geography of Agentic AI for Social Good",Poli Nemkova; Haeshitha Indukuri; Jaedon Charles,,,nlp4pi2026.txt
+5,2026,session,Organizers,,,,nlp4pi2026.txt
+5,2026,talk,Organizing committee,Katherine Atwell (organizer); Angana Borah (organizer); Daryna Dementieva (organizer); Elisa Kreiss (organizer); Neema Kotonya (organizer); Jiarui Liu (organizer); Liz Olson (organizer); Ruyuan Wan (organizer); Jieyu Zhao (organizer),Organizers,,nlp4pi2026.txt

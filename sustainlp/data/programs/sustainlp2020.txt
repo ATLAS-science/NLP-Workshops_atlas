@@ -1,0 +1,40 @@
+# SustaiNLP 2020, held with EMNLP 2020
+# source: https://aclanthology.org/volumes/2020.sustainlp-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Knowing Right from Wrong: Should We Use More Complex Models for Automatic Short-Answer Scoring in Bahasa Indonesia? | Ali Akbar Septiandri {Ali Akbar Septiandri Dblpcadxiheg}; Yosef Ardhito Winatmoko {Yosef Ardhito Winatmoko Dblpcdfxcihg}; Ilham Firdausi Putra {Ilham Firdausi Putra Dblpchexccig}
+Rank and run-time aware compression of NLP Applications | Urmish Thakker {Urmish Thakker Dblpcdjxeceg}; Jesse Beu {Jesse Beu Dblpjaxggb}; Dibakar Gope {Dibakar Gope Dblpbcdxcgeg}; Ganesh Dasika {Ganesh Dasika Dblpbhfxgcei}; Matthew Mattina {Matthew Mattina Dblpifxbiei}
+Learning Informative Representations of Biomedical Relations with Latent Variable Models | Harshil Shah {Harshil Shah Dblpbeixehgd}; Julien Fauqueur {Julien Fauqueur Dblpbixcaed}
+End to End Binarized Neural Networks for Text Classification | Kumar Shridhar {Kumar Shridhar Dblpcccxcjjd}; Harshil Jain {Harshil Jain Dblpchgxfjfe}; Akshat Agarwal {Akshat Agarwal Dblpccaxdieb}; Denis Kleyko {Denis Kleyko Dblpbcaxicdi}
+Exploring the Boundaries of Low-Resource BERT Distillation | Moshe Wasserblat {Moshe Wasserblat Dblpbeaxjace}; Oren Pereg {Oren Pereg Dblpbhdxgeii}; Peter Izsak {Peter Izsak Dblpbedxccjh}
+Efficient Estimation of Influence of a Training Instance | Sosuke Kobayashi {Sosuke Kobayashi Dblpbifxffcd}; Sho Yokoi {Sho Yokoi Dblpbiexidbg}; Jun Suzuki {Jun Suzuki Dblphixgjcd}; Kentaro Inui {Kentaro Inui Dblpjaxddbf}
+Efficient Inference For Neural Machine Translation | Yi-Te Hsu {Yi-Te Hsu Dblpccfxgece}; Sarthak Garg {Sarthak Garg Dblpcdjxfijg}; Yi-Hsiu Liao {Yi-Hsiu Liao Dblpbgexfife}; Ilya Chatsviorkin {Ilya Chatsviorkin Dblpchgxabeb}
+Sparse Optimization for Unsupervised Extractive Summarization of Long Documents with the Frank-Wolfe Algorithm | Alicia Tsai {Alicia Tsai Dblpchjxgdad}; Laurent El Ghaoui {Laurent El Ghaoui Dblpeaxbhig}
+Don’t Read Too Much Into It: Adaptive Computation for Open-Domain Question Answering | Yuxiang Wu {Yuxiang Wu Dblpbbxeigh}; Pasquale Minervini {Pasquale Minervini Dblpfixbabec}; Pontus Stenetorp {Pontus Stenetorp Dblpeexidfi}; Sebastian Riedel {Sebastian Riedel Dblpbixddeiyb}
+A Two-stage Model for Slot Filling in Low-resource Settings: Domain-agnostic Non-slot Reduction and Pretrained Contextual Embeddings | Cennet Oguz {Cennet Oguz Dblpcecxicha}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}
+Early Exiting BERT for Efficient Document Ranking | Ji Xin {Ji Xin Dblpcbixhcch}; Rodrigo Nogueira {Rodrigo Nogueira Dblpbhfxbfef}; Yaoliang Yu {Yaoliang Yu Dblpjaxejij}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+Keyphrase Generation with GANs in Low-Resources Scenarios | Giuseppe Lancioni {Giuseppe Lancioni Dblpceixdifb}; Saida S.Mohamed {Saida S.Mohamed Dblpcafxefig}; Beatrice Portelli {Beatrice Portelli Dblpchcxffea}; Giuseppe Serra {Giuseppe Serra Dblpbcxbjifyb}; Carlo Tasso {Carlo Tasso Dblpiexdjbh}
+Quasi-Multitask Learning: an Efficient Surrogate for Obtaining Model Ensembles | Norbert Kis-Szabó {Norbert Kis-Szabó Dblpdbjxjjic}; Gábor Berend {Gábor Berend Dblpfhxidjd}
+A Little Bit Is Worse Than None: Ranking with Limited Training Data | Xinyu Zhang {Xinyu Zhang Dblpfixeficybi}; Andrew Yates {Andrew Yates Dblpejxhbaj}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+Predictive Model Selection for Transfer Learning in Sequence Labeling Tasks | Parul Awasthy {Parul Awasthy Dblpcffxehec}; Bishwaranjan Bhattacharjee {Bishwaranjan Bhattacharjee Dblpbjxcjba}; John Kender {John Kender Dblplxjohnrkender}; Radu Florian {Radu Florian Dblpjbxggd}
+Load What You Need: Smaller Versions of Mutililingual BERT | Amine Abdaoui {Amine Abdaoui Dblpbeexehfc}; Camille Pradel {Camille Pradel Dblpijxjije}; Grégoire Sigel {Grégoire Sigel Dblpbjgxjiee}
+SqueezeBERT: What can computer vision teach NLP about efficient neural networks? | Forrest Iandola {Forrest Iandola Dblpijxbacdi}; Albert Shaw {Albert Shaw Dblpcghxjfji}; Ravi Krishna {Ravi Krishna Dblpcefxdeee}; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}
+Analysis of Resource-efficient Predictive Models for Natural Language Processing | Raj Pranesh {Raj Pranesh Dblpchgxhcbd}; Ambesh Shekhar {Ambesh Shekhar Dblpciaxgiaf}
+Towards Accurate and Reliable Energy Measurement of NLP Models | Qingqing Cao {Qingqing Cao Dblpbfhxedhi}; Aruna Balasubramanian {Aruna Balasubramanian Dblpdfxbcbb}; Niranjan Balasubramanian {Niranjan Balasubramanian Dblpeaxbjdb}
+FastFormers: Highly Efficient Transformer Models for Natural Language Understanding | Young Jin Kim {Young Jin Kim Dblpaaxibbayb}; Hany Hassan {Hany Hassan Dblpidxge}
+A comparison between CNNs and WFAs for Sequence Classification | Ariadna Quattoni {Ariadna Quattoni Dblphhxdiji}; Xavier Carreras {Xavier Carreras Dblpegxebdb}
+Label-Efficient Training for Next Response Selection | Seungtaek Choi {Seungtaek Choi Dblpcbixhfei}; Myeongho Jeong {Myeongho Jeong Dblpchhxdhic}; Jinyoung Yeo {Jinyoung Yeo Dblpbcbxeddf}; Seung-won Hwang {Seung-won Hwang Dblphxseungwonhwang}
+Do We Need to Create Big Datasets to Learn a Task? | Swaroop Mishra {Swaroop Mishra Dblpcejxchie}; Bhavdeep Singh Sachdeva {Bhavdeep Singh Sachdeva Dblpdbgxjiij}
+Overview of the SustaiNLP 2020 Shared Task | Alex Wang {Alex Wang Dblpibxfbdg}; Thomas Wolf {Thomas Wolf Dblpeexeecdyi}
+@session Talks and panels |
+@invited Invited talk | Mona Diab {Mona Diab Dblpbfxedaf}
+@invited Invited talk | Heng Ji {Heng Ji Dblpgbxceaiyb}
+@invited Invited talk | Graham Neubig {Graham Neubig Dblpadxibff}
+@invited Invited talk | Emma Strubell {Emma Strubell Dblpbfdxccfd}
+@invited Invited talk | Armand Joulin {Armand Joulin Dblpgixigfd}
+@invited Invited talk | Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}
+@invited Invited talk | Yejin Choi {Yejin Choi Dblpijxfhjyb}
+@invited Invited talk | Yoav Goldberg {Yoav Goldberg Dblpgixfcjg}
+@invited Invited talk | Iryna Gurevych {Iryna Gurevych Dblpifxgcab}
+@invited Invited talk | Alexander Rush {Alexander Rush Dblpghxjabc}
+@session Organizers |
+@talk Organizing committee | Nafise Sadat Moosavi {Nafise Sadat Moosavi Dblpbchxdjhh} [organizer]; Angela Fan {Angela Fan Dblpbjcxbihc} [organizer]; Vered Shwartz {Vered Shwartz Dblpbggxcadi} [organizer]; Goran Glavaš {Goran Glavaš Dblpfaxbbafj} [organizer]; Shafiq Joty {Shafiq Joty Dblpgcxcahi} [organizer]; Alex Wang {Alex Wang Dblpibxfbdg} [organizer]; Thomas Wolf {Thomas Wolf Dblpeexeecdyi} [organizer]

@@ -11,3 +11,43 @@ edition,year,kind,title,people,session,track,programme
 1,2018,paper,Low-rank passthrough neural networks,Antonio Valerio Miceli Barone,,,deeplo2018.txt
 1,2018,session,Organizers,,,,deeplo2018.txt
 1,2018,talk,Organizing committee,Reza Haffari (organizer); Colin Cherry (organizer); George Foster (organizer); Shahram Khadivi (organizer); Bahar Salehi (organizer),Organizers,,deeplo2018.txt
+2,2019,paper,A Closer Look At Feature Space Data Augmentation For Few-Shot Intent Classification,Varun Kumar; Hadrien Glaude; Cyprien de Lichy; Wlliam Campbell,,,deeplo2019.txt
+2,2019,paper,A Comparative Analysis of Unsupervised Language Adaptation Methods,Gil Rocha; Henrique Lopes Cardoso,,,deeplo2019.txt
+2,2019,paper,A logical-based corpus for cross-lingual evaluation,Felipe Salvatore; Marcelo Finger; Roberto Hirata Jr,,,deeplo2019.txt
+2,2019,paper,Bad Form: Comparing Context-Based and Form-Based Few-Shot Learning in Distributional Semantic Models,Jeroen Van Hautte; Guy Emerson; Marek Rei,,,deeplo2019.txt
+2,2019,paper,Bag-of-Words Transfer: Non-Contextual Techniques for Multi-Task Learning,Seth Ebner; Felicity Wang; Benjamin Van Durme,,,deeplo2019.txt
+2,2019,paper,BERT is Not an Interlingua and the Bias of Tokenization,Jasdeep Singh; Bryan McCann; Richard Socher; Caiming Xiong,,,deeplo2019.txt
+2,2019,paper,Cross-lingual Joint Entity and Word Embedding to Improve Entity Linking and Parallel Sentence Mining,Xiaoman Pan; Thamme Gowda; Heng Ji; Jonathan May; Scott Miller,,,deeplo2019.txt
+2,2019,paper,Deep Bidirectional Transformers for Relation Extraction without Supervision,Yannis Papanikolaou; Ian Roberts; Andrea Pierleoni,,,deeplo2019.txt
+2,2019,paper,Domain Adaptation with BERT-based Domain Classification and Data Selection,Xiaofei Ma; Peng Xu; Zhiguo Wang; Ramesh Nallapati; Bing Xiang,,,deeplo2019.txt
+2,2019,paper,Empirical Evaluation of Active Learning Techniques for Neural MT,Xiangkai Zeng; Sarthak Garg; Rajen Chatterjee; Udhyakumar Nallasamy; Matthias Paulik,,,deeplo2019.txt
+2,2019,paper,Fast Domain Adaptation of Semantic Parsers via Paraphrase Attention,Avik Ray; Yilin Shen; Hongxia Jin,,,deeplo2019.txt
+2,2019,paper,Few-Shot and Zero-Shot Learning for Historical Text Normalization,Marcel Bollmann; Natalia Korchagina; Anders Søgaard,,,deeplo2019.txt
+2,2019,paper,From Monolingual to Multilingual FAQ Assistant using Multilingual Co-training,Mayur Patidar; Surabhi Kumari; Manasi Patwardhan; Shirish Karande; Puneet Agarwal; Lovekesh Vig; Gautam Shroff,,,deeplo2019.txt
+2,2019,paper,Generation-Distillation for Efficient Natural Language Understanding in Low-Data Settings,Luke Melas-Kyriazi; George Han; Celine Liang,,,deeplo2019.txt
+2,2019,paper,Unlearn Dataset Bias in Natural Language Inference by Fitting the Residual,He He; Sheng Zha; Haohan Wang,,,deeplo2019.txt
+2,2019,paper,Metric Learning for Dynamic Text Classification,Jeremy Wohlwend; Ethan R. Elenberg; Sam Altschul; Shawn Henry; Tao Lei,,,deeplo2019.txt
+2,2019,paper,Evaluating Lottery Tickets Under Distributional Shifts,Shrey Desai; Hongyuan Zhan; Ahmed Aly,,,deeplo2019.txt
+2,2019,paper,Cross-lingual Parsing with Polyglot Training and Multi-treebank Learning: A Faroese Case Study,James Barry; Joachim Wagner; Jennifer Foster,,,deeplo2019.txt
+2,2019,paper,Inject Rubrics into Short Answer Grading System,Tianqi Wang; Naoya Inoue; Hiroki Ouchi; Tomoya Mizumoto; Kentaro Inui,,,deeplo2019.txt
+2,2019,paper,Instance-based Inductive Deep Transfer Learning by Cross-Dataset Querying with Locality Sensitive Hashing,Somnath Basu Roy Chowdhury; Annervaz M; Ambedkar Dukkipati,,,deeplo2019.txt
+2,2019,paper,"Multimodal, Multilingual Grapheme-to-Phoneme Conversion for Low-Resource Languages",James Route; Steven Hillis; Isak Czeresnia Etinger; Han Zhang; Alan W Black,,,deeplo2019.txt
+2,2019,paper,Natural Language Generation for Effective Knowledge Distillation,Raphael Tang; Yao Lu; Jimmy Lin,,,deeplo2019.txt
+2,2019,paper,Neural Unsupervised Parsing Beyond English,Katharina Kann; Anhad Mohananey; Samuel R. Bowman; Kyunghyun Cho,,,deeplo2019.txt
+2,2019,paper,Reevaluating Argument Component Extraction in Low Resource Settings,Anirudh Joshi; Timothy Baldwin; Richard Sinnott; Cecile Paris,,,deeplo2019.txt
+2,2019,paper,Reinforcement-based denoising of distantly supervised NER with partial annotation,Farhad Nooralahzadeh; Jan Tore Lønning; Lilja Øvrelid,,,deeplo2019.txt
+2,2019,paper,Samvaadhana: A Telugu Dialogue System in Hospital Domain,Suma Reddy Duggenpudi; Kusampudi Siva Subrahamanyam Varma; Radhika Mamidi,,,deeplo2019.txt
+2,2019,paper,Towards Zero-resource Cross-lingual Entity Linking,Shuyan Zhou; Shruti Rijhwani; Graham Neubig,,,deeplo2019.txt
+2,2019,paper,Transductive Auxiliary Task Self-Training for Neural Multi-Task Models,Johannes Bjerva; Katharina Kann; Isabelle Augenstein,,,deeplo2019.txt
+2,2019,paper,Weakly Supervised Attentional Model for Low Resource Ad-hoc Cross-lingual Information Retrieval,Lingjun Zhao; Rabih Zbib; Zhuolin Jiang; Damianos Karakos; Zhongqiang Huang,,,deeplo2019.txt
+2,2019,paper,"X-WikiRE: A Large, Multilingual Resource for Relation Extraction as Machine Comprehension",Mostafa Abdou; Cezar Sas; Rahul Aralikatte; Isabelle Augenstein; Anders Søgaard,,,deeplo2019.txt
+2,2019,paper,Zero-Shot Cross-lingual Name Retrieval for Low-Resource Languages,Kevin Blissett; Heng Ji,,,deeplo2019.txt
+2,2019,paper,Zero-shot Dependency Parsing with Pre-trained Multilingual Sentence Representations,Ke Tran; Arianna Bisazza,,,deeplo2019.txt
+2,2019,session,Talks and panels,,,,deeplo2019.txt
+2,2019,invited,Invited talk,Heng Ji,Talks and panels,,deeplo2019.txt
+2,2019,invited,Invited talk,Barbara Plank,Talks and panels,,deeplo2019.txt
+2,2019,invited,Invited talk,Dan Roth,Talks and panels,,deeplo2019.txt
+2,2019,invited,Invited talk,Kristina Toutanova,Talks and panels,,deeplo2019.txt
+2,2019,invited,Invited talk,Luke Zettlemoyer,Talks and panels,,deeplo2019.txt
+2,2019,session,Organizers,,,,deeplo2019.txt
+2,2019,talk,Organizing committee,Colin Cherry (organizer); Greg Durrett (organizer); George Foster (organizer); Reza Haffari (organizer); Shahram Khadivi (organizer); Nanyun Peng (organizer); Xiang Ren (organizer); Swabha Swayamdipta (organizer),Organizers,,deeplo2019.txt
