@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Assessing Post Deletion in Sina Weibo: Multi-modal Classification of Hot Topics,Meisam Navaki Arefi; Rajkumar Pandi; Michael Carl Tschantz; Jedidiah R. Crandall; King-wa Fu; Dahlia Qiu Shi; Miao Sha,,,nlp4if2019.txt
+1,2019,paper,Detecting context abusiveness using hierarchical deep learning,Ju-Hyoung Lee; Jun-U Park; Jeong-Won Cha; Yo-Sub Han,,,nlp4if2019.txt
+1,2019,paper,How Many Users Are Enough? Exploring Semi-Supervision and Stylometric Features to Uncover a Russian Troll Farm,Nayeema Nasrin; Kim-Kwang Raymond Choo; Myung Ko; Anthony Rios,,,nlp4if2019.txt
+1,2019,paper,Identifying Nuances in Fake News vs. Satire: Using Semantic and Linguistic Cues,Or Levi; Pedram Hosseini; Mona Diab; David Broniatowski,,,nlp4if2019.txt
+1,2019,paper,"Calls to Action on Social Media: Detection, Social Impact, and Censorship Potential",Anna Rogers; Olga Kovaleva; Anna Rumshisky,,,nlp4if2019.txt
+1,2019,paper,Mapping (Dis-)Information Flow about the MH17 Plane Crash,Mareike Hartmann; Yevgeniy Golovchenko; Isabelle Augenstein,,,nlp4if2019.txt
+1,2019,paper,Generating Sentential Arguments from Diverse Perspectives on Controversial Topic,ChaeHun Park; Wonsuk Yang; Jong C. Park,,,nlp4if2019.txt
+1,2019,paper,"Rumor Detection on Social Media: Datasets, Methods and Opportunities",Quanzhi Li; Qiong Zhang; Luo Si; Yingchi Liu,,,nlp4if2019.txt
+1,2019,paper,Unraveling the Search Space of Abusive Language in Wikipedia with Dynamic Lexicon Acquisition,Wei-Fan Chen; Khalid Al Khatib; Matthias Hagen; Henning Wachsmuth; Benno Stein,,,nlp4if2019.txt
+1,2019,paper,CAUnLP at NLP4IF 2019 Shared Task: Context-Dependent BERT for Sentence-Level Propaganda Detection,Wenjun Hou; Ying Chen,,,nlp4if2019.txt
+1,2019,paper,Fine-Grained Propaganda Detection with Fine-Tuned BERT,Shehel Yoosuf; Yin Yang,,,nlp4if2019.txt
+1,2019,paper,Neural Architectures for Fine-Grained Propaganda Detection in News,Pankaj Gupta; Khushbu Saxena; Usama Yaseen; Thomas Runkler; Hinrich Schütze,,,nlp4if2019.txt
+1,2019,paper,Fine-Tuned Neural Models for Propaganda Detection at the Sentence and Fragment levels,Tariq Alhindi; Jonas Pfeiffer; Smaranda Muresan,,,nlp4if2019.txt
+1,2019,paper,Divisive Language and Propaganda Detection using Multi-head Attention Transformers with Deep Learning BERT-based Language Models for Binary Classification,Norman Mapes; Anna White; Radhika Medury; Sumeet Dua,,,nlp4if2019.txt
+1,2019,paper,On Sentence Representations for Propaganda Detection: From Handcrafted Features to Word Embeddings,André Ferreira Cruz; Gil Rocha; Henrique Lopes Cardoso,,,nlp4if2019.txt
+1,2019,paper,JUSTDeep at NLP4IF 2019 Task 1: Propaganda Detection using Ensemble Deep Learning Models,Hani Al-Omari; Malak Abdullah; Ola AlTiti; Samira Shaikh,,,nlp4if2019.txt
+1,2019,paper,Detection of Propaganda Using Logistic Regression,Jinfen Li; Zhihao Ye; Lu Xiao,,,nlp4if2019.txt
+1,2019,paper,Cost-Sensitive BERT for Generalisable Sentence Classification on Imbalanced Data,Harish Tayyar Madabushi; Elena Kochkina; Michael Castelle,,,nlp4if2019.txt
+1,2019,paper,Understanding BERT performance in propaganda analysis,Yiqing Hua,,,nlp4if2019.txt
+1,2019,paper,Pretrained Ensemble Learning for Fine-Grained Propaganda Detection,Ali Fadel; Ibraheem Tuffaha; Mahmoud Al-Ayyoub,,,nlp4if2019.txt
+1,2019,paper,NSIT@NLP4IF-2019: Propaganda Detection from News Articles using Transfer Learning,Kartik Aggarwal; Anubhav Sadana,,,nlp4if2019.txt
+1,2019,paper,Sentence-Level Propaganda Detection in News Articles with Transfer Learning and BERT-BiLSTM-Capsule Model,George-Alexandru Vlad; Mircea-Adrian Tanase; Cristian Onose; Dumitru-Clementin Cercel,,,nlp4if2019.txt
+1,2019,paper,Synthetic Propaganda Embeddings To Train A Linear Projection,Adam Ek; Mehdi Ghanimifard,,,nlp4if2019.txt
+1,2019,paper,Findings of the NLP4IF-2019 Shared Task on Fine-Grained Propaganda Detection,Giovanni Da San Martino; Alberto Barrón-Cedeño; Preslav Nakov,,,nlp4if2019.txt
+1,2019,session,Talks and panels,,,,nlp4if2019.txt
+1,2019,invited,Invited talk,Elissa Redmiles,Talks and panels,,nlp4if2019.txt
+1,2019,session,Organizers,,,,nlp4if2019.txt
+1,2019,talk,Organizing committee,Anna Feldman (organizer); Giovanni Da San Martino (organizer); Alberto Barrón-Cedeño (organizer); Chris Brew (organizer); Chris Leberknight (organizer); Preslav Nakov (organizer),Organizers,,nlp4if2019.txt

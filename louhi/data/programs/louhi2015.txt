@@ -1,0 +1,25 @@
+# LOUHI 2015, held with EMNLP 2015
+# source: https://aclanthology.org/volumes/W15-26/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+In-depth annotation for patient level liver cancer staging | Wen-wai Yim {Wen-wai Yim Dblpbfcxcggg}; Sharon Kwan {Sharon Kwan Dblpbigxfada}; Meliha Yetisgen {Meliha Yetisgen Dblpihxdiig}
+Predicting Continued Participation in Online Health Forums | Farig Sadeque {Farig Sadeque Dblpbiexiigd}; Thamar Solorio {Thamar Solorio Dblphjxdfda}; Ted Pedersen {Ted Pedersen Dblphbxhja}; Prasha Shrestha {Prasha Shrestha Dblpbfaxfbhb}; Steven Bethard {Steven Bethard Dblpfcxfceg}
+Redundancy in French Electronic Health Records: A preliminary study | Eva D’hondt {Eva D’hondt Dblpgbxieca}; Xavier Tannier {Xavier Tannier Dblpidxeibb}; Aurélie Névéol {Aurélie Névéol Dblpdhxdjai}
+Is it possible to recover personal health information from an automatically de-identified corpus of French EHRs? | Cyril Grouin {Cyril Grouin Dblpgixhddg}; Nicolas Griffon {Nicolas Griffon Dblpchxbabah}; Aurélie Névéol {Aurélie Névéol Dblpdhxdjai}
+An Analysis of Biomedical Tokenization: Problems and Strategies | Noa P. Cruz Díaz {Noa P. Cruz Díaz Dblpbbixheae}; Manuel Maña López {Manuel Maña López Dblpiaxegjd}
+Annotation of Clinically Important Follow-up Recommendations in Radiology Reports | Meliha Yetisgen {Meliha Yetisgen Dblpihxdiig}; Prescott Klassen {Prescott Klassen Dblpbchxaaia}; Lucas McCarthy {Lucas McCarthy Dblpbigxdeig}; Elena Pellicer {Elena Pellicer Dblpcbcxfjfe}; Tom Payne {Tom Payne Dblpdhxdijh}; Martin Gunn {Martin Gunn Dblpfhxbabjc}
+On the Impact of Twitter-based Health Campaigns: A Cross-Country Analysis of Movember | Nugroho Dwi Prasetyo {Nugroho Dwi Prasetyo Dblpbghxfjih}; Claudia Hauff {Claudia Hauff Dblphdxjag}; Dong Nguyen {Dong Nguyen Dblpjbxbacyc}; Tijs van den Broek {Tijs van den Broek Dblpbddxccbc}; Djoerd Hiemstra {Djoerd Hiemstra Dblpbjxdbea}
+Exploring Word Embedding for Drug Name Recognition | Isabel Segura-Bedmar {Isabel Segura-Bedmar Dblphfxcejh}; Víctor Suárez-Paniagua {Víctor Suárez-Paniagua Dblpbiexiddg}; Paloma Martínez {Paloma Martínez Dblpmxpalomamartinez}
+Creating a rule based system for text mining of Norwegian breast cancer pathology reports | Rebecka Weegar {Rebecka Weegar Dblpbffxdcij}; Hercules Dalianis {Hercules Dalianis Dblpjgxgacc}
+Parser Adaptation to the Biomedical Domain without Re-Training | Jeff Mitchell {Jeff Mitchell Dblpcixibgayb}; Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+Expanding a dictionary of marker words for uncertainty and negation using distributional semantics | Alyaa Alfalahi {Alyaa Alfalahi Dblpbcixefdh}; Maria Skeppstedt {Maria Skeppstedt Dblpbcgxiiih}; Rickard Ahlbom {Rickard Ahlbom Dblpcbcxfjji}; Roza Baskalayci {Roza Baskalayci Dblpcbcxfjgc}; Aron Henriksson {Aron Henriksson Dblpbjxbabah}; Lars Asker {Lars Asker Dblpfaxefii}; Carita Paradis {Carita Paradis Dblphbxbbcce}; Andreas Kerren {Andreas Kerren Dblpeexghed}
+Held-out versus Gold Standard: Comparison of Evaluation Strategies for Distantly Supervised Relation Extraction from Medline abstracts | Roland Roller {Roland Roller Dblpdbxheaa}; Mark Stevenson {Mark Stevenson Dblpgixgyb}
+Checking a structured pathology report for completeness of content using terminological knowledge | Sebastian Busse {Sebastian Busse Dblpbcfxaghh}
+Effectively Crowdsourcing Radiology Report Annotations | Anne Cocos {Anne Cocos Dblpbifxffgc}; Aaron Masino {Aaron Masino Dblpbejxdcde}; Ting Qian {Ting Qian Dblpijxbjbg}; Ellie Pavlick {Ellie Pavlick Dblpbebxeafj}; Chris Callison-Burch {Chris Callison-Burch Dblphixbeai}
+Identifying Key Concepts from EHR Notes Using Domain Adaptation | Jiaping Zheng {Jiaping Zheng Dblpfcxifjf}; Hong Yu {Hong Yu Dblpffxghejyb}
+Information Extraction from Biomedical Texts: Learning Models with Limited Supervision | Marie-Francine Moens {Marie-Francine Moens Dblpmxmariefrancinemoens}
+Adverse Drug Event classification of health records using dictionary based pre-processing and machine learning | Stefanie Friedrich {Stefanie Friedrich Dblpbhfxagch}; Hercules Dalianis {Hercules Dalianis Dblpjgxgacc}
+NLP–Based Readability Assessment of Health–Related Texts: a Case Study on Italian Informed Consent Forms | Giulia Venturi {Giulia Venturi Dblpefxbeie}; Tommaso Bellandi {Tommaso Bellandi Dblpcbcxgabj}; Felice Dell’Orletta {Felice Dell’Orletta Dblpdexibbe}; Simonetta Montemagni {Simonetta Montemagni Dblpifxbbhg}
+Mining and Ranking Biomedical Synonym Candidates from Wikipedia | Abhyuday Jagannatha {Abhyuday Jagannatha Dblpbicxcbfe}; Jinying Chen {Jinying Chen Dblpcjxfafj}; Hong Yu {Hong Yu Dblpffxghejyb}
+Representing Clinical Notes for Adverse Drug Event Detection | Aron Henriksson {Aron Henriksson Dblpbjxbabah}
+@session Organizers |
+@talk Organizing committee | Cyril Grouin {Cyril Grouin Dblpgixhddg} [organizer]; Thierry Hamon {Thierry Hamon Dblpfdxbedb} [organizer]; Aurélie Névéol {Aurélie Névéol Dblpdhxdjai} [organizer]; Pierre Zweigenbaum {Pierre Zweigenbaum Dblpgbxbcfc} [organizer]

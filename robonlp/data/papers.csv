@@ -13,19 +13,37 @@ edition,year,kind,title,people,session,track,programme
 1,2017,paper,Towards Problem Solving Agents that Communicate and Learn,Anjali Narayan-Chen; Colin Graber; Mayukh Das; Md Rakibul Islam; Soham Dan; Sriraam Natarajan; Janardhan Rao Doppa; Julia Hockenmaier; Martha Palmer; Dan Roth,,,robonlp2017.txt
 1,2017,session,Organizers,,,,robonlp2017.txt
 1,2017,talk,Organizing committee,Mohit Bansal (organizer); Cynthia Matuszek (organizer); Jacob Andreas (organizer); Yoav Artzi (organizer); Yonatan Bisk (organizer),Organizers,,robonlp2017.txt
-2,2021,paper,Symbol Grounding and Task Learning from Imperfect Corrections,Mattias Appelgren; Alex Lascarides,,,robonlp2021.txt
-2,2021,paper,Learning to Read Maps: Understanding Natural Language Instructions from Unseen Maps,Miltiadis Marios Katsakioris; Ioannis Konstas; Pierre Yves Mignotte; Helen Hastie,,,robonlp2021.txt
-2,2021,paper,Visually Grounded Follow-up Questions: a Dataset of Spatial Questions Which Require Dialogue History,Tianai Dong; Alberto Testoni; Luciana Benotti; Raffaella Bernardi,,,robonlp2021.txt
-2,2021,paper,Modeling Semantics and Pragmatics of Spatial Prepositions via Hierarchical Common-Sense Primitives,Georgiy Platonov; Yifei Yang; Haoyu Wu; Jonathan Waxman; Marcus Hill; Lenhart Schubert,,,robonlp2021.txt
-2,2021,paper,Towards Navigation by Reasoning over Spatial Configurations,Yue Zhang; Quan Guo; Parisa Kordjamshidi,,,robonlp2021.txt
-2,2021,paper,Error-Aware Interactive Semantic Parsing of OpenStreetMap,Michael Staniek; Stefan Riezler,,,robonlp2021.txt
-2,2021,paper,Plan Explanations that Exploit a Cognitive Spatial Model,Raj Korpan; Susan L. Epstein,,,robonlp2021.txt
-2,2021,paper,Interactive Reinforcement Learning for Table Balancing Robot,Haein Jeon; Yewon Kim; Bo-Yeong Kang,,,robonlp2021.txt
-2,2021,paper,Multi-Level Gazetteer-Free Geocoding,Sayali Kulkarni; Shailee Jain; Mohammad Javad Hosseini; Jason Baldridge; Eugene Ie; Li Zhang,,,robonlp2021.txt
-2,2021,session,Organizers,,,,robonlp2021.txt
-2,2021,talk,Organizing committee,Malihe Alikhani (organizer); Valts Blukis (organizer); Parisa Kordjamshidi (organizer); Aishwarya Padmakumar (organizer); Hao Tan (organizer),Organizers,,robonlp2021.txt
-3,2024,paper,Language-guided World Models: A Model-based Approach to AI Control,Alex Zhang; Khanh Nguyen; Jens Tuyls; Albert Lin; Karthik Narasimhan,,,robonlp2024.txt
-3,2024,paper,Learning Communication Policies for Different Follower Behaviors in a Collaborative Reference Game,Philipp Sadler; Sherzod Hakimov; David Schlangen,,,robonlp2024.txt
-3,2024,paper,Collection of Japanese Route Information Reference Expressions Using Maps as Stimuli,Yoshiko Kawabata; Mai Omura; Hikari Konishi; Masayuki Asahara; Johane Takeuchi,,,robonlp2024.txt
-3,2024,session,Organizers,,,,robonlp2024.txt
-3,2024,talk,Organizing committee,Parisa Kordjamshidi (organizer); Xin Eric Wang (organizer); Yue Zhang (organizer); Ziqiao Ma (organizer); Mert Inan (organizer),Organizers,,robonlp2024.txt
+2,2020,paper,An Element-wise Visual-enhanced BiLSTM-CRF Model for Location Name Recognition,Takuya Komada; Takashi Inui,,,robonlp2020.txt
+2,2020,paper,BERT-based Spatial Information Extraction,Hyeong Jin Shin; Jeong Yeon Park; Dae Bum Yuk; Jae Sung Lee,,,robonlp2020.txt
+2,2020,paper,A Cognitively Motivated Approach to Spatial Information Extraction,Chao Xu; Emmanuelle-Anna Dietz Saldanha; Dagmar Gromann; Beihai Zhou,,,robonlp2020.txt
+2,2020,paper,They Are Not All Alike: Answering Different Spatial Questions Requires Different Grounding Strategies,Alberto Testoni; Claudio Greco; Tobias Bianchi; Mauricio Mazuecos; Agata Marcante; Luciana Benotti; Raffaella Bernardi,,,robonlp2020.txt
+2,2020,paper,"Categorisation, Typicality & Object-Specific Features in Spatial Referring Expressions",Adam Richard-Bollans; Anthony G. Cohn; Lucía Gómez Álvarez,,,robonlp2020.txt
+2,2020,paper,A Hybrid Deep Learning Approach for Spatial Trigger Extraction from Radiology Reports,Surabhi Datta; Kirk Roberts,,,robonlp2020.txt
+2,2020,paper,Retouchdown: Releasing Touchdown on StreetLearn as a Public Resource for Language Grounding Tasks in Street View,Harsh Mehta; Yoav Artzi; Jason Baldridge; Eugene Ie; Piotr Mirowski,,,robonlp2020.txt
+2,2020,session,Talks and panels,,,,robonlp2020.txt
+2,2020,invited,Invited talk,Yoav Artzi,Talks and panels,,robonlp2020.txt
+2,2020,invited,Invited talk,Bonnie Dorr,Talks and panels,,robonlp2020.txt
+2,2020,invited,Invited talk,Julia Hockenmaier,Talks and panels,,robonlp2020.txt
+2,2020,invited,Invited talk,Douwe Kiela,Talks and panels,,robonlp2020.txt
+2,2020,invited,Invited talk,James Pustejovsky,Talks and panels,,robonlp2020.txt
+2,2020,session,Organizers,,,,robonlp2020.txt
+2,2020,talk,Organizing committee,Parisa Kordjamshidi (organizer); Archna Bhatia (organizer); Malihe Alikhani (organizer); Jason Baldridge (organizer); Mohit Bansal (organizer); Marie-Francine Moens (organizer),Organizers,,robonlp2020.txt
+3,2021,paper,Symbol Grounding and Task Learning from Imperfect Corrections,Mattias Appelgren; Alex Lascarides,,,robonlp2021.txt
+3,2021,paper,Learning to Read Maps: Understanding Natural Language Instructions from Unseen Maps,Miltiadis Marios Katsakioris; Ioannis Konstas; Pierre Yves Mignotte; Helen Hastie,,,robonlp2021.txt
+3,2021,paper,Visually Grounded Follow-up Questions: a Dataset of Spatial Questions Which Require Dialogue History,Tianai Dong; Alberto Testoni; Luciana Benotti; Raffaella Bernardi,,,robonlp2021.txt
+3,2021,paper,Modeling Semantics and Pragmatics of Spatial Prepositions via Hierarchical Common-Sense Primitives,Georgiy Platonov; Yifei Yang; Haoyu Wu; Jonathan Waxman; Marcus Hill; Lenhart Schubert,,,robonlp2021.txt
+3,2021,paper,Towards Navigation by Reasoning over Spatial Configurations,Yue Zhang; Quan Guo; Parisa Kordjamshidi,,,robonlp2021.txt
+3,2021,paper,Error-Aware Interactive Semantic Parsing of OpenStreetMap,Michael Staniek; Stefan Riezler,,,robonlp2021.txt
+3,2021,paper,Plan Explanations that Exploit a Cognitive Spatial Model,Raj Korpan; Susan L. Epstein,,,robonlp2021.txt
+3,2021,paper,Interactive Reinforcement Learning for Table Balancing Robot,Haein Jeon; Yewon Kim; Bo-Yeong Kang,,,robonlp2021.txt
+3,2021,paper,Multi-Level Gazetteer-Free Geocoding,Sayali Kulkarni; Shailee Jain; Mohammad Javad Hosseini; Jason Baldridge; Eugene Ie; Li Zhang,,,robonlp2021.txt
+3,2021,session,Organizers,,,,robonlp2021.txt
+3,2021,talk,Organizing committee,Malihe Alikhani (organizer); Valts Blukis (organizer); Parisa Kordjamshidi (organizer); Aishwarya Padmakumar (organizer); Hao Tan (organizer),Organizers,,robonlp2021.txt
+4,2023,paper,Dialogue-based generation of self-driving simulation scenarios using Large Language Models,Antonio Valerio Miceli Barone; Craig Innes; Alex Lascarides,,,robonlp2023.txt
+4,2023,session,Organizers,,,,robonlp2023.txt
+4,2023,talk,Organizing committee,Aishwarya Padmakumar (organizer); Mert Inan (organizer); Yue Fan (organizer); Xin Wang (organizer); Malihe Alikhani (organizer),Organizers,,robonlp2023.txt
+5,2024,paper,Language-guided World Models: A Model-based Approach to AI Control,Alex Zhang; Khanh Nguyen; Jens Tuyls; Albert Lin; Karthik Narasimhan,,,robonlp2024.txt
+5,2024,paper,Learning Communication Policies for Different Follower Behaviors in a Collaborative Reference Game,Philipp Sadler; Sherzod Hakimov; David Schlangen,,,robonlp2024.txt
+5,2024,paper,Collection of Japanese Route Information Reference Expressions Using Maps as Stimuli,Yoshiko Kawabata; Mai Omura; Hikari Konishi; Masayuki Asahara; Johane Takeuchi,,,robonlp2024.txt
+5,2024,session,Organizers,,,,robonlp2024.txt
+5,2024,talk,Organizing committee,Parisa Kordjamshidi (organizer); Xin Eric Wang (organizer); Yue Zhang (organizer); Ziqiao Ma (organizer); Mert Inan (organizer),Organizers,,robonlp2024.txt

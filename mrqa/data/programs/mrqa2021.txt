@@ -1,0 +1,21 @@
+# MRQA 2021, held with EMNLP 2021
+# source: https://aclanthology.org/volumes/2021.mrqa-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+MFAQ: a Multilingual FAQ Dataset | Maxime De Bruyn {Maxime De Bruyn Dblpchfxcfgh}; Ehsan Lotfi {Ehsan Lotfi Dblpbhxhgbfyc}; Jeska Buhmann {Jeska Buhmann Dblpjhxjcje}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+Rethinking the Objectives of Extractive Question Answering | Martin Fajcik {Martin Fajcik Dblpcbhxdabg}; Josef Jon {Josef Jon Dblpchbxefbi}; Pavel Smrz {Pavel Smrz Dblpefxggcg}
+What Would it Take to get Biomedical QA Systems into Practice? | Gregory Kell {Gregory Kell Dblpdacxechh}; Iain Marshall {Iain Marshall Dblpbbhxefcd}; Byron Wallace {Byron Wallace Dblpaaxiceh}; Andre Jaun {Andre Jaun Dblpggxgiaa}
+GermanQuAD and GermanDPR: Improving Non-English Question Answering and Passage Retrieval | Timo Möller {Timo Möller Dblpchhxahdj}; Julian Risch {Julian Risch Dblpbgbxddid}; Malte Pietsch {Malte Pietsch Dblpcjbxcfeh}
+Zero-Shot Clinical Questionnaire Filling From Human-Machine Interactions | Farnaz Ghassemi Toudeshki {Farnaz Ghassemi Toudeshki Dblpdedxafac}; Philippe Jolivet {Philippe Jolivet Dblpciaxaabg}; Alexandre Durand-Salmon {Alexandre Durand-Salmon Dblpciaxajga}; Anna Liednikova {Anna Liednikova Dblpciaxabdh}
+Can Question Generation Debias Question Answering Models? A Case Study on Question–Context Lexical Overlap | Kazutoshi Shinoda {Kazutoshi Shinoda Dblpcaexcjcc}; Saku Sugawara {Saku Sugawara Dblpbjfxibfi}; Akiko Aizawa {Akiko Aizawa Dblpgdxbgaa}
+What Can a Generative Language Model Answer About a Passage? | Douglas Summers-Stay {Douglas Summers-Stay Dblpbgxjfbd}; Claire Bonial {Claire Bonial Dblpeaxibfh}; Clare Voss {Clare Voss Dblpebxdhjc}
+Multi-modal Retrieval of Tables and Texts Using Tri-encoder Models | Bogdan Kostić {Bogdan Kostić Dblpcjjxbdie}; Julian Risch {Julian Risch Dblpbgbxddid}; Timo Möller {Timo Möller Dblpchhxahdj}
+Eliciting Bias in Question Answering Models through Ambiguity | Andrew Mao {Andrew Mao Dblphbxbaadh}; Naveen Raman; Matthew Shu {Matthew Shu Dblpdhbxajgg}; Eric Li; Franklin Yang {Franklin Yang Dblpbfexgbeh}; Jordan Boyd-Graber {Jordan Boyd-Graber Dblpfhxfjfa}
+Bilingual Alignment Pre-Training for Zero-Shot Cross-Lingual Transfer | Ziqing Yang {Ziqing Yang Dblpcedxdeeiyb}; Wentao Ma {Wentao Ma Dblpdjxiaii}; Yiming Cui {Yiming Cui Dblpbdaxgdaiyb}; Jiani Ye {Jiani Ye Dblpciixcifh}; Wanxiang Che {Wanxiang Che Dblpjixegea}; Shijin Wang {Shijin Wang Dblphexfhfayb}
+ParaShoot: A Hebrew Question Answering Dataset | Omri Keren {Omri Keren Dblpdacxedja}; Omer Levy {Omer Levy Dblpbbhxeigg}
+Unsupervised Multiple Choices Question Answering: Start Learning from Basic Knowledge | Chi-Liang Liu {Chi-Liang Liu Dblpcbixfbig}; Hung-yi Lee {Hung-yi Lee Dblpibxiafg}
+GANDALF: a General Character Name Description Dataset for Long Fiction | Fredrik Carlsson {Fredrik Carlsson Dblpdgxbhgg}; Magnus Sahlgren {Magnus Sahlgren Dblphgxdgbh}; Fredrik Olsson {Fredrik Olsson Dblpfaxgfea}; Amaru Cuba Gyllensten {Amaru Cuba Gyllensten Dblpbfhxicjg}
+Investigating Post-pretraining Representation Alignment for Cross-Lingual Question Answering | Fahim Faisal {Fahim Faisal Dblpcefxheij}; Antonios Anastasopoulos {Antonios Anastasopoulos Dblpbeixjehj}
+Semantic Answer Similarity for Evaluating Question Answering Models | Julian Risch {Julian Risch Dblpbgbxddid}; Timo Möller {Timo Möller Dblpchhxahdj}; Julian Gutsch {Julian Gutsch Dblpcjjxhhgi}; Malte Pietsch {Malte Pietsch Dblpcjbxcfeh}
+Simple and Efficient ways to Improve REALM | Vidhisha Balachandran {Vidhisha Balachandran Dblpcdexeigh}; Ashish Vaswani {Ashish Vaswani Dblpcgxjabc}; Yulia Tsvetkov {Yulia Tsvetkov Dblphfxibfh}; Niki Parmar {Niki Parmar Dblpcacxcafb}
+@session Organizers |
+@talk Organizing committee | Adam Fisch {Adam Fisch Dblpbicxccbb} [organizer]; Alon Talmor {Alon Talmor Dblpcadxihaj} [organizer]; Danqi Chen {Danqi Chen Dblpihxhjej} [organizer]; Eunsol Choi {Eunsol Choi Dblpbbgxchgfyb} [organizer]; Minjoon Seo {Minjoon Seo Dblpbejxbdgh} [organizer]; Patrick Lewis {Patrick Lewis Dblpcchxdbjh} [organizer]; Robin Jia {Robin Jia Dblpbicxcffg} [organizer]; Sewon Min {Sewon Min Dblpcadxjeab} [organizer]

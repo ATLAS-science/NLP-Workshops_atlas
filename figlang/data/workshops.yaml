@@ -12,3 +12,4 @@
 
 - {n: 1, year: 2014, dates: "June 22-27, 2014", place: "Baltimore, MD, USA", web: "https://aclanthology.org/volumes/W14-23/", program: "figlang2014.txt", checked: true, host: acl}
 - {n: 2, year: 2020, dates: "July 5-10, 2020", place: "online", web: "https://aclanthology.org/volumes/2020.figlang-1/", program: "figlang2020.txt", checked: true, host: acl}
+- {n: 3, year: 2022, dates: "December 7-11, 2022", place: "Abu Dhabi, UAE", web: "https://aclanthology.org/volumes/2022.flp-1/", program: "figlang2022.txt", checked: true, host: emnlp}

@@ -1,0 +1,31 @@
+# TextGraphs 2019, held with EMNLP 2019
+# source: https://aclanthology.org/volumes/D19-5/ (read 2027-01-01)
+# source: https://aclanthology.org/volumes/D19-53/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Transfer in Deep Reinforcement Learning Using Knowledge Graphs | Prithviraj Ammanabrolu {Prithviraj Ammanabrolu Dblpcacxcdfb}; Mark Riedl {Mark Riedl Dblprxmarkoriedl}
+Relation Prediction for Unseen-Entities Using Entity-Word Graphs | Yuki Tagawa {Yuki Tagawa Dblpcfexjecf}; Motoki Taniguchi {Motoki Taniguchi Dblpcadxjdic}; Yasuhide Miura {Yasuhide Miura Dblpbgbxihih}; Tomoki Taniguchi {Tomoki Taniguchi Dblpcadxjhfj}; Tomoko Ohkuma {Tomoko Ohkuma Dblpbgbxiibi}; Takayuki Yamamoto {Takayuki Yamamoto Dblpbexejjj}; Keiichi Nemoto {Keiichi Nemoto Dblpdixjhai}
+Scalable graph-based method for individual named entity identification | Sammy Khalife {Sammy Khalife Dblpcdaxhjga}; Michalis Vazirgiannis {Michalis Vazirgiannis Dblpvxmvazirgiannis}
+Neural Speech Translation using Lattice Transformations and Graph Networks | Daniel Beck {Daniel Beck Dblpffxeeba}; Trevor Cohn {Trevor Cohn Dblpggxegbd}; Gholamreza Haffari {Gholamreza Haffari Dblpfhxfbcj}
+Using Graphs for Word Embedding with Enhanced Semantic Relations | Matan Zuckerman {Matan Zuckerman Dblpcfexjcfd}; Mark Last {Mark Last Dblpiexcgad}
+Identifying Supporting Facts for Multi-hop Question Answering with Document Graph Networks | Mokanarangan Thayaparan {Mokanarangan Thayaparan Dblpbibxfbig}; Marco Valentino {Marco Valentino Dblpcbcxdfdd}; Viktor Schlegel {Viktor Schlegel Dblpcdgxadgc}; André Freitas {André Freitas Dblpehxjeaj}
+Essentia: Mining Domain-specific Paraphrases with Word-Alignment Graphs | Danni Ma {Danni Ma Dblpbdcxafdf}; Chen Chen {Chen Chen Dblpgfxeecdybbb}; Behzad Golshan {Behzad Golshan Dblpfixbbebb}; Wang-Chiew Tan {Wang-Chiew Tan Dblptxwangchiewtan}
+Layerwise Relevance Visualization in Convolutional Text Graph Classifiers | Robert Schwarzenberg {Robert Schwarzenberg Dblpbcgxaebb}; Marc Hübner {Marc Hübner Dblpcbcxacff}; David Harbecke {David Harbecke Dblpccfxehde}; Christoph Alt {Christoph Alt Dblpbibxbeeg}; Leonhard Hennig {Leonhard Hennig Dblphfxfjah}
+TextGraphs 2019 Shared Task on Multi-Hop Inference for Explanation Regeneration | Peter Jansen {Peter Jansen Dblphcxfjgc}; Dmitry Ustalov {Dmitry Ustalov Dblpbeixefai}
+ASU at TextGraphs 2019 Shared Task: Explanation ReGeneration using Language Models and Iterative Re-Ranking | Pratyay Banerjee {Pratyay Banerjee Dblpcefxiggh}
+Red Dragon AI at TextGraphs 2019 Shared Task: Language Model Assisted Explanation Generation | Yew Ken Chia {Yew Ken Chia Dblpceixibdc}; Sam Witteveen {Sam Witteveen Dblpceixiabh}; Martin Andrews {Martin Andrews Dblpbhcxbbic}
+Team SVMrank: Leveraging Feature-rich Support Vector Machines for Ranking Explanations to Elementary Science Questions | Jennifer D’Souza {Jennifer D’Souza Dblpbcbxbcchyb}; Isaiah Onando Mulang’ {Isaiah Onando Mulang’ Dblpcbaxeccf}; Sören Auer {Sören Auer Dblpafxgeag}
+Chains-of-Reasoning at TextGraphs 2019 Shared Task: Reasoning over Chains of Facts for Explainable Multi-hop Inference | Rajarshi Das {Rajarshi Das Dblpbfxccag}; Ameya Godbole {Ameya Godbole Dblpcbdxiace}; Manzil Zaheer {Manzil Zaheer Dblpeaxbahab}; Shehzaad Dhuliawala {Shehzaad Dhuliawala Dblpbiexihdd}; Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+Joint Semantic and Distributional Word Representations with Multi-Graph Embeddings | Pierre Daix-Moreux {Pierre Daix-Moreux Dblpcfexjcja}; Matthias Gallé {Matthias Gallé Dblpjjxhjah}
+Evaluating Research Novelty Detection: Counterfactual Approaches | Reinald Kim Amplayo {Reinald Kim Amplayo Dblpcaexgjhb}; Seung-won Hwang {Seung-won Hwang Dblphxseungwonhwang}; Min Song {Min Song Dblpjjxfhcbyb}
+Do Sentence Interactions Matter? Leveraging Sentence Level Representations for Fake News Classification | Vaibhav {Vaibhav Dblpcfbxbccg}; Raghuram Mandyam Annasamy {Raghuram Mandyam Annasamy Dblpcccxbfgi}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Faceted Hierarchy: A New Graph Type to Organize Scientific Concepts and a Construction Method | Qingkai Zeng {Qingkai Zeng Dblpggxdaafyb}; Mengxia Yu {Mengxia Yu Dblpbjixfiba}; Wenhao Yu {Wenhao Yu Dblpbfjxibbhyc}; JinJun Xiong {JinJun Xiong Dblpibxbbda}; Yiyu Shi {Yiyu Shi Dblpjexffdg}; Meng Jiang {Meng Jiang Dblpgjxddjyb}
+Graph-Based Semi-Supervised Learning for Natural Language Understanding | Zimeng Qiu {Zimeng Qiu Dblpcfexjcgi}; Eunah Cho {Eunah Cho Dblpbcgxihei}; Xiaochun Ma {Xiaochun Ma Dblpcfexjedh}; William Campbell {William Campbell Dblpjgxeeba}
+Graph Enhanced Cross-Domain Text-to-SQL Generation | Siyu Huo {Siyu Huo Dblpbggxggeb}; Tengfei Ma {Tengfei Ma Dblpjexjacdyb}; Jie Chen {Jie Chen Dblpjcxgcijyh}; Maria Chang {Maria Chang Dblpbbhxeiia}; Lingfei Wu {Lingfei Wu Dblpchxjagayb}; Michael Witbrock {Michael Witbrock Dblpwxmichaeljwitbrock}
+Reasoning Over Paths via Knowledge Base Completion | Saatviga Sudhahar {Saatviga Sudhahar Dblpgbxhjfi}; Andrea Pierleoni {Andrea Pierleoni Dblphbxgfae}; Ian Roberts {Ian Roberts Dblpfjxgiif}
+Node Embeddings for Graph Merging: Case of Knowledge Graph Construction | Ida Szubert {Ida Szubert Dblpccaxcagi}; Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+DBee: A Database for Creating and Managing Knowledge Graphs and Embeddings | Viktor Schlegel {Viktor Schlegel Dblpcdgxadgc}; André Freitas {André Freitas Dblpehxjeaj}
+A Constituency Parsing Tree based Method for Relation Extraction from Abstracts of Scholarly Publications | Ming Jiang {Ming Jiang Dblpacxbadhhybi}; Jana Diesner {Jana Diesner Dblpeaxdijc}
+@session Talks and panels |
+@invited Invited talk | Minlie Huang {Minlie Huang Dblpehxgggi}
+@session Organizers |
+@talk Organizing committee | Dmitry Ustalov {Dmitry Ustalov Dblpbeixefai} [organizer]; Swapna Somasundaran {Swapna Somasundaran Dblpedxfjjc} [organizer]; Peter Jansen {Peter Jansen Dblphcxfjgc} [organizer]; Goran Glavaš {Goran Glavaš Dblpfaxbbafj} [organizer]; Martin Riedl {Martin Riedl Dblpiaxejfyc} [organizer]; Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj} [organizer]; Michalis Vazirgiannis {Michalis Vazirgiannis Dblpvxmvazirgiannis} [organizer]

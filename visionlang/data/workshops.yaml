@@ -10,4 +10,5 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2016, dates: "August 7-12, 2016", place: "Berlin, Germany", web: "https://aclanthology.org/volumes/W16-32/", program: "visionlang2016.txt", checked: true, host: acl}
+- {n: 1, year: 2015, dates: "September 17-21, 2015", place: "Lisbon, Portugal", web: "https://aclanthology.org/volumes/W15-28/", program: "visionlang2015.txt", checked: true, host: emnlp}
+- {n: 2, year: 2016, dates: "August 7-12, 2016", place: "Berlin, Germany", web: "https://aclanthology.org/volumes/W16-32/", program: "visionlang2016.txt", checked: true, host: acl}

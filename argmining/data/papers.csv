@@ -18,13 +18,13 @@ edition,year,kind,title,people,session,track,programme
 1,2014,paper,Extracting Imperatives from Wikipedia Article for Deletion Discussions,Fiona Mao; Robert Mercer; Lu Xiao,,,argmining2014.txt
 1,2014,paper,Requirement Mining in Technical Documents,Juyeon Kang; Patrick Saint-Dizier,,,argmining2014.txt
 1,2014,session,Organizers,,,,argmining2014.txt
-1,2014,talk,Organizing committee,Nancy L. Green (organizer); Kevin D. Ashley (organizer); Diane Litman (organizer); Chris Reed (organizer); Vern Walker (organizer),Organizers,,argmining2014.txt
+1,2014,talk,Organizing committee,Nancy L. Green (organizer); Kevin Ashley (organizer); Diane Litman (organizer); Chris Reed (organizer); Vern Walker (organizer),Organizers,,argmining2014.txt
 2,2016,paper,“What Is Your Evidence?” A Study of Controversial Topics on Social Media,Aseel Addawood; Masooda Bashir,,,argmining2016.txt
 2,2016,paper,Summarizing Multi-Party Argumentative Conversations in Reader Comment on News,Emma Barker; Robert Gaizauskas,,,argmining2016.txt
 2,2016,paper,Argumentative texts and clause types,Maria Becker; Alexis Palmer; Anette Frank,,,argmining2016.txt
 2,2016,paper,Contextual stance classification of opinions: A step towards enthymeme reconstruction in online reviews,Pavithra Rajendran; Danushka Bollegala; Simon Parsons,,,argmining2016.txt
 2,2016,paper,The CASS Technique for Evaluating the Performance of Argument Mining,Rory Duthie; John Lawrence; Katarzyna Budzynska; Chris Reed,,,argmining2016.txt
-2,2016,paper,Extracting Case Law Sentences for Argumentation about the Meaning of Statutory Terms,Jaromír Šavelka; Kevin D. Ashley,,,argmining2016.txt
+2,2016,paper,Extracting Case Law Sentences for Argumentation about the Meaning of Statutory Terms,Jaromír Šavelka; Kevin Ashley,,,argmining2016.txt
 2,2016,paper,Scrutable Feature Sets for Stance Classification,Angrosh Mandya; Advaith Siddharthan; Adam Wyner,,,argmining2016.txt
 2,2016,paper,"Argumentation: Content, Structure, and Relationship with Essay Quality",Beata Beigman Klebanov; Christian Stab; Jill Burstein; Yi Song; Binod Gyawali; Iryna Gurevych,,,argmining2016.txt
 2,2016,paper,Neural Attention Model for Classification of Sentences that Support Promoting/Suppressing Relationship,Yuta Koreeda; Toshihiko Yanase; Kohsuke Yanai; Misa Sato; Yoshiki Niwa,,,argmining2016.txt
@@ -41,106 +41,197 @@ edition,year,kind,title,people,session,track,programme
 2,2016,paper,A Preliminary Study of Disputation Behavior in Online Debating Forum,Zhongyu Wei; Yandi Xia; Chen Li; Yang Liu; Zachary Stallbohm; Yi Li; Yang Jin,,,argmining2016.txt
 2,2016,session,Organizers,,,,argmining2016.txt
 2,2016,talk,Organizing committee,Chris Reed (organizer),Organizers,,argmining2016.txt
-3,2019,paper,Segmentation of Argumentative Texts with Contextualised Word Representations,Georgios Petasis,,,argmining2019.txt
-3,2019,paper,A Cascade Model for Proposition Extraction in Argumentation,Yohan Jo; Jacky Visser; Chris Reed; Eduard Hovy,,,argmining2019.txt
-3,2019,paper,Dissecting Content and Context in Argumentative Relation Analysis,Juri Opitz; Anette Frank,,,argmining2019.txt
-3,2019,paper,Aligning Discourse and Argumentation Structures using Subtrees and Redescription Mining,Laurine Huber; Yannick Toussaint; Charlotte Roze; Mathilde Dargnat; Chloé Braud,,,argmining2019.txt
-3,2019,paper,Transferring Knowledge from Discourse to Arguments: A Case Study with Scientific Abstracts,Pablo Accuosto; Horacio Saggion,,,argmining2019.txt
-3,2019,paper,The Swedish PoliGraph: A Semantic Graph for Argument Mining of Swedish Parliamentary Data,Stian Rødven Eide,,,argmining2019.txt
-3,2019,paper,Towards Effective Rebuttal: Listening Comprehension Using Corpus-Wide Claim Mining,Tamar Lavee; Matan Orbach; Lili Kotlerman; Yoav Kantor; Shai Gretz; Lena Dankin; Michal Jacovi; Yonatan Bilu; Ranit Aharonov; Noam Slonim,,,argmining2019.txt
-3,2019,paper,Lexicon Guided Attentive Neural Network Model for Argument Mining,Jian-Fu Lin; Kuo Yu Huang; Hen-Hsen Huang; Hsin-Hsi Chen,,,argmining2019.txt
-3,2019,paper,Is It Worth the Attention? A Comparative Evaluation of Attention Layers for Argument Unit Segmentation,Maximilian Spliethöver; Jonas Klaff; Hendrik Heuer,,,argmining2019.txt
-3,2019,paper,Argument Component Classification by Relation Identification by Neural Network and TextRank,Mamoru Deguchi; Kazunori Yamaguchi,,,argmining2019.txt
-3,2019,paper,Argumentative Evidences Classification and Argument Scheme Detection Using Tree Kernels,Davide Liga,,,argmining2019.txt
-3,2019,paper,The Utility of Discourse Parsing Features for Predicting Argumentation Structure,Freya Hewett; Roshan Prakash Rane; Nina Harlacher; Manfred Stede,,,argmining2019.txt
-3,2019,paper,Detecting Argumentative Discourse Acts with Linguistic Alignment,Timothy Niven; Hung-Yu Kao,,,argmining2019.txt
-3,2019,paper,Annotation of Rhetorical Moves in Biochemistry Articles,Mohammed Alliheedi; Robert Mercer; Robin Cohen,,,argmining2019.txt
-3,2019,paper,Evaluation of Scientific Elements for Text Similarity in Biomedical Publications,Mariana Neves; Daniel Butzke; Barbara Grune,,,argmining2019.txt
-3,2019,paper,Categorizing Comparative Sentences,Alexander Panchenko; Alexander Bondarenko; Mirco Franzek; Matthias Hagen; Chris Biemann,,,argmining2019.txt
-3,2019,paper,Ranking Passages for Argument Convincingness,Peter Potash; Adam Ferguson; Timothy J. Hazen,,,argmining2019.txt
-3,2019,paper,Gradual Argumentation Evaluation for Stance Aggregation in Automated Fake News Detection,Neema Kotonya; Francesca Toni,,,argmining2019.txt
-3,2019,paper,Persuasion of the Undecided: Language vs. the Listener,Liane Longpre; Esin Durmus; Claire Cardie,,,argmining2019.txt
-3,2019,paper,Towards Assessing Argumentation Annotation - A First Step,Anna Lindahl; Lars Borin; Jacobo Rouces,,,argmining2019.txt
-3,2019,session,Organizers,,,,argmining2019.txt
-3,2019,talk,Organizing committee,Benno Stein (organizer); Henning Wachsmuth (organizer),Organizers,,argmining2019.txt
-4,2024,paper,ARIES: A General Benchmark for Argument Relation Identification,Debela Gemechu; Ramon Ruiz-Dolz; Chris Reed,,,argmining2024.txt
-4,2024,paper,Detecting Scientific Fraud Using Argument Mining,Gabriel Freedman; Francesca Toni,,,argmining2024.txt
-4,2024,paper,DeepCT-enhanced Lexical Argument Retrieval,Alexander Bondarenko; Maik Fröbe; Danik Hollatz; Jan Heinrich Merker; Matthias Hagen,,,argmining2024.txt
-4,2024,paper,Exploiting Dialogue Acts and Context to Identify Argumentative Relations in Online Debates,Stefano Mezza; Wayne Wobcke; Alan Blair,,,argmining2024.txt
-4,2024,paper,Multi-Task Learning Improves Performance in Deep Argument Mining Models,Amirhossein Farzam; Shashank Shekhar; Isaac Mehlhaff; Marco Morucci,,,argmining2024.txt
-4,2024,paper,Computational Modelling of Undercuts in Real-world Arguments,Yuxiao Ye; Simone Teufel,,,argmining2024.txt
-4,2024,paper,MAMKit: A Comprehensive Multimodal Argument Mining Toolkit,Eleonora Mancini; Federico Ruggeri; Stefano Colamonaco; Andrea Zecca; Samuele Marro; Paolo Torroni,,,argmining2024.txt
-4,2024,paper,Overview of DialAM-2024: Argument Mining in Natural Language Dialogues,Ramon Ruiz-Dolz; John Lawrence; Ella Schad; Chris Reed,,,argmining2024.txt
-4,2024,paper,DFKI-MLST at DialAM-2024 Shared Task: System Description,Arne Binder; Tatiana Anikina; Leonhard Hennig; Simon Ostermann,,,argmining2024.txt
-4,2024,paper,KnowComp at DialAM-2024: Fine-tuning Pre-trained Language Models for Dialogical Argument Mining with Inference Anchoring Theory,Yuetong Wu; Yukai Zhou; Baixuan Xu; Weiqi Wang; Yangqiu Song,,,argmining2024.txt
-4,2024,paper,KNOWCOMP POKEMON Team at DialAM-2024: A Two-Stage Pipeline for Detecting Relations in Dialogue Argument Mining,Zihao Zheng; Zhaowei Wang; Qing Zong; Yangqiu Song,,,argmining2024.txt
-4,2024,paper,Pungene at DialAM-2024: Identification of Propositional and Illocutionary Relations,Sirawut Chaixanien; Eugene Choi; Shaden Shaar; Claire Cardie,,,argmining2024.txt
-4,2024,paper,Turiya at DialAM-2024: Inference Anchoring Theory Based LLM Parsers,Sougata Saha; Rohini Srihari,,,argmining2024.txt
-4,2024,paper,Overview of PerspectiveArg2024 The First Shared Task on Perspective Argument Retrieval,Neele Falk; Andreas Waldis; Iryna Gurevych,,,argmining2024.txt
-4,2024,paper,Sövereign at The Perspective Argument Retrieval Shared Task 2024: Using LLMs with Argument Mining,Robert Günzler; Özge Sevgili; Steffen Remus; Chris Biemann; Irina Nikishina,,,argmining2024.txt
-4,2024,paper,Turiya at PerpectiveArg2024: A Multilingual Argument Retriever and Reranker,Sougata Saha; Rohini Srihari,,,argmining2024.txt
-4,2024,paper,Twente-BMS-NLP at PerspectiveArg 2024: Combining Bi-Encoder and Cross-Encoder for Argument Retrieval,Leixin Zhang; Daniel Braun,,,argmining2024.txt
-4,2024,paper,GESIS-DSM at PerpectiveArg2024: A Matter of Style? Socio-Cultural Differences in Argumentation,Maximilian Maurer; Julia Romberg; Myrthe Reuver; Negash Weldekiros; Gabriella Lapesa,,,argmining2024.txt
-4,2024,paper,XFACT Team0331 at PerspectiveArg2024: Sampling from Bounded Clusters for Diverse Relevant Argument Retrieval,Wan Ju Kang; Jiyoung Han; Jaemin Jung; James Thorne,,,argmining2024.txt
-4,2024,session,Organizers,,,,argmining2024.txt
-4,2024,talk,Organizing committee,Yamen Ajjour (organizer); Roy Bar-Haim (organizer); Roxanne El Baff (organizer); Zhexiong Liu (organizer); Gabriella Skitalinskaya (organizer),Organizers,,argmining2024.txt
-5,2025,paper,“The Facts Speak for Themselves”: GPT and Fallacy Classification,Erisa Bytyqi; Annette Hautli-Janisz,,,argmining2025.txt
-5,2025,paper,Exploring LLM Priming Strategies for Few-Shot Stance Classification,Yamen Ajjour; Henning Wachsmuth,,,argmining2025.txt
-5,2025,paper,Toward Reasonable Parrots: Why Large Language Models Should Argue with Us by Design,Elena Musi; Nadin Kökciyan; Khalid Al Khatib; Davide Ceolin; Emmanuelle Dietz; Klara Maximiliane Gutekunst; Annette Hautli-Janisz; Cristián Santibáñez; Jodi Schneider; Jonas Scholz; Cor Steging; Jacky Visser; Henning Wachsmuth,,,argmining2025.txt
-5,2025,paper,Retrieving Argument Graphs Using Vision Transformers,Kilian Bartz; Mirko Lenz; Ralph Bergmann,,,argmining2025.txt
-5,2025,paper,Old but Gold: LLM-Based Features and Shallow Learning Methods for Fine-Grained Controversy Analysis in YouTube Comments,Davide Bassi; Erik Bran Marino; Renata Vieira; Martin Pereira,,,argmining2025.txt
-5,2025,paper,Multi-Agent LLM Debate Unveils the Premise Left Unsaid,Harvey Bonmu Ku; Jeongyeol Shin; Hyoun Jun Lee; Seonok Na; Insu Jeon,,,argmining2025.txt
-5,2025,paper,Leveraging Graph Structural Knowledge to Improve Argument Relation Prediction in Political Debates,Deborah Dore; Stefano Faralli; Serena Villata,,,argmining2025.txt
-5,2025,paper,On Integrating LLMs Into an Argument Annotation Workflow,Robin Schaefer,,,argmining2025.txt
-5,2025,paper,Practical Solutions to Practical Problems in Developing Argument Mining Systems,Debela Gemechu; Ramon Ruiz-Dolz; John Lawrence; Chris Reed,,,argmining2025.txt
-5,2025,paper,Argumentative Analysis of Legal Rulings: A Structured Framework Using Bobbitt’s Typology,Carlotta Giacchetta; Raffaella Bernardi; Barbara Montini; Jacopo Staiano; Serena Tomasi,,,argmining2025.txt
-5,2025,paper,Aspect-Based Opinion Summarization with Argumentation Schemes,Wendi Zhou; Ameer Saadat-Yazdi; Nadin Kökciyan,,,argmining2025.txt
-5,2025,paper,"Investigating Subjective Factors of Argument Strength: Storytelling, Emotions, and Hedging",Carlotta Quensel; Neele Falk; Gabriella Lapesa,,,argmining2025.txt
-5,2025,paper,DebArgVis: An Interactive Visualisation Tool for Exploring Argumentative Dynamics in Debate,Martin Gruber; Zlata Kikteva; Ignaz Rutter; Annette Hautli-Janisz,,,argmining2025.txt
-5,2025,paper,Automatic Identification and Naming of Overlapping and Topic-specific Argumentation Frames,Carolin Schindler; Annalena Aicher; Niklas Rach; Wolfgang Minker,,,argmining2025.txt
-5,2025,paper,A Simple but Effective Context Retrieval for Sequential Sentence Classification in Long Legal Documents,Anas Belfathi; Nicolas Hernandez; Laura Monceaux; Richard Dufour,,,argmining2025.txt
-5,2025,paper,Stance-aware Definition Generation for Argumentative Texts,Natalia Evgrafova; Loic De Langhe; Véronique Hoste; Els Lefever,,,argmining2025.txt
-5,2025,paper,Reproducing the Argument Quality Prediction of Project Debater,Ines Zelch; Matthias Hagen; Benno Stein; Johannes Kiesel,,,argmining2025.txt
-5,2025,paper,Reasoning Under Distress: Mining Claims and Evidence in Mental Health Narratives,Jannis Köckritz; Bahar İlgen; Georges Hattab,,,argmining2025.txt
-5,2025,paper,Multi-Class versus Means-End: Assessing Classification Approaches for Argument Patterns,Maximilian Heinrich; Khalid Al Khatib; Benno Stein,,,argmining2025.txt
-5,2025,paper,From Debates to Diplomacy: Argument Mining Across Political Registers,Maria Poiaganova; Manfred Stede,,,argmining2025.txt
-5,2025,paper,Storytelling in Argumentative Discussions: Exploring the Use of Narratives in ChangeMyView,Sara Nabhani; Khalid Al Khatib; Federico Pianzola; Malvina Nissim,,,argmining2025.txt
-5,2025,paper,Segmentation of Argumentative Texts by Key Statements for Argument Mining from the Web,Ines Zelch; Matthias Hagen; Benno Stein; Johannes Kiesel,,,argmining2025.txt
-5,2025,paper,Overview of the Critical Questions Generation Shared Task,Blanca Calvo Figueras; Jaione Bengoetxea; Maite Heredia; Ekaterina Sviridova; Elena Cabrio; Serena Villata; Rodrigo Agerri,,,argmining2025.txt
-5,2025,paper,StateCloud at Critical Questions Generation: Prompt Engineering for Critical Question Generation,Jinghui Zhang; Dongming Yang; Binghuai Lin,,,argmining2025.txt
-5,2025,paper,Tdnguyen at CQs-Gen 2025: Adapt Large Language Models with Multi-Step Reasoning for Critical Questions Generation,Tien-Dat Nguyen; Duc-Vu Nguyen,,,argmining2025.txt
-5,2025,paper,Webis at CQs-Gen 2025: Prompting and Reranking for Critical Questions,Midhun Kanadan; Johannes Kiesel; Maximilian Heinrich; Benno Stein,,,argmining2025.txt
-5,2025,paper,DayDreamer at CQs-Gen 2025: Generating Critical Questions through Argument Scheme Completion,Wendi Zhou; Ameer Saadat-Yazdi; Nadin Kökciyan,,,argmining2025.txt
-5,2025,paper,CUET_SR34 at CQs-Gen 2025: Critical Question Generation via Few-Shot LLMs – Integrating NER and Argument Schemes,Sajib Bhattacharjee; Tabassum Basher Rashfi; Samia Rahman; Hasan Murad,,,argmining2025.txt
-5,2025,paper,ARG2ST at CQs-Gen 2025: Critical Questions Generation through LLMs and Usefulness-based Selection,Alan Ramponi; Gaudenzia Genoni; Sara Tonelli,,,argmining2025.txt
-5,2025,paper,CriticalBrew at CQs-Gen 2025: Collaborative Multi-Agent Generation and Evaluation of Critical Questions for Arguments,Roxanne El Baff; Dominik Opitz; Diaoulé Diallo,,,argmining2025.txt
-5,2025,paper,ELLIS Alicante at CQs-Gen 2025: Winning the critical thinking questions shared task: LLM-based question generation and selection,Lucile Favero; Daniel Frases; Juan Antonio Pérez-Ortiz; Tanja Käser; Nuria Oliver,,,argmining2025.txt
-5,2025,paper,Mind_Matrix at CQs-Gen 2025: Adaptive Generation of Critical Questions for Argumentative Interventions,Sha Newaz Mahmud; Shahriar Hossain; Samia Rahman; Momtazul Arefin Labib; Hasan Murad,,,argmining2025.txt
-5,2025,paper,COGNAC at CQs-Gen 2025: Generating Critical Questions with LLM-Assisted Prompting and Multiple RAG Variants,Azwad Anjum Islam; Tisa Islam Erana; Mark A. Finlayson,,,argmining2025.txt
-5,2025,paper,TriLLaMa at CQs-Gen 2025: A Two-Stage LLM-Based System for Critical Question Generation,Frieso Turkstra; Sara Nabhani; Khalid Al Khatib,,,argmining2025.txt
-5,2025,paper,Overview of MM-ArgFallacy2025 on Multimodal Argumentative Fallacy Detection and Classification in Political Debates,Eleonora Mancini; Federico Ruggeri; Serena Villata; Paolo Torroni,,,argmining2025.txt
-5,2025,paper,Argumentative Fallacy Detection in Political Debates,Eva Cantín Larumbe; Adriana Chust Vendrell,,,argmining2025.txt
-5,2025,paper,Multimodal Argumentative Fallacy Classification in Political Debates,Warale Avinash Kalyan; Siddharth Pagaria; Chaitra V; Spoorthi H G,,,argmining2025.txt
-5,2025,paper,Prompt-Guided Augmentation and Multi-modal Fusion for Argumentative Fallacy Classification in Political Debates,Abdullah Tahir; Imaan Ibrar; Huma Ameer; Mehwish Fatima; Seemab Latif,,,argmining2025.txt
-5,2025,paper,Leveraging Context for Multimodal Fallacy Classification in Political Debates,Alessio Pittiglio,,,argmining2025.txt
-5,2025,session,Organizers,,,,argmining2025.txt
-5,2025,talk,Organizing committee,Elena Chistova (organizer); Philipp Cimiano (organizer); Shohreh Haddadan (organizer); Gabriella Lapesa (organizer); Ramon Ruiz-Dolz (organizer),Organizers,,argmining2025.txt
-6,2026,paper,STCOR: A Trilevel Syllogism-Driven Reasoning Framework,Keying Yang; Hao Wang; Chengtao Jian; Kai Yang,,,argmining2026.txt
-6,2026,paper,Beyond Logical Forms: LLM-Extracted Patterns for Fallacy Classification,Eleni Papadopulos; Firoj Alam; Giovanni Da San Martino,,,argmining2026.txt
-6,2026,paper,A Three-Level Audit of LLM Alignment for Argument Quality Assessment,Wei-Fan Chen; Jinming Yu; Lucie Flek,,,argmining2026.txt
-6,2026,paper,Topic-Guided Prompting for Argument Stance Classification,Bogdan Octavian Grecu; Oana Cocarascu,,,argmining2026.txt
-6,2026,paper,AMResources: Cataloging Argument Mining Datasets,Dexter Williams; Shiwei Liu; Manfred Stede; Henning Wachsmuth; Jodi Schneider,,,argmining2026.txt
-6,2026,paper,Argument-Based Comparative Question Answering Evaluation Benchmark,Irina Nikishina; Saba Anwar; Nikolay Dolgov; Maria Manina; Daria Ignatenko; Viktor Moskvoretskii; Artem Shelmanov; Tim Baldwin; Chris Biemann,,,argmining2026.txt
-6,2026,paper,Illustrating Arguments with Images Using Aspect-Aware Prompting,Maximilian Heinrich; Sharat Anand; Johannes Kiesel; Benno Stein,,,argmining2026.txt
-6,2026,paper,Do We Need Large Models for Argument Classification? Revisiting the Role of Model Compression,Filip Gampel; Rafał Olszowski; Marcin Pietroń,,,argmining2026.txt
-6,2026,paper,A Neural Approach to Fine-Grained Argumentation Strategy Classification with Emotion and Moral Value Lexicons across Multiple Domains,Mohammad Yeghaneh Abkenar; Weixing Wang; Manfred Stede; Julia Romberg,,,argmining2026.txt
-6,2026,paper,Overview of the UZH Shared Task 2026 on Reconstructing the Reasoning in United Nations Resolutions,Anastassia Shaitarova; Yingqiang Gao; Fatma-Zohra Rezkellah; Reto Gubelmann; Patrick Montjouridès,,,argmining2026.txt
-6,2026,paper,LLM-INSTRUCT at UZH Shared Task 2026: Constraint-Aware Retrieval and Selective Debate for Paragraph-Level Argument Mining,Phuong Huu Vu Tran; Long Minh Vo; Son Nguyen Minh Le; Hoang Van,,,argmining2026.txt
-6,2026,paper,RESOLVENOW at UZH Shared Task 2026: Rule-Based Type Classification with LLM-Driven Multi-Label Tagging for UN Resolutions,Vedant Gupta; Rahul Bhatia; Vaibhav Varshney; Manjunatha Naik,,,argmining2026.txt
-6,2026,paper,Argchestrators at UZH Shared Task 2026: Efficient Argument Mining in UN Resolutions: A Sub-8B Pipeline using Agentic Debate and Heuristic Retrieval,Bogdan Octavian Grecu; Gerrit Quaremba; Elizabeth Black; Denny Vrandečić; Elena Simperl; Oana Cocarascu,,,argmining2026.txt
-6,2026,paper,Prompteam at UZH Shared Task 2026: RAG-Augmented Classification and Cosine-Filtered Relation Prediction for UN Resolutions,Siddhartha Khandelwal; Jyotsana Bhardwaj,,,argmining2026.txt
-6,2026,paper,TypeCoT at UZH Shared Task 2026: Reconstructing Argumentative Structure in UN Resolutions using Type-Informed Chain-of-Thought,Chandan Kumar R S; Vinay Babu Ulli; Jyoti Kumari; Vaibhav Singh,,,argmining2026.txt
-6,2026,paper,POINTERS at UZH Shared Task 2026: Reasoning Probes for Argumentation Mining in UN Resolutions,Sohom Sen; Avina Nakarmi; Xun Song; Aritra Dasgupta,,,argmining2026.txt
-6,2026,paper,HybridArguer at UZH Shared Task 2026: Argument Structure Modeling in Bilingual UN Resolutions with Retrieval-Augmented and Iterative LLM Reasoning,Siddharth Bhargava,,,argmining2026.txt
-6,2026,session,Organizers,,,,argmining2026.txt
-6,2026,talk,Organizing committee,Mohamed Elaraby (organizer); Annette Hautli-Janisz (organizer); Julia Romberg (organizer); Elena Musi (organizer); Federico Ruggeri (organizer); John Lawrence (organizer),Organizers,,argmining2026.txt
+3,2017,paper,200K+ Crowdsourced Political Arguments for a New Chilean Constitution,Constanza Fierro; Claudio Fuentes; Jorge Pérez; Mauricio Quezada,,,argmining2017.txt
+3,2017,paper,Analyzing the Semantic Types of Claims and Premises in an Online Persuasive Forum,Christopher Hidey; Elena Musi; Alyssa Hwang; Smaranda Muresan; Kathy McKeown,,,argmining2017.txt
+3,2017,paper,Annotation of argument structure in Japanese legal documents,Hiroaki Yamada; Simone Teufel; Takenobu Tokunaga,,,argmining2017.txt
+3,2017,paper,Improving Claim Stance Classification with Lexical Knowledge Expansion and Context Utilization,Roy Bar-Haim; Lilach Edelstein; Charles Jochim; Noam Slonim,,,argmining2017.txt
+3,2017,paper,Mining Argumentative Structure from Natural Language text using Automatically Generated Premise-Conclusion Topic Models,John Lawrence; Chris Reed,,,argmining2017.txt
+3,2017,paper,Building an Argument Search Engine for the Web,Henning Wachsmuth; Martin Potthast; Khalid Al Khatib; Yamen Ajjour; Jana Puschmann; Jiani Qu; Jonas Dorsch; Viorel Morari; Janek Bevendorff; Benno Stein,,,argmining2017.txt
+3,2017,paper,Argument Relation Classification Using a Joint Inference Model,Yufang Hou; Charles Jochim,,,argmining2017.txt
+3,2017,paper,Projection of Argumentative Corpora from Source to Target Languages,Ahmet Aker; Huangpan Zhang,,,argmining2017.txt
+3,2017,paper,Manual Identification of Arguments with Implicit Conclusions Using Semantic Rules for Argument Mining,Nancy L. Green,,,argmining2017.txt
+3,2017,paper,Unsupervised corpus–wide claim detection,Ran Levy; Shai Gretz; Benjamin Sznajder; Shay Hummel; Ranit Aharonov; Noam Slonim,,,argmining2017.txt
+3,2017,paper,Using Question-Answering Techniques to Implement a Knowledge-Driven Argument Mining Approach,Patrick Saint-Dizier,,,argmining2017.txt
+3,2017,paper,What works and what does not: Classifier and feature analysis for argument mining,Ahmet Aker; Alfred Sliwa; Yuan Ma; Ruishen Lui; Niravkumar Borad; Seyedeh Ziyaei; Mina Ghobadi,,,argmining2017.txt
+3,2017,paper,Unsupervised Detection of Argumentative Units though Topic Modeling Techniques,Alfio Ferrara; Stefano Montanelli; Georgios Petasis,,,argmining2017.txt
+3,2017,paper,Using Complex Argumentative Interactions to Reconstruct the Argumentative Structure of Large-Scale Debates,John Lawrence; Chris Reed,,,argmining2017.txt
+3,2017,paper,Unit Segmentation of Argumentative Texts,Yamen Ajjour; Wei-Fan Chen; Johannes Kiesel; Henning Wachsmuth; Benno Stein,,,argmining2017.txt
+3,2017,session,Organizers,,,,argmining2017.txt
+3,2017,talk,Organizing committee,Ivan Habernal (organizer); Iryna Gurevych (organizer); Kevin Ashley (organizer); Claire Cardie (organizer); Nancy L. Green (organizer); Diane Litman (organizer); Georgios Petasis (organizer); Chris Reed (organizer); Noam Slonim (organizer); Vern Walker (organizer),Organizers,,argmining2017.txt
+4,2018,paper,Argumentative Link Prediction using Residual Networks and Multi-Objective Learning,Andrea Galassi; Marco Lippi; Paolo Torroni,,,argmining2018.txt
+4,2018,paper,End-to-End Argument Mining for Discussion Threads Based on Parallel Constrained Pointer Architecture,Gaku Morio; Katsuhide Fujita,,,argmining2018.txt
+4,2018,paper,ArguminSci: A Tool for Analyzing Argumentation and Rhetorical Aspects in Scientific Writing,Anne Lauscher; Goran Glavaš; Kai Eckert,,,argmining2018.txt
+4,2018,paper,Evidence Type Classification in Randomized Controlled Trials,Tobias Mayer; Elena Cabrio; Serena Villata,,,argmining2018.txt
+4,2018,paper,Predicting the Usefulness of Amazon Reviews Using Off-The-Shelf Argumentation Mining,Marco Passon; Marco Lippi; Giuseppe Serra; Carlo Tasso,,,argmining2018.txt
+4,2018,paper,An Argument-Annotated Corpus of Scientific Publications,Anne Lauscher; Goran Glavaš; Simone Paolo Ponzetto,,,argmining2018.txt
+4,2018,paper,Annotating Claims in the Vaccination Debate,Benedetta Torsi; Roser Morante,,,argmining2018.txt
+4,2018,paper,Argument Component Classification for Classroom Discussions,Luca Lugini; Diane Litman,,,argmining2018.txt
+4,2018,paper,"Evidence Types, Credibility Factors, and Patterns or Soft Rules for Weighing Conflicting Evidence: Argument Mining in the Context of Legal Rules Governing Evidence Assessment",Vern Walker; Dina Foerster; Julia Monica Ponce; Matthew Rosen,,,argmining2018.txt
+4,2018,paper,Feasible Annotation Scheme for Capturing Policy Argument Reasoning using Argument Templates,Paul Reisert; Naoya Inoue; Tatsuki Kuribayashi; Kentaro Inui,,,argmining2018.txt
+4,2018,paper,Frame- and Entity-Based Knowledge for Common-Sense Argumentative Reasoning,Teresa Botschen; Daniil Sorokin; Iryna Gurevych,,,argmining2018.txt
+4,2018,paper,Incorporating Topic Aspects for Online Comment Convincingness Evaluation,Yunfan Gu; Zhongyu Wei; Maoran Xu; Hao Fu; Yang Liu; Xuanjing Huang,,,argmining2018.txt
+4,2018,paper,Proposed Method for Annotation of Scientific Arguments in Terms of Semantic Relations and Argument Schemes,Nancy L. Green,,,argmining2018.txt
+4,2018,paper,Using context to identify the language of face-saving,Nona Naderi; Graeme Hirst,,,argmining2018.txt
+4,2018,paper,Dave the debater: a retrieval-based and generative argumentative dialogue agent,Dieu Thu Le; Cam-Tu Nguyen; Kim Anh Nguyen,,,argmining2018.txt
+4,2018,paper,PD3: Better Low-Resource Cross-Lingual Transfer By Combining Direct Transfer and Annotation Projection,Steffen Eger; Andreas Rücklé; Iryna Gurevych,,,argmining2018.txt
+4,2018,paper,Cross-Lingual Argumentative Relation Identification: from English to Portuguese,Gil Rocha; Christian Stab; Henrique Lopes Cardoso; Iryna Gurevych,,,argmining2018.txt
+4,2018,paper,More or less controlled elicitation of argumentative text: Enlarging a microtext corpus via crowdsourcing,Maria Skeppstedt; Andreas Peldszus; Manfred Stede,,,argmining2018.txt
+4,2018,session,Organizers,,,,argmining2018.txt
+4,2018,talk,Organizing committee,Noam Slonim (organizer); Ranit Aharonov (organizer),Organizers,,argmining2018.txt
+5,2019,paper,Segmentation of Argumentative Texts with Contextualised Word Representations,Georgios Petasis,,,argmining2019.txt
+5,2019,paper,A Cascade Model for Proposition Extraction in Argumentation,Yohan Jo; Jacky Visser; Chris Reed; Eduard Hovy,,,argmining2019.txt
+5,2019,paper,Dissecting Content and Context in Argumentative Relation Analysis,Juri Opitz; Anette Frank,,,argmining2019.txt
+5,2019,paper,Aligning Discourse and Argumentation Structures using Subtrees and Redescription Mining,Laurine Huber; Yannick Toussaint; Charlotte Roze; Mathilde Dargnat; Chloé Braud,,,argmining2019.txt
+5,2019,paper,Transferring Knowledge from Discourse to Arguments: A Case Study with Scientific Abstracts,Pablo Accuosto; Horacio Saggion,,,argmining2019.txt
+5,2019,paper,The Swedish PoliGraph: A Semantic Graph for Argument Mining of Swedish Parliamentary Data,Stian Rødven Eide,,,argmining2019.txt
+5,2019,paper,Towards Effective Rebuttal: Listening Comprehension Using Corpus-Wide Claim Mining,Tamar Lavee; Matan Orbach; Lili Kotlerman; Yoav Kantor; Shai Gretz; Lena Dankin; Michal Jacovi; Yonatan Bilu; Ranit Aharonov; Noam Slonim,,,argmining2019.txt
+5,2019,paper,Lexicon Guided Attentive Neural Network Model for Argument Mining,Jian-Fu Lin; Kuo Yu Huang; Hen-Hsen Huang; Hsin-Hsi Chen,,,argmining2019.txt
+5,2019,paper,Is It Worth the Attention? A Comparative Evaluation of Attention Layers for Argument Unit Segmentation,Maximilian Spliethöver; Jonas Klaff; Hendrik Heuer,,,argmining2019.txt
+5,2019,paper,Argument Component Classification by Relation Identification by Neural Network and TextRank,Mamoru Deguchi; Kazunori Yamaguchi,,,argmining2019.txt
+5,2019,paper,Argumentative Evidences Classification and Argument Scheme Detection Using Tree Kernels,Davide Liga,,,argmining2019.txt
+5,2019,paper,The Utility of Discourse Parsing Features for Predicting Argumentation Structure,Freya Hewett; Roshan Prakash Rane; Nina Harlacher; Manfred Stede,,,argmining2019.txt
+5,2019,paper,Detecting Argumentative Discourse Acts with Linguistic Alignment,Timothy Niven; Hung-Yu Kao,,,argmining2019.txt
+5,2019,paper,Annotation of Rhetorical Moves in Biochemistry Articles,Mohammed Alliheedi; Robert Mercer; Robin Cohen,,,argmining2019.txt
+5,2019,paper,Evaluation of Scientific Elements for Text Similarity in Biomedical Publications,Mariana Neves; Daniel Butzke; Barbara Grune,,,argmining2019.txt
+5,2019,paper,Categorizing Comparative Sentences,Alexander Panchenko; Alexander Bondarenko; Mirco Franzek; Matthias Hagen; Chris Biemann,,,argmining2019.txt
+5,2019,paper,Ranking Passages for Argument Convincingness,Peter Potash; Adam Ferguson; Timothy J. Hazen,,,argmining2019.txt
+5,2019,paper,Gradual Argumentation Evaluation for Stance Aggregation in Automated Fake News Detection,Neema Kotonya; Francesca Toni,,,argmining2019.txt
+5,2019,paper,Persuasion of the Undecided: Language vs. the Listener,Liane Longpre; Esin Durmus; Claire Cardie,,,argmining2019.txt
+5,2019,paper,Towards Assessing Argumentation Annotation - A First Step,Anna Lindahl; Lars Borin; Jacobo Rouces,,,argmining2019.txt
+5,2019,session,Organizers,,,,argmining2019.txt
+5,2019,talk,Organizing committee,Benno Stein (organizer); Henning Wachsmuth (organizer),Organizers,,argmining2019.txt
+6,2021,paper,Argument Mining on Twitter: A Case Study on the Planned Parenthood Debate,Muhammad Mahad Afzal Bhatti; Ahsan Suheer Ahmad; Joonsuk Park,,,argmining2021.txt
+6,2021,paper,Multi-task and Multi-corpora Training Strategies to Enhance Argumentative Sentence Linking Performance,Jan Wira Gotama Putra; Simone Teufel; Takenobu Tokunaga,,,argmining2021.txt
+6,2021,paper,Explainable Unsupervised Argument Similarity Rating with Abstract Meaning Representation and Conclusion Generation,Juri Opitz; Philipp Heinisch; Philipp Wiesenbach; Philipp Cimiano; Anette Frank,,,argmining2021.txt
+6,2021,paper,Image Retrieval for Arguments Using Stance-Aware Query Expansion,Johannes Kiesel; Nico Reichenbach; Benno Stein; Martin Potthast,,,argmining2021.txt
+6,2021,paper,Is Stance Detection Topic-Independent and Cross-topic Generalizable? - A Reproduction Study,Myrthe Reuver; Suzan Verberne; Roser Morante; Antske Fokkens,,,argmining2021.txt
+6,2021,paper,Exploring Methodologies for Collecting High-Quality Implicit Reasoning in Arguments,Keshav Singh; Farjana Sultana Mim; Naoya Inoue; Shoichi Naito; Kentaro Inui,,,argmining2021.txt
+6,2021,paper,Assessing the Sufficiency of Arguments through Conclusion Generation,Timon Gurcke; Milad Alshomary; Henning Wachsmuth,,,argmining2021.txt
+6,2021,paper,M-Arg: Multimodal Argument Mining Dataset for Political Debates with Audio and Transcripts,Rafael Mestre; Razvan Milicin; Stuart E. Middleton; Matt Ryan; Jiatong Zhu; Timothy J. Norman,,,argmining2021.txt
+6,2021,paper,Citizen Involvement in Urban Planning - How Can Municipalities Be Supported in Evaluating Public Participation Processes for Mobility Transitions?,Julia Romberg; Stefan Conrad,,,argmining2021.txt
+6,2021,paper,Argumentation Mining in Scientific Literature for Sustainable Development,Aris Fergadis; Dimitris Pappas; Antonia Karamolegkou; Haris Papageorgiou,,,argmining2021.txt
+6,2021,paper,Bayesian Argumentation-Scheme Networks: A Probabilistic Model of Argument Validity Facilitated by Argumentation Schemes,Takahiro Kondo; Koki Washio; Katsuhiko Hayashi; Yusuke Miyao,,,argmining2021.txt
+6,2021,paper,Multilingual Counter Narrative Type Classification,Yi-Ling Chung; Marco Guerini; Rodrigo Agerri,,,argmining2021.txt
+6,2021,paper,Predicting Moderation of Deliberative Arguments: Is Argument Quality the Key?,Neele Falk; Iman Jundi; Eva Maria Vecchi; Gabriella Lapesa,,,argmining2021.txt
+6,2021,paper,Self-trained Pretrained Language Models for Evidence Detection,Mohamed Elaraby; Diane Litman,,,argmining2021.txt
+6,2021,paper,Multi-task Learning in Argument Mining for Persuasive Online Discussions,Nhat Tran; Diane Litman,,,argmining2021.txt
+6,2021,paper,Overview of the 2021 Key Point Analysis Shared Task,Roni Friedman; Lena Dankin; Yufang Hou; Ranit Aharonov; Yoav Katz; Noam Slonim,,,argmining2021.txt
+6,2021,paper,Matching The Statements: A Simple and Accurate Model for Key Point Analysis,Viet Hoang Phan; Tien Long Nguyen; Duc Long Nguyen; Ngoc Khanh Doan,,,argmining2021.txt
+6,2021,paper,Modern Talking in Key Point Analysis: Key Point Matching using Pretrained Encoders,Jan Heinrich Reimer; Thi Kim Hanh Luu; Max Henze; Yamen Ajjour,,,argmining2021.txt
+6,2021,paper,Key Point Analysis via Contrastive Learning and Extractive Argument Summarization,Milad Alshomary; Timon Gurcke; Shahbaz Syed; Philipp Heinisch; Maximilian Spliethöver; Philipp Cimiano; Martin Potthast; Henning Wachsmuth,,,argmining2021.txt
+6,2021,paper,Key Point Matching with Transformers,Emanuele Cosenza,,,argmining2021.txt
+6,2021,paper,Team Enigma at ArgMining-EMNLP 2021: Leveraging Pre-trained Language Models for Key Point Matching,Manav Nitin Kapadnis; Sohan Patnaik; Siba Smarak Panigrahi; Varun Madhavan; Abhilash Nandy,,,argmining2021.txt
+6,2021,session,Talks and panels,,,,argmining2021.txt
+6,2021,invited,Invited talk,Anthony Hunter,Talks and panels,,argmining2021.txt
+6,2021,invited,Invited talk,Lu Wang,Talks and panels,,argmining2021.txt
+6,2021,session,Organizers,,,,argmining2021.txt
+6,2021,talk,Organizing committee,Khalid Al Khatib (organizer); Yufang Hou (organizer); Manfred Stede (organizer),Organizers,,argmining2021.txt
+7,2023,paper,Detecting Argumentative Fallacies in the Wild: Problems and Limitations of Large Language Models,Ramon Ruiz-Dolz; John Lawrence,,,argmining2023.txt
+7,2023,paper,Using Masked Language Model Probabilities of Connectives for Stance Detection in English Discourse,Regina Stodden; Laura Kallmeyer; Lea Kawaletz; Heidrun Dorgeloh,,,argmining2023.txt
+7,2023,paper,Teach Me How to Argue: A Survey on NLP Feedback Systems in Argumentation,Camelia Guerraoui; Paul Reisert; Naoya Inoue; Farjana Sultana Mim; Keshav Singh; Jungmin Choi; Irfan Robbani; Shoichi Naito; Wenzhi Wang; Kentaro Inui,,,argmining2023.txt
+7,2023,paper,Constituency Tree Representation for Argument Unit Recognition,Samuel Guilluy; Florian Mehats; Billal Chouli,,,argmining2023.txt
+7,2023,paper,Stance-Aware Re-Ranking for Non-factual Comparative Queries,Jan Heinrich Reimer; Alexander Bondarenko; Maik Fröbe; Matthias Hagen,,,argmining2023.txt
+7,2023,paper,Legal Argument Extraction from Court Judgements using Integer Linear Programming,Basit Ali; Sachin Pawar; Girish Palshikar; Anindita Sinha Banerjee; Dhirendra Singh,,,argmining2023.txt
+7,2023,paper,Argument Detection in Student Essays under Resource Constraints,Omid Kashefi; Sophia Chan; Swapna Somasundaran,,,argmining2023.txt
+7,2023,paper,Towards Fine-Grained Argumentation Strategy Analysis in Persuasive Essays,Robin Schaefer; René Knaebel; Manfred Stede,,,argmining2023.txt
+7,2023,paper,Dimensionality Reduction for Machine Learning-based Argument Mining,Andrés Segura-Tinoco; Iván Cantador,,,argmining2023.txt
+7,2023,paper,On the Impact of Reconstruction and Context for Argument Prediction in Natural Debate,Zlata Kikteva; Alexander Trautsch; Patrick Katzer; Mirko Oest; Steffen Herbold; Annette Hautli-Janisz,,,argmining2023.txt
+7,2023,paper,Unsupervised argument reframing with a counterfactual-based approach,Philipp Heinisch; Dimitry Mindlin; Philipp Cimiano,,,argmining2023.txt
+7,2023,paper,Overview of ImageArg-2023: The First Shared Task in Multimodal Argument Mining,Zhexiong Liu; Mohamed Elaraby; Yang Zhong; Diane Litman,,,argmining2023.txt
+7,2023,paper,IUST at ImageArg: The First Shared Task in Multimodal Argument Mining,Melika Nobakhtian; Ghazal Zamaninejad; Erfan Moosavi Monazzah; Sauleh Eetemadi,,,argmining2023.txt
+7,2023,paper,"TILFA: A Unified Framework for Text, Image, and Layout Fusion in Argument Mining",Qing Zong; Zhaowei Wang; Baixuan Xu; Tianshi Zheng; Haochen Shi; Weiqi Wang; Yangqiu Song; Ginny Wong; Simon See,,,argmining2023.txt
+7,2023,paper,A General Framework for Multimodal Argument Persuasiveness Classification of Tweets,Mohammad Soltani; Julia Romberg,,,argmining2023.txt
+7,2023,paper,Webis @ ImageArg 2023: Embedding-based Stance and Persuasiveness Classification,Islam Torky; Simon Ruth; Shashi Sharma; Mohamed Salama; Krishna Chaitanya; Tim Gollub; Johannes Kiesel; Benno Stein,,,argmining2023.txt
+7,2023,paper,GC-Hunter at ImageArg Shared Task: Multi-Modal Stance and Persuasiveness Learning,Mohammad Shokri; Sarah Ita Levitan,,,argmining2023.txt
+7,2023,paper,Argumentative Stance Prediction: An Exploratory Study on Multimodality and Few-Shot Learning,Arushi Sharma; Abhibha Gupta; Maneesh Bilalpur,,,argmining2023.txt
+7,2023,paper,SPLIT: Stance and Persuasion Prediction with Multi-modal on Image and Textual Information,Jing Zhang; Shaojun Yu; Xuan Li; Jia Geng; Zhiyuan Zheng; Joyce Ho,,,argmining2023.txt
+7,2023,paper,Semantists at ImageArg-2023: Exploring Cross-modal Contrastive and Ensemble Models for Multimodal Stance and Persuasiveness Classification,Kanagasabai Rajaraman; Hariram Veeramani; Saravanan Rajamanickam; Adam Maciej Westerski; Jung-Jae Kim,,,argmining2023.txt
+7,2023,paper,Overview of PragTag-2023: Low-Resource Multi-Domain Pragmatic Tagging of Peer Reviews,Nils Dycke; Ilia Kuznetsov; Iryna Gurevych,,,argmining2023.txt
+7,2023,paper,CATALPA_EduNLP at PragTag-2023,Yuning Ding; Marie Bexte; Andrea Horbach,,,argmining2023.txt
+7,2023,paper,DeepBlueAI at PragTag-2023:Ensemble-based Text Classification Approaches under Limited Data Resources,Zhipeng Luo; Jiahui Wang; Yihao Guo,,,argmining2023.txt
+7,2023,paper,MILAB at PragTag-2023: Enhancing Cross-Domain Generalization through Data Augmentation with Reduced Uncertainty,Yoonsang Lee; Dongryeol Lee; Kyomin Jung,,,argmining2023.txt
+7,2023,paper,NUS-IDS at PragTag-2023: Improving Pragmatic Tagging of Peer Reviews through Unlabeled Data,Sujatha Das Gollapalli; Yixin Huang; See-Kiong Ng,,,argmining2023.txt
+7,2023,paper,SuryaKiran at PragTag 2023 - Benchmarking Domain Adaptation using Masked Language Modeling in Natural Language Processing For Specialized Data,Kunal Suri; Prakhar Mishra; Albert Nanda,,,argmining2023.txt
+7,2023,session,Organizers,,,,argmining2023.txt
+7,2023,talk,Organizing committee,Milad Alshomary (organizer); Chung-Chi Chen (organizer); Smaranda Muresan (organizer); Joonsuk Park (organizer); Julia Romberg (organizer),Organizers,,argmining2023.txt
+8,2024,paper,ARIES: A General Benchmark for Argument Relation Identification,Debela Gemechu; Ramon Ruiz-Dolz; Chris Reed,,,argmining2024.txt
+8,2024,paper,Detecting Scientific Fraud Using Argument Mining,Gabriel Freedman; Francesca Toni,,,argmining2024.txt
+8,2024,paper,DeepCT-enhanced Lexical Argument Retrieval,Alexander Bondarenko; Maik Fröbe; Danik Hollatz; Jan Heinrich Reimer; Matthias Hagen,,,argmining2024.txt
+8,2024,paper,Exploiting Dialogue Acts and Context to Identify Argumentative Relations in Online Debates,Stefano Mezza; Wayne Wobcke; Alan Blair,,,argmining2024.txt
+8,2024,paper,Multi-Task Learning Improves Performance in Deep Argument Mining Models,Amirhossein Farzam; Shashank Shekhar; Isaac Mehlhaff; Marco Morucci,,,argmining2024.txt
+8,2024,paper,Computational Modelling of Undercuts in Real-world Arguments,Yuxiao Ye; Simone Teufel,,,argmining2024.txt
+8,2024,paper,MAMKit: A Comprehensive Multimodal Argument Mining Toolkit,Eleonora Mancini; Federico Ruggeri; Stefano Colamonaco; Andrea Zecca; Samuele Marro; Paolo Torroni,,,argmining2024.txt
+8,2024,paper,Overview of DialAM-2024: Argument Mining in Natural Language Dialogues,Ramon Ruiz-Dolz; John Lawrence; Ella Schad; Chris Reed,,,argmining2024.txt
+8,2024,paper,DFKI-MLST at DialAM-2024 Shared Task: System Description,Arne Binder; Tatiana Anikina; Leonhard Hennig; Simon Ostermann,,,argmining2024.txt
+8,2024,paper,KnowComp at DialAM-2024: Fine-tuning Pre-trained Language Models for Dialogical Argument Mining with Inference Anchoring Theory,Yuetong Wu; Yukai Zhou; Baixuan Xu; Weiqi Wang; Yangqiu Song,,,argmining2024.txt
+8,2024,paper,KNOWCOMP POKEMON Team at DialAM-2024: A Two-Stage Pipeline for Detecting Relations in Dialogue Argument Mining,Zihao Zheng; Zhaowei Wang; Qing Zong; Yangqiu Song,,,argmining2024.txt
+8,2024,paper,Pungene at DialAM-2024: Identification of Propositional and Illocutionary Relations,Sirawut Chaixanien; Eugene Choi; Shaden Shaar; Claire Cardie,,,argmining2024.txt
+8,2024,paper,Turiya at DialAM-2024: Inference Anchoring Theory Based LLM Parsers,Sougata Saha; Rohini Srihari,,,argmining2024.txt
+8,2024,paper,Overview of PerspectiveArg2024 The First Shared Task on Perspective Argument Retrieval,Neele Falk; Andreas Waldis; Iryna Gurevych,,,argmining2024.txt
+8,2024,paper,Sövereign at The Perspective Argument Retrieval Shared Task 2024: Using LLMs with Argument Mining,Robert Günzler; Özge Sevgili; Steffen Remus; Chris Biemann; Irina Nikishina,,,argmining2024.txt
+8,2024,paper,Turiya at PerpectiveArg2024: A Multilingual Argument Retriever and Reranker,Sougata Saha; Rohini Srihari,,,argmining2024.txt
+8,2024,paper,Twente-BMS-NLP at PerspectiveArg 2024: Combining Bi-Encoder and Cross-Encoder for Argument Retrieval,Leixin Zhang; Daniel Braun,,,argmining2024.txt
+8,2024,paper,GESIS-DSM at PerpectiveArg2024: A Matter of Style? Socio-Cultural Differences in Argumentation,Maximilian Maurer; Julia Romberg; Myrthe Reuver; Negash Weldekiros; Gabriella Lapesa,,,argmining2024.txt
+8,2024,paper,XFACT Team0331 at PerspectiveArg2024: Sampling from Bounded Clusters for Diverse Relevant Argument Retrieval,Wan Ju Kang; Jiyoung Han; Jaemin Jung; James Thorne,,,argmining2024.txt
+8,2024,session,Organizers,,,,argmining2024.txt
+8,2024,talk,Organizing committee,Yamen Ajjour (organizer); Roy Bar-Haim (organizer); Roxanne El Baff (organizer); Zhexiong Liu (organizer); Gabriella Skitalinskaya (organizer),Organizers,,argmining2024.txt
+9,2025,paper,“The Facts Speak for Themselves”: GPT and Fallacy Classification,Erisa Bytyqi; Annette Hautli-Janisz,,,argmining2025.txt
+9,2025,paper,Exploring LLM Priming Strategies for Few-Shot Stance Classification,Yamen Ajjour; Henning Wachsmuth,,,argmining2025.txt
+9,2025,paper,Toward Reasonable Parrots: Why Large Language Models Should Argue with Us by Design,Elena Musi; Nadin Kökciyan; Khalid Al Khatib; Davide Ceolin; Emmanuelle Dietz; Klara Maximiliane Gutekunst; Annette Hautli-Janisz; Cristián Santibáñez; Jodi Schneider; Jonas Scholz; Cor Steging; Jacky Visser; Henning Wachsmuth,,,argmining2025.txt
+9,2025,paper,Retrieving Argument Graphs Using Vision Transformers,Kilian Bartz; Mirko Lenz; Ralph Bergmann,,,argmining2025.txt
+9,2025,paper,Old but Gold: LLM-Based Features and Shallow Learning Methods for Fine-Grained Controversy Analysis in YouTube Comments,Davide Bassi; Erik Bran Marino; Renata Vieira; Martin Pereira,,,argmining2025.txt
+9,2025,paper,Multi-Agent LLM Debate Unveils the Premise Left Unsaid,Harvey Bonmu Ku; Jeongyeol Shin; Hyoun Jun Lee; Seonok Na; Insu Jeon,,,argmining2025.txt
+9,2025,paper,Leveraging Graph Structural Knowledge to Improve Argument Relation Prediction in Political Debates,Deborah Dore; Stefano Faralli; Serena Villata,,,argmining2025.txt
+9,2025,paper,On Integrating LLMs Into an Argument Annotation Workflow,Robin Schaefer,,,argmining2025.txt
+9,2025,paper,Practical Solutions to Practical Problems in Developing Argument Mining Systems,Debela Gemechu; Ramon Ruiz-Dolz; John Lawrence; Chris Reed,,,argmining2025.txt
+9,2025,paper,Argumentative Analysis of Legal Rulings: A Structured Framework Using Bobbitt’s Typology,Carlotta Giacchetta; Raffaella Bernardi; Barbara Montini; Jacopo Staiano; Serena Tomasi,,,argmining2025.txt
+9,2025,paper,Aspect-Based Opinion Summarization with Argumentation Schemes,Wendi Zhou; Ameer Saadat-Yazdi; Nadin Kökciyan,,,argmining2025.txt
+9,2025,paper,"Investigating Subjective Factors of Argument Strength: Storytelling, Emotions, and Hedging",Carlotta Quensel; Neele Falk; Gabriella Lapesa,,,argmining2025.txt
+9,2025,paper,DebArgVis: An Interactive Visualisation Tool for Exploring Argumentative Dynamics in Debate,Martin Gruber; Zlata Kikteva; Ignaz Rutter; Annette Hautli-Janisz,,,argmining2025.txt
+9,2025,paper,Automatic Identification and Naming of Overlapping and Topic-specific Argumentation Frames,Carolin Schindler; Annalena Aicher; Niklas Rach; Wolfgang Minker,,,argmining2025.txt
+9,2025,paper,A Simple but Effective Context Retrieval for Sequential Sentence Classification in Long Legal Documents,Anas Belfathi; Nicolas Hernandez; Laura Monceaux; Richard Dufour,,,argmining2025.txt
+9,2025,paper,Stance-aware Definition Generation for Argumentative Texts,Natalia Evgrafova; Loic De Langhe; Véronique Hoste; Els Lefever,,,argmining2025.txt
+9,2025,paper,Reproducing the Argument Quality Prediction of Project Debater,Ines Zelch; Matthias Hagen; Benno Stein; Johannes Kiesel,,,argmining2025.txt
+9,2025,paper,Reasoning Under Distress: Mining Claims and Evidence in Mental Health Narratives,Jannis Köckritz; Bahar İlgen; Georges Hattab,,,argmining2025.txt
+9,2025,paper,Multi-Class versus Means-End: Assessing Classification Approaches for Argument Patterns,Maximilian Heinrich; Khalid Al Khatib; Benno Stein,,,argmining2025.txt
+9,2025,paper,From Debates to Diplomacy: Argument Mining Across Political Registers,Maria Poiaganova; Manfred Stede,,,argmining2025.txt
+9,2025,paper,Storytelling in Argumentative Discussions: Exploring the Use of Narratives in ChangeMyView,Sara Nabhani; Khalid Al Khatib; Federico Pianzola; Malvina Nissim,,,argmining2025.txt
+9,2025,paper,Segmentation of Argumentative Texts by Key Statements for Argument Mining from the Web,Ines Zelch; Matthias Hagen; Benno Stein; Johannes Kiesel,,,argmining2025.txt
+9,2025,paper,Overview of the Critical Questions Generation Shared Task,Blanca Calvo Figueras; Jaione Bengoetxea; Maite Heredia; Ekaterina Sviridova; Elena Cabrio; Serena Villata; Rodrigo Agerri,,,argmining2025.txt
+9,2025,paper,StateCloud at Critical Questions Generation: Prompt Engineering for Critical Question Generation,Jinghui Zhang; Dongming Yang; Binghuai Lin,,,argmining2025.txt
+9,2025,paper,Tdnguyen at CQs-Gen 2025: Adapt Large Language Models with Multi-Step Reasoning for Critical Questions Generation,Tien-Dat Nguyen; Duc-Vu Nguyen,,,argmining2025.txt
+9,2025,paper,Webis at CQs-Gen 2025: Prompting and Reranking for Critical Questions,Midhun Kanadan; Johannes Kiesel; Maximilian Heinrich; Benno Stein,,,argmining2025.txt
+9,2025,paper,DayDreamer at CQs-Gen 2025: Generating Critical Questions through Argument Scheme Completion,Wendi Zhou; Ameer Saadat-Yazdi; Nadin Kökciyan,,,argmining2025.txt
+9,2025,paper,CUET_SR34 at CQs-Gen 2025: Critical Question Generation via Few-Shot LLMs – Integrating NER and Argument Schemes,Sajib Bhattacharjee; Tabassum Basher Rashfi; Samia Rahman; Hasan Murad,,,argmining2025.txt
+9,2025,paper,ARG2ST at CQs-Gen 2025: Critical Questions Generation through LLMs and Usefulness-based Selection,Alan Ramponi; Gaudenzia Genoni; Sara Tonelli,,,argmining2025.txt
+9,2025,paper,CriticalBrew at CQs-Gen 2025: Collaborative Multi-Agent Generation and Evaluation of Critical Questions for Arguments,Roxanne El Baff; Dominik Opitz; Diaoulé Diallo,,,argmining2025.txt
+9,2025,paper,ELLIS Alicante at CQs-Gen 2025: Winning the critical thinking questions shared task: LLM-based question generation and selection,Lucile Favero; Daniel Frases; Juan Antonio Pérez-Ortiz; Tanja Käser; Nuria Oliver,,,argmining2025.txt
+9,2025,paper,Mind_Matrix at CQs-Gen 2025: Adaptive Generation of Critical Questions for Argumentative Interventions,Sha Newaz Mahmud; Shahriar Hossain; Samia Rahman; Momtazul Arefin Labib; Hasan Murad,,,argmining2025.txt
+9,2025,paper,COGNAC at CQs-Gen 2025: Generating Critical Questions with LLM-Assisted Prompting and Multiple RAG Variants,Azwad Anjum Islam; Tisa Islam Erana; Mark A. Finlayson,,,argmining2025.txt
+9,2025,paper,TriLLaMa at CQs-Gen 2025: A Two-Stage LLM-Based System for Critical Question Generation,Frieso Turkstra; Sara Nabhani; Khalid Al Khatib,,,argmining2025.txt
+9,2025,paper,Overview of MM-ArgFallacy2025 on Multimodal Argumentative Fallacy Detection and Classification in Political Debates,Eleonora Mancini; Federico Ruggeri; Serena Villata; Paolo Torroni,,,argmining2025.txt
+9,2025,paper,Argumentative Fallacy Detection in Political Debates,Eva Cantín Larumbe; Adriana Chust Vendrell,,,argmining2025.txt
+9,2025,paper,Multimodal Argumentative Fallacy Classification in Political Debates,Warale Avinash Kalyan; Siddharth Pagaria; Chaitra V; Spoorthi H G,,,argmining2025.txt
+9,2025,paper,Prompt-Guided Augmentation and Multi-modal Fusion for Argumentative Fallacy Classification in Political Debates,Abdullah Tahir; Imaan Ibrar; Huma Ameer; Mehwish Fatima; Seemab Latif,,,argmining2025.txt
+9,2025,paper,Leveraging Context for Multimodal Fallacy Classification in Political Debates,Alessio Pittiglio,,,argmining2025.txt
+9,2025,session,Organizers,,,,argmining2025.txt
+9,2025,talk,Organizing committee,Elena Chistova (organizer); Philipp Cimiano (organizer); Shohreh Haddadan (organizer); Gabriella Lapesa (organizer); Ramon Ruiz-Dolz (organizer),Organizers,,argmining2025.txt
+10,2026,paper,STCOR: A Trilevel Syllogism-Driven Reasoning Framework,Keying Yang; Hao Wang; Chengtao Jian; Kai Yang,,,argmining2026.txt
+10,2026,paper,Beyond Logical Forms: LLM-Extracted Patterns for Fallacy Classification,Eleni Papadopulos; Firoj Alam; Giovanni Da San Martino,,,argmining2026.txt
+10,2026,paper,A Three-Level Audit of LLM Alignment for Argument Quality Assessment,Wei-Fan Chen; Jinming Yu; Lucie Flek,,,argmining2026.txt
+10,2026,paper,Topic-Guided Prompting for Argument Stance Classification,Bogdan Octavian Grecu; Oana Cocarascu,,,argmining2026.txt
+10,2026,paper,AMResources: Cataloging Argument Mining Datasets,Dexter Williams; Shiwei Liu; Manfred Stede; Henning Wachsmuth; Jodi Schneider,,,argmining2026.txt
+10,2026,paper,Argument-Based Comparative Question Answering Evaluation Benchmark,Irina Nikishina; Saba Anwar; Nikolay Dolgov; Maria Manina; Daria Ignatenko; Viktor Moskvoretskii; Artem Shelmanov; Tim Baldwin; Chris Biemann,,,argmining2026.txt
+10,2026,paper,Illustrating Arguments with Images Using Aspect-Aware Prompting,Maximilian Heinrich; Sharat Anand; Johannes Kiesel; Benno Stein,,,argmining2026.txt
+10,2026,paper,Do We Need Large Models for Argument Classification? Revisiting the Role of Model Compression,Filip Gampel; Rafał Olszowski; Marcin Pietroń,,,argmining2026.txt
+10,2026,paper,A Neural Approach to Fine-Grained Argumentation Strategy Classification with Emotion and Moral Value Lexicons across Multiple Domains,Mohammad Yeghaneh Abkenar; Weixing Wang; Manfred Stede; Julia Romberg,,,argmining2026.txt
+10,2026,paper,Overview of the UZH Shared Task 2026 on Reconstructing the Reasoning in United Nations Resolutions,Anastassia Shaitarova; Yingqiang Gao; Fatma-Zohra Rezkellah; Reto Gubelmann; Patrick Montjouridès,,,argmining2026.txt
+10,2026,paper,LLM-INSTRUCT at UZH Shared Task 2026: Constraint-Aware Retrieval and Selective Debate for Paragraph-Level Argument Mining,Phuong Huu Vu Tran; Long Minh Vo; Son Nguyen Minh Le; Hoang Van,,,argmining2026.txt
+10,2026,paper,RESOLVENOW at UZH Shared Task 2026: Rule-Based Type Classification with LLM-Driven Multi-Label Tagging for UN Resolutions,Vedant Gupta; Rahul Bhatia; Vaibhav Varshney; Manjunatha Naik,,,argmining2026.txt
+10,2026,paper,Argchestrators at UZH Shared Task 2026: Efficient Argument Mining in UN Resolutions: A Sub-8B Pipeline using Agentic Debate and Heuristic Retrieval,Bogdan Octavian Grecu; Gerrit Quaremba; Elizabeth Black; Denny Vrandečić; Elena Simperl; Oana Cocarascu,,,argmining2026.txt
+10,2026,paper,Prompteam at UZH Shared Task 2026: RAG-Augmented Classification and Cosine-Filtered Relation Prediction for UN Resolutions,Siddhartha Khandelwal; Jyotsana Bhardwaj,,,argmining2026.txt
+10,2026,paper,TypeCoT at UZH Shared Task 2026: Reconstructing Argumentative Structure in UN Resolutions using Type-Informed Chain-of-Thought,Chandan Kumar R S; Vinay Babu Ulli; Jyoti Kumari; Vaibhav Singh,,,argmining2026.txt
+10,2026,paper,POINTERS at UZH Shared Task 2026: Reasoning Probes for Argumentation Mining in UN Resolutions,Sohom Sen; Avina Nakarmi; Xun Song; Aritra Dasgupta,,,argmining2026.txt
+10,2026,paper,HybridArguer at UZH Shared Task 2026: Argument Structure Modeling in Bilingual UN Resolutions with Retrieval-Augmented and Iterative LLM Reasoning,Siddharth Bhargava,,,argmining2026.txt
+10,2026,session,Organizers,,,,argmining2026.txt
+10,2026,talk,Organizing committee,Mohamed Elaraby (organizer); Annette Hautli-Janisz (organizer); Julia Romberg (organizer); Elena Musi (organizer); Federico Ruggeri (organizer); John Lawrence (organizer),Organizers,,argmining2026.txt

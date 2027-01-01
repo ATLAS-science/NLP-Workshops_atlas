@@ -1,0 +1,56 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Tracing and Manipulating intermediate values in Neural Math Problem Solvers,Yuta Matsumoto; Benjamin Heinzerling; Masashi Yoshikawa; Kentaro Inui,,,mathnlp2022.txt
+1,2022,paper,Investigating Math Word Problems using Pretrained Multilingual Language Models,Minghuan Tan; Lei Wang; Lingxiao Jiang; Jing Jiang,,,mathnlp2022.txt
+1,2022,paper,Induced Natural Language Rationales and Interleaved Markup Tokens Enable Extrapolation in Large Language Models,Mirelle Candida Bueno; Carlos Gemmell; Jeff Dalton; Roberto Lotufo; Rodrigo Nogueira,,,mathnlp2022.txt
+1,2022,paper,Towards Autoformalization of Mathematics and Code Correctness: Experiments with Elementary Proofs,Garett Cunningham; Razvan Bunescu; David Juedes,,,mathnlp2022.txt
+1,2022,paper,Numerical Correlation in Text,Daniel Spokoyny; Chien-Sheng Wu; Caiming Xiong,,,mathnlp2022.txt
+1,2022,paper,Extracting Operator Trees from Model Embeddings,Anja Reusch; Wolfgang Lehner,,,mathnlp2022.txt
+1,2022,paper,End-to-End Evaluation of a Spoken Dialogue System for Learning Basic Mathematics,Eda Okur; Saurav Sahay; Roddy Fuentes Alba; Lama Nachman,,,mathnlp2022.txt
+1,2022,session,Talks and panels,,,,mathnlp2022.txt
+1,2022,invited,LLMs-as-a-Service: Harnessing the power of Foundation Models for Challenging Reasoning Problems,Ashwin Kalyan Vijayakumar,Talks and panels,,mathnlp2022.txt
+1,2022,session,Organizers,,,,mathnlp2022.txt
+1,2022,talk,Organizing committee,Deborah Ferreira (organizer); Marco Valentino (organizer); Andre Freitas (organizer); Sean Welleck (organizer); Moritz Schubotz (organizer),Organizers,,mathnlp2022.txt
+2,2025,paper,Syntactic Blind Spots: How Misalignment Leads to LLMs’ Mathematical Errors,Dane A Williamson; Yangfeng Ji; Matthew B. Dwyer,,,mathnlp2025.txt
+2,2025,paper,Step-KTO: Optimizing Mathematical Reasoning through Stepwise Binary Feedback,Yen-Ting Lin; Di Jin; Tengyu Xu; Tianhao Wu; Sainbayar Sukhbaatar; Chen Zhu; Yun He; Yun-Nung Chen; Jason E Weston; Yuandong Tian; Arash Rahnama; Sinong Wang; Hao Ma; Han Fang,,,mathnlp2025.txt
+2,2025,paper,BloomWise: Enhancing Problem-Solving capabilities of Large Language Models using Bloom’s-Taxonomy-Inspired Prompts,Maria-Eleni Zoumpoulidi; Georgios Paraskevopoulos; Alexandros Potamianos,,,mathnlp2025.txt
+2,2025,paper,Scalability of LLM-Based Multi-Agent Systems for Scientific Code Generation: A Preliminary Study,Yuru Wang; Kaiyan Zhang; Kai Tian; Sihang Zeng; Xingtai Lv; Ning Ding; Biqing Qi; Bowen Zhou,,,mathnlp2025.txt
+2,2025,paper,FIRMA: Bidirectional Formal-Informal Mathematical Language Alignment with Proof-Theoretic Grounding,Maryam Fatima,,,mathnlp2025.txt
+2,2025,paper,CHECK-MAT: Probing the Mathematical Reasoning and Rubric-Alignment of Vision-Language Models on Handwritten Solutions,Ruslan Khrulev,,,mathnlp2025.txt
+2,2025,paper,RoMath: A Mathematical Reasoning Benchmark in Romanian,Adrian Cosma; Ana-Maria Bucur; Emilian Radoi,,,mathnlp2025.txt
+2,2025,paper,Into The Limits of Logic: Alignment Methods for Formal Logical Reasoning,Francisco F. López-Ponce; Gemma Bel-Enguix,,,mathnlp2025.txt
+2,2025,paper,Formula-Text Cross-Retrieval: A Benchmarking Study of Dense Embedding Methods for Mathematical Information Retrieval,Zichao Li,,,mathnlp2025.txt
+2,2025,paper,"BanglaMATH : A Bangla benchmark dataset for testing LLM mathematical reasoning at grades 6, 7, and 8",Tabia Tanzin Prama; Christopher M. Danforth; Peter Dodds,,,mathnlp2025.txt
+2,2025,paper,Logically Constrained Decoding,Franklin Ma; Alan J. Hu,,,mathnlp2025.txt
+2,2025,paper,Modeling Tactics as Operators: Effect-Grounded Representations for Lean Theorem Proving,Elisaveta Samoylov; Soroush Vosoughi,,,mathnlp2025.txt
+2,2025,paper,UniMath-CoT: A Unified Framework for Multimodal Mathematical Reasoning with Re-Inference Affirmation,Zhixiang Lu; Mian Zhou; Angelos Stefanidis; Jionglong Su,,,mathnlp2025.txt
+2,2025,paper,An in-depth human study of the mathematical reasoning abilities in Large Language Models,Carolina Dias-Alexiou; Edison Marrese-Taylor; Yutaka Matsuo,,,mathnlp2025.txt
+2,2025,paper,Synthetic Proofs with Tool-Integrated Reasoning: Contrastive Alignment for LLM Mathematics with Lean,Mark Obozov; Michael Diskin; Aleksandr Beznosikov; Alexander Gasnikov; Serguei Barannikov,,,mathnlp2025.txt
+2,2025,paper,Disentangling Mathematical Reasoning in LLMs: A Methodological Investigation of Internal Mechanisms,Tanja Baeumel; Josef van Genabith; Simon Ostermann,,,mathnlp2025.txt
+2,2025,session,Organizers,,,,mathnlp2025.txt
+2,2025,talk,Organizing committee,Marco Valentino (organizer); Deborah Ferreira (organizer); Mokanarangan Thayaparan (organizer); Leonardo Ranaldi (organizer); Andre Freitas (organizer),Organizers,,mathnlp2025.txt
+3,2026,paper,Beyond Better Helpers: A Shared-Kernel Study of Symbolic Interfaces for Auditable LLM Algebra,Norio Kosaka; Genki Osada; Shinichi Higashino; Shuji Yamaguchi,,,mathnlp2026.txt
+3,2026,paper,Hard or Just Unreached? Diagnosing the Sampling Blind Spot in Math-Reasoning Difficulty Estimation,Luca Zhou; Sajel Shah; Emanuele Rodolà; Roberto Dessi,,,mathnlp2026.txt
+3,2026,paper,BlueprintRepair: Typed Local Edits for Failed Lean Proof Blueprints,Ruslan Khrulev,,,mathnlp2026.txt
+3,2026,paper,From Recognition to Reconstruction: Towards Robust Procedural Mathematical Reasoning,Fateme Mazdarani; Carlos Toxtli Hernandez,,,mathnlp2026.txt
+3,2026,paper,Elision Markers in Mathematical Prose: Language Models Respond to Claimed Effort Rather Than Hidden Derivation Depth,Md. Faisal Sheikh,,,mathnlp2026.txt
+3,2026,paper,AMIR-GRPO: Inducing Implicit Preference Signals into GRPO,Amir Hossein Yari; Fajri Koto,,,mathnlp2026.txt
+3,2026,paper,The Cost of Incoherent Context Grows with Capability: A Control for Exemplar Retrieval,Srinivas Harish,,,mathnlp2026.txt
+3,2026,paper,InvariantSpec: Benchmarking LLM Autoformalization of Conservation and Dissipation Laws into Verifiable State-Space Constraints,Hikaru Matsuoka,,,mathnlp2026.txt
+3,2026,paper,"MathQueue: Reasoning Scheduling Helps Only Within a Narrow Budget, and Answer Extraction Decides Whether It Helps at All",Jonghyun Lee; Byungjun Kim,,,mathnlp2026.txt
+3,2026,paper,Typed Neuro-Symbolic Autoformalization of Quantitative Clinical Language: Executable Constraints and Selective Verification,Aleksandra Beliaeva,,,mathnlp2026.txt
+3,2026,paper,Which Mathematical Context Supports Target-Aligned Conjecture Generation? A Paired Ablation Study,Austin LaHue; Michael Burr; Luis David Garcia Puente; Vinita Gangaram Jansari; Benjamin E Nye; Carlos Toxtli Hernandez,,,mathnlp2026.txt
+3,2026,paper,The Connective but in Informal Mathematical Proof: A Corpus-Based Study,Rinta Yamada; Sakiko Yamasaki; Risako Ando; Takayuki Amamoto; Ryota Akiyoshi; Koji Mineshima,,,mathnlp2026.txt
+3,2026,paper,NaturalPRISM: A Natural Language Premise Retrieval Task for Research-level Intermediate Proof States,Harris Proctor; Li An; Austin LaHue; Michael Burr; Vinita Gangaram Jansari; Carlos Toxtli Hernandez; Luis David Garcia Puente; Benjamin E Nye,,,mathnlp2026.txt
+3,2026,paper,Improving Natural-Language Combinatorial-Optimization Accuracy in Resource-Constrained Language Models via Formal Abstractions,Shrenil Shaun Sharma; Avi Sharma,,,mathnlp2026.txt
+3,2026,paper,Structural Signatures of Correct Mathematical Reasoning Traces,Maria Marina; Alexander Panchenko,,,mathnlp2026.txt
+3,2026,paper,Simulating Student-Tutor Interactions with LLMs for Multilingual Math Feedback,Junior Cedric Tonga; Kv Aditya Srivatsa; Kaushal Kumar Maurya; Fajri Koto; Ekaterina Kochmar,,,mathnlp2026.txt
+3,2026,paper,Beyond Accuracy: Diagnosing Algebraic Reasoning Failures in LLMs Across Nine Complexity Dimensions,Parth Shrikant Patil; Yash Sinha; Murari Mandal; Dhruv Kumar,,,mathnlp2026.txt
+3,2026,paper,"Same Text, Different Transitions: Action Insufficiency in Lean Provers",Edison Yang; Neel Marripalapu; Akshaj Agadi; Andrew Kim,,,mathnlp2026.txt
+3,2026,paper,Scoring-Location Sensitivity in Process Reward Models,Jai Kumar Sharma,,,mathnlp2026.txt
+3,2026,paper,Embedding-Based Educational Taxonomies,Kia Karbasi; Kaveh Karbasi; Gregory Pottie,,,mathnlp2026.txt
+3,2026,paper,"Numbers Through Signs: How LLMs Connect Counts, Number Words, and Numerals",J. Albert Yoo,,,mathnlp2026.txt
+3,2026,paper,Definition Modeling for Mathematics: Understanding Audience Bias and its Problem Solving Relevance,Carolina Dias-Alexiou; Edison Marrese-Taylor; A. Solano; Yutaka Matsuo,,,mathnlp2026.txt
+3,2026,paper,"Who Should Decide Mathematical NLI? Auditing Evidence Selection, Solver Gating, and Benchmark Shortcuts",Soumyadeep Nag; Suparnojit Sarkar,,,mathnlp2026.txt
+3,2026,paper,Proof Identity and Divisible Correspondence in Multi-Derivation Reasoning Evaluation,Toprak Seda Karaosmanoğlu,,,mathnlp2026.txt
+3,2026,session,Organizers,,,,mathnlp2026.txt
+3,2026,talk,Organizing committee,Marco Valentino (organizer); Deborah Ferreira (organizer); Mokanarangan Thayaparan (organizer); Leonardo Ranaldi (organizer); Jo-Ku Cheng (organizer); Andre Freitas (organizer),Organizers,,mathnlp2026.txt

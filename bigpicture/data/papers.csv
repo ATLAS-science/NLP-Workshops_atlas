@@ -1,15 +1,32 @@
 edition,year,kind,title,people,session,track,programme
-1,2026,paper,From Natural Language to Certified Geometry Proofs: A Survey of LLM-Augmented Verification and Neuro-Symbolic Theorem Proving,Ioannis Tzachristas; Georgios Tzachristas,,,bigpicture2026.txt
-1,2026,paper,Open Problems Solved by LLMs? A Survey of Verifiable Mathematical Discovery,Ioannis Tzachristas; Georgios Tzachristas; Aifen Sui,,,bigpicture2026.txt
-1,2026,paper,Beyond Hallucination: Reframing LLM Quality Assessment as Task-Output Alignment,Andrew Hoblitzell,,,bigpicture2026.txt
-1,2026,paper,Challenging the Myth: A Research Arc on LLMs as Human Simulacra,Simon Münker; Achim Rettinger; Damian Trilling,,,bigpicture2026.txt
-1,2026,paper,Towards Trustworthy AI-Mediated Communication Across Languages and Cultures,Dayeon Ki,,,bigpicture2026.txt
-1,2026,paper,Challenging Quadratic Attention - A Holistic View On the Rise of Alternative Language Model Architectures,Alexander M. Fichtl; Jeremias Bohn; Josefin Kelber; Edoardo Mosca; Georg Groh,,,bigpicture2026.txt
-1,2026,paper,Why Low-Resource NLP Needs More Than Cross-Lingual Transfer: Lessons Learned from Luxembourgish,Fred Philippy; Siwen Guo; Jacques Klein; Tegawendé F. Bissyandé,,,bigpicture2026.txt
-1,2026,paper,"Building Arabic NLP from the Ground Up: Twenty Years of Lessons, Failures, and Open Problems",Wajdi Zaghouani,,,bigpicture2026.txt
-1,2026,paper,Speaking of Language: Reflections on Metalanguage Research in NLP,Nathan Schneider; Antonios Anastasopoulos,,,bigpicture2026.txt
-1,2026,paper,Harnessing the Latent Space: From Steering Vectors to Model Calibrators for Control and Trust,Nishant Subramani,,,bigpicture2026.txt
-1,2026,paper,Language Models as Measurement Apparatus for Culture,Kent K. Chang,,,bigpicture2026.txt
-1,2026,paper,Memorisation Meets Compositionality in Natural Language Processing,Verna Dankers,,,bigpicture2026.txt
-1,2026,session,Organizers,,,,bigpicture2026.txt
-1,2026,talk,Organizing committee,Yanai Elazar (organizer); Allyson Ettinger (organizer); Nora Kassner (organizer); Sebastian Ruder (organizer),Organizers,,bigpicture2026.txt
+1,2023,paper,Where are We in Event-centric Emotion Analysis? Bridging Emotion Role Labeling and Appraisal-based Approaches,Roman Klinger,,,bigpicture2023.txt
+1,2023,paper,Working Towards Digital Documentation of Uralic Languages With Open-Source Tools and Modern NLP Methods,Mika Hämäläinen; Jack Rueter; Khalid Alnajjar; Niko Partanen,,,bigpicture2023.txt
+1,2023,paper,Computational Narrative Understanding: A Big Picture Analysis,Andrew Piper,,,bigpicture2023.txt
+1,2023,paper,"The Case for Scalable, Data-Driven Theory: A Paradigm for Scientific Progress in NLP",Julian Michael,,,bigpicture2023.txt
+1,2023,paper,Thesis Distillation: Investigating The Impact of Bias in NLP Models on Hate Speech Detection,Fatma Elsafoury,,,bigpicture2023.txt
+1,2023,paper,Large Language Models as SocioTechnical Systems,Kaustubh Dhole,,,bigpicture2023.txt
+1,2023,paper,Towards Low-resource Language Generation with Limited Supervision,Kaushal Kumar Maurya; Maunendra Desarkar,,,bigpicture2023.txt
+1,2023,paper,Transformers as Graph-to-Graph Models,James Henderson; Alireza Mohammadshahi; Andrei C. Coman; Lesly Miculicich,,,bigpicture2023.txt
+1,2023,paper,It’s MBR All the Way Down: Modern Generation Techniques Through the Lens of Minimum Bayes Risk,Amanda Bertsch; Alex Xie; Graham Neubig; Matthew Gormley,,,bigpicture2023.txt
+1,2023,paper,Analyzing Pre-trained and Fine-tuned Language Models,Marius Mosbach,,,bigpicture2023.txt
+1,2023,session,Talks and panels,,,,bigpicture2023.txt
+1,2023,invited,The Vision Thing: Finding and Pursuing your Research Passion,Raymond J. Mooney,Talks and panels,,bigpicture2023.txt
+1,2023,invited,Is Attention = Explanation and the Role of Interpretability in NLP,Sarah Wiegreffe; Sarthak Jain,Talks and panels,,bigpicture2023.txt
+1,2023,invited,On the Outcomes of Scientific Disagreements of Machine Morality,Liwei Jiang; Zeerak Talat,Talks and panels,,bigpicture2023.txt
+1,2023,invited,The Role of Demonstrations: What In-Context Learning actually does,Sewon Min; Junyeob Kim; Kang Min Yoo,Talks and panels,,bigpicture2023.txt
+1,2023,session,Organizers,,,,bigpicture2023.txt
+1,2023,talk,Organizing committee,Yanai Elazar (organizer); Allyson Ettinger (organizer); Nora Kassner (organizer); Sebastian Ruder (organizer); Noah A. Smith (organizer),Organizers,,bigpicture2023.txt
+2,2026,paper,From Natural Language to Certified Geometry Proofs: A Survey of LLM-Augmented Verification and Neuro-Symbolic Theorem Proving,Ioannis Tzachristas; Georgios Tzachristas,,,bigpicture2026.txt
+2,2026,paper,Open Problems Solved by LLMs? A Survey of Verifiable Mathematical Discovery,Ioannis Tzachristas; Georgios Tzachristas; Aifen Sui,,,bigpicture2026.txt
+2,2026,paper,Beyond Hallucination: Reframing LLM Quality Assessment as Task-Output Alignment,Andrew Hoblitzell,,,bigpicture2026.txt
+2,2026,paper,Challenging the Myth: A Research Arc on LLMs as Human Simulacra,Simon Münker; Achim Rettinger; Damian Trilling,,,bigpicture2026.txt
+2,2026,paper,Towards Trustworthy AI-Mediated Communication Across Languages and Cultures,Dayeon Ki,,,bigpicture2026.txt
+2,2026,paper,Challenging Quadratic Attention - A Holistic View On the Rise of Alternative Language Model Architectures,Alexander M. Fichtl; Jeremias Bohn; Josefin Kelber; Edoardo Mosca; Georg Groh,,,bigpicture2026.txt
+2,2026,paper,Why Low-Resource NLP Needs More Than Cross-Lingual Transfer: Lessons Learned from Luxembourgish,Fred Philippy; Siwen Guo; Jacques Klein; Tegawendé F. Bissyandé,,,bigpicture2026.txt
+2,2026,paper,"Building Arabic NLP from the Ground Up: Twenty Years of Lessons, Failures, and Open Problems",Wajdi Zaghouani,,,bigpicture2026.txt
+2,2026,paper,Speaking of Language: Reflections on Metalanguage Research in NLP,Nathan Schneider; Antonios Anastasopoulos,,,bigpicture2026.txt
+2,2026,paper,Harnessing the Latent Space: From Steering Vectors to Model Calibrators for Control and Trust,Nishant Subramani,,,bigpicture2026.txt
+2,2026,paper,Language Models as Measurement Apparatus for Culture,Kent K. Chang,,,bigpicture2026.txt
+2,2026,paper,Memorisation Meets Compositionality in Natural Language Processing,Verna Dankers,,,bigpicture2026.txt
+2,2026,session,Organizers,,,,bigpicture2026.txt
+2,2026,talk,Organizing committee,Yanai Elazar (organizer); Allyson Ettinger (organizer); Nora Kassner (organizer); Sebastian Ruder (organizer),Organizers,,bigpicture2026.txt

@@ -1,0 +1,30 @@
+# NLP-OSS 2020, held with EMNLP 2020
+# source: https://aclanthology.org/volumes/2020.nlposs-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+A Framework to Assist Chat Operators of Mental Healthcare Services | Thiago Madeira; Heder Bernardino {Heder Bernardino Dblpgexfbdg}; Jairo Francisco De Souza {Jairo Francisco De Souza Dblpjjxgihh}; Henrique Gomide {Henrique Gomide Dblpdajxafig}; Nathália Munck Machado; Bruno Marcos Pinheiro da Silva; Alexandre Vieira Pereira Pacelli {Alexandre Vieira Pereira Pacelli Dblpecbxfejf}
+ARBML: Democratizing Arabic Natural Language Processing Tools | Zaid Alyafeai {Zaid Alyafeai Dblpcagxaaij}; Maged S. Al-Shaibani {Maged S. Al-Shaibani Dblpchaxaefj}
+CLEVR Parser: A Graph Parser Library for Geometric Learning on Language Grounded Image Scenes | Raeid Saqur {Raeid Saqur Dblpcbdxhgdi}; Ameet Deshpande {Ameet Deshpande Dblpccaxeddh}
+End-to-end NLP Pipelines in Rust | Guillaume Becquin {Guillaume Becquin Dblpdgcxifhh}
+Fair Embedding Engine: A Library for Analyzing and Mitigating Gender Bias in Word Embeddings | Vaibhav Kumar {Vaibhav Kumar Dblpgexhfdf}; Tenzin Bhotia {Tenzin Bhotia Dblpcggxhfgg}; Vaibhav Kumar
+Flexible retrieval with NMSLIB and FlexNeuART | Leonid Boytsov {Leonid Boytsov Dblpdbxjigj}; Eric Nyberg {Eric Nyberg Dblpafxfjf}
+fugashi, a Tool for Tokenizing Japanese in Python | Paul McCann {Paul McCann Dblpcccxajgg}
+Going Beyond T-SNE: Exposing whatlies in Text Embeddings | Vincent Warmerdam {Vincent Warmerdam Dblpchexbdhj}; Thomas Kober {Thomas Kober Dblpbifxahhjyb}; Rachael Tatman {Rachael Tatman Dblpbicxagdj}
+Howl: A Deployed, Open-Source Wake Word Detection System | Raphael Tang {Raphael Tang Dblpcahxhgie}; Jaejun Lee {Jaejun Lee Dblpdbxhahh}; Afsaneh Razi {Afsaneh Razi Dblpcaixgeeg}; Julia Cambre {Julia Cambre Dblpbecxdehi}; Ian Bicking {Ian Bicking Dblpchaxcffh}; Jofish Kaye {Jofish Kaye Dblpkxjosephkaye}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+iNLTK: Natural Language Toolkit for Indic Languages | Gaurav Arora {Gaurav Arora Dblpcjxcfe}
+KLPT – Kurdish Language Processing Toolkit | Sina Ahmadi {Sina Ahmadi Dblpcbdxbadb}
+Open Korean Corpora: A Practical Report | Won Ik Cho {Won Ik Cho Dblpcagxhhbg}; Sangwhan Moon {Sangwhan Moon Dblpbbgxjfif}; Youngsook Song {Youngsook Song Dblpcicxecfj}
+Open-Source Morphology for Endangered Mordvinic Languages | Jack Rueter {Jack Rueter Dblpcbjxfedh}; Mika Hämäläinen {Mika Hämäläinen Dblpcbjxfgah}; Niko Partanen {Niko Partanen Dblpcbjxfgfb}
+Pimlico: A toolkit for corpus-processing pipelines and reproducible experiments | Mark Granroth-Wilding {Mark Granroth-Wilding Dblpbhfxbfcb}
+PySBD: Pragmatic Sentence Boundary Disambiguation | Nipun Sadvilkar {Nipun Sadvilkar Dblpchgxgfje}; Mark Neumann {Mark Neumann Dblpdhxgebi}
+iobes: Library for Span Level Processing | Brian Lester {Brian Lester Dblpcdixaedg}
+SacreROUGE: An Open-Source Library for Using and Developing Summarization Evaluation Metrics | Daniel Deutsch {Daniel Deutsch Dblpcccxjdjf}; Dan Roth {Dan Roth Dblprxdanroth}
+TextAttack: Lessons learned in designing Python frameworks for NLP | John Morris {John Morris Dblpcgdxjjfi}; Jin Yong Yoo {Jin Yong Yoo Dblpcgexjffc}; Yanjun Qi {Yanjun Qi Dblpibxdiei}
+TOMODAPI: A Topic Modeling API to Train, Use and Compare Topic Models | Pasquale Lisena {Pasquale Lisena Dblpbfcxjdaa}; Ismail Harrando {Ismail Harrando Dblpchdxebag}; Oussama Kandakji; Raphaël Troncy {Raphaël Troncy Dblpabxbhgi}
+User-centered & Robust NLP OSS: Lessons Learned from Developing & Maintaining RSMTool | Nitin Madnani {Nitin Madnani Dblphcxfige}; Anastassia Loukina {Anastassia Loukina Dblpjaxjcdh}
+WAFFLE: A Graph for WordNet Applied to FreeForm Linguistic Exploration | Berk Ekmekci {Berk Ekmekci Dblpbiaxfejb}; Blake Howald {Blake Howald Dblpbdgxihba}
+@session Talks and panels |
+@invited Invited talk | Chip Huyen {Chip Huyen Dblpdfdxhhjg}
+@invited Invited talk | Spencer Kelly {Spencer Kelly Dblpacxbadbe}
+@invited Invited talk | Thomas Wolf {Thomas Wolf Dblpeexeecdyi}
+@session Organizers |
+@talk Organizing committee | Eunjeong L. Park {Eunjeong L. Park Dblpbeaxbfci} [organizer]; Masato Hagiwara {Masato Hagiwara Dblpadxeghj} [organizer]; Dmitrijs Milajevs {Dmitrijs Milajevs Dblpbdaxaehb} [organizer]; Nelson F. Liu {Nelson F. Liu Dblpcadxjbfc} [organizer]; Geeticka Chauhan {Geeticka Chauhan Dblpccaxaihe} [organizer]; Liling Tan {Liling Tan Dblpbbfxfdbh} [organizer]

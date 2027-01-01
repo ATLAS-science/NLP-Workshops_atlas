@@ -1,0 +1,40 @@
+# CoNLL 2007, held with EMNLP 2007
+# source: https://aclanthology.org/volumes/D07-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ACL Anthology does not name the organizers.
+The CoNLL 2007 Shared Task on Dependency Parsing | Joakim Nivre {Joakim Nivre Dblpnxjoakimnivre}; Johan Hall {Johan Hall Dblpabxddbi}; Sandra Kübler {Sandra Kübler Dblpbaxbgeb}; Ryan McDonald {Ryan McDonald Dblpmxryantmcdonald}; Jens Nilsson {Jens Nilsson Dblpbhxegceyb}; Sebastian Riedel {Sebastian Riedel Dblpbixddeiyb}; Deniz Yuret {Deniz Yuret Dblpiexebga}
+Single Malt or Blended? A Study in Multilingual Parser Optimization | Johan Hall {Johan Hall Dblpabxddbi}; Jens Nilsson {Jens Nilsson Dblpbhxegceyb}; Joakim Nivre {Joakim Nivre Dblpnxjoakimnivre}; Gülşen Eryiǧit {Gülşen Eryiǧit Dblpfhxbjca}; Beáta Megyesi {Beáta Megyesi Dblpbhxdbfg}; Mattias Nilsson {Mattias Nilsson Dblpafxeachyd}; Markus Saers {Markus Saers Dblpdixibfb}
+Probabilistic Parsing Action Models for Multi-Lingual Dependency Parsing | Xiangyu Duan {Xiangyu Duan Dblpajxfebc}; Jun Zhao {Jun Zhao Dblpehxcacgyb}; Bo Xu {Bo Xu Dblpcgxbbjeyc}
+Fast and Robust Multilingual Dependency Parsing with a Generative Latent Variable Model | Ivan Titov {Ivan Titov Dblpaixfdjbyb}; James Henderson {James Henderson Dblphxjameshenderson}
+Multilingual Dependency Parsing Using Global Features | Tetsuji Nakagawa {Tetsuji Nakagawa Dblpcbxefji}
+Experiments with a Higher-Order Projective Dependency Parser | Xavier Carreras {Xavier Carreras Dblpegxebdb}
+Log-Linear Models of Non-Projective Trees, k-best MST Parsing and Tree-Ranking | Keith Hall {Keith Hall Dblpcexcbad}; Jiří Havelka {Jiří Havelka Dblpcjxcbih}; David A. Smith {David A. Smith Dblpefxdbfj}
+Improving Translation Quality by Discarding Most of the Phrasetable | Howard Johnson {Howard Johnson Dblpfcxcici}; Joel Martin {Joel Martin Dblpgjxbeag}; George Foster {George Foster Dblpacxbhbc}; Roland Kuhn {Roland Kuhn Dblpcdxgihj}
+Hierarchical Phrase-Based Translation with Suffix Arrays | Adam Lopez {Adam Lopez Dblpgfxfche}
+An Empirical Study on Computing Consensus Translations from Multiple Machine Translation Systems | Wolfgang Macherey {Wolfgang Macherey Dblpiixeefh}; Franz J. Och {Franz J. Och Dblpfexbef}
+Learning to Find English to Chinese Transliterations on the Web | Jian-Cheng Wu {Jian-Cheng Wu Dblpfdxfgci}; Jason S. Chang {Jason S. Chang Dblpjdxgeb}
+Learning to Merge Word Senses | Rion Snow {Rion Snow Dblpecxbagg}; Sushant Prakash {Sushant Prakash Dblpbfxibga}; Daniel Jurafsky {Daniel Jurafsky Dblpdbxjif}; Andrew Y. Ng {Andrew Y. Ng Dblpnxandrewyng}
+Improving Word Sense Disambiguation Using Topic Features | Junfu Cai {Junfu Cai Dblpbbxibga}; Wee Sun Lee {Wee Sun Lee Dblpigxbeji}; Yee Whye Teh {Yee Whye Teh Dblpiixceid}
+A Topic Model for Word Sense Disambiguation | Jordan Boyd-Graber {Jordan Boyd-Graber Dblpfhxfjfa}; David Blei {David Blei Dblpigxbjba}; Xiaojin Zhu {Xiaojin Zhu Dblpzxxiaojinzhu}
+Validation and Evaluation of Automatically Acquired Multiword Expressions for Grammar Engineering | Aline Villavicencio {Aline Villavicencio Dblpvxalinevillavicencio}; Valia Kordoni {Valia Kordoni Dblpcdxghib}; Yi Zhang {Yi Zhang Dblpgexgfeeyd}; Marco Idiart {Marco Idiart Dblpahxibga}; Carlos Ramisch {Carlos Ramisch Dblpijxhjib}
+Dependency Parsing and Domain Adaptation with LR Models and Parser Ensembles | Kenji Sagae {Kenji Sagae Dblpbixbeb}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Frustratingly Hard Domain Adaptation for Dependency Parsing | Mark Dredze {Mark Dredze Dblpdbxfegi}; John Blitzer {John Blitzer Dblpeixcbgd}; Partha Pratim Talukdar {Partha Pratim Talukdar Dblpigxgih}; Kuzman Ganchev {Kuzman Ganchev Dblpedxfddj}; João Graça {João Graça Dblpjjxciag}; Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}
+Crystal: Analyzing Predictive Opinions on the Web | Soo-Min Kim {Soo-Min Kim Dblpbefxfdag}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Extracting Aspect-Evaluation and Aspect-Of Relations in Opinion Mining | Nozomi Kobayashi {Nozomi Kobayashi Dblpefxcfhf}; Kentaro Inui {Kentaro Inui Dblpjaxddbf}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Building Lexicon for Sentiment Analysis from Massive Collection of HTML Documents | Nobuhiro Kaji {Nobuhiro Kaji Dblpcdxfigf}; Masaru Kitsuregawa {Masaru Kitsuregawa Dblpkxmasarukitsuregawa}
+Determining Case in Arabic: Learning Complex Linguistic Behavior Requires Complex Linguistic Features | Nizar Habash {Nizar Habash Dblpdexbjji}; Ryan Gabbard {Ryan Gabbard Dblpjixihg}; Owen Rambow {Owen Rambow Dblpffxbdda}; Seth Kulick {Seth Kulick Dblpdbxeigg}; Mitch Marcus {Mitch Marcus Dblpijxciab}
+Mandarin Part-of-Speech Tagging and Discriminative Reranking | Zhongqiang Huang {Zhongqiang Huang Dblpbaxdfgf}; Mary Harper {Mary Harper Dblphxmpharper}; Wen Wang {Wen Wang Dblpcjxegiayb}
+Building Domain-Specific Taggers without Annotated (Domain) Data | John Miller {John Miller Dblpbfexghjf}; Manabu Torii {Manabu Torii Dblpihxghce}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}
+Multilingual Dependency Parsing and Domain Adaptation using DeSR | Giuseppe Attardi {Giuseppe Attardi Dblpaxgattardi}; Felice Dell’Orletta {Felice Dell’Orletta Dblpdexibbe}; Maria Simi {Maria Simi Dblpiixebfa}; Atanas Chanev {Atanas Chanev Dblpaaxfibe}; Massimiliano Ciaramita {Massimiliano Ciaramita Dblpdbxjbg}
+Hybrid Ways to Improve Domain Independence in an ML Dependency Parser | Eckhard Bick {Eckhard Bick Dblpddxgaj}
+A Constraint Satisfaction Approach to Dependency Parsing | Sander Canisius {Sander Canisius Dblpcixeied}; Erik Tjong Kim Sang {Erik F. Tjong Kim Sang Dblpahxcdjj}
+A Two-Stage Parser for Multilingual Dependency Parsing | Wenliang Chen {Wenliang Chen Dblpedxcdhg}; Yujie Zhang {Yujie Zhang Dblpddxbgif}; Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}
+Incremental Dependency Parsing Using Online Learning | Richard Johansson {Richard Johansson Dblpfgxdhgh}; Pierre Nugues {Pierre Nugues Dblpgdxcgef}
+Online Learning for Deterministic Dependency Parsing | Prashanth Reddy Mannem {Prashanth Reddy Mannem Dblphbxgefi}
+Covington Variations | Svetoslav Marinov {Svetoslav Marinov Dblpdgxhd}
+A Multilingual Dependency Analysis System Using Online Passive-Aggressive Learning | Le-Minh Nguyen {Le-Minh Nguyen Dblpnxminhlenguyen}; Akira Shimazu {Akira Shimazu Dblphdxbahg}; Phuong-Thai Nguyen {Phuong-Thai Nguyen Dblpccxbaedf}; Xuan-Hieu Phan {Xuan-Hieu Phan Dblpbbjxcbha}
+Global Learning of Labeled Dependency Trees | Michael Schiehlen {Michael Schiehlen Dblpdbxdidh}; Kristina Spranger {Kristina Spranger Dblpjhxdffe}
+Pro3Gres Parser in the CoNLL Domain Adaptation Shared Task | Gerold Schneider {Gerold Schneider Dblpbdxejga}; Kaarel Kaljurand {Kaarel Kaljurand Dblpebxffjh}; Fabio Rinaldi {Fabio Rinaldi Dblpeixghji}; Tobias Kuhn {Tobias Kuhn Dblpgixgghg}
+Structural Correspondence Learning for Dependency Parsing | Nobuyuki Shimizu {Nobuyuki Shimizu Dblpiexcbah}; Hiroshi Nakagawa {Hiroshi Nakagawa Dblphbxcfhb}
+Adapting the RASP System for the CoNLL07 Domain-Adaptation Task | Rebecca Watson {Rebecca Watson Dblpfgxcfag}; Ted Briscoe {Ted Briscoe Dblpagxgccc}
+Multilingual Deterministic Dependency Parsing Framework using Modified Finite Newton Method Support Vector Machines | Yu-Chieh Wu {Yu-Chieh Wu Dblpeixdjga}; Jie-Chi Yang {Jie-Chi Yang Dblpyxjiechiyang}; Yue-Shi Lee {Yue-Shi Lee Dblpcexdafh}

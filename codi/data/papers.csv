@@ -1,41 +1,124 @@
 edition,year,kind,title,people,session,track,programme
-1,2023,paper,MuLMS-AZ: An Argumentative Zoning Dataset for the Materials Science Domain,Timo Pierre Schrader; Teresa Bürkle; Sophie Henning; Sherry Tan; Matteo Finco; Stefan Grünewald; Maira Indrikova; Felix Hildebrand; Annemarie Friedrich,,,codi2023.txt
-1,2023,paper,A Side-by-side Comparison of Transformers for Implicit Discourse Relation Classification,Bruce W. Lee; Bongseok Yang; Jason Lee,,,codi2023.txt
-1,2023,paper,Ensemble Transfer Learning for Multilingual Coreference Resolution,Tuan Lai; Heng Ji,,,codi2023.txt
-1,2023,paper,Contrastive Hierarchical Discourse Graph for Scientific Document Summarization,Haopeng Zhang; Xiao Liu; Jiawei Zhang,,,codi2023.txt
-1,2023,paper,Leveraging Structural Discourse Information for Event Coreference Resolution in Dutch,Loic De Langhe; Orphee De Clercq; Veronique Hoste,,,codi2023.txt
-1,2023,paper,Entity Coreference and Co-occurrence Aware Argument Mining from Biomedical Literature,Boyang Liu; Viktor Schlegel; Riza Batista-navarro; Sophia Ananiadou,,,codi2023.txt
-1,2023,paper,A Weakly-Supervised Learning Approach to the Identification of “Alternative Lexicalizations” in Shallow Discourse Parsing,René Knaebel,,,codi2023.txt
-1,2023,paper,Entity-based SpanCopy for Abstractive Summarization to Improve the Factual Consistency,Wen Xiao; Giuseppe Carenini,,,codi2023.txt
-1,2023,paper,Discourse Information for Document-Level Temporal Dependency Parsing,Jingcheng Niu; Victoria Ng; Erin Rees; Simon De Montigny; Gerald Penn,,,codi2023.txt
-1,2023,paper,Encoding Discourse Structure: Comparison of RST and QUD,Sara Shahmohammadi; Hannah Seemann; Manfred Stede; Tatjana Scheffler,,,codi2023.txt
-1,2023,paper,Exploiting Knowledge about Discourse Relations for Implicit Discourse Relation Classification,Nobel Varghese; Frances Yung; Kaveri Anuranjana; Vera Demberg,,,codi2023.txt
-1,2023,paper,SAE-NTM: Sentence-Aware Encoder for Neural Topic Modeling,Hao Liu; Jingsheng Gao; Suncheng Xiang; Ting Liu; Yuzhuo Fu,,,codi2023.txt
-1,2023,paper,Improving Long Context Document-Level Machine Translation,Christian Herold; Hermann Ney,,,codi2023.txt
-1,2023,paper,Unpacking Ambiguous Structure: A Dataset for Ambiguous Implicit Discourse Relations for English and Egyptian Arabic,Ahmed Ruby; Sara Stymne; Christian Hardmeier,,,codi2023.txt
-1,2023,paper,Two-step Text Summarization for Long-form Biographical Narrative Genre,Avi Bleiweiss,,,codi2023.txt
-1,2023,paper,The distribution of discourse relations within and across turns in spontaneous conversation,S. Magalí López Cortez; Cassandra L. Jacobs,,,codi2023.txt
-1,2023,paper,Embedding Mental Health Discourse for Community Recommendation,Hy Dang; Bang Nguyen; Noah Ziems; Meng Jiang,,,codi2023.txt
-1,2023,paper,APA-RST: A Text Simplification Corpus with RST Annotations,Freya Hewett,,,codi2023.txt
-1,2023,session,Organizers,,,,codi2023.txt
-1,2023,talk,Organizing committee,Michael Strube (organizer); Chloe Braud (organizer); Christian Hardmeier (organizer); Junyi Jessy Li (organizer); Sharid Loaiciga (organizer); Amir Zeldes (organizer),Organizers,,codi2023.txt
-2,2026,paper,Baselines for Detection and Classification of Discourse Presentation in English Narrative,Reinaldo Di Polo; Mustafa Ocal; Mark Finlayson,,,codi2026.txt
-2,2026,paper,DiscoExplorer: An Open Interface for the Study of Multilingual Discourse Relations,Amir Zeldes,,,codi2026.txt
-2,2026,paper,Speech Disfluencies and LLM Confidence: Length Bias and Pragmatic Insensitivity in Brazilian Portuguese,Valeria Santos,,,codi2026.txt
-2,2026,paper,DM Doppelgangers: Implicit Connectives as eRST Signals,Lin Ai; Amir Zeldes,,,codi2026.txt
-2,2026,paper,"What’s in a Bridge?: A Descriptive, Multi-Genre Analysis of the GUMBridge Corpus for Varieties of Bridging Anaphora",Lauren Levine; Amir Zeldes,,,codi2026.txt
-2,2026,paper,Dataset Cartography for Implicit Discourse Relation Recognition: Promises and Pitfalls,Daniil Ignatev; Denis Paperno; Massimo Poesio,,,codi2026.txt
-2,2026,paper,Universal Discourse Relations: A Proposal,Anna Latusek; Maciej Ogrodniczuk; Alina Wróblewska; Bartosz Żuk,,,codi2026.txt
-2,2026,paper,A First Step towards Dialog Simulation with Grounded Dialog Graphs,Michael Ginn; Matt Pauk; Tava Reese; Sameer Gupta; Giuseppe Castellucci; Kevin Small; Alessandro Moschitti; Derek Palmer; Martha Palmer; Alexis Palmer; Maria Leonor Pacheco,,,codi2026.txt
-2,2026,paper,"Errors in coreference resolution in German: Effects of modality, simplification and heterogeneous training data",Sarah Jablotschkin; Ekaterina Lapshinova-Koltunski; Heike Zinsmeister,,,codi2026.txt
-2,2026,paper,Evaluating Pragmatic Reasoning in Large Language Models: Evidence from Scalar Diversity,Ye-Eun Cho,,,codi2026.txt
-2,2026,paper,Findings of the Fifth Shared Task on Multilingual Coreference Resolution: Expanding Datasets for Long-Range Entities,Michal Novák; Miloslav Konopík; Anna Nedoluzhko; Martin Popel; Ondrej Prazak; Jakub Sido; Milan Straka; Zdeněk Žabokrtský; Daniel Zeman,,,codi2026.txt
-2,2026,paper,Generative Multilingual Coreference Resolution at CRAC 2026,Jakub Hejman; Ondrej Prazak; Miloslav Konopík,,,codi2026.txt
-2,2026,paper,Closing the Gap at CRAC 2026: Two-Stage Adaptation for LLM-Based Multilingual Coreference Resolution,Antoine Bourgois; Olga Seminck; Thierry Poibeau,,,codi2026.txt
-2,2026,paper,Landcore: Coreference Resolution with Language-Specific LLM-Enhanced Prompts and XML-Inspired Annotation Scheme,Jan Pavelka,,,codi2026.txt
-2,2026,paper,PortNLP at CRAC 2026: QLoRA Fine-Tuning with Bounded Entity Registry for Multilingual Coreference Resolution,Amber Shore; Russell Scheinberg; Malini Nagasundaram; Ameeta Agrawal,,,codi2026.txt
-2,2026,paper,Lightweight Multilingual Coreference Resolution without LLMs @CRAC2026,Sobha Lalitha Devi; Aashik Ali S; Gopinath P; Vijay Sundar Ram; Pattabhi Rk Rao,,,codi2026.txt
-2,2026,paper,CorPipe at CRAC 2026: Empty Nodes and Cross-Lingual Transfer in Multilingual Coreference Resolution,Milan Straka,,,codi2026.txt
-2,2026,paper,Closing the Gap: Robust Multilingual Coreference Resolution with DAgger,Thomas Morton; Alex Warstadt,,,codi2026.txt
-2,2026,session,Organizers,,,,codi2026.txt
-2,2026,talk,Organizing committee,Chloe Braud (organizer); Christian Hardmeier (organizer); Maciej Ogrodniczuk (organizer); Sharid Loaiciga (organizer); Amir Zeldes (organizer); Michal Novák (organizer); Chuyuan Li (organizer); Michael Strube (organizer); Junyi Jessy Li (organizer),Organizers,,codi2026.txt
+1,2020,paper,How does discourse affect Spanish-Chinese Translation? A case study based on a Spanish-Chinese parallel corpus,Shuyuan Cao,,,codi2020.txt
+1,2020,paper,Beyond Adjacency Pairs: Hierarchical Clustering of Long Sequences for Human-Machine Dialogues,Maitreyee Tewari,,,codi2020.txt
+1,2020,paper,Using Type Information to Improve Entity Coreference Resolution,Sopan Khosla; Carolyn Rosé,,,codi2020.txt
+1,2020,paper,Exploring Span Representations in Neural Coreference Resolution,Patrick Kahardipraja; Olena Vyshnevska; Sharid Loaiciga,,,codi2020.txt
+1,2020,paper,Supporting Comedy Writers: Predicting Audience’s Response from Sketch Comedy and Crosstalk Scripts,Maolin Li,,,codi2020.txt
+1,2020,paper,Exploring Coreference Features in Heterogeneous Data,Ekaterina Lapshinova-Koltunski; Kerstin Kunz,,,codi2020.txt
+1,2020,paper,Contextualized Embeddings for Connective Disambiguation in Shallow Discourse Parsing,René Knaebel; Manfred Stede,,,codi2020.txt
+1,2020,paper,DSNDM: Deep Siamese Neural Discourse Model with Attention for Text Pairs Categorization and Ranking,Alexander Chernyavskiy; Dmitry Ilvovsky,,,codi2020.txt
+1,2020,paper,Do sentence embeddings capture discourse properties of sentences from Scientific Abstracts ?,Laurine Huber; Chaker Memmadi; Mathilde Dargnat; Yannick Toussaint,,,codi2020.txt
+1,2020,paper,Joint Modeling of Arguments for Event Understanding,Yunmo Chen; Tongfei Chen; Benjamin Van Durme,,,codi2020.txt
+1,2020,paper,Analyzing Neural Discourse Coherence Models,Youmna Farag; Josef Valvoda; Helen Yannakoudakis; Ted Briscoe,,,codi2020.txt
+1,2020,paper,Computational Interpretations of Recency for the Choice of Referring Expressions in Discourse,Fahime Same; Kees van Deemter,,,codi2020.txt
+1,2020,paper,Do We Really Need That Many Parameters In Transformer For Extractive Summarization? Discourse Can Help !,Wen Xiao; Patrick Huber; Giuseppe Carenini,,,codi2020.txt
+1,2020,paper,Extending Implicit Discourse Relation Recognition to the PDTB-3,Li Liang; Zheng Zhao; Bonnie Webber,,,codi2020.txt
+1,2020,paper,"TED-MDB Lexicons: Tr-EnConnLex, Pt-EnConnLex",Murathan Kurfalı; Sibel Ozer; Deniz Zeyrek; Amália Mendes,,,codi2020.txt
+1,2020,paper,Evaluation of Coreference Resolution Systems Under Adversarial Attacks,Haixia Chai; Wei Zhao; Steffen Eger; Michael Strube,,,codi2020.txt
+1,2020,paper,Coreference for Discourse Parsing: A Neural Approach,Grigorii Guz; Giuseppe Carenini,,,codi2020.txt
+1,2020,session,Talks and panels,,,,codi2020.txt
+1,2020,invited,Invited talk,Eunsol Choi,Talks and panels,,codi2020.txt
+1,2020,invited,Invited talk,Eduard Hovy,Talks and panels,,codi2020.txt
+1,2020,session,Organizers,,,,codi2020.txt
+1,2020,talk,Organizing committee,Chloé Braud (organizer); Christian Hardmeier (organizer); Junyi Jessy Li (organizer); Annie Louis (organizer); Michael Strube (organizer),Organizers,,codi2020.txt
+2,2021,paper,“I’ll be there for you”: The One with Understanding Indirect Answers,Cathrine Damgaard; Paulina Toborek; Trine Eriksen; Barbara Plank,,,codi2021.txt
+2,2021,paper,Developing Conversational Data and Detection of Conversational Humor in Telugu,Vaishnavi Pamulapati; Radhika Mamidi,,,codi2021.txt
+2,2021,paper,Investigating non lexical markers of the language of schizophrenia in spontaneous conversations,Chuyuan Li; Maxime Amblard; Chloé Braud; Caroline Demily; Nicolas Franck; Michel Musiol,,,codi2021.txt
+2,2021,paper,Discourse-Driven Integrated Dialogue Development Environment for Open-Domain Dialogue Systems,Denis Kuznetsov; Dmitry Evseev; Lidia Ostyakova; Oleg Serikov; Daniel Kornev; Mikhail Burtsev,,,codi2021.txt
+2,2021,paper,Coreference Chains Categorization by Sequence Clustering,Silvia Federzoni; Lydia-Mai Ho-Dac; Cécile Fabre,,,codi2021.txt
+2,2021,paper,Resolving Implicit References in Instructional Texts,Talita Anthonio; Michael Roth,,,codi2021.txt
+2,2021,paper,A practical perspective on connective generation,Frances Yung; Merel Scholman; Vera Demberg,,,codi2021.txt
+2,2021,paper,Semi-automatic discourse annotation in a low-resource language: Developing a connective lexicon for Nigerian Pidgin,Marian Marchal; Merel Scholman; Vera Demberg,,,codi2021.txt
+2,2021,paper,Comparison of methods for explicit discourse connective identification across various domains,Merel Scholman; Tianai Dong; Frances Yung; Vera Demberg,,,codi2021.txt
+2,2021,paper,Revisiting Shallow Discourse Parsing in the PDTB-3: Handling Intra-sentential Implicits,Zheng Zhao; Bonnie Webber,,,codi2021.txt
+2,2021,paper,Improving Multi-Party Dialogue Discourse Parsing via Domain Integration,Zhengyuan Liu; Nancy Chen,,,codi2021.txt
+2,2021,paper,discopy: A Neural System for Shallow Discourse Parsing,René Knaebel,,,codi2021.txt
+2,2021,paper,Tracing variation in discourse connectives in translation and interpreting through neural semantic spaces,Ekaterina Lapshinova-Koltunski; Heike Przybyl; Yuri Bizzoni,,,codi2021.txt
+2,2021,paper,Capturing document context inside sentence-level neural machine translation models with self-training,Elman Mansimov; Gábor Melis; Lei Yu,,,codi2021.txt
+2,2021,paper,DMRST: A Joint Framework for Document-Level Multilingual RST Discourse Segmentation and Parsing,Zhengyuan Liu; Ke Shi; Nancy Chen,,,codi2021.txt
+2,2021,paper,Visualizing Cross‐Lingual Discourse Relations in Multilingual TED Corpora,Zae Myung Kim; Vassilina Nikoulina; Dongyeop Kang; Didier Schwab; Laurent Besacier,,,codi2021.txt
+2,2021,paper,"The CODI-CRAC 2021 Shared Task on Anaphora, Bridging, and Discourse Deixis in Dialogue",Sopan Khosla; Juntao Yu; Ramesh Manuvinakurike; Vincent Ng; Massimo Poesio; Michael Strube; Carolyn Rosé,,,codi2021.txt
+2,2021,paper,Neural Anaphora Resolution in Dialogue,Hideo Kobayashi; Shengjie Li; Vincent Ng,,,codi2021.txt
+2,2021,paper,Anaphora Resolution in Dialogue: Description of the DFKI-TalkingRobots System for the CODI-CRAC 2021 Shared-Task,Tatiana Anikina; Cennet Oguz; Natalia Skachkova; Siyu Tao; Sharmila Upadhyaya; Ivana Kruijff-Korbayova,,,codi2021.txt
+2,2021,paper,The Pipeline Model for Resolution of Anaphoric Reference and Resolution of Entity Reference,Hongjin Kim; Damrin Kim; Harksoo Kim,,,codi2021.txt
+2,2021,paper,An End-to-End Approach for Full Bridging Resolution,Joseph Renner; Priyansh Trivedi; Gaurav Maheshwari; Rémi Gilleron; Pascal Denis,,,codi2021.txt
+2,2021,paper,Adapted End-to-End Coreference Resolution System for Anaphoric Identities in Dialogues,Liyan Xu; Jinho D. Choi,,,codi2021.txt
+2,2021,paper,Anaphora Resolution in Dialogue: Cross-Team Analysis of the DFKI-TalkingRobots Team Submissions for the CODI-CRAC 2021 Shared-Task,Natalia Skachkova; Cennet Oguz; Tatiana Anikina; Siyu Tao; Sharmila Upadhyaya; Ivana Kruijff-Korbayova,,,codi2021.txt
+2,2021,paper,"The CODI-CRAC 2021 Shared Task on Anaphora, Bridging, and Discourse Deixis Resolution in Dialogue: A Cross-Team Analysis",Shengjie Li; Hideo Kobayashi; Vincent Ng,,,codi2021.txt
+2,2021,paper,"The DISRPT 2021 Shared Task on Elementary Discourse Unit Segmentation, Connective Detection, and Relation Classification",Amir Zeldes; Yang Janet Liu; Mikel Iruskieta; Philippe Muller; Chloé Braud; Sonia Badene,,,codi2021.txt
+2,2021,paper,A Transformer Based Approach towards Identification of Discourse Unit Segments and Connectives,Sahil Bakshi; Dipti Sharma,,,codi2021.txt
+2,2021,paper,Multi-lingual Discourse Segmentation and Connective Identification: MELODI at Disrpt2021,Morteza Kamaladdini Ezzabady; Philippe Muller; Chloé Braud,,,codi2021.txt
+2,2021,paper,"Delexicalised Multilingual Discourse Segmentation for DISRPT 2021 and Tense, Mood, Voice and Modality Tagging for 11 Languages",Tillmann Dönicke,,,codi2021.txt
+2,2021,paper,A Unified Approach to Discourse Relation Classification in nine Languages,Hanna Varachkina; Franziska Pannach,,,codi2021.txt
+2,2021,paper,"DisCoDisCo at the DISRPT2021 Shared Task: A System for Discourse Segmentation, Classification, and Connective Detection",Luke Gessler; Shabnam Behzad; Yang Janet Liu; Siyao Peng; Yilun Zhu; Amir Zeldes,,,codi2021.txt
+2,2021,session,Talks and panels,,,,codi2021.txt
+2,2021,invited,Invited talk,Jackie Chi Kit Cheung,Talks and panels,,codi2021.txt
+2,2021,invited,Invited talk,Vera Demberg,Talks and panels,,codi2021.txt
+2,2021,session,Organizers,,,,codi2021.txt
+2,2021,talk,Organizing committee,Chloé Braud (organizer); Christian Hardmeier (organizer); Junyi Jessy Li (organizer); Annie Louis (organizer); Michael Strube (organizer); Amir Zeldes (organizer); Sopan Khosla (organizer); Ramesh Manuvinakurike (organizer); Vincent Ng (organizer); Massimo Poesio (organizer); Carolyn Rosé (organizer); Yang Janet Liu (organizer); Mikel Iruskieta (organizer); Philippe Muller (organizer); Sonia Badene (organizer),Organizers,,codi2021.txt
+3,2023,paper,MuLMS-AZ: An Argumentative Zoning Dataset for the Materials Science Domain,Timo Pierre Schrader; Teresa Bürkle; Sophie Henning; Sherry Tan; Matteo Finco; Stefan Grünewald; Maira Indrikova; Felix Hildebrand; Annemarie Friedrich,,,codi2023.txt
+3,2023,paper,A Side-by-side Comparison of Transformers for Implicit Discourse Relation Classification,Bruce W. Lee; Bongseok Yang; Jason Lee,,,codi2023.txt
+3,2023,paper,Ensemble Transfer Learning for Multilingual Coreference Resolution,Tuan Lai; Heng Ji,,,codi2023.txt
+3,2023,paper,Contrastive Hierarchical Discourse Graph for Scientific Document Summarization,Haopeng Zhang; Xiao Liu; Jiawei Zhang,,,codi2023.txt
+3,2023,paper,Leveraging Structural Discourse Information for Event Coreference Resolution in Dutch,Loic De Langhe; Orphee De Clercq; Veronique Hoste,,,codi2023.txt
+3,2023,paper,Entity Coreference and Co-occurrence Aware Argument Mining from Biomedical Literature,Boyang Liu; Viktor Schlegel; Riza Batista-navarro; Sophia Ananiadou,,,codi2023.txt
+3,2023,paper,A Weakly-Supervised Learning Approach to the Identification of “Alternative Lexicalizations” in Shallow Discourse Parsing,René Knaebel,,,codi2023.txt
+3,2023,paper,Entity-based SpanCopy for Abstractive Summarization to Improve the Factual Consistency,Wen Xiao; Giuseppe Carenini,,,codi2023.txt
+3,2023,paper,Discourse Information for Document-Level Temporal Dependency Parsing,Jingcheng Niu; Victoria Ng; Erin Rees; Simon De Montigny; Gerald Penn,,,codi2023.txt
+3,2023,paper,Encoding Discourse Structure: Comparison of RST and QUD,Sara Shahmohammadi; Hannah Seemann; Manfred Stede; Tatjana Scheffler,,,codi2023.txt
+3,2023,paper,Exploiting Knowledge about Discourse Relations for Implicit Discourse Relation Classification,Nobel Varghese; Frances Yung; Kaveri Anuranjana; Vera Demberg,,,codi2023.txt
+3,2023,paper,SAE-NTM: Sentence-Aware Encoder for Neural Topic Modeling,Hao Liu; Jingsheng Gao; Suncheng Xiang; Ting Liu; Yuzhuo Fu,,,codi2023.txt
+3,2023,paper,Improving Long Context Document-Level Machine Translation,Christian Herold; Hermann Ney,,,codi2023.txt
+3,2023,paper,Unpacking Ambiguous Structure: A Dataset for Ambiguous Implicit Discourse Relations for English and Egyptian Arabic,Ahmed Ruby; Sara Stymne; Christian Hardmeier,,,codi2023.txt
+3,2023,paper,Two-step Text Summarization for Long-form Biographical Narrative Genre,Avi Bleiweiss,,,codi2023.txt
+3,2023,paper,The distribution of discourse relations within and across turns in spontaneous conversation,S. Magalí López Cortez; Cassandra L. Jacobs,,,codi2023.txt
+3,2023,paper,Embedding Mental Health Discourse for Community Recommendation,Hy Dang; Bang Nguyen; Noah Ziems; Meng Jiang,,,codi2023.txt
+3,2023,paper,APA-RST: A Text Simplification Corpus with RST Annotations,Freya Hewett,,,codi2023.txt
+3,2023,session,Organizers,,,,codi2023.txt
+3,2023,talk,Organizing committee,Michael Strube (organizer); Chloé Braud (organizer); Christian Hardmeier (organizer); Junyi Jessy Li (organizer); Sharid Loaiciga (organizer); Amir Zeldes (organizer),Organizers,,codi2023.txt
+4,2025,paper,Long Context Benchmark for the Russian Language,Igor Churin; Murat Apishev; Maria Tikhonova; Denis Shevelev; Aydar Bulatov; Yuri Kuratov; Sergei Averkiev; Alena Fenogenova,,,codi2025.txt
+4,2025,paper,Unpacking Ambiguity: The Interaction of Polysemous Discourse Markers and Non-DM Signals,Jingni Wu; Amir Zeldes,,,codi2025.txt
+4,2025,paper,Enhancing the Automatic Classification of Metadiscourse in Low-Proficiency Learners’ Spoken and Written English Texts Using XLNet,Wenwen Guan; Marijn Alta; Jelke Bloem,,,codi2025.txt
+4,2025,paper,Entity Tracking in Small Language Models: An Attention-Based Study of Parameter-Efficient Fine-Tuning,Sungho Jeon; Michael Strube,,,codi2025.txt
+4,2025,paper,Stance Detection on Nigerian 2023 Election Tweets Using BERT: A Low-Resource Transformer-Based Approach,Mahmoud Ahmad; Habeebah Kakudi,,,codi2025.txt
+4,2025,paper,Code-switching in Context: Investigating the Role of Discourse Topic in Bilingual Speech Production,Debasmita Bhattacharya; Anxin Yi; Siying Ding; Julia Hirschberg,,,codi2025.txt
+4,2025,paper,“Otherwise” in Context: Exploring Discourse Functions with Language Models,Guifu Liu; Bonnie Webber; Hannah Rohde,,,codi2025.txt
+4,2025,paper,On the Role of Context for Discourse Relation Classification in Scientific Writing,Stephen Wan; Wei Liu; Michael Strube,,,codi2025.txt
+4,2025,paper,Zero-Shot Belief: A Hard Problem for LLMs,John Murzaku; Owen Rambow,,,codi2025.txt
+4,2025,paper,Probing the Limits of Multilingual Language Understanding: Low-Resource Language Proverbs as LLM Benchmark for AI Wisdom,Surendrabikram Thapa; Kritesh Rauniyar; Hariram Veeramani; Surabhi Adhikari; Imran Razzak; Usman Naseem,,,codi2025.txt
+4,2025,paper,Measuring Sexism in US Elections: A Comparative Analysis of X Discourse from 2020 to 2024,Anna Fuchs; Elisa Noltenius; Caroline Weinzierl; Bolei Ma; Anna-Carolina Haensch,,,codi2025.txt
+4,2025,paper,Discourse Relation Recognition with Language Models Under Different Data Availability,Shuhaib Mehri; Chuyuan Li; Giuseppe Carenini,,,codi2025.txt
+4,2025,paper,"EmbiText: Embracing Ambiguity by Annotation, Recognition and Generation of Pronominal Reference with Event-Entity Ambiguity",Amna Sheikh; Christian Hardmeier,,,codi2025.txt
+4,2025,paper,Human and LLM-based Assessment of Teaching Acts in Expert-led Explanatory Dialogues,Aliki Anagnostopoulou; Nils Feldhus; Yi-Sheng Hsu; Milad Alshomary; Henning Wachsmuth; Daniel Sonntag,,,codi2025.txt
+4,2025,paper,Where Frameworks (Dis)agree: A Study of Discourse Segmentation,Maciej Ogrodniczuk; Anna Latusek; Karolina Saputa; Alina Wróblewska; Daniel Ziembicki; Bartosz Żuk; Martyna Lewandowska; Adam Okrasiński; Paulina Rosalska; Anna Śliwicka; Aleksandra Tomaszewska; Sebastian Żurowski,,,codi2025.txt
+4,2025,paper,Bridging Discourse Treebanks with a Unified Rhetorical Structure Parser,Elena Chistova,,,codi2025.txt
+4,2025,paper,Corpus-Oriented Stance Target Extraction,Benjamin Steel; Derek Ruths,,,codi2025.txt
+4,2025,paper,Information-Theoretic and Prompt-Based Evaluation of Discourse Connective Edits in Instructional Text Revisions,Berfin Aktas; Michael Roth,,,codi2025.txt
+4,2025,paper,"The DISRPT 2025 Shared Task on Elementary Discourse Unit Segmentation, Connective Detection, and Relation Classification",Chloé Braud; Amir Zeldes; Chuyuan Li; Yang Janet Liu; Philippe Muller,,,codi2025.txt
+4,2025,paper,"DisCuT and DiscReT: MELODI at DISRPT 2025 Multilingual discourse segmentation, connective tagging and relation classification",Robin Pujol; Firmin Rousseau; Philippe Muller; Chloé Braud,,,codi2025.txt
+4,2025,paper,CLaC at DISRPT 2025: Hierarchical Adapters for Cross-Framework Multi-lingual Discourse Relation Classification,Nawar Turk; Daniele Comitogianni; Leila Kosseim,,,codi2025.txt
+4,2025,paper,DeDisCo at the DISRPT 2025 Shared Task: A System for Discourse Relation Classification,Zhuoxuan Ju; Jingni Wu; Abhishek Purushothama; Amir Zeldes,,,codi2025.txt
+4,2025,paper,"HITS at DISRPT 2025: Discourse Segmentation, Connective Detection, and Relation Classification",Souvik Banerjee; Yi Fan; Michael Strube,,,codi2025.txt
+4,2025,paper,SeCoRel: Multilingual Discourse Analysis in DISRPT 2025,Sobha Lalitha Devi; Pattabhi Rk Rao; Vijay Sundar Ram,,,codi2025.txt
+4,2025,session,Organizers,,,,codi2025.txt
+4,2025,talk,Organizing committee,Michael Strube (organizer); Chloé Braud (organizer); Christian Hardmeier (organizer); Junyi Jessy Li (organizer); Sharid Loaiciga (organizer); Amir Zeldes (organizer); Chuyuan Li (organizer); Chloé Braud (organizer); Yang Janet Liu (organizer); Philippe Muller (organizer),Organizers,,codi2025.txt
+5,2026,paper,Baselines for Detection and Classification of Discourse Presentation in English Narrative,Reinaldo Di Polo; Mustafa Ocal; Mark Finlayson,,,codi2026.txt
+5,2026,paper,DiscoExplorer: An Open Interface for the Study of Multilingual Discourse Relations,Amir Zeldes,,,codi2026.txt
+5,2026,paper,Speech Disfluencies and LLM Confidence: Length Bias and Pragmatic Insensitivity in Brazilian Portuguese,Valeria Santos,,,codi2026.txt
+5,2026,paper,DM Doppelgangers: Implicit Connectives as eRST Signals,Lin Ai; Amir Zeldes,,,codi2026.txt
+5,2026,paper,"What’s in a Bridge?: A Descriptive, Multi-Genre Analysis of the GUMBridge Corpus for Varieties of Bridging Anaphora",Lauren Levine; Amir Zeldes,,,codi2026.txt
+5,2026,paper,Dataset Cartography for Implicit Discourse Relation Recognition: Promises and Pitfalls,Daniil Ignatev; Denis Paperno; Massimo Poesio,,,codi2026.txt
+5,2026,paper,Universal Discourse Relations: A Proposal,Anna Latusek; Maciej Ogrodniczuk; Alina Wróblewska; Bartosz Żuk,,,codi2026.txt
+5,2026,paper,A First Step towards Dialog Simulation with Grounded Dialog Graphs,Michael Ginn; Matt Pauk; Tava Reese; Sameer Gupta; Giuseppe Castellucci; Kevin Small; Alessandro Moschitti; Derek Palmer; Martha Palmer; Alexis Palmer; Maria Leonor Pacheco,,,codi2026.txt
+5,2026,paper,"Errors in coreference resolution in German: Effects of modality, simplification and heterogeneous training data",Sarah Jablotschkin; Ekaterina Lapshinova-Koltunski; Heike Zinsmeister,,,codi2026.txt
+5,2026,paper,Evaluating Pragmatic Reasoning in Large Language Models: Evidence from Scalar Diversity,Ye-Eun Cho,,,codi2026.txt
+5,2026,paper,Findings of the Fifth Shared Task on Multilingual Coreference Resolution: Expanding Datasets for Long-Range Entities,Michal Novák; Miloslav Konopík; Anna Nedoluzhko; Martin Popel; Ondrej Prazak; Jakub Sido; Milan Straka; Zdeněk Žabokrtský; Daniel Zeman,,,codi2026.txt
+5,2026,paper,Generative Multilingual Coreference Resolution at CRAC 2026,Jakub Hejman; Ondrej Prazak; Miloslav Konopík,,,codi2026.txt
+5,2026,paper,Closing the Gap at CRAC 2026: Two-Stage Adaptation for LLM-Based Multilingual Coreference Resolution,Antoine Bourgois; Olga Seminck; Thierry Poibeau,,,codi2026.txt
+5,2026,paper,Landcore: Coreference Resolution with Language-Specific LLM-Enhanced Prompts and XML-Inspired Annotation Scheme,Jan Pavelka,,,codi2026.txt
+5,2026,paper,PortNLP at CRAC 2026: QLoRA Fine-Tuning with Bounded Entity Registry for Multilingual Coreference Resolution,Amber Shore; Russell Scheinberg; Malini Nagasundaram; Ameeta Agrawal,,,codi2026.txt
+5,2026,paper,Lightweight Multilingual Coreference Resolution without LLMs @CRAC2026,Sobha Lalitha Devi; Aashik Ali S; Gopinath P; Vijay Sundar Ram; Pattabhi Rk Rao,,,codi2026.txt
+5,2026,paper,CorPipe at CRAC 2026: Empty Nodes and Cross-Lingual Transfer in Multilingual Coreference Resolution,Milan Straka,,,codi2026.txt
+5,2026,paper,Closing the Gap: Robust Multilingual Coreference Resolution with DAgger,Thomas Morton; Alex Warstadt,,,codi2026.txt
+5,2026,session,Organizers,,,,codi2026.txt
+5,2026,talk,Organizing committee,Chloé Braud (organizer); Christian Hardmeier (organizer); Maciej Ogrodniczuk (organizer); Sharid Loaiciga (organizer); Amir Zeldes (organizer); Michal Novák (organizer); Chuyuan Li (organizer); Michael Strube (organizer); Junyi Jessy Li (organizer),Organizers,,codi2026.txt

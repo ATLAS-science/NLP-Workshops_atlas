@@ -1,0 +1,106 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Uncertainty-driven Partial Diacritization for Arabic Text,Humaid Ali Alblooshi; Artem Shelmanov; Hanan Aldarmaki,,,uncertainlp2025.txt
+1,2025,paper,Phases of Uncertainty: Confidence–Calibration Dynamics in Language Model Training,Aneesh Durai,,,uncertainlp2025.txt
+1,2025,paper,Beyond Human Judgment: A Bayesian Evaluation of LLMs’ Moral Values Understanding,Maciej Skorski; Alina Landowska,,,uncertainlp2025.txt
+1,2025,paper,Do Large Language Models Know When Not to Answer in Medical QA?,Sravanthi Machcha; Sushrita Yerra; Sharmin Sultana; Hong Yu; Zonghai Yao,,,uncertainlp2025.txt
+1,2025,paper,The Geometry of Creative Variability: How Credal Sets Expose Calibration Gaps in Language Models,Esteban Garces Arias; Julian Rodemann; Christian Heumann,,,uncertainlp2025.txt
+1,2025,paper,Certain but not Probable? Differentiating Certainty from Probability in LLM Token Outputs for Probabilistic Scenarios,Autumn Toney; Ryan Wails,,,uncertainlp2025.txt
+1,2025,paper,The Benefits of Being Uncertain: Perplexity as a Signal for Naturalness in Multilingual Machine Translation,Timothy Pistotti; Michael Witbrock; Dr Padriac Amato Tahua O’Leary; Jason Brown,,,uncertainlp2025.txt
+1,2025,paper,Asking a Language Model for Diverse Responses,Sergey Troshin; Irina Saparina; Antske Fokkens; Vlad Niculae,,,uncertainlp2025.txt
+1,2025,paper,Learning to vary: Teaching LMs to reproduce human linguistic variability in next-word prediction,Tobias Groot; Salo Lacunes; Evgenia Ilia,,,uncertainlp2025.txt
+1,2025,paper,HALLUCINOGEN: Benchmarking Hallucination in Implicit Reasoning within Large Vision Language Models,Ashish Seth; Dinesh Manocha; Chirag Agarwal,,,uncertainlp2025.txt
+1,2025,paper,Uncertainty in Semantic Language Modeling with PIXELS,Stefania Radu; Marco Zullich; Matias Valdenegro-Toro,,,uncertainlp2025.txt
+1,2025,paper,Confidence Calibration in Large Language Model-Based Entity Matching,Iris Kamsteeg; Juan Cardenas-Cartagena; Floris van Beers; Tsegaye Misikir Tashu; Matias Valdenegro-Toro,,,uncertainlp2025.txt
+1,2025,paper,Consensus or Conflict? Fine-Grained Evaluation of Conflicting Answers in Question-Answering,Eviatar Nachshoni; Arie Cattan; Shmuel Amar; Ori Shapira; Ido Dagan,,,uncertainlp2025.txt
+1,2025,paper,Demystify Verbosity Compensation Behavior of Large Language Models,Yusen Zhang; Sarkar Snigdha Sarathi Das; Rui Zhang,,,uncertainlp2025.txt
+1,2025,paper,On the Role of Unobserved Sequences on Sample-based Uncertainty Quantification for LLMs,Lucie Kunitomo-Jacquin; Edison Marrese-Taylor; Ken Fukuda,,,uncertainlp2025.txt
+1,2025,paper,Confidence-Based Response Abstinence: Improving LLM Trustworthiness via Activation-Based Uncertainty Estimation,Zhiqi Huang; Vivek Datla; Chenyang Zhu; Alfy Samuel; Daben Liu; Anoop Kumar; Ritesh Soni,,,uncertainlp2025.txt
+1,2025,paper,Amortized Bayesian Meta-Learning for Low-Rank Adaptation of Large Language Models,Liyi Zhang; Jake C. Snell; Thomas L. Griffiths,,,uncertainlp2025.txt
+1,2025,paper,Towards Trustworthy Summarization of Cardiovascular Articles: A Factuality-and-Uncertainty-Aware Biomedical LLM Approach,Eleni Partalidou; Tatiana Passali; Chrysoula Zerva; Grigorios Tsoumakas; Sophia Ananiadou,,,uncertainlp2025.txt
+1,2025,paper,Causal Understanding by LLMs: The Role of Uncertainty,Oscar William Lithgow-Serrano; Vani Kanjirangat; Alessandro Antonucci,,,uncertainlp2025.txt
+1,2025,paper,It Depends: Resolving Referential Ambiguity in Minimal Contexts with Commonsense Knowledge,Lukas Ellinger; Georg Groh,,,uncertainlp2025.txt
+1,2025,paper,Read Your Own Mind: Reasoning Helps Surface Self-Confidence Signals in LLMs,Jakub Podolak; Rajeev Verma,,,uncertainlp2025.txt
+1,2025,paper,Calibrating Language Models for Neural Ranking under Noisy Supervision with Relaxed Labels,Arnab Sharma; Daniel Vollmers; Axel-Cyrille Ngonga Ngomo,,,uncertainlp2025.txt
+1,2025,paper,ERGO: Entropy-guided Resetting for Generation Optimization in Multi-turn Language Models,Haziq Mohammad Khalid; Athikash Jeyaganthan; Timothy Do; Yicheng Fu; Vasu Sharma; Sean O’Brien; Kevin Zhu,,,uncertainlp2025.txt
+1,2025,paper,Towards Open-Ended Discovery for Low-Resource NLP,Bonaventure F. P. Dossou; Henri Aïdasso,,,uncertainlp2025.txt
+1,2025,paper,Can Vision-Language Models Infer Speaker’s Ignorance? The Role of Visual and Linguistic Cues,Ye-eun Cho; Yunho Maeng,,,uncertainlp2025.txt
+1,2025,paper,DeLTa: A Decoding Strategy based on Logit Trajectory Prediction Improves Factuality and Reasoning Ability,Yunzhen He; Yusuke Takase; Yoichi Ishibashi; Hidetoshi Shimodaira,,,uncertainlp2025.txt
+1,2025,paper,Investigating Factuality in Long-Form Text Generation: The Roles of Self-Known and Self-Unknownan,Lifu Tu; Rui Meng; Shafiq Joty; Yingbo Zhou; Semih Yavuz,,,uncertainlp2025.txt
+1,2025,session,Talks and panels,,,,uncertainlp2025.txt
+1,2025,invited,Invited talk,Maxim Panov,Talks and panels,,uncertainlp2025.txt
+1,2025,invited,Reasoning under Uncertainty with Large Multimodal Language Models,Parisa Kordjamshidi,Talks and panels,,uncertainlp2025.txt
+1,2025,invited,Beyond Factuality: Improving Trust and Reliablility of Large Language Models,Gal Yona,Talks and panels,,uncertainlp2025.txt
+1,2025,invited,Challenges in Uncertainty Quantification for Large Language Models,Eyke Hüllermeier,Talks and panels,,uncertainlp2025.txt
+1,2025,session,Organizers,,,,uncertainlp2025.txt
+1,2025,talk,Organizing committee,Bryan Eikema (organizer); Raúl Vázquez (organizer); Jonathan Berant (organizer); Marie-Catherine de Marneffe (organizer); Barbara Plank (organizer); Artem Shelmanov (organizer); Swabha Swayamdipta (organizer); Jörg Tiedemann (organizer); Chrysoula Zerva (organizer); Wilker Aziz (organizer),Organizers,,uncertainlp2025.txt
+2,2026,paper,Confident in a Confidence Score: Investigating the Sensitivity of the Calibration of Confidence Scores to Supervised Fine-Tuning in Generation Tasks,Lorenzo Jaime Yu Flores; Cesare Spinoso-Di Piano; Jackie Chi Kit Cheung,,,uncertainlp2026.txt
+2,2026,paper,Tokenization Risk as a Control Signal for Adaptive RAG,Norbert Braunschweiler; Rama Doddipatla; Nigel Collier,,,uncertainlp2026.txt
+2,2026,paper,AttentionCD: Reducing Factuality Hallucinations in Large Language Models using Task-specific Head-based Contrastive Decoding,Viju Sudhi; Regina Stodden; Philipp Cimiano,,,uncertainlp2026.txt
+2,2026,paper,Self-Aware Knowledge Probing: Evaluating Language Models’ Relational Knowledge through Confidence Calibration,Christopher Kissling; Elena Merdjanovska; Alan Akbik,,,uncertainlp2026.txt
+2,2026,paper,STEP: Soft Trajectory Estimation of Prediction Correctness via Per-Step Probability Scoring,Chenyang Yu; Zifan Zeng; Qunli Zhang; Feng Liu,,,uncertainlp2026.txt
+2,2026,paper,Calibration as a First-Class Criterion in LLM Evaluation,Mario Sanz-Guerrero; Katharina von der Wense,,,uncertainlp2026.txt
+2,2026,paper,Idiomatic Blind Spots in Discrete Diffusion Models,Joshua Chaz Rivera; Vincent Gripon; Bastien Pasdeloup,,,uncertainlp2026.txt
+2,2026,paper,Trajectory-Triggered Sparse Collaborative Decoding,Amit Ranjan Trivedi; Sruthikesh Surineni; Kyong Ho Lee; Mohit Mittal; Steven Li; Rex Hill,,,uncertainlp2026.txt
+2,2026,paper,SelectED: Selective LLM Refinement for Entity Disambiguation,Susanna Rücker; Alexander Reinicke; Alan Akbik,,,uncertainlp2026.txt
+2,2026,paper,Rethinking Aleatoric Uncertainty: Partitioning Irreducible States for Large Language Model Agents,Renato Okabayashi Miyaji; Matias Valdenegro-Toro,,,uncertainlp2026.txt
+2,2026,paper,Semantic Calibration Prevails Where Token Confidence Fails: Benchmarking Long-Form Scientific QA,Philip Müller; Nicholas Popovič; Michael Färber; Peter Steinbach,,,uncertainlp2026.txt
+2,2026,paper,The Variance of a Judge: Zero-Variance Rewards by Deterministic Regression,Kabir Murjani; Parth Vyas; Akshita Abrol; Rajesh Gupta; Sudeep Tanwar; Zhengkui Wang,,,uncertainlp2026.txt
+2,2026,paper,Detection of parametric or contextual knowledge: are the schemas similar across modalities?,Binesh Arakkal Remesh; Thomas Gerald; Camille Guinaudeau; Sahar Ghannay; Eva Feillet,,,uncertainlp2026.txt
+2,2026,paper,Credal Ensembles for Uncertainty Quantification in LLMs,Vani Kanjirangat; Oscar William Lithgow-Serrano; Alessandro Antonucci,,,uncertainlp2026.txt
+2,2026,paper,Calibration Is Not Enough: Evaluating Confidence Estimation Under Language Variations,Yuxi Xia; Dennis Ulmer; Terra Blevins; Yihong Liu; Hinrich Schütze; Benjamin Roth,,,uncertainlp2026.txt
+2,2026,paper,Explicit State Gating and Implicit Refusal for Unreadable Scene Text,Dayeon Jang; Yuseok Bae; Kimin Yun,,,uncertainlp2026.txt
+2,2026,paper,The Temporal Tug-of-War: Visualizing and Detecting RAG Conflicts in Diffusion Models via Trajectory Variance,Sravan Karthick T; Pranav Darshan; Pranav A; Minal Moharir; Ivan P. Yamshchikov,,,uncertainlp2026.txt
+2,2026,paper,FAST-Eval and FAST-LoRA: Uncertainty Evaluation Framework and Low-Rank Adaptation for Finding Attributes with Supporting Text,Samuel Forster; Inmaculada Arnedillo-Sánchez,,,uncertainlp2026.txt
+2,2026,paper,"Two Lawyers, Three Opinions: Can Output-Based LLM Uncertainty Find the Cases Where Experts Disagree?",Laura Braun; Matthias Aßenmacher; Martin Hohenadler; Goeran Kauermann,,,uncertainlp2026.txt
+2,2026,paper,Reliable but Design-Sensitive: Instrument Uncertainty in LLM Annotation,Thomas Reiter; Christoph Kern; Fedor Miasnikov; Sofiia Nikolenko; Rob Chew; Stephanie Eckman; Frauke Kreuter,,,uncertainlp2026.txt
+2,2026,paper,Verbalized Uncertainty in Coding LLMs: A Contamination-Aware Study of Confidence Calibration,Hunter Tuerlings; Matias Valdenegro-Toro,,,uncertainlp2026.txt
+2,2026,paper,The Role of Ambiguity in Error Prediction via Uncertainty Quantification,Ieva Raminta Staliunaite; James Bishop; Andreas Vlachos,,,uncertainlp2026.txt
+2,2026,paper,Uncertainty Meets Conformance: A Process Mining-based Multi-Objective Evaluation for Clinical Reasoning using LLMs,Seon Kim; Jeong-woo Lee; Tae Hoon Kong; Jongchan Kim,,,uncertainlp2026.txt
+2,2026,paper,DeepLook: Uncertainty-Guided Branching with Lookahead Confidence for Efficient Reasoning,Tingxin Yang; Zefeng Wang; Mengyue Wang; Jinhe Bi; Xingcheng Zhou; Volker Tresp; Yunpu Ma,,,uncertainlp2026.txt
+2,2026,paper,"""But Isn’t It All Just Semantics?"" The Importance of Evaluating Uncertainty, Reliability, and Random Effects",Katarina Pejcinovic; Marianne Casilio; Robert C Gale; Gerasimos Fergadiotis; Steven Bedrick,,,uncertainlp2026.txt
+2,2026,paper,Constrained Decoding Can Reverse Which Inputs Look Uncertain,Mayur Parvatikar,,,uncertainlp2026.txt
+2,2026,paper,Overview of SHROOM-Visions 2026: A Shared Task on Hallucination Detection in Large Vision-Language Models,Raúl Vázquez; Aman Sinha; Chuyuan Li; Artem Shelmanov; Artem Vazhentsev; Claudio Savelli; Eduardo Calò; Emilio Raimond; Stella Frank; Hengyu Luo; Flavio Giobergia; Vincent Segonne; Lorenzo Vaiani; Jörg Tiedemann; Timothee Mickus,,,uncertainlp2026.txt
+2,2026,paper,But what is your honest answer? Aiding LLM-judges with honest alternatives using steering vectors,Leon Eshuijs; Archie Chaudhury; Alan McBeth; Ethan Nguyen,,,uncertainlp2026.txt
+2,2026,paper,TAME: Token Attribution and Masking for Emergent misalignment,Md Rayhanul Masud; Md Rizwan Parvez,,,uncertainlp2026.txt
+2,2026,paper,Overlap-Based OOD Detection in Closed-Book Question Answering,Dries Wedda; Matias Valdenegro-Toro,,,uncertainlp2026.txt
+2,2026,paper,Uncertainty-Aware Fact Checking with LLMs,Yulin Chen; Shubhalaxmi Mukherjee; Pradeep K. Murukannaiah,,,uncertainlp2026.txt
+2,2026,paper,From Pixels to Tokens: Adaptive LLM Decoding and Reliability Analysis with Otsu Thresholding,Eleni Partalidou; Tatiana Passali; Chrysoula Zerva; Grigorios Tsoumakas; Sophia Ananiadou,,,uncertainlp2026.txt
+2,2026,paper,Are You Sure You’re Sure? On the Impact of Instruction Tuning on Confidence and Lexical Diversity,Irina Proskurina; Mayank Kumar; Oyindolapo Olabisi Komolafe,,,uncertainlp2026.txt
+2,2026,paper,Paraphrase-Induced Retrieval Instability: Systematic Measurement and the Limits of Inference-Time Mitigation,Aravind Mandiga; Guoming Li; Jin Lu,,,uncertainlp2026.txt
+2,2026,paper,Large Language Models as Automatic Annotators and Annotation Adjudicators for Fine-Grained Opinion Analysis,Gaurav Negi; M.A. Waskow; John Philip McCrae; Omnia Zayed; Paul Buitelaar,,,uncertainlp2026.txt
+2,2026,paper,BRAVE: Budget-Aware Reflective AutoPrompting for Efficient Evolutionary Prompt Optimization,Kulin Nikita; Zhuravlev Viktor; Khairullin Artur; Sergey Muravyov; Ilya Makarov; Daniil Sukhorukov,,,uncertainlp2026.txt
+2,2026,paper,Does Quantization Change What Agreement Means? A Paired Audit of Homogeneous LLM Panels,Ananto Nayan Bala,,,uncertainlp2026.txt
+2,2026,paper,"What Counts as Hallucination? A Scoping Review of Tasks, Symptoms, and Convergence Expectations in LLM Research",Toshiki Kuramoto; Ryohei Kamei; Jun Suzuki,,,uncertainlp2026.txt
+2,2026,paper,"Refer, Infer, or Abstain: Investigating Latent Skill Selection of Large Language Models under Contextual Question Answering Uncertainty",Emil Kalbaliyev; Kairit Sirts,,,uncertainlp2026.txt
+2,2026,paper,Tracing Recurrent and Emergent Hallucination Patterns in Decomposed Text-to-SQL Generation,Hayden Moore; Abhinav Verma; Anshuman Dutt,,,uncertainlp2026.txt
+2,2026,paper,Beyond Global Calibration: Analyzing Class-Specific Miscalibration and High-Confidence Errors in Text Classification,Claudio Moisés Valiense de Andrade; Guilherme Fonseca; Washington Cunha; Celso França; Adriana Silvina Pagano; Leonardo Chaves Dutra da Rocha; Marcos André Gonçalves,,,uncertainlp2026.txt
+2,2026,paper,Confidence Drift During Task-Specific Language Model Fine-Tuning,Soham Tripathy,,,uncertainlp2026.txt
+2,2026,paper,Moral Entropy: Auditing Bias and Uncertainty in Moral Judgment,Maciej Skorski,,,uncertainlp2026.txt
+2,2026,paper,Team HalluciNauts at SHROOM-Visions: Anchor-Preserving Dual-Resolution Grounding for Fine-Grained Vision Hallucination Detection,Khang Nhat Hoang Vo,,,uncertainlp2026.txt
+2,2026,paper,Dynamos at SHROOM-Visions: Metric-Aligned Token Tagging and Ensembles for Multilingual Vision-Language Hallucination-Span Detection,Muhammad Yamin; Sheikh Abdul Wahid; Ali Arshad,,,uncertainlp2026.txt
+2,2026,paper,Sparse-Positive Hallucination Evaluation Entangles Detection and Prevalence,Srinivas Harish,,,uncertainlp2026.txt
+2,2026,paper,USP at SHROOM-Visions: Why Informative Proxy Visual Signals Do Not Localize Hallucinated Spans,Rafael M. Fernandes,,,uncertainlp2026.txt
+2,2026,paper,CAML at SHROOM-Visions: Competency-Aware Intermediate-Layer Readouts for Multilingual Hallucination Localization,Jiwon Jeong; Kimin Yun; Yuseok Bae,,,uncertainlp2026.txt
+2,2026,paper,Irums at SHROOM-Visions 2026: When One Fix Doesn’t Fit All — Category-Aware Hallucination Span Detection,Irum Shehryar,,,uncertainlp2026.txt
+2,2026,paper,Team Bubus at SHROOM-Visions: Probe–Judge Fusion for Hallucination Span Detection,Berk Bubus,,,uncertainlp2026.txt
+2,2026,paper,Team Eye-Be-Am at SHROOM-Visions,Eli Schwartz,,,uncertainlp2026.txt
+2,2026,paper,Vroom-Vroom at SHROOM-Visions: A Multi-Judge Committee for Detecting Hallucinated Spans in Vision-Language Outputs,Toqeer Ehsan; Nico Penttilä; Richard Schmidt; Arash Hajikhani; Victoria Palacin,,,uncertainlp2026.txt
+2,2026,paper,SmurfCat at SHROOM-Visions: Synthetic Augmentation for Multilingual Span-Level Hallucination Detection,Weerathep Rattanajaratkul; Alexander Panchenko; Elisei Rykov,,,uncertainlp2026.txt
+2,2026,paper,"WINNAR749 at SHROOM-Visions: Model-Agnostic Fine-Grained Hallucination Detection in VLMs via QLoRA Approach with Soft, Calibrated Targets",Ranjit Raut,,,uncertainlp2026.txt
+2,2026,paper,L1cache at SHROOM-Visions: MycoGate-VL for Scorer-Aware Multilingual Hallucination Detection,Aman Behera,,,uncertainlp2026.txt
+2,2026,paper,"Team Bit-by-bit at SHROOM-Visions: Adapt, Calibrate, and Average for Character-Level Hallucination Span Detection",Ioana Branescu; Mihai Dascalu,,,uncertainlp2026.txt
+2,2026,paper,SKstars at SHROOM-Visions: Agreement-Guided Ensembling of Zero-Shot and LoRA-Adapted Vision–Language Models,Ali Athar; Imran Ahsan; Joon-Yong Jung,,,uncertainlp2026.txt
+2,2026,paper,Team CPS Lab at SHROOM-Visions: Parameter-Efficient Vision-Language Hallucination Detection with Threshold Tuning,Anika Srivastava; Vishal Kumar; Harshita Sharma; Nitisha Aggarwal; Geetika Jain Saxena; Amit Pundir; Sanjeev Singh,,,uncertainlp2026.txt
+2,2026,paper,SpanCalib-VLM: Calibrated Hallucination Span Detection in Vision-Language Models,Amanuel Gizachew Abebe; Yasmin Moslem,,,uncertainlp2026.txt
+2,2026,paper,Team hccl-jy at SHROOM-Visions: Confidence Signals from an Unmodified VLM Verifier,Junyoung Jeon; Bongwon Suh,,,uncertainlp2026.txt
+2,2026,paper,Sckwoky at SHROOM-Visions: Character-Level Hallucination-Span Detection in Image-Conditioned VLMs via Dual-Prompted LoRA Decoders,Mikhail Kulakov; Ruslan Solikhov; Ivan Bondarenko,,,uncertainlp2026.txt
+2,2026,paper,Team champ at SHROOM-Visions: Transferring Fine-Grained Hallucination Detection with Hidden-State Probes and Backbone Adaptation,Aygalic Jara–Mikolajczak; Thomas Lavergne; Sophie Rosset,,,uncertainlp2026.txt
+2,2026,paper,TÜRKSAT at SHROOM-Visions: Crowd-Emulating Judge Ensembles for Multilingual Hallucination Span Detection in Vision-Language Models,Alper Karamanlioglu; Gökhan Yurtalan; Berkan Demirel,,,uncertainlp2026.txt
+2,2026,paper,HalluVision at SHROOM-Vision: Hallucination Span Detection with a Classifier over a Vision-Language Backbone,Mohammed Sohail Pasha Qureshi; Surya Charan; Alapan Kuila,,,uncertainlp2026.txt
+2,2026,session,Talks and panels,,,,uncertainlp2026.txt
+2,2026,invited,Sparsity Meets Uncertainty: Applications to Conformal Prediction and Generalized Variational Bayes,André Martins,Talks and panels,,uncertainlp2026.txt
+2,2026,invited,Invited talk,Dan Roth,Talks and panels,,uncertainlp2026.txt
+2,2026,invited,Quantifying uncertainty in-context via probing questions,Yingzhen Li,Talks and panels,,uncertainlp2026.txt
+2,2026,invited,Remembering and Forgetting: The Antithetical Roles of Linear Mode Connectivity,Gintare Karolina Dziugaite,Talks and panels,,uncertainlp2026.txt
+2,2026,session,Organizers,,,,uncertainlp2026.txt
+2,2026,talk,Organizing committee,Wilker Aziz (organizer); Jonathan Berant (organizer); Bryan Eikema (organizer); Evgenia Ilia (organizer); Marie-Catherine de Marneffe (organizer); Barbara Plank (organizer); Artem Shelmanov (organizer); Swabha Swayamdipta (organizer); Jörg Tiedemann (organizer); Artem Vazhentsev (organizer); Raúl Vázquez (organizer); Chrysoula Zerva (organizer),Organizers,,uncertainlp2026.txt

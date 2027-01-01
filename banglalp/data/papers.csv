@@ -1,0 +1,54 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Offensive Language Identification in Transliterated and Code-Mixed Bangla,Md Nishat Raihan; Umma Tanmoy; Anika Binte Islam; Kai North; Tharindu Ranasinghe; Antonios Anastasopoulos; Marcos Zampieri,,,banglalp2023.txt
+1,2023,paper,BSpell: A CNN-Blended BERT Based Bangla Spell Checker,Chowdhury Rahman; MD.Hasibur Rahman; Samiha Zakir; Mohammad Rafsan; Mohammed Eunus Ali,,,banglalp2023.txt
+1,2023,paper,Advancing Bangla Punctuation Restoration by a Monolingual Transformer-Based Method and a Large-Scale Corpus,Mehedi Hasan Bijoy; Mir Fatema Afroz Faria; Mahbub E Sobhani; Tanzid Ferdoush; Swakkhar Shatabda,,,banglalp2023.txt
+1,2023,paper,Pipeline Enabling Zero-shot Classification for Bangla Handwritten Grapheme,Linsheng Guo; Md Habibur Sifat; Tashin Ahmed,,,banglalp2023.txt
+1,2023,paper,Low-Resource Text Style Transfer for Bangla: Data & Models,Sourabrata Mukherjee; Akanksha Bansal; Pritha Majumdar; Atul Kr. Ojha; Ondřej Dušek,,,banglalp2023.txt
+1,2023,paper,Intent Detection and Slot Filling for Home Assistants: Dataset and Analysis for Bangla and Sylheti,Fardin Ahsan Sakib; A H M Rezaul Karim; Saadat Hasan Khan; Md Mushfiqur Rahman,,,banglalp2023.txt
+1,2023,paper,BEmoLexBERT: A Hybrid Model for Multilabel Textual Emotion Classification in Bangla by Combining Transformers with Lexicon Features,Ahasan Kabir; Animesh Roy; Zaima Taheri,,,banglalp2023.txt
+1,2023,paper,Assessing Political Inclination of Bangla Language Models,Surendrabikram Thapa; Ashwarya Maratha; Khan Md Hasib; Mehwish Nasim; Usman Naseem,,,banglalp2023.txt
+1,2023,paper,Vio-Lens: A Novel Dataset of Annotated Social Network Posts Leading to Different Forms of Communal Violence and its Evaluation,Sourav Saha; Jahedul Alam Junaed; Maryam Saleki; Arnab Sen Sharma; Mohammad Rashidujjaman Rifat; Mohamed Rahouti; Syed Ishtiaque Ahmed; Nabeel Mohammed; Mohammad Ruhul Amin,,,banglalp2023.txt
+1,2023,paper,BanglaCHQ-Summ: An Abstractive Summarization Dataset for Medical Queries in Bangla Conversational Speech,Alvi Khan; Fida Kamal; Mohammad Abrar Chowdhury; Tasnim Ahmed; Md Tahmid Rahman Laskar; Sabbir Ahmed,,,banglalp2023.txt
+1,2023,paper,Contextual Bangla Neural Stemmer: Finding Contextualized Root Word Representations for Bangla Words,Md Fahim; Amin Ahsan Ali; M Ashraful Amin; Akmmahbubur Rahman,,,banglalp2023.txt
+1,2023,paper,Investigating the Effectiveness of Graph-based Algorithm for Bangla Text Classification,Farhan Dehan; Md Fahim; Amin Ahsan Ali; M Ashraful Amin; Akmmahbubur Rahman,,,banglalp2023.txt
+1,2023,paper,SynthNID: Synthetic Data to Improve End-to-end Bangla Document Key Information Extraction,Syed Mostofa Monsur; Shariar Kabir; Sakib Chowdhury,,,banglalp2023.txt
+1,2023,paper,BaTEClaCor: A Novel Dataset for Bangla Text Error Classification and Correction,Nabilah Oshin; Syed Hoque; Md Fahim; Amin Ahsan Ali; M Ashraful Amin; Akmmahbubur Rahman,,,banglalp2023.txt
+1,2023,paper,Crosslingual Retrieval Augmented In-context Learning for Bangla,Xiaoqian Li; Ercong Nie; Sheng Liang,,,banglalp2023.txt
+1,2023,paper,Pseudo-Labeling for Domain-Agnostic Bangla Automatic Speech Recognition,Rabindra Nath Nandi; Mehadi Menon; Tareq Muntasir; Sagor Sarker; Quazi Sarwar Muhtaseem; Md. Tariqul Islam; Shammur Absar Chowdhury; Firoj Alam,,,banglalp2023.txt
+1,2023,paper,BanglaNLP at BLP-2023 Task 1: Benchmarking different Transformer Models for Violence Inciting Text Detection in Bangla,Saumajit Saha; Albert Nanda,,,banglalp2023.txt
+1,2023,paper,Team CentreBack at BLP-2023 Task 1: Analyzing performance of different machine-learning based methods for detecting violence-inciting texts in Bangla,Refaat Mohammad Alamgir; Amira Haque,,,banglalp2023.txt
+1,2023,paper,EmptyMind at BLP-2023 Task 1: A Transformer-based Hierarchical-BERT Model for Bangla Violence-Inciting Text Detection,Udoy Das; Karnis Fatema; Md Ayon Mia; Mahshar Yahan; Md Sajidul Mowla; Md Fayez Ullah; Arpita Sarker; Hasan Murad,,,banglalp2023.txt
+1,2023,paper,nlpBDpatriots at BLP-2023 Task 1: Two-Step Classification for Violence Inciting Text Detection in Bangla - Leveraging Back-Translation and Multilinguality,Md Nishat Raihan; Dhiman Goswami; Sadiya Sayara Chowdhury Puspo; Marcos Zampieri,,,banglalp2023.txt
+1,2023,paper,Score_IsAll_You_Need at BLP-2023 Task 1: A Hierarchical Classification Approach to Detect Violence Inciting Text using Transformers,Kawsar Ahmed; Md Osama; Md. Sirajul Islam; Md Taosiful Islam; Avishek Das; Mohammed Moshiul Hoque,,,banglalp2023.txt
+1,2023,paper,Mavericks at BLP-2023 Task 1: Ensemble-based Approach Using Language Models for Violence Inciting Text Detection,Saurabh Page; Sudeep Mangalvedhekar; Kshitij Deshpande; Tanmay Chavan; Sheetal Sonawane,,,banglalp2023.txt
+1,2023,paper,VacLM at BLP-2023 Task 1: Leveraging BERT models for Violence detection in Bangla,Shilpa Chatterjee; P J Leo Evenss; Pramit Bhattacharyya,,,banglalp2023.txt
+1,2023,paper,Aambela at BLP-2023 Task 1: Focus on UNK tokens: Analyzing Violence Inciting Bangla Text with Adding Dataset Specific New Word Tokens,Md Fahim,,,banglalp2023.txt
+1,2023,paper,SUST_Black Box at BLP-2023 Task 1: Detecting Communal Violence in Texts: An Exploration of MLM and Weighted Ensemble Techniques,Hrithik Shibu; Shrestha Datta; Zhalok Rahman; Shahrab Sami; Md. Sumon Miah; Raisa Fairooz; Md Mollah,,,banglalp2023.txt
+1,2023,paper,the_linguists at BLP-2023 Task 1: A Novel Informal Bangla Fasttext Embedding for Violence Inciting Text Detection,Md. Tariquzzaman; Md. Wasif Kader; Audwit Nafi Anam; Naimul Haque; Mohsinul Kabir; Hasan Mahmud; Md Kamrul Hasan,,,banglalp2023.txt
+1,2023,paper,UFAL-ULD at BLP-2023 Task 1: Violence Detection in Bangla Text,Sourabrata Mukherjee; Atul Kr. Ojha; Ondřej Dušek,,,banglalp2023.txt
+1,2023,paper,Semantics Squad at BLP-2023 Task 1: Violence Inciting Bangla Text Detection with Fine-Tuned Transformer-Based Models,Krishno Dey; Prerona Tarannum; Md. Arid Hasan; Francis Palma,,,banglalp2023.txt
+1,2023,paper,LowResourceNLU at BLP-2023 Task 1 & 2: Enhancing Sentiment Classification and Violence Incitement Detection in Bangla Through Aggregated Language Models,Hariram Veeramani; Surendrabikram Thapa; Usman Naseem,,,banglalp2023.txt
+1,2023,paper,Team Error Point at BLP-2023 Task 1: A Comprehensive Approach for Violence Inciting Text Detection using Deep Learning and Traditional Machine Learning Algorithm,Rajesh Das; Jannatul Maowa; Moshfiqur Ajmain; Kabid Yeiad; Mirajul Islam; Sharun Khushbu,,,banglalp2023.txt
+1,2023,paper,NLP_CUET at BLP-2023 Task 1: Fine-grained Categorization of Violence Inciting Text using Transformer-based Approach,Jawad Hossain; Hasan Mesbaul Ali Taher; Avishek Das; Mohammed Moshiul Hoque,,,banglalp2023.txt
+1,2023,paper,Team_Syrax at BLP-2023 Task 1: Data Augmentation and Ensemble Based Approach for Violence Inciting Text Detection in Bangla,Omar Faruqe Riyad; Trina Chakraborty; Abhishek Dey,,,banglalp2023.txt
+1,2023,paper,BLP-2023 Task 1: Violence Inciting Text Detection (VITD),Sourav Saha; Jahedul Alam Junaed; Maryam Saleki; Mohamed Rahouti; Nabeel Mohammed; Mohammad Ruhul Amin,,,banglalp2023.txt
+1,2023,paper,BanglaNLP at BLP-2023 Task 2: Benchmarking different Transformer Models for Sentiment Analysis of Bangla Social Media Posts,Saumajit Saha; Albert Nanda,,,banglalp2023.txt
+1,2023,paper,Knowdee at BLP-2023 Task 2: Improving Bangla Sentiment Analysis Using Ensembled Models with Pseudo-Labeling,Xiaoyi Liu; Mao Teng; SHuangtao Yang; Bo Fu,,,banglalp2023.txt
+1,2023,paper,M1437 at BLP-2023 Task 2: Harnessing Bangla Text for Sentiment Analysis: A Transformer-based Approach,Majidur Rahman; Ozlem Uzuner,,,banglalp2023.txt
+1,2023,paper,nlpBDpatriots at BLP-2023 Task 2: A Transfer Learning Approach towards Bangla Sentiment Analysis,Dhiman Goswami; Md Nishat Raihan; Sadiya Sayara Chowdhury Puspo; Marcos Zampieri,,,banglalp2023.txt
+1,2023,paper,Ushoshi2023 at BLP-2023 Task 2: A Comparison of Traditional to Advanced Linguistic Models to Analyze Sentiment in Bangla Texts,Sharun Khushbu; Nasheen Nur; Mohiuddin Ahmed; Nashtarin Nur,,,banglalp2023.txt
+1,2023,paper,EmptyMind at BLP-2023 Task 2: Sentiment Analysis of Bangla Social Media Posts using Transformer-Based Models,Karnis Fatema; Udoy Das; Md Ayon Mia; Md Sajidul Mowla; Mahshar Yahan; Md Fayez Ullah; Arpita Sarker; Hasan Murad,,,banglalp2023.txt
+1,2023,paper,RSM-NLP at BLP-2023 Task 2: Bangla Sentiment Analysis using Weighted and Majority Voted Fine-Tuned Transformers,Pratinav Seth; Rashi Goel; Komal Mathur; Swetha Vemulapalli,,,banglalp2023.txt
+1,2023,paper,Semantics Squad at BLP-2023 Task 2: Sentiment Analysis of Bangla Text with Fine Tuned Transformer Based Models,Krishno Dey; Md. Arid Hasan; Prerona Tarannum; Francis Palma,,,banglalp2023.txt
+1,2023,paper,Aambela at BLP-2023 Task 2: Enhancing BanglaBERT Performance for Bangla Sentiment Analysis Task with In Task Pretraining and Adversarial Weight Perturbation,Md Fahim,,,banglalp2023.txt
+1,2023,paper,Z-Index at BLP-2023 Task 2: A Comparative Study on Sentiment Analysis,Prerona Tarannum; Md. Arid Hasan; Krishno Dey; Sheak Rashed Haider Noori,,,banglalp2023.txt
+1,2023,paper,Team Error Point at BLP-2023 Task 2: A Comparative Exploration of Hybrid Deep Learning and Machine Learning Approach for Advanced Sentiment Analysis Techniques,Rajesh Das; Kabid Yeiad; Moshfiqur Ajmain; Jannatul Maowa; Mirajul Islam; Sharun Khushbu,,,banglalp2023.txt
+1,2023,paper,UFAL-ULD at BLP-2023 Task 2 Sentiment Classification in Bangla Text,Sourabrata Mukherjee; Atul Kr. Ojha; Ondřej Dušek,,,banglalp2023.txt
+1,2023,paper,Embeddings at BLP-2023 Task 2: Optimizing Fine-Tuned Transformers with Cost-Sensitive Learning for Multiclass Sentiment Analysis,S.M Towhidul Islam Tonmoy,,,banglalp2023.txt
+1,2023,paper,LowResource at BLP-2023 Task 2: Leveraging BanglaBert for Low Resource Sentiment Analysis of Bangla Language,Aunabil Chakma; Masum Hasan,,,banglalp2023.txt
+1,2023,paper,BLP-2023 Task 2: Sentiment Analysis,Md. Arid Hasan; Firoj Alam; Anika Anjum; Shudipta Das; Afiyat Anjum,,,banglalp2023.txt
+1,2023,session,Talks and panels,,,,banglalp2023.txt
+1,2023,invited,NLP in Mexican Spanish: A path through shared tasks,Manuel Montes-y-Gómez,Talks and panels,,banglalp2023.txt
+1,2023,invited,Towards Transforming the Landscape of Indian Language Technology,Mitesh M. Khapra,Talks and panels,,banglalp2023.txt
+1,2023,session,Organizers,,,,banglalp2023.txt
+1,2023,talk,Organizing committee,Firoj Alam (organizer); Sudipta Kar (organizer); Shammur Absar Chowdhury (organizer); Farig Sadeque (organizer); Ruhul Amin (organizer),Organizers,,banglalp2023.txt

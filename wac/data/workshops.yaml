@@ -11,3 +11,4 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2016, dates: "August 7-12, 2016", place: "Berlin, Germany", web: "https://aclanthology.org/volumes/W16-26/", program: "wac2016.txt", checked: true, host: acl}
+- {n: 2, year: 2026, dates: "October 24-29, 2026", place: "Budapest, Hungary", web: "https://aclanthology.org/volumes/2026.wac-1/", program: "wac2026.txt", checked: true, host: emnlp}

@@ -139,41 +139,78 @@ edition,year,kind,title,people,session,track,programme
 4,2023,paper,Can Sequence-to-Sequence Transformers Naturally Understand Sequential Instructions?,Xiang Zhou; Aditya Gupta; Shyam Upadhyay; Mohit Bansal; Manaal Faruqui,,,starsem2023.txt
 4,2023,session,Organizers,,,,starsem2023.txt
 4,2023,talk,Organizing committee,Alexis Palmer (organizer); Jose Camacho-collados (organizer),Organizers,,starsem2023.txt
-5,2026,paper,SemToken: Semantic-Aware Tokenization for Efficient Long-Context Language Models,Dong Liu; Yanxuan Yu,,,starsem2026.txt
-5,2026,paper,Syntactic Priming in Few-Shot Learning: How Demonstration Structure Shapes LLM Performance,Prasanth Yadla,,,starsem2026.txt
-5,2026,paper,A Logic-Based Approach to Hallucinations in Data-to-Text NLG: Experiments with Human and LLM Annotators,Eduardo Calò; Saad Mahamood; Albert Gatt; Kees Van Deemter,,,starsem2026.txt
-5,2026,paper,A framework for annotating and modelling intentions behind metaphor use,Gianluca Michelli; Xiaoyu Tong; Ekaterina Shutova,,,starsem2026.txt
-5,2026,paper,ReFRAME or Remain: Unsupervised Lexical Semantic Change Detection with Frame Semantics,Bach Phan Tat; Kris Heylen; Stefano De Pascale; Dirk Geeraerts; Dirk Speelman,,,starsem2026.txt
-5,2026,paper,Finding Sense in Nonsense with Generated Contexts: Perspectives from Humans and Language Models,Katrina Olsen; Sebastian Padó,,,starsem2026.txt
-5,2026,paper,Uncovering Ideological Bias in RAG with Lexical Multidimensional Analysis: A Case Study on COVID-19,Elmira Salari; Maria Claudia Nunes Delfino; Hazem Amamou; José Victor de Souza; Shruti Kshirsagar; Alan Davoust; Anderson Avila,,,starsem2026.txt
-5,2026,paper,Evaluating Adjective-Noun Compositionality in LLMs: Functional vs Representational Perspectives,Ruchira Dhar; Qiwei Peng; Anders Søgaard,,,starsem2026.txt
-5,2026,paper,Lexical Availability and Human Distributional Agreement in GPT-4o’s Color Naming,Anna Feldman; Jing Peng,,,starsem2026.txt
-5,2026,paper,The LSCD Benchmark: a Testbed for Diachronic Word Meaning Tasks,Dominik Schlechtweg; Sachin Yadav; Jonas Kuhn; Nikolay Arefyev,,,starsem2026.txt
-5,2026,paper,From Latents to Labels: Zero-Shot Named Entity Recognition using Sparse Autoencoder Features,Nakanyseth Vuth; Gilles Sérasset; Didier Schwab,,,starsem2026.txt
-5,2026,paper,Can You Be More Explicit? A Task and Dataset on Explicitations of Implicit Meaning,Laura Zeidler; Michael Roth,,,starsem2026.txt
-5,2026,paper,Compositional Meaning Representations in LLMs: a Critical Review of Probing Studies,Rémy Marro,,,starsem2026.txt
-5,2026,paper,*-PLUIE: Personalisable metric with Llm Used for Improved Evaluation,Quentin Lemesle; Leane Jourdan; Daisy Munson; Pierre Alain; Jonathan Chevelu; Arnaud Delhay; Damien Lolive,,,starsem2026.txt
-5,2026,paper,Under the Surface: Probing Tamil Paraphrase Intelligence,Viswadarshan R R; Dr. J. Felicia Lilian; Mahalakshmi S,,,starsem2026.txt
-5,2026,paper,Annotating Indian Regional Biases using Large Language Models: Evaluation and Analysis,Debasmita Panda; Akash Anil; Neelesh Kumar Shukla,,,starsem2026.txt
-5,2026,paper,The Tatoxa System for Text Detoxification in Low-Resource Languages: The Case of Tatar,Ilseyar Alimova; Bogdan Monogov; Artyom Mazur; Daniil Antonov; Vsevolod Karimov; Vitaliy Egorov; Bulat Khakimov; Alexander Panchenko,,,starsem2026.txt
-5,2026,paper,Towards Sense-level Bilingual Dictionary Induction,Lydia Körber; Katja Markert; Wei Zhao,,,starsem2026.txt
-5,2026,paper,Beyond Accuracy: Interpreting Topic Representation in Suicide Ideation Detection Models,Hamideh Ghanadian; Isar Nejadgholi; Hussein Al Osman,,,starsem2026.txt
-5,2026,paper,Understanding the Linguistic Cues Behind Stance Detection,Parush Gera; Tempestt Neal,,,starsem2026.txt
-5,2026,paper,Diagnosing Generalization in Open-Source LLMs for Stance Detection,Parush Gera; Tempestt Neal,,,starsem2026.txt
-5,2026,paper,Can LLMs Solve My Grandma’s Riddle? Evaluating Multilingual Large Language Models on Reasoning Traditional Bangla Tricky Riddles,Nurul Labib Sayeedi; Md. Faiyaz Abdullah Sayeedi; Khushnur Binte Jahangir; Swakkhar Shatabda; Sarah Masud Preum,,,starsem2026.txt
-5,2026,paper,"""Undocumented Immigrants"" != ""Illegal Aliens"": Decomposing the Conceptual and Narrative Landscapes of Partisan Immigration Terms",Yejin Cho; Gabriella Chronis; Nitin Sudarsanam; Kevin Barcenas-Martinez; Katrin Erk,,,starsem2026.txt
-5,2026,paper,Can a Remedy Find a Researcher? Exploring the Development of Semantic Knowledge in Italian BabyLMs,Alice Suozzi; Luca Capone; Gianluca Lebani; Alessandro Lenci,,,starsem2026.txt
-5,2026,paper,"Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries",Valeria Pastorino; Nafise Sadat Moosavi,,,starsem2026.txt
-5,2026,paper,Mitigating Language Bias in Multilingual Sentence Embeddings for Cross-Lingual Similarity Estimation,Kanade Nonomura; Keita Fukushima; Risa Kondo; Tomoyuki Kajiwara,,,starsem2026.txt
-5,2026,paper,Entropy-aware Masking for Masked Language Modeling,Gokul Srinivasagan; Kai Hartung; Munir Georges,,,starsem2026.txt
-5,2026,paper,Do Factual Recall Mechanisms Carry over from Text to Speech in Multimodal Language Models?,Luca Modica; Filip Landin; Mehrdad Farahani; Livia Qian; Gabriel Skantze; Richard Johansson,,,starsem2026.txt
-5,2026,paper,Interactive Agents: Simulating Counselor-Client Psychological Counseling via Role-Playing LLM-to-LLM Interactions,Huachuan Qiu; Zhenzhong Lan,,,starsem2026.txt
-5,2026,paper,ZIP: Quantifying Which Words Matter in Zero-Shot Instructional Prompts,Nikta Gohari Sadr; Sangmitra Madhusudan; Arash Asgari; Hassan Sajjad; Laleh Seyyed-Kalantari; Ali Emami,,,starsem2026.txt
-5,2026,paper,The Frequency Confound in Language-Model Surprisal and Metaphor Novelty,Omar Momen; Sina Zarrieß,,,starsem2026.txt
-5,2026,paper,One Word Is Not Enough: Simple Prompts Improve Word Embeddings,Rajeev Ranjan,,,starsem2026.txt
-5,2026,paper,HistoryBankQA: Multilingual Temporal Question Answering on Historical Events,Biswadip Mandal; Anant Khandelwal; Manish Gupta,,,starsem2026.txt
-5,2026,paper,EvalMORAAL: Interpretable Chain-of-Thought and LLM-as-Judge Evaluation for Moral Alignment in Large Language Models,Hadi Mohammadi; Anastasia Giachanou; Robert A. Bagheri,,,starsem2026.txt
-5,2026,paper,Toxic Subword Pruning for Dialogue Response Generation on Large Language Models,Hongyuan Adam Lu; Wai Lam,,,starsem2026.txt
-5,2026,paper,Dictionary Insertion Prompting for Multilingual Reasoning on Multilingual Large Language Models,Hongyuan Adam Lu; Z.L. L; Wai Lam,,,starsem2026.txt
-5,2026,session,Organizers,,,,starsem2026.txt
-5,2026,talk,Organizing committee,Saif Mohammad (organizer); Nedjma Ousidhoum (organizer),Organizers,,starsem2026.txt
+5,2025,paper,ChengyuSTS: An Intrinsic Perspective on Mandarin Idiom Representation,Le Qiu; Emmanuele Chersoni; Aline Villavicencio,,,starsem2025.txt
+5,2025,paper,Bridging Information Gaps with Comprehensive Answers: Improving the Diversity and Informativeness of Follow-Up Questions,Zhe Liu; Taekyu Kang; Haoyu Wang; Seyed Hossein Alavi; Vered Shwartz,,,starsem2025.txt
+5,2025,paper,Injecting Frame Semantics into Large Language Models via Prompt-Based Fine-Tuning,Shahid Iqbal Rai; Danilo Croce; Roberto Basili,,,starsem2025.txt
+5,2025,paper,From Complex Word Identification to Substitution: Instruction-Tuned Language Models for Lexical Simplification,Tonghui Han; Xinru Zhang; Yaxin Bi; Maurice D. Mulvenna; Dongqiang Yang,,,starsem2025.txt
+5,2025,paper,Semantic Prosody in Machine Translation: the English-Chinese Case of Passive Structures,Xinyue Ma; Pol Pastells; Mariona Taulé Delor; Mireia Farrús,,,starsem2025.txt
+5,2025,paper,Semantic Differentiation in Speech Emotion Recognition: Insights from Descriptive and Expressive Speech Roles,Rongchen Guo; Vincent Francoeur; Isar Nejadgholi; Sylvain Gagnon; Miodrag Bolic,,,starsem2025.txt
+5,2025,paper,Generalizability of Media Frames: Corpus creation and analysis across countries,Agnese Daffara; Sourabh Dattawad; Sebastian Padó; Tanise Ceron,,,starsem2025.txt
+5,2025,paper,Cross-Lingual Extractive Question Answering with Unanswerable Questions,Yuval Gorodissky; Elior Sulem; Dan Roth,,,starsem2025.txt
+5,2025,paper,Evaluating Compositional Generalisation in VLMs and Diffusion Models,Beth Pearson; Bilal Boulbarss; Michael Wray; Martha Lewis,,,starsem2025.txt
+5,2025,paper,On the Distinctive Co-occurrence Characteristics of Antonymy,Zhihan Cao; Hiroaki Yamada; Takenobu Tokunaga,,,starsem2025.txt
+5,2025,paper,Evaluating Textual and Visual Semantic Neighborhoods of Abstract and Concrete Concepts,Sven Naber; Diego Frassinelli; Sabine Schulte im Walde,,,starsem2025.txt
+5,2025,paper,AmbiStory: A Challenging Dataset of Lexically Ambiguous Short Stories,Janosch Gehring; Michael Roth,,,starsem2025.txt
+5,2025,paper,WiC Evaluation in Galician and Spanish: Effects of Dataset Quality and Composition,Marta Vázquez Abuín; Marcos Garcia,,,starsem2025.txt
+5,2025,paper,Math Natural Language Inference: this should be easy!,Valeria de Paiva; Qiyue Gao; Hai Hu; Pavel Kovalev; Yikang Liu; Lawrence S. Moss; Zhiheng Qian,,,starsem2025.txt
+5,2025,paper,All Entities are Not Created Equal: Examining the Long Tail for Ultra-Fine Entity Typing,Advait Deshmukh; Ashwin Umadi; Dananjay Srinivas; Maria Leonor Pacheco,,,starsem2025.txt
+5,2025,paper,When Does Meaning Backfire? Investigating the Role of AMRs in NLI,Junghyun Min; Xiulin Yang; Shira Wein,,,starsem2025.txt
+5,2025,paper,Explanations explained. Influence of Free-text Explanations on LLMs and the Role of Implicit Knowledge,Andrea Zaninello; Roberto Dessi; Malvina Nissim; Bernardo Magnini,,,starsem2025.txt
+5,2025,paper,Latent Traits and Cross-Task Transfer: Deconstructing Dataset Interactions in LLM Fine-tuning,Shambhavi Krishna; Atharva Naik; Chaitali Agarwal; Sudharshan Govindan; Haw-Shiuan Chang; Taesung Lee,,,starsem2025.txt
+5,2025,paper,LLMs as annotators of argumentation,Anna Lindahl,,,starsem2025.txt
+5,2025,paper,If We May De-Presuppose: Robustly Verifying Claims through Presupposition-Free Question Decomposition,Shubhashis Roy Dipta; Francis Ferraro,,,starsem2025.txt
+5,2025,paper,Modeling Language Learning in Corrective Feedback Interactions,Juan Luis Castro-Garcia; Parisa Kordjamshidi,,,starsem2025.txt
+5,2025,paper,Relation-Aware Prompting Makes Large Language Models Effective Zero-shot Relation Extractors,Mahdi Rahimi; Razvan-Gabriel Dumitru; Mihai Surdeanu,,,starsem2025.txt
+5,2025,paper,Enhancing Readability-Controlled Text Modification with Readability Assessment and Target Span Prediction,Fengkai Liu; John S. Y. Lee,,,starsem2025.txt
+5,2025,paper,TAG–EQA: Text–And–Graph for Event Question Answering via Structured Prompting Strategies,Maithili Sanjay Kadam; Francis Ferraro,,,starsem2025.txt
+5,2025,paper,DisCoCLIP: A Distributional Compositional Tensor Network Encoder for Vision-Language Understanding,Kin Ian Lo; Hala Hawashin; Mina Abbaszadeh; Tilen Gaetano Limbäck-Stokin; Hadi Wazni; Mehrnoosh Sadrzadeh,,,starsem2025.txt
+5,2025,paper,HSGM: Hierarchical Segment-Graph Memory for Scalable Long-Text Semantics,Dong Liu; Yanxuan Yu,,,starsem2025.txt
+5,2025,paper,Knowledge Editing Induces Underconfidence in Language Models,Ryo Hasegawa; Yusuke Sakai; Hidetaka Kamigaito; Taro Watanabe,,,starsem2025.txt
+5,2025,paper,How Do Large Language Models Evaluate Lexical Complexity?,Abdelhak Kelious; Mathieu Constant; Christophe Coeur,,,starsem2025.txt
+5,2025,paper,SAG: Enhancing Domain-Specific Information Retrieval with Semantic-Augmented Graphs,Carol-Luca Gasan; Vasile Pais,,,starsem2025.txt
+5,2025,paper,Cross-Domain Persuasion Detection with Argumentative Features,Bagyasree Sudharsan; Maria Leonor Pacheco,,,starsem2025.txt
+5,2025,paper,Hallucinated Span Detection with Multi-View Attention Features,Yuya Ogasa; Yuki Arase,,,starsem2025.txt
+5,2025,paper,AdvERSEM: Adversarial Robustness Testing and Training of LLM-based Groundedness Evaluators via Semantic Structure Manipulation,Kaustubh Dhole; Ramraj Chandradevan; Eugene Agichtein,,,starsem2025.txt
+5,2025,paper,Connecting Concept Layers and Rationales to Enhance Language Model Interpretability,Thomas Bailleux; Tanmoy Mukherjee; Pierre Marquis; Zied Bouraoui,,,starsem2025.txt
+5,2025,paper,Towards Evaluation of Language Models with Skill Dimensions: A Case Study on Narrative Question Answering,Emil Kalbaliyev; Kairit Sirts,,,starsem2025.txt
+5,2025,paper,Potentially Problematic Word Usages and How to Detect Them: A Survey,Aina Garí Soler; Matthieu Labeau; Chloé Clavel,,,starsem2025.txt
+5,2025,session,Organizers,,,,starsem2025.txt
+5,2025,talk,Organizing committee,Lea Frermann (organizer); Mark Stevenson (organizer),Organizers,,starsem2025.txt
+6,2026,paper,SemToken: Semantic-Aware Tokenization for Efficient Long-Context Language Models,Dong Liu; Yanxuan Yu,,,starsem2026.txt
+6,2026,paper,Syntactic Priming in Few-Shot Learning: How Demonstration Structure Shapes LLM Performance,Prasanth Yadla,,,starsem2026.txt
+6,2026,paper,A Logic-Based Approach to Hallucinations in Data-to-Text NLG: Experiments with Human and LLM Annotators,Eduardo Calò; Saad Mahamood; Albert Gatt; Kees Van Deemter,,,starsem2026.txt
+6,2026,paper,A framework for annotating and modelling intentions behind metaphor use,Gianluca Michelli; Xiaoyu Tong; Ekaterina Shutova,,,starsem2026.txt
+6,2026,paper,ReFRAME or Remain: Unsupervised Lexical Semantic Change Detection with Frame Semantics,Bach Phan Tat; Kris Heylen; Stefano De Pascale; Dirk Geeraerts; Dirk Speelman,,,starsem2026.txt
+6,2026,paper,Finding Sense in Nonsense with Generated Contexts: Perspectives from Humans and Language Models,Katrina Olsen; Sebastian Padó,,,starsem2026.txt
+6,2026,paper,Uncovering Ideological Bias in RAG with Lexical Multidimensional Analysis: A Case Study on COVID-19,Elmira Salari; Maria Claudia Nunes Delfino; Hazem Amamou; José Victor de Souza; Shruti Kshirsagar; Alan Davoust; Anderson Avila,,,starsem2026.txt
+6,2026,paper,Evaluating Adjective-Noun Compositionality in LLMs: Functional vs Representational Perspectives,Ruchira Dhar; Qiwei Peng; Anders Søgaard,,,starsem2026.txt
+6,2026,paper,Lexical Availability and Human Distributional Agreement in GPT-4o’s Color Naming,Anna Feldman; Jing Peng,,,starsem2026.txt
+6,2026,paper,The LSCD Benchmark: a Testbed for Diachronic Word Meaning Tasks,Dominik Schlechtweg; Sachin Yadav; Jonas Kuhn; Nikolay Arefyev,,,starsem2026.txt
+6,2026,paper,From Latents to Labels: Zero-Shot Named Entity Recognition using Sparse Autoencoder Features,Nakanyseth Vuth; Gilles Sérasset; Didier Schwab,,,starsem2026.txt
+6,2026,paper,Can You Be More Explicit? A Task and Dataset on Explicitations of Implicit Meaning,Laura Zeidler; Michael Roth,,,starsem2026.txt
+6,2026,paper,Compositional Meaning Representations in LLMs: a Critical Review of Probing Studies,Rémy Marro,,,starsem2026.txt
+6,2026,paper,*-PLUIE: Personalisable metric with Llm Used for Improved Evaluation,Quentin Lemesle; Leane Jourdan; Daisy Munson; Pierre Alain; Jonathan Chevelu; Arnaud Delhay; Damien Lolive,,,starsem2026.txt
+6,2026,paper,Under the Surface: Probing Tamil Paraphrase Intelligence,Viswadarshan R R; Dr. J. Felicia Lilian; Mahalakshmi S,,,starsem2026.txt
+6,2026,paper,Annotating Indian Regional Biases using Large Language Models: Evaluation and Analysis,Debasmita Panda; Akash Anil; Neelesh Kumar Shukla,,,starsem2026.txt
+6,2026,paper,The Tatoxa System for Text Detoxification in Low-Resource Languages: The Case of Tatar,Ilseyar Alimova; Bogdan Monogov; Artyom Mazur; Daniil Antonov; Vsevolod Karimov; Vitaliy Egorov; Bulat Khakimov; Alexander Panchenko,,,starsem2026.txt
+6,2026,paper,Towards Sense-level Bilingual Dictionary Induction,Lydia Körber; Katja Markert; Wei Zhao,,,starsem2026.txt
+6,2026,paper,Beyond Accuracy: Interpreting Topic Representation in Suicide Ideation Detection Models,Hamideh Ghanadian; Isar Nejadgholi; Hussein Al Osman,,,starsem2026.txt
+6,2026,paper,Understanding the Linguistic Cues Behind Stance Detection,Parush Gera; Tempestt Neal,,,starsem2026.txt
+6,2026,paper,Diagnosing Generalization in Open-Source LLMs for Stance Detection,Parush Gera; Tempestt Neal,,,starsem2026.txt
+6,2026,paper,Can LLMs Solve My Grandma’s Riddle? Evaluating Multilingual Large Language Models on Reasoning Traditional Bangla Tricky Riddles,Nurul Labib Sayeedi; Md. Faiyaz Abdullah Sayeedi; Khushnur Binte Jahangir; Swakkhar Shatabda; Sarah Masud Preum,,,starsem2026.txt
+6,2026,paper,"""Undocumented Immigrants"" != ""Illegal Aliens"": Decomposing the Conceptual and Narrative Landscapes of Partisan Immigration Terms",Yejin Cho; Gabriella Chronis; Nitin Sudarsanam; Kevin Barcenas-Martinez; Katrin Erk,,,starsem2026.txt
+6,2026,paper,Can a Remedy Find a Researcher? Exploring the Development of Semantic Knowledge in Italian BabyLMs,Alice Suozzi; Luca Capone; Gianluca Lebani; Alessandro Lenci,,,starsem2026.txt
+6,2026,paper,"Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries",Valeria Pastorino; Nafise Sadat Moosavi,,,starsem2026.txt
+6,2026,paper,Mitigating Language Bias in Multilingual Sentence Embeddings for Cross-Lingual Similarity Estimation,Kanade Nonomura; Keita Fukushima; Risa Kondo; Tomoyuki Kajiwara,,,starsem2026.txt
+6,2026,paper,Entropy-aware Masking for Masked Language Modeling,Gokul Srinivasagan; Kai Hartung; Munir Georges,,,starsem2026.txt
+6,2026,paper,Do Factual Recall Mechanisms Carry over from Text to Speech in Multimodal Language Models?,Luca Modica; Filip Landin; Mehrdad Farahani; Livia Qian; Gabriel Skantze; Richard Johansson,,,starsem2026.txt
+6,2026,paper,Interactive Agents: Simulating Counselor-Client Psychological Counseling via Role-Playing LLM-to-LLM Interactions,Huachuan Qiu; Zhenzhong Lan,,,starsem2026.txt
+6,2026,paper,ZIP: Quantifying Which Words Matter in Zero-Shot Instructional Prompts,Nikta Gohari Sadr; Sangmitra Madhusudan; Arash Asgari; Hassan Sajjad; Laleh Seyyed-Kalantari; Ali Emami,,,starsem2026.txt
+6,2026,paper,The Frequency Confound in Language-Model Surprisal and Metaphor Novelty,Omar Momen; Sina Zarrieß,,,starsem2026.txt
+6,2026,paper,One Word Is Not Enough: Simple Prompts Improve Word Embeddings,Rajeev Ranjan,,,starsem2026.txt
+6,2026,paper,HistoryBankQA: Multilingual Temporal Question Answering on Historical Events,Biswadip Mandal; Anant Khandelwal; Manish Gupta,,,starsem2026.txt
+6,2026,paper,EvalMORAAL: Interpretable Chain-of-Thought and LLM-as-Judge Evaluation for Moral Alignment in Large Language Models,Hadi Mohammadi; Anastasia Giachanou; Robert A. Bagheri,,,starsem2026.txt
+6,2026,paper,Toxic Subword Pruning for Dialogue Response Generation on Large Language Models,Hongyuan Adam Lu; Wai Lam,,,starsem2026.txt
+6,2026,paper,Dictionary Insertion Prompting for Multilingual Reasoning on Multilingual Large Language Models,Hongyuan Adam Lu; Z.L. L; Wai Lam,,,starsem2026.txt
+6,2026,session,Organizers,,,,starsem2026.txt
+6,2026,talk,Organizing committee,Saif Mohammad (organizer); Nedjma Ousidhoum (organizer),Organizers,,starsem2026.txt

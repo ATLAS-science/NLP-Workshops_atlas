@@ -1,0 +1,13 @@
+# SPNLP 2017, held with EMNLP 2017
+# source: https://aclanthology.org/volumes/W17-43/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Dependency Parsing with Dilated Iterated Graph CNNs | Emma Strubell {Emma Strubell Dblpbfdxccfd}; Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+Entity Identification as Multitasking | Karl Stratos {Karl Stratos Dblpahxbbcjd}
+Towards Neural Machine Translation with Latent Tree Attention | James Bradbury {James Bradbury Dblpbgaxddic}; Richard Socher {Richard Socher Dblphjxbci}
+Structured Prediction via Learning to Search under Bandit Feedback | Amr Sharaf {Amr Sharaf Dblpbfjxbbfg}; Hal Daumé III {Hal Daumé III Dblphhxcifg}
+Syntax Aware LSTM model for Semantic Role Labeling | Feng Qian {Feng Qian Dblpfexehg}; Lei Sha {Lei Sha Dblpjdxdjag}; Baobao Chang {Baobao Chang Dblpjbxgafb}; Lu-chen Liu {Lu-chen Liu Dblpcbhxcchf}; Ming Zhang {Ming Zhang Dblphdxbieeye}
+Spatial Language Understanding with Multimodal Graphs using Declarative Learning based Programming | Parisa Kordjamshidi {Parisa Kordjamshidi Dblphdxdecd}; Taher Rahgooy {Taher Rahgooy Dblpbiexcbad}; Umar Manzoor {Umar Manzoor Dblpfjxdceg}
+Boosting Information Extraction Systems with Character-level Neural Networks and Free Noisy Supervision | Philipp Meerkamp {Philipp Meerkamp Dblpbccxgafc}; Zhengyi Zhou {Zhengyi Zhou Dblpbggxfbae}
+Piecewise Latent Variables for Neural Variational Text Processing | Iulian Vlad Serban {Iulian Vlad Serban Dblpbgexfgba}; Alexander Ororbia II {Alexander Ororbia II Dblpbgaxbgid}; Joelle Pineau {Joelle Pineau Dblppxjoellepineau}; Aaron Courville {Aaron Courville Dblpfgxbgii}
+@session Organizers |
+@talk Organizing committee | Kai-Wei Chang [organizer]; Ming-Wei Chang {Ming-Wei Chang Dblpgjxegbi} [organizer]; Vivek Srikumar {Vivek Srikumar Dblpdhxee} [organizer]; Alexander M. Rush {Alexander Rush Dblpghxjabc} [organizer]

@@ -53,42 +53,177 @@ edition,year,kind,title,people,session,track,programme
 3,2021,paper,Exploiting Network Structures to Improve Semantic Representation for the Financial Domain,Chao Feng; Shijie Wei,,,finnlp2021.txt
 3,2021,session,Organizers,,,,finnlp2021.txt
 3,2021,talk,Organizing committee,Chung-Chi Chen (organizer); Hen-Hsen Huang (organizer); Hiroya Takamura (organizer); Hsin-Hsi Chen (organizer),Organizers,,finnlp2021.txt
-4,2023,paper,Model-Agnostic Meta-Learning for Natural Language Understanding Tasks in Finance,Bixing Yan; Shaoling Chen; Yuxuan He; Zhihan Li,,,finnlp2023.txt
-4,2023,paper,ChatGPT as Data Augmentation for Compositional Generalization: A Case Study in Open Intent Detection,Yihao Fang; Xianzhi Li; Stephen Thomas; Xiaodan Zhu,,,finnlp2023.txt
-4,2023,paper,Beyond Classification: Financial Reasoning in State-of-the-Art Language Models,Guijin Son; Hanearl Jung; Moonjeong Hahm; Keonju Na; Sol Jin,,,finnlp2023.txt
-4,2023,paper,Textual Evidence Extraction for ESG Scores,Naoki Kannan; Yohei Seki,,,finnlp2023.txt
-4,2023,paper,A Scalable and Adaptive System to Infer the Industry Sectors of Companies: Prompt + Model Tuning of Generative Language Models,Lele Cao; Vilhelm von Ehrenheim; Astrid Berghult; Cecilia Henje; Richard Anselmo Stahl; Joar Wandborg; Sebastian Stan; Armin Catovic; Erik Ferm; Hannes Ingelhag,,,finnlp2023.txt
-4,2023,paper,"Using Deep Learning to Find the Next Unicorn: A Practical Synthesis on Optimization Target, Feature Selection, Data Split and Evaluation Strategy",Lele Cao; Vilhelm von Ehrenheim; Sebastian Krakowski; Xiaoxue Li; Alexandra Lutz,,,finnlp2023.txt
-4,2023,paper,Breaking the Bank with ChatGPT: Few-Shot Text Classification for Finance,Lefteris Loukas; Ilias Stogiannidis; Prodromos Malakasiotis; Stavros Vassos,,,finnlp2023.txt
-4,2023,paper,DeRisk: An Effective Deep Learning Framework for Credit Risk Prediction over Real-World Financial Data,Yancheng Liang; Jiajie Zhang; Hui Li; Xiaochen Liu; Yi Hu; Yong Wu; Jinyao Zhang; Yongyan Liu; Yi Wu,,,finnlp2023.txt
-4,2023,paper,Reducing tokenizer's tokens per word ratio in Financial domain with T-MuFin BERT Tokenizer,Braulio Blanco Lambruschini; Patricia Becerra-Sanchez; Mats Brorsson; Maciej Zurad,,,finnlp2023.txt
-4,2023,paper,LoKI:Money Laundering Report Generation via Logical Table-to-Text using Meta Learning,Harika Cm; Debasmita Das; Ram Ganesh V; Rajesh Kumar Ranjan; Siddhartha Asthana,,,finnlp2023.txt
-4,2023,paper,Leveraging Contrastive Learning with BERT for ESG Issue Identification,Weiwei Wang; Wenyang Wei; Qingyuan Song; Yansong Wang,,,finnlp2023.txt
-4,2023,paper,Leveraging BERT Language Models for Multi-Lingual ESG Issue Identification,Elvys Linhares Pontes; Mohamed Benjannet; Lam Kim Ming,,,finnlp2023.txt
-4,2023,paper,EaSyGuide : ESG Issue Identification Framework leveraging Abilities of Generative Large Language Models,Hanwool Lee; Jonghyun Choi; Sohyeon Kwon; Sungbum Jung,,,finnlp2023.txt
-4,2023,paper,Jetsons at the FinNLP-2023: Using Synthetic Data and Transfer Learning for Multilingual ESG Issue Classification,Parker Glenn; Alolika Gon; Nikhil Kohli; Sihan Zha; Parag Pravin Dakle; Preethi Raghavan,,,finnlp2023.txt
-4,2023,paper,HKESG at the ML-ESG Task: Exploring Transformer Representations for Multilingual ESG Issue Identification,Ivan Mashkin; Emmanuele Chersoni,,,finnlp2023.txt
-4,2023,paper,Team HHU at the FinNLP-2023 ML-ESG Task: A Multi-Model Approach to ESG-Key-Issue Classification,Fabian Billert; Stefan Conrad,,,finnlp2023.txt
-4,2023,session,Organizers,,,,finnlp2023.txt
-4,2023,talk,Organizing committee,Chung-Chi Chen (organizer); Hiroya Takamura (organizer); Puneet Mathur (organizer); Remit Sawhney (organizer); Hen-Hsen Huang (organizer); Hsin-Hsi Chen (organizer),Organizers,,finnlp2023.txt
-5,2024,paper,Using Pre-trained Language Model for Accurate ESG Prediction,Lei Xia; Mingming Yang; Qi Liu,,,finnlp2024.txt
-5,2024,paper,Can GPT models be Financial Analysts? An Evaluation of ChatGPT and GPT-4 on mock CFA Exams,Ethan Callanan; Amarachi Mbakwe; Antony Papadimitriou; Yulong Pei; Mathieu Sibue; Xiaodan Zhu; Zhiqiang Ma; Xiaomo Liu; Sameena Shah,,,finnlp2024.txt
-5,2024,paper,Examining the Effect of News Context on Algorithmic Trading,Surupendu Gangopadhyay; Prasenjit Majumder,,,finnlp2024.txt
-5,2024,paper,GPT-Signal: Generative AI for Semi-automated Feature Engineering in the Alpha Research Process,Yining Wang; Jinman Zhao; Yuri Lawryshyn,,,finnlp2024.txt
-5,2024,paper,RACCOON: Real-world Advanced financCial analysis through COmprehensive Natural language dataset,Seonghyun Kim; Kanghee Lee; Minsu Jeong; Junghan Yoon,,,finnlp2024.txt
-5,2024,paper,TopoLedgerBERT: Topological Learning of Ledger Description Embeddings using Siamese BERT-Networks,Sander Noels; Sébastien Viaene; Tijl De Bie,,,finnlp2024.txt
-5,2024,paper,Probing Numerical Concepts in Financial Text with BERT Models,Shanyue Guo; Le Qiu; Emmanuele Chersoni,,,finnlp2024.txt
-5,2024,paper,GENWISE: Thematic Discovery from Textual Data,Minnie Kabra; Abhinav Nagpal; Aayush Sacheti; Mohit Kumar; Salil Joshi,,,finnlp2024.txt
-5,2024,paper,FINALE : Finance Domain Instruction-Tuning Dataset with High-Quality Rationales via Chain-of-Thought Prompting,Sangmin Lee; Suzie Oh; Saeran Park; Guijin Son; Pilsung Kang,,,finnlp2024.txt
-5,2024,paper,Capturing Analysts' Questioning Strategies in Earnings Calls via a Question Cornering Score (QCS),Giulia D'Agostino; Andrea Rocci; Chris Reed,,,finnlp2024.txt
-5,2024,paper,FinNLP-AgentScen-2024 Shared Task: Financial Challenges in Large Language Models - FinLLMs,Qianqian Xie; Jimin Huang; Dong Li; Zhengyu Chen; Ruoyu Xiang; Mengxi Xiao; Yangyang Yu; Vijayasai Somasundaram; Kailai Yang; Chenhan Yuan; Zheheng Luo; Zhiwei Liu; Yueru He; Yuechen Jiang; Haohang Li; Duanyu Feng; Xiao-Yang Liu; Benyou Wang; Hao Wang; Yanzhao Lai; Jordan Suchow; Alejandro Lopez-Lira; Min Peng; Sophia Ananiadou,,,finnlp2024.txt
-5,2024,paper,University of Glasgow at the FinLLM Challenge Task: Adapting Llama for Financial News Abstractive Summarization,Lubingzhi Guo; Javier Sanz-Cruzado; Richard McCreadie,,,finnlp2024.txt
-5,2024,paper,Wealth Guide: A Sophisticated Language Model Solution for Financial Trading Decisions,Sarmistha Das; R E Zera Marveen Lyngkhoi; Sriparna Saha; Alka Maurya,,,finnlp2024.txt
-5,2024,paper,L3iTC at the FinLLM Challenge Task: Quantization for Financial Text Classification & Summarization,Elvys Linhares Pontes; Carlos-Emiliano González-Gallardo; Mohamed Benjannet; Caryn Qu; Antoine Doucet,,,finnlp2024.txt
-5,2024,paper,Revelata at the FinLLM Challenge Task: Improving Financial Text Summarization by Restricted Prompt Engineering and Fine-tuning,Ken Kawamura; Zeqian Li; Chit-Kwan Lin; Bradley McDanel,,,finnlp2024.txt
-5,2024,paper,`Finance Wizard' at the FinLLM Challenge Task: Financial Text Summarization,Meisin Lee; Lay-Ki Soon,,,finnlp2024.txt
-5,2024,paper,Upaya at the FinLLM Challenge Task 1 and 2: DistFin: Distillation based Fine-Tuning for Financial Tasks,Ashvini Kumar Jindal; Pawan Kumar Rajpoot; Ankur Parikh,,,finnlp2024.txt
-5,2024,paper,BAI-Arg LLM at the FinLLM Challenge Task: Earn While You Argue - Financial Argument Identification,Varad Srivastava,,,finnlp2024.txt
-5,2024,paper,CatMemo@IJCAI 2024 FinLLM Challenge: Fine-Tuning Large Language Models using Data Fusion in Financial Applications,Yupeng Cao; Zhiyuan Yao; Zhi Chen; Zhiyang Deng,,,finnlp2024.txt
-5,2024,session,Organizers,,,,finnlp2024.txt
-5,2024,talk,Organizing committee,Chung-Chi Chen (organizer); Tatsuya Ishigaki (organizer); Hiroya Takamura (organizer); Akihiko Murai (organizer); Suzuko Nishino (organizer); Hen-Hsen Huang (organizer); Hsin-Hsi Chen (organizer),Organizers,,finnlp2024.txt
+4,2022,paper,Contextualizing Emerging Trends in Financial News Articles,Nhu Khoa Nguyen; Thierry Delahaut; Emanuela Boros; Antoine Doucet; Gaël Lejeune,,,finnlp2022.txt
+4,2022,paper,AstBERT: Enabling Language Model for Financial Code Understanding with Abstract Syntax Trees,Rong Liang; Tiehua Zhang; Yujie Lu; Yuze Liu; Zhen Huang; Xin Chen,,,finnlp2022.txt
+4,2022,paper,Disentangled Variational Topic Inference for Topic-Accurate Financial Report Generation,Sixing Yan,,,finnlp2022.txt
+4,2022,paper,Toward Privacy-preserving Text Embedding Similarity with Homomorphic Encryption,Donggyu Kim; Garam Lee; Sungwoo Oh,,,finnlp2022.txt
+4,2022,paper,TweetFinSent: A Dataset of Stock Sentiments on Twitter,Yulong Pei; Amarachi Mbakwe; Akshat Gupta; Salwa Alamir; Hanxuan Lin; Xiaomo Liu; Sameena Shah,,,finnlp2022.txt
+4,2022,paper,Stock Price Volatility Prediction: A Case Study with AutoML,Hilal Pataci; Yunyao Li; Yannis Katsis; Yada Zhu; Lucian Popa,,,finnlp2022.txt
+4,2022,paper,DigiCall: A Benchmark for Measuring the Maturity of Digital Strategy through Company Earning Calls,Hilal Pataci; Kexuan Sun; T. Ravichandran,,,finnlp2022.txt
+4,2022,paper,Learning Better Intent Representations for Financial Open Intent Classification,Xianzhi Li; Will Aitken; Xiaodan Zhu; Stephen W. Thomas,,,finnlp2022.txt
+4,2022,paper,Exploring Robustness of Prefix Tuning in Noisy Data: A Case Study in Financial Sentiment Analysis,Sudhandar Balakrishnan; Yihao Fang; Xiaodan Zhu,,,finnlp2022.txt
+4,2022,paper,A Taxonomical NLP Blueprint to Support Financial Decision Making through Information-Centred Interactions,Siavash Kazemian; Cosmin Munteanu; Gerald Penn,,,finnlp2022.txt
+4,2022,paper,Overview of the FinNLP-2022 ERAI Task: Evaluating the Rationales of Amateur Investors,Chung-Chi Chen; Hen-Hsen Huang; Hiroya Takamura; Hsin-Hsi Chen,,,finnlp2022.txt
+4,2022,paper,PromptShots at the FinNLP-2022 ERAI Task: Pairwise Comparison and Unsupervised Ranking,Peratham Wiriyathammabhum,,,finnlp2022.txt
+4,2022,paper,LIPI at the FinNLP-2022 ERAI Task: Ensembling Sentence Transformers for Assessing Maximum Possible Profit and Loss from Online Financial Posts,Sohom Ghosh; Sudip Kumar Naskar,,,finnlp2022.txt
+4,2022,paper,DCU-ML at the FinNLP-2022 ERAI Task: Investigating the Transferability of Sentiment Analysis Data for Evaluating Rationales of Investors,Chenyang Lyu; Tianbo Ji; Liting Zhou,,,finnlp2022.txt
+4,2022,paper,UOA at the FinNLP-2022 ERAI Task: Leveraging the Class Label Description for Financial Opinion Mining,Jinan Zou; Haiyao Cao; Yanxi Liu; Lingqiao Liu; Ehsan Abbasnejad; Javen Qinfeng Shi,,,finnlp2022.txt
+4,2022,paper,aiML at the FinNLP-2022 ERAI Task: Combining Classification and Regression Tasks for Financial Opinion Mining,Zhaoxuan Qin; Jinan Zou; Qiaoyang Luo; Haiyao Cao; Yang Jiao,,,finnlp2022.txt
+4,2022,paper,Yet at the FinNLP-2022 ERAI Task: Modified models for evaluating the Rationales of Amateur Investors,Yan Zhuang; Fuji Ren,,,finnlp2022.txt
+4,2022,paper,LDPP at the FinNLP-2022 ERAI Task: Determinantal Point Processes and Variational Auto-encoders for Identifying High-Quality Opinions from a pool of Social Media Posts,Paul Trust; Rosane Minghim,,,finnlp2022.txt
+4,2022,paper,Jetsons at the FinNLP-2022 ERAI Task: BERT-Chinese for mining high MPP posts,Alolika Gon; Sihan Zha; Sai Krishna Rallabandi; Parag Pravin Dakle; Preethi Raghavan,,,finnlp2022.txt
+4,2022,paper,No Stock is an Island: Learning Internal and Relational Attributes of Stocks with Contrastive Learning,Shicheng Li; Wei Li; Zhiyuan Zhang; Ruihan Bao; Keiko Harimoto; Xu Sun,,,finnlp2022.txt
+4,2022,paper,Prospectus Language and IPO Performance,Jared Sharpe; Keith Decker,,,finnlp2022.txt
+4,2022,paper,It’s Time to Reason: Annotating Argumentation Structures in Financial Earnings Calls: The FinArg Dataset,Alaa Alhamzeh; Romain Fonck; Erwan Versmée; Elöd Egyed-Zsigmond; Harald Kosch; Lionel Brunie,,,finnlp2022.txt
+4,2022,paper,How Can a Teacher Make Learning From Sparse Data Softer? Application to Business Relation Extraction,Hadjer Khaldi; Farah Benamara; Camille Pradel; Nathalie Aussenac-Gilles,,,finnlp2022.txt
+4,2022,paper,Astock: A New Dataset and Automated Stock Trading based on Stock-specific News Analyzing Model,Jinan Zou; Haiyao Cao; Lingqiao Liu; Yuhao Lin; Ehsan Abbasnejad; Javen Qinfeng Shi,,,finnlp2022.txt
+4,2022,paper,Next-Year Bankruptcy Prediction from Textual Data: Benchmark and Baselines,Henri Arno; Klaas Mulier; Joke Baeck; Thomas Demeester,,,finnlp2022.txt
+4,2022,paper,AdaK-NER: An Adaptive Top-K Approach for Named Entity Recognition with Incomplete Annotations,Hongtao Ruan; Liying Zheng; Peixian Hu,,,finnlp2022.txt
+4,2022,paper,A Sentiment and Emotion Annotated Dataset for Bitcoin Price Forecasting Based on Reddit Posts,Pavlo Seroyizhko; Zhanel Zhexenova; Muhammad Zohaib Shafiq; Fabio Merizzi; Andrea Galassi; Federico Ruggeri,,,finnlp2022.txt
+4,2022,paper,FinSim4-ESG Shared Task: Learning Semantic Similarities for the Financial Domain. Extended edition to ESG insights,Juyeon Kang; Ismail El Maarouf,,,finnlp2022.txt
+4,2022,paper,Using Contextual Sentence Analysis Models to Recognize ESG Concepts,Elvys Linhares Pontes; Mohamed Benjannet; Jose G. Moreno; Antoine Doucet,,,finnlp2022.txt
+4,2022,paper,Automatic Term and Sentence Classification Via Augmented Term and Pre-trained language model in ESG Taxonomy texts,Ke Tian; Zepeng Zhang; Hua Chen,,,finnlp2022.txt
+4,2022,paper,Knowledge informed sustainability detection from short financial texts,Boshko Koloski; Syrielle Montariol; Matthew Purver; Senja Pollak,,,finnlp2022.txt
+4,2022,paper,TCS WITM 2022@FinSim4-ESG: Augmenting BERT with Linguistic and Semantic features for ESG data classification,Tushar Goel; Vipul Chauhan; Suyash Sangwan; Ishan Verma; Tirthankar Dasgupta; Lipika Dey,,,finnlp2022.txt
+4,2022,paper,"Ranking Environment, Social And Governance Related Concepts And Assessing Sustainability Aspect of Financial Texts",Sohom Ghosh; Sudip Kumar Naskar,,,finnlp2022.txt
+4,2022,paper,Using Transformer-based Models for Taxonomy Enrichment and Sentence Classification,Parag Pravin Dakle; Shrikumar Patil; Sai Krishna Rallabandi; Chaitra Hegde; Preethi Raghavan,,,finnlp2022.txt
+4,2022,session,Talks and panels,,,,finnlp2022.txt
+4,2022,invited,Knowledge-Based News Event Analysis and Forecasting,Oktie Hassanzadeh,Talks and panels,,finnlp2022.txt
+4,2022,session,Organizers,,,,finnlp2022.txt
+4,2022,talk,Organizing committee,Chung-Chi Chen (organizer); Hen-Hsen Huang (organizer); Hiroya Takamura (organizer); Hsin-Hsi Chen (organizer),Organizers,,finnlp2022.txt
+5,2023,paper,Model-Agnostic Meta-Learning for Natural Language Understanding Tasks in Finance,Bixing Yan; Shaoling Chen; Yuxuan He; Zhihan Li,,,finnlp2023.txt
+5,2023,paper,ChatGPT as Data Augmentation for Compositional Generalization: A Case Study in Open Intent Detection,Yihao Fang; Xianzhi Li; Stephen Thomas; Xiaodan Zhu,,,finnlp2023.txt
+5,2023,paper,Beyond Classification: Financial Reasoning in State-of-the-Art Language Models,Guijin Son; Hanearl Jung; Moonjeong Hahm; Keonju Na; Sol Jin,,,finnlp2023.txt
+5,2023,paper,Textual Evidence Extraction for ESG Scores,Naoki Kannan; Yohei Seki,,,finnlp2023.txt
+5,2023,paper,A Scalable and Adaptive System to Infer the Industry Sectors of Companies: Prompt + Model Tuning of Generative Language Models,Lele Cao; Vilhelm von Ehrenheim; Astrid Berghult; Cecilia Henje; Richard Anselmo Stahl; Joar Wandborg; Sebastian Stan; Armin Catovic; Erik Ferm; Hannes Ingelhag,,,finnlp2023.txt
+5,2023,paper,"Using Deep Learning to Find the Next Unicorn: A Practical Synthesis on Optimization Target, Feature Selection, Data Split and Evaluation Strategy",Lele Cao; Vilhelm von Ehrenheim; Sebastian Krakowski; Xiaoxue Li; Alexandra Lutz,,,finnlp2023.txt
+5,2023,paper,Breaking the Bank with ChatGPT: Few-Shot Text Classification for Finance,Lefteris Loukas; Ilias Stogiannidis; Prodromos Malakasiotis; Stavros Vassos,,,finnlp2023.txt
+5,2023,paper,DeRisk: An Effective Deep Learning Framework for Credit Risk Prediction over Real-World Financial Data,Yancheng Liang; Jiajie Zhang; Hui Li; Xiaochen Liu; Yi Hu; Yong Wu; Jinyao Zhang; Yongyan Liu; Yi Wu,,,finnlp2023.txt
+5,2023,paper,Reducing tokenizer's tokens per word ratio in Financial domain with T-MuFin BERT Tokenizer,Braulio Blanco Lambruschini; Patricia Becerra-Sanchez; Mats Brorsson; Maciej Zurad,,,finnlp2023.txt
+5,2023,paper,LoKI:Money Laundering Report Generation via Logical Table-to-Text using Meta Learning,Harika Cm; Debasmita Das; Ram Ganesh V; Rajesh Kumar Ranjan; Siddhartha Asthana,,,finnlp2023.txt
+5,2023,paper,Leveraging Contrastive Learning with BERT for ESG Issue Identification,Weiwei Wang; Wenyang Wei; Qingyuan Song; Yansong Wang,,,finnlp2023.txt
+5,2023,paper,Leveraging BERT Language Models for Multi-Lingual ESG Issue Identification,Elvys Linhares Pontes; Mohamed Benjannet; Lam Kim Ming,,,finnlp2023.txt
+5,2023,paper,EaSyGuide : ESG Issue Identification Framework leveraging Abilities of Generative Large Language Models,Hanwool Lee; Jonghyun Choi; Sohyeon Kwon; Sungbum Jung,,,finnlp2023.txt
+5,2023,paper,Jetsons at the FinNLP-2023: Using Synthetic Data and Transfer Learning for Multilingual ESG Issue Classification,Parker Glenn; Alolika Gon; Nikhil Kohli; Sihan Zha; Parag Pravin Dakle; Preethi Raghavan,,,finnlp2023.txt
+5,2023,paper,HKESG at the ML-ESG Task: Exploring Transformer Representations for Multilingual ESG Issue Identification,Ivan Mashkin; Emmanuele Chersoni,,,finnlp2023.txt
+5,2023,paper,Team HHU at the FinNLP-2023 ML-ESG Task: A Multi-Model Approach to ESG-Key-Issue Classification,Fabian Billert; Stefan Conrad,,,finnlp2023.txt
+5,2023,session,Organizers,,,,finnlp2023.txt
+5,2023,talk,Organizing committee,Chung-Chi Chen (organizer); Hiroya Takamura (organizer); Puneet Mathur (organizer); Remit Sawhney (organizer); Hen-Hsen Huang (organizer); Hsin-Hsi Chen (organizer),Organizers,,finnlp2023.txt
+6,2024,paper,Using Pre-trained Language Model for Accurate ESG Prediction,Lei Xia; Mingming Yang; Qi Liu,,,finnlp2024.txt
+6,2024,paper,Can GPT models be Financial Analysts? An Evaluation of ChatGPT and GPT-4 on mock CFA Exams,Ethan Callanan; Amarachi Mbakwe; Antony Papadimitriou; Yulong Pei; Mathieu Sibue; Xiaodan Zhu; Zhiqiang Ma; Xiaomo Liu; Sameena Shah,,,finnlp2024.txt
+6,2024,paper,Examining the Effect of News Context on Algorithmic Trading,Surupendu Gangopadhyay; Prasenjit Majumder,,,finnlp2024.txt
+6,2024,paper,GPT-Signal: Generative AI for Semi-automated Feature Engineering in the Alpha Research Process,Yining Wang; Jinman Zhao; Yuri Lawryshyn,,,finnlp2024.txt
+6,2024,paper,RACCOON: Real-world Advanced financCial analysis through COmprehensive Natural language dataset,Seonghyun Kim; Kanghee Lee; Minsu Jeong; Junghan Yoon,,,finnlp2024.txt
+6,2024,paper,TopoLedgerBERT: Topological Learning of Ledger Description Embeddings using Siamese BERT-Networks,Sander Noels; Sébastien Viaene; Tijl De Bie,,,finnlp2024.txt
+6,2024,paper,Probing Numerical Concepts in Financial Text with BERT Models,Shanyue Guo; Le Qiu; Emmanuele Chersoni,,,finnlp2024.txt
+6,2024,paper,GENWISE: Thematic Discovery from Textual Data,Minnie Kabra; Abhinav Nagpal; Aayush Sacheti; Mohit Kumar; Salil Joshi,,,finnlp2024.txt
+6,2024,paper,FINALE : Finance Domain Instruction-Tuning Dataset with High-Quality Rationales via Chain-of-Thought Prompting,Sangmin Lee; Suzie Oh; Saeran Park; Guijin Son; Pilsung Kang,,,finnlp2024.txt
+6,2024,paper,Capturing Analysts' Questioning Strategies in Earnings Calls via a Question Cornering Score (QCS),Giulia D'Agostino; Andrea Rocci; Chris Reed,,,finnlp2024.txt
+6,2024,paper,FinNLP-AgentScen-2024 Shared Task: Financial Challenges in Large Language Models - FinLLMs,Qianqian Xie; Jimin Huang; Dong Li; Zhengyu Chen; Ruoyu Xiang; Mengxi Xiao; Yangyang Yu; Vijayasai Somasundaram; Kailai Yang; Chenhan Yuan; Zheheng Luo; Zhiwei Liu; Yueru He; Yuechen Jiang; Haohang Li; Duanyu Feng; Xiao-Yang Liu; Benyou Wang; Hao Wang; Yanzhao Lai; Jordan Suchow; Alejandro Lopez-Lira; Min Peng; Sophia Ananiadou,,,finnlp2024.txt
+6,2024,paper,University of Glasgow at the FinLLM Challenge Task: Adapting Llama for Financial News Abstractive Summarization,Lubingzhi Guo; Javier Sanz-Cruzado; Richard McCreadie,,,finnlp2024.txt
+6,2024,paper,Wealth Guide: A Sophisticated Language Model Solution for Financial Trading Decisions,Sarmistha Das; R E Zera Marveen Lyngkhoi; Sriparna Saha; Alka Maurya,,,finnlp2024.txt
+6,2024,paper,L3iTC at the FinLLM Challenge Task: Quantization for Financial Text Classification & Summarization,Elvys Linhares Pontes; Carlos-Emiliano González-Gallardo; Mohamed Benjannet; Caryn Qu; Antoine Doucet,,,finnlp2024.txt
+6,2024,paper,Revelata at the FinLLM Challenge Task: Improving Financial Text Summarization by Restricted Prompt Engineering and Fine-tuning,Ken Kawamura; Zeqian Li; Chit-Kwan Lin; Bradley McDanel,,,finnlp2024.txt
+6,2024,paper,`Finance Wizard' at the FinLLM Challenge Task: Financial Text Summarization,Meisin Lee; Lay-Ki Soon,,,finnlp2024.txt
+6,2024,paper,Upaya at the FinLLM Challenge Task 1 and 2: DistFin: Distillation based Fine-Tuning for Financial Tasks,Ashvini Kumar Jindal; Pawan Kumar Rajpoot; Ankur Parikh,,,finnlp2024.txt
+6,2024,paper,BAI-Arg LLM at the FinLLM Challenge Task: Earn While You Argue - Financial Argument Identification,Varad Srivastava,,,finnlp2024.txt
+6,2024,paper,CatMemo@IJCAI 2024 FinLLM Challenge: Fine-Tuning Large Language Models using Data Fusion in Financial Applications,Yupeng Cao; Zhiyuan Yao; Zhi Chen; Zhiyang Deng,,,finnlp2024.txt
+6,2024,session,Organizers,,,,finnlp2024.txt
+6,2024,talk,Organizing committee,Chung-Chi Chen (organizer); Tatsuya Ishigaki (organizer); Hiroya Takamura (organizer); Akihiko Murai (organizer); Suzuko Nishino (organizer); Hen-Hsen Huang (organizer); Hsin-Hsi Chen (organizer),Organizers,,finnlp2024.txt
+7,2025,paper,LLM as a Guide: an Approach for Unsupervised Economic Relation Discovery in Administrative Documents,Thomas Sebbag; Solen Quiniou; Emmanuel Morin,,,finnlp2025.txt
+7,2025,paper,Zero-Shot Extraction of Stock Relationship Graphs with LLMs,Hao Zhou; Luis Felipe Costa Sperb; Tiejun Ma,,,finnlp2025.txt
+7,2025,paper,Enhancing Financial RAG with Agentic AI and Multi-HyDE: A Novel Approach to Knowledge Retrieval and Hallucination Reduction,Ryan George; Akshay Govind Srinivasan; Jayden Koshy Joe; Harshith M R; Vijayavallabh J; Hrushikesh Kant; Rahul Vimalkanth; Sachin S; Sudharshan Suresh,,,finnlp2025.txt
+7,2025,paper,StockGenChaR: A Study on the Evaluation of Large Vision-Language Models on Stock Chart Captioning,Le Qiu; Emmanuele Chersoni,,,finnlp2025.txt
+7,2025,paper,FinEval-KR: A Financial Domain Evaluation Framework for Large Language Models’ Knowledge and Reasoning,Shaoyu Dou; Yutian Shen; Mofan Chen; Zixuan Wang; Jiajie Xu; Qi Guo; Kailai Shao; Chao Chen; Haixiang Hu; Haibo Shi; Min Min; Liwen Zhang,,,finnlp2025.txt
+7,2025,paper,Towards Efficient FinBERT via Quantization and Coreset for Financial Sentiment Analysis,Avinash Kumar Sharma; Aisha Hamad Hassan; Tushar Shinde,,,finnlp2025.txt
+7,2025,paper,LAVA: Logic-Aware Validation and Augmentation Framework for Large-Scale Financial Document Auditing,Ruoqi Shu; Xuhui Wang; Isaac Wang; Yanming Mai; Bo Wan,,,finnlp2025.txt
+7,2025,paper,FinCoT: Grounding Chain-of-Thought in Expert Financial Reasoning,Natapong Nitarach; Warit Sirichotedumrong; Panop Pitchayarthorn; Pittawat Taveekitworachai; Potsawee Manakul; Kunat Pipatanakul,,,finnlp2025.txt
+7,2025,paper,Assessing RAG System Capabilities on Financial Documents,Oscar Lithgow-Serrano; David Kletz; Vani Kanjirangat; David Adametz; Marzio Lunghi; Claudio Bonesana; Matilde Tristany-Farinha; Yuntao Li; Detlef Repplinger; Marco Pierbattista; Stefania Stan; Oleg Szehr,,,finnlp2025.txt
+7,2025,paper,Do Companies Reveal Their Own Fraud? - A Novel Data Set for Fraud Detection Based on 10-K Reports,Moustafa Amin; Matthias Aßenmacher,,,finnlp2025.txt
+7,2025,paper,Synthesizing Behaviorally-Grounded Reasoning Chains: A Data-Generation Framework for Personal Finance LLMs,Akhil Theerthala,,,finnlp2025.txt
+7,2025,paper,Detecting Evasive Answers in Financial Q&A: A Psychological Discourse Taxonomy and Lightweight Baselines,Khaled Al Nuaimi; Gautier Marti; Alexis Marchal; Andreas Henschel,,,finnlp2025.txt
+7,2025,paper,Enhancing Post Earnings Announcement Drift Measurement with Large Language Models,Samuel Hadlock; Jesse Roberts; Joohun Lee,,,finnlp2025.txt
+7,2025,paper,Natural Language Inference as a Judge: Detecting Factuality and Causality Issues in Language Model Self-Reasoning for Financial Analysis,Yilin Wu; Han Yuan; Li Zhang; Zheng Ma,,,finnlp2025.txt
+7,2025,paper,SEC-QA: A Systematic Evaluation Corpus for Financial QA,Viet Lai; Michael Krumdick; Charles Lovering; Varshini Reddy; Craig Schmidt; Chris Tanner,,,finnlp2025.txt
+7,2025,paper,A Self-Improving Method for Generating Descriptions of Financial Data Quality Grading Using LLMs,Yang Zhao; Yohei Ikawa; Bishwaranjan Bhattacharjee,,,finnlp2025.txt
+7,2025,paper,Earnings2Insights: Analyst Report Generation for Investment Guidance,Takehiro Takayanagi; Tomas Goldsack; Kiyoshi Izumi; Chenghua Lin; Hiroya Takamura; Chung-Chi Chen,,,finnlp2025.txt
+7,2025,paper,"Beyond Summaries: Multi-Agent Generation of Investment Reports with Text, Tables, and Charts",Weijie Yang; Junbo Peng,,,finnlp2025.txt
+7,2025,paper,From Earnings Calls to Investment Reports: Evaluating Role-based Multi-Agent LLM Systems,Ranjan Satapathy; Raphael Liew; Joyjit Chattorj; Erik Cambria; Rick Goh,,,finnlp2025.txt
+7,2025,paper,FinDebate: Multi-Agent Collaborative Intelligence for Financial Analysis,Tianshi Cai; Guanxu Li; Nijia Han; Ce Huang; Zimu Wang; Changyu Zeng; Yuqi Wang; Jingshi Zhou; Haiyang Zhang; Qi Chen; Yushan Pan; Shuihua Wang; Wei Wang,,,finnlp2025.txt
+7,2025,paper,Structured Adversarial Synthesis: A Multi-Agent Framework for Generating Persuasive Financial Analysis from Earnings Call Transcripts,Saisab Sadhu; Biswajit Patra; Tanmay Basu,,,finnlp2025.txt
+7,2025,paper,Meta Prompting for Analyst Report Generation: Turning Earnings Calls into Investment Guidance,Pulkit Chatwal; Mann Bajpai; Priyanshu Deswal; Harish Pratap Singh; Santosh Kumar Mishra,,,finnlp2025.txt
+7,2025,paper,LangKG at the FinNLP 2025 - Earnings2Insights: Task-Adaptive LLMs To Generate Human-Persuasive Investment Reports,Shivika Prasanna; Hui Su,,,finnlp2025.txt
+7,2025,paper,Jetsons at the FinNLP-2025 - Earnings2Insights: Persuasive Investment Report Generation Using Single And Multi-Agent Frameworks,Parag Pravin Dakle; Sai Krishna Rallabandi; Nikhi Kohli; Khyati Morparia; Ojas Raundale; Preethi Raghavan,,,finnlp2025.txt
+7,2025,paper,Agentic LLMs for Analyst-Style Financial Insights: An LLM Pipeline for Persuasive Financial Analysis,Gaurangi Sinha; Rajarajeswari Palacharla; Manoj Balaji Jagadeeshan,,,finnlp2025.txt
+7,2025,paper,Multi-Agent Collaboration for Investment Guidance: Earnings2Insights Report Generation,Mingrui Tan; Yang Liu; Kun Gao; Fei Gao; Yuting Song,,,finnlp2025.txt
+7,2025,session,Organizers,,,,finnlp2025.txt
+7,2025,talk,Organizing committee,Chung-Chi Chen (organizer); Genta Indra Winata (organizer); Stephen Rawls (organizer); Anirban Das (organizer); Hsin-Hsi Chen (organizer); Hiroya Takamura (organizer),Organizers,,finnlp2025.txt
+8,2026,paper,Definitional or Computational? Decomposing LLM Numeric Fidelity in Financial-Statement Analysis with an XBRL Cascade Oracle,Oussama Chahed,,,finnlp2026.txt
+8,2026,paper,Scripted Hesitation in a Financial Customer-Service Chatbot: A Brazilian Portuguese Case Study,Valeria Vieira dos Santos,,,finnlp2026.txt
+8,2026,paper,FinLCR: Scaling Financial Long-Context Reasoning via Curriculum Reinforcement Learning,Wenjie Qiu; Yong Xie; Karan Aggarwal; Aitzaz Ahmad; Stephen Lau,,,finnlp2026.txt
+8,2026,paper,Can LLMs Catch a Rigged Backtest? A Clean-Control Calibration Benchmark,Makar Ulesov; Vladislav Smirnov; Omar Ibrahim; Arsenii Bobovnikov,,,finnlp2026.txt
+8,2026,paper,FinEvo: Financial Language Agents Shape the Markets That Evaluate Them,Mingxi Zou; Jiaxiang Chen; Langzhang Liang; Zhuo Wang; Aotian Luo; Chi Zhang; Danny Dongning Sun; Zenglin Xu,,,finnlp2026.txt
+8,2026,paper,TRUST-BENCH: A Synthetic Japanese Financial-Group Benchmark for Enterprise Document Access in Coding Agents,Shamik Kundu; Anand Mekala; Kazutaka Yamasaki,,,finnlp2026.txt
+8,2026,paper,"One Advisor, Many Faces: How User Personas Shape LLM Stock Recommendations",Yuxian He,,,finnlp2026.txt
+8,2026,paper,Diagnosing Fine-Grained Inconsistency Classification in Financial Disclosure Text,Aman Kumar; Lasitha Vidyaratne; Dipanjan Dipak Ghosh; Arnab Chakrabarti; Ahmed K. Farahat,,,finnlp2026.txt
+8,2026,paper,"Trust the Query, Not the Answer: Auditable Text-to-SPARQL over the GLEIF Register",Jannic Alexander Cutura,,,finnlp2026.txt
+8,2026,paper,MortarBench: Evaluating Mortgage Loan Origination Agents,Matthew Toles; Yunan Lu; Manav Munjal; Bojun Liu; Yuanhao Deng; Stephanie Selig; Derek Rindner; Cheng Li; Zhou Yu,,,finnlp2026.txt
+8,2026,paper,CARPAS: Towards Content-Aware Refinement of Provided Aspects for Summarization in Large Language Models,Yong-En Tian; Yu-Chien Tang; An-Zi Yen; Wen-Chih Peng,,,finnlp2026.txt
+8,2026,paper,What the Window Does Not Contain: Auditing Provenance in a Document-Grounded Instability Benchmark,Seyed Mosayeb Alam,,,finnlp2026.txt
+8,2026,paper,Auditing Bank Statement PDFs: A Multi-Tier Parser and Design Choices for the NL-to-SQL Query Layer Above It,Anamul Hoque Emtiaj; Anindya Iqbal,,,finnlp2026.txt
+8,2026,paper,SpendSight: Privacy-Preserving Personal Finance Q&A with Sub-2B LLMs,Sajag Swami; Yash Pandey,,,finnlp2026.txt
+8,2026,paper,CORAL: Closed-loop Oracle Alignment for Agentic Tax Engine Modernization,Maarten De Raedt; Ahmed Abdullah; Abhinav Agrawal,,,finnlp2026.txt
+8,2026,paper,What Deterministic Verification Actually Fixes in Financial QA: A Diagnostic Analysis of Rule Heterogeneity Across Datasets,Aaditya Anand Thokal,,,finnlp2026.txt
+8,2026,paper,"Where A Small Language Model Helps in Invoice Categorisation, Understood Through Embedding Geometry",Emma Ceccherini; Daniel John Lawson; Anjulika Salhan,,,finnlp2026.txt
+8,2026,paper,FinDRA: Multi-Agent Financial Reasoning under Asymmetric Information and Unequal Authority,Inyoung Won; Yunyoung Lee,,,finnlp2026.txt
+8,2026,paper,FRED-SemBench: Evaluating Semantic Reliability in LLM Access to Macroeconomic Data,Wilson Wang; Chandler Han; Peter Zhang,,,finnlp2026.txt
+8,2026,paper,BankShield: Fairness-Aware Safety Guardrails for Indian-Language Banking AI,Piyush Agarwal,,,finnlp2026.txt
+8,2026,paper,NLP for Crowdfunding Success Prediction: A Systematic Mapping Review Exposes an Underexplored Equity Domain,Chaya Liebeskind; Hana Tzur; Shmuel Liebeskind,,,finnlp2026.txt
+8,2026,paper,When Words Move Markets: Sentiment and Semantic Complexity in Central Bank Communication and Equity Volatility,Arush Sachdeva; Anirban Dasgupta,,,finnlp2026.txt
+8,2026,paper,"Same Financials, Different Identity: A Counterfactual Audit of Demographic Sensitivity in LLM-Based Credit-Risk Scoring",Mustafa Furkan Zenginoğlu; Zeynep Beyda Kara; Hasan Fatih Durkaya; Mehmet Haklidir; Tuna Çakar,,,finnlp2026.txt
+8,2026,paper,CAST: An Interpretable Evidence-Based Confidence Estimation Tool for RAG with Human-in-the-Loop Verification,Xutong Liu; Morris Groot Beumer; Joerg Robert Osterrieder; Max Baak,,,finnlp2026.txt
+8,2026,paper,GRPO for Financial Advice Generation: Outperforming Commercial LLMs under CATE Evaluation,Ofir Ben Shoham; Shrutendra Harsola; Vignesh Subrahmaniam; Shravan Mohan; Yakov Gazman; Oded Vainas,,,finnlp2026.txt
+8,2026,paper,LatentDemandBench: A Contamination-Resistant Diagnostic for Pre-Recognition Product–Need Ranking in Synthetic Economies,Avinash Goutham Aluguvelly,,,finnlp2026.txt
+8,2026,paper,What Ensemble Brier Scores Hide: Evidence Routing at a Fixed Article-Exposure Budget in LLM Prediction-Market Forecasting,Avinash Goutham Aluguvelly,,,finnlp2026.txt
+8,2026,paper,Continuous Financial Knowledge Graph Construction with Citation-Grounded Agentic Question Answering,Arnau Rodon Comas,,,finnlp2026.txt
+8,2026,paper,Relevant Is Not Enough: Expert-Audited Decision-Grade Web Evidence for Financial Fact Verification,Hyunkyung Park; Eui Hyun Kim; Wooah Choi; Arkaitz Zubiaga,,,finnlp2026.txt
+8,2026,paper,"Helping Customers in Distress: An LLM-powered Agent that Converses, Probes, and Routes",Alankar Atreya; Stefan Sylvius Wagner; Devesh Batra; Robert Hankache; Cristovão Iglesias Jr; Patrick Sinclair; Giulio Pelosio; Michael McMillan; Greig A Cowan; Raad Khraishi,,,finnlp2026.txt
+8,2026,paper,Beyond Compressibility: Transferable Low-Dimensional Structure and the Limits of Compression in Financial Retrieval,Oddharak Tyagi; Shashishekar Ramakrishna; Chetan Harsha; Sridhar Dasaratha,,,finnlp2026.txt
+8,2026,paper,"Same Meaning, Different Wording: Evaluating Paraphrase Robustness in Financial Natural Language Inference",Yike Li; Adam Poliak,,,finnlp2026.txt
+8,2026,paper,Regression-Aware Statistically Gated Policy Updating for Korean Financial LLM Input Guardrails,Eunjung Cho; Dae-Young Park; Minwoo Kim,,,finnlp2026.txt
+8,2026,paper,Characterizing Ambiguity in Financial Document Question Answering,Kelsey Rook; Clare Arrington; Tomek Strzalkowski; Razvan Bunescu,,,finnlp2026.txt
+8,2026,paper,How LLM Financial Agents Respond to Stated Affect Depends on Their Assigned Role,Da Chen Lian; Yu-Lin Chang; Yen-Hsi Huang; Shu-Kai Hsieh,,,finnlp2026.txt
+8,2026,paper,Preliminary Study on LLM-as-a-Judge Evaluation of Causal Mechanism Explanations in Financial News and its Bias Analysis,Yucheng Xie; Yurina Kosai; Rikuto Tsuchida; Takehito Utsuro,,,finnlp2026.txt
+8,2026,paper,Valid but Wrong: Domain Invariants and a Cross-Model Plan-Validity Benchmark for Household-Finance LLMs,Vignesh Coumarane,,,finnlp2026.txt
+8,2026,paper,CLAIR-Fin: An Adversarial Multi-Agent Framework for Claim-Level Verification and Adaptive Debate in Cross-Modal Financial QA,Fatema Tuj Johora Faria; Mukaffi Bin Moin; Jubayer Al Mahmud; M. F. Mridha; Md. Alam Hossain,,,finnlp2026.txt
+8,2026,paper,When FEVER Meets Finance: A Controlled Benchmark Reveals Overlap-Driven Financial Claim Verification,Suprabhat Rapolu,,,finnlp2026.txt
+8,2026,paper,Perceived Professionalism in Financial Inquiry: An Interpretable and Empirically Grounded Linguistic Modeling of Textual Preference,Giulia D'Agostino; Chung-Chi Chen,,,finnlp2026.txt
+8,2026,paper,Selective Compliance in Financial Rule Reasoning: A Solver-Verified Chinese Benchmark and Empirical Analysis,Peng Li; Yinchun Wang,,,finnlp2026.txt
+8,2026,paper,Hidden Below the Landing Page: Tracking Linked Pages and Relation-Centered DOM Summaries for Financial Phishing Detection,Hyeji Heo; Dae-Young Park; Minwoo Kim,,,finnlp2026.txt
+8,2026,paper,Prediction-Market Seed Capital Recovery from Noise-Dominant Flow,Yankai Chen; Bowei He; Zhuohan Xie; Zhiwei Liu; Fan Zhang; Xueqing Peng; Yan Wang; Lingfei Qian; Xue Liu,,,finnlp2026.txt
+8,2026,paper,DeXposure-Claw: An Agent System for DeFi Risk Supervision,Aijie Shu; Bowei Chen; Wenbin Wu; Cathy Yi Hsuan Chen; Fengxiang He,,,finnlp2026.txt
+8,2026,paper,DelistBench: Evaluating Search-Enabled LLMs for Auditable Corporate-Event Database Completion,Xuan Yao; Shuping Li; Yang Dai; Yi Zhou; Ke-Wei Huang,,,finnlp2026.txt
+8,2026,paper,DealTrace: Localizing and Intervening on Failures in Agentic Financial Reasoning,Alina Hyk,,,finnlp2026.txt
+8,2026,paper,Topic-Aware Environmental Claim Extraction from Corporate News,Tanay Kumar Gupta; Vaishali Aggarwal; Ishan Verma,,,finnlp2026.txt
+8,2026,paper,"Do Tools Matter, or Just Their Descriptions?",Ananya Tomar; Ayush Nangia,,,finnlp2026.txt
+8,2026,paper,Human Agreement and Return Association Are Not Interchangeable Criteria,A S Aravinthakshan; Laven Srivastava; Harsh Nandwani,,,finnlp2026.txt
+8,2026,paper,"Bags of Words, Bags of Analysts: Two Event Spaces for Industry Classification",Artem Lensky,,,finnlp2026.txt
+8,2026,paper,Market Signal Injection: Adversarial Context Manipulation of LLM Pricing Agents,Dohun Lee; Hyunwoo Park,,,finnlp2026.txt
+8,2026,paper,EVOQUANT: Self-Evolving Verifier-Guided Strategy Optimization for Robust Quantitative Trading,Jie Mao; Changlun Li; Xiang Li; Qiqi Duan; Jinhui Yuan; Xiang Liu; Yuyu Luo; Jing Tang; Nan Tang,,,finnlp2026.txt
+8,2026,paper,FinEval Challenge @ EMNLP 2026 - FinNLP Workshop: Multilingual Financial Language Understanding,Yupeng Cao; Haohang Li; Yuechen Jiang; Yueru He; Yuyan Wang; Ruoyu Xiang; Yangyang Yu,,,finnlp2026.txt
+8,2026,paper,PIO at the FinEval 2026: An OpenRouter API Pipeline for Multilingual Financial Understanding,Israel Olanrewaju Odeajo,,,finnlp2026.txt
+8,2026,paper,Maddies NLP at the FinEval 2026: Proposition-Aware Tagged Reasoning for Japanese Implicit Communication Recognition,Madhav Kapoor; Aditya Channa; Jastej Singh,,,finnlp2026.txt
+8,2026,paper,ADML at the FinEval 2026: Version-Aware Retrieval and Grounded Sparse Editing for Multilingual Financial QA,Gautier Marti; Khaled AlNuaimi,,,finnlp2026.txt
+8,2026,paper,AhsanBLAH at the FinEval 2026: Grounded Two-Stage Financial QA with LLM-Judge Verification,Muhammad Ahsan Atiq; Mohib Ahmad Butt,,,finnlp2026.txt
+8,2026,paper,Finaira at the FinEval 2026: Dense Retrieval and Validated Prompt Engineering for Cross-Lingual Financial Question Answering,Yara Mohamed Nasser; Ashraf Mohamed,,,finnlp2026.txt
+8,2026,paper,shamikkundu at the FinEval 2026: Zero-Parameter Confidence Elicitation for Japanese Implicit Communication Recognition,Shamik Kundu,,,finnlp2026.txt
+8,2026,paper,Mircea Andrei Razvan at the FinEval 2026: A Unified Prompting Approach for Multilingual Financial Q&A,Mircea Andrei Razvan,,,finnlp2026.txt
+8,2026,paper,Daikoku at the FinEval 2026: Multi-Stage Labelling with Forced-Choice Adjudication,Kyosuke Morita,,,finnlp2026.txt
+8,2026,paper,LangKG at the FinEval 2026: Answer-Contract Knowledge over Instruction Engineering,Shivika Prasanna; Jaeseong Lee; Hui Su; Yourong Xu,,,finnlp2026.txt
+8,2026,paper,Jetsons at the FinEval 2026: Minimal-Pair Augmentation and Label-Routed Ensembling for Greek and Japanese Financial NLP,Parag Pravin Dakle; Sai Krishna Rallabandi; Preethi Raghavan,,,finnlp2026.txt
+8,2026,paper,Fin_Agent at FinEval 2026: Task-Aware Methods for Multilingual Financial NLP,Mohotarema Rashid; Tanzina Hossain; Xiaoying Song; Lingzi Hong,,,finnlp2026.txt
+8,2026,paper,"Token Crit at the FinEval 2026: Role-Specialized, Validation-Gated LLM Workflows for JF-ICR and Multilingual Financial Q&A",Anke Xu; Wenbo Cao,,,finnlp2026.txt
+8,2026,paper,Al-Qahera at the FinEval 2026: GEPA Prompt Evolution for Greek Financial NER and Japanese Implicit Communication Recognition,Mohamed Mohamed; Hazem Ajlan,,,finnlp2026.txt
+8,2026,paper,HX-Fin at FinEval 2026: Precision-Anchored Answer Refinement and Multi-Model Evidence Selection for Multilingual Financial Question Answering,Peng Li; Yinchun Wang,,,finnlp2026.txt
+8,2026,session,Organizers,,,,finnlp2026.txt
+8,2026,talk,Organizing committee,Jimin Huang (organizer); Yongjae Lee (organizer); Sophia Ananiadou (organizer); Hsin-Hsi Chen (organizer); Hiroya Takamura (organizer); Chung-Chi Chen (organizer),Organizers,,finnlp2026.txt

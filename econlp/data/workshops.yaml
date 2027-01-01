@@ -11,3 +11,5 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2018, dates: "July 15-20, 2018", place: "Melbourne, Australia", web: "https://aclanthology.org/volumes/W18-31/", program: "econlp2018.txt", checked: true, host: acl}
+- {n: 2, year: 2019, dates: "November 3-7, 2019", place: "Hong Kong", web: "https://aclanthology.org/volumes/D19-51/", program: "econlp2019.txt", checked: true, host: emnlp}
+- {n: 3, year: 2021, dates: "November 7-11, 2021", place: "Punta Cana, Dominican Republic", web: "https://aclanthology.org/volumes/2021.econlp-1/", program: "econlp2021.txt", checked: true, host: emnlp}

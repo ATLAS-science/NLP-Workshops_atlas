@@ -1,28 +1,101 @@
 edition,year,kind,title,people,session,track,programme
-1,2022,paper,On Isotropy Calibration of Transformer Models,Yue Ding; Karolis Martinkus; Damian Pascual; Simon Clematide; Roger Wattenhofer,,,insightsnlp2022.txt
-1,2022,paper,Do Dependency Relations Help in the Task of Stance Detection?,Alessandra Teresa Cignarella; Cristina Bosco; Paolo Rosso,,,insightsnlp2022.txt
-1,2022,paper,Evaluating the Practical Utility of Confidence-score based Techniques for Unsupervised Open-world Classification,Sopan Khosla; Rashmi Gangadharaiah,,,insightsnlp2022.txt
-1,2022,paper,Extending the Scope of Out-of-Domain: Examining QA models in multiple subdomains,Chenyang Lyu; Jennifer Foster; Yvette Graham,,,insightsnlp2022.txt
-1,2022,paper,What Do You Get When You Cross Beam Search with Nucleus Sampling?,Uri Shaham; Omer Levy,,,insightsnlp2022.txt
-1,2022,paper,How Much Do Modifications to Transformer Language Models Affect Their Ability to Learn Linguistic Knowledge?,Simeng Sun; Brian Dillon; Mohit Iyyer,,,insightsnlp2022.txt
-1,2022,paper,Cross-lingual Inflection as a Data Augmentation Method for Parsing,Alberto Muñoz-Ortiz; Carlos Gómez-Rodríguez; David Vilares,,,insightsnlp2022.txt
-1,2022,paper,Is BERT Robust to Label Noise? A Study on Learning with Noisy Labels in Text Classification,Dawei Zhu; Michael A. Hedderich; Fangzhou Zhai; David Ifeoluwa Adelani; Dietrich Klakow,,,insightsnlp2022.txt
-1,2022,paper,Ancestor-to-Creole Transfer is Not a Walk in the Park,Heather Lent; Emanuele Bugliarello; Anders Søgaard,,,insightsnlp2022.txt
-1,2022,paper,What GPT Knows About Who is Who,Xiaohan Yang; Eduardo Peynetti; Vasco Meerman; Chris Tanner,,,insightsnlp2022.txt
-1,2022,paper,Evaluating Biomedical Word Embeddings for Vocabulary Alignment at Scale in the UMLS Metathesaurus Using Siamese Networks,Goonmeet Bajaj; Vinh Nguyen; Thilini Wijesiriwardene; Hong Yung Yip; Vishesh Javangula; Amit Sheth; Srinivasan Parthasarathy; Olivier Bodenreider,,,insightsnlp2022.txt
-1,2022,paper,On the Impact of Data Augmentation on Downstream Performance in Natural Language Processing,Itsuki Okimura; Machel Reid; Makoto Kawano; Yutaka Matsuo,,,insightsnlp2022.txt
-1,2022,paper,Can Question Rewriting Help Conversational Question Answering?,Etsuko Ishii; Yan Xu; Samuel Cahyawijaya; Bryan Wilie,,,insightsnlp2022.txt
-1,2022,paper,Clustering Examples in Multi-Dataset Benchmarks with Item Response Theory,Pedro Rodriguez; Phu Mon Htut; John Lalor; João Sedoc,,,insightsnlp2022.txt
-1,2022,paper,On the Limits of Evaluating Embodied Agent Model Generalization Using Validation Sets,Hyounghun Kim; Aishwarya Padmakumar; Di Jin; Mohit Bansal; Dilek Hakkani-Tur,,,insightsnlp2022.txt
-1,2022,paper,Do Data-based Curricula Work?,Maxim Surkov; Vladislav Mosin; Ivan P. Yamshchikov,,,insightsnlp2022.txt
-1,2022,paper,The Document Vectors Using Cosine Similarity Revisited,Zhang Bingyu; Nikolay Arefyev,,,insightsnlp2022.txt
-1,2022,paper,Challenges in including extra-linguistic context in pre-trained language models,Ionut Sorodoc; Laura Aina; Gemma Boleda,,,insightsnlp2022.txt
-1,2022,paper,Label Errors in BANKING77,Cecilia Ying; Stephen Thomas,,,insightsnlp2022.txt
-1,2022,paper,Pathologies of Pre-trained Language Models in Few-shot Fine-tuning,Hanjie Chen; Guoqing Zheng; Ahmed Awadallah; Yangfeng Ji,,,insightsnlp2022.txt
-1,2022,paper,An Empirical study to understand the Compositional Prowess of Neural Dialog Models,Vinayshekhar Kumar; Vaibhav Kumar; Mukul Bhutani; Alexander Rudnicky,,,insightsnlp2022.txt
-1,2022,paper,Combining Extraction and Generation for Constructing Belief-Consequence Causal Links,Maria Alexeeva; Allegra A. Beal Cohen; Mihai Surdeanu,,,insightsnlp2022.txt
-1,2022,paper,Replicability under Near-Perfect Conditions – A Case-Study from Automatic Summarization,Margot Mieskes,,,insightsnlp2022.txt
-1,2022,paper,BPE beyond Word Boundary: How NOT to use Multi Word Expressions in Neural Machine Translation,Dipesh Kumar; Avijit Thawani,,,insightsnlp2022.txt
-1,2022,paper,Pre-trained language models evaluating themselves - A comparative study,Philipp Koch; Matthias Aßenmacher; Christian Heumann,,,insightsnlp2022.txt
-1,2022,session,Organizers,,,,insightsnlp2022.txt
-1,2022,talk,Organizing committee,Shabnam Tafreshi (organizer); João Sedoc (organizer); Anna Rogers (organizer); Aleksandr Drozd (organizer); Anna Rumshisky (organizer); Arjun Akula (organizer),Organizers,,insightsnlp2022.txt
+1,2020,paper,Domain adaptation challenges of BERT in tokenization and sub-word representations of Out-of-Vocabulary words,Anmol Nayak; Hariprasad Timmapathini; Karthikeyan Ponnalagu; Vijendran Gopalan Venkoparao,,,insightsnlp2020.txt
+1,2020,paper,Q. Can Knowledge Graphs be used to Answer Boolean Questions? A. It’s complicated!,Daria Dzendzik; Carl Vogel; Jennifer Foster,,,insightsnlp2020.txt
+1,2020,paper,How Far Can We Go with Data Selection? A Case Study on Semantic Sequence Tagging Tasks,Samuel Louvan; Bernardo Magnini,,,insightsnlp2020.txt
+1,2020,paper,Evaluating the Effectiveness of Efficient Neural Architecture Search for Sentence-Pair Tasks,Ansel MacLaughlin; Jwala Dhamala; Anoop Kumar; Sriram Venkatapathy; Ragav Venkatesan; Rahul Gupta,,,insightsnlp2020.txt
+1,2020,paper,Which Matters Most? Comparing the Impact of Concept and Document Relationships in Topic Models,Silvia Terragni; Debora Nozza; Elisabetta Fersini; Messina Enza,,,insightsnlp2020.txt
+1,2020,paper,On Task-Level Dialogue Composition of Generative Transformer Model,Prasanna Parthasarathi; Sharan Narang; Arvind Neelakantan,,,insightsnlp2020.txt
+1,2020,paper,How Effectively Can Machines Defend Against Machine-Generated Fake News? An Empirical Study,Meghana Moorthy Bhat; Srinivasan Parthasarathy,,,insightsnlp2020.txt
+1,2020,paper,Label Propagation-Based Semi-Supervised Learning for Hate Speech Classification,Ashwin Geet D’Sa; Irina Illina; Dominique Fohr; Dietrich Klakow; Dana Ruiter,,,insightsnlp2020.txt
+1,2020,paper,Layout-Aware Text Representations Harm Clustering Documents by Type,Catherine Finegan-Dollak; Ashish Verma,,,insightsnlp2020.txt
+1,2020,paper,An Analysis of Capsule Networks for Part of Speech Tagging in High- and Low-resource Scenarios,Andrew Zupon; Faiz Rafique; Mihai Surdeanu,,,insightsnlp2020.txt
+1,2020,paper,Can Knowledge Graph Embeddings Tell Us What Fact-checked Claims Are About?,Valentina Beretta; Sébastien Harispe; Katarina Boland; Luke Lo Seen; Konstantin Todorov; Andon Tchechmedjiev,,,insightsnlp2020.txt
+1,2020,paper,"Do Transformers Dream of Inference, or Can Pretrained Generative Models Learn Implicit Inferential Rules?",Zhengzhong Liang; Mihai Surdeanu,,,insightsnlp2020.txt
+1,2020,paper,Counterfactually-Augmented SNLI Training Data Does Not Yield Better Generalization Than Unaugmented Data,William Huang; Haokun Liu; Samuel R. Bowman,,,insightsnlp2020.txt
+1,2020,paper,NMF Ensembles? Not for Text Summarization!,Alka Khurana; Vasudha Bhatnagar,,,insightsnlp2020.txt
+1,2020,paper,"If You Build Your Own NER Scorer, Non-replicable Results Will Come",Constantine Lignos; Marjan Kamyab,,,insightsnlp2020.txt
+1,2020,paper,HINT3: Raising the bar for Intent Detection in the Wild,Gaurav Arora; Chirag Jain; Manas Chaturvedi; Krupal Modi,,,insightsnlp2020.txt
+1,2020,paper,The Extraordinary Failure of Complement Coercion Crowdsourcing,Yanai Elazar; Victoria Basmov; Shauli Ravfogel; Yoav Goldberg; Reut Tsarfaty,,,insightsnlp2020.txt
+1,2020,paper,Embedding Structured Dictionary Entries,Steven Wilson; Walid Magdy; Barbara McGillivray; Gareth Tyson,,,insightsnlp2020.txt
+1,2020,session,Talks and panels,,,,insightsnlp2020.txt
+1,2020,invited,Invited talk,Rada Mihalcea,Talks and panels,,insightsnlp2020.txt
+1,2020,invited,Invited talk,Byron C. Wallace,Talks and panels,,insightsnlp2020.txt
+1,2020,session,Organizers,,,,insightsnlp2020.txt
+1,2020,talk,Organizing committee,Anna Rogers (organizer); João Sedoc (organizer); Anna Rumshisky (organizer),Organizers,,insightsnlp2020.txt
+2,2021,paper,Corrected CBOW Performs as well as Skip-gram,Ozan İrsoy; Adrian Benton; Karl Stratos,,,insightsnlp2021.txt
+2,2021,paper,Does Commonsense help in detecting Sarcasm?,Somnath Basu Roy Chowdhury; Snigdha Chaturvedi,,,insightsnlp2021.txt
+2,2021,paper,BERT Cannot Align Characters,Antonis Maronikolakis; Philipp Dufter; Hinrich Schütze,,,insightsnlp2021.txt
+2,2021,paper,Two Heads are Better than One? Verification of Ensemble Effect in Neural Machine Translation,Chanjun Park; Sungjin Park; Seolhwa Lee; Taesun Whang; Heuiseok Lim,,,insightsnlp2021.txt
+2,2021,paper,Finetuning Pretrained Transformers into Variational Autoencoders,Seongmin Park; Jihwa Lee,,,insightsnlp2021.txt
+2,2021,paper,Are BERTs Sensitive to Native Interference in L2 Production?,Zixin Tang; Prasenjit Mitra; David Reitter,,,insightsnlp2021.txt
+2,2021,paper,Zero-Shot Cross-Lingual Transfer is a Hard Baseline to Beat in German Fine-Grained Entity Typing,Sabine Weber; Mark Steedman,,,insightsnlp2021.txt
+2,2021,paper,Comparing Euclidean and Hyperbolic Embeddings on the WordNet Nouns Hypernymy Graph,Sameer Bansal; Adrian Benton,,,insightsnlp2021.txt
+2,2021,paper,When does Further Pre-training MLM Help? An Empirical Study on Task-Oriented Dialog Pre-training,Qi Zhu; Yuxian Gu; Lingxiao Luo; Bing Li; Cheng Li; Wei Peng; Minlie Huang; Xiaoyan Zhu,,,insightsnlp2021.txt
+2,2021,paper,Recurrent Attention for the Transformer,Jan Rosendahl; Christian Herold; Frithjof Petrick; Hermann Ney,,,insightsnlp2021.txt
+2,2021,paper,On the Difficulty of Segmenting Words with Attention,Ramon Sanabria; Hao Tang; Sharon Goldwater,,,insightsnlp2021.txt
+2,2021,paper,The Highs and Lows of Simple Lexical Domain Adaptation Approaches for Neural Machine Translation,Nikolay Bogoychev; Pinzhen Chen,,,insightsnlp2021.txt
+2,2021,paper,Backtranslation in Neural Morphological Inflection,Ling Liu; Mans Hulden,,,insightsnlp2021.txt
+2,2021,paper,Learning Data Augmentation Schedules for Natural Language Processing,Daphné Chopard; Matthias S. Treder; Irena Spasić,,,insightsnlp2021.txt
+2,2021,paper,An Investigation into the Contribution of Locally Aggregated Descriptors to Figurative Language Identification,Sina Mahdipour Saravani; Ritwik Banerjee; Indrakshi Ray,,,insightsnlp2021.txt
+2,2021,paper,Blindness to Modality Helps Entailment Graph Mining,Liane Guillou; Sander Bijl de Vroe; Mark Johnson; Mark Steedman,,,insightsnlp2021.txt
+2,2021,paper,Investigating the Effect of Natural Language Explanations on Out-of-Distribution Generalization in Few-shot NLI,Yangqiaoyu Zhou; Chenhao Tan,,,insightsnlp2021.txt
+2,2021,paper,Generalization in NLI: Ways (Not) To Go Beyond Simple Heuristics,Prajjwal Bhargava; Aleksandr Drozd; Anna Rogers,,,insightsnlp2021.txt
+2,2021,paper,Challenging the Semi-Supervised VAE Framework for Text Classification,Ghazi Felhi; Joseph Le Roux; Djamé Seddah,,,insightsnlp2021.txt
+2,2021,paper,Active Learning for Argument Strength Estimation,Nataliia Kees; Michael Fromm; Evgeniy Faerman; Thomas Seidl,,,insightsnlp2021.txt
+2,2021,session,Talks and panels,,,,insightsnlp2021.txt
+2,2021,invited,Invited talk,Noah Smith,Talks and panels,,insightsnlp2021.txt
+2,2021,invited,Invited talk,Rachael Tatman,Talks and panels,,insightsnlp2021.txt
+2,2021,invited,Invited talk,Bonnie Webber,Talks and panels,,insightsnlp2021.txt
+2,2021,invited,Invited talk,Zachary Lipton,Talks and panels,,insightsnlp2021.txt
+2,2021,session,Organizers,,,,insightsnlp2021.txt
+2,2021,talk,Organizing committee,João Sedoc (organizer); Anna Rogers (organizer); Anna Rumshisky (organizer); Shabnam Tafreshi (organizer),Organizers,,insightsnlp2021.txt
+3,2022,paper,On Isotropy Calibration of Transformer Models,Yue Ding; Karolis Martinkus; Damian Pascual; Simon Clematide; Roger Wattenhofer,,,insightsnlp2022.txt
+3,2022,paper,Do Dependency Relations Help in the Task of Stance Detection?,Alessandra Teresa Cignarella; Cristina Bosco; Paolo Rosso,,,insightsnlp2022.txt
+3,2022,paper,Evaluating the Practical Utility of Confidence-score based Techniques for Unsupervised Open-world Classification,Sopan Khosla; Rashmi Gangadharaiah,,,insightsnlp2022.txt
+3,2022,paper,Extending the Scope of Out-of-Domain: Examining QA models in multiple subdomains,Chenyang Lyu; Jennifer Foster; Yvette Graham,,,insightsnlp2022.txt
+3,2022,paper,What Do You Get When You Cross Beam Search with Nucleus Sampling?,Uri Shaham; Omer Levy,,,insightsnlp2022.txt
+3,2022,paper,How Much Do Modifications to Transformer Language Models Affect Their Ability to Learn Linguistic Knowledge?,Simeng Sun; Brian Dillon; Mohit Iyyer,,,insightsnlp2022.txt
+3,2022,paper,Cross-lingual Inflection as a Data Augmentation Method for Parsing,Alberto Muñoz-Ortiz; Carlos Gómez-Rodríguez; David Vilares,,,insightsnlp2022.txt
+3,2022,paper,Is BERT Robust to Label Noise? A Study on Learning with Noisy Labels in Text Classification,Dawei Zhu; Michael A. Hedderich; Fangzhou Zhai; David Ifeoluwa Adelani; Dietrich Klakow,,,insightsnlp2022.txt
+3,2022,paper,Ancestor-to-Creole Transfer is Not a Walk in the Park,Heather Lent; Emanuele Bugliarello; Anders Søgaard,,,insightsnlp2022.txt
+3,2022,paper,What GPT Knows About Who is Who,Xiaohan Yang; Eduardo Peynetti; Vasco Meerman; Chris Tanner,,,insightsnlp2022.txt
+3,2022,paper,Evaluating Biomedical Word Embeddings for Vocabulary Alignment at Scale in the UMLS Metathesaurus Using Siamese Networks,Goonmeet Bajaj; Vinh Nguyen; Thilini Wijesiriwardene; Hong Yung Yip; Vishesh Javangula; Amit Sheth; Srinivasan Parthasarathy; Olivier Bodenreider,,,insightsnlp2022.txt
+3,2022,paper,On the Impact of Data Augmentation on Downstream Performance in Natural Language Processing,Itsuki Okimura; Machel Reid; Makoto Kawano; Yutaka Matsuo,,,insightsnlp2022.txt
+3,2022,paper,Can Question Rewriting Help Conversational Question Answering?,Etsuko Ishii; Yan Xu; Samuel Cahyawijaya; Bryan Wilie,,,insightsnlp2022.txt
+3,2022,paper,Clustering Examples in Multi-Dataset Benchmarks with Item Response Theory,Pedro Rodriguez; Phu Mon Htut; John Lalor; João Sedoc,,,insightsnlp2022.txt
+3,2022,paper,On the Limits of Evaluating Embodied Agent Model Generalization Using Validation Sets,Hyounghun Kim; Aishwarya Padmakumar; Di Jin; Mohit Bansal; Dilek Hakkani-Tur,,,insightsnlp2022.txt
+3,2022,paper,Do Data-based Curricula Work?,Maxim Surkov; Vladislav Mosin; Ivan P. Yamshchikov,,,insightsnlp2022.txt
+3,2022,paper,The Document Vectors Using Cosine Similarity Revisited,Zhang Bingyu; Nikolay Arefyev,,,insightsnlp2022.txt
+3,2022,paper,Challenges in including extra-linguistic context in pre-trained language models,Ionut Sorodoc; Laura Aina; Gemma Boleda,,,insightsnlp2022.txt
+3,2022,paper,Label Errors in BANKING77,Cecilia Ying; Stephen Thomas,,,insightsnlp2022.txt
+3,2022,paper,Pathologies of Pre-trained Language Models in Few-shot Fine-tuning,Hanjie Chen; Guoqing Zheng; Ahmed Awadallah; Yangfeng Ji,,,insightsnlp2022.txt
+3,2022,paper,An Empirical study to understand the Compositional Prowess of Neural Dialog Models,Vinayshekhar Kumar; Vaibhav Kumar; Mukul Bhutani; Alexander Rudnicky,,,insightsnlp2022.txt
+3,2022,paper,Combining Extraction and Generation for Constructing Belief-Consequence Causal Links,Maria Alexeeva; Allegra A. Beal Cohen; Mihai Surdeanu,,,insightsnlp2022.txt
+3,2022,paper,Replicability under Near-Perfect Conditions – A Case-Study from Automatic Summarization,Margot Mieskes,,,insightsnlp2022.txt
+3,2022,paper,BPE beyond Word Boundary: How NOT to use Multi Word Expressions in Neural Machine Translation,Dipesh Kumar; Avijit Thawani,,,insightsnlp2022.txt
+3,2022,paper,Pre-trained language models evaluating themselves - A comparative study,Philipp Koch; Matthias Aßenmacher; Christian Heumann,,,insightsnlp2022.txt
+3,2022,session,Organizers,,,,insightsnlp2022.txt
+3,2022,talk,Organizing committee,Shabnam Tafreshi (organizer); João Sedoc (organizer); Anna Rogers (organizer); Aleksandr Drozd (organizer); Anna Rumshisky (organizer); Arjun Akula (organizer),Organizers,,insightsnlp2022.txt
+4,2026,paper,Geometric Separation Without Functional Specialization: Auditing Subspace Disentanglement in Dual-Encoder LLM Paraphrase Detection,Govind Arun; Ashish Abraham; Gadha Lekshmi P,,,insightsnlp2026.txt
+4,2026,paper,Exploring Dowker Homology for Sentence Similarity,Marius Huber; Juri Opitz,,,insightsnlp2026.txt
+4,2026,paper,Does Pragmatic Transfer Help Euphemism Detection? Evidence from Target-Span Marking,Whitney Poh; Noriko Takahashi; Patrick Lee; Julia Sammartino; Libby Barak; Jing Peng; Anna Feldman,,,insightsnlp2026.txt
+4,2026,paper,Risk-Averse Failure Modes of Jensen-Shannon Distance in RLVR Distributional Alignment,Sebastian Loftus; Xinpeng Wang; Marie-Catherine De Marneffe; Barbara Plank,,,insightsnlp2026.txt
+4,2026,paper,Controlled Fine-Tuning for Two-Tower Recommenders: Why Gradual Unfreezing Can Fail and Cosine Regularization Suffices,Gabriel Dershowitz; Djallel Bouneffouf,,,insightsnlp2026.txt
+4,2026,paper,Do Soft Prompts Have Useful Wavelet Structure? Negative Evidence In A Controlled Setup,Soumyadeep Dey; Srikanth Tenneti; Bamdev Mishra; Shobhit Niranjan; Mayur Datar,,,insightsnlp2026.txt
+4,2026,paper,Decomposing LLM-Judge–Human Agreement: How Much Is Inherited Surface Preference?,Gaurav Kumar,,,insightsnlp2026.txt
+4,2026,paper,The Flip-Test: A Behavioral Diagnostic for Multi-Agent Debate Failures,Julia Hu; Alfred Shen; Kumar Lakshmipathi,,,insightsnlp2026.txt
+4,2026,paper,Activation-Based Active Learning for In-Context Learning: Challenges and Insights,Yaseen M. Osman; Geoff V. Merrett; Stuart E. Middleton,,,insightsnlp2026.txt
+4,2026,paper,The Architecture Was Doing the Work: Why NLI Debiasing Results Do Not Generalise,Prabhjot Singh,,,insightsnlp2026.txt
+4,2026,paper,"When Learned Context Planning Fails to Beat Strong Retrieval: A Controlled Study of Planning, Routing, and Reranking for Long-Context QA",Yingrui Li; Han Chen,,,insightsnlp2026.txt
+4,2026,paper,No Optimal Language Set Exists for Multilingual Instruction Tuning: Insights from a Linguistically-Informed Study,Gürkan Soykan; Gözde Şahin,,,insightsnlp2026.txt
+4,2026,paper,"Short-Context Gains, Long-Context Drift: Negative Results for Token-Conditioned RoPE",Allan Kazakov,,,insightsnlp2026.txt
+4,2026,paper,When Gradient Importance Lies: Adaptive LoRA Rank Allocation Fails Under GRPO,Yash Sawant,,,insightsnlp2026.txt
+4,2026,paper,Do Not Score the Edited Answer: A Negative Result on Loose Evaluation for Verifiable Instruction Following,José Luis Delgado,,,insightsnlp2026.txt
+4,2026,paper,"Perturbation, Not Provenance: Why Activation Steering Does Not Make a Robust Text Watermark",Sergey Pletenev,,,insightsnlp2026.txt
+4,2026,paper,PEFT Gains Need Hidden Baselines: Rank and Optimizer Sweeps Change LoRA Conclusions,Ding Wu,,,insightsnlp2026.txt
+4,2026,paper,When Relation-Free Retrieval Is Not Relation-Aware: A Directionality Stress Test for Linear Graph RAG,Ding Wu,,,insightsnlp2026.txt
+4,2026,session,Talks and panels,,,,insightsnlp2026.txt
+4,2026,invited,Invited talk,Ryan L. Boyd,Talks and panels,,insightsnlp2026.txt
+4,2026,invited,Invited talk,Dirk Hovy,Talks and panels,,insightsnlp2026.txt
+4,2026,session,Organizers,,,,insightsnlp2026.txt
+4,2026,talk,Organizing committee,João Sedoc (organizer); Raphael Shu (organizer); Aleksandr Drozd (organizer); Arjun Akula (organizer); Anna Rogers (organizer); Salvatore Giorgi (organizer); Adrian Benton (organizer),Organizers,,insightsnlp2026.txt

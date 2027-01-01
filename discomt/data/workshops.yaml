@@ -11,3 +11,6 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2013, dates: "August 4-9, 2013", place: "Sofia, Bulgaria", web: "https://aclanthology.org/volumes/W13-33/", program: "discomt2013.txt", checked: true, host: acl}
+- {n: 2, year: 2015, dates: "September 17-21, 2015", place: "Lisbon, Portugal", web: "https://aclanthology.org/volumes/W15-25/", program: "discomt2015.txt", checked: true, host: emnlp}
+- {n: 3, year: 2017, dates: "September 7-11, 2017", place: "Copenhagen, Denmark", web: "https://aclanthology.org/volumes/W17-48/", program: "discomt2017.txt", checked: true, host: emnlp}
+- {n: 4, year: 2019, dates: "November 3-7, 2019", place: "Hong Kong", web: "https://aclanthology.org/volumes/D19-65/", program: "discomt2019.txt", checked: true, host: emnlp}

@@ -1,0 +1,44 @@
+# DeepLo 2019, held with EMNLP 2019
+# source: https://aclanthology.org/volumes/D19-6/ (read 2027-01-01)
+# source: https://aclanthology.org/volumes/D19-61/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+A Closer Look At Feature Space Data Augmentation For Few-Shot Intent Classification | Varun Kumar {Varun Kumar Dblpjexgeie}; Hadrien Glaude {Hadrien Glaude Dblpbbjxhcdi}; Cyprien de Lichy {Cyprien de Lichy Dblpcfaxjheg}; Wlliam Campbell {Wlliam Campbell Dblphixbad}
+A Comparative Analysis of Unsupervised Language Adaptation Methods | Gil Rocha {Gil Rocha Dblpcaexjahc}; Henrique Lopes Cardoso {Henrique Lopes Cardoso Dblpgexgjg}
+A logical-based corpus for cross-lingual evaluation | Felipe Salvatore {Felipe Salvatore Dblpccfxhibh}; Marcelo Finger {Marcelo Finger Dblpfaxddbc}; Roberto Hirata Jr {Roberto Hirata Jr Dblpjexejhh}
+Bad Form: Comparing Context-Based and Form-Based Few-Shot Learning in Distributional Semantic Models | Jeroen Van Hautte {Jeroen Van Hautte Dblpcejxjdjd}; Guy Emerson {Guy Emerson Dblpbicxcaab}; Marek Rei {Marek Rei Dblpbdgxjcdd}
+Bag-of-Words Transfer: Non-Contextual Techniques for Multi-Task Learning | Seth Ebner {Seth Ebner Dblpcdixaeie}; Felicity Wang {Felicity Wang Dblpcgbxbdbc}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}
+BERT is Not an Interlingua and the Bias of Tokenization | Jasdeep Singh {Jasdeep Singh Dblpifxejaf}; Bryan McCann {Bryan McCann Dblpcafxccjg}; Richard Socher {Richard Socher Dblphjxbci}; Caiming Xiong {Caiming Xiong Dblpiaxhcic}
+Cross-lingual Joint Entity and Word Embedding to Improve Entity Linking and Parallel Sentence Mining | Xiaoman Pan {Xiaoman Pan Dblpbeixjcba}; Thamme Gowda {Thamme Gowda Dblpbjbxjeei}; Heng Ji {Heng Ji Dblpgbxceaiyb}; Jonathan May {Jonathan May Dblpaaxehfi}; Scott Miller {Scott Miller Dblpbixbjif}
+Deep Bidirectional Transformers for Relation Extraction without Supervision | Yannis Papanikolaou {Yannis Papanikolaou Dblpbfaxfbgf}; Ian Roberts {Ian Roberts Dblpfjxgiif}; Andrea Pierleoni {Andrea Pierleoni Dblphbxgfae}
+Domain Adaptation with BERT-based Domain Classification and Data Selection | Xiaofei Ma {Xiaofei Ma Dblpbcaxbagjyb}; Peng Xu {Peng Xu Dblpiexfig}; Zhiguo Wang {Zhiguo Wang Dblpiaxhajyg}; Ramesh Nallapati {Ramesh Nallapati Dblpfjxehjh}; Bing Xiang {Bing Xiang Dblpicxfefg}
+Empirical Evaluation of Active Learning Techniques for Neural MT | Xiangkai Zeng {Xiangkai Zeng Dblpbigxijgb}; Sarthak Garg {Sarthak Garg Dblpcdjxfijg}; Rajen Chatterjee {Rajen Chatterjee Dblpbdgxihch}; Udhyakumar Nallasamy {Udhyakumar Nallasamy Dblphgxhffb}; Matthias Paulik {Matthias Paulik Dblpcfxhicf}
+Fast Domain Adaptation of Semantic Parsers via Paraphrase Attention | Avik Ray {Avik Ray Dblpfgxbbbfh}; Yilin Shen {Yilin Shen Dblpdaxdid}; Hongxia Jin {Hongxia Jin Dblpffxchij}
+Few-Shot and Zero-Shot Learning for Historical Text Normalization | Marcel Bollmann {Marcel Bollmann Dblpbeixiiae}; Natalia Korchagina {Natalia Korchagina Dblpbfexeegi}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+From Monolingual to Multilingual FAQ Assistant using Multilingual Co-training | Mayur Patidar {Mayur Patidar Dblpbjexeghc}; Surabhi Kumari {Surabhi Kumari Dblpcbjxfgha}; Manasi Patwardhan {Manasi Patwardhan Dblpbhhxhdbf}; Shirish Karande {Shirish Karande Dblpbdgxidhh}; Puneet Agarwal {Puneet Agarwal Dblpjhxfhjc}; Lovekesh Vig {Lovekesh Vig Dblpbgxeffj}; Gautam Shroff {Gautam Shroff Dblpfexdcgf}
+Generation-Distillation for Efficient Natural Language Understanding in Low-Data Settings | Luke Melas-Kyriazi {Luke Melas-Kyriazi Dblpccixfgia}; George Han {George Han Dblpccixfgaj}; Celine Liang {Celine Liang Dblpcfixahbg}
+Unlearn Dataset Bias in Natural Language Inference by Fitting the Residual | He He {He He Dblpaixigbiyb}; Sheng Zha {Sheng Zha Dblpcbixfehb}; Haohan Wang {Haohan Wang Dblpbdcxeagg}
+Metric Learning for Dynamic Text Classification | Jeremy Wohlwend {Jeremy Wohlwend Dblpcbfxdcji}; Ethan R. Elenberg {Ethan R. Elenberg Dblpbfaxffab}; Sam Altschul {Sam Altschul Dblpcfcxfgdd}; Shawn Henry {Shawn Henry Dblpcfcxfaaf}; Tao Lei {Tao Lei Dblpjbxiaceyb}
+Evaluating Lottery Tickets Under Distributional Shifts | Shrey Desai {Shrey Desai Dblpcfbxijab}; Hongyuan Zhan {Hongyuan Zhan Dblpcacxggfh}; Ahmed Aly {Ahmed Aly Dblpbchxgchj}
+Cross-lingual Parsing with Polyglot Training and Multi-treebank Learning: A Faroese Case Study | James Barry {James Barry Dblphcxjg}; Joachim Wagner {Joachim Wagner Dblpiaxfjbfyb}; Jennifer Foster {Jennifer Foster Dblpbexdaab}
+Inject Rubrics into Short Answer Grading System | Tianqi Wang {Tianqi Wang Dblphhxgheh}; Naoya Inoue {Naoya Inoue Dblpeixegbi}; Hiroki Ouchi {Hiroki Ouchi Dblpbeixefca}; Tomoya Mizumoto {Tomoya Mizumoto Dblpghxjcfe}; Kentaro Inui {Kentaro Inui Dblpjaxddbf}
+Instance-based Inductive Deep Transfer Learning by Cross-Dataset Querying with Locality Sensitive Hashing | Somnath Basu Roy Chowdhury {Somnath Basu Roy Chowdhury Dblpbjaxhfdf}; Annervaz M; Ambedkar Dukkipati {Ambedkar Dukkipati Dblpgexbbhg}
+Multimodal, Multilingual Grapheme-to-Phoneme Conversion for Low-Resource Languages | James Route {James Route Dblpcecxicab}; Steven Hillis {Steven Hillis Dblpcgbxbgej}; Isak Czeresnia Etinger {Isak Czeresnia Etinger Dblpccfxhhfg}; Han Zhang {Han Zhang Dblpcgxebij}; Alan W Black {Alan W Black Dblpbxalanwblack}
+Natural Language Generation for Effective Knowledge Distillation | Raphael Tang {Raphael Tang Dblpcahxhgie}; Yao Lu {Yao Lu Dblpcgxfggc}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+Neural Unsupervised Parsing Beyond English | Katharina Kann {Katharina Kann Dblpbicxbjcd}; Anhad Mohananey {Anhad Mohananey Dblpccfxgiea}; Samuel R. Bowman {Samuel R. Bowman Dblpbbgxafac}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}
+Reevaluating Argument Component Extraction in Low Resource Settings | Anirudh Joshi {Anirudh Joshi Dblpcagxieaj}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Richard Sinnott {Richard Sinnott Dblpjjxgcij}; Cecile Paris {Cecile Paris Dblppxcparis}
+Reinforcement-based denoising of distantly supervised NER with partial annotation | Farhad Nooralahzadeh {Farhad Nooralahzadeh Dblpbfbxieha}; Jan Tore Lønning {Jan Tore Lønning Dblpfcxeecj}; Lilja Øvrelid {Lilja Øvrelid Dblpadxghjh}
+Samvaadhana: A Telugu Dialogue System in Hospital Domain | Suma Reddy Duggenpudi {Suma Reddy Duggenpudi Dblpcgbxbfec}; Kusampudi Siva Subrahamanyam Varma {Kusampudi Siva Subrahamanyam Varma Dblpcgbxbeac}; Radhika Mamidi {Radhika Mamidi Dblpbdexghhj}
+Towards Zero-resource Cross-lingual Entity Linking | Shuyan Zhou {Shuyan Zhou Dblpccfxgidd}; Shruti Rijhwani {Shruti Rijhwani Dblpbiixjaia}; Graham Neubig {Graham Neubig Dblpadxibff}
+Transductive Auxiliary Task Self-Training for Neural Multi-Task Models | Johannes Bjerva {Johannes Bjerva Dblpbeixeege}; Katharina Kann {Katharina Kann Dblpbicxbjcd}; Isabelle Augenstein {Isabelle Augenstein Dblpjdxbbece}
+Weakly Supervised Attentional Model for Low Resource Ad-hoc Cross-lingual Information Retrieval | Lingjun Zhao {Lingjun Zhao Dblphhxdej}; Rabih Zbib {Rabih Zbib Dblpdgxfgcd}; Zhuolin Jiang {Zhuolin Jiang Dblpicxbbga}; Damianos Karakos {Damianos Karakos Dblpfexddhe}; Zhongqiang Huang {Zhongqiang Huang Dblpbaxdfgf}
+X-WikiRE: A Large, Multilingual Resource for Relation Extraction as Machine Comprehension | Mostafa Abdou {Mostafa Abdou Dblpcafxjadf}; Cezar Sas {Cezar Sas Dblpbjbxeaee}; Rahul Aralikatte {Rahul Aralikatte Dblpcacxieeb}; Isabelle Augenstein {Isabelle Augenstein Dblpjdxbbece}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Zero-Shot Cross-lingual Name Retrieval for Low-Resource Languages | Kevin Blissett {Kevin Blissett Dblpcbjxhcfd}; Heng Ji {Heng Ji Dblpgbxceaiyb}
+Zero-shot Dependency Parsing with Pre-trained Multilingual Sentence Representations | Ke Tran {Ke Tran Dblpbigxidia}; Arianna Bisazza {Arianna Bisazza Dblpdcxbajde}
+@session Talks and panels |
+@invited Invited talk | Heng Ji {Heng Ji Dblpgbxceaiyb}
+@invited Invited talk | Barbara Plank {Barbara Plank Dblpegxfcb}
+@invited Invited talk | Dan Roth {Dan Roth Dblprxdanroth}
+@invited Invited talk | Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}
+@invited Invited talk | Luke Zettlemoyer {Luke Zettlemoyer Dblpcbxghjd}
+@session Organizers |
+@talk Organizing committee | Colin Cherry {Colin Cherry Dblpjjxggab} [organizer]; Greg Durrett {Greg Durrett Dblpgjxhjgi} [organizer]; George Foster {George Foster Dblpacxbhbc} [organizer]; Reza Haffari {Reza Haffari Dblpfhxfbcj} [organizer]; Shahram Khadivi {Shahram Khadivi Dblpadxfbjj} [organizer]; Nanyun Peng {Nanyun Peng Dblpbbhxeadg} [organizer]; Xiang Ren {Xiang Ren Dblpdgxdgayb} [organizer]; Swabha Swayamdipta {Swabha Swayamdipta Dblpbcbxcadg} [organizer]

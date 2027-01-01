@@ -10,3 +10,21 @@ edition,year,kind,title,people,session,track,programme
 1,2018,paper,The DipInfo-UniTo system for SRST 2018,Valerio Basile; Alessandro Mazzei,,,msrws2018.txt
 1,2018,session,Organizers,,,,msrws2018.txt
 1,2018,talk,Organizing committee,Simon Mille (organizer); Anja Belz (organizer); Bernd Bohnet (organizer); Emily Pitler (organizer); Leo Wanner (organizer),Organizers,,msrws2018.txt
+2,2019,paper,The Second Multilingual Surface Realisation Shared Task (SR’19): Overview and Evaluation Results,Simon Mille; Anja Belz; Bernd Bohnet; Yvette Graham; Leo Wanner,,,msrws2019.txt
+2,2019,paper,Learning to Order Graph Elements with Application to Multilingual Surface Realization,Wenchao Du; Alan W Black,,,msrws2019.txt
+2,2019,paper,DepDist: Surface realization via regex and learned dependency-distance tolerance,William Dyer,,,msrws2019.txt
+2,2019,paper,BME-UW at SRST-2019: Surface realization with Interpreted Regular Tree Grammars,Ádám Kovács; Evelin Ács; Judit Ács; Andras Kornai; Gábor Recski,,,msrws2019.txt
+2,2019,paper,Realizing Universal Dependencies Structures,Guy Lapalme,,,msrws2019.txt
+2,2019,paper,IMSurReal: IMS at the Surface Realization Shared Task 2019,Xiang Yu; Agnieszka Falenska; Marina Haid; Ngoc Thang Vu; Jonas Kuhn,,,msrws2019.txt
+2,2019,paper,Surface Realization Shared Task 2019 (MSR19): The Team 6 Approach,Thiago Castro Ferreira; Emiel Krahmer,,,msrws2019.txt
+2,2019,paper,The Concordia NLG Surface Realizer at SRST 2019,Farhood Farahnak; Laya Rafiee; Leila Kosseim; Thomas Fevens,,,msrws2019.txt
+2,2019,paper,The OSU/Facebook Realizer for SRST 2019: Seq2Seq Inflection and Serialized Tree2Tree Linearization,Kartikeya Upasani; David King; Jinfeng Rao; Anusha Balakrishnan; Michael White,,,msrws2019.txt
+2,2019,paper,Improving Language Generation from Feature-Rich Tree-Structured Data with Relational Graph Convolutional Encoders,Xudong Hong; Ernie Chang; Vera Demberg,,,msrws2019.txt
+2,2019,paper,The DipInfoUniTo Realizer at SRST’19: Learning to Rank and Deep Morphology Prediction for Multilingual Surface Realization,Alessandro Mazzei; Valerio Basile,,,msrws2019.txt
+2,2019,paper,LORIA / Lorraine University at Multilingual Surface Realisation 2019,Anastasia Shimorina; Claire Gardent,,,msrws2019.txt
+2,2019,paper,Back-Translation as Strategy to Tackle the Lack of Corpus in Natural Language Generation from Semantic Representations,Marco Antonio Sobrevilla Cabezudo; Simon Mille; Thiago Pardo,,,msrws2019.txt
+2,2019,session,Talks and panels,,,,msrws2019.txt
+2,2019,invited,Invited talk,Claire Gardent,Talks and panels,,msrws2019.txt
+2,2019,invited,Invited talk,Maurice Benayoun,Talks and panels,,msrws2019.txt
+2,2019,session,Organizers,,,,msrws2019.txt
+2,2019,talk,Organizing committee,Simon Mille (organizer); Anja Belz (organizer); Bernd Bohnet (organizer); Yvette Graham (organizer); Leo Wanner (organizer),Organizers,,msrws2019.txt

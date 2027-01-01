@@ -1,0 +1,34 @@
+# IWPT 2005, held with EMNLP 2005
+# source: https://aclanthology.org/volumes/W05-15/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Efficient and Robust LFG Parsing: SxLFG | Pierre Boullier {Pierre Boullier Dblpcbxgjhg}; Benoît Sagot {Benoît Sagot Dblpggxbabg}
+Parsing Linear Context-Free Rewriting Systems | Håkan Burden {Håkan Burden Dblpacxbahhj}; Peter Ljunglöf {Peter Ljunglöf Dblpdgxgab}
+Switch Graphs for Parsing Type Logical Grammars | Bob Carpenter {Bob Carpenter Dblphaxefcg}; Glyn Morrill {Glyn Morrill Dblphixcbbi}
+Parsing with Soft and Hard Constraints on Dependency Length | Jason Eisner {Jason Eisner Dblpdhxdcgd}; Noah A. Smith {Noah A. Smith Dblpjaxfcae}
+Corrective Modeling for Non-Projective Dependency Parsing | Keith Hall {Keith Hall Dblpcexcbad}; Václav Novák {Václav Novák Dblpdixcbci}
+Better k-best Parsing | Liang Huang {Liang Huang Dblpadxfiehyb}; David Chiang {David Chiang Dblpijxcddyb}
+Machine Translation as Lexicalized Parsing with Hooks | Liang Huang {Liang Huang Dblpadxfiehyb}; Hao Zhang {Hao Zhang Dblpffxcchayba}; Daniel Gildea {Daniel Gildea Dblpfbxiee}
+Treebank transfer | Martin Jansche {Martin Jansche Dblpahxibg}
+Lexical and Structural Biases for Function Parsing | Gabriele Musillo {Gabriele Musillo Dblpecxeghf}; Paola Merlo {Paola Merlo Dblpjexcjah}
+Probabilistic Models for Disambiguation of an HPSG-Based Chart Generator | Hiroko Nakanishi {Hiroko Nakanishi Dblpcagxeicj}; Yusuke Miyao {Yusuke Miyao Dblpdexegh}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Efficacy of Beam Thresholding, Unification Filtering and Hybrid Parsing in Probabilistic HPSG Parsing | Takashi Ninomiya {Takashi Ninomiya Dblpghxcjfd}; Yoshimasa Tsuruoka {Yoshimasa Tsuruoka Dblpbixdhih}; Yusuke Miyao {Yusuke Miyao Dblpdexegh}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Head-Driven PCFGs with Latent-Head Statistics | Detlef Prescher {Detlef Prescher Dblpacxejjg}
+A Classifier-Based Parser with Linear Run-Time Complexity | Kenji Sagae {Kenji Sagae Dblpbixbeb}; Alon Lavie {Alon Lavie Dblpgexcdgj}
+Chunk Parsing Revisited | Yoshimasa Tsuruoka {Yoshimasa Tsuruoka Dblpbixdhih}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Constituent Parsing by Classification | Joseph Turian {Joseph Turian Dblphbxgdf}; I. Dan Melamed {I. Dan Melamed Dblpbgxdf}
+Strictly Lexical Dependency Parsing | Qin Iris Wang {Qin Iris Wang Dblpbgxbcdj}; Dale Schuurmans {Dale Schuurmans Dblpjgxggga}; Dekang Lin {Dekang Lin Dblpfgxiai}
+Efficient Extraction of Grammatical Relations | Rebecca Watson {Rebecca Watson Dblpfgxcfag}; John Carroll {John Carroll Dblpcxjohnacarroll}; Ted Briscoe {Ted Briscoe Dblpagxgccc}
+Improving Parsing Accuracy by Combining Diverse Dependency Parsers | Daniel Zeman {Daniel Zeman Dblpzxdanielzeman}; Zdeněk Žabokrtský {Zdeněk Žabokrtský Dblpifxcgih}
+Exploring Features for Identifying Edited Regions in Disfluent Sentences | Qi Zhang {Qi Zhang Dblpfcxdcd}; Fuliang Weng {Fuliang Weng Dblpeaxbfgj}
+Statistical Shallow Semantic Parsing despite Little Training Data | Rahul Bhagat {Rahul Bhagat Dblphhxbeba}; Anton Leuski {Anton Leuski Dblpjgxeccf}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+The Quick Check Pre-unification Filter for Typed Grammars: Extensions | Liviu Ciortuz {Liviu Ciortuz Dblpcxliviuciortuz}
+From metagrammars to factorized TAG/TIG parsers | Éric Villemonte de la Clergerie {Éric Villemonte de la Clergerie Dblpfexfdhd}
+Parsing Generalized ID/LP Grammars | Michael W. Daniels {Michael W. Daniels Dblpbbfxfaie}
+TFLEX: Speeding Up Deep Parsing with Strategic Pruning | Myroslava O. Dzikovska {Myroslava Dzikovska Dblpgdxdia}; Carolyn P. Rose {Carolyn P. Rose Dblprxcarolynpensteinrose}
+Generic Parsing for Multi-Domain Semantic Interpretation | Myroslava Dzikovska {Myroslava Dzikovska Dblpgdxdia}; Mary Swift {Mary Swift Dblpddxbefc}; James Allen {James Allen Dblpaxjfallen}; William de Beaumont {William de Beaumont Dblpbixicbi}
+Online Statistics for a Unification-Based Dialogue Parser | Micha Elsner {Micha Elsner Dblpfcxedba}; Mary Swift {Mary Swift Dblpddxbefc}; James Allen {James Allen Dblpaxjfallen}; Daniel Gildea {Daniel Gildea Dblpfbxiee}
+SUPPLE: A Practical Parser for Natural Language Engineering Applications | Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}; Mark Hepple {Mark Hepple Dblpadxbede}; Horacio Saggion {Horacio Saggion Dblpdgxcgii}; Mark A. Greenwood {Mark A. Greenwood Dblpefxfcbe}; Kevin Humphreys {Kevin Humphreys Dblpbexdg}
+k-NN for Local Probability Estimation in Generative Parsing Models | Deirdre Hogan {Deirdre Hogan Dblphhxgaig}
+Robust Extraction of Subcategorization Data from Spoken Language | Jianguo Li {Jianguo Li Dblphaxgcdh}; Chris Brew {Chris Brew Dblpidxgghd}; Eric Fosler-Lussier {Eric Fosler-Lussier Dblpiaxgdcg}
+@session Organizers |
+@talk Organizing committee | Harry Bunt {Harry Bunt Dblphfxgcfb} [organizer]; Robert Malouf {Robert Malouf Dblpeaxccjc} [organizer]

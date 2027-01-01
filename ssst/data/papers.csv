@@ -44,3 +44,24 @@ edition,year,kind,title,people,session,track,programme
 3,2012,paper,Zero Pronoun Resolution can Improve the Quality of J-E Translation,Hirotoshi Taira; Katsuhito Sudoh; Masaaki Nagata,,,ssst2012.txt
 3,2012,session,Organizers,,,,ssst2012.txt
 3,2012,talk,Organizing committee,Marine Carpuat (organizer); Lucia Specia (organizer); Dekai Wu (organizer),Organizers,,ssst2012.txt
+4,2014,paper,Vector Space Models for Phrase-based Machine Translation,Tamer Alkhouli; Andreas Guta; Hermann Ney,,,ssst2014.txt
+4,2014,paper,Bilingual Markov Reordering Labels for Hierarchical SMT,Gideon Maillette de Buy Wenniger; Khalil Sima’an,,,ssst2014.txt
+4,2014,paper,Better Semantic Frame Based MT Evaluation via Inversion Transduction Grammars,Dekai Wu; Chi-kiu Lo; Meriem Beloucif; Markus Saers,,,ssst2014.txt
+4,2014,paper,Rule-based Syntactic Preprocessing for Syntax-based Machine Translation,Yuto Hatakoshi; Graham Neubig; Sakriani Sakti; Tomoki Toda; Satoshi Nakamura,,,ssst2014.txt
+4,2014,paper,Applying HMEANT to English-Russian Translations,Alexander Chuchunkov; Alexander Tarelkin; Irina Galinskaya,,,ssst2014.txt
+4,2014,paper,Reducing the Impact of Data Sparsity in Statistical Machine Translation,Karan Singla; Kunal Sachdeva; Srinivas Bangalore; Dipti Misra Sharma; Diksha Yadav,,,ssst2014.txt
+4,2014,paper,Expanding the Language model in a low-resource hybrid MT system,George Tambouratzis; Sokratis Sofianopoulos; Marina Vassiliou,,,ssst2014.txt
+4,2014,paper,Syntax and Semantics in Quality Estimation of Machine Translation,Rasoul Kaljahi; Jennifer Foster; Johann Roturier,,,ssst2014.txt
+4,2014,paper,Overcoming the Curse of Sentence Length for Neural Machine Translation using Automatic Segmentation,Jean Pouget-Abadie; Dzmitry Bahdanau; Bart van Merriënboer; Kyunghyun Cho; Yoshua Bengio,,,ssst2014.txt
+4,2014,paper,Ternary Segmentation for Improving Search in Top-down Induction of Segmental ITGs,Markus Saers; Dekai Wu,,,ssst2014.txt
+4,2014,paper,A CYK+ Variant for SCFG Decoding Without a Dot Chart,Rico Sennrich,,,ssst2014.txt
+4,2014,paper,On the Properties of Neural Machine Translation: Encoder–Decoder Approaches,Kyunghyun Cho; Bart van Merriënboer; Dzmitry Bahdanau; Yoshua Bengio,,,ssst2014.txt
+4,2014,paper,Transduction Recursive Auto-Associative Memory: Learning Bilingual Compositional Distributed Vector Representations of Inversion Transduction Grammars,Karteek Addanki; Dekai Wu,,,ssst2014.txt
+4,2014,paper,Transformation and Decomposition for Efficiently Implementing and Improving Dependency-to-String Model In Moses,Liangyou Li; Jun Xie; Andy Way; Qun Liu,,,ssst2014.txt
+4,2014,paper,Word’s Vector Representations meet Machine Translation,Eva Martínez Garcia; Jörg Tiedemann; Cristina España-Bonet; Lluís Màrquez,,,ssst2014.txt
+4,2014,paper,Context Sense Clustering for Translation,João Casteleiro; Gabriel Lopes; Joaquim Silva,,,ssst2014.txt
+4,2014,paper,Evaluating Word Order Recursively over Permutation-Forests,Miloš Stanojević; Khalil Sima’an,,,ssst2014.txt
+4,2014,paper,Preference Grammars and Soft Syntactic Constraints for GHKM Syntax-based Statistical Machine Translation,Matthias Huck; Hieu Hoang; Philipp Koehn,,,ssst2014.txt
+4,2014,paper,How Synchronous are Adjuncts in Translation Data?,Sophie Arnoult; Khalil Sima’an,,,ssst2014.txt
+4,2014,session,Organizers,,,,ssst2014.txt
+4,2014,talk,Organizing committee,Dekai Wu (organizer); Marine Carpuat (organizer); Xavier Carreras (organizer); Eva Maria Vecchi (organizer),Organizers,,ssst2014.txt

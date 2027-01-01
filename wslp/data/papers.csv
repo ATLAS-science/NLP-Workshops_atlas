@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Second Workshop on Sign Language Processing (WSLP-2026),Sanjeet Singh; Abhinav Joshi; Pokala Dattatreya; Keren Artiaga; Khushi Jaydeep Pujara; Tomáš Železný; Ivan Gruber; Jakub Honzík; Sabyasachi Kamila; Facundo Manuel Quiroga; Marek Hrúz; Mohammed Hasanuzzaman; Ashutosh Modi,,,wslp2026.txt
+1,2026,paper,Findings of the Shared Tasks at the Second Workshop on Sign Language Processing (WSLP 2026),Sanjeet Singh; Abhinav Joshi; Pokala Dattatreya; Keren Artiaga; Khushi Jaydeep Pujara; Tomáš Železný; Ivan Gruber; Jakub Honzík; Sabyasachi Kamila; Facundo Manuel Quiroga; Marek Hrúz; Mohammed Hasanuzzaman; Ashutosh Modi,,,wslp2026.txt
+1,2026,paper,ISLiM: A Compact End-to-End Sign Language Translation Framework,Shoaib Ahmed; Dipti Mishra,,,wslp2026.txt
+1,2026,paper,Whitening and Fine-Tuning Are Substitutes: One-Shot Indian Sign Language Recognition,Galiveeti Poornima; Sandeep Mathias,,,wslp2026.txt
+1,2026,paper,What Actually Transfers? Diagnosing Output-Projection Initialization in Low-Resource Sign Language Translation,Kai-Yang Peng; Chunki Lim; Shu-Kai Hsieh,,,wslp2026.txt
+1,2026,paper,LSC-CARE: An annotated dataset for medical Catalan Sign Language,Carlos Escolano; Joan Gomà Cortés; Gemma Barberà; Gerard Sant; Maite Melero,,,wslp2026.txt
+1,2026,paper,Metric-Learning Retrieval for Cross-Signer Isolated Sign Language Recognition,Md. Asif Ali; Md. Mosharaf Hossain Apurbo; Kazi Reyazul Hasan,,,wslp2026.txt
+1,2026,paper,Multiple-Instance Contrastive Alignment for Pose-Based Sign Spotting,Md. Mosharaf Hossain Apurbo; Md. Asif Ali; Kazi Reyazul Hasan,,,wslp2026.txt
+1,2026,paper,Isolated Sign Language Recognition for Icelandic Sign Language: Experiments in a Low-resource Setting,Finnur Ágúst Ingimundarson; Guðný Björk Þorvaldsdóttir; Mathias Müller; Sarah Ebling,,,wslp2026.txt
+1,2026,paper,Using Sign Phonology to Improve Few-Shot Cross-Lingual Transfer Learning for Sign Language Recognition,Matteo Lanza,,,wslp2026.txt
+1,2026,paper,Recognizing Uruguayan Sign Language Glosses in Continuous Discourse: A Curated Dataset and First Baselines,Manu Bervejillo Rosá; Facundo Techera; Emilio Valle Lisboa; Ariel E. Stassi; Luis Chiruzzo,,,wslp2026.txt
+1,2026,paper,Coverage Is Not Enough: A Controlled Study of Annotation Selection for Low-Resource Sign Language,Gyanendra Shrestha; Liting Zhang,,,wslp2026.txt
+1,2026,paper,Shared-Encoder Contrastive Grounding for Pose-Based Indian Sign Language Translation,Gyanendra Shrestha; Liting Zhang,,,wslp2026.txt
+1,2026,paper,CARE: A Coverage-Aware Retrieval Ensemble for Isolated Sign Language Recognition,Nguyen Tu Nam; Hiroki Takahashi,,,wslp2026.txt
+1,2026,paper,Bukva: Russian Sign Language Alphabet,Petr Surovtsev; Alexander Nagaev; Karina Kvanchiani; Elizaveta Petrova; Alexander Kapitanov,,,wslp2026.txt
+1,2026,paper,Cross-Lingual Transfer of Self-Supervised Representations for Sign Language Translation: A Case Study for Turkish Sign Language,Özge Can Özel; Saliha Nur Şahin; Murat Saraclar,,,wslp2026.txt
+1,2026,paper,SpaMo-BdSL: Gloss-Free Bangla Sign Language Translation Using Spatial Configurations and Motion Dynamics with LLMs,Kowshik Saha; Adibah Mahmud; M Saifur Rahman,,,wslp2026.txt
+1,2026,paper,Zero-Shot Cross-Lingual Recognition of Sign Language Handshapes,Marcel Granero Moya; Carolina Del Corral Farrarós; Gloria Haro; Coloma Ballester; Ricardo Marques,,,wslp2026.txt
+1,2026,paper,HandReader: Advanced Techniques for Efficient Fingerspelling Recognition,Pavel Korotaev; Petr Surovtsev; Alexander Kapitanov; Karina Kvanchiani; Alexander Nagaev,,,wslp2026.txt
+1,2026,paper,Znaki: A Russian Fingerspelling Recognition Dataset,Petr Surovtsev; Pavel Korotaev; Alexander Nagaev; Alexander Kapitanov,,,wslp2026.txt
+1,2026,paper,TransAlign-SLT: Complementary Temporal and Semantic Supervision for Gloss-Free Sign Language Translation,Pallapu Mohan Krishna; Uppala Sanjay Kumar; M.K. Bhuyan; Debanga Raj Neog,,,wslp2026.txt
+1,2026,paper,Articulator-Level Cross-Lingual Transfer in Sign Language Translation,Ali Elaswad; Omar Mokhtar Gaber Saqr,,,wslp2026.txt
+1,2026,paper,SignaFusion@WSLP 2026: Gated Vision–Language Adjudication and Multi-Expert Fusion for Isolated Sign Language Recognition,Bolisetty Samanvitha; Ojas Srivastava; Pruthwik Mishra; Praveen Kumar Chandaliya,,,wslp2026.txt
+1,2026,paper,Testing Video MLLM Sensitivity to Hand-Localized Visual Detail in Chinese Sign Recognition: A Matched Visual Intervention Study,Bowen Ye; Dengfeng Yao; Siyuan Jing; Peng Jin; Hongzhe Liu; Cheng Xu,,,wslp2026.txt
+1,2026,session,Organizers,,,,wslp2026.txt
+1,2026,talk,Organizing committee,Sanjeet Singh (organizer); Abhinav Joshi (organizer); Pokala Dattatreya (organizer); Keren Artiaga (organizer); Khushi Jaydeep Pujara (organizer); Tomáš Železný (organizer); Ivan Gruber (organizer); Jakub Honzík (organizer); Sabyasachi Kamila (organizer); Facundo Manuel Quiroga (organizer); Marek Hrúz (organizer); Mohammed Hasanuzzaman (organizer); Ashutosh Modi (organizer),Organizers,,wslp2026.txt

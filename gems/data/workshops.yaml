@@ -11,3 +11,4 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2010, dates: "July 11-16, 2010", place: "Uppsala, Sweden", web: "https://aclanthology.org/volumes/W10-28/", program: "gems2010.txt", checked: true, host: acl}
+- {n: 2, year: 2011, dates: "July 27-31, 2011", place: "Edinburgh, UK", web: "https://aclanthology.org/volumes/W11-25/", program: "gems2011.txt", checked: true, host: emnlp}

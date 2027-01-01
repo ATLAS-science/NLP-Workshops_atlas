@@ -1,0 +1,73 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,A Brief Survey and Comparative Study of Recent Development of Pronoun Coreference Resolution in English,Hongming Zhang; Xinran Zhao; Yangqiu Song,,,cracws2021.txt
+1,2021,paper,Coreference Resolution for the Biomedical Domain: A Survey,Pengcheng Lu; Massimo Poesio,,,cracws2021.txt
+1,2021,paper,FantasyCoref: Coreference Resolution on Fantasy Literature Through Omniscient Writer’s Point of View,Sooyoun Han; Sumin Seo; Minji Kang; Jongin Kim; Nayoung Choi; Min Song; Jinho D. Choi,,,cracws2021.txt
+1,2021,paper,DramaCoref: A Hybrid Coreference Resolution System for German Theater Plays,Janis Pagel; Nils Reiter,,,cracws2021.txt
+1,2021,paper,A Hybrid Rule-Based and Neural Coreference Resolution System with an Evaluation on Dutch Literature,Andreas van Cranenburgh; Esther Ploeger; Frank van den Berg; Remi Thüss,,,cracws2021.txt
+1,2021,paper,Lazy Low-Resource Coreference Resolution: a Study on Leveraging Black-Box Translation Tools,Semere Kiros Bitew; Johannes Deleu; Chris Develder; Thomas Demeester,,,cracws2021.txt
+1,2021,paper,Resources and Evaluations for Danish Entity Resolution,Maria Barrett; Hieu Lam; Martin Wu; Ophélie Lacroix; Barbara Plank; Anders Søgaard,,,cracws2021.txt
+1,2021,paper,CoreLM: Coreference-aware Language Model Fine-Tuning,Nikolaos Stylianou; Ioannis Vlahavas,,,cracws2021.txt
+1,2021,paper,Data Augmentation Methods for Anaphoric Zero Pronouns,Abdulrahman Aloraini; Massimo Poesio,,,cracws2021.txt
+1,2021,paper,Exploring Pre-Trained Transformers and Bilingual Transfer Learning for Arabic Coreference Resolution,Bonan Min,,,cracws2021.txt
+1,2021,paper,Event and Entity Coreference using Trees to Encode Uncertainty in Joint Decisions,Nishant Yadav; Nicholas Monath; Rico Angell; Andrew McCallum,,,cracws2021.txt
+1,2021,paper,On Generalization in Coreference Resolution,Shubham Toshniwal; Patrick Xia; Sam Wiseman; Karen Livescu; Kevin Gimpel,,,cracws2021.txt
+1,2021,paper,Improving Span Representation for Domain-adapted Coreference Resolution,Nupoor Gandhi; Anjalie Field; Yulia Tsvetkov,,,cracws2021.txt
+1,2021,paper,Coreference by Appearance: Visually Grounded Event Coreference Resolution,Liming Wang; Shengyu Feng; Xudong Lin; Manling Li; Heng Ji; Shih-Fu Chang,,,cracws2021.txt
+1,2021,paper,Anatomy of OntoGUM—Adapting GUM to the OntoNotes Scheme to Evaluate Robustness of SOTA Coreference Algorithms,Yilun Zhu; Sameer Pradhan; Amir Zeldes,,,cracws2021.txt
+1,2021,paper,Understanding Mention Detector-Linker Interaction in Neural Coreference Resolution,Zhaofeng Wu; Matt Gardner,,,cracws2021.txt
+1,2021,session,Talks and panels,,,,cracws2021.txt
+1,2021,invited,Invited talk,Ido Dagan,Talks and panels,,cracws2021.txt
+1,2021,session,Organizers,,,,cracws2021.txt
+1,2021,talk,Organizing committee,Maciej Ogrodniczuk (organizer); Sameer Pradhan (organizer); Massimo Poesio (organizer); Yulia Grishina (organizer); Vincent Ng (organizer),Organizers,,cracws2021.txt
+2,2023,paper,Filling in the Gaps: Efficient Event Coreference Resolution using Graph Autoencoder Networks,Loic De Langhe; Orphee De Clercq; Veronique Hoste,,,cracws2023.txt
+2,2023,paper,CAW-coref: Conjunction-Aware Word-level Coreference Resolution,Karel D’Oosterlinck; Semere Kiros Bitew; Brandon Papineau; Christopher Potts; Thomas Demeester; Chris Develder,,,cracws2023.txt
+2,2023,paper,Towards Transparency in Coreference Resolution: A Quantum-Inspired Approach,Hadi Wazni; Mehrnoosh Sadrzadeh,,,cracws2023.txt
+2,2023,paper,Scalar Anaphora: Annotating Degrees of Coreference in Text,Bingyang Ye; Jingxuan Tu; Kyeongmin Rim; James Pustejovsky,,,cracws2023.txt
+2,2023,paper,Better Handling Coreference Resolution in Aspect Level Sentiment Classification by Fine-Tuning Language Models,Dhruv Mullick; Bilal Ghanem; Alona Fyshe,,,cracws2023.txt
+2,2023,paper,The pragmatics of characters’ mental perspectives in pronominal reference resolution,Tiana Simovic; Craig Chambers,,,cracws2023.txt
+2,2023,paper,MARRS: Multimodal Reference Resolution System,Halim Cagri Ates; Shruti Bhargava; Site Li; Jiarui Lu; Siddhardha Maddula; Joel Ruben Antony Moniz; Anil Kumar Nalamalapu; Roman Hoang Nguyen; Melis Ozyildirim; Alkesh Patel; Dhivya Piraviperumal; Vincent Renkens; Ankit Samal; Thy Tran; Bo-Hsiang Tseng; Hong Yu; Yuan Zhang; Shirley Zou,,,cracws2023.txt
+2,2023,paper,Towards Harmful Erotic Content Detection through Coreference-Driven Contextual Analysis,Inez Okulska; Emilia Wisnios,,,cracws2023.txt
+2,2023,paper,"Integrated Annotation of Event Structure, Object States, and Entity Coreference",Kyeongmin Rim; James Pustejovsky,,,cracws2023.txt
+2,2023,paper,Findings of the Second Shared Task on Multilingual Coreference Resolution,Zdeněk Žabokrtský; Miloslav Konopik; Anna Nedoluzhko; Michal Novák; Maciej Ogrodniczuk; Martin Popel; Ondrej Prazak; Jakub Sido; Daniel Zeman,,,cracws2023.txt
+2,2023,paper,Multilingual coreference resolution: Adapt and Generate,Natalia Skachkova; Tatiana Anikina; Anna Mokhova,,,cracws2023.txt
+2,2023,paper,Neural End-to-End Coreference Resolution using Morphological Information,Tuğba Pamay Arslan; Kutay Acar; Gülşen Eryiğit,,,cracws2023.txt
+2,2023,paper,ÚFAL CorPipe at CRAC 2023: Larger Context Improves Multilingual Coreference Resolution,Milan Straka,,,cracws2023.txt
+2,2023,paper,McGill at CRAC 2023: Multilingual Generalization of Entity-Ranking Coreference Resolution Models,Ian Porada; Jackie Chi Kit Cheung,,,cracws2023.txt
+2,2023,session,Talks and panels,,,,cracws2023.txt
+2,2023,invited,Multilingual Coreference Resolution with Innovative seq2seq Models,Bernd Bohnet,Talks and panels,,cracws2023.txt
+2,2023,session,Organizers,,,,cracws2023.txt
+2,2023,talk,Organizing committee,Maciej Ogrodniczuk (organizer); Vincent Ng (organizer); Sameer Pradhan (organizer); Massimo Poesio (organizer); Zdeněk Žabokrtský (organizer),Organizers,,cracws2023.txt
+3,2024,paper,Major Entity Identification: A Generalizable Alternative to Coreference Resolution,Kawshik Manikantan; Shubham Toshniwal; Makarand Tapaswi; Vineet Gandhi,,,cracws2024.txt
+3,2024,paper,Enriching Conceptual Knowledge in Language Models through Metaphorical Reference Explanation,Zixuan Zhang; Heng Ji,,,cracws2024.txt
+3,2024,paper,Polish Coreference Corpus as an LLM Testbed: Evaluating Coreference Resolution within Instruction-Following Language Models by Instruction–Answer Alignment,Karol Saputa; Angelika Peljak-Łapińska; Maciej Ogrodniczuk,,,cracws2024.txt
+3,2024,paper,"MSCAW-coref: Multilingual, Singleton and Conjunction-Aware Word-Level Coreference Resolution",Houjun Liu; John Bauer; Karel D’Oosterlinck; Christopher Potts; Christopher D. Manning,,,cracws2024.txt
+3,2024,paper,Unifying the Scope of Bridging Anaphora Types in English: Bridging Annotations in ARRAU and GUM,Lauren Levine; Amir Zeldes,,,cracws2024.txt
+3,2024,paper,"WinoPron: Revisiting English Winogender Schemas for Consistency, Coverage, and Grammatical Case",Vagrant Gautam; Julius Steuer; Eileen Bingert; Ray Johns; Anne Lauscher; Dietrich Klakow,,,cracws2024.txt
+3,2024,paper,DeepHCoref: A Deep Neural Coreference Resolution for Hindi Text,Kusum Lata; Pardeep Singh; Kamlesh Dutta; Abhishek Kanwar,,,cracws2024.txt
+3,2024,paper,Findings of the Third Shared Task on Multilingual Coreference Resolution,Michal Novák; Barbora Dohnalová; Miloslav Konopik; Anna Nedoluzhko; Martin Popel; Ondrej Prazak; Jakub Sido; Milan Straka; Zdeněk Žabokrtský; Daniel Zeman,,,cracws2024.txt
+3,2024,paper,CorPipe at CRAC 2024: Predicting Zero Mentions from Raw Text,Milan Straka,,,cracws2024.txt
+3,2024,paper,End-to-end Multilingual Coreference Resolution with Headword Mention Representation,Ondrej Prazak; Miloslav Konopik,,,cracws2024.txt
+3,2024,paper,Multilingual coreference resolution as text generation,Natalia Skachkova,,,cracws2024.txt
+3,2024,session,Talks and panels,,,,cracws2024.txt
+3,2024,invited,Reference at the Heart of Natural Language Processing,Jackie Chi Kit Cheung,Talks and panels,,cracws2024.txt
+3,2024,session,Organizers,,,,cracws2024.txt
+3,2024,talk,Organizing committee,Maciej Ogrodniczuk (organizer); Anna Nedoluzhko (organizer); Massimo Poesio (organizer); Sameer Pradhan (organizer); Vincent Ng (organizer),Organizers,,cracws2024.txt
+4,2025,paper,Referential ambiguity and clarification requests: comparing human and LLM behaviour,Chris Madge; Matthew Purver; Massimo Poesio,,,cracws2025.txt
+4,2025,paper,Coreference in simplified German: Linguistic features and challenges of automatic annotation,Sarah Jablotschkin; Ekaterina Lapshinova-Koltunski; Heike Zinsmeister,,,cracws2025.txt
+4,2025,paper,Revisiting the Givenness Hierarchy. A Corpus-Based Evaluation,Christian Chiarcos,,,cracws2025.txt
+4,2025,paper,Mention detection with LLMs in pair-programming dialogue,Cecilia Domingo; Paul Piwek; Michel Wermelinger; Svetlana Stoyanchev,,,cracws2025.txt
+4,2025,paper,The Elephant in the Coreference Room: Resolving Coreference in Full-Length French Fiction Works,Antoine Bourgois; Thierry Poibeau,,,cracws2025.txt
+4,2025,paper,Towards Adding Arabic to CorefUD,Dima Taji; Daniel Zeman,,,cracws2025.txt
+4,2025,paper,Exploring Coreference Resolution in Glosses of German Sign Language,Yuzheng Bao; Haixia Chai,,,cracws2025.txt
+4,2025,paper,Impact of ASR Transcriptions on French Spoken Coreference Resolution,Kirill Milintsevich,,,cracws2025.txt
+4,2025,paper,Findings of the Fourth Shared Task on Multilingual Coreference Resolution: Can LLMs Dethrone Traditional Approaches?,Michal Novák; Miloslav Konopik; Anna Nedoluzhko; Martin Popel; Ondrej Prazak; Jakub Sido; Milan Straka; Zdeněk Žabokrtský; Daniel Zeman,,,cracws2025.txt
+4,2025,paper,GLaRef@CRAC2025: Should we transform coreference resolution into a text generation task?,Olga Seminck; Antoine Bourgois; Yoann Dupont; Mathieu Dehouck; Marine Delaborde,,,cracws2025.txt
+4,2025,paper,CorPipe at CRAC 2025: Evaluating Multilingual Encoders for Multilingual Coreference Resolution,Milan Straka,,,cracws2025.txt
+4,2025,paper,Fine-Tuned Llama for Multilingual Text-to-Text Coreference Resolution,Jakub Hejman; Ondrej Prazak; Miloslav Konopik,,,cracws2025.txt
+4,2025,paper,Few-Shot Coreference Resolution with Semantic Difficulty Metrics and In-Context Learning,Nguyen Xuan Phuc; Dang Van Thin,,,cracws2025.txt
+4,2025,paper,Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models,Moiz Sajid; Seemab Latif; Zuhair Zafar; Muhammad Moazam Fraz,,,cracws2025.txt
+4,2025,session,Talks and panels,,,,cracws2025.txt
+4,2025,invited,From Speech to Sense: The Art of Listening in Artificial Intelligence,Nancy F. Chen,Talks and panels,,cracws2025.txt
+4,2025,invited,Climbing the Right Hill: On Benchmarking Progress in Long-Form Text Processing,Tanya Goyal,Talks and panels,,cracws2025.txt
+4,2025,session,Organizers,,,,cracws2025.txt
+4,2025,talk,Organizing committee,Maciej Ogrodniczuk (organizer); Michal Novák (organizer); Massimo Poesio (organizer); Sameer Pradhan (organizer); Vincent Ng (organizer),Organizers,,cracws2025.txt

@@ -1,31 +1,411 @@
 edition,year,kind,title,people,session,track,programme
-1,2019,paper,Transcoding Compositionally: Using Attention to Find More Generalizable Solutions,Kris Korrel; Dieuwke Hupkes; Verna Dankers; Elia Bruni,,,blackboxnlp2019.txt
-1,2019,paper,Sentiment Analysis Is Not Solved! Assessing and Probing Sentiment Classification,Jeremy Barnes; Lilja Øvrelid; Erik Velldal,,,blackboxnlp2019.txt
-1,2019,paper,Second-order Co-occurrence Sensitivity of Skip-Gram with Negative Sampling,Dominik Schlechtweg; Cennet Oguz; Sabine Schulte im Walde,,,blackboxnlp2019.txt
-1,2019,paper,Can Neural Networks Understand Monotonicity Reasoning?,Hitomi Yanaka; Koji Mineshima; Daisuke Bekki; Kentaro Inui; Satoshi Sekine; Lasha Abzianidze; Johan Bos,,,blackboxnlp2019.txt
-1,2019,paper,Multi-Granular Text Encoding for Self-Explaining Categorization,Zhiguo Wang; Yue Zhang; Mo Yu; Wei Zhang; Lin Pan; Linfeng Song; Kun Xu; Yousef El-Kurdi,,,blackboxnlp2019.txt
-1,2019,paper,The Meaning of “Most” for Visual Question Answering Models,Alexander Kuhnle; Ann Copestake,,,blackboxnlp2019.txt
-1,2019,paper,Do Human Rationales Improve Machine Explanations?,Julia Strout; Ye Zhang; Raymond Mooney,,,blackboxnlp2019.txt
-1,2019,paper,Analyzing the Structure of Attention in a Transformer Language Model,Jesse Vig; Yonatan Belinkov,,,blackboxnlp2019.txt
-1,2019,paper,Detecting Political Bias in News Articles Using Headline Attention,Rama Rohit Reddy Gangula; Suma Reddy Duggenpudi; Radhika Mamidi,,,blackboxnlp2019.txt
-1,2019,paper,Testing the Generalization Power of Neural Network Models across NLI Benchmarks,Aarne Talman; Stergios Chatzikyriakidis,,,blackboxnlp2019.txt
-1,2019,paper,Character Eyes: Seeing Language through Character-Level Taggers,Yuval Pinter; Marc Marone; Jacob Eisenstein,,,blackboxnlp2019.txt
-1,2019,paper,Faithful Multimodal Explanation for Visual Question Answering,Jialin Wu; Raymond Mooney,,,blackboxnlp2019.txt
-1,2019,paper,Evaluating Recurrent Neural Network Explanations,Leila Arras; Ahmed Osman; Klaus-Robert Müller; Wojciech Samek,,,blackboxnlp2019.txt
-1,2019,paper,On the Realization of Compositionality in Neural Networks,Joris Baan; Jana Leible; Mitja Nikolaus; David Rau; Dennis Ulmer; Tim Baumgärtner; Dieuwke Hupkes; Elia Bruni,,,blackboxnlp2019.txt
-1,2019,paper,Learning the Dyck Language with Attention-based Seq2Seq Models,Xiang Yu; Ngoc Thang Vu; Jonas Kuhn,,,blackboxnlp2019.txt
-1,2019,paper,Modeling Paths for Explainable Knowledge Base Completion,Josua Stadelmaier; Sebastian Padó,,,blackboxnlp2019.txt
-1,2019,paper,Probing Word and Sentence Embeddings for Long-distance Dependencies Effects in French and English,Paola Merlo,,,blackboxnlp2019.txt
-1,2019,paper,Derivational Morphological Relations in Word Embeddings,Tomáš Musil; Jonáš Vidra; David Mareček,,,blackboxnlp2019.txt
-1,2019,paper,Hierarchical Representation in Neural Language Models: Suppression and Recovery of Expectations,Ethan Wilcox; Roger Levy; Richard Futrell,,,blackboxnlp2019.txt
-1,2019,paper,Blackbox Meets Blackbox: Representational Similarity & Stability Analysis of Neural Language Models and Brains,Samira Abnar; Lisa Beinborn; Rochelle Choenni; Willem Zuidema,,,blackboxnlp2019.txt
-1,2019,paper,An LSTM Adaptation Study of (Un)grammaticality,Shammur Absar Chowdhury; Roberto Zamparelli,,,blackboxnlp2019.txt
-1,2019,paper,An Analysis of Source-Side Grammatical Errors in NMT,Antonios Anastasopoulos,,,blackboxnlp2019.txt
-1,2019,paper,Finding Hierarchical Structure in Neural Stacks Using Unsupervised Parsing,William Merrill; Lenny Khazan; Noah Amsel; Yiding Hao; Simon Mendelsohn; Robert Frank,,,blackboxnlp2019.txt
-1,2019,paper,Adversarial Attack on Sentiment Classification,Yi-Ting Tsai; Min-Chu Yang; Han-Yu Chen,,,blackboxnlp2019.txt
-1,2019,paper,Open Sesame: Getting inside BERT’s Linguistic Knowledge,Yongjie Lin; Yi Chern Tan; Robert Frank,,,blackboxnlp2019.txt
-1,2019,paper,GEval: Tool for Debugging NLP Datasets and Models,Filip Graliński; Anna Wróblewska; Tomasz Stanisławek; Kamil Grabowski; Tomasz Górecki,,,blackboxnlp2019.txt
-1,2019,paper,From Balustrades to Pierre Vinken: Looking for Syntax in Transformer Self-Attentions,David Mareček; Rudolf Rosa,,,blackboxnlp2019.txt
-1,2019,paper,What Does BERT Look at? An Analysis of BERT’s Attention,Kevin Clark; Urvashi Khandelwal; Omer Levy; Christopher D. Manning,,,blackboxnlp2019.txt
-1,2019,session,Organizers,,,,blackboxnlp2019.txt
-1,2019,talk,Organizing committee,Tal Linzen (organizer); Grzegorz Chrupała (organizer); Yonatan Belinkov (organizer); Dieuwke Hupkes (organizer),Organizers,,blackboxnlp2019.txt
+1,2018,paper,When does deep multi-task learning work for loosely related document classification tasks?,Emma Kerinec; Chloé Braud; Anders Søgaard,,,blackboxnlp2018.txt
+1,2018,paper,Analyzing Learned Representations of a Deep ASR Performance Prediction Model,Zied Elloumi; Laurent Besacier; Olivier Galibert; Benjamin Lecouteux,,,blackboxnlp2018.txt
+1,2018,paper,Explaining non-linear Classifier Decisions within Kernel-based Deep Architectures,Danilo Croce; Daniele Rossini; Roberto Basili,,,blackboxnlp2018.txt
+1,2018,paper,Nightmare at test time: How punctuation prevents parsers from generalizing,Anders Søgaard; Miryam de Lhoneux; Isabelle Augenstein,,,blackboxnlp2018.txt
+1,2018,paper,Evaluating Textual Representations through Image Generation,Graham Spinks; Marie-Francine Moens,,,blackboxnlp2018.txt
+1,2018,paper,On the Role of Text Preprocessing in Neural Network Architectures: An Evaluation Study on Text Categorization and Sentiment Analysis,Jose Camacho-Collados; Mohammad Taher Pilehvar,,,blackboxnlp2018.txt
+1,2018,paper,Jump to better conclusions: SCAN both left and right,Jasmijn Bastings; Marco Baroni; Jason Weston; Kyunghyun Cho; Douwe Kiela,,,blackboxnlp2018.txt
+1,2018,paper,Understanding Convolutional Neural Networks for Text Classification,Alon Jacovi; Oren Sar Shalom; Yoav Goldberg,,,blackboxnlp2018.txt
+1,2018,paper,Linguistic representations in multi-task neural networks for ellipsis resolution,Ola Rønning; Daniel Hardt; Anders Søgaard,,,blackboxnlp2018.txt
+1,2018,paper,Unsupervised Token-wise Alignment to Improve Interpretation of Encoder-Decoder Models,Shun Kiyono; Sho Takase; Jun Suzuki; Naoaki Okazaki; Kentaro Inui; Masaaki Nagata,,,blackboxnlp2018.txt
+1,2018,paper,Rule induction for global explanation of trained models,Madhumita Sushil; Simon Šuster; Walter Daelemans,,,blackboxnlp2018.txt
+1,2018,paper,Can LSTM Learn to Capture Agreement? The Case of Basque,Shauli Ravfogel; Yoav Goldberg; Francis Tyers,,,blackboxnlp2018.txt
+1,2018,paper,Rearranging the Familiar: Testing Compositional Generalization in Recurrent Networks,João Loula; Marco Baroni; Brenden Lake,,,blackboxnlp2018.txt
+1,2018,paper,Evaluating the Ability of LSTMs to Learn Context-Free Grammars,Luzi Sennhauser; Robert Berwick,,,blackboxnlp2018.txt
+1,2018,paper,Interpretable Neural Architectures for Attributing an Ad’s Performance to its Writing Style,Reid Pryzant; Sugato Basu; Kazoo Sone,,,blackboxnlp2018.txt
+1,2018,paper,Interpreting Neural Networks with Nearest Neighbors,Eric Wallace; Shi Feng; Jordan Boyd-Graber,,,blackboxnlp2018.txt
+1,2018,paper,‘Indicatements’ that character language models learn English morpho-syntactic units and regularities,Yova Kementchedjhieva; Adam Lopez,,,blackboxnlp2018.txt
+1,2018,paper,LISA: Explaining Recurrent Neural Network Judgments via Layer-wIse Semantic Accumulation and Example to Pattern Transformation,Pankaj Gupta; Hinrich Schütze,,,blackboxnlp2018.txt
+1,2018,paper,Analysing the potential of seq-to-seq models for incremental interpretation in task-oriented dialogue,Dieuwke Hupkes; Sanne Bouwmeester; Raquel Fernández,,,blackboxnlp2018.txt
+1,2018,paper,An Operation Sequence Model for Explainable Neural Machine Translation,Felix Stahlberg; Danielle Saunders; Bill Byrne,,,blackboxnlp2018.txt
+1,2018,paper,Introspection for convolutional automatic speech recognition,Andreas Krug; Sebastian Stober,,,blackboxnlp2018.txt
+1,2018,paper,Learning and Evaluating Sparse Interpretable Sentence Embeddings,Valentin Trifonov; Octavian-Eugen Ganea; Anna Potapenko; Thomas Hofmann,,,blackboxnlp2018.txt
+1,2018,paper,What do RNN Language Models Learn about Filler–Gap Dependencies?,Ethan Wilcox; Roger Levy; Takashi Morita; Richard Futrell,,,blackboxnlp2018.txt
+1,2018,paper,Do Language Models Understand Anything? On the Ability of LSTMs to Understand Negative Polarity Items,Jaap Jumelet; Dieuwke Hupkes,,,blackboxnlp2018.txt
+1,2018,paper,Closing Brackets with Recurrent Neural Networks,Natalia Skachkova; Thomas Trost; Dietrich Klakow,,,blackboxnlp2018.txt
+1,2018,paper,Under the Hood: Using Diagnostic Classifiers to Investigate and Improve how Language Models Track Agreement Information,Mario Giulianelli; Jack Harding; Florian Mohnert; Dieuwke Hupkes; Willem Zuidema,,,blackboxnlp2018.txt
+1,2018,paper,Iterative Recursive Attention Model for Interpretable Sequence Classification,Martin Tutek; Jan Šnajder,,,blackboxnlp2018.txt
+1,2018,paper,Interpreting Word-Level Hidden State Behaviour of Character-Level LSTM Language Models,Avery Hiebert; Cole Peterson; Alona Fyshe; Nishant Mehta,,,blackboxnlp2018.txt
+1,2018,paper,Importance of Self-Attention for Sentiment Analysis,Gaël Letarte; Frédérik Paradis; Philippe Giguère; François Laviolette,,,blackboxnlp2018.txt
+1,2018,paper,"Firearms and Tigers are Dangerous, Kitchen Knives and Zebras are Not: Testing whether Word Embeddings Can Tell",Pia Sommerauer; Antske Fokkens,,,blackboxnlp2018.txt
+1,2018,paper,An Analysis of Encoder Representations in Transformer-Based Machine Translation,Alessandro Raganato; Jörg Tiedemann,,,blackboxnlp2018.txt
+1,2018,paper,Evaluating Grammaticality in Seq2seq Models with a Broad Coverage HPSG Grammar: A Case Study on Machine Translation,Johnny Wei; Khiem Pham; Brendan O’Connor; Brian Dillon,,,blackboxnlp2018.txt
+1,2018,paper,Context-Free Transductions with Neural Stacks,Yiding Hao; William Merrill; Dana Angluin; Robert Frank; Noah Amsel; Andrew Benz; Simon Mendelsohn,,,blackboxnlp2018.txt
+1,2018,paper,Learning Explanations from Language Data,David Harbecke; Robert Schwarzenberg; Christoph Alt,,,blackboxnlp2018.txt
+1,2018,paper,How much should you ask? On the question structure in QA systems,Barbara Rychalska; Dominika Basaj; Anna Wróblewska; Przemyslaw Biecek,,,blackboxnlp2018.txt
+1,2018,paper,Does it care what you asked? Understanding Importance of Verbs in Deep Learning QA System,Barbara Rychalska; Dominika Basaj; Anna Wróblewska; Przemyslaw Biecek,,,blackboxnlp2018.txt
+1,2018,paper,Interpretable Textual Neuron Representations for NLP,Nina Poerner; Benjamin Roth; Hinrich Schütze,,,blackboxnlp2018.txt
+1,2018,paper,Language Models Learn POS First,Naomi Saphra; Adam Lopez,,,blackboxnlp2018.txt
+1,2018,paper,Predicting and interpreting embeddings for out of vocabulary words in downstream tasks,Nicolas Garneau; Jean-Samuel Leboeuf; Luc Lamontagne,,,blackboxnlp2018.txt
+1,2018,paper,Probing sentence embeddings for structure-dependent tense,Geoff Bacon; Terry Regier,,,blackboxnlp2018.txt
+1,2018,paper,Collecting Diverse Natural Language Inference Problems for Sentence Representation Evaluation,Adam Poliak; Aparajita Haldar; Rachel Rudinger; J. Edward Hu; Ellie Pavlick; Aaron Steven White; Benjamin Van Durme,,,blackboxnlp2018.txt
+1,2018,paper,Interpretable Word Embedding Contextualization,Kyoung-Rok Jang; Sung-Hyon Myaeng; Sang-Bum Kim,,,blackboxnlp2018.txt
+1,2018,paper,State Gradients for RNN Memory Analysis,Lyan Verwimp; Hugo Van hamme; Vincent Renkens; Patrick Wambacq,,,blackboxnlp2018.txt
+1,2018,paper,Extracting Syntactic Trees from Transformer Encoder Self-Attentions,David Mareček; Rudolf Rosa,,,blackboxnlp2018.txt
+1,2018,paper,"Portable, layer-wise task performance monitoring for NLP models",Tom Lippincott,,,blackboxnlp2018.txt
+1,2018,paper,GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding,Alex Wang; Amanpreet Singh; Julian Michael; Felix Hill; Omer Levy; Samuel R. Bowman,,,blackboxnlp2018.txt
+1,2018,paper,Explicitly modeling case improves neural dependency parsing,Clara Vania; Adam Lopez,,,blackboxnlp2018.txt
+1,2018,paper,Language Modeling Teaches You More than Translation Does: Lessons Learned Through Auxiliary Syntactic Task Analysis,Kelly Zhang; Samuel R. Bowman,,,blackboxnlp2018.txt
+1,2018,paper,Representation of Word Meaning in the Intermediate Projection Layer of a Neural Language Model,Steven Derby; Paul Miller; Brian Murphy; Barry Devereux,,,blackboxnlp2018.txt
+1,2018,paper,Interpretable Structure Induction via Sparse Attention,Ben Peters; Vlad Niculae; André F. T. Martins,,,blackboxnlp2018.txt
+1,2018,paper,Debugging Sequence-to-Sequence Models with Seq2Seq-Vis,Hendrik Strobelt; Sebastian Gehrmann; Michael Behrisch; Adam Perer; Hanspeter Pfister; Alexander Rush,,,blackboxnlp2018.txt
+1,2018,paper,Grammar Induction with Neural Language Models: An Unusual Replication,Phu Mon Htut; Kyunghyun Cho; Samuel R. Bowman,,,blackboxnlp2018.txt
+1,2018,paper,Does Syntactic Knowledge in Multilingual Language Models Transfer Across Languages?,Prajit Dhar; Arianna Bisazza,,,blackboxnlp2018.txt
+1,2018,paper,Exploiting Attention to Reveal Shortcomings in Memory Models,Kaylee Burns; Aida Nematzadeh; Erin Grant; Alison Gopnik; Tom Griffiths,,,blackboxnlp2018.txt
+1,2018,paper,End-to-end Image Captioning Exploits Distributional Similarity in Multimodal Space,Pranava Swaroop Madhyastha; Josiah Wang; Lucia Specia,,,blackboxnlp2018.txt
+1,2018,paper,Limitations in learning an interpreted language with recurrent models,Denis Paperno,,,blackboxnlp2018.txt
+1,2018,session,Talks and panels,,,,blackboxnlp2018.txt
+1,2018,invited,Trying to Understand Recurrent Neural Networks for Language Processing,Yoav Goldberg,Talks and panels,,blackboxnlp2018.txt
+1,2018,invited,Learning with Latent Linguistic Structure,Graham Neubig,Talks and panels,,blackboxnlp2018.txt
+1,2018,invited,Language representations in human brains and artificial neural networks,Leila Wehbe,Talks and panels,,blackboxnlp2018.txt
+1,2018,session,Organizers,,,,blackboxnlp2018.txt
+1,2018,talk,Organizing committee,Tal Linzen (organizer); Grzegorz Chrupała (organizer); Afra Alishahi (organizer),Organizers,,blackboxnlp2018.txt
+2,2019,paper,Transcoding Compositionally: Using Attention to Find More Generalizable Solutions,Kris Korrel; Dieuwke Hupkes; Verna Dankers; Elia Bruni,,,blackboxnlp2019.txt
+2,2019,paper,Sentiment Analysis Is Not Solved! Assessing and Probing Sentiment Classification,Jeremy Barnes; Lilja Øvrelid; Erik Velldal,,,blackboxnlp2019.txt
+2,2019,paper,Second-order Co-occurrence Sensitivity of Skip-Gram with Negative Sampling,Dominik Schlechtweg; Cennet Oguz; Sabine Schulte im Walde,,,blackboxnlp2019.txt
+2,2019,paper,Can Neural Networks Understand Monotonicity Reasoning?,Hitomi Yanaka; Koji Mineshima; Daisuke Bekki; Kentaro Inui; Satoshi Sekine; Lasha Abzianidze; Johan Bos,,,blackboxnlp2019.txt
+2,2019,paper,Multi-Granular Text Encoding for Self-Explaining Categorization,Zhiguo Wang; Yue Zhang; Mo Yu; Wei Zhang; Lin Pan; Linfeng Song; Kun Xu; Yousef El-Kurdi,,,blackboxnlp2019.txt
+2,2019,paper,The Meaning of “Most” for Visual Question Answering Models,Alexander Kuhnle; Ann Copestake,,,blackboxnlp2019.txt
+2,2019,paper,Do Human Rationales Improve Machine Explanations?,Julia Strout; Ye Zhang; Raymond Mooney,,,blackboxnlp2019.txt
+2,2019,paper,Analyzing the Structure of Attention in a Transformer Language Model,Jesse Vig; Yonatan Belinkov,,,blackboxnlp2019.txt
+2,2019,paper,Detecting Political Bias in News Articles Using Headline Attention,Rama Rohit Reddy Gangula; Suma Reddy Duggenpudi; Radhika Mamidi,,,blackboxnlp2019.txt
+2,2019,paper,Testing the Generalization Power of Neural Network Models across NLI Benchmarks,Aarne Talman; Stergios Chatzikyriakidis,,,blackboxnlp2019.txt
+2,2019,paper,Character Eyes: Seeing Language through Character-Level Taggers,Yuval Pinter; Marc Marone; Jacob Eisenstein,,,blackboxnlp2019.txt
+2,2019,paper,Faithful Multimodal Explanation for Visual Question Answering,Jialin Wu; Raymond Mooney,,,blackboxnlp2019.txt
+2,2019,paper,Evaluating Recurrent Neural Network Explanations,Leila Arras; Ahmed Osman; Klaus-Robert Müller; Wojciech Samek,,,blackboxnlp2019.txt
+2,2019,paper,On the Realization of Compositionality in Neural Networks,Joris Baan; Jana Leible; Mitja Nikolaus; David Rau; Dennis Ulmer; Tim Baumgärtner; Dieuwke Hupkes; Elia Bruni,,,blackboxnlp2019.txt
+2,2019,paper,Learning the Dyck Language with Attention-based Seq2Seq Models,Xiang Yu; Ngoc Thang Vu; Jonas Kuhn,,,blackboxnlp2019.txt
+2,2019,paper,Modeling Paths for Explainable Knowledge Base Completion,Josua Stadelmaier; Sebastian Padó,,,blackboxnlp2019.txt
+2,2019,paper,Probing Word and Sentence Embeddings for Long-distance Dependencies Effects in French and English,Paola Merlo,,,blackboxnlp2019.txt
+2,2019,paper,Derivational Morphological Relations in Word Embeddings,Tomáš Musil; Jonáš Vidra; David Mareček,,,blackboxnlp2019.txt
+2,2019,paper,Hierarchical Representation in Neural Language Models: Suppression and Recovery of Expectations,Ethan Wilcox; Roger Levy; Richard Futrell,,,blackboxnlp2019.txt
+2,2019,paper,Blackbox Meets Blackbox: Representational Similarity & Stability Analysis of Neural Language Models and Brains,Samira Abnar; Lisa Beinborn; Rochelle Choenni; Willem Zuidema,,,blackboxnlp2019.txt
+2,2019,paper,An LSTM Adaptation Study of (Un)grammaticality,Shammur Absar Chowdhury; Roberto Zamparelli,,,blackboxnlp2019.txt
+2,2019,paper,An Analysis of Source-Side Grammatical Errors in NMT,Antonios Anastasopoulos,,,blackboxnlp2019.txt
+2,2019,paper,Finding Hierarchical Structure in Neural Stacks Using Unsupervised Parsing,William Merrill; Lenny Khazan; Noah Amsel; Yiding Hao; Simon Mendelsohn; Robert Frank,,,blackboxnlp2019.txt
+2,2019,paper,Adversarial Attack on Sentiment Classification,Yi-Ting Tsai; Min-Chu Yang; Han-Yu Chen,,,blackboxnlp2019.txt
+2,2019,paper,Open Sesame: Getting inside BERT’s Linguistic Knowledge,Yongjie Lin; Yi Chern Tan; Robert Frank,,,blackboxnlp2019.txt
+2,2019,paper,GEval: Tool for Debugging NLP Datasets and Models,Filip Graliński; Anna Wróblewska; Tomasz Stanisławek; Kamil Grabowski; Tomasz Górecki,,,blackboxnlp2019.txt
+2,2019,paper,From Balustrades to Pierre Vinken: Looking for Syntax in Transformer Self-Attentions,David Mareček; Rudolf Rosa,,,blackboxnlp2019.txt
+2,2019,paper,What Does BERT Look at? An Analysis of BERT’s Attention,Kevin Clark; Urvashi Khandelwal; Omer Levy; Christopher D. Manning,,,blackboxnlp2019.txt
+2,2019,session,Organizers,,,,blackboxnlp2019.txt
+2,2019,talk,Organizing committee,Tal Linzen (organizer); Grzegorz Chrupała (organizer); Yonatan Belinkov (organizer); Dieuwke Hupkes (organizer),Organizers,,blackboxnlp2019.txt
+3,2020,paper,BERTering RAMS: What and How Much does BERT Already Know About Event Arguments? - A Study on the RAMS Dataset,Varun Gangal; Eduard Hovy,,,blackboxnlp2020.txt
+3,2020,paper,Emergent Language Generalization and Acquisition Speed are not tied to Compositionality,Eugene Kharitonov; Marco Baroni,,,blackboxnlp2020.txt
+3,2020,paper,Examining the rhetorical capacities of neural language models,Zining Zhu; Chuer Pan; Mohamed Abdalla; Frank Rudzicz,,,blackboxnlp2020.txt
+3,2020,paper,What Happens To BERT Embeddings During Fine-tuning?,Amil Merchant; Elahe Rahimtoroghi; Ellie Pavlick; Ian Tenney,,,blackboxnlp2020.txt
+3,2020,paper,It’s not Greek to mBERT: Inducing Word-Level Translations from Multilingual BERT,Hila Gonen; Shauli Ravfogel; Yanai Elazar; Yoav Goldberg,,,blackboxnlp2020.txt
+3,2020,paper,Leveraging Extracted Model Adversaries for Improved Black Box Attacks,Naveen Jafer Nizar; Ari Kobren,,,blackboxnlp2020.txt
+3,2020,paper,On the Interplay Between Fine-tuning and Sentence-Level Probing for Linguistic Knowledge in Pre-Trained Transformers,Marius Mosbach; Anna Khokhlova; Michael A. Hedderich; Dietrich Klakow,,,blackboxnlp2020.txt
+3,2020,paper,Unsupervised Evaluation for Question Answering with Transformers,Lukas Muttenthaler; Isabelle Augenstein; Johannes Bjerva,,,blackboxnlp2020.txt
+3,2020,paper,Unsupervised Distillation of Syntactic Information from Contextualized Word Representations,Shauli Ravfogel; Yanai Elazar; Jacob Goldberger; Yoav Goldberg,,,blackboxnlp2020.txt
+3,2020,paper,The Explanation Game: Towards Prediction Explainability through Sparse Communication,Marcos Treviso; André F. T. Martins,,,blackboxnlp2020.txt
+3,2020,paper,Latent Tree Learning with Ordered Neurons: What Parses Does It Produce?,Yian Zhang,,,blackboxnlp2020.txt
+3,2020,paper,Linguistically-Informed Transformations (LIT): A Method for Automatically Generating Contrast Sets,Chuanrong Li; Lin Shengshuo; Zeyu Liu; Xinyi Wu; Xuhui Zhou; Shane Steinert-Threlkeld,,,blackboxnlp2020.txt
+3,2020,paper,Controlling the Imprint of Passivization and Negation in Contextualized Representations,Hande Celikkanat; Sami Virpioja; Jörg Tiedemann; Marianna Apidianaki,,,blackboxnlp2020.txt
+3,2020,paper,The elephant in the interpretability room: Why use attention as explanation when we have saliency methods?,Jasmijn Bastings; Katja Filippova,,,blackboxnlp2020.txt
+3,2020,paper,How does BERT capture semantics? A closer look at polysemous words,David Yenicelik; Florian Schmidt; Yannic Kilcher,,,blackboxnlp2020.txt
+3,2020,paper,Neural Natural Language Inference Models Partially Embed Theories of Lexical Entailment and Negation,Atticus Geiger; Kyle Richardson; Christopher Potts,,,blackboxnlp2020.txt
+3,2020,paper,BERTnesia: Investigating the capture and forgetting of knowledge in BERT,Jonas Wallat; Jaspreet Singh; Avishek Anand,,,blackboxnlp2020.txt
+3,2020,paper,Probing for Multilingual Numerical Understanding in Transformer-Based Language Models,Devin Johnson; Denise Mak; Andrew Barker; Lexi Loessberg-Zahl,,,blackboxnlp2020.txt
+3,2020,paper,Dissecting Lottery Ticket Transformers: Structural and Behavioral Study of Sparse Neural Machine Translation,Rajiv Movva; Jason Zhao,,,blackboxnlp2020.txt
+3,2020,paper,Exploring Neural Entity Representations for Semantic Information,Andrew Runge; Eduard Hovy,,,blackboxnlp2020.txt
+3,2020,paper,BERTs of a feather do not generalize together: Large variability in generalization across models with similar test set performance,R. Thomas McCoy; Junghyun Min; Tal Linzen,,,blackboxnlp2020.txt
+3,2020,paper,Second-Order NLP Adversarial Examples,John Morris,,,blackboxnlp2020.txt
+3,2020,paper,Discovering the Compositional Structure of Vector Representations with Role Learning Networks,Paul Soulos; R. Thomas McCoy; Tal Linzen; Paul Smolensky,,,blackboxnlp2020.txt
+3,2020,paper,Structured Self-Attention Weights Encode Semantics in Sentiment Analysis,Zhengxuan Wu; Thanh-Son Nguyen; Desmond C. Ong,,,blackboxnlp2020.txt
+3,2020,paper,Investigating Novel Verb Learning in BERT: Selectional Preference Classes and Alternation-Based Syntactic Generalization,Tristan Thrush; Ethan Wilcox; Roger Levy,,,blackboxnlp2020.txt
+3,2020,paper,The EOS Decision and Length Extrapolation,Benjamin Newman; John Hewitt; Percy Liang; Christopher D. Manning,,,blackboxnlp2020.txt
+3,2020,paper,Do Language Embeddings capture Scales?,Xikun Zhang; Deepak Ramachandran; Ian Tenney; Yanai Elazar; Dan Roth,,,blackboxnlp2020.txt
+3,2020,paper,Evaluating Attribution Methods using White-Box LSTMs,Yiding Hao,,,blackboxnlp2020.txt
+3,2020,paper,Defining Explanation in an AI Context,Tejaswani Verma; Christoph Lingenfelder; Dietrich Klakow,,,blackboxnlp2020.txt
+3,2020,paper,Searching for a Search Method: Benchmarking Search Algorithms for Generating NLP Adversarial Examples,Jin Yong Yoo; John Morris; Eli Lifland; Yanjun Qi,,,blackboxnlp2020.txt
+3,2020,paper,This is a BERT. Now there are several of them. Can they generalize to novel words?,Coleman Haley,,,blackboxnlp2020.txt
+3,2020,paper,diagNNose: A Library for Neural Activation Analysis,Jaap Jumelet,,,blackboxnlp2020.txt
+3,2020,session,Talks and panels,,,,blackboxnlp2020.txt
+3,2020,invited,Invited talk,Roger Levy,Talks and panels,,blackboxnlp2020.txt
+3,2020,invited,Invited talk,Anna Rogers,Talks and panels,,blackboxnlp2020.txt
+3,2020,invited,Invited talk,Idan Blank,Talks and panels,,blackboxnlp2020.txt
+3,2020,session,Organizers,,,,blackboxnlp2020.txt
+3,2020,talk,Organizing committee,Afra Alishahi (organizer); Yonatan Belinkov (organizer); Grzegorz Chrupała (organizer); Dieuwke Hupkes (organizer); Yuval Pinter (organizer); Hassan Sajjad (organizer),Organizers,,blackboxnlp2020.txt
+4,2021,paper,To what extent do human explanations of model behavior align with actual model behavior?,Grusha Prasad; Yixin Nie; Mohit Bansal; Robin Jia; Douwe Kiela; Adina Williams,,,blackboxnlp2021.txt
+4,2021,paper,Test Harder than You Train: Probing with Extrapolation Splits,Jenny Kunz; Marco Kuhlmann,,,blackboxnlp2021.txt
+4,2021,paper,Does External Knowledge Help Explainable Natural Language Inference? Automatic Evaluation vs. Human Ratings,Hendrik Schuff; Hsiu-Yu Yang; Heike Adel; Ngoc Thang Vu,,,blackboxnlp2021.txt
+4,2021,paper,The Language Model Understood the Prompt was Ambiguous: Probing Syntactic Uncertainty Through Generation,Laura Aina; Tal Linzen,,,blackboxnlp2021.txt
+4,2021,paper,On the Limits of Minimal Pairs in Contrastive Evaluation,Jannis Vamvas; Rico Sennrich,,,blackboxnlp2021.txt
+4,2021,paper,What Models Know About Their Attackers: Deriving Attacker Information From Latent Representations,Zhouhang Xie; Jonathan Brophy; Adam Noack; Wencong You; Kalyani Asthana; Carter Perkins; Sabrina Reis; Zayd Hammoudeh; Daniel Lowd; Sameer Singh,,,blackboxnlp2021.txt
+4,2021,paper,ALL Dolphins Are Intelligent and SOME Are Friendly: Probing BERT for Nouns’ Semantic Properties and their Prototypicality,Marianna Apidianaki; Aina Garí Soler,,,blackboxnlp2021.txt
+4,2021,paper,ProSPer: Probing Human and Neural Network Language Model Understanding of Spatial Perspective,Tessa Masis; Carolyn Jane Anderson,,,blackboxnlp2021.txt
+4,2021,paper,Can Transformers Jump Around Right in Natural Language? Assessing Performance Transfer from SCAN,Rahma Chaabouni; Roberto Dessì; Eugene Kharitonov,,,blackboxnlp2021.txt
+4,2021,paper,Transferring Knowledge from Vision to Language: How to Achieve it and how to Measure it?,Tobias Norlund; Lovisa Hagström; Richard Johansson,,,blackboxnlp2021.txt
+4,2021,paper,Discrete representations in neural models of spoken language,Bertrand Higy; Lieke Gelderloos; Afra Alishahi; Grzegorz Chrupała,,,blackboxnlp2021.txt
+4,2021,paper,Word Equations: Inherently Interpretable Sparse Word Embeddings through Sparse Coding,Adly Templeton,,,blackboxnlp2021.txt
+4,2021,paper,A howling success or a working sea? Testing what BERT knows about metaphors,Paolo Pedinotti; Eliana Di Palma; Ludovica Cerini; Alessandro Lenci,,,blackboxnlp2021.txt
+4,2021,paper,How Length Prediction Influence the Performance of Non-Autoregressive Translation?,Minghan Wang; Guo Jiaxin; Yuxia Wang; Yimeng Chen; Su Chang; Hengchao Shang; Min Zhang; Shimin Tao; Hao Yang,,,blackboxnlp2021.txt
+4,2021,paper,On the Language-specificity of Multilingual BERT and the Impact of Fine-tuning,Marc Tanti; Lonneke van der Plas; Claudia Borg; Albert Gatt,,,blackboxnlp2021.txt
+4,2021,paper,Relating Neural Text Degeneration to Exposure Bias,Ting-Rui Chiang; Yun-Nung Chen,,,blackboxnlp2021.txt
+4,2021,paper,Efficient Explanations from Empirical Explainers,Robert Schwarzenberg; Nils Feldhus; Sebastian Möller,,,blackboxnlp2021.txt
+4,2021,paper,Variation and generality in encoding of syntactic anomaly information in sentence embeddings,Qinxuan Wu; Allyson Ettinger,,,blackboxnlp2021.txt
+4,2021,paper,Enhancing Interpretable Clauses Semantically using Pretrained Word Representation,Rohan Kumar Yadav; Lei Jiao; Ole-Christoffer Granmo; Morten Goodwin,,,blackboxnlp2021.txt
+4,2021,paper,Analyzing BERT’s Knowledge of Hypernymy via Prompting,Michael Hanna; David Mareček,,,blackboxnlp2021.txt
+4,2021,paper,An in-depth look at Euclidean disk embeddings for structure preserving parsing,Federico Fancellu; Lan Xiao; Allan Jepson; Afsaneh Fazly,,,blackboxnlp2021.txt
+4,2021,paper,Training Dynamic based data filtering may not work for NLP datasets,Arka Talukdar; Monika Dagar; Prachi Gupta; Varun Menon,,,blackboxnlp2021.txt
+4,2021,paper,Multi-Layer Random Perturbation Training for improving Model Generalization Efficiently,Lis Kanashiro Pereira; Yuki Taya; Ichiro Kobayashi,,,blackboxnlp2021.txt
+4,2021,paper,Screening Gender Transfer in Neural Machine Translation,Guillaume Wisniewski; Lichao Zhu; Nicolas Ballier; François Yvon,,,blackboxnlp2021.txt
+4,2021,paper,What BERT Based Language Model Learns in Spoken Transcripts: An Empirical Study,Ayush Kumar; Mukuntha Narayanan Sundararaman; Jithendra Vepa,,,blackboxnlp2021.txt
+4,2021,paper,Assessing the Generalization Capacity of Pre-trained Language Models through Japanese Adversarial Natural Language Inference,Hitomi Yanaka; Koji Mineshima,,,blackboxnlp2021.txt
+4,2021,paper,Investigating Negation in Pre-trained Vision-and-language Models,Radina Dobreva; Frank Keller,,,blackboxnlp2021.txt
+4,2021,paper,Not all parameters are born equal: Attention is mostly what you need,Nikolay Bogoychev,,,blackboxnlp2021.txt
+4,2021,paper,Not All Models Localize Linguistic Knowledge in the Same Place: A Layer-wise Probing on BERToids’ Representations,Mohsen Fayyaz; Ehsan Aghazadeh; Ali Modarressi; Hosein Mohebbi; Mohammad Taher Pilehvar,,,blackboxnlp2021.txt
+4,2021,paper,Learning Mathematical Properties of Integers,Maria Ryskina; Kevin Knight,,,blackboxnlp2021.txt
+4,2021,paper,Probing Language Models for Understanding of Temporal Expressions,Shivin Thukral; Kunal Kukreja; Christian Kavouras,,,blackboxnlp2021.txt
+4,2021,paper,How Familiar Does That Sound? Cross-Lingual Representational Similarity Analysis of Acoustic Word Embeddings,Badr Abdullah; Iuliia Zaitova; Tania Avgustinova; Bernd Möbius; Dietrich Klakow,,,blackboxnlp2021.txt
+4,2021,paper,Perturbing Inputs for Fragile Interpretations in Deep Natural Language Processing,Sanchit Sinha; Hanjie Chen; Arshdeep Sekhon; Yangfeng Ji; Yanjun Qi,,,blackboxnlp2021.txt
+4,2021,paper,An Investigation of Language Model Interpretability via Sentence Editing,Samuel Stevens; Yu Su,,,blackboxnlp2021.txt
+4,2021,paper,"Interacting Knowledge Sources, Inspection and Analysis: Case-studies on Biomedical text processing",Parsa Bagherzadeh; Sabine Bergler,,,blackboxnlp2021.txt
+4,2021,paper,Attacks against Ranking Algorithms with Text Embeddings: A Case Study on Recruitment Algorithms,Anahita Samadi; Debapriya Banerjee; Shirin Nilizadeh,,,blackboxnlp2021.txt
+4,2021,paper,Controlled tasks for model analysis: Retrieving discrete information from sequences,Ionut-Teodor Sorodoc; Gemma Boleda; Marco Baroni,,,blackboxnlp2021.txt
+4,2021,paper,The Acceptability Delta Criterion: Testing Knowledge of Language using the Gradience of Sentence Acceptability,Héctor Javier Vázquez Martínez,,,blackboxnlp2021.txt
+4,2021,paper,How Does BERT Rerank Passages? An Attribution Analysis with Information Bottlenecks,Zhiying Jiang; Raphael Tang; Ji Xin; Jimmy Lin,,,blackboxnlp2021.txt
+4,2021,paper,Do Language Models Know the Way to Rome?,Bastien Liétard; Mostafa Abdou; Anders Søgaard,,,blackboxnlp2021.txt
+4,2021,paper,Exploratory Model Analysis Using Data-Driven Neuron Representations,Daisuke Oba; Naoki Yoshinaga; Masashi Toyoda,,,blackboxnlp2021.txt
+4,2021,paper,Fine-Tuned Transformers Show Clusters of Similar Representations Across Layers,Jason Phang; Haokun Liu; Samuel R. Bowman,,,blackboxnlp2021.txt
+4,2021,paper,BERT Has Uncommon Sense: Similarity Ranking for Word Sense BERTology,Luke Gessler; Nathan Schneider,,,blackboxnlp2021.txt
+4,2021,session,Talks and panels,,,,blackboxnlp2021.txt
+4,2021,invited,Invited talk,Sara Hooker,Talks and panels,,blackboxnlp2021.txt
+4,2021,invited,Invited talk,Ana Marasović,Talks and panels,,blackboxnlp2021.txt
+4,2021,invited,Invited talk,Willem Zuidema,Talks and panels,,blackboxnlp2021.txt
+4,2021,session,Organizers,,,,blackboxnlp2021.txt
+4,2021,talk,Organizing committee,Jasmijn Bastings (organizer); Yonatan Belinkov (organizer); Emmanuel Dupoux (organizer); Mario Giulianelli (organizer); Dieuwke Hupkes (organizer); Yuval Pinter (organizer); Hassan Sajjad (organizer),Organizers,,blackboxnlp2021.txt
+5,2022,paper,A Minimal Model for Compositional Generalization on gSCAN,Alice Hein; Klaus Diepold,,,blackboxnlp2022.txt
+5,2022,paper,Sparse Interventions in Language Models with Differentiable Masking,Nicola De Cao; Leon Schmid; Dieuwke Hupkes; Ivan Titov,,,blackboxnlp2022.txt
+5,2022,paper,Where’s the Learning in Representation Learning for Compositional Semantics and the Case of Thematic Fit,Mughilan Muthupari; Samrat Halder; Asad Sayeed; Yuval Marton,,,blackboxnlp2022.txt
+5,2022,paper,"Sentence Ambiguity, Grammaticality and Complexity Probes",Sunit Bhattacharya; Vilém Zouhar; Ondřej Bojar,,,blackboxnlp2022.txt
+5,2022,paper,Post-Hoc Interpretation of Transformer Hyperparameters with Explainable Boosting Machines,Kiron Deb; Xuan Zhang; Kevin Duh,,,blackboxnlp2022.txt
+5,2022,paper,Revisit Systematic Generalization via Meaningful Learning,Ning Shi; Boxin Wang; Wei Wang; Xiangyu Liu; Zhouhan Lin,,,blackboxnlp2022.txt
+5,2022,paper,Is It Smaller Than a Tennis Ball? Language Models Play the Game of Twenty Questions,Maxime De Bruyn; Ehsan Lotfi; Jeska Buhmann; Walter Daelemans,,,blackboxnlp2022.txt
+5,2022,paper,Post-hoc analysis of Arabic transformer models,Ahmed Abdelali; Nadir Durrani; Fahim Dalvi; Hassan Sajjad,,,blackboxnlp2022.txt
+5,2022,paper,Universal Evasion Attacks on Summarization Scoring,Wenchuan Mu; Kwan Hui Lim,,,blackboxnlp2022.txt
+5,2022,paper,How (Un)Faithful is Attention?,Hessam Amini; Leila Kosseim,,,blackboxnlp2022.txt
+5,2022,paper,Are Multilingual Sentiment Models Equally Right for the Right Reasons?,Rasmus Jørgensen; Fiammetta Caccavale; Christian Igel; Anders Søgaard,,,blackboxnlp2022.txt
+5,2022,paper,Probing for Understanding of English Verb Classes and Alternations in Large Pre-trained Language Models,David Yi; James Bruno; Jiayu Han; Peter Zukerman; Shane Steinert-Threlkeld,,,blackboxnlp2022.txt
+5,2022,paper,Analyzing Gender Translation Errors to Identify Information Flows between the Encoder and Decoder of a NMT System,Guillaume Wisniewski; Lichao Zhu; Nicolas Ballier; François Yvon,,,blackboxnlp2022.txt
+5,2022,paper,Human Ratings Do Not Reflect Downstream Utility: A Study of Free-Text Explanations for Model Predictions,Jenny Kunz; Martin Jirenius; Oskar Holmström; Marco Kuhlmann,,,blackboxnlp2022.txt
+5,2022,paper,Analyzing the Representational Geometry of Acoustic Word Embeddings,Badr Abdullah; Dietrich Klakow,,,blackboxnlp2022.txt
+5,2022,paper,Understanding Domain Learning in Language Models Through Subpopulation Analysis,Zheng Zhao; Yftah Ziser; Shay B. Cohen,,,blackboxnlp2022.txt
+5,2022,paper,Intermediate Entity-based Sparse Interpretable Representation Learning,Diego Garcia-Olano; Yasumasa Onoe; Joydeep Ghosh; Byron Wallace,,,blackboxnlp2022.txt
+5,2022,paper,Towards Procedural Fairness: Uncovering Biases in How a Toxic Language Classifier Uses Sentiment Information,Isar Nejadgholi; Esma Balkir; Kathleen Fraser; Svetlana Kiritchenko,,,blackboxnlp2022.txt
+5,2022,paper,Investigating the Characteristics of a Transformer in a Few-Shot Setup: Does Freezing Layers in RoBERTa Help?,Digvijay Ingle; Rishabh Tripathi; Ayush Kumar; Kevin Patel; Jithendra Vepa,,,blackboxnlp2022.txt
+5,2022,paper,It Is Not Easy To Detect Paraphrases: Analysing Semantic Similarity With Antonyms and Negation Using the New SemAntoNeg Benchmark,Teemu Vahtola; Mathias Creutz; Jörg Tiedemann,,,blackboxnlp2022.txt
+5,2022,paper,Controlling for Stereotypes in Multimodal Language Model Evaluation,Manuj Malik; Richard Johansson,,,blackboxnlp2022.txt
+5,2022,paper,On the Compositional Generalization Gap of In-Context Learning,Arian Hosseini; Ankit Vani; Dzmitry Bahdanau; Alessandro Sordoni; Aaron Courville,,,blackboxnlp2022.txt
+5,2022,paper,Explaining Translationese: why are Neural Classifiers Better and what do they Learn?,Kwabena Amponsah-Kaakyire; Daria Pylypenko; Josef Van Genabith; Cristina España-Bonet,,,blackboxnlp2022.txt
+5,2022,paper,Probing GPT-3’s Linguistic Knowledge on Semantic Tasks,Lining Zhang; Mengchen Wang; Liben Chen; Wenxin Zhang,,,blackboxnlp2022.txt
+5,2022,paper,Garden Path Traversal in GPT-2,William Jurayj; William Rudman; Carsten Eickhoff,,,blackboxnlp2022.txt
+5,2022,paper,Testing Pre-trained Language Models’ Understanding of Distributivity via Causal Mediation Analysis,Pangbo Ban; Yifan Jiang; Tianran Liu; Shane Steinert-Threlkeld,,,blackboxnlp2022.txt
+5,2022,paper,Using Roark-Hollingshead Distance to Probe BERT’s Syntactic Competence,Jingcheng Niu; Wenjie Lu; Eric Corlett; Gerald Penn,,,blackboxnlp2022.txt
+5,2022,paper,DALLE-2 is Seeing Double: Flaws in Word-to-Concept Mapping in Text2Image Models,Royi Rassin; Shauli Ravfogel; Yoav Goldberg,,,blackboxnlp2022.txt
+5,2022,paper,Practical Benefits of Feature Feedback Under Distribution Shift,Anurag Katakkar; Clay H. Yoo; Weiqin Wang; Zachary Lipton; Divyansh Kaushik,,,blackboxnlp2022.txt
+5,2022,paper,Identifying the Source of Vulnerability in Explanation Discrepancy: A Case Study in Neural Text Classification,Ruixuan Tang; Hanjie Chen; Yangfeng Ji,,,blackboxnlp2022.txt
+5,2022,paper,Probing Pretrained Models of Source Codes,Sergey Troshin; Nadezhda Chirkova,,,blackboxnlp2022.txt
+5,2022,paper,Probing the representations of named entities in Transformer-based Language Models,Stefan F. Schouten; Peter Bloem; Piek Vossen,,,blackboxnlp2022.txt
+5,2022,paper,Decomposing Natural Logic Inferences for Neural NLI,Julia Rozanova; Deborah Ferreira; Mokanarangan Thayaparan; Marco Valentino; Andre Freitas,,,blackboxnlp2022.txt
+5,2022,paper,Probing with Noise: Unpicking the Warp and Weft of Embeddings,Filip Klubicka; John Kelleher,,,blackboxnlp2022.txt
+5,2022,paper,Look to the Right: Mitigating Relative Position Bias in Extractive Question Answering,Kazutoshi Shinoda; Saku Sugawara; Akiko Aizawa,,,blackboxnlp2022.txt
+5,2022,paper,A Continuum of Generation Tasks for Investigating Length Bias and Degenerate Repetition,Darcey Riley; David Chiang,,,blackboxnlp2022.txt
+5,2022,paper,Universal and Independent: Multilingual Probing Framework for Exhaustive Model Interpretation and Evaluation,Oleg Serikov; Vitaly Protasov; Ekaterina Voloshina; Viktoria Knyazkova; Tatiana Shavrina,,,blackboxnlp2022.txt
+5,2022,session,Talks and panels,,,,blackboxnlp2022.txt
+5,2022,invited,The Two Viewpoints on the NMT Training Process,Lena Voita,Talks and panels,,blackboxnlp2022.txt
+5,2022,invited,In-Context Learning and Induction Heads,Catherine Olsson,Talks and panels,,blackboxnlp2022.txt
+5,2022,invited,Direct Model Editing,David Bau,Talks and panels,,blackboxnlp2022.txt
+5,2022,session,Organizers,,,,blackboxnlp2022.txt
+5,2022,talk,Organizing committee,Jasmijn Bastings (organizer); Yonatan Belinkov (organizer); Yanai Elazar (organizer); Dieuwke Hupkes (organizer); Naomi Saphra (organizer); Sarah Wiegreffe (organizer),Organizers,,blackboxnlp2022.txt
+6,2023,paper,Knowledge-Grounded Natural Language Recommendation Explanation,Anthony Colas; Jun Araki; Zhengyu Zhou; Bingqing Wang; Zhe Feng,,,blackboxnlp2023.txt
+6,2023,paper,Emergent Linear Representations in World Models of Self-Supervised Sequence Models,Neel Nanda; Andrew Lee; Martin Wattenberg,,,blackboxnlp2023.txt
+6,2023,paper,Explaining Data Patterns in Natural Language with Language Models,Chandan Singh; John Morris; Jyoti Aneja; Alexander Rush; Jianfeng Gao,,,blackboxnlp2023.txt
+6,2023,paper,Probing Quantifier Comprehension in Large Language Models: Another Example of Inverse Scaling,Akshat Gupta,,,blackboxnlp2023.txt
+6,2023,paper,Disentangling the Linguistic Competence of Privacy-Preserving BERT,Stefan Arnold; Nils Kemmerzell; Annika Schreiner,,,blackboxnlp2023.txt
+6,2023,paper,"“Honey, Tell Me What’s Wrong”, Global Explanation of Textual Discriminative Models through Cooperative Generation",Antoine Chaffin; Julien Delaunay,,,blackboxnlp2023.txt
+6,2023,paper,Self-Consistency of Large Language Models under Ambiguity,Henning Bartsch; Ole Jorgensen; Domenic Rosati; Jason Hoelscher-Obermaier; Jacob Pfau,,,blackboxnlp2023.txt
+6,2023,paper,Character-Level Chinese Backpack Language Models,Hao Sun; John Hewitt,,,blackboxnlp2023.txt
+6,2023,paper,Unveiling Multilinguality in Transformer Models: Exploring Language Specificity in Feed-Forward Networks,Sunit Bhattacharya; Ondřej Bojar,,,blackboxnlp2023.txt
+6,2023,paper,Why Bother with Geometry? On the Relevance of Linear Decompositions of Transformer Embeddings,Timothee Mickus; Raúl Vázquez,,,blackboxnlp2023.txt
+6,2023,paper,Investigating Semantic Subspaces of Transformer Sentence Embeddings through Linear Structural Probing,Dmitry Nikolaev; Sebastian Padó,,,blackboxnlp2023.txt
+6,2023,paper,Causal Abstraction for Chain-of-Thought Reasoning in Arithmetic Word Problems,Juanhe (TJ) Tan,,,blackboxnlp2023.txt
+6,2023,paper,Enhancing Interpretability Using Human Similarity Judgements to Prune Word Embeddings,Natalia Flechas Manrique; Wanqian Bao; Aurelie Herbelot; Uri Hasson,,,blackboxnlp2023.txt
+6,2023,paper,When Your Language Model Cannot Even Do Determiners Right: Probing for Anti-Presuppositions and the Maximize Presupposition! Principle,Judith Sieker; Sina Zarrieß,,,blackboxnlp2023.txt
+6,2023,paper,Introducing VULCAN: A Visualization Tool for Understanding Our Models and Data by Example,Jonas Groschwitz,,,blackboxnlp2023.txt
+6,2023,paper,The Self-Contained Negation Test Set,David Kletz; Pascal Amsili; Marie Candito,,,blackboxnlp2023.txt
+6,2023,paper,"Investigating the Effect of Discourse Connectives on Transformer Surprisal: Language Models Understand Connectives, Even So They Are Surprised",Yan Cong; Emmanuele Chersoni; Yu-Yin Hsu; Philippe Blache,,,blackboxnlp2023.txt
+6,2023,paper,METAPROBE: A Representation- and Task-Agnostic Probe,Yichu Zhou; Vivek Srikumar,,,blackboxnlp2023.txt
+6,2023,paper,How Much Consistency Is Your Accuracy Worth?,Jacob K. Johnson; Ana Marasović,,,blackboxnlp2023.txt
+6,2023,paper,Investigating the Encoding of Words in BERT’s Neurons Using Feature Textualization,Tanja Baeumel; Soniya Vijayakumar; Josef Van Genabith; Guenter Neumann; Simon Ostermann,,,blackboxnlp2023.txt
+6,2023,paper,Evaluating Transformer’s Ability to Learn Mildly Context-Sensitive Languages,Shunjie Wang; Shane Steinert-Threlkeld,,,blackboxnlp2023.txt
+6,2023,paper,Layered Bias: Interpreting Bias in Pretrained Large Language Models,Nirmalendu Prakash; Roy Ka-Wei Lee,,,blackboxnlp2023.txt
+6,2023,paper,Not Wacky vs. Definitely Wacky: A Study of Scalar Adverbs in Pretrained Language Models,Isabelle Lorge; Janet B. Pierrehumbert,,,blackboxnlp2023.txt
+6,2023,paper,Rigorously Assessing Natural Language Explanations of Neurons,Jing Huang; Atticus Geiger; Karel D’Oosterlinck; Zhengxuan Wu; Christopher Potts,,,blackboxnlp2023.txt
+6,2023,paper,NPIs Aren’t Exactly Easy: Variation in Licensing across Large Language Models,Deanna DeCarlo; William Palmer; Michael Wilson; Robert Frank,,,blackboxnlp2023.txt
+6,2023,paper,Memory Injections: Correcting Multi-Hop Reasoning Failures During Inference in Transformer-Based Language Models,Mansi Sakarvadia; Aswathy Ajith; Arham Khan; Daniel Grzenda; Nathaniel Hudson; André Bauer; Kyle Chard; Ian Foster,,,blackboxnlp2023.txt
+6,2023,paper,Systematic Generalization by Finetuning? Analyzing Pretrained Language Models Using Constituency Tests,Aishik Chakraborty; Jackie CK Cheung; Timothy J. O’Donnell,,,blackboxnlp2023.txt
+6,2023,paper,On Quick Kisses and How to Make Them Count: A Study on Event Construal in Light Verb Constructions with BERT,Chenxin Liu; Emmanuele Chersoni,,,blackboxnlp2023.txt
+6,2023,paper,Identifying and Adapting Transformer-Components Responsible for Gender Bias in an English Language Model,Abhijith Chintam; Rahel Beloch; Willem Zuidema; Michael Hanna; Oskar van der Wal,,,blackboxnlp2023.txt
+6,2023,session,Talks and panels,,,,blackboxnlp2023.txt
+6,2023,invited,Invited talk,Zhijing Jin,Talks and panels,,blackboxnlp2023.txt
+6,2023,invited,Invited talk,Antoine Bosselut,Talks and panels,,blackboxnlp2023.txt
+6,2023,session,Organizers,,,,blackboxnlp2023.txt
+6,2023,talk,Organizing committee,Yonatan Belinkov (organizer); Sophie Hao (organizer); Jaap Jumelet (organizer); Najoung Kim (organizer); Arya McCarthy (organizer); Hosein Mohebbi (organizer),Organizers,,blackboxnlp2023.txt
+7,2024,paper,Optimal and efficient text counterfactuals using Graph Neural Networks,Dimitris Lymperopoulos; Maria Lymperaiou; Giorgos Filandrianos; Giorgos Stamou,,,blackboxnlp2024.txt
+7,2024,paper,Routing in Sparsely-gated Language Models responds to Context,Stefan Arnold; Marian Fietta; Dilara Yesilbas,,,blackboxnlp2024.txt
+7,2024,paper,Are there identifiable structural parts in the sentence embedding whole?,Vivi Nastase; Paola Merlo,,,blackboxnlp2024.txt
+7,2024,paper,"Learning, Forgetting, Remembering: Insights From Tracking LLM Memorization During Training",Danny D. Leybzon; Corentin Kervadec,,,blackboxnlp2024.txt
+7,2024,paper,Language Models Linearly Represent Sentiment,Curt Tigges; Oskar J. Hollinsworth; Atticus Geiger; Neel Nanda,,,blackboxnlp2024.txt
+7,2024,paper,LLM Internal States Reveal Hallucination Risk Faced With a Query,Ziwei Ji; Delong Chen; Etsuko Ishii; Samuel Cahyawijaya; Yejin Bang; Bryan Wilie; Pascale Fung,,,blackboxnlp2024.txt
+7,2024,paper,Enhancing adversarial robustness in Natural Language Inference using explanations,Alexandros Koulakos; Maria Lymperaiou; Giorgos Filandrianos; Giorgos Stamou,,,blackboxnlp2024.txt
+7,2024,paper,MultiContrievers: Analysis of Dense Retrieval Representations,Seraphina Goldfarb-Tarrant; Pedro Rodriguez; Jane Dwivedi-Yu; Patrick Lewis,,,blackboxnlp2024.txt
+7,2024,paper,Can We Statically Locate Knowledge in Large Language Models? Financial Domain and Toxicity Reduction Case Studies,Jordi Armengol-Estapé; Lingyu Li; Sebastian Gehrmann; Achintya Gopal; David S Rosenberg; Gideon S. Mann; Mark Dredze,,,blackboxnlp2024.txt
+7,2024,paper,"Attend First, Consolidate Later: On the Importance of Attention in Different LLM Layers",Amit Ben Artzy; Roy Schwartz,,,blackboxnlp2024.txt
+7,2024,paper,Enhancing Question Answering on Charts Through Effective Pre-training Tasks,Ashim Gupta; Vivek Gupta; Shuo Zhang; Yujie He; Ning Zhang; Shalin Shah,,,blackboxnlp2024.txt
+7,2024,paper,Faithfulness and the Notion of Adversarial Sensitivity in NLP Explanations,Supriya Manna; Niladri Sett,,,blackboxnlp2024.txt
+7,2024,paper,Transformers Learn Transition Dynamics when Trained to Predict Markov Decision Processes,Yuxi Chen; Suwei Ma; Tony Dear; Xu Chen,,,blackboxnlp2024.txt
+7,2024,paper,On the alignment of LM language generation and human language comprehension,Lena S. Bolliger; Patrick Haller; Lena A. Jäger,,,blackboxnlp2024.txt
+7,2024,paper,An Adversarial Example for Direct Logit Attribution: Memory Management in GELU-4L,Jett Janiak; Can Rager; James Dao; Yeu-Tong Lau,,,blackboxnlp2024.txt
+7,2024,paper,Uncovering Syllable Constituents in the Self-Attention-Based Speech Representations of Whisper,Erfan A Shams; Iona Gessinger; Julie Carson-Berndsen,,,blackboxnlp2024.txt
+7,2024,paper,Recurrent Neural Networks Learn to Store and Generate Sequences using Non-Linear Representations,Róbert Csordás; Christopher Potts; Christopher D. Manning; Atticus Geiger,,,blackboxnlp2024.txt
+7,2024,paper,Log Probabilities Are a Reliable Estimate of Semantic Plausibility in Base and Instruction-Tuned Language Models,Carina Kauf; Emmanuele Chersoni; Alessandro Lenci; Evelina Fedorenko; Anna A Ivanova,,,blackboxnlp2024.txt
+7,2024,paper,Gemma Scope: Open Sparse Autoencoders Everywhere All At Once on Gemma 2,Tom Lieberum; Senthooran Rajamanoharan; Arthur Conmy; Lewis Smith; Nicolas Sonnerat; Vikrant Varma; Janos Kramar; Anca Dragan; Rohin Shah; Neel Nanda,,,blackboxnlp2024.txt
+7,2024,paper,Self-Assessment Tests are Unreliable Measures of LLM Personality,Akshat Gupta; Xiaoyang Song; Gopala Anumanchipalli,,,blackboxnlp2024.txt
+7,2024,paper,How Language Models Prioritize Contextual Grammatical Cues?,Hamidreza Amirzadeh; Afra Alishahi; Hosein Mohebbi,,,blackboxnlp2024.txt
+7,2024,paper,Copy Suppression: Comprehensively Understanding a Motif in Language Model Attention Heads,Callum Stuart McDougall; Arthur Conmy; Cody Rushing; Thomas McGrath; Neel Nanda,,,blackboxnlp2024.txt
+7,2024,paper,WellDunn: On the Robustness and Explainability of Language Models and Large Language Models in Identifying Wellness Dimensions,Seyedali Mohammadi; Edward Raff; Jinendra Malekar; Vedant Palit; Francis Ferraro; Manas Gaur,,,blackboxnlp2024.txt
+7,2024,paper,Do Metadata and Appearance of the Retrieved Webpages Affect LLM’s Reasoning in Retrieval-Augmented Generation?,Cheng-Han Chiang; Hung-yi Lee,,,blackboxnlp2024.txt
+7,2024,paper,Attribution Patching Outperforms Automated Circuit Discovery,Aaquib Syed; Can Rager; Arthur Conmy,,,blackboxnlp2024.txt
+7,2024,paper,Pruning for Protection: Increasing Jailbreak Resistance in Aligned LLMs Without Fine-Tuning,Adib Hasan; Ileana Rugina; Alex Wang,,,blackboxnlp2024.txt
+7,2024,paper,IvRA: A Framework to Enhance Attention-Based Explanations for Language Models with Interpretability-Driven Training,Sean Xie; Soroush Vosoughi; Saeed Hassanpour,,,blackboxnlp2024.txt
+7,2024,paper,Counterfactuals As a Means for Evaluating Faithfulness of Attribution Methods in Autoregressive Language Models,Sepehr Kamahi; Yadollah Yaghoobzadeh,,,blackboxnlp2024.txt
+7,2024,paper,Investigating Layer Importance in Large Language Models,Yang Zhang; Yanfei Dong; Kenji Kawaguchi,,,blackboxnlp2024.txt
+7,2024,paper,Mechanistic?,Naomi Saphra; Sarah Wiegreffe,,,blackboxnlp2024.txt
+7,2024,paper,Toward the Evaluation of Large Language Models Considering Score Variance across Instruction Templates,Yusuke Sakai; Adam Nohejl; Jiangnan Hang; Hidetaka Kamigaito; Taro Watanabe,,,blackboxnlp2024.txt
+7,2024,paper,Accelerating Sparse Autoencoder Training via Layer-Wise Transfer Learning in Large Language Models,Davide Ghilardi; Federico Belotti; Marco Molinari; Jaehyuk Lim,,,blackboxnlp2024.txt
+7,2024,paper,Wrapper Boxes for Faithful Attribution of Model Predictions to Training Data,Yiheng Su; Junyi Jessy Li; Matthew Lease,,,blackboxnlp2024.txt
+7,2024,paper,Multi-property Steering of Large Language Models with Dynamic Activation Composition,Daniel Scalena; Gabriele Sarti; Malvina Nissim,,,blackboxnlp2024.txt
+7,2024,paper,Probing Language Models on Their Knowledge Source,Zineddine Tighidet; Andrea Mogini; Jiali Mei; Benjamin Piwowarski; Patrick Gallinari,,,blackboxnlp2024.txt
+7,2024,session,Talks and panels,,,,blackboxnlp2024.txt
+7,2024,invited,Invited talk,Himabindu Lakkaraju,Talks and panels,,blackboxnlp2024.txt
+7,2024,session,Organizers,,,,blackboxnlp2024.txt
+7,2024,talk,Organizing committee,Yonatan Belinkov (organizer); Najoung Kim (organizer); Jaap Jumelet (organizer); Hosein Mohebbi (organizer); Aaron Mueller (organizer); Hanjie Chen (organizer),Organizers,,blackboxnlp2024.txt
+8,2025,paper,CE-Bench: Towards a Reliable Contrastive Evaluation Benchmark of Interpretability of Sparse Autoencoders,Alex Gulko; Yusen Peng; Sachin Kumar,,,blackboxnlp2025.txt
+8,2025,paper,Char-mander Use mBackdoor! A Study of Cross-lingual Backdoor Attacks in Multilingual LLMs,Himanshu Beniwal; Sailesh Panda; Birudugadda Srivibhav; Mayank Singh,,,blackboxnlp2025.txt
+8,2025,paper,Evil twins are not that evil: Qualitative insights into machine-generated prompts,Nathanaël Carraz Rakotonirina; Corentin Kervadec; Francesca Franzon; Marco Baroni,,,blackboxnlp2025.txt
+8,2025,paper,Steering Prepositional Phrases in Language Models: A Case of with-headed Adjectival and Adverbial Complements in Gemma-2,Stefan Arnold; Rene Gröbner,,,blackboxnlp2025.txt
+8,2025,paper,The Comparative Trap: Pairwise Comparisons Amplifies Biased Preferences of LLM Evaluators,Hawon Jeong; ChaeHun Park; Jimin Hong; Hojoon Lee; Jaegul Choo,,,blackboxnlp2025.txt
+8,2025,paper,Not a nuisance but a useful heuristic: Outlier dimensions favor frequent tokens in language models,Iuri Macocco; Nora Graichen; Gemma Boleda; Marco Baroni,,,blackboxnlp2025.txt
+8,2025,paper,Language Dominance in Multilingual Large Language Models,Nadav Shani; Ali Basirat,,,blackboxnlp2025.txt
+8,2025,paper,Interpreting Language Models Through Concept Descriptions: A Survey,Nils Feldhus; Laura Kopf,,,blackboxnlp2025.txt
+8,2025,paper,Investigating ReLoRA: Effects on the Learning Dynamics of Small Language Models,Yuval Weiss; David Demitri Africa; Paula Buttery; Richard Diehl Martinez,,,blackboxnlp2025.txt
+8,2025,paper,When LRP Diverges from Leave-One-Out in Transformers,Weiqiu You; Siqi Zeng; Yao-Hung Hubert Tsai; Makoto Yamada; Han Zhao,,,blackboxnlp2025.txt
+8,2025,paper,Understanding the Side Effects of Rank-One Knowledge Editing,Ryosuke Takahashi; Go Kamoda; Benjamin Heinzerling; Keisuke Sakaguchi; Kentaro Inui,,,blackboxnlp2025.txt
+8,2025,paper,Emergent Convergence in Multi-Agent LLM Annotation,Angelina Parfenova; Alexander Denzler; Jürgen Pfeffer,,,blackboxnlp2025.txt
+8,2025,paper,PrivacyScalpel: Enhancing LLM Privacy via Interpretable Feature Intervention with Sparse Autoencoders,Ahmed Frikha; Muhammad Reza Ar Razi; Krishna Kanth Nakka; Ricardo Mendes; Xue Jiang; Xuebing Zhou,,,blackboxnlp2025.txt
+8,2025,paper,Circuit-Tracer: A New Library for Finding Feature Circuits,Michael Hanna; Mateusz Piotrowski; Jack Lindsey; Emmanuel Ameisen,,,blackboxnlp2025.txt
+8,2025,paper,The Lookahead Limitation: Why Multi-Operand Addition is Hard for LLMs,Tanja Baeumel; Josef Van Genabith; Simon Ostermann,,,blackboxnlp2025.txt
+8,2025,paper,Can LLMs Detect Ambiguous Plural Reference? An Analysis of Split-Antecedent and Mereological Reference,Dang Thi Thao Anh; Rick Nouwen; Massimo Poesio,,,blackboxnlp2025.txt
+8,2025,paper,Normative Reasoning in Large Language Models: A Comparative Benchmark from Logical and Modal Perspectives,Kentaro Ozeki; Risako Ando; Takanobu Morishita; Hirohiko Abe; Koji Mineshima; Mitsuhiro Okada,,,blackboxnlp2025.txt
+8,2025,paper,A Theorem-Proving-Based Evaluation of Neural Semantic Parsing,Hayate Funakura; Hyunsoo Kim; Koji Mineshima,,,blackboxnlp2025.txt
+8,2025,paper,A Pipeline to Assess Merging Methods via Behavior and Internals,Yutaro Sigrist; Andreas Waldis,,,blackboxnlp2025.txt
+8,2025,paper,From BERT to LLMs: Comparing and Understanding Chinese Classifier Prediction in Language Models,Ziqi Zhang; Jianfei Ma; Emmanuele Chersoni; You Jieshun; Zhaoxin Feng,,,blackboxnlp2025.txt
+8,2025,paper,Mechanistic Fine-tuning for In-context Learning,Hakaze Cho; Peng Luo; Mariko Kato; Rin Kaenbyou; Naoya Inoue,,,blackboxnlp2025.txt
+8,2025,paper,Understanding How CodeLLMs (Mis)Predict Types with Activation Steering,Francesca Lucchetti; Arjun Guha,,,blackboxnlp2025.txt
+8,2025,paper,The Unheard Alternative: Contrastive Explanations for Speech-to-Text Models,Lina Conti; Dennis Fucci; Marco Gaido; Matteo Negri; Guillaume Wisniewski; Luisa Bentivogli,,,blackboxnlp2025.txt
+8,2025,paper,Exploring Large Language Models’ World Perception: A Multi-Dimensional Evaluation through Data Distribution,Zhi Li; Jing Yang; Ying Liu,,,blackboxnlp2025.txt
+8,2025,paper,On the Representations of Entities in Auto-regressive Large Language Models,Victor Morand; Josiane Mothe; Benjamin Piwowarski,,,blackboxnlp2025.txt
+8,2025,paper,Can Language Neuron Intervention Reduce Non-Target Language Output?,Suchun Xie; Hwichan Kim; Shota Sasaki; Kosuke Yamada; Jun Suzuki,,,blackboxnlp2025.txt
+8,2025,paper,Fine-Grained Manipulation of Arithmetic Neurons,Wenyu Du; Rui Zheng; Tongxu Luo; Stephen Chung; Jie Fu,,,blackboxnlp2025.txt
+8,2025,paper,What Features in Prompts Jailbreak LLMs? Investigating the Mechanisms Behind Attacks,Nathalie Maria Kirch; Constantin Niko Weisser; Severin Field; Helen Yannakoudakis; Stephen Casper,,,blackboxnlp2025.txt
+8,2025,paper,BlackboxNLP-2025 MIB Shared Task: Improving Circuit Faithfulness via Better Edge Selection,Yaniv Nikankin; Dana Arad; Itay Itzhak; Anja Reusch; Adi Simhi; Gal Kesten; Yonatan Belinkov,,,blackboxnlp2025.txt
+8,2025,paper,BlackboxNLP-2025 MIB Shared Task: IPE: Isolating Path Effects for Improving Latent Circuit Identification,Nicolò Brunello; Andrea Cerutti; Andrea Sassella; Mark James Carman,,,blackboxnlp2025.txt
+8,2025,paper,BlackboxNLP-2025 MIB Shared Task: Exploring Ensemble Strategies for Circuit Localization Methods,Philipp Mondorf; Mingyang Wang; Sebastian Gerstner; Ahmad Dawar Hakimi; Yihong Liu; Leonor Veloso; Shijia Zhou; Hinrich Schütze; Barbara Plank,,,blackboxnlp2025.txt
+8,2025,paper,Findings of the BlackboxNLP 2025 Shared Task: Localizing Circuits and Causal Variables in Language Models,Dana Arad; Yonatan Belinkov; Hanjie Chen; Najoung Kim; Hosein Mohebbi; Aaron Mueller; Gabriele Sarti; Martin Tutek,,,blackboxnlp2025.txt
+8,2025,session,Talks and panels,,,,blackboxnlp2025.txt
+8,2025,invited,Invited talk,Verna Dankers,Talks and panels,,blackboxnlp2025.txt
+8,2025,session,Organizers,,,,blackboxnlp2025.txt
+8,2025,talk,Organizing committee,Yonatan Belinkov (organizer); Aaron Mueller (organizer); Najoung Kim (organizer); Hosein Mohebbi (organizer); Hanjie Chen (organizer); Dana Arad (organizer); Gabriele Sarti (organizer),Organizers,,blackboxnlp2025.txt
+9,2026,paper,import pandas as np: the numpy strikes back,Haotian Yang,,,blackboxnlp2026.txt
+9,2026,paper,On The Effectiveness-Fluency Trade-Off In LLM Conditioning: A Systematic Study,Iuri Macocco; Pau Rodriguez; Arno Blaas; Luca Zappella; Marco Baroni; Xavier Suau,,,blackboxnlp2026.txt
+9,2026,paper,Cultural Binding Heads in Language Models,Avrile Floro; Luca Benedetto,,,blackboxnlp2026.txt
+9,2026,paper,Lost in Specialization: Embedding Geometry and Retrieval Quality Across Specialized Corpora,Cornelia Ferner; Stefan Wegenkittl,,,blackboxnlp2026.txt
+9,2026,paper,"Compact Language, Complex Model Shifts: How and Where Ambiguity and Underspecification Affect LLMs",Michaela Regneri; Nina Scheller; Sören Laue,,,blackboxnlp2026.txt
+9,2026,paper,How Much Do Modern Embeddings Reveal? Inversion Attacks on Commercial Embedding Models,Kareem Elaasar; Cristina Lopes,,,blackboxnlp2026.txt
+9,2026,paper,Does the Greater-Than Circuit Generalize? A Reproducibility Study Across Models and Numerical Entailment,Vinay Setty,,,blackboxnlp2026.txt
+9,2026,paper,A circuit for predicting hierarchical structure in-context in Large Language Models,Tankred Saanum; Can Demircan; Samuel J. Gershman; Eric Schulz,,,blackboxnlp2026.txt
+9,2026,paper,Inside self-reflection: the geometry in multi-dimensional scoring of metacognitive structure,Praveen Suthaharan; Philip Robert Corlett; Yuen-Siang Ang,,,blackboxnlp2026.txt
+9,2026,paper,Data Attribution of Emergent Misalignment with Persona Features,Clemens Vetter; David Kaczér; Lucie Flek; Florian Mai,,,blackboxnlp2026.txt
+9,2026,paper,Specialized Attention Heads in Early Word Reconstruction,Gustaf Gren; Robert Östling; Murathan Kurfali,,,blackboxnlp2026.txt
+9,2026,paper,From Plausible to Actionable: A Position on LLM Self-Explanations,Elize Herrewijnen; Benedetta Muscato; Gizem Gezici; Fosca Giannotti,,,blackboxnlp2026.txt
+9,2026,paper,How Far Do SAE Features Persist Across LLM Layers? An Empirical Study with an FFN Pruning Application,Vaishakh Sreekanth Menon; Asif Ekbal,,,blackboxnlp2026.txt
+9,2026,paper,Decodability Is Not Computation: Examining Probing Claims,Kabir Singh Grewal,,,blackboxnlp2026.txt
+9,2026,paper,"Source Marking in Language Models: A Controlled Framework for Acquisition, Cue Sensitivity, and Reasoning",Daniil Huryn,,,blackboxnlp2026.txt
+9,2026,paper,Lost in Perception: Isolating Perceptual and Reasoning Failures in Multimodal Physics and Geometry Reasoning,Raj Jaiswal; Sree Krishna Uppalapati; Dhruvkumar Patel; Ria Khatoniar; Tanuja Ganu; Rajiv Ratn Shah,,,blackboxnlp2026.txt
+9,2026,paper,Probing for Knowledge Attribution in Large Language Models,Ivo Brink; Alexander Boer; Dennis Ulmer,,,blackboxnlp2026.txt
+9,2026,paper,Induction in Both Directions: A Mechanistic Analysis of In-Context Learning in Masked Diffusion Language Models,Andy Eduard Catruna; Emilian Radoi,,,blackboxnlp2026.txt
+9,2026,paper,What Does BERT Know about Linguistic Features: Probing Finnish Model for Text Difficulty,Yiheng Wu; Jue Hou; Roman Yangarber,,,blackboxnlp2026.txt
+9,2026,paper,Where Animacy Lives in Large Language Models: Tracing the Circuits of the Animacy Concept,Samuele Punzo; Giovanni Cinà; Sandro Pezzelle,,,blackboxnlp2026.txt
+9,2026,paper,Do Chess Explanations Reflect Model Decisions? Behavioral and Token-Level Tests of LLM Reasoning Faithfulness,Angelina Parfenova,,,blackboxnlp2026.txt
+9,2026,paper,Do Large Language Models appeal to the Senses? Narrative Embodiment in Stories told by Llama and Qwen,Stefan Arnold; Rene Gröbner,,,blackboxnlp2026.txt
+9,2026,paper,Reverse Engineering the Reversal Curse: What Entity Order in Pretraining Does and Does Not Explain,Ivan Samarskyi; Ondřej Bojar,,,blackboxnlp2026.txt
+9,2026,paper,Can Interpretation Predict Behavior on Unseen Data?,Victoria R Li; Jenny Kaufmann; Tian Qin; Martin Wattenberg; David Alvarez-Melis; Naomi Saphra,,,blackboxnlp2026.txt
+9,2026,paper,Multiple Recovery Paths in a Lesioned Transformer: Internal Rerouting and Readout Remapping,Lorenzo Cannata; Uri Hasson,,,blackboxnlp2026.txt
+9,2026,paper,Testing the Limits of Truth Directions in LLMs,Angelos Poulis; Mark Crovella; Evimaria Terzi,,,blackboxnlp2026.txt
+9,2026,paper,Forcing a Letter Suppresses Refusal: Mechanistic Evidence from WMDP,Anna Antipova; Stepan Epifantsev; Oleg Chernikov; Leon Strelkov; Alexey Dontsov,,,blackboxnlp2026.txt
+9,2026,paper,Rewired or Gated? How Instruction Tuning Shapes Knowledge-Conflict Circuits in LLMs,Shubham Santosh Pandere; Gautam Ranka; Ritika Varshney; Navya Deshmukh; Roushni Sareen; Roshan Kumar Singh,,,blackboxnlp2026.txt
+9,2026,paper,Belief or Circuitry? Causal Evidence for In-Context Graph Learning,Katharine Kowalyshyn; Timothy Duggan; Daniel Little; Michael C Hughes,,,blackboxnlp2026.txt
+9,2026,paper,Does Out-of-Sight Equal Out-of-Mind in CoT Monitorability?,Pedro Ferreira; Wilker Aziz; Ivan Titov,,,blackboxnlp2026.txt
+9,2026,paper,Linear Layer Repair: Residual-Controlled Layer Profiling for Fault-Tolerant Transformer Inference,Jiya Sheetal Rathi; André Bauer,,,blackboxnlp2026.txt
+9,2026,paper,Pitfalls in Evaluating Interpretability Agents,Tal Haklay; Nikhil Prakash; Sana Pandey; Antonio Torralba; Aaron Mueller; Jacob Andreas; Tamar Rott Shaham; Yonatan Belinkov,,,blackboxnlp2026.txt
+9,2026,paper,Zipf Made Me Do It: A Causal Account of Outlier Dimensions,Kartik Sharma; Shreshth Rai; Nikunj Gupta; Dinesh K Vishwakarma,,,blackboxnlp2026.txt
+9,2026,paper,"Are Arithmetic Heuristic Neurons Form-Invariant? A Mechanistic Analysis of Symbols, Text, and Code in LLMs",Sharath Naganna; Tanvir Ahmed Sijan; Uddipta Kalita,,,blackboxnlp2026.txt
+9,2026,paper,A Multi-Dimensional Evaluation of Explainability in Media Bias Detection,Ting Chen; Chengjun Zhang; Benjamin M. Ampel; Sagar Samtani,,,blackboxnlp2026.txt
+9,2026,paper,Automatically Interpreting Attribution Graphs via Probe Prompting,Giuseppe Birardi; Gonçalo Paulo,,,blackboxnlp2026.txt
+9,2026,paper,"Sampling Reveals Style: Unsupervised, Training-Free Discovery of Prompt-Conditional Stylistic Axes in LLM Activations",Ajit Mallavarapu; Ziwei Gu,,,blackboxnlp2026.txt
+9,2026,paper,Compositional Multilingual and Behavioral Attribute Steering,Hyun Gu Kang; Daniil Gurgurov; Tanja Baeumel; Josef Van Genabith; Simon Ostermann,,,blackboxnlp2026.txt
+9,2026,paper,Are XAI Metrics Meaningful Proxies for Human Judgment? Evaluation Explanation Quality in Claim Matching,Jaroslav Kopcan; Ľuboš Kriš; Qiwei Peng; Miroslav Blstak; Vera Schmitt,,,blackboxnlp2026.txt
+9,2026,paper,"Your Judge Inherits Your Prompt: In-Context Label Bias in an LLM-as-Judge Is Directional, Not Symmetric",Abdullah Ahmad; Ahmed J O Ahmed; Luca Citi,,,blackboxnlp2026.txt
+9,2026,paper,Attend or Perish: Benchmarking Attention on Algorithmic Reasoning,Michal Spiegel; Michal Štefánik; Marek Kadlčík; Valeria Ruscio; Martin Fajčík; Josef Kuchař,,,blackboxnlp2026.txt
+9,2026,paper,Dissecting Lie Expectancy in Language Models,Xingyuan Zhao; Seana Coulson,,,blackboxnlp2026.txt
+9,2026,paper,The Geometry of Political Abstraction in Large Language Models,Noé Durandard; Saurabh Dhawan; Thierry Poibeau,,,blackboxnlp2026.txt
+9,2026,paper,How Much Sonority Structure Do Phonotactic Language Models Learn from Distribution?,Jia Can Xu; Mario Giulianelli,,,blackboxnlp2026.txt
+9,2026,paper,Do ICL and Finetuned Misalignment Share a Causal Component? Evidence from Risky Financial Advice,Albrave Raphael Albayda,,,blackboxnlp2026.txt
+9,2026,paper,From Rage to Refusal : Using Social-Media Data to Steer Hostility-Related Affect in LLMs,Gayatri Krishnakumar; Maximilian Puelma Touzel; Zachary Yang; Jean-François Godbout; Reihaneh Rabbany,,,blackboxnlp2026.txt
+9,2026,paper,Where Does Authorship Signal Emerge in Encoder-Based Language Models?,Francis Kulumba; Guillaume Vimont; Laurent Romary; Florian Cafiero,,,blackboxnlp2026.txt
+9,2026,paper,A Survey on the Linear Representation Hypothesis,Sewoong Lee; Marc E. Canby; Ikhyun Cho; Julia Hockenmaier,,,blackboxnlp2026.txt
+9,2026,paper,The Latin Substrate: How Language Models Represent and Mediate Script Choice,Daniil Gurgurov; Alan Saji; Katharina Trinley; Josef Van Genabith; Simon Ostermann,,,blackboxnlp2026.txt
+9,2026,paper,MACE-XAI: A Multi-Agent Crowd Evaluation Framework for Robust Natural Language Explanations,Renato Okabayashi Miyaji,,,blackboxnlp2026.txt
+9,2026,paper,Automated Taxonomy Discovery for Interpretable Diagnosis of Multi-Hop Question Answering Datasets,Ryoji Osaki; Masaki Asada; Makoto Miwa,,,blackboxnlp2026.txt
+9,2026,paper,Explaining the Influence of Nonverbal Streams Across Sentence Types,Lipisha Chaudhary; Ifeoma Nwogu,,,blackboxnlp2026.txt
+9,2026,paper,MERGE: Minimal Expression-Replacement GEneralization Test for Natural Language Inference,Mădălina Zgreabăn; Tejaswini Deoskar; Lasha Abzianidze,,,blackboxnlp2026.txt
+9,2026,paper,The Geometry of Metaphor: Probing and Steering Metaphor Representations in Large Language Models,Shihui Li; Mette Friis Andersen; Martha Lewis,,,blackboxnlp2026.txt
+9,2026,paper,"When Context Misleads: Surprisal, Energy and Attention Entropy as Metrics of Coherence Illusions in LLMs",Ece Takmaz; Nitin Kumar; Li Kloostra; Jakub Dotlacil,,,blackboxnlp2026.txt
+9,2026,paper,Present but Barely Used: Reproducing the Emergent Othello World Model in a Masked Diffusion Language Model,Éric Jacopin,,,blackboxnlp2026.txt
+9,2026,paper,Do Function Vectors and Task Vectors Generalize? A Reproducibility Study Across Model Families and Scale,Serendeep Rudraraju,,,blackboxnlp2026.txt
+9,2026,paper,Memory vs. Context? Influential Factors of Factual Recall in Language Models,Guilhem Fouilhé; Nicholas Asher; Philippe Muller,,,blackboxnlp2026.txt
+9,2026,paper,Demystifying Entropy-based Selection for Chain-of-Thought Compression in Large Reasoning Models,Sara Candussio; Daniel Scalena; Elisabetta Fersini; Luca Bortolussi; Malvina Nissim; Gabriele Sarti,,,blackboxnlp2026.txt
+9,2026,paper,Limitations of Automated Simulatability: LLM Simulators Can Bypass Explanations,Antonin Poché; Fanny Jourdan; Nils Feldhus; Qianli Wang; Jing Yang; Simon Ostermann; Nicholas Asher; Philippe Muller; Vera Schmitt,,,blackboxnlp2026.txt
+9,2026,paper,Recurrence Is Not Enough: Causally Validating Multilingual SAE Translation Features in Gemma 2 and 3,Giang Son Nguyen; Nhi Ngoc-Yen Nguyen; Wray Buntine; Dung D. Le,,,blackboxnlp2026.txt
+9,2026,paper,Reproducing and Evaluating the Generalizability of Subliminal Learning in Open-Weight Models,Daan van der Weijden; Nathan Brack; Selene Baez Santamaria,,,blackboxnlp2026.txt
+9,2026,paper,Can Sparse AutoEncoder-Based Interpretability Demonstrate Geographic Knowledge Beyond Orthographic Features?,Thomas Hitchon; Rémy Decoupes; Adrien Guille,,,blackboxnlp2026.txt
+9,2026,paper,"Inoculate or Reflect? Two Training Interventions Under Prompting, Steering, and Patching",Ayesha Imran; Muhammad Aaliyan,,,blackboxnlp2026.txt
+9,2026,paper,Is Refusal Direction Universal across Low-Resourced Languages?,Anastasia Ivanova,,,blackboxnlp2026.txt
+9,2026,paper,Scale-Invariant Normalization Hides Activation Scaling: Why Patch Site Matters for Demographic Bias Localization in Clinical Text Generation,Yoana Tsoneva; Fedor Splitt; Awsam Agbaria; Alexandra Tsiakalou; Jing Yang; Vera Schmitt,,,blackboxnlp2026.txt
+9,2026,paper,Probing Without Labels: Contrast-only Reproductions of Interpretability Results,Stefan F. Schouten; Peter Bloem,,,blackboxnlp2026.txt
+9,2026,paper,"Reproducing the Results, But not the Interpretations: Evidence for Artifacts in Automatic Creativity Scoring with LLMs",Carl Hermany; Omar Momen; Sina Zarrieß,,,blackboxnlp2026.txt
+9,2026,paper,Claude reinvestigates herself: A replication of different types of syntactic agreement recruit the same units in LLMs,Elena Polyakova; Shivan Arora; Suchir Salhan; Paula Buttery,,,blackboxnlp2026.txt
+9,2026,paper,Are Latent Reasoning Tokens Unnecessary for Model Performance?,Austin Long; Colin Paterson; Jing Xu,,,blackboxnlp2026.txt
+9,2026,paper,"Same Sink, Different Plumbing: Reproducing and Refining the Mechanism of Attention Sinks",Abdullah Al Zubayer; Syed Naveed Mahmood; Md Rezaur Rahman Bhuiyan; Mir Md Mohiuddin Abrar; Jareen Tasneem Khondaker; Tasfia Zaman; Farig Sadeque,,,blackboxnlp2026.txt
+9,2026,paper,Development of Linear Truth Encodings in Language Models: A Replication Study,Mingchuan Zou; Suchir Salhan; Paula Buttery,,,blackboxnlp2026.txt
+9,2026,paper,Stress-Testing Random-Vector Controls for Activation Steering,Behnood Mashayekhi; Parsa Hosseini; Arian Amiramjadi,,,blackboxnlp2026.txt
+9,2026,paper,Reproducing Transparent and Scrutable Recommendations: Exploring Open-Weight Models via Natural-Language User Profiles,Noah Mamié; Laurin van den Bergh,,,blackboxnlp2026.txt
+9,2026,session,Talks and panels,,,,blackboxnlp2026.txt
+9,2026,invited,Invited talk,Sheridan Feucht,Talks and panels,,blackboxnlp2026.txt
+9,2026,invited,Invited talk,Michael Hahn,Talks and panels,,blackboxnlp2026.txt
+9,2026,session,Organizers,,,,blackboxnlp2026.txt
+9,2026,talk,Organizing committee,Dana Arad (organizer); Yonatan Belinkov (organizer); Hanjie Chen (organizer); Nils Feldhus (organizer); Aaron Mueller (organizer); Hosein Mohebbi (organizer); Gabriele Sarti (organizer); Martin Tutek (organizer),Organizers,,blackboxnlp2026.txt

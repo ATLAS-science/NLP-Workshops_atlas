@@ -10,4 +10,7 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2018, dates: "July 15-20, 2018", place: "Melbourne, Australia", web: "https://aclanthology.org/volumes/W18-32/", program: "calcs2018.txt", checked: true, host: acl}
+- {n: 1, year: 2014, dates: "October 25-29, 2014", place: "Doha, Qatar", web: "https://aclanthology.org/volumes/W14-39/", program: "calcs2014.txt", checked: true, host: emnlp}
+- {n: 2, year: 2016, dates: "November 1-5, 2016", place: "Austin, TX, USA", web: "https://aclanthology.org/volumes/W16-58/", program: "calcs2016.txt", checked: true, host: emnlp}
+- {n: 3, year: 2018, dates: "July 15-20, 2018", place: "Melbourne, Australia", web: "https://aclanthology.org/volumes/W18-32/", program: "calcs2018.txt", checked: true, host: acl}
+- {n: 4, year: 2023, dates: "December 6-10, 2023", place: "Singapore", web: "https://aclanthology.org/volumes/2023.calcs-1/", program: "calcs2023.txt", checked: true, host: emnlp}

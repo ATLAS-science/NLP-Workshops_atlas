@@ -1,16 +1,34 @@
 edition,year,kind,title,people,session,track,programme
-1,2016,paper,Automatic Annotation of Structured Facts in Images,Mohamed Elhoseiny; Scott Cohen; Walter Chang; Brian Price; Ahmed Elgammal,,,visionlang2016.txt
-1,2016,paper,Combining Lexical and Spatial Knowledge to Predict Spatial Relations between Objects in Images,Manuela Hürlimann; Johan Bos,,,visionlang2016.txt
-1,2016,paper,Focused Evaluation for Image Description with Binary Forced-Choice Tasks,Micah Hodosh; Julia Hockenmaier,,,visionlang2016.txt
-1,2016,paper,Leveraging Captions in the Wild to Improve Object Detection,Mert Kilickaya; Nazli Ikizler-Cinbis; Erkut Erdem; Aykut Erdem,,,visionlang2016.txt
-1,2016,paper,Natural Language Descriptions of Human Activities Scenes: Corpus Generation and Analysis,Nouf Alharbi; Yoshihiko Gotoh,,,visionlang2016.txt
-1,2016,paper,Interactively Learning Visually Grounded Word Meanings from a Human Tutor,Yanchao Yu; Arash Eshghi; Oliver Lemon,,,visionlang2016.txt
-1,2016,paper,Pragmatic Factors in Image Description: The Case of Negations,Emiel van Miltenburg; Roser Morante; Desmond Elliott,,,visionlang2016.txt
-1,2016,paper,Building a Bagpipe with a Bag and a Pipe: Exploring Conceptual Combination in Vision,Sandro Pezzelle; Ravi Shekhar; Raffaella Bernardi,,,visionlang2016.txt
-1,2016,paper,"Exploring Different Preposition Sets, Models and Feature Sets in Automatic Generation of Spatial Image Descriptions",Anja Belz; Adrian Muscat; Brandon Birmingham,,,visionlang2016.txt
-1,2016,paper,Multi30K: Multilingual English-German Image Descriptions,Desmond Elliott; Stella Frank; Khalil Sima’an; Lucia Specia,,,visionlang2016.txt
-1,2016,paper,"“Look, some Green Circles!”: Learning to Quantify from Images",Ionut Sorodoc; Angeliki Lazaridou; Gemma Boleda; Aurélie Herbelot; Sandro Pezzelle; Raffaella Bernardi,,,visionlang2016.txt
-1,2016,paper,Text2voronoi: An Image-driven Approach to Differential Diagnosis,Alexander Mehler; Tolga Uslu; Wahed Hemati,,,visionlang2016.txt
-1,2016,paper,Detecting Visually Relevant Sentences for Fine-Grained Classification,Olivia Winn; Madhavan Kavanur Kidambi; Smaranda Muresan,,,visionlang2016.txt
-1,2016,session,Organizers,,,,visionlang2016.txt
-1,2016,talk,Organizing committee,Anja Belz (organizer); Erkut Erdem (organizer); Krystian Mikolajczyk (organizer); Katerina Pastra (organizer),Organizers,,visionlang2016.txt
+1,2015,paper,Visually-Verifiable Textual Entailment: A Challenge Task for Combining Language and Vision,Jayant Krishnamurthy,,,visionlang2015.txt
+1,2015,paper,Computational Integration of Human Vision and Natural Language through Bitext Alignment,Preethi Vaidyanathan; Emily Prud’hommeaux; Cecilia O. Alm; Jeff B. Pelz; Anne R. Haake,,,visionlang2015.txt
+1,2015,paper,Towards Reliable Automatic Multimodal Content Analysis,Olli-Philippe Lautenbacher; Liisa Tiittula; Maija Hirvonen; Jorma Laaksonen; Mikko Kurimo,,,visionlang2015.txt
+1,2015,paper,Lingusitic Analysis of Multi-Modal Recurrent Neural Networks,Ákos Kádár; Grzegorz Chrupała; Afra Alishahi,,,visionlang2015.txt
+1,2015,paper,Defining Visually Descriptive Language,Robert Gaizauskas; Josiah Wang; Arnau Ramisa,,,visionlang2015.txt
+1,2015,paper,Semantic Tuples for Evaluation of Image to Sentence Generation,Lily D. Ellebracht; Arnau Ramisa; Pranava Swaroop Madhyastha; Jose Cordero-Rama; Francesc Moreno-Noguer; Ariadna Quattoni,,,visionlang2015.txt
+1,2015,paper,Image Representations and New Domains in Neural Image Captioning,Jack Hessel; Nicolas Savva; Michael Wilber,,,visionlang2015.txt
+1,2015,paper,Image with a Message: Towards Detecting Non-Literal Image Usages by Visual Linking,Lydia Weiland; Laura Dietz; Simone Paolo Ponzetto,,,visionlang2015.txt
+1,2015,paper,Visual Classifier Prediction by Distributional Semantic Embedding of Text Descriptions,Mohamed Elhoseiny; Ahmed Elgammal,,,visionlang2015.txt
+1,2015,paper,Understanding Urban Land Use through the Visualization of Points of Interest,Evgheni Polisciuc; Ana Alves; Penousal Machado,,,visionlang2015.txt
+1,2015,paper,Comparing Attribute Classifiers for Interactive Language Grounding,Yanchao Yu; Arash Eshghi; Oliver Lemon,,,visionlang2015.txt
+1,2015,paper,Generating Semantically Precise Scene Graphs from Textual Descriptions for Improved Image Retrieval,Sebastian Schuster; Ranjay Krishna; Angel Chang; Li Fei-Fei; Christopher D. Manning,,,visionlang2015.txt
+1,2015,paper,Do Distributed Semantic Models Dream of Electric Sheep? Visualizing Word Representations through Image Synthesis,Angeliki Lazaridou; Dat Tien Nguyen; Marco Baroni,,,visionlang2015.txt
+1,2015,paper,A Weighted Combination of Text and Image Classifiers for User Gender Inference,Tomoki Taniguchi; Shigeyuki Sakaki; Ryosuke Shigenaka; Yukihiro Tsuboshita; Tomoko Ohkuma,,,visionlang2015.txt
+1,2015,paper,Coupling Natural Language Processing and Animation Synthesis in Portuguese Sign Language Translation,Inês Almeida; Luisa Coheur; Sara Candeias,,,visionlang2015.txt
+1,2015,paper,Describing Spatial Relationships between Objects in Images in English and French,Anja Belz; Adrian Muscat; Maxime Aberton; Sami Benjelloun,,,visionlang2015.txt
+1,2015,session,Organizers,,,,visionlang2015.txt
+1,2015,talk,Organizing committee,Anja Belz (organizer); Luisa Coheur (organizer); Vittorio Ferrari (organizer); Marie-Francine Moens (organizer); Katerina Pastra (organizer); Ivan Vulić (organizer),Organizers,,visionlang2015.txt
+2,2016,paper,Automatic Annotation of Structured Facts in Images,Mohamed Elhoseiny; Scott Cohen; Walter Chang; Brian Price; Ahmed Elgammal,,,visionlang2016.txt
+2,2016,paper,Combining Lexical and Spatial Knowledge to Predict Spatial Relations between Objects in Images,Manuela Hürlimann; Johan Bos,,,visionlang2016.txt
+2,2016,paper,Focused Evaluation for Image Description with Binary Forced-Choice Tasks,Micah Hodosh; Julia Hockenmaier,,,visionlang2016.txt
+2,2016,paper,Leveraging Captions in the Wild to Improve Object Detection,Mert Kilickaya; Nazli Ikizler-Cinbis; Erkut Erdem; Aykut Erdem,,,visionlang2016.txt
+2,2016,paper,Natural Language Descriptions of Human Activities Scenes: Corpus Generation and Analysis,Nouf Alharbi; Yoshihiko Gotoh,,,visionlang2016.txt
+2,2016,paper,Interactively Learning Visually Grounded Word Meanings from a Human Tutor,Yanchao Yu; Arash Eshghi; Oliver Lemon,,,visionlang2016.txt
+2,2016,paper,Pragmatic Factors in Image Description: The Case of Negations,Emiel van Miltenburg; Roser Morante; Desmond Elliott,,,visionlang2016.txt
+2,2016,paper,Building a Bagpipe with a Bag and a Pipe: Exploring Conceptual Combination in Vision,Sandro Pezzelle; Ravi Shekhar; Raffaella Bernardi,,,visionlang2016.txt
+2,2016,paper,"Exploring Different Preposition Sets, Models and Feature Sets in Automatic Generation of Spatial Image Descriptions",Anja Belz; Adrian Muscat; Brandon Birmingham,,,visionlang2016.txt
+2,2016,paper,Multi30K: Multilingual English-German Image Descriptions,Desmond Elliott; Stella Frank; Khalil Sima’an; Lucia Specia,,,visionlang2016.txt
+2,2016,paper,"“Look, some Green Circles!”: Learning to Quantify from Images",Ionut Sorodoc; Angeliki Lazaridou; Gemma Boleda; Aurélie Herbelot; Sandro Pezzelle; Raffaella Bernardi,,,visionlang2016.txt
+2,2016,paper,Text2voronoi: An Image-driven Approach to Differential Diagnosis,Alexander Mehler; Tolga Uslu; Wahed Hemati,,,visionlang2016.txt
+2,2016,paper,Detecting Visually Relevant Sentences for Fine-Grained Classification,Olivia Winn; Madhavan Kavanur Kidambi; Smaranda Muresan,,,visionlang2016.txt
+2,2016,session,Organizers,,,,visionlang2016.txt
+2,2016,talk,Organizing committee,Anja Belz (organizer); Erkut Erdem (organizer); Krystian Mikolajczyk (organizer); Katerina Pastra (organizer),Organizers,,visionlang2016.txt

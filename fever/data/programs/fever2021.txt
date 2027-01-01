@@ -1,0 +1,26 @@
+# FEVER 2021, held with EMNLP 2021
+# source: https://aclanthology.org/volumes/2021.fever-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+The Fact Extraction and VERification Over Unstructured and Structured information (FEVEROUS) Shared Task | Rami Aly {Rami Aly Dblpcecxidfb}; Zhijiang Guo {Zhijiang Guo Dblpedxgbeh}; Michael Sejr Schlichtkrull {Michael Schlichtkrull Dblpbigxhajb}; James Thorne {James Thorne Dblpcaexbdia}; Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}; Christos Christodoulopoulos {Christos Christodoulopoulos Dblpicxbjag}; Oana Cocarascu {Oana Cocarascu Dblpbifxhfhg}; Arpit Mittal {Arpit Mittal Dblpcaxgbeh}
+Evidence Selection as a Token-Level Prediction Task | Dominik Stammbach {Dominik Stammbach Dblpcecxeggg}
+Graph Reasoning with Context-Aware Linearization for Interpretable Fact Extraction and Verification | Neema Kotonya {Neema Kotonya Dblpcbixfhif}; Thomas Spooner {Thomas Spooner Dblpcbixfejd}; Daniele Magazzeni {Daniele Magazzeni Dblpbexeghc}; Francesca Toni {Francesca Toni Dblptxfrancescatoni}
+FaBULOUS: Fact-checking Based on Understanding of Language Over Unstructured and Structured information | Mostafa Bouziane {Mostafa Bouziane Dblpchhxaffj}; Hugo Perrin {Hugo Perrin Dblpchhxahgi}; Amine Sadeq {Amine Sadeq Dblpchhxahde}; Thanh Nguyen; Aurélien Cluzeau {Aurélien Cluzeau Dblpchhxagib}; Julien Mardas {Julien Mardas Dblpchhxaica}
+Team Papelo at FEVEROUS: Multi-hop Evidence Pursuit | Christopher Malon {Christopher Malon Dblpchxgbad}
+Modeling Entity Knowledge for Fact Verification | Yang Liu {Yang Liu Dblpfbxdhbaybce}; Chenguang Zhu {Chenguang Zhu Dblpeixhfdgyb}; Michael Zeng {Michael Zeng Dblpcdcxbiggyb}
+Verdict Inference with Claim and Retrieved Elements Using RoBERTa | In-Zu Gi; Ting-Yu Fang {Ting-Yu Fang Dblpeabxfbda}; Richard Tzong-Han Tsai {Richard Tzong-Han Tsai Dblptxtzonghantsai}
+Stance Detection in German News Articles | Laura Mascarell {Laura Mascarell Dblpbdgxihca}; Tatyana Ruzsics {Tatyana Ruzsics Dblpcadxigij}; Christian Schneebeli {Christian Schneebeli Dblpcijxcaic}; Philippe Schlattner {Philippe Schlattner Dblpcffxgeij}; Luca Campanella; Severin Klingler {Severin Klingler Dblpiexjhdf}; Cristina Kadar {Cristina Kadar Dblpgjxhcaj}
+FANG-COVID: A New Large-Scale Benchmark Dataset for Fake News Detection in German | Justus Mattern {Justus Mattern Dblpdbhxaebf}; Yu Qiao {Yu Qiao Dblpbibxciidyf}; Elma Kerz {Elma Kerz Dblpbhgxdehi}; Daniel Wiechmann {Daniel Wiechmann Dblpbhgxdhic}; Markus Strohmaier {Markus Strohmaier Dblpabxggfj}
+Combining sentence and table evidence to predict veracity of factual claims using TaPaS and RoBERTa | Martin Funkquist {Martin Funkquist Dblpddgxeehf}
+Automatic Fact-Checking with Document-level Annotations using BERT and Multiple Instance Learning | Aalok Sathe {Aalok Sathe Dblpcggxbbcj}; Joonsuk Park {Joonsuk Park Dblpfaxjhbh}
+Neural Re-rankers for Evidence Retrieval in the FEVEROUS Task | Mohammed Saeed {Mohammed Saeed Dblpajxfadfyc}; Giulio Alfarano {Giulio Alfarano Dblpdcgxfjeb}; Khai Nguyen {Khai Nguyen Dblpbcaxedai}; Duc Pham {Duc Pham Dblpddexffic}; Raphael Troncy {Raphael Troncy Dblpabxbhgi}; Paolo Papotti {Paolo Papotti Dblppxpaolopapotti}
+A Fact Checking and Verification System for FEVEROUS Using a Zero-Shot Learning Approach | Orkun Temiz {Orkun Temiz Dblpdfcxcbjf}; Özgün Ozan Kılıç {Özgün Ozan Kılıç Dblpceixjgac}; Arif Ozan Kızıldağ; Tuğba Taşkaya Temizel {Tuğba Taşkaya Temizel Dblpjbxgcab}
+@session Talks and panels |
+@invited Invited talk | Mohit Bansal {Mohit Bansal Dblpdcxfced}
+@invited Invited talk | Mirella Lapata {Mirella Lapata Dblpfjxghab}
+@invited Invited talk | Maria Liakata {Maria Liakata Dblpgfxgcge}
+@invited Invited talk | Pasquale Minervini {Pasquale Minervini Dblpfixbabec}
+@invited Invited talk | Preslav Nakov {Preslav Nakov Dblpbjxbjeh}
+@invited Invited talk | Brendan Nyhan {Brendan Nyhan Dblpjexifhg}
+@invited Invited talk | Steven Novella
+@session Organizers |
+@talk Organizing committee | Rami Aly {Rami Aly Dblpcecxidfb} [organizer]; Christos Christodoulopoulos {Christos Christodoulopoulos Dblpicxbjag} [organizer]; Oana Cocarascu {Oana Cocarascu Dblpbifxhfhg} [organizer]; Zhijiang Guo {Zhijiang Guo Dblpedxgbeh} [organizer]; Arpit Mittal {Arpit Mittal Dblpcaxgbeh} [organizer]; Michael Schlichtkrull {Michael Schlichtkrull Dblpbigxhajb} [organizer]; James Thorne {James Thorne Dblpcaexbdia} [organizer]; Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb} [organizer]

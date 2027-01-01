@@ -1,0 +1,30 @@
+# NLP+CSS 2022, held with EMNLP 2022
+# source: https://aclanthology.org/volumes/2022.nlpcss-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Improving the Generalizability of Text-Based Emotion Detection by Leveraging Transformers with Psycholinguistic Features | Sourabh Zanwar {Sourabh Zanwar Dblpdagxbdee}; Daniel Wiechmann {Daniel Wiechmann Dblpbhgxdhic}; Yu Qiao {Yu Qiao Dblpbibxciidyf}; Elma Kerz {Elma Kerz Dblpbhgxdehi}
+Fine-Grained Extraction and Classification of Skill Requirements in German-Speaking Job Ads | Ann-sophie Gnehm {Ann-Sophie Gnehm Dblpcdhxbgha}; Eva Bühlmann {Eva Bühlmann Dblpddaxhajj}; Helen Buchs; Simon Clematide {Simon Clematide Dblpacxccej}
+Experiencer-Specific Emotion and Appraisal Prediction | Maximilian Wegge {Maximilian Wegge Dblpdbhxafhe}; Enrica Troiano {Enrica Troiano Dblpccixffdg}; Laura Oberländer {Laura Oberländer Dblpchgxggef}; Roman Klinger {Roman Klinger Dblpcbxebid}
+Understanding Narratives from Demographic Survey Data: a Comparative Study with Multiple Neural Topic Models | Xiao Xu; Gert Stulp {Gert Stulp Dblpchjxjdec}; Antal Van Den Bosch {Antal Van Den Bosch Dblpbxavdbosch}; Anne Gauthier {Anne Gauthier Dblpefaxijid}
+To Prefer or to Choose? Generating Agency and Power Counterfactuals Jointly for Gender Bias Mitigation | Maja Stahl {Maja Stahl Dblpddbxeefh}; Maximilian Spliethöver {Maximilian Spliethöver Dblpcchxffjb}; Henning Wachsmuth {Henning Wachsmuth Dblphdxjcib}
+Conspiracy Narratives in the Protest Movement Against COVID-19 Restrictions in Germany. A Long-term Content Analysis of Telegram Chat Groups | Manuel Weigand; Maximilian Weber {Maximilian Weber Dblpbiixjege}; Johannes Gruber {Johannes B. Gruber Dblpdhfxdebg}
+Conditional Language Models for Community-Level Linguistic Variation | Bill Noble {Bill Noble Dblpbcixdigh}; Jean-philippe Bernardy {Jean-philippe Bernardy Dblpehxjcj}
+Understanding Interpersonal Conflict Types and their Impact on Perception Classification | Charles Welch {Charles Welch Dblpbdcxbahg}; Joan Plepi {Joan Plepi Dblpcihxjgga}; Béla Neuendorf {Béla Neuendorf Dblpdcaxegdb}; Lucie Flek {Lucie Flek Dblpcgixbaej}
+Examining Political Rhetoric with Epistemic Stance Detection | Ankita Gupta {Ankita Gupta Dblpbgaxddje}; Su Lin Blodgett {Su Lin Blodgett Dblpbicxcade}; Justin H Gross {Justin H Gross Dblpbdixcdgc}; Brendan O’Connor {Brendan O’Connor Dblpbaxbeib}
+Linguistic Elements of Engaging Customer Service Discourse on Social Media | Sonam Singh {Sonam Singh Dblpbccxbjaj}; Anthony Rios {Anthony Rios Dblpbddxbich}
+Measuring Harmful Representations in Scandinavian Language Models | Samia Touileb {Samia Touileb Dblpbeixefcg}; Debora Nozza {Debora Nozza Dblpbfhxjifj}
+Can Contextualizing User Embeddings Improve Sarcasm and Hate Speech Detection? | Kim Breitwieser {Kim Breitwieser Dblpdaexdccd}
+Professional Presentation and Projected Power: A Case Study of Implicit Gender Information in English CVs | Jinrui Yang {Jinrui Yang Dblpchcxbbcc}; Sheilla Njoto {Sheilla Njoto Dblpddexbdfh}; Marc Cheong {Marc Cheong Dblpbgxhfdg}; Leah Ruppanner {Leah Ruppanner Dblpddexbcdc}; Lea Frermann {Lea Frermann Dblpbbhxeaeb}
+Detecting Dissonant Stance in Social Media: The Role of Topic Exposure | Vasudha Varadarajan {Vasudha Varadarajan Dblpcfjxagfg}; Nikita Soni {Nikita Soni Dblpcdjxjdbcyc}; Weixi Wang {Weixi Wang Dblpbgbxjjcj}; Christian Luhmann {Christian Luhmann Dblpbfixiibe}; H. Andrew Schwartz {H. Andrew Schwartz Dblpegxdeda}; Naoya Inoue {Naoya Inoue Dblpeixegbi}
+An Analysis of Acknowledgments in NLP Conference Proceedings | Winston Wu {Winston Wu Dblpcbjxfgdh}
+Extracting Associations of Intersectional Identities with Discourse about Institution from Nigeria | Pavan Kantharaju {Pavan Kantharaju Dblpcabxfdie}; Sonja Schmer-galunder {Sonja Schmer-galunder Dblpafxiihi}
+OLALA: Object-Level Active Learning for Efficient Document Layout Annotation | Zejiang Shen {Zejiang Shen Dblpcdjxcgia}; Weining Li {Weining Li Dblpcdfxchhi}; Jian Zhao; Yaoliang Yu {Yaoliang Yu Dblpjaxejij}; Melissa Dell {Melissa Dell Dblpcgdxdefb}
+Towards Few-Shot Identification of Morality Frames using In-Context Learning | Shamik Roy {Shamik Roy Dblpchexgjic}; Nishanth Sridhar Nakshatri {Nishanth Sridhar Nakshatri Dblpddjxhcii}; Dan Goldwasser {Dan Goldwasser Dblpdixddic}
+Utilizing Weak Supervision to Create S3D: A Sarcasm Annotated Dataset | Jordan Painter {Jordan Painter Dblpdjaxggjb}; Helen Treharne {Helen Treharne Dblpdhxfhgb}; Diptesh Kanojia {Diptesh Kanojia Dblpbchxabid}
+A Robust Bias Mitigation Procedure Based on the Stereotype Content Model | Eddie Ungless {Eddie Ungless Dblpddbxjjef}; Amy Rafferty {Amy Rafferty Dblpddaxjjjg}; Hrichika Nag {Hrichika Nag Dblpddbxjhib}; Björn Ross {Björn Ross Dblpbjexcefd}
+Who is GPT-3? An exploration of personality, values and demographics | Marilù Miotto {Marilù Miotto Dblpddaxcigf}; Nicola Rossberg {Nicola Rossberg Dblpddaxcdfb}; Bennett Kleinberg {Bennett Kleinberg Dblpcafxdaif}
+@session Talks and panels |
+@invited Tackling social challenges with data science and AI | Jisun An {Jisun An Dblpbjxhdfe}
+@invited Invited talk | Elliot Ash {Elliot Ash Dblpeehxjgde}
+@invited Challenges in NLP for Analyzing Social Media during Emerging Events | Anjalie Field {Anjalie Field Dblpcajxjghi}
+@session Organizers |
+@talk Organizing committee | David Bamman {David Bamman Dblpdjxfhjj} [organizer]; Dirk Hovy {Dirk Hovy Dblpicxibfj} [organizer]; David Jurgens {David Jurgens Dblpeixegbd} [organizer]; Katherine Keith {Katherine A. Keith Dblpcadxidei} [organizer]; Brendan O'Connor {Brendan O’Connor Dblpbaxbeib} [organizer]; Svitlana Volkova {Svitlana Volkova Dblpbjxigaj} [organizer]

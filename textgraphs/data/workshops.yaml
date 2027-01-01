@@ -14,5 +14,8 @@
 - {n: 2, year: 2010, dates: "July 11-16, 2010", place: "Uppsala, Sweden", web: "https://aclanthology.org/volumes/W10-23/", program: "textgraphs2010.txt", checked: true, host: acl}
 - {n: 3, year: 2011, dates: "June 19-24, 2011", place: "Portland, OR, USA", web: "https://aclanthology.org/volumes/W11-11/", program: "textgraphs2011.txt", checked: true, host: acl}
 - {n: 4, year: 2012, dates: "July 8-14, 2012", place: "Jeju, South Korea", web: "https://aclanthology.org/volumes/W12-41/", program: "textgraphs2012.txt", checked: true, host: acl}
-- {n: 5, year: 2017, dates: "July 30 - August 4, 2017", place: "Vancouver, Canada", web: "https://aclanthology.org/volumes/W17-24/", program: "textgraphs2017.txt", checked: true, host: acl}
-- {n: 6, year: 2024, dates: "August 11-16, 2024", place: "Bangkok, Thailand", web: "https://aclanthology.org/volumes/2024.textgraphs-1/", program: "textgraphs2024.txt", checked: true, host: acl}
+- {n: 5, year: 2013, dates: "October 18-21, 2013", place: "Seattle, WA, USA", web: "https://aclanthology.org/volumes/W13-50/", program: "textgraphs2013.txt", checked: true, host: emnlp}
+- {n: 6, year: 2014, dates: "October 25-29, 2014", place: "Doha, Qatar", web: "https://aclanthology.org/volumes/W14-37/", program: "textgraphs2014.txt", checked: true, host: emnlp}
+- {n: 7, year: 2017, dates: "July 30 - August 4, 2017", place: "Vancouver, Canada", web: "https://aclanthology.org/volumes/W17-24/", program: "textgraphs2017.txt", checked: true, host: acl}
+- {n: 8, year: 2019, dates: "November 3-7, 2019", place: "Hong Kong", web: "https://aclanthology.org/volumes/D19-53/", program: "textgraphs2019.txt", checked: true, host: emnlp}
+- {n: 9, year: 2024, dates: "August 11-16, 2024", place: "Bangkok, Thailand", web: "https://aclanthology.org/volumes/2024.textgraphs-1/", program: "textgraphs2024.txt", checked: true, host: acl}

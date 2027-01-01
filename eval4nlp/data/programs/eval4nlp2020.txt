@@ -1,0 +1,25 @@
+# Eval4NLP 2020, held with EMNLP 2020
+# source: https://aclanthology.org/volumes/2020.eval4nlp-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Truth or Error? Towards systematic analysis of factual errors in abstractive summaries | Klaus-Michael Lux {Klaus-Michael Lux Dblpcfixehhj}; Maya Sappelli {Maya Sappelli Dblpbdaxgcie}; Martha Larson {Martha Larson Dblphfxbah}
+Fill in the BLANC: Human-free quality estimation of document summaries | Oleg Vasilyev {Oleg Vasilyev Dblpfcxfgcfyb}; Vedant Dharnidharka {Vedant Dharnidharka Dblpcfjxcicg}; John Bohannon {John Bohannon Dblphjxbajaj}
+Item Response Theory for Efficient Human Evaluation of Chatbots | João Sedoc {João Sedoc Dblpbhfxbbhc}; Lyle Ungar {Lyle Ungar Dblpuxlylehungar}
+ViLBERTScore: Evaluating Image Caption Using Vision-and-Language BERT | Hwanhee Lee {Hwanhee Lee Dblpcbixfeac}; Seunghyun Yoon {Seunghyun Yoon Dblpgixdacayc}; Franck Dernoncourt {Franck Dernoncourt Dblpbdcxeaed}; Doo Soon Kim {Doo Soon Kim Dblpddxecch}; Trung Bui {Trung Bui Dblpbiaxagdc}; Kyomin Jung {Kyomin Jung Dblpeixdigh}
+BLEU Neighbors: A Reference-less Approach to Automatic Evaluation | Kawin Ethayarajh {Kawin Ethayarajh Dblpbjixgfea}; Dorsa Sadigh {Dorsa Sadigh Dblpbbhxdbhe}
+Improving Text Generation Evaluation with Batch Centering and Tempered Word Mover Distance | Xi Chen {Xi Chen Dblpbgxdcidyhb}; Nan Ding {Nan Ding Dblpgixdjhfyc}; Tomer Levinboim {Tomer Levinboim Dblpaixcgib}; Radu Soricut {Radu Soricut Dblpidxdejh}
+On the Evaluation of Machine Translation n-best Lists | Jacob Bremerman {Jacob Bremerman Dblpchgxfahj}; Huda Khayrallah {Huda Khayrallah Dblpbdcxigei}; Douglas Oard {Douglas Oard Dblpoxdouglaswoard}; Matt Post {Matt Post Dblpfbxibfb}
+Artemis: A Novel Annotation Methodology for Indicative Single Document Summarization | Rahul Jha {Rahul Jha Dblphfxeafd}; Keping Bi {Keping Bi Dblpfgxbaiig}; Yang Li {Yang Li Dblpdhxebja}; Mahdi Pakdaman {Mahdi Pakdaman Dblpbeaxhfbe}; Asli Celikyilmaz {Asli Celikyilmaz Dblpbfxdhce}; Ivan Zhiboedov {Ivan Zhiboedov Dblpcgfxgaca}; Kieran McDonald {Kieran McDonald Dblphdxeefa}
+Probabilistic Extension of Precision, Recall, and F1 Score for More Thorough Evaluation of Classification Models | Reda Yacouby {Reda Yacouby Dblpdhdxbfaa}; Dustin Axman {Dustin Axman Dblpcahxjhga}
+A survey on Recognizing Textual Entailment as an NLP Evaluation | Adam Poliak {Adam Poliak Dblpbjfxicdf}
+Grammaticality and Language Modelling | Jingcheng Niu {Jingcheng Niu Dblpcefxifjg}; Gerald Penn {Gerald Penn Dblpdhxbfdb}
+One of these words is not like the other: a reproduction of outlier identification using non-contextual word representations | Jesper Brink Andersen {Jesper Brink Andersen Dblpdhdxbgef}; Mikkel Bak Bertelsen {Mikkel Bak Bertelsen Dblpdhdxbiff}; Mikkel Hørby Schou {Mikkel Hørby Schou Dblpdhdxbeab}; Manuel R. Ciosici {Manuel R. Ciosici Dblpbifxbabd}; Ira Assent {Ira Assent Dblpaxiraassent}
+Are Some Words Worth More than Others? | Shiran Dudy {Shiran Dudy Dblpbgjxaede}; Steven Bedrick {Steven Bedrick Dblpfcxheac}
+On Aligning OpenIE Extractions with Knowledge Bases: A Case Study | Kiril Gashteovski {Kiril Gashteovski Dblpcafxjaed}; Rainer Gemulla {Rainer Gemulla Dblpdcxfdfh}; Bhushan Kotnis {Bhushan Kotnis Dblpbedxhbdb}; Sven Hertling {Sven Hertling Dblpbcjxjfba}; Christian Meilicke {Christian Meilicke Dblphgxdbjj}
+ClusterDataSplit: Exploring Challenging Clustering-Based Data Splits for Model Performance Evaluation | Hanna Wecker {Hanna Wecker Dblpdhdxbhie}; Annemarie Friedrich {Annemarie Friedrich Dblpbcgxihef}; Heike Adel {Heike Adel Dblpbdcxgjia}
+Best Practices for Crowd-based Evaluation of German Summarization: Comparing Crowd, Expert and Automatic Evaluation | Neslihan Iskender {Neslihan Iskender Dblpcedxhacb}; Tim Polzehl {Tim Polzehl Dblpafxhehe}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+Evaluating Word Embeddings on Low-Resource Languages | Nathan Stringham {Nathan Stringham Dblpdfhxddib}; Mike Izbicki {Mike Izbicki Dblpbgexhcgh}
+@session Talks and panels |
+@invited Invited talk | Ido Dagan {Ido Dagan Dblpjfxcie}
+@invited Invited talk | William Yang Wang {William Yang Wang Dblpaixjcic}
+@session Organizers |
+@talk Organizing committee | Steffen Eger {Steffen Eger Dblpgjxjchb} [organizer]; Yang Gao {Yang Gao Dblpijxeeacycb} [organizer]; Maxime Peyrard {Maxime Peyrard Dblpbiexdhcb} [organizer]; Wei Zhao [organizer]; Eduard Hovy {Eduard Hovy Dblpehxcefe} [organizer]

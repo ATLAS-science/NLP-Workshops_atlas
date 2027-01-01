@@ -5,7 +5,7 @@ edition,year,kind,title,people,session,track,programme
 1,2012,paper,Unsupervised frame based Semantic Role Induction: application to French and English,Alejandra Lorenzo; Christophe Cerisara,,,spmrl2012.txt
 1,2012,paper,Using Synthetic Compounds for Word Sense Discrimination,Yannick Versley; Verena Henrich,,,spmrl2012.txt
 1,2012,paper,Machine Learning of Syntactic Attachment from Morphosyntactic and Semantic Co-occurrence Statistics,Szymon Acedański; Adam Slaski; Adam Przepiórkowski,,,spmrl2012.txt
-1,2012,paper,Combining Rule-Based and Statistical Syntactic Analyzers,Iakes Goenaga; Koldobika Gojenola; María Jesús Aranzabe; Arantza Díaz de Ilarraza; Kepa Bengoetxea,,,spmrl2012.txt
+1,2012,paper,Combining Rule-Based and Statistical Syntactic Analyzers,Iakes Goenaga; Koldo Gojenola Galletebeitia; María Jesús Aranzabe; Arantza Díaz de Ilarraza; Kepa Bengoetxea,,,spmrl2012.txt
 1,2012,paper,Statistical Parsing of Spanish and Data Driven Lemmatization,Joseph Le Roux; Benoît Sagot; Djamé Seddah,,,spmrl2012.txt
 1,2012,paper,Assigning Deep Lexical Types Using Structured Classifier Features for Grammatical Dependencies,João Silva; António Branco,,,spmrl2012.txt
 1,2012,paper,Using an SVM Ensemble System for Improved Tamil Dependency Parsing,Nathan Green; Loganathan Ramasamy; Zdeněk Žabokrtský,,,spmrl2012.txt
@@ -13,3 +13,22 @@ edition,year,kind,title,people,session,track,programme
 1,2012,paper,Generative Constituent Parsing and Discriminative Dependency Reranking: Experiments on English and French,Joseph Le Roux; Benoît Favre; Alexis Nasr; Seyed Abolghasem Mirroshandel,,,spmrl2012.txt
 1,2012,session,Organizers,,,,spmrl2012.txt
 1,2012,talk,Organizing committee,Marianna Apidianaki (organizer); Ido Dagan (organizer); Jennifer Foster (organizer); Yuval Marton (organizer); Djamé Seddah (organizer); Reut Tsarfaty (organizer),Organizers,,spmrl2012.txt
+2,2013,paper,Working with a small dataset - semi-supervised dependency parsing for Irish,Teresa Lynn; Jennifer Foster; Mark Dras,,,spmrl2013.txt
+2,2013,paper,Lithuanian Dependency Parsing with Rich Morphological Features,Jurgita Kapočiūtė-Dzikienė; Joakim Nivre; Algis Krupavičius,,,spmrl2013.txt
+2,2013,paper,Parsing Croatian and Serbian by Using Croatian Dependency Treebanks,Željko Agić; Danijela Merkler; Daša Berović,,,spmrl2013.txt
+2,2013,paper,"A Cross-Task Flexible Transition Model for Arabic Tokenization, Affix Detection, Affix Labeling, POS Tagging, and Dependency Parsing",Stephen Tratz,,,spmrl2013.txt
+2,2013,paper,The LIGM-Alpage architecture for the SPMRL 2013 Shared Task: Multiword Expression Analysis and Dependency Parsing,Matthieu Constant; Marie Candito; Djamé Seddah,,,spmrl2013.txt
+2,2013,paper,Exploring beam-based shift-reduce dependency parsing with DyALog: Results from the SPMRL 2013 shared task,Eric Villemonte de la Clergerie,,,spmrl2013.txt
+2,2013,paper,Effective Morphological Feature Selection with MaltOptimizer at the SPMRL 2013 Shared Task,Miguel Ballesteros,,,spmrl2013.txt
+2,2013,paper,Exploiting the Contribution of Morphological Information to Parsing: the BASQUE TEAM system in the SPRML‘2013 Shared Task,Iakes Goenaga; Koldo Gojenola Galletebeitia; Nerea Ezeiza,,,spmrl2013.txt
+2,2013,paper,The AI-KU System at the SPMRL 2013 Shared Task : Unsupervised Features for Dependency Parsing,Volkan Cirik; Husnu Sensoy,,,spmrl2013.txt
+2,2013,paper,SPMRL‘13 Shared Task System: The CADIM Arabic Dependency Parser,Yuval Marton; Nizar Habash; Owen Rambow; Sarah Alkhulani,,,spmrl2013.txt
+2,2013,paper,A Statistical Approach to Prediction of Empty Categories in Hindi Dependency Treebank,Puneeth Kukkadapu; Prashanth Mannem,,,spmrl2013.txt
+2,2013,paper,An Empirical Study on the Effect of Morphological and Lexical Features in Persian Dependency Parsing,Mojtaba Khallash; Ali Hadian; Behrouz Minaei-Bidgoli,,,spmrl2013.txt
+2,2013,paper,Constructing a Practical Constituent Parser from a Japanese Treebank with Function Labels,Takaaki Tanaka; Masaaki Nagata,,,spmrl2013.txt
+2,2013,paper,Context Based Statistical Morphological Analyzer and its Effect on Hindi Dependency Parsing,Deepak Kumar Malladi; Prashanth Mannem,,,spmrl2013.txt
+2,2013,paper,Representation of Morphosyntactic Units and Coordination Structures in the Turkish Dependency Treebank,Umut Sulubacak; Gülşen Eryiğit,,,spmrl2013.txt
+2,2013,paper,(Re)ranking Meets Morphosyntax: State-of-the-art Results from the SPMRL 2013 Shared Task,Anders Björkelund; Özlem Çetinoğlu; Richárd Farkas; Thomas Mueller; Wolfgang Seeker,,,spmrl2013.txt
+2,2013,paper,Overview of the SPMRL 2013 Shared Task: A Cross-Framework Evaluation of Parsing Morphologically Rich Languages,Djamé Seddah; Reut Tsarfaty; Sandra Kübler; Marie Candito; Jinho D. Choi; Richárd Farkas; Jennifer Foster; Iakes Goenaga; Koldo Gojenola Galletebeitia; Yoav Goldberg; Spence Green; Nizar Habash; Marco Kuhlmann; Wolfgang Maier; Joakim Nivre; Adam Przepiórkowski; Ryan Roth; Wolfgang Seeker; Yannick Versley; Veronika Vincze; Marcin Woliński; Alina Wróblewska; Eric Villemonte de la Clergerie,,,spmrl2013.txt
+2,2013,session,Organizers,,,,spmrl2013.txt
+2,2013,talk,Organizing committee,Yoav Goldberg (organizer); Yuval Marton (organizer); Ines Rehbein (organizer); Yannick Versley (organizer),Organizers,,spmrl2013.txt

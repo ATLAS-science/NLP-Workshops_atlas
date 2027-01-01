@@ -13,3 +13,4 @@
 - {n: 1, year: 2008, dates: "June 15-20, 2008", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W08-04/", program: "ssst2008.txt", checked: true, host: acl}
 - {n: 2, year: 2011, dates: "June 19-24, 2011", place: "Portland, OR, USA", web: "https://aclanthology.org/volumes/W11-10/", program: "ssst2011.txt", checked: true, host: acl}
 - {n: 3, year: 2012, dates: "July 8-14, 2012", place: "Jeju, South Korea", web: "https://aclanthology.org/volumes/W12-42/", program: "ssst2012.txt", checked: true, host: acl}
+- {n: 4, year: 2014, dates: "October 25-29, 2014", place: "Doha, Qatar", web: "https://aclanthology.org/volumes/W14-40/", program: "ssst2014.txt", checked: true, host: emnlp}

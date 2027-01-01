@@ -1,0 +1,22 @@
+# CRAC 2025, held with EMNLP 2025
+# source: https://aclanthology.org/volumes/2025.crac-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Referential ambiguity and clarification requests: comparing human and LLM behaviour | Chris Madge {Chris Madge Dblpcahxfjga}; Matthew Purver {Matthew Purver Dblpagxdbia}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+Coreference in simplified German: Linguistic features and challenges of automatic annotation | Sarah Jablotschkin {Sarah Jablotschkin Dblpcfaxecei}; Ekaterina Lapshinova-Koltunski {Ekaterina Lapshinova-Koltunski Dblphgxibgc}; Heike Zinsmeister {Heike Zinsmeister Dblpebxjhha}
+Revisiting the Givenness Hierarchy. A Corpus-Based Evaluation | Christian Chiarcos {Christian Chiarcos Dblpjaxgabj}
+Mention detection with LLMs in pair-programming dialogue | Cecilia Domingo {Cecilia Domingo Dblpcjaxggji}; Paul Piwek {Paul Piwek Dblphexchhb}; Michel Wermelinger {Michel Wermelinger Dblpjjxfidc}; Svetlana Stoyanchev {Svetlana Stoyanchev Dblpjjxhfbg}
+The Elephant in the Coreference Room: Resolving Coreference in Full-Length French Fiction Works | Antoine Bourgois {Antoine Bourgois Dblpecaxadie}; Thierry Poibeau {Thierry Poibeau Dblpajxehae}
+Towards Adding Arabic to CorefUD | Dima Taji {Dima Taji Dblpbiaxeaia}; Daniel Zeman {Daniel Zeman Dblpzxdanielzeman}
+Exploring Coreference Resolution in Glosses of German Sign Language | Yuzheng Bao {Yuzheng Bao Dblpecdxiejg}; Haixia Chai {Haixia Chai Dblpcefxdegg}
+Impact of ASR Transcriptions on French Spoken Coreference Resolution | Kirill Milintsevich {Kirill Milintsevich Dblpcafxijjg}
+Findings of the Fourth Shared Task on Multilingual Coreference Resolution: Can LLMs Dethrone Traditional Approaches? | Michal Novák {Michal Novák Dblpahxbageayb}; Miloslav Konopik {Miloslav Konopik Dblpghxdiaa}; Anna Nedoluzhko {Anna Nedoluzhko Dblpibxibff}; Martin Popel {Martin Popel Dblpiixidea}; Ondrej Prazak {Ondrej Prazak Dblpbghxejia}; Jakub Sido {Jakub Sido Dblpcegxgbcc}; Milan Straka {Milan Straka Dblpbixbfcc}; Zdeněk Žabokrtský {Zdeněk Žabokrtský Dblpifxcgih}; Daniel Zeman {Daniel Zeman Dblpzxdanielzeman}
+GLaRef@CRAC2025: Should we transform coreference resolution into a text generation task? | Olga Seminck {Olga Seminck Dblpcaexbbhd}; Antoine Bourgois {Antoine Bourgois Dblpecaxadie}; Yoann Dupont {Yoann Dupont Dblpbdgxbhdg}; Mathieu Dehouck {Mathieu Dehouck Dblpcaexbddj}; Marine Delaborde {Marine Delaborde Dblpbeaxcghj}
+CorPipe at CRAC 2025: Evaluating Multilingual Encoders for Multilingual Coreference Resolution | Milan Straka {Milan Straka Dblpbixbfcc}
+Fine-Tuned Llama for Multilingual Text-to-Text Coreference Resolution | Jakub Hejman; Ondrej Prazak {Ondrej Prazak Dblpbghxejia}; Miloslav Konopík {Miloslav Konopik Dblpghxdiaa}
+Few-Shot Coreference Resolution with Semantic Difficulty Metrics and In-Context Learning | Nguyen Xuan Phuc {Nguyen Xuan Phuc Dblpddixcbgi}; Dang Van Thin {Dang Van Thin Dblpcfhxcjha}
+Few-Shot Multilingual Coreference Resolution Using Long-Context Large Language Models | Moiz Sajid {Moiz Sajid Dblpcgcxhjei}; Seemab Latif {Seemab Latif Dblpbbxcbdc}; Zuhair Zafar {Zuhair Zafar Dblpbffxdcag}; Muhammad Moazam Fraz {Muhammad Moazam Fraz Dblpaaxbacdh}
+@session Talks and panels |
+@invited From Speech to Sense: The Art of Listening in Artificial Intelligence | Nancy F. Chen {Nancy F. Chen Dblpiexihgb}
+@invited Climbing the Right Hill: On Benchmarking Progress in Long-Form Text Processing | Tanya Goyal {Tanya Goyal Dblpbhgxjbef}
+@session Organizers |
+@talk Organizing committee | Maciej Ogrodniczuk {Maciej Ogrodniczuk Dblpbbgxejgb} [organizer]; Michal Novak {Michal Novák Dblpahxbageayb} [organizer]; Massimo Poesio {Massimo Poesio Dblpgaxgdde} [organizer]; Sameer Pradhan {Sameer Pradhan Dblppxsameerpradhan} [organizer]; Vincent Ng [organizer]

@@ -16,3 +16,4 @@
 - {n: 4, year: 2015, dates: "July 26-31, 2015", place: "Beijing, China", web: "https://aclanthology.org/volumes/W15-37/", program: "latech2015.txt", checked: true, host: acl}
 - {n: 5, year: 2016, dates: "August 7-12, 2016", place: "Berlin, Germany", web: "https://aclanthology.org/volumes/W16-21/", program: "latech2016.txt", checked: true, host: acl}
 - {n: 6, year: 2017, dates: "July 30 - August 4, 2017", place: "Vancouver, Canada", web: "https://aclanthology.org/volumes/W17-22/", program: "latech2017.txt", checked: true, host: acl}
+- {n: 7, year: 2021, dates: "November 7-11, 2021", place: "Punta Cana, Dominican Republic", web: "https://aclanthology.org/volumes/2021.latechclfl-1/", program: "latech2021.txt", checked: true, host: emnlp}

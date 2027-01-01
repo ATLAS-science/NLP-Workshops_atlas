@@ -1,0 +1,29 @@
+# FEVER 2019, held with EMNLP 2019
+# source: https://aclanthology.org/volumes/D19-6/ (read 2027-01-01)
+# source: https://aclanthology.org/volumes/D19-66/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+The FEVER2.0 Shared Task | James Thorne {James Thorne Dblpcaexbdia}; Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}; Oana Cocarascu {Oana Cocarascu Dblpbifxhfhg}; Christos Christodoulopoulos {Christos Christodoulopoulos Dblpicxbjag}; Arpit Mittal {Arpit Mittal Dblpcaxgbeh}
+Fact Checking or Psycholinguistics: How to Distinguish Fake and True Claims? | Aleksander Wawer {Aleksander Wawer Dblpgcxdfea}; Grzegorz Wojdyga {Grzegorz Wojdyga Dblpbhhxadah}; Justyna Sarzyńska-Wawer {Justyna Sarzyńska-Wawer Dblpcbjxfcfi}
+Neural Multi-Task Learning for Stance Prediction | Wei Fang; Moin Nadeem {Moin Nadeem Dblpbidxgdje}; Mitra Mohtarami {Mitra Mohtarami Dblphhxheaf}; James Glass {James Glass Dblpdhxgfia}
+GEM: Generative Enhanced Model for adversarial attacks | Piotr Niewinski {Piotr Niewinski Dblpcecxeiag}; Maria Pszona {Maria Pszona Dblpcecxegbc}; Maria Janicka {Maria Janicka Dblpcecxeghc}
+Aligning Multilingual Word Embeddings for Cross-Modal Retrieval Task | Alireza Mohammadshahi {Alireza Mohammadshahi Dblpcfaxcjjj}; Rémi Lebret {Rémi Lebret Dblpbdjxbadg}; Karl Aberer {Karl Aberer Dblpaxkarlaberer}
+Unsupervised Natural Question Answering with a Small Model | Martin Andrews {Martin Andrews Dblpbhcxbbic}; Sam Witteveen {Sam Witteveen Dblpceixiabh}
+Scalable Knowledge Graph Construction from Text Collections | Ryan Clancy {Ryan Clancy Dblpcefxbicc}; Ihab F. Ilyas {Ihab F. Ilyas Dblpixihabfilyas}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+Relation Extraction among Multiple Entities Using a Dual Pointer Network with a Multi-Head Attention Mechanism | Seong Sik Park {Seong Sik Park Dblpjdxbbbfg}; Harksoo Kim {Harksoo Kim Dblphfxchje}
+Unsupervised Question Answering for Fact-Checking | Mayank Jobanputra {Mayank Jobanputra Dblpccaxijfc}
+Improving Evidence Detection by Leveraging Warrants | Keshav Singh {Keshav Singh Dblpbdcxhjdjyd}; Paul Reisert {Paul Reisert Dblpbifxffdh}; Naoya Inoue {Naoya Inoue Dblpeixegbi}; Pride Kavumba {Pride Kavumba Dblpcfcxfdjd}; Kentaro Inui {Kentaro Inui Dblpjaxddbf}
+Hybrid Models for Aspects Extraction without Labelled Dataset | Wai-Howe Khong {Wai-Howe Khong Dblpcdaxagjf}; Lay-Ki Soon {Lay-Ki Soon Dblpehxebeb}; Hui-Ngo Goh {Hui-Ngo Goh Dblpdgxbbcjg}
+Extract and Aggregate: A Novel Domain-Independent Approach to Factual Data Verification | Anton Chernyavskiy {Anton Chernyavskiy Dblpchcxeceg}; Dmitry Ilvovsky {Dmitry Ilvovsky Dblpbeaxdacc}
+Interactive Evidence Detection: train state-of-the-art model out-of-domain or simple model interactively? | Chris Stahlhut {Chris Stahlhut Dblpfjxbabfe}
+Veritas Annotator: Discovering the Origin of a Rumour | Lucas Azevedo {Lucas Azevedo Dblpcbfxddbj}; Mohamed Moustafa {Mohamed Moustafa Dblpddxdcd}
+FEVER Breaker’s Run of Team NbAuzDrLqg | Youngwoo Kim {Youngwoo Kim Dblpjaxihdj}; James Allan {James Allan Dblpbaxefdh}
+Team DOMLIN: Exploiting Evidence Enhancement for the FEVER Shared Task | Dominik Stammbach {Dominik Stammbach Dblpcecxeggg}; Guenter Neumann {Guenter Neumann Dblpjexcfbj}
+Team GPLSI. Approach for automated fact checking | Aimée Alonso-Reina; Robiert Sepúlveda-Torres {Robiert Sepúlveda-Torres Dblpcdexgfdg}; Estela Saquete {Estela Saquete Dblpsxestelasaqueteboro}; Manuel Palomar {Manuel Palomar Dblppxmanuelpalomar}
+@session Talks and panels |
+@invited Invited talk | David Corney {David Corney Dblpgfxbcif}
+@invited Invited talk | Hoifung Poon {Hoifung Poon Dblphixegaj}
+@invited Invited talk | Sameer Singh {Sameer Singh Dblpbdxdfgiyb}
+@invited Invited talk | William Yang Wang {William Yang Wang Dblpaixjcic}
+@invited Invited talk | Emine Yilmaz {Emine Yilmaz Dblpdgxdcha}
+@session Organizers |
+@talk Organizing committee | James Thorne {James Thorne Dblpcaexbdia} [organizer]; Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb} [organizer]; Oana Cocarascu {Oana Cocarascu Dblpbifxhfhg} [organizer]; Christos Christodoulopoulos {Christos Christodoulopoulos Dblpicxbjag} [organizer]; Arpit Mittal {Arpit Mittal Dblpcaxgbeh} [organizer]

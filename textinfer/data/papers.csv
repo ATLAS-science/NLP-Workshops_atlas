@@ -11,3 +11,13 @@ edition,year,kind,title,people,session,track,programme
 1,2009,paper,Presupposed Content and Entailments in Natural Language Inference,David Clausen; Christopher D. Manning,,,textinfer2009.txt
 1,2009,session,Organizers,,,,textinfer2009.txt
 1,2009,talk,Organizing committee,Chris Callison-Burch (organizer); Ido Dagan (organizer); Christopher D. Manning (organizer); Marco Pennacchiotti (organizer); Fabio Massimo Zanzotto (organizer),Organizers,,textinfer2009.txt
+2,2011,paper,Evaluating Answers to Reading Comprehension Questions in Context: Results for German and the Role of Information Structure,Detmar Meurers; Ramon Ziai; Niels Ott; Janina Kopp,,,textinfer2011.txt
+2,2011,paper,Towards a Probabilistic Model for Lexical Entailment,Eyal Shnarch; Jacob Goldberger; Ido Dagan,,,textinfer2011.txt
+2,2011,paper,Classification-based Contextual Preferences,Shachar Mirkin; Ido Dagan; Lili Kotlerman; Idan Szpektor,,,textinfer2011.txt
+2,2011,paper,Is it Worth Submitting this Run? Assess your RTE System with a Good Sparring Partner,Milen Kouylekov; Yashar Mehdad; Matteo Negri,,,textinfer2011.txt
+2,2011,paper,Diversity-aware Evaluation for Paraphrase Patterns,Hideki Shima; Teruko Mitamura,,,textinfer2011.txt
+2,2011,paper,Representing and resolving ambiguities in ontology-based question answering,Christina Unger; Philipp Cimiano,,,textinfer2011.txt
+2,2011,paper,Strings over intervals,Tim Fernando,,,textinfer2011.txt
+2,2011,paper,Discovering Commonsense Entailment Rules Implicit in Sentences,Jonathan Gordon; Lenhart Schubert,,,textinfer2011.txt
+2,2011,session,Organizers,,,,textinfer2011.txt
+2,2011,talk,Organizing committee,Sebastian Padó (organizer); Stefan Thater (organizer),Organizers,,textinfer2011.txt

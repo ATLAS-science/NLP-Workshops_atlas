@@ -10,23 +10,41 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandro-lenci-dblpacxchab, dblp: "02/2701"}
+  - {id: name:alexander-panchenko-dblpgaxjbgc, dblp: "60/9162"}
   - {id: name:amit-goyal-dblpadxdabjyb, dblp: "03/3019-1"}
+  - {id: name:anette-frank-dblpicxgfhc, dblp: "82/6572"}
+  - {id: name:annalina-caputo-dblpdaxcbe, dblp: "30/214"}
+  - {id: name:benjamin-van-durme-dblpagxehhf, dblp: "06/4775"}
+  - {id: name:chris-callison-burch-dblphixbeai, dblp: "78/1408"}
   - {id: name:daniele-previtali-dblpebxbabfe, dblp: "41/10154"}
   - {id: name:danilo-croce-dblpdixcaei, dblp: "38/2048"}
   - {id: name:daoud-clarke-dblpibxjafj, dblp: "81/9059"}
   - {id: name:david-jurgens-dblpeixegbd, dblp: "48/4613"}
   - {id: name:david-weir-dblpaexdicc, dblp: "04/3822"}
+  - {id: name:edward-grefenstette-dblpijxjafi, dblp: "89/9058"}
+  - {id: name:elia-bruni-dblpbixbbaae, dblp: "18/11004"}
   - {id: name:emiliano-guevara-dblpcagxbjee, dblp: "206/1944"}
   - {id: name:georgiana-dinu-dblpebxbbji, dblp: "41/1198"}
+  - {id: name:giang-binh-tran-dblpecxhgaf, dblp: "42/7605"}
+  - {id: name:giovanni-semeraro-dblpebxeeg, dblp: "41/446"}
   - {id: name:grzegorz-chrupala-dblpbjxbdhj, dblp: "19/1379"}
   - {id: name:hal-daume-iii-dblphhxcifg, dblp: "77/2856"}
   - {id: name:jagadeesh-jagarlamudi-dblpecxeaaa, dblp: "42/4000"}
   - {id: name:justin-washtell-dblpcdxgcde, dblp: "23/6234"}
   - {id: name:katrin-erk-dblpcdxffg, dblp: "23/556"}
   - {id: name:keith-stevens-dblpddxjabd, dblp: "33/9013"}
+  - {id: name:kristina-gulordava-dblpbggxbhdd, dblp: "166/1733"}
+  - {id: name:marco-baroni-dblpibxdiii, dblp: "81/3888"}
   - {id: name:marco-pennacchiotti-dblpjcxecjc, dblp: "92/4292"}
+  - {id: name:matthias-hartung-dblpbexbjec, dblp: "14/1942"}
+  - {id: name:mehrnoosh-sadrzadeh-dblpdjxddcf, dblp: "39/3325"}
+  - {id: name:pierpaolo-basile-dblpjixfaic, dblp: "98/5082"}
   - {id: name:roberto-basili-dblphjxcaaa, dblp: "79/2000"}
   - {id: name:rudi-lutz-dblphcxdfia, dblp: "72/3580"}
+  - {id: name:sebastian-pado-dblppxsebastianpado, dblp: "p/SebastianPado"}
   - {id: name:suresh-venkatasubramanian-dblpbcxeggc, dblp: "12/4662"}
   - {id: name:ted-briscoe-dblpagxgccc, dblp: "06/6222"}
+  - {id: name:tsz-ping-chan-dblpbggxbhbj, dblp: "166/1719"}
+  - {id: name:yves-peirsman-dblpgixecie, dblp: "68/4284"}
   - {id: name:zoubin-ghahramani-dblpgxzoubinghahramani, dblp: "g/ZoubinGhahramani"}

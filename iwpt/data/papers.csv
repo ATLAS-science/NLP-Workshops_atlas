@@ -1,77 +1,108 @@
 edition,year,kind,title,people,session,track,programme
-1,2007,paper,Using Self-Trained Bilexical Preferences to Improve Disambiguation Accuracy,Gertjan van Noord,,,iwpt2007.txt
-1,2007,paper,Evaluating Impact of Re-training a Lexical Disambiguation Model on Domain Adaptation of an HPSG Parser,Tadayoshi Hara; Yusuke Miyao; Jun’ichi Tsujii,,,iwpt2007.txt
-1,2007,paper,Semi-supervised Training of a Statistical Parser from Unlabeled Partially-bracketed Data,Rebecca Watson; Ted Briscoe; John Carroll,,,iwpt2007.txt
-1,2007,paper,Adapting WSJ-Trained Parsers to the British National Corpus using In-Domain Self-Training,Jennifer Foster; Joachim Wagner; Djamé Seddah; Josef van Genabith,,,iwpt2007.txt
-1,2007,paper,The Impact of Deep Linguistic Processing on Parsing Technology,Timothy Baldwin; Mark Dras; Julia Hockenmaier; Tracy Holloway King; Gertjan van Noord,,,iwpt2007.txt
-1,2007,paper,Improving the Efficiency of a Wide-Coverage CCG Parser,Bojan Djordjevic; James Curran; Stephen Clark,,,iwpt2007.txt
-1,2007,paper,Efficiency in Unification-Based N-Best Parsing,Yi Zhang; Stephan Oepen; John Carroll,,,iwpt2007.txt
-1,2007,paper,A log-linear model with an n-gram reference distribution for accurate HPSG parsing,Takashi Ninomiya; Takuya Matsuzaki; Yusuke Miyao; Jun’ichi Tsujii,,,iwpt2007.txt
-1,2007,paper,Ambiguity Resolution by Reordering Rules in Text Containing Errors,Sylvana Sofkova Hashemi,,,iwpt2007.txt
-1,2007,paper,Nbest Dependency Parsing with linguistically rich models,Xiaodong Shi,,,iwpt2007.txt
-1,2007,paper,Symbolic Preference Using Simple Scoring,Paula Newman,,,iwpt2007.txt
-1,2007,paper,Synchronous Grammars and Transducers: Good News and Bad News,Stuart Shieber,,,iwpt2007.txt
-1,2007,paper,Are Very Large Context-Free Grammars Tractable?,Pierre Boullier; Benoît Sagot,,,iwpt2007.txt
-1,2007,paper,Pomset mcfgs,Michael Pan,,,iwpt2007.txt
-1,2007,paper,Modular and Efficient Top-Down Parsing for Ambiguous Left-Recursive Grammars,Richard Frost; Rahmatullah Hafiz; Paul Callaghan,,,iwpt2007.txt
-1,2007,paper,On the Complexity of Non-Projective Data-Driven Dependency Parsing,Ryan McDonald; Giorgio Satta,,,iwpt2007.txt
-1,2007,paper,Dependency Parsing with Second-Order Feature Maps and Annotated Semantic Information,Massimiliano Ciaramita; Giuseppe Attardi,,,iwpt2007.txt
-1,2007,paper,A Latent Variable Model for Generative Dependency Parsing,Ivan Titov; James Henderson,,,iwpt2007.txt
-1,2007,paper,Three-Dimensional Parametrization for Parsing Morphologically Rich Languages,Reut Tsarfaty; Khalil Sima’an,,,iwpt2007.txt
-1,2007,paper,Data-Driven Dependency Parsing across Languages and Domains: Perspectives from the CoNLL-2007 Shared task,Joakim Nivre,,,iwpt2007.txt
-1,2007,session,Organizers,,,,iwpt2007.txt
-1,2007,talk,Organizing committee,Harry Bunt (organizer); Paola Merlo (organizer),Organizers,,iwpt2007.txt
-2,2020,paper,Syntactic Parsing in Humans and Machines,Paola Merlo,,,iwpt2020.txt
-2,2020,paper,Distilling Neural Networks for Greener and Faster Dependency Parsing,Mark Anderson; Carlos Gómez-Rodríguez,,,iwpt2020.txt
-2,2020,paper,End-to-End Negation Resolution as Graph Parsing,Robin Kurtz; Stephan Oepen; Marco Kuhlmann,,,iwpt2020.txt
-2,2020,paper,Integrating Graph-Based and Transition-Based Dependency Parsers in the Deep Contextualized Era,Agnieszka Falenska; Anders Björkelund; Jonas Kuhn,,,iwpt2020.txt
-2,2020,paper,Semi-supervised Parsing with a Variational Autoencoding Parser,Xiao Zhang; Dan Goldwasser,,,iwpt2020.txt
-2,2020,paper,Memory-bounded Neural Incremental Parsing for Psycholinguistic Prediction,Lifeng Jin; William Schuler,,,iwpt2020.txt
-2,2020,paper,Obfuscation for Privacy-preserving Syntactic Parsing,Zhifeng Hu; Serhii Havrylov; Ivan Titov; Shay B. Cohen,,,iwpt2020.txt
-2,2020,paper,Tensors over Semirings for Latent-Variable Weighted Logic Programs,Esma Balkir; Daniel Gildea; Shay B. Cohen,,,iwpt2020.txt
-2,2020,paper,Advances in Using Grammars with Latent Annotations for Discontinuous Parsing,Kilian Gebhardt,,,iwpt2020.txt
-2,2020,paper,Lexicalization of Probabilistic Linear Context-free Rewriting Systems,Richard Mörbitz; Thomas Ruprecht,,,iwpt2020.txt
-2,2020,paper,Self-Training for Unsupervised Parsing with PRPN,Anhad Mohananey; Katharina Kann; Samuel R. Bowman,,,iwpt2020.txt
-2,2020,paper,Span-Based LCFRS-2 Parsing,Miloš Stanojević; Mark Steedman,,,iwpt2020.txt
-2,2020,paper,Analysis of the Penn Korean Universal Dependency Treebank (PKT-UD): Manual Revision to Build Robust Parsing Model in Korean,Tae Hwan Oh; Ji Yoon Han; Hyonsu Choe; Seokwon Park; Han He; Jinho D. Choi; Na-Rae Han; Jena D. Hwang; Hansaem Kim,,,iwpt2020.txt
-2,2020,paper,Statistical Deep Parsing for Spanish Using Neural Networks,Luis Chiruzzo; Dina Wonsever,,,iwpt2020.txt
-2,2020,paper,The Importance of Category Labels in Grammar Induction with Child-directed Utterances,Lifeng Jin; William Schuler,,,iwpt2020.txt
-2,2020,paper,Overview of the IWPT 2020 Shared Task on Parsing into Enhanced Universal Dependencies,Gosse Bouma; Djamé Seddah; Daniel Zeman,,,iwpt2020.txt
-2,2020,paper,Turku Enhanced Parser Pipeline: From Raw Text to Enhanced Graphs in the IWPT 2020 Shared Task,Jenna Kanerva; Filip Ginter; Sampo Pyysalo,,,iwpt2020.txt
-2,2020,paper,Hybrid Enhanced Universal Dependencies Parsing,Johannes Heinecke,,,iwpt2020.txt
-2,2020,paper,Adaptation of Multilingual Transformer Encoder for Robust Enhanced Universal Dependency Parsing,Han He; Jinho D. Choi,,,iwpt2020.txt
-2,2020,paper,Efficient EUD Parsing,Mathieu Dehouck; Mark Anderson; Carlos Gómez-Rodríguez,,,iwpt2020.txt
-2,2020,paper,Linear Neural Parsing and Hybrid Enhancement for Enhanced Universal Dependencies,Giuseppe Attardi; Daniele Sartiano; Maria Simi,,,iwpt2020.txt
-2,2020,paper,Enhanced Universal Dependency Parsing with Second-Order Inference and Mixture of Training Data,Xinyu Wang; Yong Jiang; Kewei Tu,,,iwpt2020.txt
-2,2020,paper,How Much of Enhanced UD Is Contained in UD?,Adam Ek; Jean-Philippe Bernardy,,,iwpt2020.txt
-2,2020,paper,The ADAPT Enhanced Dependency Parser at the IWPT 2020 Shared Task,James Barry; Joachim Wagner; Jennifer Foster,,,iwpt2020.txt
-2,2020,paper,Køpsala: Transition-Based Graph Parsing via Efficient Training and Effective Encoding,Daniel Hershcovich; Miryam de Lhoneux; Artur Kulmizev; Elham Pejhan; Joakim Nivre,,,iwpt2020.txt
-2,2020,paper,RobertNLP at the IWPT 2020 Shared Task: Surprisingly Simple Enhanced UD Parsing for English,Stefan Grünewald; Annemarie Friedrich,,,iwpt2020.txt
-2,2020,session,Organizers,,,,iwpt2020.txt
-2,2020,talk,Organizing committee,Gosse Bouma (organizer); Yuji Matsumoto (organizer); Stephan Oepen (organizer); Kenji Sagae (organizer); Djamé Seddah (organizer); Weiwei Sun (organizer); Anders Søgaard (organizer); Reut Tsarfaty (organizer); Daniel Zeman (organizer),Organizers,,iwpt2020.txt
-3,2021,paper,Generic Oracles for Structured Prediction,Christoph Teichmann; Antoine Venant,,,iwpt2021.txt
-3,2021,paper,Proof Net Structure for Neural Lambek Categorial Parsing,Aditya Bhargava; Gerald Penn,,,iwpt2021.txt
-3,2021,paper,The Reading Machine: A Versatile Framework for Studying Incremental Parsing Strategies,Franck Dary; Alexis Nasr,,,iwpt2021.txt
-3,2021,paper,Semi-Automatic Construction of Text-to-SQL Data for Domain Transfer,Tianyi Li; Sujian Li; Mark Steedman,,,iwpt2021.txt
-3,2021,paper,Levi Graph AMR Parser using Heterogeneous Attention,Han He; Jinho D. Choi,,,iwpt2021.txt
-3,2021,paper,"Translate, then Parse! A Strong Baseline for Cross-Lingual AMR Parsing",Sarah Uhrig; Yoalli Garcia; Juri Opitz; Anette Frank,,,iwpt2021.txt
-3,2021,paper,Great Service! Fine-grained Parsing of Implicit Arguments,Ruixiang Cui; Daniel Hershcovich,,,iwpt2021.txt
-3,2021,paper,"A Falta de Pan, Buenas Son Tortas: The Efficacy of Predicted UPOS Tags for Low Resource UD Parsing",Mark Anderson; Mathieu Dehouck; Carlos Gómez-Rodríguez,,,iwpt2021.txt
-3,2021,paper,"Multilingual Dependency Parsing for Low-Resource African Languages: Case Studies on Bambara, Wolof, and Yoruba",Cheikh M. Bamba Dione,,,iwpt2021.txt
-3,2021,paper,Bidirectional Domain Adaptation Using Weighted Multi-Task Learning,Daniel Dakota; Zeeshan Ali Sayyed; Sandra Kübler,,,iwpt2021.txt
-3,2021,paper,Strength in Numbers: Averaging and Clustering Effects in Mixture of Experts for Graph-Based Dependency Parsing,Xudong Zhang; Joseph Le Roux; Thierry Charnois,,,iwpt2021.txt
-3,2021,paper,A Modest Pareto Optimisation Analysis of Dependency Parsers in 2021,Mark Anderson; Carlos Gómez-Rodríguez,,,iwpt2021.txt
-3,2021,paper,"Applying Occam’s Razor to Transformer-Based Dependency Parsing: What Works, What Doesn’t, and What is Really Necessary",Stefan Grünewald; Annemarie Friedrich; Jonas Kuhn,,,iwpt2021.txt
-3,2021,paper,Incorporating Compositionality and Morphology into End-to-End Models,Emily Pitler,,,iwpt2021.txt
-3,2021,paper,From Raw Text to Enhanced Universal Dependencies: The Parsing Shared Task at IWPT 2021,Gosse Bouma; Djamé Seddah; Daniel Zeman,,,iwpt2021.txt
-3,2021,paper,COMBO: A New Module for EUD Parsing,Mateusz Klimaszewski; Alina Wróblewska,,,iwpt2021.txt
-3,2021,paper,Splitting EUD Graphs into Trees: A Quick and Clatty Approach,Mark Anderson; Carlos Gómez-Rodríguez,,,iwpt2021.txt
-3,2021,paper,Graph Rewriting for Enhanced Universal Dependencies,Bruno Guillaume; Guy Perrier,,,iwpt2021.txt
-3,2021,paper,Biaffine Dependency and Semantic Graph Parsing for EnhancedUniversal Dependencies,Giuseppe Attardi; Daniele Sartiano; Maria Simi,,,iwpt2021.txt
-3,2021,paper,Enhanced Universal Dependency Parsing with Automated Concatenation of Embeddings,Xinyu Wang; Zixia Jia; Yong Jiang; Kewei Tu,,,iwpt2021.txt
-3,2021,paper,RobertNLP at the IWPT 2021 Shared Task: Simple Enhanced UD Parsing for 17 Languages,Stefan Grünewald; Frederik Tobias Oertel; Annemarie Friedrich,,,iwpt2021.txt
-3,2021,paper,The DCU-EPFL Enhanced Dependency Parser at the IWPT 2021 Shared Task,James Barry; Alireza Mohammadshahi; Joachim Wagner; Jennifer Foster; James Henderson,,,iwpt2021.txt
-3,2021,paper,TGIF: Tree-Graph Integrated-Format Parser for Enhanced UD with Two-Stage Generic- to Individual-Language Finetuning,Tianze Shi; Lillian Lee,,,iwpt2021.txt
-3,2021,paper,End-to-end mBERT based Seq2seq Enhanced Dependency Parser with Linguistic Typology knowledge,Chinmay Choudhary; Colm O’riordan,,,iwpt2021.txt
-3,2021,session,Organizers,,,,iwpt2021.txt
-3,2021,talk,Organizing committee,Stephan Oepen (organizer); Kenji Sagae (organizer); Reut Tsarfaty (organizer); Gosse Bouma (organizer); Djamé Seddah (organizer); Daniel Zeman (organizer),Organizers,,iwpt2021.txt
+1,2005,paper,Efficient and Robust LFG Parsing: SxLFG,Pierre Boullier; Benoît Sagot,,,iwpt2005.txt
+1,2005,paper,Parsing Linear Context-Free Rewriting Systems,Håkan Burden; Peter Ljunglöf,,,iwpt2005.txt
+1,2005,paper,Switch Graphs for Parsing Type Logical Grammars,Bob Carpenter; Glyn Morrill,,,iwpt2005.txt
+1,2005,paper,Parsing with Soft and Hard Constraints on Dependency Length,Jason Eisner; Noah A. Smith,,,iwpt2005.txt
+1,2005,paper,Corrective Modeling for Non-Projective Dependency Parsing,Keith Hall; Václav Novák,,,iwpt2005.txt
+1,2005,paper,Better k-best Parsing,Liang Huang; David Chiang,,,iwpt2005.txt
+1,2005,paper,Machine Translation as Lexicalized Parsing with Hooks,Liang Huang; Hao Zhang; Daniel Gildea,,,iwpt2005.txt
+1,2005,paper,Treebank transfer,Martin Jansche,,,iwpt2005.txt
+1,2005,paper,Lexical and Structural Biases for Function Parsing,Gabriele Musillo; Paola Merlo,,,iwpt2005.txt
+1,2005,paper,Probabilistic Models for Disambiguation of an HPSG-Based Chart Generator,Hiroko Nakanishi; Yusuke Miyao; Jun’ichi Tsujii,,,iwpt2005.txt
+1,2005,paper,"Efficacy of Beam Thresholding, Unification Filtering and Hybrid Parsing in Probabilistic HPSG Parsing",Takashi Ninomiya; Yoshimasa Tsuruoka; Yusuke Miyao; Jun’ichi Tsujii,,,iwpt2005.txt
+1,2005,paper,Head-Driven PCFGs with Latent-Head Statistics,Detlef Prescher,,,iwpt2005.txt
+1,2005,paper,A Classifier-Based Parser with Linear Run-Time Complexity,Kenji Sagae; Alon Lavie,,,iwpt2005.txt
+1,2005,paper,Chunk Parsing Revisited,Yoshimasa Tsuruoka; Jun’ichi Tsujii,,,iwpt2005.txt
+1,2005,paper,Constituent Parsing by Classification,Joseph Turian; I. Dan Melamed,,,iwpt2005.txt
+1,2005,paper,Strictly Lexical Dependency Parsing,Qin Iris Wang; Dale Schuurmans; Dekang Lin,,,iwpt2005.txt
+1,2005,paper,Efficient Extraction of Grammatical Relations,Rebecca Watson; John Carroll; Ted Briscoe,,,iwpt2005.txt
+1,2005,paper,Improving Parsing Accuracy by Combining Diverse Dependency Parsers,Daniel Zeman; Zdeněk Žabokrtský,,,iwpt2005.txt
+1,2005,paper,Exploring Features for Identifying Edited Regions in Disfluent Sentences,Qi Zhang; Fuliang Weng,,,iwpt2005.txt
+1,2005,paper,Statistical Shallow Semantic Parsing despite Little Training Data,Rahul Bhagat; Anton Leuski; Eduard Hovy,,,iwpt2005.txt
+1,2005,paper,The Quick Check Pre-unification Filter for Typed Grammars: Extensions,Liviu Ciortuz,,,iwpt2005.txt
+1,2005,paper,From metagrammars to factorized TAG/TIG parsers,Éric Villemonte de la Clergerie,,,iwpt2005.txt
+1,2005,paper,Parsing Generalized ID/LP Grammars,Michael W. Daniels,,,iwpt2005.txt
+1,2005,paper,TFLEX: Speeding Up Deep Parsing with Strategic Pruning,Myroslava O. Dzikovska; Carolyn P. Rose,,,iwpt2005.txt
+1,2005,paper,Generic Parsing for Multi-Domain Semantic Interpretation,Myroslava O. Dzikovska; Mary Swift; James Allen; William de Beaumont,,,iwpt2005.txt
+1,2005,paper,Online Statistics for a Unification-Based Dialogue Parser,Micha Elsner; Mary Swift; James Allen; Daniel Gildea,,,iwpt2005.txt
+1,2005,paper,SUPPLE: A Practical Parser for Natural Language Engineering Applications,Robert Gaizauskas; Mark Hepple; Horacio Saggion; Mark A. Greenwood; Kevin Humphreys,,,iwpt2005.txt
+1,2005,paper,k-NN for Local Probability Estimation in Generative Parsing Models,Deirdre Hogan,,,iwpt2005.txt
+1,2005,paper,Robust Extraction of Subcategorization Data from Spoken Language,Jianguo Li; Chris Brew; Eric Fosler-Lussier,,,iwpt2005.txt
+1,2005,session,Organizers,,,,iwpt2005.txt
+1,2005,talk,Organizing committee,Harry Bunt (organizer); Robert Malouf (organizer),Organizers,,iwpt2005.txt
+2,2007,paper,Using Self-Trained Bilexical Preferences to Improve Disambiguation Accuracy,Gertjan van Noord,,,iwpt2007.txt
+2,2007,paper,Evaluating Impact of Re-training a Lexical Disambiguation Model on Domain Adaptation of an HPSG Parser,Tadayoshi Hara; Yusuke Miyao; Jun’ichi Tsujii,,,iwpt2007.txt
+2,2007,paper,Semi-supervised Training of a Statistical Parser from Unlabeled Partially-bracketed Data,Rebecca Watson; Ted Briscoe; John Carroll,,,iwpt2007.txt
+2,2007,paper,Adapting WSJ-Trained Parsers to the British National Corpus using In-Domain Self-Training,Jennifer Foster; Joachim Wagner; Djamé Seddah; Josef van Genabith,,,iwpt2007.txt
+2,2007,paper,The Impact of Deep Linguistic Processing on Parsing Technology,Timothy Baldwin; Mark Dras; Julia Hockenmaier; Tracy Holloway King; Gertjan van Noord,,,iwpt2007.txt
+2,2007,paper,Improving the Efficiency of a Wide-Coverage CCG Parser,Bojan Djordjevic; James Curran; Stephen Clark,,,iwpt2007.txt
+2,2007,paper,Efficiency in Unification-Based N-Best Parsing,Yi Zhang; Stephan Oepen; John Carroll,,,iwpt2007.txt
+2,2007,paper,A log-linear model with an n-gram reference distribution for accurate HPSG parsing,Takashi Ninomiya; Takuya Matsuzaki; Yusuke Miyao; Jun’ichi Tsujii,,,iwpt2007.txt
+2,2007,paper,Ambiguity Resolution by Reordering Rules in Text Containing Errors,Sylvana Sofkova Hashemi,,,iwpt2007.txt
+2,2007,paper,Nbest Dependency Parsing with linguistically rich models,Xiaodong Shi,,,iwpt2007.txt
+2,2007,paper,Symbolic Preference Using Simple Scoring,Paula Newman,,,iwpt2007.txt
+2,2007,paper,Synchronous Grammars and Transducers: Good News and Bad News,Stuart Shieber,,,iwpt2007.txt
+2,2007,paper,Are Very Large Context-Free Grammars Tractable?,Pierre Boullier; Benoît Sagot,,,iwpt2007.txt
+2,2007,paper,Pomset mcfgs,Michael Pan,,,iwpt2007.txt
+2,2007,paper,Modular and Efficient Top-Down Parsing for Ambiguous Left-Recursive Grammars,Richard Frost; Rahmatullah Hafiz; Paul Callaghan,,,iwpt2007.txt
+2,2007,paper,On the Complexity of Non-Projective Data-Driven Dependency Parsing,Ryan McDonald; Giorgio Satta,,,iwpt2007.txt
+2,2007,paper,Dependency Parsing with Second-Order Feature Maps and Annotated Semantic Information,Massimiliano Ciaramita; Giuseppe Attardi,,,iwpt2007.txt
+2,2007,paper,A Latent Variable Model for Generative Dependency Parsing,Ivan Titov; James Henderson,,,iwpt2007.txt
+2,2007,paper,Three-Dimensional Parametrization for Parsing Morphologically Rich Languages,Reut Tsarfaty; Khalil Sima’an,,,iwpt2007.txt
+2,2007,paper,Data-Driven Dependency Parsing across Languages and Domains: Perspectives from the CoNLL-2007 Shared task,Joakim Nivre,,,iwpt2007.txt
+2,2007,session,Organizers,,,,iwpt2007.txt
+2,2007,talk,Organizing committee,Harry Bunt (organizer); Paola Merlo (organizer),Organizers,,iwpt2007.txt
+3,2020,paper,Syntactic Parsing in Humans and Machines,Paola Merlo,,,iwpt2020.txt
+3,2020,paper,Distilling Neural Networks for Greener and Faster Dependency Parsing,Mark Anderson; Carlos Gómez-Rodríguez,,,iwpt2020.txt
+3,2020,paper,End-to-End Negation Resolution as Graph Parsing,Robin Kurtz; Stephan Oepen; Marco Kuhlmann,,,iwpt2020.txt
+3,2020,paper,Integrating Graph-Based and Transition-Based Dependency Parsers in the Deep Contextualized Era,Agnieszka Falenska; Anders Björkelund; Jonas Kuhn,,,iwpt2020.txt
+3,2020,paper,Semi-supervised Parsing with a Variational Autoencoding Parser,Xiao Zhang; Dan Goldwasser,,,iwpt2020.txt
+3,2020,paper,Memory-bounded Neural Incremental Parsing for Psycholinguistic Prediction,Lifeng Jin; William Schuler,,,iwpt2020.txt
+3,2020,paper,Obfuscation for Privacy-preserving Syntactic Parsing,Zhifeng Hu; Serhii Havrylov; Ivan Titov; Shay B. Cohen,,,iwpt2020.txt
+3,2020,paper,Tensors over Semirings for Latent-Variable Weighted Logic Programs,Esma Balkir; Daniel Gildea; Shay B. Cohen,,,iwpt2020.txt
+3,2020,paper,Advances in Using Grammars with Latent Annotations for Discontinuous Parsing,Kilian Gebhardt,,,iwpt2020.txt
+3,2020,paper,Lexicalization of Probabilistic Linear Context-free Rewriting Systems,Richard Mörbitz; Thomas Ruprecht,,,iwpt2020.txt
+3,2020,paper,Self-Training for Unsupervised Parsing with PRPN,Anhad Mohananey; Katharina Kann; Samuel R. Bowman,,,iwpt2020.txt
+3,2020,paper,Span-Based LCFRS-2 Parsing,Miloš Stanojević; Mark Steedman,,,iwpt2020.txt
+3,2020,paper,Analysis of the Penn Korean Universal Dependency Treebank (PKT-UD): Manual Revision to Build Robust Parsing Model in Korean,Tae Hwan Oh; Ji Yoon Han; Hyonsu Choe; Seokwon Park; Han He; Jinho D. Choi; Na-Rae Han; Jena D. Hwang; Hansaem Kim,,,iwpt2020.txt
+3,2020,paper,Statistical Deep Parsing for Spanish Using Neural Networks,Luis Chiruzzo; Dina Wonsever,,,iwpt2020.txt
+3,2020,paper,The Importance of Category Labels in Grammar Induction with Child-directed Utterances,Lifeng Jin; William Schuler,,,iwpt2020.txt
+3,2020,paper,Overview of the IWPT 2020 Shared Task on Parsing into Enhanced Universal Dependencies,Gosse Bouma; Djamé Seddah; Daniel Zeman,,,iwpt2020.txt
+3,2020,paper,Turku Enhanced Parser Pipeline: From Raw Text to Enhanced Graphs in the IWPT 2020 Shared Task,Jenna Kanerva; Filip Ginter; Sampo Pyysalo,,,iwpt2020.txt
+3,2020,paper,Hybrid Enhanced Universal Dependencies Parsing,Johannes Heinecke,,,iwpt2020.txt
+3,2020,paper,Adaptation of Multilingual Transformer Encoder for Robust Enhanced Universal Dependency Parsing,Han He; Jinho D. Choi,,,iwpt2020.txt
+3,2020,paper,Efficient EUD Parsing,Mathieu Dehouck; Mark Anderson; Carlos Gómez-Rodríguez,,,iwpt2020.txt
+3,2020,paper,Linear Neural Parsing and Hybrid Enhancement for Enhanced Universal Dependencies,Giuseppe Attardi; Daniele Sartiano; Maria Simi,,,iwpt2020.txt
+3,2020,paper,Enhanced Universal Dependency Parsing with Second-Order Inference and Mixture of Training Data,Xinyu Wang; Yong Jiang; Kewei Tu,,,iwpt2020.txt
+3,2020,paper,How Much of Enhanced UD Is Contained in UD?,Adam Ek; Jean-Philippe Bernardy,,,iwpt2020.txt
+3,2020,paper,The ADAPT Enhanced Dependency Parser at the IWPT 2020 Shared Task,James Barry; Joachim Wagner; Jennifer Foster,,,iwpt2020.txt
+3,2020,paper,Køpsala: Transition-Based Graph Parsing via Efficient Training and Effective Encoding,Daniel Hershcovich; Miryam de Lhoneux; Artur Kulmizev; Elham Pejhan; Joakim Nivre,,,iwpt2020.txt
+3,2020,paper,RobertNLP at the IWPT 2020 Shared Task: Surprisingly Simple Enhanced UD Parsing for English,Stefan Grünewald; Annemarie Friedrich,,,iwpt2020.txt
+3,2020,session,Organizers,,,,iwpt2020.txt
+3,2020,talk,Organizing committee,Gosse Bouma (organizer); Yuji Matsumoto (organizer); Stephan Oepen (organizer); Kenji Sagae (organizer); Djamé Seddah (organizer); Weiwei Sun (organizer); Anders Søgaard (organizer); Reut Tsarfaty (organizer); Daniel Zeman (organizer),Organizers,,iwpt2020.txt
+4,2021,paper,Generic Oracles for Structured Prediction,Christoph Teichmann; Antoine Venant,,,iwpt2021.txt
+4,2021,paper,Proof Net Structure for Neural Lambek Categorial Parsing,Aditya Bhargava; Gerald Penn,,,iwpt2021.txt
+4,2021,paper,The Reading Machine: A Versatile Framework for Studying Incremental Parsing Strategies,Franck Dary; Alexis Nasr,,,iwpt2021.txt
+4,2021,paper,Semi-Automatic Construction of Text-to-SQL Data for Domain Transfer,Tianyi Li; Sujian Li; Mark Steedman,,,iwpt2021.txt
+4,2021,paper,Levi Graph AMR Parser using Heterogeneous Attention,Han He; Jinho D. Choi,,,iwpt2021.txt
+4,2021,paper,"Translate, then Parse! A Strong Baseline for Cross-Lingual AMR Parsing",Sarah Uhrig; Yoalli Garcia; Juri Opitz; Anette Frank,,,iwpt2021.txt
+4,2021,paper,Great Service! Fine-grained Parsing of Implicit Arguments,Ruixiang Cui; Daniel Hershcovich,,,iwpt2021.txt
+4,2021,paper,"A Falta de Pan, Buenas Son Tortas: The Efficacy of Predicted UPOS Tags for Low Resource UD Parsing",Mark Anderson; Mathieu Dehouck; Carlos Gómez-Rodríguez,,,iwpt2021.txt
+4,2021,paper,"Multilingual Dependency Parsing for Low-Resource African Languages: Case Studies on Bambara, Wolof, and Yoruba",Cheikh M. Bamba Dione,,,iwpt2021.txt
+4,2021,paper,Bidirectional Domain Adaptation Using Weighted Multi-Task Learning,Daniel Dakota; Zeeshan Ali Sayyed; Sandra Kübler,,,iwpt2021.txt
+4,2021,paper,Strength in Numbers: Averaging and Clustering Effects in Mixture of Experts for Graph-Based Dependency Parsing,Xudong Zhang; Joseph Le Roux; Thierry Charnois,,,iwpt2021.txt
+4,2021,paper,A Modest Pareto Optimisation Analysis of Dependency Parsers in 2021,Mark Anderson; Carlos Gómez-Rodríguez,,,iwpt2021.txt
+4,2021,paper,"Applying Occam’s Razor to Transformer-Based Dependency Parsing: What Works, What Doesn’t, and What is Really Necessary",Stefan Grünewald; Annemarie Friedrich; Jonas Kuhn,,,iwpt2021.txt
+4,2021,paper,Incorporating Compositionality and Morphology into End-to-End Models,Emily Pitler,,,iwpt2021.txt
+4,2021,paper,From Raw Text to Enhanced Universal Dependencies: The Parsing Shared Task at IWPT 2021,Gosse Bouma; Djamé Seddah; Daniel Zeman,,,iwpt2021.txt
+4,2021,paper,COMBO: A New Module for EUD Parsing,Mateusz Klimaszewski; Alina Wróblewska,,,iwpt2021.txt
+4,2021,paper,Splitting EUD Graphs into Trees: A Quick and Clatty Approach,Mark Anderson; Carlos Gómez-Rodríguez,,,iwpt2021.txt
+4,2021,paper,Graph Rewriting for Enhanced Universal Dependencies,Bruno Guillaume; Guy Perrier,,,iwpt2021.txt
+4,2021,paper,Biaffine Dependency and Semantic Graph Parsing for EnhancedUniversal Dependencies,Giuseppe Attardi; Daniele Sartiano; Maria Simi,,,iwpt2021.txt
+4,2021,paper,Enhanced Universal Dependency Parsing with Automated Concatenation of Embeddings,Xinyu Wang; Zixia Jia; Yong Jiang; Kewei Tu,,,iwpt2021.txt
+4,2021,paper,RobertNLP at the IWPT 2021 Shared Task: Simple Enhanced UD Parsing for 17 Languages,Stefan Grünewald; Frederik Tobias Oertel; Annemarie Friedrich,,,iwpt2021.txt
+4,2021,paper,The DCU-EPFL Enhanced Dependency Parser at the IWPT 2021 Shared Task,James Barry; Alireza Mohammadshahi; Joachim Wagner; Jennifer Foster; James Henderson,,,iwpt2021.txt
+4,2021,paper,TGIF: Tree-Graph Integrated-Format Parser for Enhanced UD with Two-Stage Generic- to Individual-Language Finetuning,Tianze Shi; Lillian Lee,,,iwpt2021.txt
+4,2021,paper,End-to-end mBERT based Seq2seq Enhanced Dependency Parser with Linguistic Typology knowledge,Chinmay Choudhary; Colm O’riordan,,,iwpt2021.txt
+4,2021,session,Organizers,,,,iwpt2021.txt
+4,2021,talk,Organizing committee,Stephan Oepen (organizer); Kenji Sagae (organizer); Reut Tsarfaty (organizer); Gosse Bouma (organizer); Djamé Seddah (organizer); Daniel Zeman (organizer),Organizers,,iwpt2021.txt

@@ -1,0 +1,17 @@
+# WikiNLP 2024, held with EMNLP 2024
+# source: https://aclanthology.org/volumes/2024.wikinlp-1/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+BordIRlines: A Dataset for Evaluating Cross-lingual Retrieval Augmented Generation | Bryan Li {Bryan Li Dblpcedxggdh}; Samar Haider {Samar Haider Dblpcbjxffcb}; Fiona Luo {Fiona Luo Dblpdhbxfdfa}; Adwait Agashe {Adwait Agashe Dblpdijxddhe}; Chris Callison-Burch {Chris Callison-Burch Dblphixbeai}
+Multi-Label Field Classification for Scientific Documents using Expert and Crowd-sourced Knowledge | Rebecca Gelles {Rebecca Gelles Dblpceixbgea}; James Dunham {James Dunham Dblpcaexfbie}
+Uncovering Differences in Persuasive Language in Russian versus English Wikipedia | Bryan Li {Bryan Li Dblpcedxggdh}; Aleksey Panasyuk {Aleksey Panasyuk Dblpbdixafac}; Chris Callison-Burch {Chris Callison-Burch Dblphixbeai}
+Retrieval Evaluation for Long-Form and Knowledge-Intensive Image–Text Article Composition | Jheng-Hong Yang {Jheng-Hong Yang Dblpcchxaicb}; Carlos Lassance {Carlos Lassance Dblpbhhxfhga}; Rafael S. Rezende {Rafael S. Rezende Dblpcaaxiajd}; Krishna Srinivasan {Krishna Srinivasan Dblpfaxbef}; Stéphane Clinchant {Stéphane Clinchant Dblpjhxcjba}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+WikiBias as an Extrapolation Corpus for Bias Detection | Karla Salas-Jimenez {Karla Salas-Jimenez Dblpdcgxbfga}; Francisco López-Ponce; Sergio-Luis Ojeda-Trueba {Sergio-Luis Ojeda-Trueba Dblpdfgxifbb}; Gemma Bel-Enguix {Gemma Bel-Enguix Dblpgfxbddb}
+HOAXPEDIA: A Unified Wikipedia Hoax Articles Dataset | Hsuvas Borkakoty {Hsuvas Borkakoty Dblpcfixedfb}; Luis Espinosa-Anke {Luis Espinosa-Anke Dblpbeaxdeja}
+The Rise of AI-Generated Content in Wikipedia | Creston Brooks {Creston Brooks Dblpdegxafdc}; Samuel Eggert {Samuel Eggert Dblpdjaxaceb}; Denis Peskoff {Denis Peskoff Dblpdfbxfdhh}
+Embedded Topic Models Enhanced by Wikification | Takashi Shibuya {Takashi Shibuya Dblpcdxgdjayb}; Takehito Utsuro {Takehito Utsuro Dblpfcxeijb}
+Wikimedia data for AI: a review of Wikimedia datasets for NLP tasks and AI-assisted editing | Isaac Johnson {Isaac Johnson Dblpbgfxdcac}; Lucie-Aimée Kaffee {Lucie-Aimée Kaffee Dblpcaexjfdg}; Miriam Redi {Miriam Redi Dblpifxjjjh}
+Blocks Architecture (BloArk): Efficient, Cost-Effective, and Incremental Dataset Architecture for Wikipedia Revision History | Lingxi Li {Lingxi Li Dblpfcxdcacyd}; Zonghai Yao {Zonghai Yao Dblpchgxfige}; Sunjae Kwon {Sunjae Kwon Dblpcahxjjhg}; Hong Yu {Hong Yu Dblpffxghejyb}
+ARMADA: Attribute-Based Multimodal Data Augmentation | Xiaomeng Jin {Xiaomeng Jin Dblpbjgxjbcd}; Jeonghwan Kim {Jeonghwan Kim Dblpaaxbbddh}; Yu Zhou {Yu Zhou Dblpdgxchciyda}; Kuan-Hao Huang {Kuan-Hao Huang Dblpcexcff}; Te-Lin Wu {Te-Lin Wu Dblpbggxdcji}; Nanyun Peng {Nanyun Peng Dblpbbhxeadg}; Heng Ji {Heng Ji Dblpgbxceaiyb}
+Summarization-Based Document IDs for Generative Retrieval with Language Models | Alan Li {Alan Li Dblphaxdaig}; Daniel Cheng {Daniel Cheng Dblpcaxcfga}; Phillip Keung {Phillip Keung Dblpbjixafde}; Jungo Kasai {Jungo Kasai Dblpcafxjaca}; Noah A. Smith {Noah A. Smith Dblpjaxfcae}
+@session Organizers |
+@talk Organizing committee | Angela Fan {Angela Fan Dblpbjcxbihc} [organizer]; Tajuddeen Gwadabe {Tajuddeen Gwadabe Dblpdajxajib} [organizer]; Isaac Johnson {Isaac Johnson Dblpbgfxdcac} [organizer]; Lucie-Aimée Kaffee {Lucie-Aimée Kaffee Dblpcaexjfdg} [organizer]; Fabio Petroni {Fabio Petroni Dblpbbixfdej} [organizer]; Daniel van Strien {Daniel van Strien Dblpcgcxgdie} [organizer]

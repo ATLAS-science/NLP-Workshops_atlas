@@ -1,0 +1,32 @@
+# NLP4IF 2019, held with EMNLP 2019
+# source: https://aclanthology.org/volumes/D19-5/ (read 2027-01-01)
+# source: https://aclanthology.org/volumes/D19-50/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Assessing Post Deletion in Sina Weibo: Multi-modal Classification of Hot Topics | Meisam Navaki Arefi {Meisam Navaki Arefi Dblpcbjxfgdd}; Rajkumar Pandi {Rajkumar Pandi Dblpcedxfhgd}; Michael Carl Tschantz {Michael Carl Tschantz Dblpefxbceh}; Jedidiah R. Crandall {Jedidiah R. Crandall Dblpcxjrcrandall}; King-wa Fu {King-wa Fu Dblpbcjxfdhj}; Dahlia Qiu Shi {Dahlia Qiu Shi Dblpcedxfigj}; Miao Sha {Miao Sha Dblpbidxfhic}
+Detecting context abusiveness using hierarchical deep learning | Ju-Hyoung Lee {Ju-Hyoung Lee Dblpbjgxjida}; Jun-U Park {Jun-U Park Dblpccfxeajd}; Jeong-Won Cha {Jeong-Won Cha Dblpghxhbij}; Yo-Sub Han {Yo-Sub Han Dblphxyosubhan}
+How Many Users Are Enough? Exploring Semi-Supervision and Stylometric Features to Uncover a Russian Troll Farm | Nayeema Nasrin; Kim-Kwang Raymond Choo {Kim-Kwang Raymond Choo Dblpcxkimkwangraymondchoo}; Myung Ko {Myung Ko Dblpdhxcjig}; Anthony Rios {Anthony Rios Dblpbddxbich}
+Identifying Nuances in Fake News vs. Satire: Using Semantic and Linguistic Cues | Or Levi {Or Levi Dblpbiixdhjj}; Pedram Hosseini {Pedram Hosseini Dblpbjixjjah}; Mona Diab {Mona Diab Dblpbfxedaf}; David Broniatowski {David Broniatowski Dblpadxiihi}
+Calls to Action on Social Media: Detection, Social Impact, and Censorship Potential | Anna Rogers {Anna Rogers Dblpcadxjegc}; Olga Kovaleva {Olga Kovaleva Dblpccixfggi}; Anna Rumshisky {Anna Rumshisky Dblpgdxihd}
+Mapping (Dis-)Information Flow about the MH17 Plane Crash | Mareike Hartmann {Mareike Hartmann Dblpcagxgifj}; Yevgeniy Golovchenko {Yevgeniy Golovchenko Dblpcejxjcbc}; Isabelle Augenstein {Isabelle Augenstein Dblpjdxbbece}
+Generating Sentential Arguments from Diverse Perspectives on Controversial Topic | ChaeHun Park {ChaeHun Park Dblpcigxbeej}; Wonsuk Yang {Wonsuk Yang Dblpcaexcjhd}; Jong C. Park {Jong C. Park Dblphdxfdhg}
+Rumor Detection on Social Media: Datasets, Methods and Opportunities | Quanzhi Li {Quanzhi Li Dblpcgxdhfg}; Qiong Zhang {Qiong Zhang Dblpagxddfb}; Luo Si {Luo Si Dblpbexbcbh}; Yingchi Liu {Yingchi Liu Dblpccaxajji}
+Unraveling the Search Space of Abusive Language in Wikipedia with Dynamic Lexicon Acquisition | Wei-Fan Chen {Wei-Fan Chen Dblpjjxgfjbyb}; Khalid Al Khatib {Khalid Al Khatib Dblpdbxijdg}; Matthias Hagen {Matthias Hagen Dblpjfxbbda}; Henning Wachsmuth {Henning Wachsmuth Dblphdxjcib}; Benno Stein {Benno Stein Dblpgjxeiagyb}
+CAUnLP at NLP4IF 2019 Shared Task: Context-Dependent BERT for Sentence-Level Propaganda Detection | Wenjun Hou {Wenjun Hou Dblphhxgedh}; Ying Chen {Ying Chen Dblpcbxffcbybc}
+Fine-Grained Propaganda Detection with Fine-Tuned BERT | Shehel Yoosuf {Shehel Yoosuf Dblpeaaxeeje}; Yin Yang
+Neural Architectures for Fine-Grained Propaganda Detection in News | Pankaj Gupta {Pankaj Gupta Dblpjcxeaibyd}; Khushbu Saxena {Khushbu Saxena Dblpceixijjh}; Usama Yaseen {Usama Yaseen Dblpceixjcie}; Thomas Runkler {Thomas Runkler Dblphgxegc}; Hinrich Schütze {Hinrich Schütze Dblpsxhinrichschutze}
+Fine-Tuned Neural Models for Propaganda Detection at the Sentence and Fragment levels | Tariq Alhindi {Tariq Alhindi Dblpbgfxgjhb}; Jonas Pfeiffer {Jonas Pfeiffer Dblpcccxjigg}; Smaranda Muresan {Smaranda Muresan Dblpeexha}
+Divisive Language and Propaganda Detection using Multi-head Attention Transformers with Deep Learning BERT-based Language Models for Binary Classification | Norman Mapes {Norman Mapes Dblpchcxehji}; Anna White {Anna White Dblpbfaxacji}; Radhika Medury {Radhika Medury Dblpibxiicd}; Sumeet Dua {Sumeet Dua Dblpfgxehef}
+On Sentence Representations for Propaganda Detection: From Handcrafted Features to Word Embeddings | André Ferreira Cruz {André Ferreira Cruz Dblpcdbxchdf}; Gil Rocha {Gil Rocha Dblpcaexjahc}; Henrique Lopes Cardoso {Henrique Lopes Cardoso Dblpgexgjg}
+JUSTDeep at NLP4IF 2019 Task 1: Propaganda Detection using Ensemble Deep Learning Models | Hani Al-Omari {Hani Al-Omari Dblpcecxeiff}; Malak Abdullah {Malak Abdullah Dblpdcxjgjf}; Ola AlTiti {Ola AlTiti Dblpciaxjeje}; Samira Shaikh {Samira Shaikh Dblpfjxbejg}
+Detection of Propaganda Using Logistic Regression | Jinfen Li {Jinfen Li Dblpccgxjiea}; Zhihao Ye {Zhihao Ye Dblpjhxhhhf}; Lu Xiao {Lu Xiao Dblphixfdigyc}
+Cost-Sensitive BERT for Generalisable Sentence Classification on Imbalanced Data | Harish Tayyar Madabushi {Harish Tayyar Madabushi Dblpbigxhddf}; Elena Kochkina {Elena Kochkina Dblpbigxidcc}; Michael Castelle {Michael Castelle Dblpcecxbeja}
+Understanding BERT performance in propaganda analysis | Yiqing Hua {Yiqing Hua Dblpbgdxdgad}
+Pretrained Ensemble Learning for Fine-Grained Propaganda Detection | Ali Fadel {Ali Fadel Dblpceaxdjea}; Ibraheem Tuffaha {Ibraheem Tuffaha Dblpcebxfdaf}; Mahmoud Al-Ayyoub {Mahmoud Al-Ayyoub Dblpbaxhjjc}
+NSIT@NLP4IF-2019: Propaganda Detection from News Articles using Transfer Learning | Kartik Aggarwal {Kartik Aggarwal Dblpcdjxfhea}; Anubhav Sadana {Anubhav Sadana Dblpdjfxfefi}
+Sentence-Level Propaganda Detection in News Articles with Transfer Learning and BERT-BiLSTM-Capsule Model | George-Alexandru Vlad {George-Alexandru Vlad Dblpchexcedb}; Mircea-Adrian Tanase {Mircea-Adrian Tanase Dblpchhxaege}; Cristian Onose {Cristian Onose Dblpccaxhdeh}; Dumitru-Clementin Cercel {Dumitru-Clementin Cercel Dblpbchxbhec}
+Synthetic Propaganda Embeddings To Train A Linear Projection | Adam Ek {Adam Ek Dblpcbbxhebg}; Mehdi Ghanimifard {Mehdi Ghanimifard Dblpbhexhcea}
+Findings of the NLP4IF-2019 Shared Task on Fine-Grained Propaganda Detection | Giovanni Da San Martino {Giovanni Da San Martino Dblpcfxdcdg}; Alberto Barrón-Cedeño {Alberto Barrón-Cedeño Dblpeaxddid}; Preslav Nakov {Preslav Nakov Dblpbjxbjeh}
+@session Talks and panels |
+@invited Invited talk | Elissa Redmiles {Elissa Redmiles Dblpbebxjcee}
+@session Organizers |
+@talk Organizing committee | Anna Feldman {Anna Feldman Dblphhxchig} [organizer]; Giovanni Da San Martino {Giovanni Da San Martino Dblpcfxdcdg} [organizer]; Alberto Barrón-Cedeño {Alberto Barrón-Cedeño Dblpeaxddid} [organizer]; Chris Brew {Chris Brew Dblpidxgghd} [organizer]; Chris Leberknight {Chris Leberknight Dblpghxbaghi} [organizer]; Preslav Nakov {Preslav Nakov Dblpbjxbjeh} [organizer]

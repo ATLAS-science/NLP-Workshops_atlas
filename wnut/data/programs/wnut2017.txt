@@ -1,0 +1,29 @@
+# W-NUT 2017, held with EMNLP 2017
+# source: https://aclanthology.org/volumes/W17-44/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Boundary-based MWE segmentation with text partitioning | Jake Williams {Jake Williams Dblpbehxeicf}
+Towards the Understanding of Gaming Audiences by Modeling Twitch Emotes | Francesco Barbieri {Francesco Barbieri Dblpbegxebjd}; Luis Espinosa-Anke {Luis Espinosa Anke Dblpbeaxdeja}; Miguel Ballesteros {Miguel Ballesteros Dblpdixiagf}; Juan Soler-Company {Juan Soler-Company Dblpbibxchia}; Horacio Saggion {Horacio Saggion Dblpdgxcgii}
+Churn Identification in Microblogs using Convolutional Neural Networks with Structured Logical Knowledge | Mourad Gridach {Mourad Gridach Dblpfjxjagb}; Hatem Haddad {Hatem Haddad Dblpadxejec}; Hala Mulki {Hala Mulki Dblpcadxjfcd}
+To normalize, or not to normalize: The impact of normalization on Part-of-Speech tagging | Rob van der Goot {Rob van der Goot Dblpbiexifcg}; Barbara Plank {Barbara Plank Dblpegxfcb}; Malvina Nissim {Malvina Nissim Dblpjbxcdjc}
+Constructing an Alias List for Named Entities during an Event | Anietie Andy {Anietie Andy Dblpcafxjdde}; Mark Dredze {Mark Dredze Dblpdbxfegi}; Mugizi Rwebangira {Mugizi Rwebangira Dblpcafxjdjb}; Chris Callison-Burch {Chris Callison-Burch Dblphixbeai}
+Incorporating Metadata into Content-Based User Embeddings | Linzi Xing {Linzi Xing Dblpcafxjdeg}; Michael J. Paul {Michael J. Paul Dblpaaxjhbe}
+Simple Queries as Distant Labels for Predicting Gender on Twitter | Chris Emmery {Chris Emmery Dblpbegxeddh}; Grzegorz Chrupała {Grzegorz Chrupała Dblpbjxbdhj}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+A Dataset and Classifier for Recognizing Social Media English | Su Lin Blodgett {Su Lin Blodgett Dblpbicxcade}; Johnny Wei {Johnny Wei Dblpcafxjeai}; Brendan O’Connor {Brendan O’Connor Dblpbaxbeib}
+Evaluating hypotheses in geolocation on a very large sample of Twitter | Bahar Salehi {Bahar Salehi Dblpfaxbbadc}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+The Effect of Error Rate in Artificially Generated Data for Automatic Preposition and Determiner Correction | Fraser Bowen {Fraser Bowen Dblpcafxjbee}; Jon Dehdari {Jon Dehdari Dblphfxieca}; Josef van Genabith {Josef van Genabith Dblpicxdeeh}
+An Entity Resolution Approach to Isolate Instances of Human Trafficking Online | Chirag Nagpal {Chirag Nagpal Dblpbejxchhb}; Kyle Miller {Kyle Miller Dblpcaaxiide}; Benedikt Boecking {Benedikt Boecking Dblpbegxabgi}; Artur Dubrawski {Artur Dubrawski Dblphgxei}
+Noisy Uyghur Text Normalization | Osman Tursun {Osman Tursun Dblpbgfxbfjg}; Ruket Cakici {Ruket Cakici Dblpggxdaif}
+Crowdsourcing Multiple Choice Science Questions | Johannes Welbl {Johannes Welbl Dblpbfaxdcje}; Nelson F. Liu {Nelson F. Liu Dblpcadxjbfc}; Matt Gardner {Matt Gardner Dblpaaxiaeg}
+A Text Normalisation System for Non-Standard English Words | Emma Flint {Emma Flint Dblpcafxjdfe}; Elliot Ford {Elliot Ford Dblpcafxjbaa}; Olivia Thomas {Olivia Thomas Dblpcafxjdhg}; Andrew Caines {Andrew Caines Dblpbcgxihdc}; Paula Buttery {Paula Buttery Dblpefxibfg}
+Huntsville, hospitals, and hockey teams: Names can reveal your location | Bahar Salehi {Bahar Salehi Dblpfaxbbadc}; Dirk Hovy {Dirk Hovy Dblpicxibfj}; Eduard Hovy {Eduard Hovy Dblpehxcefe}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Improving Document Clustering by Removing Unnatural Language | Myungha Jang {Myungha Jang Dblpjhxcdbb}; Jinho D. Choi {Jinho D. Choi Dblpbhxibfg}; James Allan {James Allan Dblpbaxefdh}
+Lithium NLP: A System for Rich Information Extraction from Noisy User Generated Text on Social Media | Preeti Bhargava {Preeti Bhargava Dblpcgxfbed}; Nemanja Spasojevic {Nemanja Spasojevic Dblpeexbabaf}; Guoning Hu {Guoning Hu Dblpjaxbgab}
+Results of the WNUT2017 Shared Task on Novel and Emerging Entity Recognition | Leon Derczynski {Leon Derczynski Dblpggxibfh}; Eric Nichols {Eric Nichols Dblpjixedgf}; Marieke van Erp {Marieke van Erp Dblpibxfidc}; Nut Limsopatham {Nut Limsopatham Dblpjixjjac}
+A Multi-task Approach for Named Entity Recognition in Social Media Data | Gustavo Aguilar {Gustavo Aguilar Dblpcafxjahe}; Suraj Maharjan {Suraj Maharjan Dblpbfaxfdij}; Adrian Pastor López-Monroy {Adrian Pastor López-Monroy Dblpbbgxfdfa}; Thamar Solorio {Thamar Solorio Dblphjxdfda}
+Distributed Representation, LDA Topic Modelling and Deep Learning for Emerging Named Entity Recognition from Social Media | Patrick Jansson {Patrick Jansson Dblpcafxjcef}; Shuhua Liu {Shuhua Liu Dblpjcxgbge}
+Multi-channel BiLSTM-CRF Model for Emerging Named Entity Recognition in Social Media | Bill Y. Lin {Bill Y. Lin Dblpbjaxefbi}; Frank Xu {Frank Xu Dblpbjaxefbj}; Zhiyi Luo {Zhiyi Luo Dblpbhixihdh}; Kenny Zhu {Kenny Zhu Dblpzxkennyqilizhu}
+Transfer Learning and Sentence Level Features for Named Entity Recognition on Tweets | Pius von Däniken {Pius von Däniken Dblpcafxjbcj}; Mark Cieliebak {Mark Cieliebak Dblpdexbehi}
+Context-Sensitive Recognition for Emerging and Rare Entities | Jake Williams {Jake Williams Dblpbehxeicf}; Giovanni Santia {Giovanni Santia Dblpcahxiaha}
+A Feature-based Ensemble Approach to Recognition of Emerging and Rare Named Entities | Utpal Kumar Sikdar {Utpal Kumar Sikdar Dblpaixiihg}; Björn Gambäck {Björn Gambäck Dblpffxfadc}
+@session Organizers |
+@talk Organizing committee | Leon Derczynski {Leon Derczynski Dblpggxibfh} [organizer]; Wei Xu [organizer]; Alan Ritter {Alan Ritter Dblpehxdbdd} [organizer]; Tim Baldwin {Tim Baldwin Dblpgfxeigd} [organizer]

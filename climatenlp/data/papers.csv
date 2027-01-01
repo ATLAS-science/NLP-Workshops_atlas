@@ -34,7 +34,7 @@ edition,year,kind,title,people,session,track,programme
 2,2025,paper,Detecting Hyperpartisanship and Rhetorical Bias in Climate Journalism: A Sentence-Level Italian Dataset,Michele Joshua Maggini; Davide Bassi; Pablo Gamallo,,,climatenlp2025.txt
 2,2025,paper,Scaling Species Diversity Analysis in Carbon Credit Projects with Large-Context LLMs,Jessica Walkenhorst; Colin McCormick,,,climatenlp2025.txt
 2,2025,paper,ClimateEval: A Comprehensive Benchmark for NLP Tasks Related to Climate Change,Murathan Kurfali; Shorouq Zahra; Joakim Nivre; Gabriele Messori,,,climatenlp2025.txt
-2,2025,paper,Bidirectional Topic Matching: Quantifying Thematic Intersections Between Climate Change and Climate Mitigation News Corpora Through Topic Modelling,Raven Adam; Marie Kogler,,,climatenlp2025.txt
+2,2025,paper,Bidirectional Topic Matching: Quantifying Thematic Intersections Between Climate Change and Climate Mitigation News Corpora Through Topic Modelling,Raven Adam; Marie Lisa Kogler,,,climatenlp2025.txt
 2,2025,paper,CPIQA: Climate Paper Image Question Answering Dataset for Retrieval-Augmented Generation with Context-based Query Expansion,Rudra Mutalik; Abiram Panchalingam; Loitongbam Gyanendro Singh; Timothy J. Osborn; Ed Hawkins; Stuart E. Middleton,,,climatenlp2025.txt
 2,2025,paper,Robust Table Information Extraction from Sustainability Reports: A Time-Aware Hybrid Two-Step Approach,Hendrik Weichel; Martin Simon; Jörg Schäfer,,,climatenlp2025.txt
 2,2025,paper,Listen to the Context: Towards Faithful Large Language Models for Retrieval Augmented Generation on Climate Questions,David Thulke; Jakob Kemmler; Christian Dugast; Hermann Ney,,,climatenlp2025.txt
@@ -44,3 +44,26 @@ edition,year,kind,title,people,session,track,programme
 2,2025,paper,Can Reasoning LLMs Synthesize Complex Climate Statements?,Yucheng Lu,,,climatenlp2025.txt
 2,2025,session,Organizers,,,,climatenlp2025.txt
 2,2025,talk,Organizing committee,Kalyan Dutia (organizer); Peter Henderson (organizer); Markus Leippold (organizer); Christopher Manning (organizer); Gaku Morio (organizer); Veruska Muccione (organizer); Jingwei Ni (organizer); Tobias Schimanski (organizer); Dominik Stammbach (organizer); Alok Singh (organizer); Alba (Ruiran) Su (organizer); Saeid A. Vaghefi (organizer),Organizers,,climatenlp2025.txt
+3,2026,paper,How Loud Rumbles Hit Newsstands: A Data Analysis of Coverage and Spatial Bias in German News about Landslides Around the World,Brielen Madureira; Andreas Niekler; Marc Keuschnigg; Mariana Madruga de Brito,,,climatenlp2026.txt
+3,2026,paper,CA-ClimateNews: A Human-Annotated Multilingual Benchmark for Climate-Relevance Classification of Central Asian News,Adilet Metinov; Zarina Uvalieva; Bektemir Kumarbai Uulu; Nurtilek Alibekov; Tynchtykbek Tashbaltaev,,,climatenlp2026.txt
+3,2026,paper,Climatextract: A Systematic Prompt Evaluation For Climate Information Extraction,Anna Steinberg Schulten; Malte Schierholz; Lisa Reichenbach; Frauke Kreuter; Alexander Fraser,,,climatenlp2026.txt
+3,2026,paper,Who Warmed the Archives? LLMs Overestimate Historical Warmth,Claudiu Creanga; Liviu P Dinu,,,climatenlp2026.txt
+3,2026,paper,Improving Efficiency of Ternary Large Language Models through Pruning,Pietro Tropeano; Maria Maistro; Tuukka Ruotsalo; Christina Lioma; Nikolaos Aletras,,,climatenlp2026.txt
+3,2026,paper,Does Tropical Adaptation Help Plant Language Models Generalize? A Split-Sensitivity Evaluation,Gabriela Morales Soto; Helio Pedrini,,,climatenlp2026.txt
+3,2026,paper,Extracting information on public water shortages using news media and LLMs: a pilot study in Sweden,Jeanne Fernandez; Shorouq Zahra; Mariana Madruga de Brito; Johanna Mård,,,climatenlp2026.txt
+3,2026,paper,Ontology-Guided Query Expansion for Evidence Retrieval in ESRS E1 Climate Disclosures,Tatsuya Ishisaka,,,climatenlp2026.txt
+3,2026,paper,The Climate Contracting Knowledge Graph: Construction and Evaluation,Georgia Ray; Felix Cohen,,,climatenlp2026.txt
+3,2026,paper,Beyond Dictionaries: Machine-Learned Normalization of Emission Units in Information Extraction,Lisa Reichenbach; Simon Oehler; Malte Schierholz; Anna Steinberg Schulten,,,climatenlp2026.txt
+3,2026,paper,FoodClimNER: A Manually Annotated Corpus for Food Practice Entities Related to Climate Change,Mathieu Laï-king; Arnaud Ferré; Louise Deléger; Yann Le Bodo; Estelle Chaix,,,climatenlp2026.txt
+3,2026,paper,Fine-Tuned Encoders versus Zero-Shot Prompting for Detecting Threat and Solution Framing in German Climate News,Raven Adam; Marie Lisa Kogler; David Maier,,,climatenlp2026.txt
+3,2026,paper,Retrieving Climate Change Adaptation Concepts from World Heritage Management Plans in the Netherlands,Vedant Jumle; Orhan Agaoglu; Laurens Mol; Edgar Salas Gironés; Nan Bai,,,climatenlp2026.txt
+3,2026,paper,ESG-CID-Plus: A Stratified Benchmark for Disclosure Content Index Table Extraction from Corporate Sustainability Reports,Shafiuddin Rehan Ahmed; Reza Abdi; Tianyu Luan; Teja Kanchinadam; Christopher Clarke; Eugene Siow,,,climatenlp2026.txt
+3,2026,paper,Evidence-Grounded Auditing of Identification Assumptions in Climate-Policy Causal Evaluations,Yonghong Zhang; Yong Xie; Isabel M. Parra; Ricardo Correia,,,climatenlp2026.txt
+3,2026,paper,The Energy Footprint of LLM-Based Environmental Analysis: LLMs and Domain Products,Alicia Bao; Angel Hsu; Diego Manya; Ji Zhang; Jiamian He,,,climatenlp2026.txt
+3,2026,paper,Can Multimodal Large Language Models Identify Thematic Maps in Scientific Articles?,Tomas Turek; Vincent Nguyen; Dhirendra Singh; Sarvnaz Karimi; Xiuzhen Zhang,,,climatenlp2026.txt
+3,2026,paper,AquaCrisis: A Multilingual Benchmark for Classifying Water-Utility Public Communication,Vishal Kumar; Mourad Oussalah,,,climatenlp2026.txt
+3,2026,paper,"Climate and Migration on German Political Party YouTube: A Corpus with Stance, Propaganda, and Divisiveness Annotation",Zaher Alkaei; Manfred Stede; Christoph Maximilian Abels,,,climatenlp2026.txt
+3,2026,paper,Can Vision-Language Models Assess Environmental Reporting Compliance? A Benchmark for Requirement-Level Disclosure Alignment,Vaishali Aggarwal; Ishan Verma; Tanay Kumar Gupta; Tirthankar Dasgupta,,,climatenlp2026.txt
+3,2026,paper,Proportionate Responses: The Case for Small Language Models as Sustainable Expert Climate Policy Annotators,Jetske Bonenkamp; Robbert Biesbroek; Ioannis N. Athanasiadis,,,climatenlp2026.txt
+3,2026,session,Organizers,,,,climatenlp2026.txt
+3,2026,talk,Organizing committee,Tobias Schimanski (organizer); Aida Usmanova (organizer); Gaku Morio (organizer); Jingwei Ni (organizer); Kalyan Dutia (organizer); Seyed Saeid Vaghefi (organizer); Dominik Stammbach (organizer); Markus Leippold (organizer),Organizers,,climatenlp2026.txt

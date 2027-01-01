@@ -13,27 +13,43 @@ edition,year,kind,title,people,session,track,programme
 1,2007,paper,Learning to interpret novel noun-noun compounds: evidence from a category learning experiment,Barry Devereux; Fintan Costello,,,cogacll2007.txt
 1,2007,session,Organizers,,,,cogacll2007.txt
 1,2007,talk,Organizing committee,Paula Buttery (organizer); Aline Villavicencio (organizer); Anna Korhonen (organizer),Organizers,,cogacll2007.txt
-2,2016,paper,Automated Discourse Analysis of Narrations by Adolescents with Autistic Spectrum Disorder,Michaela Regneri; Diane King,,,cogacll2016.txt
-2,2016,paper,Detection of Alzheimer’s disease based on automatic analysis of common objects descriptions,Laura Hernández-Domínguez; Edgar García-Cano; Sylvie Ratté; Gerardo Sierra-Martínez,,,cogacll2016.txt
-2,2016,paper,"Conversing with the elderly in Latin America: a new cohort for multimodal, multilingual longitudinal studies on aging",Laura Hernández-Domínguez; Sylvie Ratté; Boyd Davis; Charlene Pope,,,cogacll2016.txt
-2,2016,paper,Leveraging Annotators’ Gaze Behaviour for Coreference Resolution,Joe Cheri Ross; Abhijit Mishra; Pushpak Bhattacharyya,,,cogacll2016.txt
-2,2016,paper,From alignment of etymological data to phylogenetic inference via population genetics,Javad Nouri; Roman Yangarber,,,cogacll2016.txt
-2,2016,paper,An incremental model of syntactic bootstrapping,Christos Christodoulopoulos; Dan Roth; Cynthia Fisher,,,cogacll2016.txt
-2,2016,paper,Longitudinal Studies of Variation Sets in Child-directed Speech,Mats Wirén; Kristina Nilsson Björkenstam; Gintarė Grigonytė; Elisabet Eir Cortes,,,cogacll2016.txt
-2,2016,paper,Learning Phone Embeddings for Word Segmentation of Child-Directed Speech,Jianqiang Ma; Çağrı Çöltekin; Erhard Hinrichs,,,cogacll2016.txt
-2,2016,paper,Generalization in Artificial Language Learning: Modelling the Propensity to Generalize,Raquel G. Alhama; Willem Zuidema,,,cogacll2016.txt
-2,2016,paper,Explicit Causal Connections between the Acquisition of Linguistic Tiers: Evidence from Dynamical Systems Modeling,Daniel Spokoyny; Jeremy Irvin; Fermin Moscoso del Prado Martin,,,cogacll2016.txt
-2,2016,paper,Modelling the informativeness and timing of non-verbal cues in parent-child interaction,Kristina Nilsson Björkenstam; Mats Wirén; Robert Östling,,,cogacll2016.txt
-2,2016,session,Organizers,,,,cogacll2016.txt
-2,2016,talk,Organizing committee,Anna Korhonen (organizer); Alessandro Lenci (organizer); Brian Murphy (organizer); Thierry Poibeau (organizer); Aline Villavicencio (organizer),Organizers,,cogacll2016.txt
-3,2018,paper,Predicting Brain Activation with WordNet Embeddings,João António Rodrigues; Ruben Branco; João Silva; Chakaveh Saedi; António Branco,,,cogacll2018.txt
-3,2018,paper,Do Speakers Produce Discourse Connectives Rationally?,Frances Yung; Vera Demberg,,,cogacll2018.txt
-3,2018,paper,Language Production Dynamics with Recurrent Neural Networks,Jesús Calvillo; Matthew Crocker,,,cogacll2018.txt
-3,2018,paper,Multi-glance Reading Model for Text Understanding,Pengcheng Zhu; Yujiu Yang; Wenqiang Gao; Yi Liu,,,cogacll2018.txt
-3,2018,paper,Predicting Japanese Word Order in Double Object Constructions,Masayuki Asahara; Satoshi Nambu; Shin-Ichiro Sano,,,cogacll2018.txt
-3,2018,paper,Affordances in Grounded Language Learning,Stephen McGregor; KyungTae Lim,,,cogacll2018.txt
-3,2018,paper,Rating Distributions and Bayesian Inference: Enhancing Cognitive Models of Spatial Language Use,Thomas Kluth; Holger Schultheis,,,cogacll2018.txt
-3,2018,paper,The Role of Syntax During Pronoun Resolution: Evidence from fMRI,Jixing Li; Murielle Fabre; Wen-Ming Luh; John Hale,,,cogacll2018.txt
-3,2018,paper,A Sound and Complete Left-Corner Parsing for Minimalist Grammars,Miloš Stanojević; Edward Stabler,,,cogacll2018.txt
-3,2018,session,Organizers,,,,cogacll2018.txt
-3,2018,talk,Organizing committee,Marco Idiart (organizer); Alessandro Lenci (organizer); Thierry Poibeau (organizer); Aline Villavicencio (organizer),Organizers,,cogacll2018.txt
+2,2015,paper,Using reading behavior to predict grammatical functions,Maria Barrett; Anders Søgaard,,,cogacll2015.txt
+2,2015,paper,Reading metrics for estimating task efficiency with MT output,Sigrid Klerke; Sheila Castilho; Maria Barrett; Anders Søgaard,,,cogacll2015.txt
+2,2015,paper,Evaluating Models of Computation and Storage in Human Sentence Processing,Thang Luong; Timothy O’Donnell; Noah Goodman,,,cogacll2015.txt
+2,2015,paper,An agent-based model of a historical word order change,Jelke Bloem; Arjen Versloot; Fred Weerman,,,cogacll2015.txt
+2,2015,paper,Towards a Model of Prediction-based Syntactic Category Acquisition: First Steps with Word Embeddings,Robert Grimm; Giovanni Cassani; Walter Daelemans; Steven Gillis,,,cogacll2015.txt
+2,2015,paper,Which distributional cues help the most? Unsupervised contexts selection for lexical category acquisition,Giovanni Cassani; Robert Grimm; Walter Daelemans; Steven Gillis,,,cogacll2015.txt
+2,2015,paper,Language Emergence in a Population of Artificial Agents Equipped with the Autotelic Principle,Miquel Cornudella; Thierry Poibeau,,,cogacll2015.txt
+2,2015,paper,A Computational Study of Cross-situational Lexical Learning of Brazilian Portuguese,Pablo Faria,,,cogacll2015.txt
+2,2015,paper,Units in segmentation: a computational investigation,Çağrı Çöltekin,,,cogacll2015.txt
+2,2015,paper,Estimating Grammeme Redundancy by Measuring Their Importance for Syntactic Parser Performance,Aleksandrs Berdicevskis,,,cogacll2015.txt
+2,2015,paper,Improving Coordination on Novel Meaning through Context and Semantic Structure,Thomas Brochhagen,,,cogacll2015.txt
+2,2015,paper,"Perceptual, conceptual, and frequency effects on error patterns in English color term acquisition",Barend Beekhuizen; Suzanne Stevenson,,,cogacll2015.txt
+2,2015,paper,Motif discovery in infant- and adult-directed speech,Bogdan Ludusan; Amanda Seidl; Emmanuel Dupoux; Alex Cristia,,,cogacll2015.txt
+2,2015,paper,Modeling dative alternations of individual children,Antal van den Bosch; Joan Bresnan,,,cogacll2015.txt
+2,2015,session,Organizers,,,,cogacll2015.txt
+2,2015,talk,Organizing committee,Robert Berwick (organizer); Anna Korhonen (organizer); Alessandro Lenci (organizer); Thierry Poibeau (organizer); Aline Villavicencio (organizer),Organizers,,cogacll2015.txt
+3,2016,paper,Automated Discourse Analysis of Narrations by Adolescents with Autistic Spectrum Disorder,Michaela Regneri; Diane King,,,cogacll2016.txt
+3,2016,paper,Detection of Alzheimer’s disease based on automatic analysis of common objects descriptions,Laura Hernández-Domínguez; Edgar García-Cano; Sylvie Ratté; Gerardo Sierra-Martínez,,,cogacll2016.txt
+3,2016,paper,"Conversing with the elderly in Latin America: a new cohort for multimodal, multilingual longitudinal studies on aging",Laura Hernández-Domínguez; Sylvie Ratté; Boyd Davis; Charlene Pope,,,cogacll2016.txt
+3,2016,paper,Leveraging Annotators’ Gaze Behaviour for Coreference Resolution,Joe Cheri Ross; Abhijit Mishra; Pushpak Bhattacharyya,,,cogacll2016.txt
+3,2016,paper,From alignment of etymological data to phylogenetic inference via population genetics,Javad Nouri; Roman Yangarber,,,cogacll2016.txt
+3,2016,paper,An incremental model of syntactic bootstrapping,Christos Christodoulopoulos; Dan Roth; Cynthia Fisher,,,cogacll2016.txt
+3,2016,paper,Longitudinal Studies of Variation Sets in Child-directed Speech,Mats Wirén; Kristina Nilsson Björkenstam; Gintarė Grigonytė; Elisabet Eir Cortes,,,cogacll2016.txt
+3,2016,paper,Learning Phone Embeddings for Word Segmentation of Child-Directed Speech,Jianqiang Ma; Çağrı Çöltekin; Erhard Hinrichs,,,cogacll2016.txt
+3,2016,paper,Generalization in Artificial Language Learning: Modelling the Propensity to Generalize,Raquel G. Alhama; Willem Zuidema,,,cogacll2016.txt
+3,2016,paper,Explicit Causal Connections between the Acquisition of Linguistic Tiers: Evidence from Dynamical Systems Modeling,Daniel Spokoyny; Jeremy Irvin; Fermin Moscoso del Prado Martin,,,cogacll2016.txt
+3,2016,paper,Modelling the informativeness and timing of non-verbal cues in parent-child interaction,Kristina Nilsson Björkenstam; Mats Wirén; Robert Östling,,,cogacll2016.txt
+3,2016,session,Organizers,,,,cogacll2016.txt
+3,2016,talk,Organizing committee,Anna Korhonen (organizer); Alessandro Lenci (organizer); Brian Murphy (organizer); Thierry Poibeau (organizer); Aline Villavicencio (organizer),Organizers,,cogacll2016.txt
+4,2018,paper,Predicting Brain Activation with WordNet Embeddings,João António Rodrigues; Ruben Branco; João Silva; Chakaveh Saedi; António Branco,,,cogacll2018.txt
+4,2018,paper,Do Speakers Produce Discourse Connectives Rationally?,Frances Yung; Vera Demberg,,,cogacll2018.txt
+4,2018,paper,Language Production Dynamics with Recurrent Neural Networks,Jesús Calvillo; Matthew Crocker,,,cogacll2018.txt
+4,2018,paper,Multi-glance Reading Model for Text Understanding,Pengcheng Zhu; Yujiu Yang; Wenqiang Gao; Yi Liu,,,cogacll2018.txt
+4,2018,paper,Predicting Japanese Word Order in Double Object Constructions,Masayuki Asahara; Satoshi Nambu; Shin-Ichiro Sano,,,cogacll2018.txt
+4,2018,paper,Affordances in Grounded Language Learning,Stephen McGregor; KyungTae Lim,,,cogacll2018.txt
+4,2018,paper,Rating Distributions and Bayesian Inference: Enhancing Cognitive Models of Spatial Language Use,Thomas Kluth; Holger Schultheis,,,cogacll2018.txt
+4,2018,paper,The Role of Syntax During Pronoun Resolution: Evidence from fMRI,Jixing Li; Murielle Fabre; Wen-Ming Luh; John Hale,,,cogacll2018.txt
+4,2018,paper,A Sound and Complete Left-Corner Parsing for Minimalist Grammars,Miloš Stanojević; Edward Stabler,,,cogacll2018.txt
+4,2018,session,Organizers,,,,cogacll2018.txt
+4,2018,talk,Organizing committee,Marco Idiart (organizer); Alessandro Lenci (organizer); Thierry Poibeau (organizer); Aline Villavicencio (organizer),Organizers,,cogacll2018.txt

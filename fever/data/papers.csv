@@ -1,44 +1,162 @@
 edition,year,kind,title,people,session,track,programme
-1,2020,paper,Simple Compounded-Label Training for Fact Extraction and Verification,Yixin Nie; Lisa Bauer; Mohit Bansal,,,fever2020.txt
-1,2020,paper,Stance Prediction and Claim Verification: An Arabic Perspective,Jude Khouja,,,fever2020.txt
-1,2020,paper,A Probabilistic Model with Commonsense Constraints for Pattern-based Temporal Fact Extraction,Yang Zhou; Tong Zhao; Meng Jiang,,,fever2020.txt
-1,2020,paper,Developing a How-to Tip Machine Comprehension Dataset and its Evaluation in Machine Comprehension by BERT,Tengyang Chen; Hongyu Li; Miho Kasamatsu; Takehito Utsuro; Yasuhide Kawada,,,fever2020.txt
-1,2020,paper,Language Models as Fact Checkers?,Nayeon Lee; Belinda Z. Li; Sinong Wang; Wen-tau Yih; Hao Ma; Madian Khabsa,,,fever2020.txt
-1,2020,paper,Maintaining Quality in FEVER Annotation,Leon Derczynski; Julie Binau; Henri Schulte,,,fever2020.txt
-1,2020,paper,Distilling the Evidence to Augment Fact Verification Models,Beatrice Portelli; Jason Zhao; Tal Schuster; Giuseppe Serra; Enrico Santus,,,fever2020.txt
-1,2020,session,Organizers,,,,fever2020.txt
-1,2020,talk,Organizing committee,Christos Christodoulopoulos (organizer); James Thorne (organizer); Andreas Vlachos (organizer); Oana Cocarascu (organizer); Arpit Mittal (organizer),Organizers,,fever2020.txt
-2,2022,paper,Retrieval Data Augmentation Informed by Downstream Question Answering Performance,James Ferguson; Hannaneh Hajishirzi; Pradeep Dasigi; Tushar Khot,,,fever2022.txt
-2,2022,paper,Heterogeneous-Graph Reasoning and Fine-Grained Aggregation for Fact Checking,Hongbin Lin; Xianghua Fu,,,fever2022.txt
-2,2022,paper,Distilling Salient Reviews with Zero Labels,Chieh-Yang Huang; Jinfeng Li; Nikita Bhutani; Alexander Whedon; Estevam Hruschka; Yoshi Suhara,,,fever2022.txt
-2,2022,paper,Automatic Fake News Detection: Are current models “fact-checking” or“gut-checking”?,Ian Kelk; Benjamin Basseri; Wee Lee; Richard Qiu; Chris Tanner,,,fever2022.txt
-2,2022,paper,A Semantics-Aware Approach to Automated Claim Verification,Blanca Calvo Figueras; Montse Cuadros; Rodrigo Agerri,,,fever2022.txt
-2,2022,paper,PHEMEPlus: Enriching Social Media Rumour Verification with External Evidence,John Dougrez-Lewis; Elena Kochkina; Miguel Arana-Catania; Maria Liakata; Yulan He,,,fever2022.txt
-2,2022,paper,XInfoTabS: Evaluating Multilingual Tabular Natural Language Inference,Bhavnick Minhas; Anant Shankhdhar; Vivek Gupta; Divyanshu Aggarwal; Shuo Zhang,,,fever2022.txt
-2,2022,paper,Neural Machine Translation for Fact-checking Temporal Claims,Marco Mori; Paolo Papotti; Luigi Bellomarini; Oliver Giudice,,,fever2022.txt
-2,2022,session,Organizers,,,,fever2022.txt
-2,2022,talk,Organizing committee,Rami Aly (organizer); Christos Christodoulopoulos (organizer); Oana Cocarascu (organizer); Zhijiang Guo (organizer); Arpit Mittal (organizer); Michael Schlichtkrull (organizer); James Thorne (organizer); Andreas Vlachos (organizer),Organizers,,fever2022.txt
-3,2025,paper,Automated Claim–Evidence Extraction for Political Discourse Analysis: A Large Language Model Approach to Rodong Sinmun Editorials,Gyuri Choi; Hansaem Kim,,,fever2025.txt
-3,2025,paper,Language Model Re-rankers are Fooled by Lexical Similarities,Lovisa Hagström; Ercong Nie; Ruben Halifa; Helmut Schmid; Richard Johansson; Alexander Junge,,,fever2025.txt
-3,2025,paper,Portuguese Automated Fact-checking: Information Retrieval with Claim extraction,Juliana Gomes; Eduardo Garcia; Arlindo Rodrigues Galvão Filho,,,fever2025.txt
-3,2025,paper,Multilingual Symptom Detection on Social Media: Enhancing Health-related Fact-checking with LLMs,Saidah Zahrotul Jannah; Elyanah Aco; Shaowen Peng; Shoko Wakamiya; Eiji Aramaki,,,fever2025.txt
-3,2025,paper,When Scale Meets Diversity: Evaluating Language Models on Fine-Grained Multilingual Claim Verification,Hanna Shcharbakova; Tatiana Anikina; Natalia Skachkova; Josef van Genabith,,,fever2025.txt
-3,2025,paper,Less Can be More: An Empirical Evaluation of Small and Large Language Models for Sentence-level Claim Detection,Andrew Bell,,,fever2025.txt
-3,2025,paper,RAG based Question Answering of Korean Laws and Precedents,Kiho Seo; Takehito Utsuro,,,fever2025.txt
-3,2025,paper,FACT5: A Novel Benchmark and Pipeline for Nuanced Fact-Checking of Complex Statements,Shayan Chowdhury; Sunny Fang; Smaranda Muresan,,,fever2025.txt
-3,2025,paper,Correcting Hallucinations in News Summaries: Exploration of Self-Correcting LLM Methods with External Knowledge,Juraj Vladika; Ihsan Soydemir; Florian Matthes,,,fever2025.txt
-3,2025,paper,"The Law of Knowledge Overshadowing: Towards Understanding, Predicting, and Preventing LLM Hallucination",Yuji Zhang; Sha Li; Cheng Qian; Jiateng Liu; Pengfei Yu; Chi Han; Yi R. Fung; Kathleen McKeown; ChengXiang Zhai; Manling Li; Heng Ji,,,fever2025.txt
-3,2025,paper,GQC: LLM-Based Grouped QA Consolidation for Open-Domain Fact Verification at AVeriTeC,Dongzhuoran Zhou; Roxana Pop; Yuqicheng Zhu; Evgeny Kharlamov,,,fever2025.txt
-3,2025,paper,(Fact) Check Your Bias,Eivind Morris Bakke; Nora Winger Heggelund,,,fever2025.txt
-3,2025,paper,EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions,Spencer Hong; Meng Luo; Xinyi Wan,,,fever2025.txt
-3,2025,paper,SemQA: Evaluating Evidence with Question Embeddings and Answer Entailment for Fact Verification,Kjetil Indrehus; Caroline Vannebo; Roxana Pop,,,fever2025.txt
-3,2025,paper,"The 2nd Automated Verification of Textual Claims (AVeriTeC) Shared Task: Open-weights, Reproducible and Efficient Systems",Mubashara Akhtar; Rami Aly; Yulong Chen; Zhenyun Deng; Michael Schlichtkrull; Chenxi Whitehouse; Andreas Vlachos,,,fever2025.txt
-3,2025,paper,Team HUMANE at AVeriTeC 2025: HerO 2 for Efficient Fact Verification,Yejun Yoon; Jaeyoon Jung; Seunghyun Yoon; Kunwoo Park,,,fever2025.txt
-3,2025,paper,Exploring Semantic Filtering Heuristics For Efficient Claim Verification,Max Upravitelev; Premtim Sahitaj; Arthur Hilbert; Veronika Solopova; Jing Yang; Nils Feldhus; Tatiana Anikina; Simon Ostermann; Vera Schmitt,,,fever2025.txt
-3,2025,paper,OldJoe at AVeriTeC: In-context learning for fact-checking,Farah Ftouhi; Russel Dsouza; Lance Calvin Lim Gamboa; Asim Abbas; Mubashir Ali; Yue Feng; Mark G. Lee; Venelin Kovatchev,,,fever2025.txt
-3,2025,paper,SANCTUARY: An Efficient Evidence-based Automated Fact Checking System,Arbaaz Dharmavaram; Saqib Hakak,,,fever2025.txt
-3,2025,paper,Fathom: A Fast and Modular RAG Pipeline for Fact-Checking,Farrukh Bin Rashid; Saqib Hakak,,,fever2025.txt
-3,2025,paper,Graph-of-Thoughts for Fact-Checking with Large Language Models,Sascha Rolinger; Jin Liu,,,fever2025.txt
-3,2025,paper,AIC CTU@FEVER 8: On-premise fact checking through long context RAG,Herbert Ullrich; Jan Drchal,,,fever2025.txt
-3,2025,session,Organizers,,,,fever2025.txt
-3,2025,talk,Organizing committee,Mubashara Akhtar (organizer); Rami Aly (organizer); Christos Christodoulopoulos (organizer); Oana Cocarascu (organizer); Zhijiang Guo (organizer); Arpit Mittal (organizer); Michael Schlichtkrull (organizer); James Thorne (organizer); Andreas Vlachos (organizer),Organizers,,fever2025.txt
+1,2018,paper,The Fact Extraction and VERification (FEVER) Shared Task,James Thorne; Andreas Vlachos; Oana Cocarascu; Christos Christodoulopoulos; Arpit Mittal,,,fever2018.txt
+1,2018,paper,The Data Challenge in Misinformation Detection: Source Reputation vs. Content Veracity,Fatemeh Torabi Asr; Maite Taboada,,,fever2018.txt
+1,2018,paper,Crowdsourcing Semantic Label Propagation in Relation Classification,Anca Dumitrache; Lora Aroyo; Chris Welty,,,fever2018.txt
+1,2018,paper,Retrieve and Re-rank: A Simple and Effective IR Approach to Simple Question Answering over Knowledge Graphs,Vishal Gupta; Manoj Chinnakotla; Manish Shrivastava,,,fever2018.txt
+1,2018,paper,Information Nutrition Labels: A Plugin for Online News Evaluation,Vincentius Kevin; Birte Högden; Claudia Schwenger; Ali Şahan; Neelu Madan; Piush Aggarwal; Anusha Bangaru; Farid Muradov; Ahmet Aker,,,fever2018.txt
+1,2018,paper,Joint Modeling for Query Expansion and Information Extraction with Reinforcement Learning,Motoki Taniguchi; Yasuhide Miura; Tomoko Ohkuma,,,fever2018.txt
+1,2018,paper,Towards Automatic Fake News Detection: Cross-Level Stance Detection in News Articles,Costanza Conforti; Mohammad Taher Pilehvar; Nigel Collier,,,fever2018.txt
+1,2018,paper,Belittling the Source: Trustworthiness Indicators to Obfuscate Fake News on the Web,Diego Esteves; Aniketh Janardhan Reddy; Piyush Chawla; Jens Lehmann,,,fever2018.txt
+1,2018,paper,Automated Fact-Checking of Claims in Argumentative Parliamentary Debates,Nona Naderi; Graeme Hirst,,,fever2018.txt
+1,2018,paper,Stance Detection in Fake News A Combined Feature Representation,Bilal Ghanem; Paolo Rosso; Francisco Rangel,,,fever2018.txt
+1,2018,paper,Zero-shot Relation Classification as Textual Entailment,Abiola Obamuyide; Andreas Vlachos,,,fever2018.txt
+1,2018,paper,Teaching Syntax by Adversarial Distraction,Juho Kim; Christopher Malon; Asim Kadav,,,fever2018.txt
+1,2018,paper,Where is Your Evidence: Improving Fact-checking by Justification Modeling,Tariq Alhindi; Savvas Petridis; Smaranda Muresan,,,fever2018.txt
+1,2018,paper,Affordance Extraction and Inference based on Semantic Role Labeling,Daniel Loureiro; Alípio Jorge,,,fever2018.txt
+1,2018,paper,UCL Machine Reading Group: Four Factor Framework For Fact Finding (HexaF),Takuma Yoneda; Jeff Mitchell; Johannes Welbl; Pontus Stenetorp; Sebastian Riedel,,,fever2018.txt
+1,2018,paper,UKP-Athene: Multi-Sentence Textual Entailment for Claim Verification,Andreas Hanselowski; Hao Zhang; Zile Li; Daniil Sorokin; Benjamin Schiller; Claudia Schulz; Iryna Gurevych,,,fever2018.txt
+1,2018,paper,Team Papelo: Transformer Networks at FEVER,Christopher Malon,,,fever2018.txt
+1,2018,paper,Uni-DUE Student Team: Tackling fact checking through decomposable attention neural network,Jan Kowollik; Ahmet Aker,,,fever2018.txt
+1,2018,paper,SIRIUS-LTG: An Entity Linking Approach to Fact Extraction and Verification,Farhad Nooralahzadeh; Lilja Øvrelid,,,fever2018.txt
+1,2018,paper,Integrating Entity Linking and Evidence Ranking for Fact Extraction and Verification,Motoki Taniguchi; Tomoki Taniguchi; Takumi Takahashi; Yasuhide Miura; Tomoko Ohkuma,,,fever2018.txt
+1,2018,paper,Robust Document Retrieval and Individual Evidence Modeling for Fact Extraction and Verification,Tuhin Chakrabarty; Tariq Alhindi; Smaranda Muresan,,,fever2018.txt
+1,2018,paper,"DeFactoNLP: Fact Verification using Entity Recognition, TFIDF Vector Comparison and Decomposable Attention",Aniketh Janardhan Reddy; Gil Rocha; Diego Esteves,,,fever2018.txt
+1,2018,paper,An End-to-End Multi-task Learning Model for Fact Checking,Sizhen Li; Shuai Zhao; Bo Cheng; Hao Yang,,,fever2018.txt
+1,2018,paper,Team GESIS Cologne: An all in all sentence-based approach for FEVER,Wolfgang Otto,,,fever2018.txt
+1,2018,paper,Team SWEEPer: Joint Sentence Extraction and Fact Checking with Pointer Networks,Christopher Hidey; Mona Diab,,,fever2018.txt
+1,2018,paper,QED: A fact verification system for the FEVER shared task,Jackson Luken; Nanjiang Jiang; Marie-Catherine de Marneffe,,,fever2018.txt
+1,2018,paper,Team UMBC-FEVER : Claim verification using Semantic Lexical Resources,Ankur Padia; Francis Ferraro; Tim Finin,,,fever2018.txt
+1,2018,paper,A mostly unlexicalized model for recognizing textual entailment,Mithun Paul; Rebecca Sharp; Mihai Surdeanu,,,fever2018.txt
+1,2018,session,Talks and panels,,,,fever2018.txt
+1,2018,invited,Invited talk,Xin Luna Dong,Talks and panels,,fever2018.txt
+1,2018,invited,Invited talk,Marie-Francine Moens,Talks and panels,,fever2018.txt
+1,2018,invited,Invited talk,Delip Rao,Talks and panels,,fever2018.txt
+1,2018,invited,Invited talk,Tim Rocktäschel,Talks and panels,,fever2018.txt
+1,2018,session,Organizers,,,,fever2018.txt
+1,2018,talk,Organizing committee,James Thorne (organizer); Andreas Vlachos (organizer); Oana Cocarascu (organizer); Christos Christodoulopoulos (organizer); Arpit Mittal (organizer),Organizers,,fever2018.txt
+2,2019,paper,The FEVER2.0 Shared Task,James Thorne; Andreas Vlachos; Oana Cocarascu; Christos Christodoulopoulos; Arpit Mittal,,,fever2019.txt
+2,2019,paper,Fact Checking or Psycholinguistics: How to Distinguish Fake and True Claims?,Aleksander Wawer; Grzegorz Wojdyga; Justyna Sarzyńska-Wawer,,,fever2019.txt
+2,2019,paper,Neural Multi-Task Learning for Stance Prediction,Wei Fang; Moin Nadeem; Mitra Mohtarami; James Glass,,,fever2019.txt
+2,2019,paper,GEM: Generative Enhanced Model for adversarial attacks,Piotr Niewinski; Maria Pszona; Maria Janicka,,,fever2019.txt
+2,2019,paper,Aligning Multilingual Word Embeddings for Cross-Modal Retrieval Task,Alireza Mohammadshahi; Rémi Lebret; Karl Aberer,,,fever2019.txt
+2,2019,paper,Unsupervised Natural Question Answering with a Small Model,Martin Andrews; Sam Witteveen,,,fever2019.txt
+2,2019,paper,Scalable Knowledge Graph Construction from Text Collections,Ryan Clancy; Ihab F. Ilyas; Jimmy Lin,,,fever2019.txt
+2,2019,paper,Relation Extraction among Multiple Entities Using a Dual Pointer Network with a Multi-Head Attention Mechanism,Seong Sik Park; Harksoo Kim,,,fever2019.txt
+2,2019,paper,Unsupervised Question Answering for Fact-Checking,Mayank Jobanputra,,,fever2019.txt
+2,2019,paper,Improving Evidence Detection by Leveraging Warrants,Keshav Singh; Paul Reisert; Naoya Inoue; Pride Kavumba; Kentaro Inui,,,fever2019.txt
+2,2019,paper,Hybrid Models for Aspects Extraction without Labelled Dataset,Wai-Howe Khong; Lay-Ki Soon; Hui-Ngo Goh,,,fever2019.txt
+2,2019,paper,Extract and Aggregate: A Novel Domain-Independent Approach to Factual Data Verification,Anton Chernyavskiy; Dmitry Ilvovsky,,,fever2019.txt
+2,2019,paper,Interactive Evidence Detection: train state-of-the-art model out-of-domain or simple model interactively?,Chris Stahlhut,,,fever2019.txt
+2,2019,paper,Veritas Annotator: Discovering the Origin of a Rumour,Lucas Azevedo; Mohamed Moustafa,,,fever2019.txt
+2,2019,paper,FEVER Breaker’s Run of Team NbAuzDrLqg,Youngwoo Kim; James Allan,,,fever2019.txt
+2,2019,paper,Team DOMLIN: Exploiting Evidence Enhancement for the FEVER Shared Task,Dominik Stammbach; Guenter Neumann,,,fever2019.txt
+2,2019,paper,Team GPLSI. Approach for automated fact checking,Aimée Alonso-Reina; Robiert Sepúlveda-Torres; Estela Saquete; Manuel Palomar,,,fever2019.txt
+2,2019,session,Talks and panels,,,,fever2019.txt
+2,2019,invited,Invited talk,David Corney,Talks and panels,,fever2019.txt
+2,2019,invited,Invited talk,Hoifung Poon,Talks and panels,,fever2019.txt
+2,2019,invited,Invited talk,Sameer Singh,Talks and panels,,fever2019.txt
+2,2019,invited,Invited talk,William Yang Wang,Talks and panels,,fever2019.txt
+2,2019,invited,Invited talk,Emine Yilmaz,Talks and panels,,fever2019.txt
+2,2019,session,Organizers,,,,fever2019.txt
+2,2019,talk,Organizing committee,James Thorne (organizer); Andreas Vlachos (organizer); Oana Cocarascu (organizer); Christos Christodoulopoulos (organizer); Arpit Mittal (organizer),Organizers,,fever2019.txt
+3,2020,paper,Simple Compounded-Label Training for Fact Extraction and Verification,Yixin Nie; Lisa Bauer; Mohit Bansal,,,fever2020.txt
+3,2020,paper,Stance Prediction and Claim Verification: An Arabic Perspective,Jude Khouja,,,fever2020.txt
+3,2020,paper,A Probabilistic Model with Commonsense Constraints for Pattern-based Temporal Fact Extraction,Yang Zhou; Tong Zhao; Meng Jiang,,,fever2020.txt
+3,2020,paper,Developing a How-to Tip Machine Comprehension Dataset and its Evaluation in Machine Comprehension by BERT,Tengyang Chen; Hongyu Li; Miho Kasamatsu; Takehito Utsuro; Yasuhide Kawada,,,fever2020.txt
+3,2020,paper,Language Models as Fact Checkers?,Nayeon Lee; Belinda Z. Li; Sinong Wang; Wen-tau Yih; Hao Ma; Madian Khabsa,,,fever2020.txt
+3,2020,paper,Maintaining Quality in FEVER Annotation,Leon Derczynski; Julie Binau; Henri Schulte,,,fever2020.txt
+3,2020,paper,Distilling the Evidence to Augment Fact Verification Models,Beatrice Portelli; Jason Zhao; Tal Schuster; Giuseppe Serra; Enrico Santus,,,fever2020.txt
+3,2020,session,Organizers,,,,fever2020.txt
+3,2020,talk,Organizing committee,Christos Christodoulopoulos (organizer); James Thorne (organizer); Andreas Vlachos (organizer); Oana Cocarascu (organizer); Arpit Mittal (organizer),Organizers,,fever2020.txt
+4,2021,paper,The Fact Extraction and VERification Over Unstructured and Structured information (FEVEROUS) Shared Task,Rami Aly; Zhijiang Guo; Michael Schlichtkrull; James Thorne; Andreas Vlachos; Christos Christodoulopoulos; Oana Cocarascu; Arpit Mittal,,,fever2021.txt
+4,2021,paper,Evidence Selection as a Token-Level Prediction Task,Dominik Stammbach,,,fever2021.txt
+4,2021,paper,Graph Reasoning with Context-Aware Linearization for Interpretable Fact Extraction and Verification,Neema Kotonya; Thomas Spooner; Daniele Magazzeni; Francesca Toni,,,fever2021.txt
+4,2021,paper,FaBULOUS: Fact-checking Based on Understanding of Language Over Unstructured and Structured information,Mostafa Bouziane; Hugo Perrin; Amine Sadeq; Thanh Nguyen; Aurélien Cluzeau; Julien Mardas,,,fever2021.txt
+4,2021,paper,Team Papelo at FEVEROUS: Multi-hop Evidence Pursuit,Christopher Malon,,,fever2021.txt
+4,2021,paper,Modeling Entity Knowledge for Fact Verification,Yang Liu; Chenguang Zhu; Michael Zeng,,,fever2021.txt
+4,2021,paper,Verdict Inference with Claim and Retrieved Elements Using RoBERTa,In-Zu Gi; Ting-Yu Fang; Richard Tzong-Han Tsai,,,fever2021.txt
+4,2021,paper,Stance Detection in German News Articles,Laura Mascarell; Tatyana Ruzsics; Christian Schneebeli; Philippe Schlattner; Luca Campanella; Severin Klingler; Cristina Kadar,,,fever2021.txt
+4,2021,paper,FANG-COVID: A New Large-Scale Benchmark Dataset for Fake News Detection in German,Justus Mattern; Yu Qiao; Elma Kerz; Daniel Wiechmann; Markus Strohmaier,,,fever2021.txt
+4,2021,paper,Combining sentence and table evidence to predict veracity of factual claims using TaPaS and RoBERTa,Martin Funkquist,,,fever2021.txt
+4,2021,paper,Automatic Fact-Checking with Document-level Annotations using BERT and Multiple Instance Learning,Aalok Sathe; Joonsuk Park,,,fever2021.txt
+4,2021,paper,Neural Re-rankers for Evidence Retrieval in the FEVEROUS Task,Mohammed Saeed; Giulio Alfarano; Khai Nguyen; Duc Pham; Raphael Troncy; Paolo Papotti,,,fever2021.txt
+4,2021,paper,A Fact Checking and Verification System for FEVEROUS Using a Zero-Shot Learning Approach,Orkun Temiz; Özgün Ozan Kılıç; Arif Ozan Kızıldağ; Tuğba Taşkaya Temizel,,,fever2021.txt
+4,2021,session,Talks and panels,,,,fever2021.txt
+4,2021,invited,Invited talk,Mohit Bansal,Talks and panels,,fever2021.txt
+4,2021,invited,Invited talk,Mirella Lapata,Talks and panels,,fever2021.txt
+4,2021,invited,Invited talk,Maria Liakata,Talks and panels,,fever2021.txt
+4,2021,invited,Invited talk,Pasquale Minervini,Talks and panels,,fever2021.txt
+4,2021,invited,Invited talk,Preslav Nakov,Talks and panels,,fever2021.txt
+4,2021,invited,Invited talk,Brendan Nyhan,Talks and panels,,fever2021.txt
+4,2021,invited,Invited talk,Steven Novella,Talks and panels,,fever2021.txt
+4,2021,session,Organizers,,,,fever2021.txt
+4,2021,talk,Organizing committee,Rami Aly (organizer); Christos Christodoulopoulos (organizer); Oana Cocarascu (organizer); Zhijiang Guo (organizer); Arpit Mittal (organizer); Michael Schlichtkrull (organizer); James Thorne (organizer); Andreas Vlachos (organizer),Organizers,,fever2021.txt
+5,2022,paper,Retrieval Data Augmentation Informed by Downstream Question Answering Performance,James Ferguson; Hannaneh Hajishirzi; Pradeep Dasigi; Tushar Khot,,,fever2022.txt
+5,2022,paper,Heterogeneous-Graph Reasoning and Fine-Grained Aggregation for Fact Checking,Hongbin Lin; Xianghua Fu,,,fever2022.txt
+5,2022,paper,Distilling Salient Reviews with Zero Labels,Chieh-Yang Huang; Jinfeng Li; Nikita Bhutani; Alexander Whedon; Estevam Hruschka; Yoshi Suhara,,,fever2022.txt
+5,2022,paper,Automatic Fake News Detection: Are current models “fact-checking” or“gut-checking”?,Ian Kelk; Benjamin Basseri; Wee Lee; Richard Qiu; Chris Tanner,,,fever2022.txt
+5,2022,paper,A Semantics-Aware Approach to Automated Claim Verification,Blanca Calvo Figueras; Montse Cuadros; Rodrigo Agerri,,,fever2022.txt
+5,2022,paper,PHEMEPlus: Enriching Social Media Rumour Verification with External Evidence,John Dougrez-Lewis; Elena Kochkina; Miguel Arana-Catania; Maria Liakata; Yulan He,,,fever2022.txt
+5,2022,paper,XInfoTabS: Evaluating Multilingual Tabular Natural Language Inference,Bhavnick Minhas; Anant Shankhdhar; Vivek Gupta; Divyanshu Aggarwal; Shuo Zhang,,,fever2022.txt
+5,2022,paper,Neural Machine Translation for Fact-checking Temporal Claims,Marco Mori; Paolo Papotti; Luigi Bellomarini; Oliver Giudice,,,fever2022.txt
+5,2022,session,Organizers,,,,fever2022.txt
+5,2022,talk,Organizing committee,Rami Aly (organizer); Christos Christodoulopoulos (organizer); Oana Cocarascu (organizer); Zhijiang Guo (organizer); Arpit Mittal (organizer); Michael Schlichtkrull (organizer); James Thorne (organizer); Andreas Vlachos (organizer),Organizers,,fever2022.txt
+6,2024,paper,The Automated Verification of Textual Claims (AVeriTeC) Shared Task,Michael Schlichtkrull; Yulong Chen; Chenxi Whitehouse; Zhenyun Deng; Mubashara Akhtar; Rami Aly; Zhijiang Guo; Christos Christodoulopoulos; Oana Cocarascu; Arpit Mittal; James Thorne; Andreas Vlachos,,,fever2024.txt
+6,2024,paper,Multi-hop Evidence Pursuit Meets the Web: Team Papelo at FEVER 2024,Christopher Malon,,,fever2024.txt
+6,2024,paper,Retrieving Semantics for Fact-Checking: A Comparative Approach using CQ (Claim to Question) & AQ (Answer to Question),Nicolò Urbani; Sandip Modha; Gabriella Pasi,,,fever2024.txt
+6,2024,paper,RAG-Fusion Based Information Retrieval for Fact-Checking,Yuki Momii; Tetsuya Takiguchi; Yasuo Ariki,,,fever2024.txt
+6,2024,paper,UHH at AVeriTeC: RAG for Fact-Checking with Real-World Claims,Özge Sevgili; Irina Nikishina; Seid Muhie Yimam; Martin Semmann; Chris Biemann,,,fever2024.txt
+6,2024,paper,Improving Evidence Retrieval on Claim Verification Pipeline through Question Enrichment,Svetlana Churina; Anab Maulana Barik; Saisamarth Rajesh Phaye,,,fever2024.txt
+6,2024,paper,Dunamu-ml’s Submissions on AVERITEC Shared Task,Heesoo Park; Dongjun Lee; Jaehyuk Kim; ChoongWon Park; Changhwa Park,,,fever2024.txt
+6,2024,paper,FZI-WIM at AVeriTeC Shared Task: Real-World Fact-Checking with Question Answering,Jin Liu; Steffen Thoma; Achim Rettinger,,,fever2024.txt
+6,2024,paper,Zero-Shot Learning and Key Points Are All You Need for Automated Fact-Checking,Mohammad Ghiasvand Mohammadkhani; Ali Ghiasvand Mohammadkhani; Hamid Beigy,,,fever2024.txt
+6,2024,paper,Evidence-backed Fact Checking using RAG and Few-Shot In-Context Learning with LLMs,Ronit Singal; Pransh Patwa; Parth Patwa; Aman Chadha; Amitava Das,,,fever2024.txt
+6,2024,paper,SK_DU Team: Cross-Encoder based Evidence Retrieval and Question Generation with Improved Prompt for the AVeriTeC Shared Task,Shrikant Malviya; Stamos Katsigiannis,,,fever2024.txt
+6,2024,paper,InFact: A Strong Baseline for Automated Fact-Checking,Mark Rothermel; Tobias Braun; Marcus Rohrbach; Anna Rohrbach,,,fever2024.txt
+6,2024,paper,Exploring Retrieval Augmented Generation For Real-world Claim Verification,Omar Adjali,,,fever2024.txt
+6,2024,paper,GProofT: A Multi-dimension Multi-round Fact Checking Framework Based on Claim Fact Extraction,Jiayu Liu; Junhao Tang; Hanwen Wang; Baixuan Xu; Haochen Shi; Weiqi Wang; Yangqiu Song,,,fever2024.txt
+6,2024,paper,HerO at AVeriTeC: The Herd of Open Large Language Models for Verifying Real-World Claims,Yejun Yoon; Jaeyoon Jung; Seunghyun Yoon; Kunwoo Park,,,fever2024.txt
+6,2024,paper,AIC CTU system at AVeriTeC: Re-framing automated fact-checking as a simple RAG task,Herbert Ullrich; Tomáš Mlynář; Jan Drchal,,,fever2024.txt
+6,2024,paper,Enhancing Fact Verification with Causal Knowledge Graphs and Transformer-Based Retrieval for Deductive Reasoning,Fiona Anting Tan; Jay Desai; Srinivasan H. Sengamedu,,,fever2024.txt
+6,2024,paper,"Numerical Claim Detection in Finance: A New Financial Dataset, Weak-Supervision Model, and Market Analysis",Agam Shah; Arnav Hiray; Pratvi Shah; Arkaprabha Banerjee; Anushka Singh; Dheeraj Deepak Eidnani; Sahasra Chava; Bhaskar Chaudhury; Sudheer Chava,,,fever2024.txt
+6,2024,paper,Streamlining Conformal Information Retrieval via Score Refinement,Yotam Intrator; Regev Cohen; Ori Kelner; Roman Goldenberg; Ehud Rivlin; Daniel Freedman,,,fever2024.txt
+6,2024,paper,Improving Explainable Fact-Checking via Sentence-Level Factual Reasoning,Francielle Vargas; Isadora Salles; Diego Alves; Ameeta Agrawal; Thiago A. S. Pardo; Fabrício Benevenuto,,,fever2024.txt
+6,2024,paper,Fast Evidence Extraction for Grounded Language Model Outputs,Pranav Mani; Davis Liang; Zachary Chase Lipton,,,fever2024.txt
+6,2024,paper,Question-Based Retrieval using Atomic Units for Enterprise RAG,Vatsal Raina; Mark Gales,,,fever2024.txt
+6,2024,paper,AMREx: AMR for Explainable Fact Verification,Chathuri Jayaweera; Sangpil Youm; Bonnie J Dorr,,,fever2024.txt
+6,2024,paper,Claim Check-Worthiness Detection: How Well do LLMs Grasp Annotation Guidelines?,Laura Majer; Jan Šnajder,,,fever2024.txt
+6,2024,paper,Contrastive Learning to Improve Retrieval for Real-World Fact Checking,Aniruddh Sriram; Fangyuan Xu; Eunsol Choi; Greg Durrett,,,fever2024.txt
+6,2024,paper,"RAGAR, Your Falsehood Radar: RAG-Augmented Reasoning for Political Fact-Checking using Multimodal Large Language Models",Mohammed Abdul Khaliq; Paul Yu-Chun Chang; Mingyang Ma; Bernhard Pflugfelder; Filip Miletić,,,fever2024.txt
+6,2024,paper,FactGenius: Combining Zero-Shot Prompting and Fuzzy Relation Mining to Improve Fact Verification with Knowledge Graphs,Sushant Gautam; Roxana Pop,,,fever2024.txt
+6,2024,paper,Fact or Fiction? Improving Fact Verification with Knowledge Graphs through Simplified Subgraph Retrievals,Tobias Aanderaa Opsahl,,,fever2024.txt
+6,2024,session,Talks and panels,,,,fever2024.txt
+6,2024,invited,Invited talk,Omar Khattab,Talks and panels,,fever2024.txt
+6,2024,invited,Invited talk,Rada Mihalcea,Talks and panels,,fever2024.txt
+6,2024,invited,Invited talk,Peter Cunliffe-Jones,Talks and panels,,fever2024.txt
+6,2024,invited,Invited talk,Chris Bregler,Talks and panels,,fever2024.txt
+6,2024,session,Organizers,,,,fever2024.txt
+6,2024,talk,Organizing committee,Michael Schlichtkrull (organizer); Yulong Chen (organizer); Chenxi Whitehouse (organizer); Zhenyun Deng (organizer); Mubashara Akhtar (organizer); Rami Aly (organizer); Zhijiang Guo (organizer); Christos Christodoulopoulos (organizer); Oana Cocarascu (organizer); Arpit Mittal (organizer); James Thorne (organizer); Andreas Vlachos (organizer),Organizers,,fever2024.txt
+7,2025,paper,Automated Claim–Evidence Extraction for Political Discourse Analysis: A Large Language Model Approach to Rodong Sinmun Editorials,Gyuri Choi; Hansaem Kim,,,fever2025.txt
+7,2025,paper,Language Model Re-rankers are Fooled by Lexical Similarities,Lovisa Hagström; Ercong Nie; Ruben Halifa; Helmut Schmid; Richard Johansson; Alexander Junge,,,fever2025.txt
+7,2025,paper,Portuguese Automated Fact-checking: Information Retrieval with Claim extraction,Juliana Gomes; Eduardo Garcia; Arlindo Rodrigues Galvão Filho,,,fever2025.txt
+7,2025,paper,Multilingual Symptom Detection on Social Media: Enhancing Health-related Fact-checking with LLMs,Saidah Zahrotul Jannah; Elyanah Aco; Shaowen Peng; Shoko Wakamiya; Eiji Aramaki,,,fever2025.txt
+7,2025,paper,When Scale Meets Diversity: Evaluating Language Models on Fine-Grained Multilingual Claim Verification,Hanna Shcharbakova; Tatiana Anikina; Natalia Skachkova; Josef van Genabith,,,fever2025.txt
+7,2025,paper,Less Can be More: An Empirical Evaluation of Small and Large Language Models for Sentence-level Claim Detection,Andrew Bell,,,fever2025.txt
+7,2025,paper,RAG based Question Answering of Korean Laws and Precedents,Kiho Seo; Takehito Utsuro,,,fever2025.txt
+7,2025,paper,FACT5: A Novel Benchmark and Pipeline for Nuanced Fact-Checking of Complex Statements,Shayan Chowdhury; Sunny Fang; Smaranda Muresan,,,fever2025.txt
+7,2025,paper,Correcting Hallucinations in News Summaries: Exploration of Self-Correcting LLM Methods with External Knowledge,Juraj Vladika; Ihsan Soydemir; Florian Matthes,,,fever2025.txt
+7,2025,paper,"The Law of Knowledge Overshadowing: Towards Understanding, Predicting, and Preventing LLM Hallucination",Yuji Zhang; Sha Li; Cheng Qian; Jiateng Liu; Pengfei Yu; Chi Han; Yi R. Fung; Kathleen McKeown; ChengXiang Zhai; Manling Li; Heng Ji,,,fever2025.txt
+7,2025,paper,GQC: LLM-Based Grouped QA Consolidation for Open-Domain Fact Verification at AVeriTeC,Dongzhuoran Zhou; Roxana Pop; Yuqicheng Zhu; Evgeny Kharlamov,,,fever2025.txt
+7,2025,paper,(Fact) Check Your Bias,Eivind Morris Bakke; Nora Winger Heggelund,,,fever2025.txt
+7,2025,paper,EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions,Spencer Hong; Meng Luo; Xinyi Wan,,,fever2025.txt
+7,2025,paper,SemQA: Evaluating Evidence with Question Embeddings and Answer Entailment for Fact Verification,Kjetil Indrehus; Caroline Vannebo; Roxana Pop,,,fever2025.txt
+7,2025,paper,"The 2nd Automated Verification of Textual Claims (AVeriTeC) Shared Task: Open-weights, Reproducible and Efficient Systems",Mubashara Akhtar; Rami Aly; Yulong Chen; Zhenyun Deng; Michael Schlichtkrull; Chenxi Whitehouse; Andreas Vlachos,,,fever2025.txt
+7,2025,paper,Team HUMANE at AVeriTeC 2025: HerO 2 for Efficient Fact Verification,Yejun Yoon; Jaeyoon Jung; Seunghyun Yoon; Kunwoo Park,,,fever2025.txt
+7,2025,paper,Exploring Semantic Filtering Heuristics For Efficient Claim Verification,Max Upravitelev; Premtim Sahitaj; Arthur Hilbert; Veronika Solopova; Jing Yang; Nils Feldhus; Tatiana Anikina; Simon Ostermann; Vera Schmitt,,,fever2025.txt
+7,2025,paper,OldJoe at AVeriTeC: In-context learning for fact-checking,Farah Ftouhi; Russel Dsouza; Lance Calvin Lim Gamboa; Asim Abbas; Mubashir Ali; Yue Feng; Mark G. Lee; Venelin Kovatchev,,,fever2025.txt
+7,2025,paper,SANCTUARY: An Efficient Evidence-based Automated Fact Checking System,Arbaaz Dharmavaram; Saqib Hakak,,,fever2025.txt
+7,2025,paper,Fathom: A Fast and Modular RAG Pipeline for Fact-Checking,Farrukh Bin Rashid; Saqib Hakak,,,fever2025.txt
+7,2025,paper,Graph-of-Thoughts for Fact-Checking with Large Language Models,Sascha Rolinger; Jin Liu,,,fever2025.txt
+7,2025,paper,AIC CTU@FEVER 8: On-premise fact checking through long context RAG,Herbert Ullrich; Jan Drchal,,,fever2025.txt
+7,2025,session,Organizers,,,,fever2025.txt
+7,2025,talk,Organizing committee,Mubashara Akhtar (organizer); Rami Aly (organizer); Christos Christodoulopoulos (organizer); Oana Cocarascu (organizer); Zhijiang Guo (organizer); Arpit Mittal (organizer); Michael Schlichtkrull (organizer); James Thorne (organizer); Andreas Vlachos (organizer),Organizers,,fever2025.txt

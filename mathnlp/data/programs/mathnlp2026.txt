@@ -1,0 +1,29 @@
+# MathNLP 2026, held with EMNLP 2026
+# source: https://aclanthology.org/volumes/2026.mathnlp-main/ (read 2027-01-01)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Beyond Better Helpers: A Shared-Kernel Study of Symbolic Interfaces for Auditable LLM Algebra | Norio Kosaka {Norio Kosaka Dblpcgaxaade}; Genki Osada {Genki Osada Dblpcafxcach}; Shinichi Higashino {Shinichi Higashino Dblpbicxhbhi}; Shuji Yamaguchi {Shuji Yamaguchi Dblpcafxfjch}
+Hard or Just Unreached? Diagnosing the Sampling Blind Spot in Math-Reasoning Difficulty Estimation | Luca Zhou {Luca Zhou Dblpdjdxbfhh}; Sajel Shah {Sajel Shah Dblpeeaxbegf}; Emanuele Rodolà {Emanuele Rodolà Dblpfexieab}; Roberto Dessi {Roberto Dessi Dblpccixjcgh}
+BlueprintRepair: Typed Local Edits for Failed Lean Proof Blueprints | Ruslan Khrulev {Ruslan Khrulev Dblpebdxiabc}
+From Recognition to Reconstruction: Towards Robust Procedural Mathematical Reasoning | Fateme Mazdarani {Fateme Mazdarani Dblpeeexhegd}; Carlos Toxtli {Carlos Toxtli Hernandez Dblpbcgxbjji}
+Elision Markers in Mathematical Prose: Language Models Respond to Claimed Effort Rather Than Hidden Derivation Depth | Md. Faisal Sheikh {Md. Faisal Sheikh Dblpeejxhcae}
+AMIR-GRPO: Inducing Implicit Preference Signals into GRPO | Amir Hossein Yari {Amir Hossein Yari Dblpeaaxedhg}; Fajri Koto {Fajri Koto Dblpbgaxaabj}
+The Cost of Incoherent Context Grows with Capability: A Control for Exemplar Retrieval | Srinivas Harish
+InvariantSpec: Benchmarking LLM Autoformalization of Conservation and Dissipation Laws into Verifiable State-Space Constraints | Hikaru Matsuoka {Hikaru Matsuoka Dblpeeixcefg}
+MathQueue: Reasoning Scheduling Helps Only Within a Narrow Budget, and Answer Extraction Decides Whether It Helps at All | Jonghyun Lee; Byungjun Kim {Byungjun Kim Dblpciaxhbjc}
+Typed Neuro-Symbolic Autoformalization of Quantitative Clinical Language: Executable Constraints and Selective Verification | Aleksandra Beliaeva {Aleksandra Beliaeva Dblpdihxcdcj}
+Which Mathematical Context Supports Target-Aligned Conjecture Generation? A Paired Ablation Study | Austin LaHue {Austin LaHue Dblpdjaxcegd}; Michael Burr {Michael Burr Dblpjcxcbhg}; Luis David Garcia Puente {Luis David Garcia Puente Dblpjgxibhi}; Vinita Gangaram Jansari {Vinita Gangaram Jansari Dblpddgxefbe}; Benjamin E Nye {Benjamin E Nye Dblpcggxbbib}; Carlos Toxtli Hernandez {Carlos Toxtli Hernandez Dblpbcgxbjji}
+The Connective but in Informal Mathematical Proof: A Corpus-Based Study | Rinta Yamada {Rinta Yamada Dblpedaxjfac}; Sakiko Yamasaki; Risako Ando {Risako Ando Dblpdfaxbcbf}; Takayuki Amamoto {Takayuki Amamoto Dblpdhfxgijj}; Ryota Akiyoshi {Ryota Akiyoshi Dblpebxhjhg}; Koji Mineshima {Koji Mineshima Dblpihxdcdd}
+NaturalPRISM: A Natural Language Premise Retrieval Task for Research-level Intermediate Proof States | Harris Proctor; Li An {Li An Dblpigxdggd}; Austin LaHue {Austin LaHue Dblpdjaxcegd}; Michael Burr {Michael Burr Dblpjcxcbhg}; Vinita Gangaram Jansari {Vinita Gangaram Jansari Dblpddgxefbe}; Carlos Toxtli Hernandez {Carlos Toxtli Hernandez Dblpbcgxbjji}; Luis David Garcia Puente {Luis David Garcia Puente Dblpjgxibhi}; Benjamin E Nye {Benjamin E Nye Dblpcggxbbib}
+Improving Natural-Language Combinatorial-Optimization Accuracy in Resource-Constrained Language Models via Formal Abstractions | Shrenil Shaun Sharma {Shrenil Shaun Sharma Dblpeeexjgdd}; Avi Sharma {Avi Sharma Dblpeeexjaie}
+Structural Signatures of Correct Mathematical Reasoning Traces | Maria Marina {Maria Marina Dblpeaaxfbag}; Alexander Panchenko {Alexander Panchenko Dblpgaxjbgc}
+Simulating Student-Tutor Interactions with LLMs for Multilingual Math Feedback | Junior Cedric Tonga {Junior Cedric Tonga Dblpdjdxbhia}; Kv Aditya Srivatsa {Kv Aditya Srivatsa Dblpdhcxeffa}; Kaushal Kumar Maurya {Kaushal Kumar Maurya Dblpchgxfacf}; Fajri Koto {Fajri Koto Dblpbgaxaabj}; Ekaterina Kochmar {Ekaterina Kochmar Dblpbeaxdegf}
+Beyond Accuracy: Diagnosing Algebraic Reasoning Failures in LLMs Across Nine Complexity Dimensions | Parth Shrikant Patil; Yash Sinha {Yash Sinha Dblpbiaxcjfe}; Murari Mandal {Murari Mandal Dblpbhfxigci}; Dhruv Kumar {Dhruv Kumar Dblpbfjxjebjyb}
+Same Text, Different Transitions: Action Insufficiency in Lean Provers | Edison Yang {Edison Yang Dblpddbxeige}; Neel Marripalapu; Akshaj Agadi; Andrew Kim {Andrew Kim Dblphfxbbgg}
+Scoring-Location Sensitivity in Process Reward Models | Jai Kumar Sharma {Jai Kumar Sharma Dblpecexhjbh}
+Embedding-Based Educational Taxonomies | Kia Karbasi {Kia Karbasi Dblpcbaxgiba}; Kaveh Karbasi {Kaveh Karbasi Dblpefaxhhii}; Gregory Pottie {Gregory Pottie Dblppxgregoryjpottie}
+Numbers Through Signs: How LLMs Connect Counts, Number Words, and Numerals | J. Albert Yoo
+Definition Modeling for Mathematics: Understanding Audience Bias and its Problem Solving Relevance | Carolina Dias-Alexiou; Edison Marrese-Taylor {Edison Marrese-Taylor Dblpbdhxgijj}; A. Solano; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}
+Who Should Decide Mathematical NLI? Auditing Evidence Selection, Solver Gating, and Benchmark Shortcuts | Soumyadeep Nag {Soumyadeep Nag Dblpbdixgbbd}; Suparnojit Sarkar {Suparnojit Sarkar Dblpedcxihcg}
+Proof Identity and Divisible Correspondence in Multi-Derivation Reasoning Evaluation | Toprak Seda Karaosmanoğlu
+@session Organizers |
+@talk Organizing committee | Marco Valentino {Marco Valentino Dblpcbcxdfdd} [organizer]; Deborah Ferreira {Deborah Ferreira Dblpcfgxbfib} [organizer]; Mokanarangan Thayaparan {Mokanarangan Thayaparan Dblpbibxfbig} [organizer]; Leonardo Ranaldi {Leonardo Ranaldi Dblpchixhidb} [organizer]; Jo-Ku Cheng {Jo-Ku Cheng Dblpdicxeged} [organizer]; Andre Freitas {Andre Freitas Dblpehxjeaj} [organizer]

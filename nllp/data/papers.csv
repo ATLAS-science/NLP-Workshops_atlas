@@ -1,0 +1,218 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,A Corpus for Multilingual Analysis of Online Terms of Service,Kasper Drawzeski; Andrea Galassi; Agnieszka Jablonowska; Francesca Lagioia; Marco Lippi; Hans Wolfgang Micklitz; Giovanni Sartor; Giacomo Tagiuri; Paolo Torroni,,,nllp2021.txt
+1,2021,paper,Named Entity Recognition in the Romanian Legal Domain,Vasile Pais; Maria Mitrofan; Carol Luca Gasan; Vlad Coneschi; Alexandru Ianov,,,nllp2021.txt
+1,2021,paper,Swiss-Judgment-Prediction: A Multilingual Legal Judgment Prediction Benchmark,Joel Niklaus; Ilias Chalkidis; Matthias Stürmer,,,nllp2021.txt
+1,2021,paper,Automated Extraction of Sentencing Decisions from Court Cases in the Hebrew Language,Mohr Wenger; Tom Kalir; Noga Berger; Carmit Klar Chalamish; Renana Keydar; Gabriel Stanovsky,,,nllp2021.txt
+1,2021,paper,A Multilingual Approach to Identify and Classify Exceptional Measures against COVID-19,Georgios Tziafas; Eugenie de Saint-Phalle; Wietse de Vries; Clara Egger; Tommaso Caselli,,,nllp2021.txt
+1,2021,paper,Multi-granular Legal Topic Classification on Greek Legislation,Christos Papaloukas; Ilias Chalkidis; Konstantinos Athinaios; Despina Pantazi; Manolis Koubarakis,,,nllp2021.txt
+1,2021,paper,Machine Extraction of Tax Laws from Legislative Texts,Elliott Ash; Malka Guillot; Luyang Han,,,nllp2021.txt
+1,2021,paper,jurBERT: A Romanian BERT Model for Legal Judgement Prediction,Mihai Masala; Radu Cristian Alexandru Iacob; Ana Sabina Uban; Marina Cidota; Horia Velicu; Traian Rebedea; Marius Popescu,,,nllp2021.txt
+1,2021,paper,JuriBERT: A Masked-Language Model Adaptation for French Legal Text,Stella Douka; Hadi Abdine; Michalis Vazirgiannis; Rajaa El Hamdani; David Restrepo Amariles,,,nllp2021.txt
+1,2021,paper,Few-shot and Zero-shot Approaches to Legal Text Classification: A Case Study in the Financial Sector,Rajdeep Sarkar; Atul Kr. Ojha; Jay Megaro; John Mariano; Vall Herard; John P. McCrae,,,nllp2021.txt
+1,2021,paper,A Free Format Legal Question Answering System,Soha Khazaeli; Janardhana Punuru; Chad Morris; Sanjay Sharma; Bert Staub; Michael Cole; Sunny Chiu-Webster; Dhruv Sakalley,,,nllp2021.txt
+1,2021,paper,Searching for Legal Documents at Paragraph Level: Automating Label Generation and Use of an Extended Attention Mask for Boosting Neural Models of Semantic Similarity,Li Tang; Simon Clematide,,,nllp2021.txt
+1,2021,paper,GerDaLIR: A German Dataset for Legal Information Retrieval,Marco Wrzalik; Dirk Krechel,,,nllp2021.txt
+1,2021,paper,"SPaR.txt, a Cheap Shallow Parsing Approach for Regulatory Texts",Ruben Kruiper; Ioannis Konstas; Alasdair J.G. Gray; Farhad Sadeghineko; Richard Watson; Bimal Kumar,,,nllp2021.txt
+1,2021,paper,Capturing Logical Structure of Visually Structured Documents with Multimodal Transition Parser,Yuta Koreeda; Christopher Manning,,,nllp2021.txt
+1,2021,paper,Legal Terminology Extraction with the Termolator,Nhi Pham; Lachlan Pham; Adam L. Meyers,,,nllp2021.txt
+1,2021,paper,Supervised Identification of Participant Slots in Contracts,Dan Simonson,,,nllp2021.txt
+1,2021,paper,Named Entity Recognition in Historic Legal Text: A Transformer and State Machine Ensemble Method,Fernando Trias; Hongming Wang; Sylvain Jaume; Stratos Idreos,,,nllp2021.txt
+1,2021,paper,Summarization of German Court Rulings,Ingo Glaser; Sebastian Moser; Florian Matthes,,,nllp2021.txt
+1,2021,paper,Learning from Limited Labels for Long Legal Dialogue,Jenny Hong; Derek Chong; Christopher Manning,,,nllp2021.txt
+1,2021,paper,Automating Claim Construction in Patent Applications: The CMUmine Dataset,Ozan Tonguz; Yiwei Qin; Yimeng Gu; Hyun Hannah Moon,,,nllp2021.txt
+1,2021,paper,Effectively Leveraging BERT for Legal Document Classification,Nut Limsopatham,,,nllp2021.txt
+1,2021,paper,Semi-automatic Triage of Requests for Free Legal Assistance,Meladel Mistica; Jey Han Lau; Brayden Merrifield; Kate Fazio; Timothy Baldwin,,,nllp2021.txt
+1,2021,paper,Automatic Resolution of Domain Name Disputes,Wayan Oger Vihikan; Meladel Mistica; Inbar Levy; Andrew Christie; Timothy Baldwin,,,nllp2021.txt
+1,2021,session,Talks and panels,,,,nllp2021.txt
+1,2021,invited,Invited talk,John Armour,Talks and panels,,nllp2021.txt
+1,2021,invited,Invited talk,Sylvie Delacroix,Talks and panels,,nllp2021.txt
+1,2021,session,Organizers,,,,nllp2021.txt
+1,2021,talk,Organizing committee,Nikolaos Aletras (organizer); Ion Androutsopoulos (organizer); Leslie Barrett (organizer); Catalina Goanta (organizer); Daniel Preoțiuc-Pietro (organizer),Organizers,,nllp2021.txt
+2,2022,paper,On Breadth Alone: Improving the Precision of Terminology Extraction Systems on Patent Corpora,Sean Nordquist; Adam L. Meyers,,,nllp2022.txt
+2,2022,paper,On What it Means to Pay Your Fair Share: Towards Automatically Mapping Different Conceptions of Tax Justice in Legal Research Literature,Reto Gubelmann; Peter Hongler; Elina Margadant; Siegfried Handschuh,,,nllp2022.txt
+2,2022,paper,ClassActionPrediction: A Challenging Benchmark for Legal Judgment Prediction of Class Action Cases in the US,Gil Semo; Dor Bernsohn; Ben Hagag; Gila Hayat; Joel Niklaus,,,nllp2022.txt
+2,2022,paper,Combining WordNet and Word Embeddings in Data Augmentation for Legal Texts,Sezen Perçin; Andrea Galassi; Francesca Lagioia; Federico Ruggeri; Piera Santin; Giovanni Sartor; Paolo Torroni,,,nllp2022.txt
+2,2022,paper,A Legal Approach to Hate Speech – Operationalizing the EU’s Legal Framework against the Expression of Hatred as an NLP Task,Frederike Zufall; Marius Hamacher; Katharina Kloppenborg; Torsten Zesch,,,nllp2022.txt
+2,2022,paper,Privacy Pitfalls of Online Service Terms and Conditions: a Hybrid Approach for Classification and Summarization,Emilia Lukose; Suparna De; Jon Johnson,,,nllp2022.txt
+2,2022,paper,Abstractive Summarization of Dutch Court Verdicts Using Sequence-to-sequence Models,Marijn Schraagen; Floris Bex; Nick Van De Luijtgaarden; Daniël Prijs,,,nllp2022.txt
+2,2022,paper,Legal-Tech Open Diaries: Lesson learned on how to develop and deploy light-weight models in the era of humongous Language Models,Stelios Maroudas; Sotiris Legkas; Prodromos Malakasiotis; Ilias Chalkidis,,,nllp2022.txt
+2,2022,paper,Towards Cross-Domain Transferability of Text Generation Models for Legal Text,Vinayshekhar Bannihatti Kumar; Kasturi Bhattacharjee; Rashmi Gangadharaiah,,,nllp2022.txt
+2,2022,paper,Parameter-Efficient Legal Domain Adaptation,Jonathan Li; Rohan Bhambhoria; Xiaodan Zhu,,,nllp2022.txt
+2,2022,paper,Processing Long Legal Documents with Pre-trained Transformers: Modding LegalBERT and Longformer,Dimitris Mamakas; Petros Tsotsi; Ion Androutsopoulos; Ilias Chalkidis,,,nllp2022.txt
+2,2022,paper,Data-efficient end-to-end Information Extraction for Statistical Legal Analysis,Wonseok Hwang; Saehee Eom; Hanuhl Lee; Hai Jin Park; Minjoon Seo,,,nllp2022.txt
+2,2022,paper,Semantic Segmentation of Legal Documents via Rhetorical Roles,Vijit Malik; Rishabh Sanjay; Shouvik Kumar Guha; Angshuman Hazarika; Shubham Kumar Nigam; Arnab Bhattacharya; Ashutosh Modi,,,nllp2022.txt
+2,2022,paper,Privacy-Preserving Models for Legal Natural Language Processing,Ying Yin; Ivan Habernal,,,nllp2022.txt
+2,2022,paper,Named Entity Recognition in Indian court judgments,Prathamesh Kalamkar; Astha Agarwal; Aman Tiwari; Smita Gupta; Saurabh Karn; Vivek Raghavan,,,nllp2022.txt
+2,2022,paper,The Legal Argument Reasoning Task in Civil Procedure,Leonard Bongard; Lena Held; Ivan Habernal,,,nllp2022.txt
+2,2022,paper,Efficient Deep Learning-based Sentence Boundary Detection in Legal Text,Reshma Sheik; Gokul T; S Nirmala,,,nllp2022.txt
+2,2022,paper,Tracking Semantic Shifts in German Court Decisions with Diachronic Word Embeddings,Daniel Braun,,,nllp2022.txt
+2,2022,paper,Should I disclose my dataset? Caveats between reproducibility and individual data rights,Raysa M. Benatti; Camila M. L. Villarroel; Sandra Avila; Esther L. Colombini; Fabiana Severi,,,nllp2022.txt
+2,2022,paper,Attack on Unfair ToS Clause Detection: A Case Study using Universal Adversarial Triggers,Shanshan Xu; Irina Broda; Rashid Haddad; Marco Negrini; Matthias Grabmair,,,nllp2022.txt
+2,2022,paper,E-NER — An Annotated Named Entity Recognition Corpus of Legal Text,Ting Wai Terence Au; Vasileios Lampos; Ingemar Cox,,,nllp2022.txt
+2,2022,paper,Detecting Relevant Differences Between Similar Legal Texts,Xiang Li; Jiaxun Gao; Diana Inkpen; Wolfgang Alschner,,,nllp2022.txt
+2,2022,paper,Legal and Political Stance Detection of SCOTUS Language,Noah Bergam; Emily Allaway; Kathleen Mckeown,,,nllp2022.txt
+2,2022,paper,Graph-based Keyword Planning for Legal Clause Generation from Topics,Sagar Joshi; Sumanth Balaji; Aparna Garimella; Vasudeva Varma,,,nllp2022.txt
+2,2022,paper,Automatic Classification of Legal Violations in Cookie Banner Texts,Marieke Van Hofslot; Almila Akdag Salah; Albert Gatt; Cristiana Santos,,,nllp2022.txt
+2,2022,paper,Text Simplification for Legal Domain: Insights and Challenges,Aparna Garimella; Abhilasha Sancheti; Vinay Aggarwal; Ananya Ganesh; Niyati Chhaya; Nandakishore Kambhatla,,,nllp2022.txt
+2,2022,paper,Legal Named Entity Recognition with Multi-Task Domain Adaptation,Răzvan-Alexandru Smădu; Ion-Robert Dinică; Andrei-Marius Avram; Dumitru-Clementin Cercel; Florin Pop; Mihaela-Claudia Cercel,,,nllp2022.txt
+2,2022,paper,Computing and Exploiting Document Structure to Improve Unsupervised Extractive Summarization of Legal Case Decisions,Yang Zhong; Diane Litman,,,nllp2022.txt
+2,2022,paper,AraLegal-BERT: A pretrained language model for Arabic Legal text,Muhammad Al-qurishi; Sarah Alqaseemi; Riad Souissi,,,nllp2022.txt
+2,2022,paper,An Efficient Active Learning Pipeline for Legal Text Classification,Sepideh Mamooler; Rémi Lebret; Stephane Massonnet; Karl Aberer,,,nllp2022.txt
+2,2022,session,Talks and panels,,,,nllp2022.txt
+2,2022,invited,Finding the Law,Michael A. Livermore,Talks and panels,,nllp2022.txt
+2,2022,session,Organizers,,,,nllp2022.txt
+2,2022,talk,Organizing committee,Nikolaos Aletras (organizer); Ilias Chalkidis (organizer); Leslie Barrett (organizer); Catalina Goanta (organizer); Daniel Preoțiuc-Pietro (organizer),Organizers,,nllp2022.txt
+3,2023,paper,Anthropomorphization of AI: Opportunities and Risks,Ameet Deshpande; Tanmay Rajpurohit; Karthik Narasimhan; Ashwin Kalyan,,,nllp2023.txt
+3,2023,paper,NOMOS: Navigating Obligation Mining in Official Statutes,Andrea Pennisi; Elvira González Hernández; Nina Koivula,,,nllp2023.txt
+3,2023,paper,Long Text Classification using Transformers with Paragraph Selection Strategies,Mohit Tuteja; Daniel González Juclà,,,nllp2023.txt
+3,2023,paper,Do Language Models Learn about Legal Entity Types during Pretraining?,Claire Barale; Michael Rovatsos; Nehal Bhuta,,,nllp2023.txt
+3,2023,paper,Pretrained Language Models v. Court Ruling Predictions: A Case Study on a Small Dataset of French Court of Appeal Rulings,Olivia Vaudaux; Caroline Bazzoli; Maximin Coavoux; Géraldine Vial; Étienne Vergès,,,nllp2023.txt
+3,2023,paper,Italian Legislative Text Classification for Gazzetta Ufficiale,Marco Rovera; Alessio Palmero Aprosio; Francesco Greco; Mariano Lucchese; Sara Tonelli; Antonio Antetomaso,,,nllp2023.txt
+3,2023,paper,Mixed-domain Language Modeling for Processing Long Legal Documents,Wenyue Hua; Yuchen Zhang; Zhe Chen; Josie Li; Melanie Weber,,,nllp2023.txt
+3,2023,paper,Questions about Contracts: Prompt Templates for Structured Answer Generation,Adam Roegiest; Radha Chitta; Jonathan Donnelly; Maya Lash; Alexandra Vtyurina; Francois Longtin,,,nllp2023.txt
+3,2023,paper,"Legal Judgment Prediction: If You Are Going to Do It, Do It Right",Masha Medvedeva; Pauline Mcbride,,,nllp2023.txt
+3,2023,paper,Beyond The Text: Analysis of Privacy Statements through Syntactic and Semantic Role Labeling,Yan Shvartzshanider; Ananth Balashankar; Thomas Wies; Lakshminarayanan Subramanian,,,nllp2023.txt
+3,2023,paper,Towards Mitigating Perceived Unfairness in Contracts from a Non-Legal Stakeholder’s Perspective,Anmol Singhal; Preethu Rose Anish; Shirish Karande; Smita Ghaisas,,,nllp2023.txt
+3,2023,paper,Connecting Symbolic Statutory Reasoning with Legal Information Extraction,Nils Holzenberger; Benjamin Van Durme,,,nllp2023.txt
+3,2023,paper,Retrieval-based Evaluation for LLMs: A Case Study in Korean Legal QA,Cheol Ryu; Seolhwa Lee; Subeen Pang; Chanyeol Choi; Hojun Choi; Myeonggee Min; Jy-Yong Sohn,,,nllp2023.txt
+3,2023,paper,Legal NLP Meets MiCAR: Advancing the Analysis of Crypto White Papers,Carolina Camassa,,,nllp2023.txt
+3,2023,paper,Low-Resource Deontic Modality Classification in EU Legislation,Kristina Minkova; Shashank M Chakravarthy; Gijs van Dijck,,,nllp2023.txt
+3,2023,paper,Automatic Anonymization of Swiss Federal Supreme Court Rulings,Joel Niklaus; Robin Mamié; Matthias Stürmer; Daniel Brunner; Marcel Gygli,,,nllp2023.txt
+3,2023,paper,Exploration of Open Large Language Models for eDiscovery,Sumit Pai; Sounak Lahiri; Ujjwal Kumar; Krishanu Baksi; Elijah Soba; Michael Suesserman; Nirmala Pudota; Jon Foster; Edward Bowen; Sanmitra Bhattacharya,,,nllp2023.txt
+3,2023,paper,Retrieval-Augmented Chain-of-Thought in Semi-structured Domains,Vaibhav Mavi; Abulhair Saparov; Chen Zhao,,,nllp2023.txt
+3,2023,paper,Joint Learning for Legal Text Retrieval and Textual Entailment: Leveraging the Relationship between Relevancy and Affirmation,Nguyen Hai Long; Thi Hai Yen Vuong; Ha Thanh Nguyen; Xuan-Hieu Phan,,,nllp2023.txt
+3,2023,paper,Super-SCOTUS: A multi-sourced dataset for the Supreme Court of the US,Biaoyan Fang; Trevor Cohn; Timothy Baldwin; Lea Frermann,,,nllp2023.txt
+3,2023,paper,Transferring Legal Natural Language Inference Model from a US State to Another: What Makes It So Hard?,Alice Kwak; Gaetano Forte; Derek Bambauer; Mihai Surdeanu,,,nllp2023.txt
+3,2023,paper,Large Language Models are legal but they are not: Making the case for a powerful LegalLLM,Thanmay Jayakumar; Fauzan Farooqui; Luqman Farooqui,,,nllp2023.txt
+3,2023,paper,On the Potential and Limitations of Few-Shot In-Context Learning to Generate Metamorphic Specifications for Tax Preparation Software,Dananjay Srinivas; Rohan Das; Saeid Tizpaz-Niari; Ashutosh Trivedi; Maria Leonor Pacheco,,,nllp2023.txt
+3,2023,paper,AsyLex: A Dataset for Legal Language Processing of Refugee Claims,Claire Barale; Mark Klaisoongnoen; Pasquale Minervini; Michael Rovatsos; Nehal Bhuta,,,nllp2023.txt
+3,2023,paper,A Comparative Study of Prompting Strategies for Legal Text Classification,Ali Hakimi Parizi; Yuyang Liu; Prudhvi Nokku; Sina Gholamian; David Emerson,,,nllp2023.txt
+3,2023,paper,Tracing Influence at Scale: A Contrastive Learning Approach to Linking Public Comments and Regulator Responses,Linzi Xing; Brad Hackinen; Giuseppe Carenini,,,nllp2023.txt
+3,2023,session,Talks and panels,,,,nllp2023.txt
+3,2023,invited,NLP in the Legal World,Jerrold Soh,Talks and panels,,nllp2023.txt
+3,2023,session,Organizers,,,,nllp2023.txt
+3,2023,talk,Organizing committee,Daniel Preoțiuc-Pietro (organizer); Catalina Goanta (organizer); Ilias Chalkidis (organizer); Leslie Barrett (organizer); Gerasimos Spanakis (organizer); Nikolaos Aletras (organizer),Organizers,,nllp2023.txt
+4,2024,paper,LeGen: Complex Information Extraction from Legal sentences using Generative Models,Chaitra C R; Sankalp Kulkarni; Sai Rama Akash Varma Sagi; Shashank Pandey; Rohit Yalavarthy; Dipanjan Chakraborty; Prajna Upadhyay,,,nllp2024.txt
+4,2024,paper,Summarizing Long Regulatory Documents with a Multi-Step Pipeline,Mika Sie; Ruby Beek; Michiel Bots; Sjaak Brinkkemper; Albert Gatt,,,nllp2024.txt
+4,2024,paper,Enhancing Legal Expertise in Large Language Models through Composite Model Integration: The Development and Evaluation of Law-Neo,Zhihao Liu; Yanzhen Zhu; Mengyuan Lu,,,nllp2024.txt
+4,2024,paper,uOttawa at LegalLens-2024: Transformer-based Classification Experiments,Nima Meghdadi; Diana Inkpen,,,nllp2024.txt
+4,2024,paper,Quebec Automobile Insurance Question-Answering With Retrieval-Augmented Generation,David Beauchemin; Richard Khoury; Zachary Gagnon,,,nllp2024.txt
+4,2024,paper,Rethinking Legal Judgement Prediction in a Realistic Scenario in the Era of Large Language Models,Shubham Kumar Nigam; Aniket Deroy; Subhankar Maity; Arnab Bhattacharya,,,nllp2024.txt
+4,2024,paper,The CLC-UKET Dataset: Benchmarking Case Outcome Prediction for the UK Employment Tribunal,Huiyuan Xie; Felix Steffek; Joana De Faria; Christine Carter; Jonathan Rutherford,,,nllp2024.txt
+4,2024,paper,Information Extraction for Planning Court Cases,Drish Mali; Rubash Mali; Claire Barale,,,nllp2024.txt
+4,2024,paper,Automated Anonymization of Parole Hearing Transcripts,Abed Itani; Wassiliki Siskou; Annette Hautli-Janisz,,,nllp2024.txt
+4,2024,paper,Towards an Automated Pointwise Evaluation Metric for Generated Long-Form Legal Summaries,Shao Min Tan; Quentin Grail; Lee Quartey,,,nllp2024.txt
+4,2024,paper,Enhancing Contract Negotiations with LLM-Based Legal Document Comparison,Savinay Narendra; Kaushal Shetty; Adwait Ratnaparkhi,,,nllp2024.txt
+4,2024,paper,Attributed Question Answering for Preconditions in the Dutch Law,Felicia Redelaar; Romy Van Drie; Suzan Verberne; Maaike De Boer,,,nllp2024.txt
+4,2024,paper,Algorithm for Automatic Legislative Text Consolidation,Matias Etcheverry; Thibaud Real; Pauline Chavallard,,,nllp2024.txt
+4,2024,paper,Measuring the Groundedness of Legal Question-Answering Systems,Dietrich Trautmann; Natalia Ostapuk; Quentin Grail; Adrian Pol; Guglielmo Bonifazi; Shang Gao; Martin Gajek,,,nllp2024.txt
+4,2024,paper,Transductive Legal Judgment Prediction Combining BERT Embeddings with Delaunay-Based GNNs,Hugo Attali; Nadi Tomeh,,,nllp2024.txt
+4,2024,paper,Cross Examine: An Ensemble-based approach to leverage Large Language Models for Legal Text Analytics,Saurav Chowdhury; Suyog Joshi; Lipika Dey,,,nllp2024.txt
+4,2024,paper,LLMs to the Rescue: Explaining DSA Statements of Reason with Platform’s Terms of Services,Marco Aspromonte; Andrea Ferraris; Federico Galli; Giuseppe Contissa,,,nllp2024.txt
+4,2024,paper,BLT: Can Large Language Models Handle Basic Legal Text?,Andrew Blair-Stanek; Nils Holzenberger; Benjamin Van Durme,,,nllp2024.txt
+4,2024,paper,Multi-Property Multi-Label Documents Metadata Recommendation based on Encoder Embeddings,Nasredine Cheniki; Vidas Daudaravicius; Abdelfettah Feliachi; Didier Hardy; Marc Wilhelm Küster,,,nllp2024.txt
+4,2024,paper,Comparative Study of Explainability Methods for Legal Outcome Prediction,Ieva Staliunaite; Josef Valvoda; Ken Satoh,,,nllp2024.txt
+4,2024,paper,Bonafide at LegalLens 2024 Shared Task: Using Lightweight DeBERTa Based Encoder For Legal Violation Detection and Resolution,Shikha Bordia,,,nllp2024.txt
+4,2024,paper,LAR-ECHR: A New Legal Argument Reasoning Task and Dataset for Cases of the European Court of Human Rights,Odysseas S. Chlapanis; Dimitrios Galanis; Ion Androutsopoulos,,,nllp2024.txt
+4,2024,paper,Gaps or Hallucinations? Scrutinizing Machine-Generated Legal Analysis for Fine-grained Text Evaluations,Abe Hou; William Jurayj; Nils Holzenberger; Andrew Blair-Stanek; Benjamin Van Durme,,,nllp2024.txt
+4,2024,paper,"Classify First, and Then Extract: Prompt Chaining Technique for Information Extraction",Alice Kwak; Clayton T Morrison; Derek Bambauer; Mihai Surdeanu,,,nllp2024.txt
+4,2024,paper,Augmenting Legal Decision Support Systems with LLM-based NLI for Analyzing Social Media Evidence,Ram Mohan Rao Kadiyala; Siddartha Pullakhandam; Kanwal Mehreen; Subhasya Tippareddy; Ashay Srivastava,,,nllp2024.txt
+4,2024,paper,Empowering Air Travelers: A Chatbot for Canadian Air Passenger Rights,Maksym Taranukhin; Sahithya Ravi; Gabor Lukacs; Evangelos Milios; Vered Shwartz,,,nllp2024.txt
+4,2024,paper,Enhancing Legal Violation Identification with LLMs and Deep Learning Techniques: Achievements in the LegalLens 2024 Competition,Nguyen Tan Minh; Duy Ngoc Mai; Le Xuan Bach; Nguyen Huu Dung; Pham Cong Minh; Ha Thanh Nguyen; Thi Hai Yen Vuong,,,nllp2024.txt
+4,2024,paper,LegalLens 2024 Shared Task: Masala-chai Submission,Khalid Rajan; Royal Sequiera,,,nllp2024.txt
+4,2024,paper,Semantists at LegalLens-2024: Data-efficient Training of LLM’s for Legal Violation Identification,Kanagasabai Rajaraman; Hariram Veeramani,,,nllp2024.txt
+4,2024,paper,LegalLens Shared Task 2024: Legal Violation Identification in Unstructured Text,Ben Hagag; Gil Semo; Dor Bernsohn; Liav Harpaz; Pashootan Vaezipoor; Rohit Saha; Kyryl Truskovskyi; Gerasimos Spanakis,,,nllp2024.txt
+4,2024,paper,"DeBERTa Beats Behemoths: A Comparative Analysis of Fine-Tuning, Prompting, and PEFT Approaches on LegalLensNER",Hanh Thi Hong Tran; Nishan Chatterjee; Senja Pollak; Antoine Doucet,,,nllp2024.txt
+4,2024,paper,LexSumm and LexT5: Benchmarking and Modeling Legal Summarization Tasks in English,Santosh T.Y.S.S; Cornelius Weiss; Matthias Grabmair,,,nllp2024.txt
+4,2024,paper,Towards Supporting Legal Argumentation with NLP: Is More Data Really All You Need?,Santosh T.Y.S.S; Kevin D. Ashley; Katie Atkinson; Matthias Grabmair,,,nllp2024.txt
+4,2024,session,Talks and panels,,,,nllp2024.txt
+4,2024,invited,"Privacy Protection, At What Cost?",Omri Ben-Shahar,Talks and panels,,nllp2024.txt
+4,2024,session,Organizers,,,,nllp2024.txt
+4,2024,talk,Organizing committee,Nikolaos Aletras (organizer); Ilias Chalkidis (organizer); Leslie Barrett (organizer); Catalina Goanta (organizer); Daniel Preoțiuc-Pietro (organizer); Gerasimos Spanakis (organizer),Organizers,,nllp2024.txt
+5,2025,paper,Tracing Definitions: Lessons from Alliance Contracts in the Biopharmaceutical Industry,Maximilian Kreutner; Doerte Leusmann; Florian Lemmerich; Carolin Haeussler,,,nllp2025.txt
+5,2025,paper,The Automated but Risky Game: Modeling Agent-to-Agent Negotiations and Transactions in Consumer Markets,Shenzhe Zhu; Jiao Sun; Yi Nian; Tobin South; Alex Pentland; Jiaxin Pei,,,nllp2025.txt
+5,2025,paper,Towards Reliable Retrieval in RAG Systems for Large Legal Datasets,Markus Reuter; Tobias Lingenberg; Ruta Liepina; Francesca Lagioia; Marco Lippi; Giovanni Sartor; Andrea Passerini; Burcu Sayin,,,nllp2025.txt
+5,2025,paper,Translating Tax Law to Code with LLMs: A Benchmark and Evaluation Framework,Gabriele Lorenzo; Aldo Pietromatera; Nils Holzenberger,,,nllp2025.txt
+5,2025,paper,Beyond the Haystack: Sensitivity to Context in Legal Reference Recall,Eric Xia; Karthik Srikumar; Keshav Karthik; Advaith Renjith; Ashwinee Panda,,,nllp2025.txt
+5,2025,paper,Machine Unlearning of Personally Identifiable Information in Large Language Models,Dan Parii; Thomas van Osch; Chang Sun,,,nllp2025.txt
+5,2025,paper,Modeling Motivated Reasoning in Law: Evaluating Strategic Role Conditioning in LLM Summarization,Eunjung Cho; Alexander Hoyle; Yoan Hermstrüwer,,,nllp2025.txt
+5,2025,paper,Label-Free Distinctiveness: Building a Continuous Trademark Scale via Synthetic Anchors,Huihui Xu; Kevin D. Ashley,,,nllp2025.txt
+5,2025,paper,"Copyright Infringement by Large Language Models in the EU: Misalignment, Safeguards, and the Path Forward",Noah Scharrenberg; Chang Sun,,,nllp2025.txt
+5,2025,paper,Grounded Answers from Multi-Passage Regulations: Learning-to-Rank for Regulatory RAG,Tuba Gokhan; Ted Briscoe,,,nllp2025.txt
+5,2025,paper,NyayGraph: A Knowledge Graph Enhanced Approach for Legal Statute Identification in Indian Law using Large Language Models,Siddharth Shukla; Tanuj Tyagi; Abhay Singh Bisht; Ashish Sharma; Basant Agarwal,,,nllp2025.txt
+5,2025,paper,Evaluating LLM-Generated Legal Explanations for Regulatory Compliance in Social Media Influencer Marketing,Haoyang Gui; Thales Bertaglia; Taylor Annabell; Catalina Goanta; Tjomme Dooper; Gerasimos Spanakis,,,nllp2025.txt
+5,2025,paper,Validate Your Authority: Benchmarking LLMs on Multi-Label Precedent Treatment Classification,M. Mikail Demir; M Abdullah Canbaz,,,nllp2025.txt
+5,2025,paper,Labor Lex: A New Portuguese Corpus and Pipeline for Information Extraction in Brazilian Legal Texts,Pedro Vitor Quinta de Castro; Nádia Félix Felipe Da Silva,,,nllp2025.txt
+5,2025,paper,Evaluating the Role of Verifiers in Test-Time Scaling for Legal Reasoning Tasks,Davide Romano; Jonathan Richard Schwarz; Daniele Giofrè,,,nllp2025.txt
+5,2025,paper,Domain Adapted Text Summarization with Self-Generated Guidelines,Andrianos Michail; Bartosz Rudnikowicz; Pavlos Fragkogiannis; Cristina Kadar,,,nllp2025.txt
+5,2025,paper,PILOT-Bench: A Benchmark for Legal Reasoning in the Patent Domain with IRAC-Aligned Classification Tasks,Yehoon Jang; Chaewon Lee; Hyun-seok Min; Sungchul Choi,,,nllp2025.txt
+5,2025,paper,Efficient Prompt Optimisation for Legal Text Classification with Proxy Prompt Evaluator,Hyunji Lee; Kevin Chenhao Li; Matthias Grabmair; Shanshan Xu,,,nllp2025.txt
+5,2025,paper,ContractEval: Benchmarking LLMs for Clause-Level Legal Risk Identification in Commercial Contracts,Shuang Liu; Zelong Li; Ruoyun Ma; Haiyan Zhao; Mengnan Du,,,nllp2025.txt
+5,2025,paper,Contemporary LLMs struggle with extracting formal legal arguments,Lena Held; Ivan Habernal,,,nllp2025.txt
+5,2025,paper,Aligning LLMs for Thai Legal Question Answering with Efficient Semantic-Similarity Rewards,Pawitsapak Akarajaradwong; Chompakorn Chaksangchaichot; Pirat Pothavorn; Ekapol Chuangsuwanich; Attapol Rutherford; Sarana Nutanong,,,nllp2025.txt
+5,2025,paper,Not ready for the bench: LLM legal interpretation is unstable and uncalibrated to human judgments,Abhishek Purushothama; Junghyun Min; Brandon Waldon; Nathan Schneider,,,nllp2025.txt
+5,2025,paper,LeMAJ (Legal LLM-as-a-Judge): Bridging Legal Reasoning and LLM Evaluation,Joseph Enguehard; Morgane Van Ermengem; Kate Atkinson; Sujeong Cha; Arijit Ghosh Chowdhury; Prashanth Kallur Ramaswamy; Jeremy Roghair; Hannah R Marlowe; Carina Suzana Negreanu; Kitty Boxall; Diana Mincu,,,nllp2025.txt
+5,2025,paper,A Framework to Retrieve Relevant Laws for Will Execution,Md Asiful Islam; Alice Kwak; Derek Bambauer; Clayton T Morrison; Mihai Surdeanu,,,nllp2025.txt
+5,2025,paper,"CourtNav: Voice-Guided, Anchor-Accurate Navigation of Long Legal Documents in Courtrooms",Sai Khadloya; Kush Juvekar; Arghya Bhattacharya; Utkarsh Saxena,,,nllp2025.txt
+5,2025,paper,Are LLMs Court-Ready? Evaluating Frontier Models on Indian Legal Reasoning,Kush Juvekar; Arghya Bhattacharya; Sai Khadloya; Utkarsh Saxena,,,nllp2025.txt
+5,2025,paper,LegalSim: Multi-Agent Simulation of Legal Systems for Discovering Procedural Exploits,Sanket Badhe,,,nllp2025.txt
+5,2025,paper,Linking Transparency and Accountability: Analysing The Connection Between TikTok’s Terms of Service and Moderation Decisions,Leonard Eßer; Gerasimos Spanakis,,,nllp2025.txt
+5,2025,paper,Risks and Limits of Automatic Consolidation of Statutes,Max Prior; Adrian Hof; Niklas Wais; Matthias Grabmair,,,nllp2025.txt
+5,2025,paper,GReX: A Graph Neural Network-Based Rerank-then-Expand Method for Detecting Conflicts Among Legal Articles in Korean Criminal Law,Seonho An; Young-Yik Rhim; Min-Soo Kim,,,nllp2025.txt
+5,2025,paper,GuRE:Generative Query REwriter for Legal Passage Retrieval,Daehui Kim; Deokhyung Kang; Jonghwi Kim; Sangwon Ryu; Gary Lee,,,nllp2025.txt
+5,2025,paper,Extract-Explain-Abstract: A Rhetorical Role-Driven Domain-Specific Summarisation Framework for Indian Legal Documents,Veer Chheda; Aaditya Ghaisas; Avantika Sankhe; Narendra Shekokar,,,nllp2025.txt
+5,2025,session,Organizers,,,,nllp2025.txt
+5,2025,talk,Organizing committee,Nikolaos Aletras (organizer); Ilias Chalkidis (organizer); Leslie Barrett (organizer); Catalina Goanta (organizer); Daniel Preoțiuc-Pietro (organizer); Gerasimos Spanakis (organizer),Organizers,,nllp2025.txt
+6,2026,paper,thylinao at ChildSafeAds 2026: A Six-Member Ensemble and What Each Level of Data Access Provided,Maksim Silchenko,,,nllp2026.txt
+6,2026,paper,Can LLMs Time Travel? Enhancing Temporal Consistency in Legal Agentic Search through Reinforcement Learning,Wei Fan; ZHOU Yining; Mufan Zhang; WENG Yanbing; Yiran HU; Tianshi Zheng; Baixuan Xu; Chunyang Li; Jianhui Yang; Haoran Li; Yangqiu Song,,,nllp2026.txt
+6,2026,paper,GRACE: Grounded Adversarial Reasoning over Canadian Law,Jiakang Xu; Wantong Huo; Udom Silparcha; Jonathan H. Chan,,,nllp2026.txt
+6,2026,paper,OblEx26: A Multi-Jurisdictional Benchmark for Structured Obligation Extraction from Anti-Money Laundering Regulations,Philip Moore; Giovanni Bandi; Tim Luka Horstmann; Russell Moore; Robert H. Wardrop; Paula Buttery,,,nllp2026.txt
+6,2026,paper,LegalPincite: Multi-level Legal Information Retrieval Dataset,Theresia Veronika Rampisela; Henrik Palmer Olsen; Giovanni Colavizza,,,nllp2026.txt
+6,2026,paper,Persuading the Judge: Adversarial Robustness and RAG Mitigation in LLM-Based Legal Citation Verification,Rohann Rahul Shah; Rishabh Kartik Jawagal; Gowri Srinivasa,,,nllp2026.txt
+6,2026,paper,Evidence-Grounded Contract Clause Classification with Small Language Models,Dina Mohamed Ali; Hager Hamed Abd Elrady Allam; Hayam Abdelbaset Rezk; Rahatara Ferdousi; Mohammed Anber AbdElhamed,,,nllp2026.txt
+6,2026,paper,Alphastream at ChildSafeAds 2026: Gated Per-Label Merging and an Advertiser-Precedent Rule for Rare Compliance Classes,Raghavendra Prasad Narayan,,,nllp2026.txt
+6,2026,paper,Structuring license permissiveness from pairwise comparisons,Hamidah Oderinwale; Rachel Hong; David Atkinson; Art Abal; Benjamin Laufer,,,nllp2026.txt
+6,2026,paper,"Privacy Later: Reflections on Design Decisions, Lessons Learned, and Open Problems of the OPP-115 Corpus a Decade After Release",Shomir Wilson; Florian Schaub; Norman Sadeh,,,nllp2026.txt
+6,2026,paper,The EUR-Lex Retrieval Dataset: A Section-Aware and Human-Annotated Dataset for Long-Form Similar Case Retrieval,Christof Koolen,,,nllp2026.txt
+6,2026,paper,Verdict Without the Rule: Diagnosing and Auditing Regulatory Rule Sensitivity in LLM Compliance Systems,Saisab Sadhu; Aadit Sengupta; Vinay kumar Sankarapu; Pratinav Seth,,,nllp2026.txt
+6,2026,paper,"What the Public Asked to Change, and What It Would Touch? Complaint-to-Statute Grounding for Thailand’s Regulatory Reform",Pawitsapak Akarajaradwong; Wuttikrai Lertprasertphakorn; Chompakorn Chaksangchaichot; Sarana Nutanong,,,nllp2026.txt
+6,2026,paper,ARGUS: Role-Aware Event Knowledge Graphs for U.S. Employment-Discrimination Complaints,Sriram Kannan; Swetha Saseendran; Vishnu Vardhan Reddy Kandi; Leslie Barrett; Madhavan Seshadri; Enrico Santus,,,nllp2026.txt
+6,2026,paper,"Where Experts Disagree, Models Fail: Detecting Implicit Legal Citations in French Court Decisions",Avrile Floro; Tamara Dhorasoo; Soline Pellez; Nils Holzenberger,,,nllp2026.txt
+6,2026,paper,"Tensions Between Copyright, Contract, Accessibility and Technology in Australia: A Case Study on Legal Information Access",Hunter Briegel; Sumedh Vemuganti; J. Shane Culpepper,,,nllp2026.txt
+6,2026,paper,A Strong Harness Narrows the Model Gap: A Comparative Evaluation for Legislative Document-to-XML Conversion,Palvika Bansal; Rittika Jindal; Ruichong Wang,,,nllp2026.txt
+6,2026,paper,A Dataset of Motion-Response Text Pairs from US District Court Cases for Legal Judgment Prediction,Damian Curran; Eduard Hovy; Lea Frermann,,,nllp2026.txt
+6,2026,paper,An Empirical Study of Evidence Retrieval for Retrieval Augmented Generation over the Thai Royal Gazette,Pantai Suyasri; Pawitsapak Akarajaradwong; Chompakorn Chaksangchaichot,,,nllp2026.txt
+6,2026,paper,Terms and Conditions Apply: Evaluating Consumer LLM Reliability in NDA Interpretation to Investigate the Non-Linear Role of Reasoning,Simeon Sayer; Shaurya Jain Mathur,,,nllp2026.txt
+6,2026,paper,"Cross-Lingual Legal QA for Vietnamese Labour Law: Retrieval, Translation, and Verifier-Guided Correction",Nguyen Minh Chi; Mo El-Haj; Ha Thanh Nguyen; Dawn Knight; Paul Rayson,,,nllp2026.txt
+6,2026,paper,Recall Is Not Completeness: Retrieving All the Evidence a Question Needs,Sebastien Kawada; Adhiban Arulselvan; Manolis Kellis,,,nllp2026.txt
+6,2026,paper,AI-Monitors at ChildSafeAds 2026: A Routed Hybrid for Commercial Content in Child-Facing YouTube Videos,Pragyananda sahoo; Vishnu Tripathi; Prakhar joshi; Gaurav Kumar; Neel Mani,,,nllp2026.txt
+6,2026,paper,Do Small Models Use the Law You Give Them? Measuring Context Use on a Bilingual Bangladesh Legal Benchmark,Moniruzzaman Mahadi; Abrar Mohammed Tanzim Alam; Mir Mohammad Asif Abdullah; Sayma Siddika Monalisa; Swakkhar Shatabda; Md Adnan Arefeen,,,nllp2026.txt
+6,2026,paper,Beyond the Single-Expert Ceiling: Localizing LLM-as-Judge Stability on Free-Form Legal Essays,Pawitsapak Akarajaradwong; Wuttikrai Lertprasertphakorn; Chompakorn Chaksangchaichot; Sarana Nutanong,,,nllp2026.txt
+6,2026,paper,What Drives an LLM’s Legal Reasoning? Measuring Faithfulness at the Concept Level,Yassine Thlija; Lena Held; Ivan Habernal,,,nllp2026.txt
+6,2026,paper,CLARE: A Criminal-Law DSL for Neuro-Symbolic Long-Form Legal Reasoning,Jaehoon Jeong; Jay-Yoon Lee,,,nllp2026.txt
+6,2026,paper,CANLEGALRAGBENCH: Evaluating Retrieval-Augmented Generation on Canadian Case Law,Ethan Zhao; Maksym Taranukhin; Wei Cui; Moira Aikenhead; Vered Shwartz,,,nllp2026.txt
+6,2026,paper,Nürnberg NLP at ChildSafeAds 2026: Structurally Dissimilar Voter Ensembles under Four Levels of Data Access,Philipp Steigerwald; Eric Rudolph; Jens Albrecht,,,nllp2026.txt
+6,2026,paper,LegalBench.PT: A Benchmark for Portuguese Law,Beatriz Canaverde; Telmo Pires; Andre Martins,,,nllp2026.txt
+6,2026,paper,Retrieval for Legal AI: Complementarity and Cross-Collection Interference in Brazilian Legal Collections,Flavio Soriano; Guilherme Henrique Gomes Evangelista; Celso França; Gisele L. Pappa; Wagner Meira Jr.; Marcos André Gonçalves,,,nllp2026.txt
+6,2026,paper,GreekBarRetrieval: A Benchmark for Greek Statutory Retrieval,Ernest Beta; Odysseas S. Chlapanis; Dimitrios Galanis; Ion Androutsopoulos,,,nllp2026.txt
+6,2026,paper,Imitation Thresholds: Quantifying Influence Propagation in Large Language Models,Gil Semo; Dor Bernsohn; Lior Magen; Kfir Bar; Gila Hayat,,,nllp2026.txt
+6,2026,paper,Discovering Hierarchical Semantic Structures in EU Regulatory Embeddings: A Comparison of Two K-means Solutions and Their Alignment with EuroVoc,Kayoko Fukasawa,,,nllp2026.txt
+6,2026,paper,Deka Retrieval: Component-Level Criteria for Mining Legal Case Pairs in Thai Supreme Court Decisions,Pasin Buakhaw; Pawitsapak Akarajaradwong; Chompakorn Chaksangchaichot,,,nllp2026.txt
+6,2026,paper,FIRAC-APPEALS: A Structured Indian Appellate Judgments Dataset for Summarisation and Reasoning-Aware Legal NLP,Martin Borčin; Joemon M. Jose,,,nllp2026.txt
+6,2026,paper,Outside the Four Corners: Charting the Missing Evidence in Korean AI Training-Data License Screening,Jiwoo Lee; Sungwon Chae,,,nllp2026.txt
+6,2026,paper,GapToCompliance: A Taxonomy-Driven Agentic AI Framework for Automated AI Act Gap Analysis and Remediation,Ilias Driouich; Hongliu Cao; Eoin Thomas,,,nllp2026.txt
+6,2026,paper,The Bluebook as Code: A Deterministic Engine for Legal Citation,Eric H Martínez; Matthew Dahl,,,nllp2026.txt
+6,2026,paper,OPENER: A Frugal Open-World NER Pipeline for the Legal Domain,Thibault GAREL; Faiza BELBACHIR; Assia Soukane,,,nllp2026.txt
+6,2026,paper,Building Structured Sentencing Data from Federal Criminal Docket Entries: An Ontology and Entity Extraction Study,David Guecha; Aanan Biswas; Charlotte S. Alexander,,,nllp2026.txt
+6,2026,paper,Cited but Not Consulted: A Counterfactual Audit of Legal Chain-of-Thought Faithfulness,Saisab Sadhu; Shreeyans Arora; Pratinav Seth,,,nllp2026.txt
+6,2026,paper,NELSR: A Nepali Legal Benchmark for Case-to-Statute Retrieval,Anjan Parajuli; Darshan Kunwar,,,nllp2026.txt
+6,2026,paper,Evaluating LLMs on Explicit Knowledge of Italian Legal Concepts,Mattia Proietti; Lucia Passaro; Alessandro Lenci,,,nllp2026.txt
+6,2026,paper,Enhancing Legal Reasoning in Pre-trained Language Models via Knowledge Graph-Guided Multi-Task Pre-training,Ibrahim Siddig; Munir Georges,,,nllp2026.txt
+6,2026,paper,Legal Experts Disagree With Rationale Extraction Techniques for Explaining ECtHR Case Outcome Classification,Mahammad Namazov; Tomáš Koref; Ivan Habernal,,,nllp2026.txt
+6,2026,paper,Protecting De-identified Documents from Search-based Linkage Attacks,Pierre Lison; Mark Anderson,,,nllp2026.txt
+6,2026,paper,UCVE: Graph Structured Retrieval for Compliance Validation,Emily Chen; Michelle Menachery; Rahul Nenavath; Himanshu Kumar; Amirfarrokh Iranitalab,,,nllp2026.txt
+6,2026,paper,"Right Code, Wrong Reasons: An Audit Trail Benchmark for Customs Classification",Kancharla Aditya Hari; Sai Khadloya; Arghya Bhattacharya; Kumarmanas Nethil,,,nllp2026.txt
+6,2026,paper,From Legal Text to Executable Process: LLM-Based Extraction of DCR Determinations from Danish Administrative Law,Ali Al-Laith; Manex Agirrezabal,,,nllp2026.txt
+6,2026,paper,ChildSafeAds Shared Task 2026: Commercial Content in Child-Facing YouTube Videos,Thales Bertaglia; Catalina Goanta; Gerasimos Spanakis; Gunes Acar,,,nllp2026.txt
+6,2026,session,Organizers,,,,nllp2026.txt
+6,2026,talk,Organizing committee,Nikolaos Aletras (organizer); Ilias Chalkidis (organizer); Leslie Barrett (organizer); Catalina Goanta (organizer); Daniel Preoțiuc-Pietro (organizer); Gerasimos Spanakis (organizer); Shanshan Xu (organizer),Organizers,,nllp2026.txt
